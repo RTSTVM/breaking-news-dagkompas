@@ -1,6 +1,25 @@
 {
- "generated": "2026-11-28T21:50:04.972298+00:00",
+ "generated": "2026-11-28T22:05:30.655102+00:00",
  "news": [
+  {
+   "id": "c3693",
+   "headline_nl": "Real Madrid verliest van Alavés (1-2) en eindigt reeks van tien zeges",
+   "summary_nl": "Real Madrid struikelde thuis over Alavés, mede door een fout van Dean Huijsen, na een reeks van tien overwinningen op rij. Barcelona kan zondag met een overwinning de koppositie in de titelrace overnemen.",
+   "rubriek": "Sport",
+   "score": 5.05,
+   "verified_at": "2026-11-28T22:05:30.655102+00:00",
+   "posted_at": "2026-11-28T21:55:19+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2126797626398130207"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2126797108875501811"
+    }
+   ]
+  },
   {
    "id": "c3679",
    "headline_nl": "Gradus Kraus wint van Adam Deines en pakt tweede Europese bokstitel",
@@ -21,6 +40,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2126789828486295956"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2126794876054274422"
     }
    ]
   },
@@ -3365,25 +3388,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2126181296812511392"
-    }
-   ]
-  },
-  {
-   "id": "c2481",
-   "headline_nl": "Familie: leger wist dat kolonisten Palestijnse woning platwalsten en greep niet in",
-   "summary_nl": "Volgens de familie van de eigenaar wist het Israëlische leger dat kolonisten het huis op de Westelijke Jordaanoever met bulldozers verwoestten. Het leger greep volgens hen niet in.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-11-27T07:32:29.236239+00:00",
-   "posted_at": "2026-11-27T01:47:44+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2126130821698404379"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2126213215365255631"
     }
    ]
   }
