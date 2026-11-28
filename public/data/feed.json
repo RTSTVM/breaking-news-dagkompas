@@ -1,6 +1,29 @@
 {
- "generated": "2026-11-28T22:51:36.775667+00:00",
+ "generated": "2026-11-28T23:06:57.892991+00:00",
  "news": [
+  {
+   "id": "c3701",
+   "headline_nl": "Bellingham krijgt rode kaart na schwalbe bij thuisnederlaag Real Madrid",
+   "summary_nl": "Jude Bellingham is weggestuurd na een schwalbe tijdens de thuisnederlaag van Real Madrid in La Liga. Real verloor de wedstrijd van Alavés.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-11-28T23:06:57.892991+00:00",
+   "posted_at": "2026-11-28T22:01:24+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2126798640815497273"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2126804906384281921"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2126812236601807003"
+    }
+   ]
+  },
   {
    "id": "c3693",
    "headline_nl": "Real Madrid verliest van Alavés (1-2) en eindigt reeks van tien zeges",
@@ -17,6 +40,14 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2126797108875501811"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2126811527554498890"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2126810630888018304"
     }
    ]
   },
@@ -643,6 +674,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2126804770707103789"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2126814047374909679"
     }
    ]
   },
@@ -3377,25 +3412,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2126194915885342836"
-    }
-   ]
-  },
-  {
-   "id": "c2501",
-   "headline_nl": "Temu stemt in met aanpassing van commerciële praktijken in de EU",
-   "summary_nl": "De Europese Commissie meldt dat het online warenhuis Temu heeft ingestemd zijn commerciële praktijken in de EU aan te passen. Over de precieze maatregelen werd in het bericht niet uitgeweid.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-11-27T09:10:56.085885+00:00",
-   "posted_at": "2026-11-27T02:44:32+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2126145118998544635"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126236250541576392"
     }
    ]
   }
