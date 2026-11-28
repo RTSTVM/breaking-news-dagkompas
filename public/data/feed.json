@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:34:39.405118+00:00",
+ "generated": "2026-11-28T21:50:04.972298+00:00",
  "news": [
   {
    "id": "c3679",
@@ -17,6 +17,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2126788697970335861"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2126789828486295956"
     }
    ]
   },
@@ -110,8 +114,8 @@
   },
   {
    "id": "c3604",
-   "headline_nl": "Eisenkot nodigt Netanyahu uit voor gesprek en geeft hem 24 uur voor roulatieaanbod",
-   "summary_nl": "Eisenkot wil vanavond met Netanyahu praten en stelt dat Netanyahu 24 uur heeft om te bewijzen dat zijn aanbod voor een roulerend premierschap serieus is. Volgens Likud zou Netanyahu Eisenkot vlak voor diens aankondiging hebben gebeld, maar hij kreeg geen antwoord.",
+   "headline_nl": "Eisenkot en Netanyahu-partijen gaan praten na onderling gekibbel op sociale media",
+   "summary_nl": "De partijen van oppositieleider Eisenkot en premier Netanyahu gaan met elkaar om de tafel na een uitwisseling van stekeligheden op sociale media. Het gesprek gaat over het Netanyahu-aanbod voor een roulerend premierschap.",
    "rubriek": "Buitenland",
    "score": 6.15,
    "verified_at": "2026-11-28T18:15:16.326633+00:00",
@@ -501,6 +505,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2126723008391688566"
+    }
+   ]
+  },
+  {
+   "id": "c3470",
+   "headline_nl": "WLFI-token keldert meer dan 50%; World Liberty geeft Binance de schuld",
+   "summary_nl": "De token van Trump-gelieerde World Liberty Financial is met meer dan 50% gedaald. Het bedrijf geeft Binance de schuld, nadat de beurs overnacht posities in WLFI-futures had gesloten en gebruikers verlies lieten zien.",
+   "rubriek": "Economie",
+   "score": 4.85,
+   "verified_at": "2026-11-28T21:50:04.972298+00:00",
+   "posted_at": "2026-11-28T13:22:41+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2126668099843727788"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2126790600825413817"
     }
    ]
   },
@@ -3361,25 +3384,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2126213215365255631"
-    }
-   ]
-  },
-  {
-   "id": "c2484",
-   "headline_nl": "Chinese industriële winsten stijgen met 20,1 procent in oktober",
-   "summary_nl": "De industriële winsten in China zijn in oktober met 20,1 procent gestegen, het sterkste groeitempo in vijf maanden. Dat meldt de Chinese statistiekdienst.",
-   "rubriek": "Economie",
-   "score": 4.5,
-   "verified_at": "2026-11-27T02:57:18.159493+00:00",
-   "posted_at": "2026-11-27T01:42:46+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2126129572605272249"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126144014483071149"
     }
    ]
   }
