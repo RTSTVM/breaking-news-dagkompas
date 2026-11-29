@@ -1,6 +1,25 @@
 {
- "generated": "2026-11-29T03:40:19.693898+00:00",
+ "generated": "2026-11-29T03:55:22.680443+00:00",
  "news": [
+  {
+   "id": "c3758",
+   "headline_nl": "China roept opnieuw op tot hereniging met Taiwan na verkiezingen",
+   "summary_nl": "Peking heeft gereageerd op de Taiwanese verkiezingen met een nieuwe oproep tot 'hereniging' met het eiland. Het Chinese standpunt blijft dat Taiwan onderdeel van China moet worden.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-11-29T03:55:22.680443+00:00",
+   "posted_at": "2026-11-29T03:12:02+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2126876815482319033"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2126885862768254980"
+    }
+   ]
+  },
   {
    "id": "c3722",
    "headline_nl": "Danny Trejo zegt dat hij probeerde te ontsnappen aan pro-ICE-film Daily Wire",
@@ -44,6 +63,10 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2126812236601807003"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2126886418375233570"
     }
    ]
   },
@@ -3389,25 +3412,6 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2126275776341316026"
-    }
-   ]
-  },
-  {
-   "id": "c2555",
-   "headline_nl": "BNB Chain presenteert litepaper voor nieuwe L1 gericht op handel en AI-agents",
-   "summary_nl": "BNB Chain heeft een litepaper gepubliceerd voor een nieuwe L1 die gericht is op high-frequency trading, betalingen en autonome AI-agents. De L1 draait naast BNB Smart Chain en gebruikt BNB als native token.",
-   "rubriek": "Tech",
-   "score": 3.6,
-   "verified_at": "2026-11-27T14:05:30.943117+00:00",
-   "posted_at": "2026-11-27T05:01:59+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2126179706362028519"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2126312845943919046"
     }
    ]
   }
