@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T21:48:51.800821+00:00",
+ "generated": "2026-11-29T22:04:18.710172+00:00",
  "news": [
   {
    "id": "c4078",
@@ -727,6 +727,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2127076968843591882"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2127156938328744003"
     }
    ]
   },
@@ -3108,33 +3112,6 @@
    ]
   },
   {
-   "id": "c3200",
-   "headline_nl": "S&P zet Frankrijk op negatieve outlook door economische krimp en politieke onrust",
-   "summary_nl": "Ratingbureau S&P Global Ratings heeft de outlook van Frankrijk verlaagd naar negatief. Het bureau wijst op een economische terugval en politieke en begrotingsonrust voorafgaand aan verkiezingen.",
-   "rubriek": "Economie",
-   "score": 6.55,
-   "verified_at": "2026-11-27T21:52:04.846501+00:00",
-   "posted_at": "2026-11-27T21:25:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126427122814079273"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2126433225660666180"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126431455790158080"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2126438827669492217"
-    }
-   ]
-  },
-  {
    "id": "c3194",
    "headline_nl": "Nottingham Forest verslaat Chelsea; Emegha kwam als invaller in het veld",
    "summary_nl": "Nottingham Forest won thuis van Chelsea, dat daardoor drie competitiewedstrijden op rij verloor. Emanuel Emegha speelde als invaller een belangrijke rol bij de Londenaren.",
@@ -3238,25 +3215,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2126481902995636663"
-    }
-   ]
-  },
-  {
-   "id": "c3154",
-   "headline_nl": "Onderzoek vindt geen verband tussen nachtdiensten verpleegkundigen en borstkanker",
-   "summary_nl": "Een nieuw onderzoek vond geen verband tussen het werken in nachtdiensten door verpleegkundigen en borstkanker. De resultaten zijn gepubliceerd door RTL Nieuws.",
-   "rubriek": "Binnenland",
-   "score": 4.15,
-   "verified_at": "2026-11-27T21:52:04.846501+00:00",
-   "posted_at": "2026-11-27T19:51:03+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2126403448505798852"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2126432161200816418"
     }
    ]
   },
