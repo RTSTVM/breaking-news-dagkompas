@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:11:57.080794+00:00",
+ "generated": "2026-11-29T06:27:00.953615+00:00",
  "news": [
   {
    "id": "c3771",
@@ -90,6 +90,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2126908122056818708"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2126922155309068800"
     }
    ]
   },
@@ -3328,25 +3332,6 @@
    ]
   },
   {
-   "id": "c2585",
-   "headline_nl": "A12 bij Wilrijk richting Antwerpen weer vrij na defect voertuig",
-   "summary_nl": "De A12 ter hoogte van Wilrijk richting Antwerpen is weer vrijgemaakt. Eerder hinderde een defect voertuig het verkeer op de linkerrijstrook.",
-   "rubriek": "Binnenland",
-   "score": 4.9,
-   "verified_at": "2026-11-27T06:16:03.218175+00:00",
-   "posted_at": "2026-11-27T05:50:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126191819964686754"
-    },
-    {
-     "name": "Vlaams Verkeerscentrum",
-     "url": "https://x.com/verkeerscentrum/status/2126195999718707586"
-    }
-   ]
-  },
-  {
    "id": "c2574",
    "headline_nl": "UEFA dreigt Marseille te straffen na geweld met Levski-supporters",
    "summary_nl": "Na geweld op de tribune tijdens de Europa League-wedstrijd tegen Levski Sofia raakten meerdere Levski-supporters gewond. UEFA overweegt sancties tegen Marseille en de politie is een onderzoek gestart.",
@@ -3424,6 +3409,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2126257973831913580"
+    }
+   ]
+  },
+  {
+   "id": "c2553",
+   "headline_nl": "Wall Street-AI-handel wordt overschaduwd door wilde koersschommelingen",
+   "summary_nl": "De AI-handel op Wall Street is naar de achtergrond geschoven door heftige koersschommelingen. Beleggers worstelen met het inschatten van de toekomstige winsten van de sector.",
+   "rubriek": "Economie",
+   "score": 4.8,
+   "verified_at": "2026-11-27T11:45:14.041701+00:00",
+   "posted_at": "2026-11-27T05:04:07+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2126180246630121660"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2126275776341316026"
     }
    ]
   }
