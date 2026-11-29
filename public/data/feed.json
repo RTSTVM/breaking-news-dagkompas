@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:12:52.190125+00:00",
+ "generated": "2026-11-29T07:28:11.784492+00:00",
  "news": [
   {
    "id": "c3771",
@@ -44,6 +44,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2126885862768254980"
+    }
+   ]
+  },
+  {
+   "id": "c3743",
+   "headline_nl": "Held van aanslag Bondi Beach krijgt hoogste Australische moedsmedaille",
+   "summary_nl": "Een man die tijdens de aanslag op Bondi Beach ingreep, krijgt de hoogste Australische onderscheiding voor moed. Het bericht van Haaretz bevat geen verdere details over het moment of de uitreiking.",
+   "rubriek": "Buitenland",
+   "score": 4.15,
+   "verified_at": "2026-11-29T07:28:11.784492+00:00",
+   "posted_at": "2026-11-29T01:45:09+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2126854946809122894"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2126936996224667969"
     }
    ]
   },
@@ -516,6 +535,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2126734324879987018"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2126936950414450893"
     }
    ]
   },
@@ -3393,33 +3416,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2126243767921283186"
-    }
-   ]
-  },
-  {
-   "id": "c2572",
-   "headline_nl": "Ajax moet verschil maken tegen Feyenoord; mentaliteit cruciaal voor de klassieker",
-   "summary_nl": "Ajax staat voor de klassieker tegen Feyenoord en richt zich op de mentaliteit van de selectie. Trainers en spelers benadrukken het belang van de wedstrijd.",
-   "rubriek": "Sport",
-   "score": 4.05,
-   "verified_at": "2026-11-27T14:05:30.943117+00:00",
-   "posted_at": "2026-11-27T05:16:32+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126183370644176944"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126315541430182129"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126331842399723722"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126333455587807477"
     }
    ]
   }
