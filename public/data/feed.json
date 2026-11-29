@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T05:56:44.951640+00:00",
+ "generated": "2026-11-29T06:11:57.080794+00:00",
  "news": [
   {
    "id": "c3771",
@@ -3374,25 +3374,6 @@
    ]
   },
   {
-   "id": "c2571",
-   "headline_nl": "Australië verplicht LNG-exporteurs om gas te reserveren vanwege tekorten",
-   "summary_nl": "De Australische regering heeft LNG-exporteurs opgedragen een deel van hun gas in eigen land te houden. Zo moeten de tekorten binnenlands worden opgevangen.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-11-27T06:00:44.814872+00:00",
-   "posted_at": "2026-11-27T05:19:35+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2126184138222846213"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2126192085527138735"
-    }
-   ]
-  },
-  {
    "id": "c2572",
    "headline_nl": "Ajax moet verschil maken tegen Feyenoord; mentaliteit cruciaal voor de klassieker",
    "summary_nl": "Ajax staat voor de klassieker tegen Feyenoord en richt zich op de mentaliteit van de selectie. Trainers en spelers benadrukken het belang van de wedstrijd.",
@@ -3416,6 +3397,33 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2126333455587807477"
+    }
+   ]
+  },
+  {
+   "id": "c2569",
+   "headline_nl": "China's Staatsraad bevestigt steun voor kapitaalmarkt en belooft extra stabilisatiemaatregelen",
+   "summary_nl": "De Chinese Staatsraad heeft tijdens een zeldzame middagbijeenkomst opnieuw steun uitgesproken voor de kapitaalmarkt. Er worden meer beleidsmaatregelen aangekondigd om aandelen te stabiliseren.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-11-27T07:47:51.165892+00:00",
+   "posted_at": "2026-11-27T05:10:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2126181753840668958"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2126215795654955133"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2126247196798415247"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2126257973831913580"
     }
    ]
   }
