@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T21:33:33.699055+00:00",
+ "generated": "2026-11-29T21:48:51.800821+00:00",
  "news": [
   {
    "id": "c4078",
@@ -176,8 +176,8 @@
   },
   {
    "id": "c4029",
-   "headline_nl": "Van Gerwen leidt 6-4 tegen Doets in halve finale PC Finals",
-   "summary_nl": "In de halve finale van de PC Finals staat Michael van Gerwen voor op Kevin Doets met 6-4. Doets blijft echter in de wedstrijd.",
+   "headline_nl": "Kevin Doets verslaat Michael van Gerwen 11-9 en bereikt PC Finals-finale",
+   "summary_nl": "Kevin Doets won de halve finale van de PC Finals van Michael van Gerwen met 11-9. Hij speelt zaterdag tegen Martin Schindler om de titel en het is zijn eerste major-finale ooit.",
    "rubriek": "Sport",
    "score": 4.6,
    "verified_at": "2026-11-29T21:03:08.469572+00:00",
@@ -190,6 +190,14 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2127142863234318654"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127153498496405994"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2127151796875637162"
     }
    ]
   },
@@ -799,6 +807,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127035736960455087"
+    }
+   ]
+  },
+  {
+   "id": "c3910",
+   "headline_nl": "Britse regering wil beter beveiligd zijn na cyberaanval op ministerie DWP",
+   "summary_nl": "Britse onderwijsminister Lucy Powell zegt dat het Verenigd Koninkrijk systemen moet hebben om toekomstige cyberaanvallen aan te kunnen. Het ministerie voor Werk en Pensioenen was eerder het doelwit van een cyberaanval.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-11-29T21:48:51.800821+00:00",
+   "posted_at": "2026-11-29T12:52:37+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2127022921646256371"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2127151749437767720"
     }
    ]
   },
@@ -1678,8 +1705,8 @@
   },
   {
    "id": "c3660",
-   "headline_nl": "Saudi-coalitie bestookt Houthi-doelen; Houthi's dreigen belangrijke havens te raken",
-   "summary_nl": "De door Saudi-Arabië geleide coalitie heeft Houthi-doelen in Jemen aangevallen. De Iran-gesteunde beweging zegt belangrijke havens te willen treffen.",
+   "headline_nl": "Houthi's zeggen Saudische gasfaciliteiten en haven van Jeddah te hebben geraakt",
+   "summary_nl": "De Houthi's claimen aanvallen op Saudische gasinstallaties en de haven van Jeddah. De Saudi-coalitie bestookt intussen Houthi-doelen en het verloop van de escalatie is nog onduidelijk.",
    "rubriek": "Buitenland",
    "score": 5.15,
    "verified_at": "2026-11-29T08:29:06.042198+00:00",
@@ -1696,6 +1723,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127035227209879896"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127152378247823589"
     }
    ]
   },
