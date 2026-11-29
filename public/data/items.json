@@ -1,4 +1,28 @@
 {
  "date": "2026-11-29",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c3758",
+   "headline_nl": "China roept opnieuw op tot hereniging met Taiwan na verkiezingen",
+   "summary_nl": "Peking heeft gereageerd op de Taiwanese verkiezingen met een nieuwe oproep tot 'hereniging' met het eiland. Het Chinese standpunt blijft dat Taiwan onderdeel van China moet worden.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "chosen_at": "2026-11-29T09:14:47.062584+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2126876815482319033",
+     "posted_at": "2026-11-29T03:12:02+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2126885862768254980",
+     "posted_at": "2026-11-29T03:47:59+00:00"
+    }
+   ]
+  }
+ ]
 }
