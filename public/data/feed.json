@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T19:30:41.640707+00:00",
+ "generated": "2026-11-29T19:46:14.279234+00:00",
  "news": [
   {
    "id": "c4037",
@@ -17,6 +17,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127115778742751580"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127124537720365302"
     }
    ]
   },
@@ -72,8 +76,8 @@
   },
   {
    "id": "c4026",
-   "headline_nl": "Malen scoort bij 4-0 zege Roma op Monza, maar valt uit met enkelblessure",
-   "summary_nl": "Donyell Malen gaf AS Roma het startschot in de met 4-0 gewonnen wedstrijd tegen Monza. De spits moest het duel vroegtijdig verlaten vanwege een enkelblessure.",
+   "headline_nl": "Malen scoort bij 4-0 zege Roma op Monza, breekt 66 jaar oud record en raakt geblesseerd",
+   "summary_nl": "Donyell Malen scoorde bij de 4-0 zege van Roma op Monza en verbeterde daarmee een record van 66 jaar oud. Hij liep tijdens de wedstrijd een enkelblessure op.",
    "rubriek": "Sport",
    "score": 3.95,
    "verified_at": "2026-11-29T19:15:07.052934+00:00",
@@ -182,6 +186,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127085539626991748"
+    }
+   ]
+  },
+  {
+   "id": "c3977",
+   "headline_nl": "Twee doden bij onrust in Bangladesh nadat Hasina terugkeer uit ballingschap aankondigt",
+   "summary_nl": "Bij onrust in Bangladesh zijn twee mensen om het leven gekomen, nadat oud-premier Sheikh Hasina heeft aangekondigd een einde te maken aan haar ballingschap. De spanningen in het land lopen hierdoor verder op.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "verified_at": "2026-11-29T19:46:14.279234+00:00",
+   "posted_at": "2026-11-29T15:53:41+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2127068489521250370"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127124217413910952"
     }
    ]
   },
@@ -968,8 +991,8 @@
   },
   {
    "id": "c3816",
-   "headline_nl": "Spanjaarden stemmen bij recorddeelname in vervroegde verkiezingen die einde Sánchez kunnen betekenen",
-   "summary_nl": "Op zondag stemmen de Spanjaarden in vervroegde verkiezingen. Om 14.00 uur had al 45,7 procent van de geregistreerde kiezers gestemd, het hoogste percentage op dit moment sinds het herstel van de democratie.",
+   "headline_nl": "Exitpoll Spanje: PP en Vox op weg naar meerderheid, einde Sánchez in zicht",
+   "summary_nl": "Projecties van Euronews en NU.nl wijzen op een parlementaire meerderheid voor PP en Vox, waarmee acht jaar regering van Pedro Sánchez zou kunnen eindigen. ERC-leider Junqueras hoopt op een recordaantal zetels, maar de officiële uitslag moet nog komen.",
    "rubriek": "Buitenland",
    "score": 5.75,
    "verified_at": "2026-11-29T08:13:55.503217+00:00",
@@ -3146,33 +3169,6 @@
    ]
   },
   {
-   "id": "c3108",
-   "headline_nl": "OpenAI spant tegenaanklacht tegen Apple wegens diefstal van handelsgeheimen",
-   "summary_nl": "OpenAI heeft een tegenvordering ingediend tegen Apple en beschuldigt het bedrijf van het stelen van handelsgeheimen. Het conflict tussen de twee techbedrijven loopt daarmee verder op.",
-   "rubriek": "Tech",
-   "score": 5.15,
-   "verified_at": "2026-11-27T19:33:11.254365+00:00",
-   "posted_at": "2026-11-27T18:35:35+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126384456718020907"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2126395614757814307"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126393152101646477"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2126432691163709654"
-    }
-   ]
-  },
-  {
    "id": "c3072",
    "headline_nl": "Stichting sleept Odido voor de rechter na datalek en eist schadevergoeding",
    "summary_nl": "Een stichting stapt naar de rechter tegen telecomaanbieder Odido vanwege een datalek. Zij eist schadevergoeding namens getroffen klanten.",
@@ -3264,25 +3260,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2126397329125286269"
-    }
-   ]
-  },
-  {
-   "id": "c2827",
-   "headline_nl": "London Museum heropent in voormalig vleesmarktgebouw",
-   "summary_nl": "Het gratis London Museum, dat het verhaal van de Britse hoofdstad vertelt, heropent deze week in gebouwen van een voormalige vleesmarkt. De tentoonstellingsruimte is daarvoor omgebouwd.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.2,
-   "verified_at": "2026-11-27T19:33:11.254365+00:00",
-   "posted_at": "2026-11-27T12:20:28+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126290053844353463"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2126395358817480870"
     }
    ]
   },
