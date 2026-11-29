@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:01:40.810355+00:00",
+ "generated": "2026-11-29T11:16:52.124158+00:00",
  "news": [
   {
    "id": "c3863",
@@ -124,6 +124,10 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2126968520869122322"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2126994451465654354"
     }
    ]
   },
@@ -3026,60 +3030,6 @@
    ]
   },
   {
-   "id": "c2757",
-   "headline_nl": "Marc Márquez stopt met MotoGP na seizoensfinale in Valencia",
-   "summary_nl": "Marc Márquez heeft aangekondigd dat de Grand Prix van Valencia zijn laatste MotoGP-race wordt. Hij werd eerder dit seizoen voor de achtste keer wereldkampioen, wat hem gelijk maakt aan het record.",
-   "rubriek": "Sport",
-   "score": 5.2,
-   "verified_at": "2026-11-27T11:14:25.230229+00:00",
-   "posted_at": "2026-11-27T10:34:29+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2126263382823014864"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126269845138297151"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2126274155825832286"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126284929302417580"
-    }
-   ]
-  },
-  {
-   "id": "c2750",
-   "headline_nl": "Borsato legt zich neer bij lagere vergoeding advocaatkosten door Staat",
-   "summary_nl": "Een rechter kende Marco Borsato een deel van zijn advocatenkosten toe, vergoed door de Staat. Borsato accepteert de lagere vergoeding en kijkt vooruit.",
-   "rubriek": "Binnenland",
-   "score": 4.6,
-   "verified_at": "2026-11-27T11:14:25.230229+00:00",
-   "posted_at": "2026-11-27T10:31:31+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126266354927911290"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126262638032060783"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126270097262014923"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2126281998167613441"
-    }
-   ]
-  },
-  {
    "id": "c2741",
    "headline_nl": "Spionagevraag rond Jensen Huang: FBI, CIA en Rubio het oneens",
    "summary_nl": "Er is discussie of de geliefde van Nvidia-topman Jensen Huang een Chinese spion was, en de Amerikaanse instanties FBI, CIA en minister Rubio zijn het daar niet over eens. Het verhaal volgt op eerdere berichten over persoonlijk wangedrag van Huang.",
@@ -3114,25 +3064,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2126273717504229485"
-    }
-   ]
-  },
-  {
-   "id": "c2735",
-   "headline_nl": "Vier Keuken Kampioen Divisie-wedstrijden vrijdagavond afgelast",
-   "summary_nl": "Thuiswedstrijden van Jong FC Utrecht, FC Dordrecht, VVV-Venlo en Jong AZ zijn afgelast. Over de reden wordt in het bericht niets vermeld.",
-   "rubriek": "Sport",
-   "score": 4.85,
-   "verified_at": "2026-11-27T11:14:25.230229+00:00",
-   "posted_at": "2026-11-27T10:02:42+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126255386172834228"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126267678759190592"
     }
    ]
   },
@@ -3436,6 +3367,71 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2126279409451864471"
+    }
+   ]
+  },
+  {
+   "id": "c2572",
+   "headline_nl": "Ajax moet verschil maken tegen Feyenoord; mentaliteit cruciaal voor de klassieker",
+   "summary_nl": "Ajax staat voor de klassieker tegen Feyenoord en richt zich op de mentaliteit van de selectie. Trainers en spelers benadrukken het belang van de wedstrijd.",
+   "rubriek": "Sport",
+   "score": 4.05,
+   "verified_at": "2026-11-27T14:05:30.943117+00:00",
+   "posted_at": "2026-11-27T05:16:32+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2126183370644176944"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2126315541430182129"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2126331842399723722"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2126333455587807477"
+    }
+   ]
+  },
+  {
+   "id": "c2553",
+   "headline_nl": "Wall Street-AI-handel wordt overschaduwd door wilde koersschommelingen",
+   "summary_nl": "De AI-handel op Wall Street is naar de achtergrond geschoven door heftige koersschommelingen. Beleggers worstelen met het inschatten van de toekomstige winsten van de sector.",
+   "rubriek": "Economie",
+   "score": 4.8,
+   "verified_at": "2026-11-27T11:45:14.041701+00:00",
+   "posted_at": "2026-11-27T05:04:07+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2126180246630121660"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2126275776341316026"
+    }
+   ]
+  },
+  {
+   "id": "c2555",
+   "headline_nl": "BNB Chain presenteert litepaper voor nieuwe L1 gericht op handel en AI-agents",
+   "summary_nl": "BNB Chain heeft een litepaper gepubliceerd voor een nieuwe L1 die gericht is op high-frequency trading, betalingen en autonome AI-agents. De L1 draait naast BNB Smart Chain en gebruikt BNB als native token.",
+   "rubriek": "Tech",
+   "score": 3.6,
+   "verified_at": "2026-11-27T14:05:30.943117+00:00",
+   "posted_at": "2026-11-27T05:01:59+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2126179706362028519"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2126312845943919046"
     }
    ]
   }
