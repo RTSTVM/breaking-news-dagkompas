@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T15:53:04.576461+00:00",
+ "generated": "2026-11-29T16:08:38.172654+00:00",
  "news": [
   {
    "id": "c3968",
@@ -25,6 +25,44 @@
     {
      "name": "Formula 1",
      "url": "https://x.com/F1/status/2127061108473397258"
+    }
+   ]
+  },
+  {
+   "id": "c3958",
+   "headline_nl": "Kleine protestactie bij trainingscomplex Manchester United; politie ter plaatse",
+   "summary_nl": "Bij het trainingscomplex Carrington van Manchester United heeft vandaag een kleine protestactie plaatsgevonden. Greater Manchester Police bevestigt dat er meerdere politievoertuigen bij de poort stonden.",
+   "rubriek": "Sport",
+   "score": 4.85,
+   "verified_at": "2026-11-29T16:08:38.172654+00:00",
+   "posted_at": "2026-11-29T15:04:50+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2127056197337440298"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2127066424841810415"
+    }
+   ]
+  },
+  {
+   "id": "c3961",
+   "headline_nl": "Manuel Neuer verwacht deze zomer te stoppen als keeper van Bayern München",
+   "summary_nl": "Keeper Manuel Neuer verwacht dat zijn tijd bij Bayern München deze zomer eindigt. Hij zegt nu vooral te willen genieten van de tijd die hem nog rest.",
+   "rubriek": "Sport",
+   "score": 4.95,
+   "verified_at": "2026-11-29T16:08:38.172654+00:00",
+   "posted_at": "2026-11-29T14:52:03+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2127052979588968507"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2127065373841240558"
     }
    ]
   },
@@ -80,8 +118,8 @@
   },
   {
    "id": "c3933",
-   "headline_nl": "Davis Cup-finale: Jódar komt terug tot 5-5 tegen Musetti, maar kampt met rechtervoet",
-   "summary_nl": "Jódar haalde een achterstand van 2-5 in en kwam op 5-5 tegen Musetti in de Davis Cup-finale tussen Italië en Spanje. Daarna voelde de Spanjaard pijn in zijn rechtervoet, wat er niet goed uitziet.",
+   "headline_nl": "Jódar wint eerste set van Musetti in Davis Cup-finale",
+   "summary_nl": "Rafael Jódar kwam terug van 2-5 en won de eerste set van Lorenzo Musetti met 7-6(4) in de Davis Cup-finale. De partij loopt nog door.",
    "rubriek": "Sport",
    "score": 3.2,
    "verified_at": "2026-11-29T14:36:18.529225+00:00",
@@ -190,6 +228,25 @@
     {
      "name": "Sporza",
      "url": "https://x.com/sporza/status/2127038825352306717"
+    }
+   ]
+  },
+  {
+   "id": "c3907",
+   "headline_nl": "Collin Veijer derde in GP van Valencia; Manuel González wordt Moto2-kampioen",
+   "summary_nl": "Moto2-coureur Collin Veijer eindigt als derde in de Grand Prix van Valencia. Manuel González wint het wereldkampioenschap in de Moto2-klasse.",
+   "rubriek": "Sport",
+   "score": 4.95,
+   "verified_at": "2026-11-29T16:08:38.172654+00:00",
+   "posted_at": "2026-11-29T12:29:09+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127017017085485089"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2127068733885550908"
     }
    ]
   },
@@ -550,9 +607,32 @@
    ]
   },
   {
+   "id": "c3811",
+   "headline_nl": "SC Heerenveen wint in Sittard en evenaart clubrecord met zesde zege op rij",
+   "summary_nl": "Heerenveen won na een spectaculaire slotfase in Sittard en boekte zijn zesde Eredivisie-zege op rij. Daarmee evenaart de club een clubrecord.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-11-29T16:08:38.172654+00:00",
+   "posted_at": "2026-11-29T06:58:34+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2126933823002701993"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127062923713577216"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127065364005560816"
+    }
+   ]
+  },
+  {
    "id": "c3786",
-   "headline_nl": "1-1 in De Klassieker: Brandt maakt gelijk voor Feyenoord na vroege treffer Ajax",
-   "summary_nl": "Na zeven minuten staat het in De Kuip 1-1 in de Klassieker. Ajax kwam eerder op voorsprong, waarna Julian Brandt voor Feyenoord de gelijkmaker maakte.",
+   "headline_nl": "Feyenoord en Ajax delen de punten in De Klassieker: 1-1",
+   "summary_nl": "De Klassieker in De Kuip eindigde in 1-1. Brandt maakte gelijk voor Feyenoord na een vroege treffer van Ajax, en Feyenoord miste een strafschop van Nacho Ferri.",
    "rubriek": "Sport",
    "score": 4.4,
    "verified_at": "2026-11-29T09:29:55.617338+00:00",
@@ -2885,29 +2965,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2126397329125286269"
-    }
-   ]
-  },
-  {
-   "id": "c2936",
-   "headline_nl": "Ex-partner van doodgestoken vrouw uit Houten verdacht van moord",
-   "summary_nl": "De ex-partner van een in Houten doodgestoken vrouw is verdacht van moord. RTL Nieuws meldt de verdenking zonder verdere details.",
-   "rubriek": "Binnenland",
-   "score": 5.05,
-   "verified_at": "2026-11-27T15:54:56.763515+00:00",
-   "posted_at": "2026-11-27T14:30:22+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2126322745315061822"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126338749827027365"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126340611993174478"
     }
    ]
   },
