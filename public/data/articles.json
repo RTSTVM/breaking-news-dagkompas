@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:34:20.114758+00:00",
+ "generated": "2026-11-29T23:39:42.480854+00:00",
  "articles": [
   {
    "id": "c4096",
@@ -68,6 +68,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-29T21:04:49.122709+00:00"
+  },
+  {
+   "id": "c4074",
+   "headline": "Code geel door dichte mist in westen van Nederland tot maandagochtend",
+   "rubriek": "Binnenland",
+   "lead": "Het KNMI heeft code geel afgegeven voor dichte mist in het westen van het land. De waarschuwing loopt tot maandagochtend 10.00 uur en geldt voor meerdere provincies.",
+   "body": "Code geel geldt voor Zeeland, Zuid-Holland, Noord-Holland, Flevoland en Utrecht. Ook het westelijke deel van Friesland en het westen van Noord-Brabant vallen onder de waarschuwing.\n\nVolgens het KNMI breidt de mist zich in de loop van de avond uit naar het oosten. De mist is niet overal even dik. Daardoor kan het zicht op de weg ineens slechter worden. Het KNMI roept weggebruikers op langzamer te rijden en voldoende afstand te houden.\n\nOok de ochtendspits van maandag krijgt te maken met de mist. Er is een waarschuwing voor afgesloten spitsstroken en langere reistijden.\n\nMaandag blijft het een groot deel van de dag mistig en grijs. Later op de dag gaat de mist over in nevel en laaghangende bewolking, doordat de wind toeneemt.",
+   "published_at": "2026-11-29T20:41:37+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127140948027097486"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127179621162488215"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/15190740/pexels-photo-15190740.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Jonathan Cooper",
+    "credit_url": "https://www.pexels.com/@theshuttervision",
+    "pexels_id": 15190740,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-29T23:39:28.767023+00:00"
   },
   {
    "id": "c4064",
@@ -308,6 +336,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-29T21:04:55.238825+00:00"
+  },
+  {
+   "id": "c4025",
+   "headline": "VS beperkt toegang Chinese AI-ontwikkelaars tot Nvidia-chips in het buitenland",
+   "rubriek": "Tech",
+   "lead": "De Amerikaanse overheid sluit een achterdeur voor Chinese AI-bedrijven: ze mogen Nvidia-chips in datacenters buiten China niet meer gebruiken. Ook OpenAI en Anthropic maken het hun lastiger om modellen met hun uitvoer te trainen.",
+   "body": "Het Bureau of Industry and Security (BIS) van het Amerikaanse ministerie van Handel voerde deze maand een nieuwe regel in. Die moet voorkomen dat Chinese bedrijven toegang krijgen tot Nvidia-chips in datacenters buiten China. Washington wil zo een achterdeur dichtgooien: Chinese bedrijven kregen via die route toegang tot geavanceerde AI-chips die niet naar China mogen worden verscheept.\n\nVolgens Nick Patience van Futurum Group raakt deze ronde harder dan eerdere maatregelen. De regel richt zich op de belangrijkste omweg van Chinese AI-labs: het huren van Nvidia-capaciteit in datacenters buiten China, vooral in Zuidoost-Azië. Aanbieders van rekenkracht, de zogeheten neoclouds, mogen volgens CNBC geen Nvidia-chips meer kopen als een deel van de capaciteit aan Chinese bedrijven wordt verhuurd. De Financial Times meldde dat Nvidia leveranciers heeft opgedragen geen servers meer te sturen naar vier Zuidoost-Aziatische landen.\n\nDe gevolgen zijn al zichtbaar. Volgens Reuters, dat zich beroept op ingewijden, loopt het Chinese Z.AI achter op schema met zijn volgende vlaggenschipmodel. Moonshot verwacht dat zijn ontwikkelcycli langer worden. De allerbeste Nvidia-chips mogen al niet naar China. Chinese bedrijven draaiden daarom op een mix van datacenters in het buitenland, oudere Nvidia-chips en processors van Huawei.\n\nOok OpenAI en Anthropic pakken Chinese bedrijven aan. Ze gaan harder in tegen distillatie, waarbij een AI-model wordt getraind op de antwoorden van een geavanceerder model. Samen kunnen de chipbeperkingen en die maatregelen de ontwikkeling van Chinese topmodellen afremmen.\n\nPatience verwacht dat vooral de grootste trainingsruns worden geraakt, zoals het geplande model van Z.ai met 3 biljoen parameters. Kleinere, efficiënte open-weightmodellen, waarin Chinese labs juist sterk zijn, lijden volgens hem op korte termijn veel minder. Die kunnen waarschijnlijk met de capaciteit in eigen land worden getraind. Werken de anti-distillatiemaatregelen, dan missen die kleine modellen wel de grote modellen om van te leren. Hun kwaliteitswinst kan dan in 2027 vertragen, zegt hij. Hij verwacht dat de kloof tussen de beste Amerikaanse en Chinese modellen groeit tot Huawei en andere Chinese chipmakers genoeg volume leveren.\n\nNeil Shah van Counterpoint Research zegt dat het draaien van modellen geen probleem wordt, maar het trainen van de volgende generatie wel. Voor multimodale, agentische en video- of fysieke AI-modellen zijn tienduizenden strak gekoppelde topchips met geavanceerd HBM-geheugen nodig. Op oudere chips lopen de kosten volgens hem uit de pas. Chinese modellen blijven volgens Shah concurrerend in tekst, programmeren en zakelijke taken. Kleinere startups als Moonshot en Z.AI voelen de maatregelen als eerste, terwijl Alibaba, Tencent en ByteDance beter zijn beschermd door voorraden en eigen chips.\n\nHuawei bouwt zijn Ascend-reeks voor AI-training uit als Nvidia-alternatief. Z.AI trainde al modellen op Huawei-chips, en DeepSeek en Alibaba zouden bestellingen willen plaatsen. Alibaba heeft daarnaast een eigen chip voor inference, het draaien van AI-modellen.",
+   "published_at": "2026-11-29T17:30:02+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2127092734460563836"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127179069594673644"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4025.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html?taid=6b0cb181ea3e5e0001e1fbc5&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-29T23:39:42.473965+00:00"
   },
   {
    "id": "c4026",

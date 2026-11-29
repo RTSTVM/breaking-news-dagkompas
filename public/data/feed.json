@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:20:54.643424+00:00",
+ "generated": "2026-11-29T23:36:12.134367+00:00",
  "news": [
   {
    "id": "c4096",
@@ -52,6 +52,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2127162309017776355"
+    }
+   ]
+  },
+  {
+   "id": "c4074",
+   "headline_nl": "Code geel door dichte mist in westen van Nederland tot maandagochtend",
+   "summary_nl": "Het KNMI heeft voor het westen van het land code geel afgegeven vanwege dichte mist. De waarschuwing geldt tot en met maandagochtend.",
+   "rubriek": "Binnenland",
+   "score": 4.85,
+   "verified_at": "2026-11-29T23:36:12.134367+00:00",
+   "posted_at": "2026-11-29T20:41:37+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127140948027097486"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127179621162488215"
     }
    ]
   },
@@ -252,6 +271,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2127151796875637162"
+    }
+   ]
+  },
+  {
+   "id": "c4025",
+   "headline_nl": "VS beperkt toegang Chinese AI-ontwikkelaars tot Nvidia-chips in het buitenland",
+   "summary_nl": "De Amerikaanse overheid beperkt de toegang van Chinese AI-ontwikkelaars tot Nvidia-chips buiten China, meldt The Information. Tegelijk maken OpenAI en Anthropic het steeds moeilijker om modellen te trainen op hun uitvoer.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-11-29T23:36:12.134367+00:00",
+   "posted_at": "2026-11-29T17:30:02+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2127092734460563836"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127179069594673644"
     }
    ]
   },
@@ -972,6 +1010,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2127144458202587594"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127178875603918980"
     }
    ]
   },
@@ -1306,8 +1348,8 @@
   },
   {
    "id": "c3816",
-   "headline_nl": "Feijóo's PP wint Spaanse verkiezingen; EU-leiders feliciteren",
-   "summary_nl": "Alberto Núñez Feijóo heeft de Spaanse verkiezingen gewonnen, en EU-leiders hebben hem daarvoor gefeliciteerd. Hij kan mogelijk al half januari voor het eerst deelnemen aan een Europese Raad als premier.",
+   "headline_nl": "Sánchez erkent nederlaag; conservatieven en extreemrechts naar meerderheid in Spanje",
+   "summary_nl": "Premier Pedro Sánchez heeft zijn nederlaag bij de vervroegde verkiezingen erkend en zegt dat de socialisten sneller terug aan de macht komen dan gedacht. Volgens deelresultaten gaat Feijóo's PP met extreemrechts naar een meerderheid, en Israël reageert verheugd.",
    "rubriek": "Buitenland",
    "score": 5.75,
    "verified_at": "2026-11-29T08:13:55.503217+00:00",
