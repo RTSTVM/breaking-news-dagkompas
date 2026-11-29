@@ -456,3 +456,16 @@
 .bn-public .lightbox-full .lightbox-title{padding:10px 20px}
 .bn-public .lightbox-back{position:absolute;top:14px;left:16px;z-index:3;background:rgba(8,20,47,.88);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:3px;padding:9px 14px;font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.08em;cursor:pointer}
 .bn-public .lightbox-back:hover{background:#d4182a;border-color:#d4182a}
+
+/* Mobiel: speler en videolijst onder elkaar, menu in een scrollbare rij */
+@media (max-width:850px){
+.bn-public .sg{grid-template-columns:1fr;gap:18px}
+.bn-public .st{padding:16px 0 22px}
+.bn-public .rubric-nav .wrap{flex-wrap:nowrap;overflow-x:auto;gap:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.bn-public .rubric-nav .wrap::-webkit-scrollbar{display:none}
+.bn-public .rubric-nav a{white-space:nowrap;flex:0 0 auto;padding:11px 12px}
+.bn-public .side-videos{min-width:0}
+.bn-public .sv-head{gap:12px}
+.bn-public .vl .vt{flex:0 0 112px}
+.bn-public .vl .vtitle{min-width:0;font-size:14px;line-height:1.3}
+}
