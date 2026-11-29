@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T17:41:49.293824+00:00",
+ "generated": "2026-11-29T17:57:35.080957+00:00",
  "news": [
   {
    "id": "c4011",
@@ -145,8 +145,8 @@
   },
   {
    "id": "c3968",
-   "headline_nl": "Antonelli wint Grand Prix van Qatar; Russell tweede, Piastri derde",
-   "summary_nl": "Kimi Antonelli wint de Grand Prix van Qatar, zijn tiende zege van dit seizoen. George Russell wordt tweede na schade aan zijn auto, Oscar Piastri derde; Max Verstappen wordt tweede in het WK-klassement.",
+   "headline_nl": "Antonelli wint GP Qatar; Russell tweede, Verstappen zeker tweede in WK-stand",
+   "summary_nl": "Kimi Antonelli won de Grand Prix van Qatar voor Russell en Piastri. Verstappen is door de uitslag zeker tweede in het WK-klassement, 34 punten voor Russell.",
    "rubriek": "Sport",
    "score": 5.85,
    "verified_at": "2026-11-29T15:53:04.576461+00:00",
@@ -205,6 +205,29 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/WielerFlits/status/2127078910160781536"
+    }
+   ]
+  },
+  {
+   "id": "c3956",
+   "headline_nl": "Israël eist voor het eerst doodstraf tegen Palestijn onder omstreden wetswijziging",
+   "summary_nl": "Het Israëlische leger wil een Palestijnse aanslagpleger aanklagen en eist de doodstraf. Het is de eerste keer dat dit gebeurt onder de omstreden wetswijziging.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-11-29T17:57:35.080957+00:00",
+   "posted_at": "2026-11-29T14:52:58+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2127053208434430378"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2127069850304409909"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127096854449950917"
     }
    ]
   },
@@ -861,8 +884,8 @@
   },
   {
    "id": "c3780",
-   "headline_nl": "Griekse kustwacht redt duizend migranten van boten bij Kreta",
-   "summary_nl": "De Griekse kustwacht heeft ongeveer duizend migranten gered van boten bij Kreta. Het gaat om een grote reddingsoperatie op de migratieroute vanuit Libië.",
+   "headline_nl": "Ruim 2.000 migranten sinds vrijdag per boot naar Kreta gekomen",
+   "summary_nl": "Sinds vrijdag zijn volgens Griekse autoriteiten ongeveer 2.000 migranten per boot op Kreta aangekomen. Eerder redde de kustwacht al duizend mensen van boten bij het eiland.",
    "rubriek": "Buitenland",
    "score": 5.45,
    "verified_at": "2026-11-29T14:20:58.876401+00:00",
@@ -875,6 +898,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127040340825632820"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127095259293241641"
     }
    ]
   },
@@ -3126,25 +3153,6 @@
    ]
   },
   {
-   "id": "c2920",
-   "headline_nl": "Oekraïne stopt stroomexport door Russische aanvallen op het elektriciteitsnet",
-   "summary_nl": "Oekraïne heeft de export van elektriciteit stilgelegd omdat Russische aanvallen het net zwaar belasten. Het land is daardoor steeds meer afhankelijk van import en mist exportinkomsten.",
-   "rubriek": "Buitenland",
-   "score": 4.95,
-   "verified_at": "2026-11-27T17:43:56.634513+00:00",
-   "posted_at": "2026-11-27T14:05:54+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2126316589775511681"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2126365035350073830"
-    }
-   ]
-  },
-  {
    "id": "c2850",
    "headline_nl": "Jongste zoon van Hamas-leider Al-Hayya overleeft Israëlische aanslag in Gaza-stad",
    "summary_nl": "Volgens een Hamas-functionaris en media overleefde de jongste zoon van Hamas-leider Khalil al-Hayya een Israëlische aanslag in de nacht in Gaza-stad. Bij de aanval raakten volgens berichten zes Palestijnen gewond.",
@@ -3225,25 +3233,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2126403220159222166"
-    }
-   ]
-  },
-  {
-   "id": "c2684",
-   "headline_nl": "Britse ministerie voor Werk en Pensioenen getroffen door cyberincident",
-   "summary_nl": "Het Britse ministerie voor Werk en Pensioenen is getroffen door een cyberincident. Over de omvang en de gevolgen voor uitkeringsgerechtigden en pensioenen was nog weinig bekend.",
-   "rubriek": "Tech",
-   "score": 5.2,
-   "verified_at": "2026-11-27T17:43:56.634513+00:00",
-   "posted_at": "2026-11-27T08:51:12+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126237391111303626"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126366723666268270"
     }
    ]
   },
