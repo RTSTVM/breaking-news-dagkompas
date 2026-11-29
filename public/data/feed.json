@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T04:40:56.252744+00:00",
+ "generated": "2026-11-29T04:56:02.995844+00:00",
  "news": [
   {
    "id": "c3758",
@@ -40,6 +40,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2126858377774899456"
+    }
+   ]
+  },
+  {
+   "id": "c3716",
+   "headline_nl": "Tweetal steelt lekkernijen voor 10.000 euro uit supermarkt en stalt buit in vakantiehuisje",
+   "summary_nl": "Twee verdachten hebben volgens De Telegraaf lekkernijen ter waarde van ongeveer 10.000 euro gestolen uit een supermarkt. De buit werd opgeslagen in een vakantiehuisje.",
+   "rubriek": "Binnenland",
+   "score": 2.6,
+   "verified_at": "2026-11-29T04:56:02.995844+00:00",
+   "posted_at": "2026-11-28T23:33:53+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2126821915591369140"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2126899344292876600"
     }
    ]
   },
@@ -3393,25 +3412,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2126257973831913580"
-    }
-   ]
-  },
-  {
-   "id": "c2553",
-   "headline_nl": "Wall Street-AI-handel wordt overschaduwd door wilde koersschommelingen",
-   "summary_nl": "De AI-handel op Wall Street is naar de achtergrond geschoven door heftige koersschommelingen. Beleggers worstelen met het inschatten van de toekomstige winsten van de sector.",
-   "rubriek": "Economie",
-   "score": 4.8,
-   "verified_at": "2026-11-27T11:45:14.041701+00:00",
-   "posted_at": "2026-11-27T05:04:07+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126180246630121660"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2126275776341316026"
     }
    ]
   }
