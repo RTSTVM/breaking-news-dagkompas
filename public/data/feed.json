@@ -1,6 +1,25 @@
 {
- "generated": "2026-11-29T18:28:25.222398+00:00",
+ "generated": "2026-11-29T18:43:58.198537+00:00",
  "news": [
+  {
+   "id": "c4040",
+   "headline_nl": "Nvidia draait besluit terug en haalt Jensen Huang weer terug in het bestuur",
+   "summary_nl": "Nvidia keert zes dagen na een eerder besluit terug op de beslissing om Jensen Huang niet te herbenoemen. De terugkeer volgt op zorgen over nationale veiligheid en politieke druk.",
+   "rubriek": "Tech",
+   "score": 4.9,
+   "verified_at": "2026-11-29T18:43:58.198537+00:00",
+   "posted_at": "2026-11-29T18:05:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127101566490456436"
+    },
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2127107833208418351"
+    }
+   ]
+  },
   {
    "id": "c4035",
    "headline_nl": "Frenkie de Jong opnieuw geblesseerd, bevestigt Hansi Flick",
@@ -17,6 +36,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2127105148959043859"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127106178513616930"
     }
    ]
   },
@@ -110,8 +133,8 @@
   },
   {
    "id": "c3969",
-   "headline_nl": "Arsenal en Manchester City na eerste helft 1-1; Haaland en Havertz scoren",
-   "summary_nl": "Arsenal en Manchester City maakten een spannende eerste helft, waarin Erling Haaland en Kai Havertz elkaar in doelpunten overtroffen. De stand na 45 minuten is 1-1.",
+   "headline_nl": "Arsenal en Manchester City eindigen 2-2; Haaland en Havertz scoorden",
+   "summary_nl": "In de topper tussen Arsenal en Manchester City eindigde het duel in 2-2. Haaland en Havertz scoorden, en Arsenal ontsnapte in het slot aan een penalty.",
    "rubriek": "Sport",
    "score": 3.6,
    "verified_at": "2026-11-29T16:55:26.894434+00:00",
@@ -1109,6 +1132,25 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2127009702173098363"
+    }
+   ]
+  },
+  {
+   "id": "c3705",
+   "headline_nl": "SpaceX ontkent dat Iran Starlink gebruikte bij aanvallen op Amerikaanse troepen",
+   "summary_nl": "SpaceX wijst een bericht van de Washington Post van de hand dat Iran Starlink heeft gebruikt bij aanvallen op Amerikaanse troepen. Het bericht van de krant blijft daarmee omstreden.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "verified_at": "2026-11-29T18:43:58.198537+00:00",
+   "posted_at": "2026-11-28T22:44:02+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2126818709155058174"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2127108606445121585"
     }
    ]
   },
@@ -3046,33 +3088,6 @@
    ]
   },
   {
-   "id": "c3076",
-   "headline_nl": "Antonelli snelste in tweede training Qatar-GP; Verstappen vijfde",
-   "summary_nl": "Kimi Antonelli zette de snelste tijd neer in de tweede vrije training van de Qatar-GP, met Russell en Norris in de top drie. Verstappen werd vijfde, terwijl Hamilton met een defect aan de kant moest.",
-   "rubriek": "Sport",
-   "score": 5.0,
-   "verified_at": "2026-11-27T18:30:40.485859+00:00",
-   "posted_at": "2026-11-27T17:17:10+00:00",
-   "sources": [
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2126368113323020365"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2126367502942834841"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2126365866711523440"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2126364722937135595"
-    }
-   ]
-  },
-  {
    "id": "c3054",
    "headline_nl": "Hunger Games-prequel naar verwachting 233 miljoen dollar in de VS, Hexed start met 34 miljoen",
    "summary_nl": "De prequel 'The Hunger Games: Sunrise on the Reaping' zal naar verwachting tegen zondag 233 miljoen dollar opbrengen in de Verenigde Staten. Disneys 'Hexed', met een budget van 200 miljoen dollar, start volgens prognoses met 34 miljoen dollar over vijf dagen.",
@@ -3088,29 +3103,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2126502152650510502"
-    }
-   ]
-  },
-  {
-   "id": "c3043",
-   "headline_nl": "Duitse Bondsdag keurt budget van 556 miljard euro goed met meer geld voor defensie",
-   "summary_nl": "Het Duitse parlement heeft een begroting van 556 miljard euro goedgekeurd. Met die begroting lopen de uitgaven aan defensie en infrastructuur fors op, mede door extra schulden.",
-   "rubriek": "Economie",
-   "score": 5.5,
-   "verified_at": "2026-11-27T18:30:40.485859+00:00",
-   "posted_at": "2026-11-27T16:50:10+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126357928797954070"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2126378654338871430"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2126393889754054713"
     }
    ]
   },
