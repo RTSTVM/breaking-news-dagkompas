@@ -1,6 +1,25 @@
 {
- "generated": "2026-11-29T18:59:17.788885+00:00",
+ "generated": "2026-11-29T19:15:07.052934+00:00",
  "news": [
+  {
+   "id": "c4037",
+   "headline_nl": "Ruim 70 gewonden bij anti-regeringsprotesten in Albanië",
+   "summary_nl": "Bij protesten tegen de regering in Albanië zijn meer dan 70 mensen gewond geraakt. Onder hen is een oppositieparlementariër die door een rubberkogel werd geraakt.",
+   "rubriek": "Buitenland",
+   "score": 5.6,
+   "verified_at": "2026-11-29T19:15:07.052934+00:00",
+   "posted_at": "2026-11-29T18:13:55+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2127103779241631909"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127115778742751580"
+    }
+   ]
+  },
   {
    "id": "c4040",
    "headline_nl": "Nvidia draait besluit terug en haalt Jensen Huang weer terug in het bestuur",
@@ -48,6 +67,29 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127106178513616930"
+    }
+   ]
+  },
+  {
+   "id": "c4026",
+   "headline_nl": "Malen scoort bij 4-0 zege Roma op Monza, maar valt uit met enkelblessure",
+   "summary_nl": "Donyell Malen gaf AS Roma het startschot in de met 4-0 gewonnen wedstrijd tegen Monza. De spits moest het duel vroegtijdig verlaten vanwege een enkelblessure.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-11-29T19:15:07.052934+00:00",
+   "posted_at": "2026-11-29T17:28:28+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127092341085512109"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127114839269265605"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127114603268014114"
     }
    ]
   },
@@ -301,6 +343,25 @@
    ]
   },
   {
+   "id": "c3962",
+   "headline_nl": "David Fincher: Cliff Booth-vervolg kan zijn laatste film worden",
+   "summary_nl": "Regisseur David Fincher zegt dat The Further Mis-Adventures of Cliff Booth wel eens zijn laatste film kan zijn. Hij geeft aan minder geduld te hebben en dat zijn prioriteiten zijn veranderd.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-11-29T19:15:07.052934+00:00",
+   "posted_at": "2026-11-29T15:00:14+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127055039109734521"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127114019857133661"
+    }
+   ]
+  },
+  {
    "id": "c3956",
    "headline_nl": "Israël eist voor het eerst doodstraf tegen Palestijn onder omstreden wetswijziging",
    "summary_nl": "Het Israëlische leger wil een Palestijnse aanslagpleger aanklagen en eist de doodstraf. Het is de eerste keer dat dit gebeurt onder de omstreden wetswijziging.",
@@ -402,8 +463,8 @@
   },
   {
    "id": "c3933",
-   "headline_nl": "Alcaraz leidt 6-2, 3-2 tegen Cobolli in Davis Cup-finale tegen Italië",
-   "summary_nl": "Alcaraz heeft de eerste set met 6-2 gewonnen van Cobolli en staat in de tweede set 3-2 voor. Spanje speelt de Davis Cup-finale tegen Italië.",
+   "headline_nl": "Cobolli redt matchpoints en breekt Alcaraz terug in Davis Cup-finale",
+   "summary_nl": "Alcaraz leidde tegen Cobolli in de Davis Cup-finale tegen Italië, maar Cobolli redde twee matchpoints en brak de opslag van Alcaraz. De finale is nog niet beslist.",
    "rubriek": "Sport",
    "score": 3.2,
    "verified_at": "2026-11-29T14:36:18.529225+00:00",
@@ -485,6 +546,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127030064709619795"
+    }
+   ]
+  },
+  {
+   "id": "c3917",
+   "headline_nl": "Sara Duterte getuigt later deze week in haar eigen impeachmentproces",
+   "summary_nl": "De advocaten van Filipijns vicepresident Sara Duterte hebben de Senaat laten weten dat zij later deze week zelf zal getuigen. Zij wordt berecht in een impeachmentprocedure.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-11-29T19:15:07.052934+00:00",
+   "posted_at": "2026-11-29T13:10:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127027341037617561"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127115498877808827"
     }
    ]
   },
@@ -1182,6 +1262,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2127108606445121585"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127114885217558731"
     }
    ]
   },
