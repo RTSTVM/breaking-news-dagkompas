@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:16:52.124158+00:00",
+ "generated": "2026-11-29T11:32:05.437940+00:00",
  "news": [
   {
    "id": "c3863",
@@ -3049,25 +3049,6 @@
    ]
   },
   {
-   "id": "c2742",
-   "headline_nl": "Feyenoord en Jerayno Schaken bereiken principeakkoord over contractverlenging",
-   "summary_nl": "Feyenoord en de zeventienjarige buitenspeler Jerayno Schaken hebben een principeakkoord bereikt over een nieuw contract. Schaken verlengt zijn verbintenis minimaal tot medio 2029.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-11-27T11:29:45.599524+00:00",
-   "posted_at": "2026-11-27T10:19:44+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126259672042934583"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126273717504229485"
-    }
-   ]
-  },
-  {
    "id": "c2726",
    "headline_nl": "SAP ziet verdachte activiteit, maar vindt nog geen bewijs van toegang tot klantdata",
    "summary_nl": "SAP heeft verdachte activiteit gemeld en de nodige maatregelen genomen om klanten te beschermen. Het bedrijf zegt tot nu toe geen bewijs te hebben gevonden van ongeautoriseerde toegang tot zakelijke klantdata.",
@@ -3194,33 +3175,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2126366723666268270"
-    }
-   ]
-  },
-  {
-   "id": "c2681",
-   "headline_nl": "KMT wint Taipei en Quemoy, DPP houdt Kaohsiung; KMT verliest Changhua",
-   "summary_nl": "Bij de Taiwanese lokale verkiezingen heeft de KMT Taipei en Quemoy gewonnen, terwijl Puma Shen zijn nederlaag heeft toegegeven. De DPP behoudt Kaohsiung, waar KMT-uitdager Ko Chih-en het onderspit delft.",
-   "rubriek": "Buitenland",
-   "score": 5.4,
-   "verified_at": "2026-11-27T11:29:45.599524+00:00",
-   "posted_at": "2026-11-27T08:44:06+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2126235603767349276"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126271092390039691"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2126322672401346702"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2126467142199472424"
     }
    ]
   },
@@ -3432,6 +3386,48 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2126312845943919046"
+    }
+   ]
+  },
+  {
+   "id": "c2550",
+   "headline_nl": "Toyota-verkopen dalen al negende maand op rij door tegenvallende China-markt",
+   "summary_nl": "De verkoop van Toyota is voor de negende maand op rij gedaald. Sterke vraag naar hybride auto's kon de zwakke markt in China niet compenseren.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-11-27T12:31:51.078667+00:00",
+   "posted_at": "2026-11-27T04:40:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2126174209638330666"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2126289999788233022"
+    }
+   ]
+  },
+  {
+   "id": "c2395",
+   "headline_nl": "Binance heft opnamestop op na hack; alle getroffen middelen volgens Binance hersteld",
+   "summary_nl": "Binance heeft de opnameblokkades volledig opgeheven, een maand na de grootste cryptohack ooit. Volgens het bedrijf zijn alle 6,3 miljard dollar aan getroffen middelen teruggevonden en zijn klantgelden volledig gedekt.",
+   "rubriek": "Economie",
+   "score": 4.6,
+   "verified_at": "2026-11-27T11:45:14.041701+00:00",
+   "posted_at": "2026-11-26T20:30:00+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2126050863349379296"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2126279188470522141"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2126306420857475150"
     }
    ]
   }
