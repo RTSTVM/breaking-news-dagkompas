@@ -1,6 +1,33 @@
 {
- "generated": "2026-11-29T23:05:40.088837+00:00",
+ "generated": "2026-11-29T23:20:54.643424+00:00",
  "news": [
+  {
+   "id": "c4096",
+   "headline_nl": "Martin Schindler wint PC Finals; Kevin Doets verliest finale met 11-8",
+   "summary_nl": "Martin Schindler heeft de Players Championship Finals gewonnen door Kevin Doets in de finale met 11-8 te verslaan. Schindler is de eerste Duitser die een TV-rankingtoernooi wint.",
+   "rubriek": "Sport",
+   "score": 5.85,
+   "verified_at": "2026-11-29T23:20:54.643424+00:00",
+   "posted_at": "2026-11-29T22:11:50+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2127165364601590172"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2127163654902517997"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2127168471490232598"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2127172701273883060"
+    }
+   ]
+  },
   {
    "id": "c4078",
    "headline_nl": "FC Twente wint van NEC en verdringt Ajax van tweede plek in Eredivisie",
@@ -3139,25 +3166,6 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2126622761208422755"
-    }
-   ]
-  },
-  {
-   "id": "c3203",
-   "headline_nl": "Anthropic-aandeel sluit week boven uitgifteprijs van 83 dollar",
-   "summary_nl": "Het aandeel van Anthropic heeft de week afgesloten boven de IPO-uitgifteprijs van 83 dollar, meldt Bloomberg. Eerder lag de koers nog onder die prijs, wat de IPO-hoop drukte.",
-   "rubriek": "Economie",
-   "score": 4.95,
-   "verified_at": "2026-11-27T23:08:42.309694+00:00",
-   "posted_at": "2026-11-27T21:30:04+00:00",
-   "sources": [
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2126428365821264227"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126447267557113918"
     }
    ]
   },
