@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:05:31.792182+00:00",
+ "generated": "2026-11-29T14:20:58.876401+00:00",
  "news": [
   {
    "id": "c3923",
@@ -324,8 +324,8 @@
   },
   {
    "id": "c3820",
-   "headline_nl": "OPEC+ lijkt productiequota voor eerste kwartaal ongewijzigd te laten",
-   "summary_nl": "Volgens twee delegaten heeft OPEC+ in principe afgesproken de olieproductiequota in het eerste kwartaal ongewijzigd te laten. Irak eist nog steeds een hoger quotum, en het overleg is nog gaande.",
+   "headline_nl": "OPEC+ houdt productiequota voor eerste kwartaal ongewijzigd",
+   "summary_nl": "OPEC+-landen waaronder Saoedi-Arabië en Rusland bevestigen hun inzet voor marktstabiliteit. Uit de persverklaring blijkt dat de productiequota voor het eerste kwartaal ongewijzigd blijven.",
    "rubriek": "Economie",
    "score": 6.15,
    "verified_at": "2026-11-29T12:18:15.902760+00:00",
@@ -342,6 +342,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127011061198893523"
+    },
+    {
+     "name": "OPEC",
+     "url": "https://x.com/OPECSecretariat/status/2127043906638315621"
     }
    ]
   },
@@ -442,6 +446,25 @@
    ]
   },
   {
+   "id": "c3780",
+   "headline_nl": "Griekse kustwacht redt duizend migranten van boten bij Kreta",
+   "summary_nl": "De Griekse kustwacht heeft ongeveer duizend migranten gered van boten bij Kreta. Het gaat om een grote reddingsoperatie op de migratieroute vanuit Libië.",
+   "rubriek": "Buitenland",
+   "score": 5.45,
+   "verified_at": "2026-11-29T14:20:58.876401+00:00",
+   "posted_at": "2026-11-29T05:16:58+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2126908253489537403"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127040340825632820"
+    }
+   ]
+  },
+  {
    "id": "c3771",
    "headline_nl": "Beach Boys-medeoprichter Mike Love overleden op 85-jarige leeftijd",
    "summary_nl": "Mike Love, medeoprichter van The Beach Boys en medeschrijver van hun hits, is op 85-jarige leeftijd overleden. Meerdere Amerikaanse media melden het overlijden.",
@@ -484,6 +507,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2126885862768254980"
+    }
+   ]
+  },
+  {
+   "id": "c3747",
+   "headline_nl": "Google stopt bouw van Belgisch AI-datacenter wegens vermoedelijk illegale constructie",
+   "summary_nl": "Google heeft de bouw van een AI-datacenter in België stilgelegd, nadat de constructie als illegaal was aangemerkt. Het is nog onduidelijk welke gevolgen dit heeft voor het project.",
+   "rubriek": "Tech",
+   "score": 4.9,
+   "verified_at": "2026-11-29T14:20:58.876401+00:00",
+   "posted_at": "2026-11-29T02:28:48+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2126865932421067085"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2127042882133528969"
     }
    ]
   },
