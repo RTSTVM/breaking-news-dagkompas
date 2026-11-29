@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:45:08.938061+00:00",
+ "generated": "2026-11-29T10:00:28.725251+00:00",
  "news": [
   {
    "id": "c3834",
@@ -40,6 +40,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2126973427621810289"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2126977296821039416"
     }
    ]
   },
@@ -3236,25 +3240,6 @@
    ]
   },
   {
-   "id": "c2685",
-   "headline_nl": "Rotterdam heeft primeur met trajectcontrole binnen de bebouwde kom",
-   "summary_nl": "Rotterdam voert trajectcontrole in binnen de bebouwde kom, een primeur. Snelheid wordt daarbij over een traject gemeten in plaats van op een enkel punt.",
-   "rubriek": "Binnenland",
-   "score": 4.55,
-   "verified_at": "2026-11-27T09:57:10.872340+00:00",
-   "posted_at": "2026-11-27T08:56:22+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126238694344392809"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126246916241400318"
-    }
-   ]
-  },
-  {
    "id": "c2684",
    "headline_nl": "Britse ministerie voor Werk en Pensioenen getroffen door cyberincident",
    "summary_nl": "Het Britse ministerie voor Werk en Pensioenen is getroffen door een cyberincident. Over de omvang en de gevolgen voor uitkeringsgerechtigden en pensioenen was nog weinig bekend.",
@@ -3416,6 +3401,33 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2126424614494744665"
+    }
+   ]
+  },
+  {
+   "id": "c2616",
+   "headline_nl": "Gekantelde olietanker met 7.000 ton diesel wordt weggesleept van Ibiza",
+   "summary_nl": "De gekantelde tanker met 7.000 ton diesel wordt weggesleept van Ibiza. Eerder werd gemeld dat het schip richting Cartagena wordt gesleept.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-11-27T20:50:14.201234+00:00",
+   "posted_at": "2026-11-27T07:17:46+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2126213878786715897"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2126310089371906082"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2126350378882998556"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2126384547025617327"
     }
    ]
   }
