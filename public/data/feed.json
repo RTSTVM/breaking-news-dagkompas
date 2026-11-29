@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:32:05.437940+00:00",
+ "generated": "2026-11-29T11:47:24.999454+00:00",
  "news": [
   {
    "id": "c3863",
@@ -3352,25 +3352,6 @@
    ]
   },
   {
-   "id": "c2553",
-   "headline_nl": "Wall Street-AI-handel wordt overschaduwd door wilde koersschommelingen",
-   "summary_nl": "De AI-handel op Wall Street is naar de achtergrond geschoven door heftige koersschommelingen. Beleggers worstelen met het inschatten van de toekomstige winsten van de sector.",
-   "rubriek": "Economie",
-   "score": 4.8,
-   "verified_at": "2026-11-27T11:45:14.041701+00:00",
-   "posted_at": "2026-11-27T05:04:07+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126180246630121660"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2126275776341316026"
-    }
-   ]
-  },
-  {
    "id": "c2555",
    "headline_nl": "BNB Chain presenteert litepaper voor nieuwe L1 gericht op handel en AI-agents",
    "summary_nl": "BNB Chain heeft een litepaper gepubliceerd voor een nieuwe L1 die gericht is op high-frequency trading, betalingen en autonome AI-agents. De L1 draait naast BNB Smart Chain en gebruikt BNB als native token.",
@@ -3405,29 +3386,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2126289999788233022"
-    }
-   ]
-  },
-  {
-   "id": "c2395",
-   "headline_nl": "Binance heft opnamestop op na hack; alle getroffen middelen volgens Binance hersteld",
-   "summary_nl": "Binance heeft de opnameblokkades volledig opgeheven, een maand na de grootste cryptohack ooit. Volgens het bedrijf zijn alle 6,3 miljard dollar aan getroffen middelen teruggevonden en zijn klantgelden volledig gedekt.",
-   "rubriek": "Economie",
-   "score": 4.6,
-   "verified_at": "2026-11-27T11:45:14.041701+00:00",
-   "posted_at": "2026-11-26T20:30:00+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2126050863349379296"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2126279188470522141"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2126306420857475150"
     }
    ]
   }
