@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T21:18:33.323355+00:00",
+ "generated": "2026-11-29T21:33:33.699055+00:00",
  "news": [
   {
    "id": "c4078",
@@ -48,6 +48,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127134288172773657"
+    }
+   ]
+  },
+  {
+   "id": "c4055",
+   "headline_nl": "Frankrijk wint Nations Championship-finale van Zuid-Afrika in de laatste seconden",
+   "summary_nl": "Frankrijk heeft de finale van het Nations Championship in rugby gewonnen na een try in de laatste seconden. Zuid-Afrika had nog een indrukwekkende comeback gemaakt.",
+   "rubriek": "Sport",
+   "score": 4.25,
+   "verified_at": "2026-11-29T21:33:33.699055+00:00",
+   "posted_at": "2026-11-29T18:57:32+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2127114757807444086"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2127123033198338472"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127149398329118751"
     }
    ]
   },
@@ -103,8 +126,8 @@
   },
   {
    "id": "c4040",
-   "headline_nl": "Nvidia draait besluit terug en haalt Jensen Huang weer terug in het bestuur",
-   "summary_nl": "Nvidia keert zes dagen na een eerder besluit terug op de beslissing om Jensen Huang niet te herbenoemen. De terugkeer volgt op zorgen over nationale veiligheid en politieke druk.",
+   "headline_nl": "Nvidia draait besluit terug: Jensen Huang weer CEO, Colette Kress keert naar financiën",
+   "summary_nl": "Nvidia heeft het besluit teruggedraaid en Jensen Huang weer als CEO en bestuurslid aangesteld. Financieel directeur Colette Kress is daarmee weer teruggekeerd naar haar oude taak: het beheer van de financiën van het bedrijf.",
    "rubriek": "Tech",
    "score": 4.9,
    "verified_at": "2026-11-29T18:43:58.198537+00:00",
@@ -546,6 +569,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127114019857133661"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127149691322401271"
     }
    ]
   },
@@ -3322,25 +3349,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2126502152650510502"
-    }
-   ]
-  },
-  {
-   "id": "c3026",
-   "headline_nl": "Canadees Hooggerechtshof: Quebecse wet op religieuze symbolen grotendeels geldig",
-   "summary_nl": "Het Hooggerechtshof van Canada heeft geoordeeld dat de Quebecse wet die bepaalde overheidsfunctionarissen verbiedt religieuze symbolen te dragen op het werk, grotendeels geldig is. Het oordeel beslecht een mijlpaalzaak die de Canadese grondwet op de proef stelde.",
-   "rubriek": "Buitenland",
-   "score": 5.6,
-   "verified_at": "2026-11-27T21:21:17.338596+00:00",
-   "posted_at": "2026-11-27T16:40:03+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126355383526551613"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2126424771839557637"
     }
    ]
   },
