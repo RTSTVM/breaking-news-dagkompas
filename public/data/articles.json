@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T01:52:03.817960+00:00",
+ "generated": "2026-11-29T01:57:16.096922+00:00",
  "articles": [
   {
    "id": "c3701",
@@ -124,6 +124,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-28T21:37:49.417767+00:00"
+  },
+  {
+   "id": "c3662",
+   "headline": "World Liberty gebruikte eigen WLFI-tokens als onderpand voor leningen op Dolomite",
+   "rubriek": "Economie",
+   "lead": "World Liberty Financial gebruikte dit jaar eigen WLFI-tokens als onderpand om stablecoins te lenen op Dolomite. Technisch directeur Corey Caplan van World Liberty richtte dat leenplatform mede op.",
+   "body": "World Liberty zette in april zijn WLFI-governancetoken in als onderpand op Dolomite, een DeFi-platform voor het uitlenen van crypto. Daarmee leende het bedrijf stablecoins, waaronder zijn eigen USD1.\n\nOp zaterdag haalde een wallet volgens onchain-analyse 24,6 miljoen USD1 weg bij Dolomite. Daardoor bleef er weinig over voor andere uitleners die hun geld wilden opnemen. USD1 verloor tijdens die opnames kort zijn koppeling aan de dollar. Op sommige beurzen zakte de stablecoin naar 94 cent.\n\nEen marktwaarnemer schrijft de korte depeg toe aan verlies van vertrouwen. Volgens hem trokken uitleners hun geld weg bij Dolomite uit angst voor slechte schulden. Dezelfde waarnemer wijst ook op een aparte lening van 60 miljoen dollar op het platform, een lus waarbij USD1 als onderpand diende om extra USD1 te lenen.\n\nCaplan is mede-oprichter van Dolomite en tegelijk technisch directeur van World Liberty. Als bestuurder heeft hij een fiduciaire plicht jegens World Liberty. Anonieme bronnen zeggen dat de depeg van zaterdag vragen oproept over hoe World Liberty dat mogelijke belangenconflict heeft beheerd.",
+   "published_at": "2026-11-28T20:50:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2126780707921952769"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2126852195165372739"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/7267602/pexels-photo-7267602.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "DS stories",
+    "credit_url": "https://www.pexels.com/@ds-stories",
+    "pexels_id": 7267602,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-29T01:57:16.088458+00:00"
   },
   {
    "id": "c3635",

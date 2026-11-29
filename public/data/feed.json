@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T01:38:54.306167+00:00",
+ "generated": "2026-11-29T01:54:01.574504+00:00",
  "news": [
   {
    "id": "c3701",
@@ -102,6 +102,25 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2126787407765008682"
+    }
+   ]
+  },
+  {
+   "id": "c3662",
+   "headline_nl": "World Liberty gebruikte eigen WLFI-tokens als onderpand voor leningen op Dolomite",
+   "summary_nl": "Volgens Bloomberg heeft World Liberty dit jaar de eigen WLFI-tokens als onderpand gebruikt om stablecoins te lenen. Het uitleenplatform Dolomite is mede opgericht door de technisch directeur van het bedrijf.",
+   "rubriek": "Economie",
+   "score": 4.15,
+   "verified_at": "2026-11-29T01:54:01.574504+00:00",
+   "posted_at": "2026-11-28T20:50:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2126780707921952769"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2126852195165372739"
     }
    ]
   },
@@ -3389,25 +3408,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2126260158875443421"
-    }
-   ]
-  },
-  {
-   "id": "c2550",
-   "headline_nl": "Toyota-verkopen dalen al negende maand op rij door tegenvallende China-markt",
-   "summary_nl": "De verkoop van Toyota is voor de negende maand op rij gedaald. Sterke vraag naar hybride auto's kon de zwakke markt in China niet compenseren.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-11-27T12:31:51.078667+00:00",
-   "posted_at": "2026-11-27T04:40:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126174209638330666"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126289999788233022"
     }
    ]
   }
