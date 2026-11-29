@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:07:52.224428+00:00",
+ "generated": "2026-11-29T00:22:52.525794+00:00",
  "news": [
   {
    "id": "c3701",
@@ -271,6 +271,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2126801221101265062"
+    }
+   ]
+  },
+  {
+   "id": "c3581",
+   "headline_nl": "KMI geeft code groen voor heel Vlaanderen: geen gladheid verwacht komende ochtend",
+   "summary_nl": "Het KMI heeft de waarschuwing voor gladheid in Vlaanderen ingetrokken en geeft voor de komende ochtend code groen. De vooruitzichten zijn beter dan eerder verwacht.",
+   "rubriek": "Binnenland",
+   "score": 5.7,
+   "verified_at": "2026-11-29T00:22:52.525794+00:00",
+   "posted_at": "2026-11-28T17:00:45+00:00",
+   "sources": [
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2126722978251415789"
+    },
+    {
+     "name": "Vlaams Verkeerscentrum",
+     "url": "https://x.com/verkeerscentrum/status/2126829999491527125"
     }
    ]
   },
@@ -3389,29 +3408,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2126289999788233022"
-    }
-   ]
-  },
-  {
-   "id": "c2523",
-   "headline_nl": "Japanse dierentuin fokt voor het eerst ter wereld een pinguïn via kunstmatige inseminatie",
-   "summary_nl": "Een dierentuin in Tanabe is erin geslaagd een bedreigde noordelijke rotspinguïn te fokken via kunstmatige inseminatie. Het kuiken is via DNA-analyse bevestigd als nakomeling.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.2,
-   "verified_at": "2026-11-27T06:16:03.218175+00:00",
-   "posted_at": "2026-11-27T03:23:16+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2126154864241877142"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2126196024263762240"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2126194915885342836"
     }
    ]
   }
