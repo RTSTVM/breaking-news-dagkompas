@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:33:34.997951+00:00",
+ "generated": "2026-11-29T12:48:50.544082+00:00",
  "news": [
   {
    "id": "c3886",
@@ -36,6 +36,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2126985803993649316"
+    }
+   ]
+  },
+  {
+   "id": "c3853",
+   "headline_nl": "Pakistan stuurt troepen naar Saudi-Arabië door groeiende Houthi-dreiging",
+   "summary_nl": "Pakistan gaat militairen naar Saudi-Arabië sturen, meldt Haaretz, te midden van toenemende dreigingen van de Houthi's. Het is nog niet duidelijk om hoeveel troepen het gaat en wanneer ze worden ingezet.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-11-29T12:48:50.544082+00:00",
+   "posted_at": "2026-11-29T10:15:09+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2126983294499569920"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127019795765973137"
     }
    ]
   },
@@ -2976,25 +2995,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2126362213938000300"
-    }
-   ]
-  },
-  {
-   "id": "c2741",
-   "headline_nl": "Spionagevraag rond Jensen Huang: FBI, CIA en Rubio het oneens",
-   "summary_nl": "Er is discussie of de geliefde van Nvidia-topman Jensen Huang een Chinese spion was, en de Amerikaanse instanties FBI, CIA en minister Rubio zijn het daar niet over eens. Het verhaal volgt op eerdere berichten over persoonlijk wangedrag van Huang.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-11-27T12:47:26.804891+00:00",
-   "posted_at": "2026-11-27T10:20:00+00:00",
-   "sources": [
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2126259739156004915"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126292517758849259"
     }
    ]
   },
