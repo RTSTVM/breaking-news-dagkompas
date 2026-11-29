@@ -1,6 +1,29 @@
 {
- "generated": "2026-11-29T05:11:06.429213+00:00",
+ "generated": "2026-11-29T05:26:06.833891+00:00",
  "news": [
+  {
+   "id": "c3771",
+   "headline_nl": "Beach Boys-medeoprichter Mike Love overleden op 85-jarige leeftijd",
+   "summary_nl": "Mike Love, medeoprichter van The Beach Boys en medeschrijver van hun hits, is op 85-jarige leeftijd overleden. Meerdere Amerikaanse media melden het overlijden.",
+   "rubriek": "Cultuur en leven",
+   "score": 5.95,
+   "verified_at": "2026-11-29T05:26:06.833891+00:00",
+   "posted_at": "2026-11-29T04:12:31+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2126892032778240471"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2126893741093064804"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2126902995371634740"
+    }
+   ]
+  },
   {
    "id": "c3758",
    "headline_nl": "China roept opnieuw op tot hereniging met Taiwan na verkiezingen",
@@ -3385,33 +3408,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2126333455587807477"
-    }
-   ]
-  },
-  {
-   "id": "c2569",
-   "headline_nl": "China's Staatsraad bevestigt steun voor kapitaalmarkt en belooft extra stabilisatiemaatregelen",
-   "summary_nl": "De Chinese Staatsraad heeft tijdens een zeldzame middagbijeenkomst opnieuw steun uitgesproken voor de kapitaalmarkt. Er worden meer beleidsmaatregelen aangekondigd om aandelen te stabiliseren.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-11-27T07:47:51.165892+00:00",
-   "posted_at": "2026-11-27T05:10:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126181753840668958"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2126215795654955133"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126247196798415247"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2126257973831913580"
     }
    ]
   }
