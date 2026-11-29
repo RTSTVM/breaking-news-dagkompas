@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:27:00.953615+00:00",
+ "generated": "2026-11-29T06:42:19.007030+00:00",
  "news": [
   {
    "id": "c3771",
@@ -94,6 +94,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2126922155309068800"
+    }
+   ]
+  },
+  {
+   "id": "c3713",
+   "headline_nl": "Abbas noemt Hamas terreurorganisatie midden in coalitiegesprekken in Israël",
+   "summary_nl": "Ra'am-leider Mansour Abbas zegt in een televisie-interview dat hij Hamas als terreurorganisatie ziet. Zijn uitspraak komt op een moment dat Gadi Eisenkot probeert een regering te vormen.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-11-29T06:42:19.007030+00:00",
+   "posted_at": "2026-11-28T23:15:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2126817197561381090"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2126922890503221636"
     }
    ]
   },
@@ -3409,25 +3428,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2126257973831913580"
-    }
-   ]
-  },
-  {
-   "id": "c2553",
-   "headline_nl": "Wall Street-AI-handel wordt overschaduwd door wilde koersschommelingen",
-   "summary_nl": "De AI-handel op Wall Street is naar de achtergrond geschoven door heftige koersschommelingen. Beleggers worstelen met het inschatten van de toekomstige winsten van de sector.",
-   "rubriek": "Economie",
-   "score": 4.8,
-   "verified_at": "2026-11-27T11:45:14.041701+00:00",
-   "posted_at": "2026-11-27T05:04:07+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126180246630121660"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2126275776341316026"
     }
    ]
   }
