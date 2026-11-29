@@ -1,6 +1,29 @@
 {
- "generated": "2026-11-29T20:47:46.342514+00:00",
+ "generated": "2026-11-29T21:03:08.469572+00:00",
  "news": [
+  {
+   "id": "c4078",
+   "headline_nl": "FC Twente wint van NEC en verdringt Ajax van tweede plek in Eredivisie",
+   "summary_nl": "FC Twente won met een nipte zege van NEC en klimt daarmee naar de tweede plek van de Eredivisie. Bryan Linssen kreeg in de slotfase nog een rode kaart.",
+   "rubriek": "Sport",
+   "score": 6.0,
+   "verified_at": "2026-11-29T21:03:08.469572+00:00",
+   "posted_at": "2026-11-29T20:55:16+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127146022375711084"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127144385989222815"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127145300817043959"
+    }
+   ]
+  },
   {
    "id": "c4064",
    "headline_nl": "Israëlisch kabinet keurt eerste uitrol internationale stabilisatiemacht in Gaza goed",
@@ -129,6 +152,25 @@
    ]
   },
   {
+   "id": "c4029",
+   "headline_nl": "Van Gerwen leidt 6-4 tegen Doets in halve finale PC Finals",
+   "summary_nl": "In de halve finale van de PC Finals staat Michael van Gerwen voor op Kevin Doets met 6-4. Doets blijft echter in de wedstrijd.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-11-29T21:03:08.469572+00:00",
+   "posted_at": "2026-11-29T17:46:25+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2127096861244715229"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2127142863234318654"
+    }
+   ]
+  },
+  {
    "id": "c4026",
    "headline_nl": "Malen scoort bij 4-0 zege Roma op Monza; hielblessure valt mee",
    "summary_nl": "Donyell Malen scoorde bij de 4-0 zege van AS Roma op Monza en brak daarmee een 66 jaar oud record. Volgens Gasperini is zijn blessure aan de hiel niet ernstig en heeft hij naar verwachting maar enkele dagen nodig om te herstellen.",
@@ -221,6 +263,25 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2127090073065935172"
+    }
+   ]
+  },
+  {
+   "id": "c4009",
+   "headline_nl": "Kristersson wordt waarschijnlijk opnieuw premier van een nieuwe minderheidsregering in Zweden",
+   "summary_nl": "Na ruim twee maanden is de Zweedse premier Ulf Kristersson vrijwel zeker van zijn positie als leider van een nieuwe minderheidscoalitie. Hij draaide de verliezen van de verkiezingen daarmee om.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-11-29T21:03:08.469572+00:00",
+   "posted_at": "2026-11-29T17:05:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127086475581821334"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2127144033130623024"
     }
    ]
   },
@@ -590,8 +651,8 @@
   },
   {
    "id": "c3933",
-   "headline_nl": "Alcaraz wint van Cobolli (6-2, 7-6) en dwingt beslissend dubbelspel af in Davis Cup-finale",
-   "summary_nl": "Carlos Alcaraz heeft Flavio Cobolli verslagen met 6-2 en 7-6 in het tweede enkelspel van de Davis Cup-finale. Spanje en Italië zijn gelijk, waardoor het dubbelspel de beslissing brengt.",
+   "headline_nl": "Davis Cup-finale: Musetti en Vavassori leiden 6-2 in het dubbelspel",
+   "summary_nl": "In de Davis Cup-finale nemen Lorenzo Musetti en Andrea Vavassori de eerste set van het dubbelspel met 6-2. Eerder won Alcaraz van Cobolli met 6-2, 7-6, waardoor het dubbel beslissend werd.",
    "rubriek": "Sport",
    "score": 3.2,
    "verified_at": "2026-11-29T14:36:18.529225+00:00",
@@ -757,6 +818,25 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2127068733885550908"
+    }
+   ]
+  },
+  {
+   "id": "c3900",
+   "headline_nl": "Duterte staat maandag terecht bij het ICC voor moorden in zijn drugsoorlog",
+   "summary_nl": "Het Internationaal Strafhof begint maandag het proces tegen oud-president Rodrigo Duterte. Hij is de enige verdachte, maar aanklagers stellen dat hij niet als enige verantwoordelijk was voor de doden.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "verified_at": "2026-11-29T21:03:08.469572+00:00",
+   "posted_at": "2026-11-29T12:21:20+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127015050162344267"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127144458202587594"
     }
    ]
   },
@@ -1091,8 +1171,8 @@
   },
   {
    "id": "c3816",
-   "headline_nl": "Met 33 procent geteld: PP en Vox op weg naar smalle meerderheid, einde Sánchez in zicht",
-   "summary_nl": "Bij de tellingen van 33 procent van de stemmen in Spanje lijkt Sánchez zijn macht te verliezen. PP en Vox komen volgens de voorlopige cijfers op een krappe meerderheid uit.",
+   "headline_nl": "Met meer dan de helft geteld: PP en Vox halen 183 zetels, ruim boven de 176 van een meerderheid",
+   "summary_nl": "Met meer dan de helft van de stemmen geteld komen de Partido Popular en Vox samen op 183 zetels in Spanje. Daarmee lijkt het einde van de regering van Sánchez in zicht.",
    "rubriek": "Buitenland",
    "score": 5.75,
    "verified_at": "2026-11-29T08:13:55.503217+00:00",
@@ -3227,25 +3307,6 @@
    ]
   },
   {
-   "id": "c3072",
-   "headline_nl": "Stichting sleept Odido voor de rechter na datalek en eist schadevergoeding",
-   "summary_nl": "Een stichting stapt naar de rechter tegen telecomaanbieder Odido vanwege een datalek. Zij eist schadevergoeding namens getroffen klanten.",
-   "rubriek": "Tech",
-   "score": 4.9,
-   "verified_at": "2026-11-27T20:50:14.201234+00:00",
-   "posted_at": "2026-11-27T17:21:16+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126365753062396199"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2126413831026942092"
-    }
-   ]
-  },
-  {
    "id": "c3054",
    "headline_nl": "Hunger Games-prequel naar verwachting 233 miljoen dollar in de VS, Hexed start met 34 miljoen",
    "summary_nl": "De prequel 'The Hunger Games: Sunrise on the Reaping' zal naar verwachting tegen zondag 233 miljoen dollar opbrengen in de Verenigde Staten. Disneys 'Hexed', met een budget van 200 miljoen dollar, start volgens prognoses met 34 miljoen dollar over vijf dagen.",
@@ -3299,33 +3360,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2126503882255958305"
-    }
-   ]
-  },
-  {
-   "id": "c2616",
-   "headline_nl": "Gekantelde olietanker met 7.000 ton diesel wordt weggesleept van Ibiza",
-   "summary_nl": "De gekantelde tanker met 7.000 ton diesel wordt weggesleept van Ibiza. Eerder werd gemeld dat het schip richting Cartagena wordt gesleept.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-11-27T20:50:14.201234+00:00",
-   "posted_at": "2026-11-27T07:17:46+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126213878786715897"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126310089371906082"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126350378882998556"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126384547025617327"
     }
    ]
   }
