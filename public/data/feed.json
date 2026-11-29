@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:43:58.198537+00:00",
+ "generated": "2026-11-29T18:59:17.788885+00:00",
  "news": [
   {
    "id": "c4040",
@@ -17,6 +17,14 @@
     {
      "name": "The Information",
      "url": "https://x.com/theinformation/status/2127107833208418351"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127111634694840366"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127111021265387894"
     }
    ]
   },
@@ -63,6 +71,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127089348239651273"
+    }
+   ]
+  },
+  {
+   "id": "c4012",
+   "headline_nl": "Token World Liberty Financial van Trump-familie ruim 90% onder recordstand",
+   "summary_nl": "Het token van World Liberty Financial, verbonden aan de Trump-familie, is ruim 90 procent gedaald vanaf de recordstand. Eerder was het al gehalveerd.",
+   "rubriek": "Economie",
+   "score": 4.15,
+   "verified_at": "2026-11-29T18:59:17.788885+00:00",
+   "posted_at": "2026-11-29T17:10:28+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2127087810674872472"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127110124854551032"
     }
    ]
   },
@@ -133,8 +160,8 @@
   },
   {
    "id": "c3969",
-   "headline_nl": "Arsenal en Manchester City eindigen 2-2; Haaland en Havertz scoorden",
-   "summary_nl": "In de topper tussen Arsenal en Manchester City eindigde het duel in 2-2. Haaland en Havertz scoorden, en Arsenal ontsnapte in het slot aan een penalty.",
+   "headline_nl": "Arsenal en Manchester City eindigen 2-2; late Timber-goal houdt Arsenal zes punten voor",
+   "summary_nl": "Arsenal en Manchester City speelden 2-2; Haaland en Havertz scoorden eerder in de wedstrijd. Laat scoorde Jurriën Timber, waardoor Arsenal de achtervolger op zes punten houdt.",
    "rubriek": "Sport",
    "score": 3.6,
    "verified_at": "2026-11-29T16:55:26.894434+00:00",
@@ -293,6 +320,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127096854449950917"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2127109476465381632"
     }
    ]
   },
@@ -371,8 +402,8 @@
   },
   {
    "id": "c3933",
-   "headline_nl": "Alcaraz pakt eerste set tegen Cobolli; Spanje terug in Davis Cup-finale tegen Italië",
-   "summary_nl": "Musetti won eerder van Jódar en gaf Italië de 1-0 voorsprong. Alcaraz opent daarna met 6-2 tegen Cobolli, waardoor Spanje in de finale weer in de wedstrijd komt.",
+   "headline_nl": "Alcaraz leidt 6-2, 3-2 tegen Cobolli in Davis Cup-finale tegen Italië",
+   "summary_nl": "Alcaraz heeft de eerste set met 6-2 gewonnen van Cobolli en staat in de tweede set 3-2 voor. Spanje speelt de Davis Cup-finale tegen Italië.",
    "rubriek": "Sport",
    "score": 3.2,
    "verified_at": "2026-11-29T14:36:18.529225+00:00",
@@ -3050,25 +3081,6 @@
    ]
   },
   {
-   "id": "c3118",
-   "headline_nl": "Doha Film Festival reikt prijzen uit; 'A Girl Unknown' en 'Concrete Land' winnen",
-   "summary_nl": "Het Doha Film Festival heeft in zijn tweede editie meer dan 300.000 dollar aan prijzen uitgereikt. Onder de winnaars zijn een Chinese coming-of-age-drama en een opvallende Qatarese film.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.2,
-   "verified_at": "2026-11-27T18:46:33.153908+00:00",
-   "posted_at": "2026-11-27T18:21:55+00:00",
-   "sources": [
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2126384883253886977"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2126381018391495148"
-    }
-   ]
-  },
-  {
    "id": "c3072",
    "headline_nl": "Stichting sleept Odido voor de rechter na datalek en eist schadevergoeding",
    "summary_nl": "Een stichting stapt naar de rechter tegen telecomaanbieder Odido vanwege een datalek. Zij eist schadevergoeding namens getroffen klanten.",
@@ -3183,25 +3195,6 @@
    ]
   },
   {
-   "id": "c2824",
-   "headline_nl": "Man (49) verdacht van dodelijke steekpartij botst met scooter op olifant en wordt opgepakt",
-   "summary_nl": "De man van 49 die verdacht wordt van een dodelijke steekpartij is in Sri Lanka op een scooter tegen een olifant gebotst. Hij is na de botsing opgepakt.",
-   "rubriek": "Buitenland",
-   "score": 3.6,
-   "verified_at": "2026-11-27T18:46:33.153908+00:00",
-   "posted_at": "2026-11-27T12:01:45+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126285347411701818"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126384710238539862"
-    }
-   ]
-  },
-  {
    "id": "c2717",
    "headline_nl": "Frankrijk steunt Nederland tegen Amerikaanse MATCH Act voor ASML",
    "summary_nl": "Frankrijk schaart zich achter Nederland en maakt zich zorgen over een voorgestelde Amerikaanse wet die Europese bedrijven zou dwingen Chinese exportbeperkingen op technologie na te leven. Parijs overweegt tegenmaatregelen als de wet wordt aangenomen.",
@@ -3221,33 +3214,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2126403220159222166"
-    }
-   ]
-  },
-  {
-   "id": "c2638",
-   "headline_nl": "Zelensky erkent dat Europese partners niet waren ingelicht over aanval in Libië",
-   "summary_nl": "Zelensky geeft toe dat Oekraïne de aanval met onbemande marineboten op de Russische corvette Merkury in de haven van Benghazi niet met Europese partners heeft afgestemd. De aanval vond plaats op 22 november en leidt tot spanningen met Europese bondgenoten.",
-   "rubriek": "Buitenland",
-   "score": 4.8,
-   "verified_at": "2026-11-27T18:46:33.153908+00:00",
-   "posted_at": "2026-11-27T07:49:15+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2126221803655983362"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2126384089548935222"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126408257300226140"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2126424614494744665"
     }
    ]
   },
