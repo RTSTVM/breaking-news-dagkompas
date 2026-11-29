@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:36:12.134367+00:00",
+ "generated": "2026-11-29T23:51:24.485938+00:00",
  "news": [
   {
    "id": "c4096",
@@ -71,6 +71,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127179621162488215"
+    }
+   ]
+  },
+  {
+   "id": "c4069",
+   "headline_nl": "Duitse tiener dood gevonden in wildwaterbaan van zwembad",
+   "summary_nl": "Een Duitse tiener is dood aangetroffen in de wildwaterbaan van een zwembad. De omstandigheden van het overlijden zijn nog niet bekendgemaakt.",
+   "rubriek": "Buitenland",
+   "score": 4.65,
+   "verified_at": "2026-11-29T23:51:24.485938+00:00",
+   "posted_at": "2026-11-29T20:11:29+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127133368068210727"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127186647485763810"
     }
    ]
   },
@@ -593,6 +612,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2127137311741620662"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127183349810688385"
     }
    ]
   },
