@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:09:41.299517+00:00",
+ "generated": "2026-11-30T21:25:07.215015+00:00",
  "news": [
   {
    "id": "c4828",
@@ -17,6 +17,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2127489125230002269"
+    }
+   ]
+  },
+  {
+   "id": "c4817",
+   "headline_nl": "OpenAI pleit voor grenzen aan superintelligentie, zonder rol voor de overheid",
+   "summary_nl": "OpenAI-topmannen Sam Altman en Greg Brockman roepen op tot grenzen aan superintelligentie, enkele uren nadat Anthropic-topman Dario Amodei wetten voorstelde om AI te vertragen. Zij bieden echter geen overheidsrol of handhaving aan.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-11-30T21:25:07.215015+00:00",
+   "posted_at": "2026-11-30T19:02:55+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127478497237196976"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127512764675494180"
     }
    ]
   },
@@ -947,6 +966,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127372462178382136"
+    }
+   ]
+  },
+  {
+   "id": "c4467",
+   "headline_nl": "Seixas in gesprek met meerdere ploegen; Red Bull-Bora houdt deur open",
+   "summary_nl": "Paul Seixas staat centraal in een grote transferstrijd in het wielrennen. Ploegleider Ralph Denk van Red Bull-Bora-Hansgrohe zegt dat zijn ploeg aan tafel komt als Seixas interesse toont.",
+   "rubriek": "Sport",
+   "score": 2.6,
+   "verified_at": "2026-11-30T21:25:07.215015+00:00",
+   "posted_at": "2026-11-30T11:59:49+00:00",
+   "sources": [
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2127372024171610615"
+    },
+    {
+     "name": "Daniel Benson",
+     "url": "https://x.com/dnlbenson/status/2127509248422580505"
     }
    ]
   },
@@ -3378,44 +3416,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127030064709619795"
-    }
-   ]
-  },
-  {
-   "id": "c3917",
-   "headline_nl": "Sara Duterte getuigt later deze week in haar eigen impeachmentproces",
-   "summary_nl": "De advocaten van Filipijns vicepresident Sara Duterte hebben de Senaat laten weten dat zij later deze week zelf zal getuigen. Zij wordt berecht in een impeachmentprocedure.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-11-29T19:15:07.052934+00:00",
-   "posted_at": "2026-11-29T13:10:11+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127027341037617561"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127115498877808827"
-    }
-   ]
-  },
-  {
-   "id": "c3924",
-   "headline_nl": "Ajax zonder Marc ter Stegen voor circa twee weken",
-   "summary_nl": "Ajax kan ongeveer twee weken niet rekenen op doelman Marc ter Stegen. Dit is een blessure- of conditienieuws met beperkte impact buiten de club.",
-   "rubriek": "Sport",
-   "score": 4.35,
-   "verified_at": "2026-11-29T13:50:10.584293+00:00",
-   "posted_at": "2026-11-29T12:57:26+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127024134387569117"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127035736960455087"
     }
    ]
   }
