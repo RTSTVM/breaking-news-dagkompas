@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:43:17.089501+00:00",
+ "generated": "2026-11-30T11:48:26.508940+00:00",
  "articles": [
   {
    "id": "c4420",
@@ -69,7 +69,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_4_114500.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_4_114500.jpg",
+    "duration_s": 32
+   },
    "version": 2,
    "written_at": "2026-11-30T11:33:09.299868+00:00"
   },
@@ -178,6 +182,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T11:06:11.658525+00:00"
+  },
+  {
+   "id": "c4359",
+   "headline": "Wolters Kluwer onderzoekt mogelijke megahack",
+   "rubriek": "Tech",
+   "lead": "Wolters Kluwer onderzoekt een mogelijk grootschalige hack. Interne teams en externe cybersecurityspecialisten proberen vast te stellen hoe groot het incident is en of bedrijfsgegevens zijn gelekt.",
+   "body": "Het concern laat weten dat de bedrijfsactiviteiten gewoon doorgaan tijdens het onderzoek. Alle systemen die Wolters Kluwer en zijn klanten gebruiken, zijn volgens het bedrijf momenteel operationeel.\n\nWolters Kluwer noemt de zaak van groot belang en behandelt die met de hoogste prioriteit. Klanten die door het incident geraakt blijken, krijgen rechtstreeks bericht van het bedrijf.\n\nWolters Kluwer levert informatie over onder meer wet- en regelgeving, gezondheidszorg, fiscaliteit en accountancy. Het bedrijf levert ook de bijbehorende software.\n\nHet aantal cyberincidenten is het afgelopen jaar flink toegenomen. Eerder werd supermarktketen Albert Heijn getroffen. Dat leidde tot flinke vertragingen in de systemen, waardoor veel winkels met lege schappen te maken kregen.",
+   "published_at": "2026-11-30T09:35:47+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127335776476111290"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127363657235320993"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4359.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6418271/wolters-kluwer-onderzoekt-mogelijke-gevolgen-cyberincident.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T11:48:26.504289+00:00"
   },
   {
    "id": "c4352",
@@ -18217,42 +18249,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:57:32.185172+00:00"
-  },
-  {
-   "id": "c182",
-   "headline": "MI5 waarschuwt Britse defensiebedrijven voor Russische sabotage en brandstichting",
-   "rubriek": "Buitenland",
-   "lead": "De Britse inlichtingendienst MI5 en het ministerie van Defensie waarschuwen bedrijven die het Oekraïense leger helpen voor Russische sabotage, zoals brandstichting door tussenpersonen. Zij moeten hun beveiliging direct aanscherpen.",
-   "body": "De waarschuwing kwam dinsdag in een gezamenlijk alert van de National Protective Security Authority (NPSA), het beveiligingsonderdeel van MI5, en Defensie. Het alert richt zich op bedrijven die wapens, materieel, inkoopdiensten of andere materiële steun leveren aan de Oekraïense krijgsmacht, ook binnen de toeleveringsketen. \"Als uw organisatie militaire inkoop ondersteunt of materieel levert aan de Oekraïense strijdkrachten, kan zij een doelwit zijn\", staat in het advies.\n\nVolgens het alert heeft Rusland de afgelopen maanden vaker geprobeerd Europese defensiegerelateerde locaties te saboteren. Dat gebeurt vooral via tussenpersonen die eenvoudige methodes gebruiken, zoals brandstichting. Het doel is de steun aan Oekraïne te ondermijnen. Ook intimidatie, spionage en informatieoperaties kunnen daarbij horen.\n\nBedrijven krijgen concrete adviezen. Ze moeten onnodige informatie over producten, locaties, activiteiten en functies van medewerkers van websites en sociale media halen. Ook moeten ze zichtbare beveiliging neerzetten, zoals camera's, beveiligde ingangen en strikte toegangscontrole. Medewerkers moeten alert zijn en voorspelbare routines waar mogelijk vermijden. Daarnaast moeten bedrijven procedures voor verdachte situaties en aanvallen als brandstichting ontwikkelen, testen en oefenen.\n\nDe Britse regering geeft dinsdag en woensdag in Whitehall bovendien besloten dreigingsbriefings aan topmensen uit de defensiesector en van de kritieke infrastructuur. Minister voor de Strijdkrachten Louise Sandher-Jones zegt dat Rusland en andere vijandige actoren een groeiende dreiging vormen voor bedrijven die de strijdkrachten uitrusten en steunen. Veiligheidsminister Dan Jarvis noemt het \"schandalig\" dat actoren ons dagelijks leven en dat van bondgenoten willen verstoren, zeker door organisaties te treffen die belangrijk werk voor Oekraïne doen.\n\nHet alert komt na meer incidenten in Europa. In september verscheen in Groot-Brittannië een man voor de rechter, beschuldigd van betrokkenheid bij een plan om namens de Russische militaire inlichtingendienst GRU dronefabrieken te saboteren. Estland beschuldigt Moskou van een poging tot brandstichting bij een dronefabriek. Duitsland wijst Rusland aan als dader van een dronevlucht boven het vliegveld van Leipzig. Duitse autoriteiten koppelen bovendien een brandstichting bij een locatie van dronemaker Helsing aan de GRU. Deense inlichtingendiensten waarschuwden in september dat Russische agenten Denen proberen te werven voor sabotage.\n\nGeneraal Sir Richard Barrons, medeauteur van de vorig jaar verschenen Strategic Defence Review, noemt de waarschuwing \"significant maar niet nieuw\". Hij verwacht geen epidemie van dit soort aanvallen. Volgens hem veroorzaken ze verstoring en schade, maar vormen ze nog geen strategische dreiging voor de veiligheid van Europa. Minister van Buitenlandse Zaken Ed Miliband zei dat de dreiging uit Rusland het Britse steunbeleid aan Oekraïne moet afschrikken en dat dat \"niet mag\" gebeuren. Volgens hem blijft de dreiging ook na de oorlog bestaan.",
-   "published_at": "2026-11-24T12:22:56+00:00",
-   "sources": [
-    {
-     "name": "Al Arabiya English",
-     "url": "https://x.com/AlArabiya_Eng/status/2125203514167033986"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2125225742686409064"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2125237026505003224"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2125240446716711108"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c182.jpg",
-    "credit": "POLITICO Europe",
-    "credit_url": "https://www.politico.eu/article/mi5-warns-uk-defense-firms-they-are-target-of-russian-attacks/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:57:58.530033+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:32:21.018411+00:00",
+ "generated": "2026-11-30T11:47:38.979192+00:00",
  "news": [
   {
    "id": "c4420",
@@ -128,6 +128,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127351970067267933"
+    }
+   ]
+  },
+  {
+   "id": "c4359",
+   "headline_nl": "Wolters Kluwer onderzoekt mogelijke megahack",
+   "summary_nl": "Wolters Kluwer onderzoekt een mogelijke grootschalige hack van zijn systemen. Het is nog onduidelijk welke gegevens er eventueel zijn buitgemaakt.",
+   "rubriek": "Tech",
+   "score": 6.45,
+   "verified_at": "2026-11-30T11:47:38.979192+00:00",
+   "posted_at": "2026-11-30T09:35:47+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127335776476111290"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127363657235320993"
     }
    ]
   },
@@ -354,6 +373,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2127356221887848891"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127363751821107584"
     }
    ]
   },
@@ -557,6 +580,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2127247381687349636"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127363655301726473"
     }
    ]
   },
@@ -3473,29 +3500,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2126658945800437977"
-    }
-   ]
-  },
-  {
-   "id": "c3421",
-   "headline_nl": "Belgisch wielertalent bewusteloos aangetroffen langs de weg",
-   "summary_nl": "Een Belgisch wielertalent is bewusteloos langs de weg aangetroffen. Volgens NU.nl weet de renner zelf niet wat er is gebeurd.",
-   "rubriek": "Sport",
-   "score": 5.2,
-   "verified_at": "2026-11-28T14:22:46.476167+00:00",
-   "posted_at": "2026-11-28T11:41:30+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126642635326529683"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2126676982318444845"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2126688011014291666"
     }
    ]
   }
