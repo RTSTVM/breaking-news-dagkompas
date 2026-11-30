@@ -1,6 +1,29 @@
 {
- "generated": "2026-11-30T17:32:00.061330+00:00",
+ "generated": "2026-11-30T17:47:38.742807+00:00",
  "news": [
+  {
+   "id": "c4747",
+   "headline_nl": "Filmproducenten Mike De Luca en Pam Abdy stappen over naar Netflix",
+   "summary_nl": "Mike De Luca en Pam Abdy vertrekken naar Netflix om daar een nieuw productielabel te leiden. Het label gaat jaarlijks vijf films maken.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-11-30T17:47:38.742807+00:00",
+   "posted_at": "2026-11-30T17:17:51+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127452058764890530"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127455871588237537"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127452448159924733"
+    }
+   ]
+  },
   {
    "id": "c4699",
    "headline_nl": "Loting WK darts 2026/27: Van Gerwen, Van Veen, Doets en Littler bekend",
@@ -29,6 +52,25 @@
    ]
   },
   {
+   "id": "c4685",
+   "headline_nl": "Chipbedrijf wil samenwerken met Congres tegen smokkel van AI-chips",
+   "summary_nl": "Een chipbedrijf zegt samen te willen werken met het Amerikaanse Congres en de regering om smokkel en omleiding van chips tegen te gaan. Het bedrijf reageert daarmee op de toenemende zorgen rond exportcontroles.",
+   "rubriek": "Tech",
+   "score": 4.2,
+   "verified_at": "2026-11-30T17:47:38.742807+00:00",
+   "posted_at": "2026-11-30T16:19:04+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127437263923462410"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127454288355926307"
+    }
+   ]
+  },
+  {
    "id": "c4660",
    "headline_nl": "Frenkie de Jong komt naar verluidt dit jaar niet meer in actie",
    "summary_nl": "De Telegraaf meldt dat Frenkie de Jong dit jaar niet meer in actie komt, na een eerder gemelde spierblessure. Een officiële bevestiging van club of speler is nog niet bekend.",
@@ -44,6 +86,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127450221999206822"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127452732777021458"
     }
    ]
   },
@@ -63,6 +109,14 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127451389051777195"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127455217163628981"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127454886925095061"
     }
    ]
   },
@@ -454,6 +508,25 @@
    ]
   },
   {
+   "id": "c4504",
+   "headline_nl": "Accenture neemt 70 procent van Duitse techbedrijf IAV over",
+   "summary_nl": "Accenture heeft afgesproken 70 procent van het Duitse engineering- en softwarebedrijf IAV te kopen. Daarmee krijgt het de controle over een al lang gelieerd bedrijf van Volkswagen.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-11-30T17:47:38.742807+00:00",
+   "posted_at": "2026-11-30T12:40:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127382181982912630"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127454836027269588"
+    }
+   ]
+  },
+  {
    "id": "c4478",
    "headline_nl": "Liberman sluit eenheidsregering met Netanyahu uit: 'Doel is het einde van zijn tijdperk'",
    "summary_nl": "Israëlische politicus Avigdor Liberman wijst een regering van nationale eenheid met Netanyahu af. Hij stelt dat het hoofddoel is om het tijdperk-Netanyahu te beëindigen.",
@@ -469,6 +542,29 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2127443835726729490"
+    }
+   ]
+  },
+  {
+   "id": "c4481",
+   "headline_nl": "Nissan verkoopt Mexicaanse fabriek aan VinFast en houdt Chinese rivalen op afstand",
+   "summary_nl": "Nissan verkoopt een productiefabriek in Mexico aan de Vietnamese autofabrikant VinFast. Het bedrijf kiest daarmee voor deze partij boven Chinese concurrenten.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-11-30T17:47:38.742807+00:00",
+   "posted_at": "2026-11-30T12:28:09+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127379151107617124"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127435017714348383"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127455187803443317"
     }
    ]
   },
@@ -1203,6 +1299,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2127385321491079191"
+    }
+   ]
+  },
+  {
+   "id": "c4287",
+   "headline_nl": "Hamilton wint Qatar-GP na teamorder; Leclerc wordt tweede en Ferrari pakt P2 bij constructeurs",
+   "summary_nl": "Lewis Hamilton won de Qatar-GP na een teamorder van Ferrari, waarna Charles Leclerc tweede werd. Daarmee verzekert Ferrari zich van de tweede plek in de constructeursstand.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-11-30T17:47:38.742807+00:00",
+   "posted_at": "2026-11-30T07:59:47+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127311617448681971"
+    },
+    {
+     "name": "Formula 1",
+     "url": "https://x.com/F1/status/2127455870015475882"
     }
    ]
   },
@@ -3305,125 +3420,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2126994451465654354"
-    }
-   ]
-  },
-  {
-   "id": "c3817",
-   "headline_nl": "Schaatser Jeroen Janissen krijgt dramatisch nieuws vlak voor zijn trouwdag",
-   "summary_nl": "Schaatser Jeroen Janissen en zijn partner kregen vlak voor hun trouwdag ingrijpend nieuws te horen. Hij beschreef de periode als een moment waarin 'in voor- en tegenspoed' een diepe betekenis kreeg.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-11-29T07:43:26.836486+00:00",
-   "posted_at": "2026-11-29T07:13:00+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2126937455508992021"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126940223556800939"
-    }
-   ]
-  },
-  {
-   "id": "c3816",
-   "headline_nl": "Sánchez treedt af als PSOE-leider na verkiezingsnederlaag; Feijóo klaar voor regering",
-   "summary_nl": "Pedro Sánchez kondigt zijn aftreden aan als leider van de Socialistische Partij na zijn verlies bij de vervroegde verkiezingen. PP en Vox behalen samen een meerderheid en Feijóo staat klaar voor een nieuwe regering.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-11-29T08:13:55.503217+00:00",
-   "posted_at": "2026-11-29T07:10:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126936731924471988"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126949123953692716"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2126953811474264534"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2126951422734352703"
-    }
-   ]
-  },
-  {
-   "id": "c3811",
-   "headline_nl": "SC Heerenveen wint in Sittard en evenaart clubrecord met zesde zege op rij",
-   "summary_nl": "Heerenveen won na een spectaculaire slotfase in Sittard en boekte zijn zesde Eredivisie-zege op rij. Daarmee evenaart de club een clubrecord.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-11-29T16:08:38.172654+00:00",
-   "posted_at": "2026-11-29T06:58:34+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126933823002701993"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127062923713577216"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127065364005560816"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127072383160737983"
-    }
-   ]
-  },
-  {
-   "id": "c3786",
-   "headline_nl": "Feyenoord en Ajax delen de punten in De Klassieker: 1-1",
-   "summary_nl": "De Klassieker in De Kuip eindigde in 1-1. Brandt maakte gelijk voor Feyenoord na een vroege treffer van Ajax, en Feyenoord miste een strafschop van Nacho Ferri.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-11-29T09:29:55.617338+00:00",
-   "posted_at": "2026-11-29T05:36:26+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126913152231014602"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126968681989128355"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126974509575962925"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126991204118036629"
-    }
-   ]
-  },
-  {
-   "id": "c3784",
-   "headline_nl": "Waterkoud, mist en regen: laatste dagen november verlopen winters",
-   "summary_nl": "De laatste dagen van november zijn koud, mistig en nat. Het weer past daarmee in het beeld van een typisch winters einde van de maand.",
-   "rubriek": "Binnenland",
-   "score": 4.45,
-   "verified_at": "2026-11-29T16:39:58.922021+00:00",
-   "posted_at": "2026-11-29T05:36:18+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2126913119284805870"
-    },
-    {
-     "name": "Rijkswaterstaat Verkeersinformatie",
-     "url": "https://x.com/RWSverkeersinfo/status/2127075466624499956"
     }
    ]
   }
