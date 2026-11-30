@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:56:12.811236+00:00",
+ "generated": "2026-11-30T22:11:43.094904+00:00",
  "news": [
   {
    "id": "c4867",
@@ -82,6 +82,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127519338722677022"
+    }
+   ]
+  },
+  {
+   "id": "c4822",
+   "headline_nl": "Sterk 'Super El Niño' verwacht rond de jaarwisseling",
+   "summary_nl": "Een historisch sterke 'Super El Niño' zal naar verwachting rond de jaarwisseling zijn piek bereiken. De effecten op het wereldwijde weer kunnen ook gevolgen hebben voor Europa.",
+   "rubriek": "Buitenland",
+   "score": 3.5,
+   "verified_at": "2026-11-30T22:11:43.094904+00:00",
+   "posted_at": "2026-11-30T19:14:14+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127481345995862432"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127523203606061167"
     }
    ]
   },
@@ -3385,33 +3404,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2127405054449623330"
-    }
-   ]
-  },
-  {
-   "id": "c3935",
-   "headline_nl": "Van Bronckhorst: Zechiël kampte al voor De Klassieker met knieklachten",
-   "summary_nl": "Feyenoord-middenvelder Gjivai Zechiël viel na twintig minuten met knieklachten uit in De Klassieker tegen Ajax (1-1). Trainer Van Bronckhorst zegt dat Zechiël al voorafgaand aan het duel last had van klachten.",
-   "rubriek": "Sport",
-   "score": 4.35,
-   "verified_at": "2026-11-29T14:36:18.529225+00:00",
-   "posted_at": "2026-11-29T14:01:39+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127040294021464409"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127042168070037530"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2127046339834089921"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127100976913924252"
     }
    ]
   }
