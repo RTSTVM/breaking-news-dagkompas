@@ -1,6 +1,25 @@
 {
- "generated": "2026-11-30T15:42:21.819618+00:00",
+ "generated": "2026-11-30T15:58:02.997193+00:00",
  "news": [
+  {
+   "id": "c4631",
+   "headline_nl": "Apple sluit samenwerkingen met grote mediamerken terwijl AI-bedrijven worden aangeklaagd",
+   "summary_nl": "Apple gaat partnerschappen aan met grote mediamerken en lokale nieuwsmedia voor het gebruik van nieuwsinhoud. Dit gebeurt terwijl andere AI-bedrijven juridische procedures krijgen over hun gebruik van nieuws.",
+   "rubriek": "Tech",
+   "score": 3.15,
+   "verified_at": "2026-11-30T15:58:02.997193+00:00",
+   "posted_at": "2026-11-30T15:09:04+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127419650883334352"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127429488292340003"
+    }
+   ]
+  },
   {
    "id": "c4613",
    "headline_nl": "Pochettino: geen keeperwissel, transfers in januari en Mazraoui vertrok met ziekte",
@@ -52,6 +71,29 @@
     {
      "name": "Europese Centrale Bank",
      "url": "https://x.com/ecb/status/2127416828263612425"
+    }
+   ]
+  },
+  {
+   "id": "c4580",
+   "headline_nl": "Coalitiegesprekken in Spanje hangen af van eisen van extreemrechts over migratie",
+   "summary_nl": "De coalitieonderhandelingen in Spanje lopen vast op de migratie-eisen van extreemrechtse partijen. Het succes van de gesprekken hangt daarvan af.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-11-30T15:58:02.997193+00:00",
+   "posted_at": "2026-11-30T14:27:21+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127409149197574434"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2127425353484243004"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127427096456630448"
     }
    ]
   },
@@ -438,6 +480,10 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2127407531433828356"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127429993613361305"
     }
    ]
   },
@@ -3390,52 +3436,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2126930867259859454"
-    }
-   ]
-  },
-  {
-   "id": "c3693",
-   "headline_nl": "Real Madrid verliest van Alavés (1-2) en eindigt reeks van tien zeges",
-   "summary_nl": "Real Madrid struikelde thuis over Alavés, mede door een fout van Dean Huijsen, na een reeks van tien overwinningen op rij. Barcelona kan zondag met een overwinning de koppositie in de titelrace overnemen.",
-   "rubriek": "Sport",
-   "score": 5.05,
-   "verified_at": "2026-11-28T22:05:30.655102+00:00",
-   "posted_at": "2026-11-28T21:55:19+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126797626398130207"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2126797108875501811"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2126811527554498890"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126810630888018304"
-    }
-   ]
-  },
-  {
-   "id": "c3675",
-   "headline_nl": "Trump: SEC wil gebruik van term 'super intelligence' verplicht maken",
-   "summary_nl": "President Trump zegt dat de Securities and Exchange Commission overweegt het gebruik van de term 'super intelligence' verplicht te stellen. Hij zet daarmee zijn poging voort om de benaming van AI-technologie te veranderen.",
-   "rubriek": "Tech",
-   "score": 4.2,
-   "verified_at": "2026-11-29T09:14:47.062584+00:00",
-   "posted_at": "2026-11-28T21:25:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126789511577231488"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126966448245309697"
     }
    ]
   }
