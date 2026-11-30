@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:36:57.412677+00:00",
+ "generated": "2026-11-30T13:52:22.123850+00:00",
  "news": [
   {
    "id": "c4521",
@@ -36,6 +36,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127387527824765012"
+    }
+   ]
+  },
+  {
+   "id": "c4501",
+   "headline_nl": "Targa koopt Kinetik voor 13,3 miljard dollar",
+   "summary_nl": "Het Amerikaanse energiebedrijf Targa neemt Kinetik over voor 13,3 miljard dollar. De overname moet de gasactiviteiten in het Permian-bekken uitbreiden.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-11-30T13:52:22.123850+00:00",
+   "posted_at": "2026-11-30T12:43:58+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127383134714958151"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127396008275390927"
     }
    ]
   },
@@ -301,8 +320,8 @@
   },
   {
    "id": "c4377",
-   "headline_nl": "Moeder Bolle Jos: 'ik wilde al die dure cadeaus niet' in witwaszaak",
-   "summary_nl": "De moeder van Bolle Jos heeft zich uitgelaten over de witwaszaak waarin zij betrokken is. Volgens haar wilde zij de dure cadeaus die zij kreeg niet hebben.",
+   "headline_nl": "OM eist tot 2,5 jaar cel tegen moeder en zus van Bolle Jos voor witwassen",
+   "summary_nl": "Het Openbaar Ministerie eist tot twee en een half jaar cel tegen de moeder en zus van Bolle Jos wegens witwassen. Moeder Bolle Jos zegt eerder dat zij de dure cadeaus niet wilde hebben.",
    "rubriek": "Binnenland",
    "score": 4.2,
    "verified_at": "2026-11-30T11:16:41.789652+00:00",
@@ -315,6 +334,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127356022217932949"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127397610558247180"
     }
    ]
   },
@@ -3429,33 +3452,6 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2126697354573254873"
-    }
-   ]
-  },
-  {
-   "id": "c3525",
-   "headline_nl": "PSV wint ruim van Go Ahead Eagles dankzij Van Bommel en reddingen Kovár",
-   "summary_nl": "PSV heeft ruim gewonnen van Go Ahead Eagles, met doelpunten van Ruben van Bommel en uitblinkende reddingen van doelman Kovár. Hiermee blijft PSV koploper in de Eredivisie.",
-   "rubriek": "Sport",
-   "score": 4.6,
-   "verified_at": "2026-11-28T16:57:52.037749+00:00",
-   "posted_at": "2026-11-28T15:11:28+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126695478343430459"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126717605373231442"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126744445102285308"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126763382124474590"
     }
    ]
   }
