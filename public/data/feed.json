@@ -1,6 +1,25 @@
 {
- "generated": "2026-11-30T13:21:15.263949+00:00",
+ "generated": "2026-11-30T13:36:57.412677+00:00",
  "news": [
+  {
+   "id": "c4521",
+   "headline_nl": "Ivonescimab verslaat Keytruda voor het eerst in directe vergelijking bij longkanker",
+   "summary_nl": "Het experimentele geneesmiddel ivonescimab van Summit Therapeutics presteerde beter dan Keytruda van Merck in een onderzoek naar longkanker buiten China. Het is de eerste keer dat dit middel in een directe vergelijking Keytruda overtreft.",
+   "rubriek": "Tech",
+   "score": 4.9,
+   "verified_at": "2026-11-30T13:36:57.412677+00:00",
+   "posted_at": "2026-11-30T13:08:38+00:00",
+   "sources": [
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2127389340800008259"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127394165960983007"
+    }
+   ]
+  },
   {
    "id": "c4516",
    "headline_nl": "Nederland investeert 18 miljard euro te weinig in energietransitie",
@@ -74,6 +93,14 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2127379841595146318"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127393856425468383"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2127390456783032449"
     }
    ]
   },
@@ -3429,33 +3456,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2126763382124474590"
-    }
-   ]
-  },
-  {
-   "id": "c3502",
-   "headline_nl": "Tientallen doden bij Myanmarese militaire aanvallen, waaronder op een bruiloft",
-   "summary_nl": "Militaire luchtaanvallen in Myanmar hebben volgens de BBC tientallen mensen gedood, onder wie gasten van een bruiloft. Eerder werd het dodental op ongeveer twintig geschat.",
-   "rubriek": "Buitenland",
-   "score": 7.4,
-   "verified_at": "2026-11-28T15:40:36.097549+00:00",
-   "posted_at": "2026-11-28T14:11:27+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126680371630592055"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2126699516858445977"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2126722069714853913"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126798638638604568"
     }
    ]
   }
