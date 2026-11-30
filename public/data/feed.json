@@ -1,6 +1,44 @@
 {
- "generated": "2026-11-30T22:27:09.455230+00:00",
+ "generated": "2026-11-30T22:42:25.711108+00:00",
  "news": [
+  {
+   "id": "c4936",
+   "headline_nl": "Rechter stelt executie van Fort Hood-schutter Nidal Hasan uit",
+   "summary_nl": "Een Amerikaanse rechter heeft de geplande executie van Nidal Hasan, de schutter van de aanslag op de militaire basis Fort Hood, uitgesteld. Hasan werd eerder veroordeeld voor de moordpartij waarbij dertien mensen om het leven kwamen.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-11-30T22:42:25.711108+00:00",
+   "posted_at": "2026-11-30T22:30:13+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127530668187959355"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127531614154502350"
+    }
+   ]
+  },
+  {
+   "id": "c4922",
+   "headline_nl": "VS waarschuwt voor 'verhoogde risico's' door nieuwe Chinese regels voor bedrijven",
+   "summary_nl": "De Amerikaanse overheid waarschuwt dat nieuwe Chinese regels 'verhoogde risico's' opleveren voor bedrijven die in China actief zijn. Het gaat om een officiële waarschuwing aan het bedrijfsleven.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-11-30T22:42:25.711108+00:00",
+   "posted_at": "2026-11-30T22:07:54+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127525053445120331"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127531735713775991"
+    }
+   ]
+  },
   {
    "id": "c4928",
    "headline_nl": "Netflix krijgt speciale anime-hub op startschermen wereldwijd",
@@ -300,6 +338,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2127442575112208826"
+    }
+   ]
+  },
+  {
+   "id": "c4680",
+   "headline_nl": "AI-chipstartup Nuvacore haalt meer dan 200 miljoen dollar op",
+   "summary_nl": "Het AI-chipbedrijf Nuvacore heeft meer dan 200 miljoen dollar opgehaald in een ronde die het bedrijf waardeert op 2,2 miljard dollar. Het geld moet helpen bij het afronden van productontwerp en tests.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-11-30T22:42:25.711108+00:00",
+   "posted_at": "2026-11-30T16:25:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127438790998261943"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127530613544563121"
     }
    ]
   },
@@ -3343,71 +3400,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2127109476465381632"
-    }
-   ]
-  },
-  {
-   "id": "c3961",
-   "headline_nl": "Manuel Neuer verwacht deze zomer te stoppen als keeper van Bayern München",
-   "summary_nl": "Keeper Manuel Neuer verwacht dat zijn tijd bij Bayern München deze zomer eindigt. Hij zegt nu vooral te willen genieten van de tijd die hem nog rest.",
-   "rubriek": "Sport",
-   "score": 4.95,
-   "verified_at": "2026-11-29T16:08:38.172654+00:00",
-   "posted_at": "2026-11-29T14:52:03+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127052979588968507"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2127065373841240558"
-    }
-   ]
-  },
-  {
-   "id": "c3954",
-   "headline_nl": "Thibau Nys wint dominant wereldbekerveldrijden in Tábor",
-   "summary_nl": "Thibau Nys heeft de wereldbekerwedstrijd veldrijden in Tábor met overmacht gewonnen. Del Grosso had een off-day.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-11-29T15:07:01.766131+00:00",
-   "posted_at": "2026-11-29T14:38:52+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2127049659277320521"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2127056519476736339"
-    },
-    {
-     "name": "Sporza",
-     "url": "https://x.com/sporza/status/2127053524643074438"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2127062254243995978"
-    }
-   ]
-  },
-  {
-   "id": "c3951",
-   "headline_nl": "Obligaties opkomende markten blijven stabiel tijdens AI-uitverkoop op beurzen",
-   "summary_nl": "Obligaties van opkomende markten, die normaal het zwaarst lijden bij beursdalingen, blijven juist stabiel tijdens de AI-uitverkoop. Die uitverkoop zorgt wereldwijd voor sterke schommelingen op de financiële markten.",
-   "rubriek": "Economie",
-   "score": 5.2,
-   "verified_at": "2026-11-30T00:21:57.815243+00:00",
-   "posted_at": "2026-11-29T14:35:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127048718037708811"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2127191304358473880"
     }
    ]
   }
