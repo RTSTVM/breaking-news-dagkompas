@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T17:16:13.896845+00:00",
+ "generated": "2026-11-30T17:32:00.061330+00:00",
  "news": [
   {
    "id": "c4699",
@@ -25,6 +25,44 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2127442575112208826"
+    }
+   ]
+  },
+  {
+   "id": "c4660",
+   "headline_nl": "Frenkie de Jong komt naar verluidt dit jaar niet meer in actie",
+   "summary_nl": "De Telegraaf meldt dat Frenkie de Jong dit jaar niet meer in actie komt, na een eerder gemelde spierblessure. Een officiële bevestiging van club of speler is nog niet bekend.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-11-30T17:32:00.061330+00:00",
+   "posted_at": "2026-11-30T15:47:56+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127431511142174759"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127450221999206822"
+    }
+   ]
+  },
+  {
+   "id": "c4639",
+   "headline_nl": "Cyberaanval op Britse pensioenafdeling was 'AI-ondersteund', zegt Burnham",
+   "summary_nl": "Britse premier Burnham stelt dat de cyberaanval op de pensioenafdeling van de overheid door AI is mogelijk gemaakt. Het is nog onduidelijk welke gegevens zijn getroffen.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-11-30T17:32:00.061330+00:00",
+   "posted_at": "2026-11-30T15:31:52+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127425386787008669"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127451389051777195"
     }
    ]
   },
@@ -3386,56 +3424,6 @@
     {
      "name": "Rijkswaterstaat Verkeersinformatie",
      "url": "https://x.com/RWSverkeersinfo/status/2127075466624499956"
-    }
-   ]
-  },
-  {
-   "id": "c3780",
-   "headline_nl": "Ruim 2.000 migranten sinds vrijdag per boot naar Kreta gekomen",
-   "summary_nl": "Sinds vrijdag zijn volgens Griekse autoriteiten ongeveer 2.000 migranten per boot op Kreta aangekomen. Eerder redde de kustwacht al duizend mensen van boten bij het eiland.",
-   "rubriek": "Buitenland",
-   "score": 5.45,
-   "verified_at": "2026-11-29T14:20:58.876401+00:00",
-   "posted_at": "2026-11-29T05:16:58+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2126908253489537403"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127040340825632820"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127095259293241641"
-    }
-   ]
-  },
-  {
-   "id": "c3771",
-   "headline_nl": "Beach Boys-medeoprichter Mike Love overleden op 85-jarige leeftijd",
-   "summary_nl": "Mike Love, medeoprichter van The Beach Boys en medeschrijver van hun hits, is op 85-jarige leeftijd overleden. Meerdere Amerikaanse media melden het overlijden.",
-   "rubriek": "Cultuur en leven",
-   "score": 5.95,
-   "verified_at": "2026-11-29T05:26:06.833891+00:00",
-   "posted_at": "2026-11-29T04:12:31+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2126892032778240471"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2126893741093064804"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126902995371634740"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2126912790430720269"
     }
    ]
   }
