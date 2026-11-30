@@ -1,6 +1,25 @@
 {
- "generated": "2026-11-30T23:28:05.222575+00:00",
+ "generated": "2026-11-30T23:43:35.301942+00:00",
  "news": [
+  {
+   "id": "c4950",
+   "headline_nl": "Senaatscommissie stemt unaniem voor benoeming twee CFTC-commissarissen",
+   "summary_nl": "De Senaatscommissie voor landbouw heeft unaniem ingestemd met de benoeming van Nathan Anonick (R) en Matthew Rowland (D) tot commissaris van de termijnmarkttoezichthouder CFTC. Hun benoeming gaat nu naar de voltallige Senaat.",
+   "rubriek": "Economie",
+   "score": 4.6,
+   "verified_at": "2026-11-30T23:43:35.301942+00:00",
+   "posted_at": "2026-11-30T23:09:59+00:00",
+   "sources": [
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2127540676455698735"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127541973917553063"
+    }
+   ]
+  },
   {
    "id": "c4936",
    "headline_nl": "Rechter stelt executie van Fort Hood-schutter Nidal Hasan uit",
@@ -21,6 +40,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127539852157579334"
+    }
+   ]
+  },
+  {
+   "id": "c4939",
+   "headline_nl": "Trump Media verkoopt bitcoin om schuld van 1 miljard dollar af te lossen",
+   "summary_nl": "Trump Media heeft bitcoin verkocht om een schuld van ruim 1 miljard dollar af te lossen, meldt de Financial Times. Eerder was al bekend dat het bedrijf 450 miljoen dollar ophaalde met bitcoin voor dit doel.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-11-30T23:43:35.301942+00:00",
+   "posted_at": "2026-11-30T22:29:49+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2127530565197070482"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127545338252681307"
     }
    ]
   },
@@ -985,6 +1023,25 @@
    ]
   },
   {
+   "id": "c4519",
+   "headline_nl": "Verzekeraar Pacific Blue Cross onderzoekt cyberaanval",
+   "summary_nl": "Zorgverzekeraar Pacific Blue Cross onderzoekt een mogelijke cyberaanval op zijn systemen. Het is nog onduidelijk welke gegevens zijn getroffen.",
+   "rubriek": "Tech",
+   "score": 4.8,
+   "verified_at": "2026-11-30T23:43:35.301942+00:00",
+   "posted_at": "2026-11-30T13:09:15+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2127389495175651453"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127545479885893865"
+    }
+   ]
+  },
+  {
    "id": "c4521",
    "headline_nl": "Ivonescimab verslaat Keytruda voor het eerst in directe vergelijking bij longkanker",
    "summary_nl": "Het experimentele geneesmiddel ivonescimab van Summit Therapeutics presteerde beter dan Keytruda van Merck in een onderzoek naar longkanker buiten China. Het is de eerste keer dat dit middel in een directe vergelijking Keytruda overtreft.",
@@ -1149,6 +1206,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127455187803443317"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127541522560135439"
     }
    ]
   },
@@ -3315,83 +3376,6 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2127078821509878040"
-    }
-   ]
-  },
-  {
-   "id": "c3972",
-   "headline_nl": "Michael van Gerwen wint van Jonny Clayton (10-8) en bereikt PC Finals-halve finale",
-   "summary_nl": "Michael van Gerwen heeft in de kwartfinale van de PC Finals Jonny Clayton verslagen met 10-8. Na een 2-0 achterstand van Clayton bereikt de Nederlander de halve finale.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-11-29T16:39:58.922021+00:00",
-   "posted_at": "2026-11-29T15:24:42+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2127061193751765096"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2127071612436443196"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2127070310692225095"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127076760818733512"
-    }
-   ]
-  },
-  {
-   "id": "c3968",
-   "headline_nl": "Antonelli wint GP Qatar; Russell tweede, Verstappen zeker tweede in WK-stand",
-   "summary_nl": "Kimi Antonelli won de Grand Prix van Qatar voor Russell en Piastri. Verstappen is door de uitslag zeker tweede in het WK-klassement, 34 punten voor Russell.",
-   "rubriek": "Sport",
-   "score": 5.85,
-   "verified_at": "2026-11-29T15:53:04.576461+00:00",
-   "posted_at": "2026-11-29T15:24:21+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127061575798329810"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2127063459896721872"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2127061969761181958"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2127061108473397258"
-    }
-   ]
-  },
-  {
-   "id": "c3965",
-   "headline_nl": "Lichaam Franse minister na bijna 50 jaar opgegraven; mogelijk geen zelfdoding",
-   "summary_nl": "Het lichaam van een Franse minister is na bijna vijftig jaar opgegraven om de doodsoorzaak opnieuw te onderzoeken. Er is nu een mogelijkheid dat het geen zelfdoding was.",
-   "rubriek": "Buitenland",
-   "score": 4.35,
-   "verified_at": "2026-11-29T20:32:19.757831+00:00",
-   "posted_at": "2026-11-29T15:06:38+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127056647604347153"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2127137311741620662"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127183349810688385"
     }
    ]
   }
