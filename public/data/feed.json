@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:33:35.664133+00:00",
+ "generated": "2026-11-30T09:49:04.151877+00:00",
  "news": [
   {
    "id": "c4347",
@@ -381,6 +381,29 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2127257668716781954"
+    }
+   ]
+  },
+  {
+   "id": "c4138",
+   "headline_nl": "Olieprijs op weg naar eerste maandelijkse daling sinds juni door onenigheid bij OPEC+",
+   "summary_nl": "De olieprijs is op weg naar de eerste maandelijkse daling sinds juni, nadat er scheuren zijn ontstaan tijdens een OPEC+-vergadering. Zorgen over het aanbod kunnen de prijzen nog steunen.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-11-30T09:49:04.151877+00:00",
+   "posted_at": "2026-11-30T01:24:51+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2127212226096312576"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2127323076157145483"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127335262099255416"
     }
    ]
   },
@@ -3481,25 +3504,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2126766035374329975"
-    }
-   ]
-  },
-  {
-   "id": "c3340",
-   "headline_nl": "Nieuwe biografie Jaap Stam: van bang jongetje uit Kampen tot topverdediger",
-   "summary_nl": "Er verschijnt een nieuwe biografie over oud-verdediger Jaap Stam, die opgroeide in Kampen en uitgroeide tot een gevreesde topverdediger. Stam vertelt daarin onder meer dat hij niet aan Feyenoord had moeten beginnen.",
-   "rubriek": "Sport",
-   "score": 3.3,
-   "verified_at": "2026-11-28T10:17:06.274150+00:00",
-   "posted_at": "2026-11-28T08:05:08+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126588186692661506"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126616273844912428"
     }
    ]
   }
