@@ -1,6 +1,25 @@
 {
- "generated": "2026-11-30T12:18:44.361138+00:00",
+ "generated": "2026-11-30T12:34:27.751520+00:00",
  "news": [
+  {
+   "id": "c4456",
+   "headline_nl": "Netanyahu zou Eisenkot hebben gevraagd in te stemmen met directe aanval op Iran",
+   "summary_nl": "Volgens The Times of Israel probeerde Netanyahu de oppositieleider te overtuigen van een onmiddellijke Iran-aanval. Het kantoor van de premier ontkent dit.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "verified_at": "2026-11-30T12:34:27.751520+00:00",
+   "posted_at": "2026-11-30T12:02:35+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2127372719926968420"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2127377458357760213"
+    }
+   ]
+  },
   {
    "id": "c4459",
    "headline_nl": "Autocontrole op A15 levert ruim 42.000 illegale erectiepillen op",
@@ -36,6 +55,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127368331027972200"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127374859617370413"
     }
    ]
   },
@@ -231,6 +254,25 @@
    ]
   },
   {
+   "id": "c4376",
+   "headline_nl": "Trump bevestigt NAVO-verdedigingsgarantie in telefoongesprek met Poolse president",
+   "summary_nl": "Donald Trump heeft in een telefoongesprek met de Poolse president Karol Nawrocki de Amerikaanse steun voor de wederzijdse verdedigingsverplichting binnen de NAVO bevestigd. Het gesprek komt op een moment dat de veiligheid in Europa hoog op de agenda staat.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-11-30T12:34:27.751520+00:00",
+   "posted_at": "2026-11-30T09:55:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127340639796744529"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2127374887513968818"
+    }
+   ]
+  },
+  {
    "id": "c4359",
    "headline_nl": "Wolters Kluwer onderzoekt mogelijke megahack",
    "summary_nl": "Wolters Kluwer onderzoekt een mogelijke grootschalige hack van zijn systemen. Het is nog onduidelijk welke gegevens er eventueel zijn buitgemaakt.",
@@ -284,6 +326,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2127348695976849434"
+    }
+   ]
+  },
+  {
+   "id": "c4356",
+   "headline_nl": "Iraanse rial zakt naar recordlaagste stand van meer dan 3 miljoen per dollar",
+   "summary_nl": "De Iraanse munt is op zondag gedaald tot een recordlaag van ruim 3 miljoen rial per dollar. De daling laat zien hoe sterk de Amerikaanse marineblokkade de Iraanse economie onder druk zet.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-11-30T12:34:27.751520+00:00",
+   "posted_at": "2026-11-30T09:30:14+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127334377042391500"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127375086135173518"
     }
    ]
   },
@@ -859,6 +920,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127352603042283555"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127376370036621440"
     }
    ]
   },
@@ -3403,75 +3468,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2126708642569183564"
-    }
-   ]
-  },
-  {
-   "id": "c3485",
-   "headline_nl": "Macy's Thanksgiving Parade keert na historisch uitstel terug voor 100e editie",
-   "summary_nl": "De Macy's Thanksgiving Parade in New York werd voor het eerst in de geschiedenis uitgesteld door regen en wind. De parade keert nu terug voor de 100e editie.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.2,
-   "verified_at": "2026-11-28T17:13:24.986481+00:00",
-   "posted_at": "2026-11-28T13:51:21+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2126675316496277751"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2126677576802345096"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2126694377036906998"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2126723008391688566"
-    }
-   ]
-  },
-  {
-   "id": "c3470",
-   "headline_nl": "WLFI-token keldert meer dan 50%; World Liberty zegt geen WLFI-tokens verkocht te hebben",
-   "summary_nl": "World Liberty Financial zegt dat het de afgelopen 24 uur getreasuurde ETH en mETH heeft verkocht om schulden af te lossen, niet WLFI-tokens. De liquidatieprijs van het WLFI-onderpand daalde intussen bijna 70%, tot 0,00631 dollar.",
-   "rubriek": "Economie",
-   "score": 4.85,
-   "verified_at": "2026-11-28T21:50:04.972298+00:00",
-   "posted_at": "2026-11-28T13:22:41+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2126668099843727788"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2126790600825413817"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2126871663488987320"
-    }
-   ]
-  },
-  {
-   "id": "c3458",
-   "headline_nl": "Villeneuve: nieuwe James Bond-film blijft 'onverontschuldigd' in stijl",
-   "summary_nl": "Regisseur Denis Villeneuve zegt dat zijn aangekondigde Bond-reboot niet afwijkt van de 'onverontschuldigde' kenmerken van het personage. Hij liet dit weten in een interview met The Hollywood Reporter.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-11-28T15:24:55.960959+00:00",
-   "posted_at": "2026-11-28T13:00:21+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2126662480105558486"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126692972653621353"
     }
    ]
   }
