@@ -1,6 +1,33 @@
 {
- "generated": "2026-11-30T14:55:07.718109+00:00",
+ "generated": "2026-11-30T15:10:36.671882+00:00",
  "news": [
+  {
+   "id": "c4579",
+   "headline_nl": "Lagarde: ECB houdt rente ongewijzigd en ziet inflatie oplopen door energieprijzen",
+   "summary_nl": "Lagarde zegt in het Europees Parlement dat de ECB de rente ongewijzigd heeft gelaten na verhogingen in juni en september. Zij waarschuwt dat de inflatie stijgt door aanhoudende energieprijzen en dat de risico's onzeker blijven.",
+   "rubriek": "Economie",
+   "score": 5.6,
+   "verified_at": "2026-11-30T15:10:36.671882+00:00",
+   "posted_at": "2026-11-30T14:29:51+00:00",
+   "sources": [
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2127409778947498323"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2127414406883749944"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127418656229380298"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2127416828263612425"
+    }
+   ]
+  },
   {
    "id": "c4563",
    "headline_nl": "Sarkozy veroordeeld tot vijf jaar cel wegens criminele samenspanning Libische campagne",
@@ -269,6 +296,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127379684329398505"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2127415412346458399"
     }
    ]
   },
@@ -881,6 +912,25 @@
    ]
   },
   {
+   "id": "c4245",
+   "headline_nl": "Nederlands vrouwenelftal begint dinsdag aan laatste horde voor WK-plaatsing",
+   "summary_nl": "Het Nederlands vrouwenelftal start op dinsdag 1 december aan de laatste kwalificatiehorde voor het WK. Een plaats op het WK is nog niet zeker.",
+   "rubriek": "Sport",
+   "score": 4.15,
+   "verified_at": "2026-11-30T15:10:36.671882+00:00",
+   "posted_at": "2026-11-30T06:09:45+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127283923701174426"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127417568516571379"
+    }
+   ]
+  },
+  {
    "id": "c4226",
    "headline_nl": "Drie doden bij aanrijding tussen taxi en personenauto op N381",
    "summary_nl": "Bij een aanrijding tussen een taxi en een personenauto op de N381 zijn drie mensen om het leven gekomen. De politie heeft de toedracht nog niet bevestigd.",
@@ -1326,6 +1376,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127294438430941347"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127415797303984349"
     }
    ]
   },
@@ -3386,44 +3440,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2126770931498385722"
-    }
-   ]
-  },
-  {
-   "id": "c3612",
-   "headline_nl": "Megarazzia met ruim duizend agenten bij Dynamo Dresden; harde kern omsingeld",
-   "summary_nl": "Ruim duizend agenten voerden een grootschalige actie uit in en rond het stadion van Dynamo Dresden. Honderden leden van de harde kern zouden zijn omsingeld, een groep die volgens De Telegraaf een criminele bende zou zijn.",
-   "rubriek": "Sport",
-   "score": 5.4,
-   "verified_at": "2026-11-28T18:46:07.401499+00:00",
-   "posted_at": "2026-11-28T18:09:15+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2126740219882041762"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126746911390503134"
-    }
-   ]
-  },
-  {
-   "id": "c3610",
-   "headline_nl": "Zelensky tekent decreet dat berichtgeving over aanvallen op infrastructuur beperkt",
-   "summary_nl": "President Zelensky heeft een decreet getekend waarin winterbeschermingsmaatregelen van de veiligheidsraad zijn goedgekeurd. Het decreet bevat ook de opdracht om berichtgeving over schade aan kritieke infrastructuur en reparatieschema's te verbieden.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-11-28T18:30:43.858777+00:00",
-   "posted_at": "2026-11-28T18:05:13+00:00",
-   "sources": [
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/ChristopherJM/status/2126739204830810256"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2126744269285405105"
     }
    ]
   }
