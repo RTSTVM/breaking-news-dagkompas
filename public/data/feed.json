@@ -1,6 +1,25 @@
 {
- "generated": "2026-11-30T21:40:40.413493+00:00",
+ "generated": "2026-11-30T21:56:12.811236+00:00",
  "news": [
+  {
+   "id": "c4867",
+   "headline_nl": "Damien Bertrand wordt nieuwe topman van Louis Vuitton binnen LVMH",
+   "summary_nl": "LVMH heeft Damien Bertrand benoemd tot chief executive van Louis Vuitton. Het is onderdeel van een bredere reorganisatie bij het grootste merk van de groep, dat kampt met minder vraag uit China.",
+   "rubriek": "Economie",
+   "score": 4.7,
+   "verified_at": "2026-11-30T21:56:12.811236+00:00",
+   "posted_at": "2026-11-30T20:20:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127497941870956572"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127518156746854558"
+    }
+   ]
+  },
   {
    "id": "c4864",
    "headline_nl": "Ex-premier Olmert plukt olijven met Palestijnen uit protest tegen 'Joodse terreur'",
@@ -40,6 +59,29 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2127489125230002269"
+    }
+   ]
+  },
+  {
+   "id": "c4821",
+   "headline_nl": "Zelensky overlegt in Kyiv met NAVO-commandant en EU over veiligheidsgaranties",
+   "summary_nl": "Zelensky sprak in Kyiv met een NAVO-commandant en EU-functionarissen over veiligheidsgaranties voor Oekraïne, als onderdeel van gesprekken met Amerikaanse gezanten. Hij kondigde aan dat de teams de komende weken een topontmoeting tussen Oekraïne en de VS moeten voorbereiden.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-11-30T21:56:12.811236+00:00",
+   "posted_at": "2026-11-30T19:15:49+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2127481748820787437"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2127481746744615254"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127519338722677022"
     }
    ]
   },
@@ -1911,6 +1953,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127513642430246915"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2127518198710907272"
     }
    ]
   },
@@ -3366,60 +3412,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2127100976913924252"
-    }
-   ]
-  },
-  {
-   "id": "c3933",
-   "headline_nl": "Italië wint Davis Cup voor vierde keer op rij en verslaat Spanje in finale",
-   "summary_nl": "Italië heeft de Davis Cup gewonnen door Spanje met 2-1 te verslaan. Musetti en Vavassori wonnen het beslissende dubbelspel met 6-2, 7-5.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-11-29T14:36:18.529225+00:00",
-   "posted_at": "2026-11-29T13:36:28+00:00",
-   "sources": [
-    {
-     "name": "José Morgado",
-     "url": "https://x.com/josemorgado/status/2127033957661196532"
-    },
-    {
-     "name": "ATP Tour",
-     "url": "https://x.com/atptour/status/2127044802558472489"
-    },
-    {
-     "name": "José Morgado",
-     "url": "https://x.com/josemorgado/status/2127056488644706407"
-    },
-    {
-     "name": "ATP Tour",
-     "url": "https://x.com/atptour/status/2127054471314149429"
-    }
-   ]
-  },
-  {
-   "id": "c3925",
-   "headline_nl": "Partijen Bennet en Eisenkot kunnen maandag coalitieakkoord sluiten",
-   "summary_nl": "Volgens Haaretz kunnen de partijen van Bennet en Eisenkot maandag een coalitieovereenkomst bereiken. Dat zou een belangrijke stap zijn in de vorming van een nieuwe Israëlische regering.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-11-29T16:55:26.894434+00:00",
-   "posted_at": "2026-11-29T13:15:09+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2127028591326036177"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127076968843591882"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2127156938328744003"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2127270182682804661"
     }
    ]
   }
