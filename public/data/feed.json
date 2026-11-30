@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T20:07:53.424107+00:00",
+ "generated": "2026-11-30T20:23:19.144435+00:00",
  "news": [
   {
    "id": "c4828",
@@ -55,6 +55,10 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2127477517363888142"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127494678073512436"
     }
    ]
   },
@@ -124,6 +128,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2127485344903844219"
+    }
+   ]
+  },
+  {
+   "id": "c4704",
+   "headline_nl": "OM onderzoekt of Destinus strafbare feiten heeft gepleegd",
+   "summary_nl": "Het Openbaar Ministerie bekijkt of het Nederlandse defensiebedrijf Destinus strafbare feiten heeft gepleegd. Het onderzoek staat in een beginfase.",
+   "rubriek": "Binnenland",
+   "score": 5.15,
+   "verified_at": "2026-11-30T20:23:19.144435+00:00",
+   "posted_at": "2026-11-30T16:45:08+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2127443825878511912"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127496058498400599"
     }
    ]
   },
@@ -542,6 +565,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2127489322567831788"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2127494633022271859"
     }
    ]
   },
@@ -1421,6 +1448,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2127473538781044903"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127495836758425823"
     }
    ]
   },
@@ -3381,33 +3412,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2127068733885550908"
-    }
-   ]
-  },
-  {
-   "id": "c3900",
-   "headline_nl": "Duterte ontkent schuld op eerste dag ICC-proces in Den Haag",
-   "summary_nl": "Ex-president Duterte van de Filipijnen heeft op de eerste dag van zijn proces bij het Internationaal Strafhof in Den Haag elke schuld ontkend. Hij wordt verdacht van moorden tijdens de drugsoorlog.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-11-29T21:03:08.469572+00:00",
-   "posted_at": "2026-11-29T12:21:20+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127015050162344267"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127144458202587594"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2127178875603918980"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127221151923388533"
     }
    ]
   }
