@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T15:26:31.784477+00:00",
+ "generated": "2026-11-30T15:42:21.819618+00:00",
  "news": [
   {
    "id": "c4613",
@@ -103,8 +103,8 @@
   },
   {
    "id": "c4563",
-   "headline_nl": "Sarkozy veroordeeld tot vijf jaar cel wegens criminele samenspanning Libische campagne",
-   "summary_nl": "Oud-president Nicolas Sarkozy is veroordeeld tot vijf jaar onvoorwaardelijke gevangenisstraf wegens criminele samenwerking bij de Libische campagnefinanciering. Het hof oordeelde dat hij betrokken was bij een samenspanning rond geld uit Libië.",
+   "headline_nl": "Hof bevestigt veroordeling Sarkozy in Libische zaak; hij hoeft niet meteen de cel in",
+   "summary_nl": "Het hof van beroep bevestigt de veroordeling van Nicolas Sarkozy wegens criminele samenspanning in de Libische campagne. Hij gaat echter niet direct terug de gevangenis in.",
    "rubriek": "Buitenland",
    "score": 7.15,
    "verified_at": "2026-11-30T14:39:26.128154+00:00",
@@ -121,6 +121,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127412688397426938"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2127425136676552823"
     }
    ]
   },
@@ -572,6 +576,29 @@
    ]
   },
   {
+   "id": "c4401",
+   "headline_nl": "Sky haalt eerste YouTube-chief binnen",
+   "summary_nl": "Sky heeft een eerste YouTube-chief aangesteld. De omroep versterkt daarmee zijn positie op het platform.",
+   "rubriek": "Tech",
+   "score": 2.2,
+   "verified_at": "2026-11-30T15:42:21.819618+00:00",
+   "posted_at": "2026-11-30T10:12:01+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127344894322843945"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127356751867740585"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2127425665641144828"
+    }
+   ]
+  },
+  {
    "id": "c4383",
    "headline_nl": "RuneScape-ontwikkelaar meldt datalek en waarschuwt spelers wachtwoorden te wijzigen",
    "summary_nl": "De ontwikkelaar van RuneScape heeft een datalek bekendgemaakt en roept spelers op hun wachtwoorden te veranderen. Het is nog niet duidelijk hoeveel accounts zijn getroffen.",
@@ -890,8 +917,8 @@
   },
   {
    "id": "c4260",
-   "headline_nl": "Quincy Promes biedt excuses aan tijdens hoger beroep",
-   "summary_nl": "Quincy Promes heeft in een verklaring tijdens het hoger beroep excuses aangeboden. De zaak wordt verder behandeld in de rechtbank.",
+   "headline_nl": "Promes zegt neef uit angst te hebben gestoken; taps tonen ander beeld",
+   "summary_nl": "Quincy Promes zegt de neef uit angst te hebben gestoken, maar taps die in de rechtszaak worden getoond schetsen volgens NU.nl een ander beeld. Promes bood eerder excuses aan tijdens het hoger beroep.",
    "rubriek": "Sport",
    "score": 4.45,
    "verified_at": "2026-11-30T08:47:00.951967+00:00",
@@ -3409,33 +3436,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2126966448245309697"
-    }
-   ]
-  },
-  {
-   "id": "c3679",
-   "headline_nl": "Gradus Kraus wint van Adam Deines en pakt tweede Europese bokstitel",
-   "summary_nl": "Gradus Kraus heeft in twee ronden gewonnen van Adam Deines en bezit nu twee Europese bokstitels. Bij de opkomst van de bokspartij danste hij met zijn dochter op muziek van Frenna.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-11-28T21:34:39.405118+00:00",
-   "posted_at": "2026-11-28T21:16:35+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126787361929355610"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2126788697970335861"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126789828486295956"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126794876054274422"
     }
    ]
   }
