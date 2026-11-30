@@ -1,6 +1,112 @@
 {
- "generated": "2026-11-30T11:00:48.056430+00:00",
+ "generated": "2026-11-30T11:06:48.670165+00:00",
  "articles": [
+  {
+   "id": "c4398",
+   "headline": "Wout van Aert doet mee aan WK veldrijden, Van der Poel nog onzeker",
+   "rubriek": "Sport",
+   "lead": "Wout van Aert start op het WK veldrijden. Of Mathieu van der Poel ook aan de start verschijnt, is nog niet duidelijk.",
+   "body": "Wout van Aert doet mee aan het WK veldrijden. Dat is het nieuws van de dag in de wereld van het veldrijden.\n\nOver de deelname van Mathieu van der Poel bestaat nog onduidelijkheid. Of hij naar het WK gaat, staat nog niet vast.",
+   "published_at": "2026-11-30T10:12:37+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127347070331654575"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2127345043228766287"
+    }
+   ],
+   "image": null,
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T11:05:55.341649+00:00"
+  },
+  {
+   "id": "c4383",
+   "headline": "RuneScape-ontwikkelaar meldt datalek en waarschuwt spelers wachtwoorden te wijzigen",
+   "rubriek": "Tech",
+   "lead": "Jagex, de maker van RuneScape, is gehackt. Aanvallers kregen toegang tot e-mailadressen, gehashte wachtwoorden en gegevens over toegangstokens. Spelers moeten hun wachtwoord wijzigen.",
+   "body": "Jagex zag dit weekend onbevoegde toegang tot sommige van zijn systemen. Het Britse bedrijf haalde de inlogservers direct offline om spelersaccounts te beschermen. Inmiddels draaien de servers weer en is het spel weer bereikbaar.\n\nVolgens Jagex kunnen de aanvallers bij e-mailadressen, informatie over authenticatietokens en gehashte wachtwoorden zijn gekomen. Bij hashing is een wachtwoord met een wiskundige methode omgezet in een reeks tekens, zodat het origineel niet direct leesbaar is. Jagex zegt dat de wachtwoorden zeer moeilijk te kraken zijn, maar maakt niet bekend welke methode is gebruikt. Uit vervolgonderzoek bleek geen sprake van gelekte spelvoortgang, betaalgegevens of andere gevoelige informatie.\n\nAlle authenticatietokens zijn gereset. Spelers die tweefactorauthenticatie gebruiken, ontvangen hun verificatiecode bij de volgende login per e-mail, op het adres dat bij hun Jagex-account hoort. Wie weer een authenticatieapp wil gebruiken, zoals Google Authenticator of Microsoft Authenticator, kan die opnieuw koppelen via de accountinstellingen op de RuneScape-website.\n\nJagex raadt spelers aan hun wachtwoord uit voorzorg te veranderen. Wie hetzelfde wachtwoord bij andere diensten gebruikt, doet er goed aan dat daar ook aan te passen. Ook waarschuwt het bedrijf voor phishing, omdat de gelekte e-mailadressen in handen van criminelen kunnen zijn. \"Neem niets zomaar voor waar aan\", luidt het advies. Bij twijfel kunnen spelers het best direct naar de officiële website gaan en daar hun account beheren. Eerder zijn RuneScape-spelers al doelwit geweest van phishing met nepinlogpagina's.\n\nSpelers krijgen een tegemoetkoming voor de verloren speeltijd, een zogeheten Make Good. Jagex laat deze week weten hoe die eruitziet.",
+   "published_at": "2026-11-30T10:10:30+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2127344512179556372"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127352266516537551"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4383.jpg",
+    "credit": "BleepingComputer",
+    "credit_url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T11:06:05.908900+00:00"
+  },
+  {
+   "id": "c4378",
+   "headline": "Bitcoin op weg naar grootste maandverlies in vier jaar; acht weken op rij lager",
+   "rubriek": "Economie",
+   "lead": "Bitcoin staat op koers voor het grootste maandverlies in vier jaar. In november verdween meer dan 350 miljard dollar aan marktwaarde, en de koers staat inmiddels acht weken op rij lager.",
+   "body": "Bitcoin noteerde maandagochtend rond 59.200 dollar. Dat is 23 procent lager dan aan het begin van de maand. Het is daarmee de slechtste maand sinds juni 2022.\n\nOok de reeks van acht verliesweken op rij is opvallend. Zo'n lange neergaande reeks was er voor het laatst in 2022.\n\nIn totaal ging er in november meer dan 350 miljard dollar aan marktwaarde verloren.",
+   "published_at": "2026-11-30T10:07:16+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127343699549966337"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127351970067267933"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4378.jpg",
+    "credit": "Decrypt",
+    "credit_url": "https://x.com/DecryptMedia/status/2127343699549966337",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T11:06:11.658525+00:00"
+  },
+  {
+   "id": "c4352",
+   "headline": "Knesset-commissie stemt in met intrekking van wet die bevoegdheden procureur-generaal beperkt",
+   "rubriek": "Buitenland",
+   "lead": "Een commissie van de Israëlische Knesset heeft ingestemd met het voorstel om de wet in te trekken die de bevoegdheden van de procureur-generaal beperkt. Het voorstel moet nog verder door het parlement.",
+   "body": "Het panel zette het voorstel om de wet te schrappen een stap vooruit. De wet beperkt de macht van de procureur-generaal. Pas als het parlement ook instemt, kan de intrekking van kracht worden.\n\nDe Knesset staat volgens de berichten op het punt te stemmen over de intrekking van twee wetten uit de omstreden justitiehervorming van premier Benjamin Netanyahu. De wet over de procureur-generaal is er een van.",
+   "published_at": "2026-11-30T09:32:08+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2127334858523553922"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2127353231948824596"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/9623142/pexels-photo-9623142.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "raksasok heng",
+    "credit_url": "https://www.pexels.com/@raksasok-heng-10957066",
+    "pexels_id": 9623142,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T11:06:15.799632+00:00"
+  },
   {
    "id": "c4360",
    "headline": "Duitse journalisten met knuppels aangevallen door kolonisten op Westelijke Jordaanoever",
@@ -244,6 +350,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T10:35:03.938824+00:00"
+  },
+  {
+   "id": "c4227",
+   "headline": "Jensen Huang verschijnt voor Amerikaans Congres over Nvidia",
+   "rubriek": "Tech",
+   "lead": "Nvidia-topman Jensen Huang verschijnt deze week voor het Amerikaanse Congres. Dinsdag volgt een besloten verhoor in het Huis van Afgevaardigden, donderdag onder ede in de Senaat.",
+   "body": "Huang legde op 12 november zijn functie neer, maar keerde elf dagen later terug als topman van Nvidia. Het Congres wil nu antwoorden over de gebeurtenissen die de markten in beroering brachten en zorgen over de nationale veiligheid opriepen. Het onderzoek draait vooral om Megaspeed, een in Singapore gevestigde klant van Nvidia en de grootste afnemer van de chips van het bedrijf in Zuidoost-Azië.\n\nDe kernzorg is dat Megaspeed geavanceerde chips naar China zou hebben doorgesluisd en zo de Amerikaanse exportbeperkingen zou hebben omzeild. Die beperkingen gelden sinds 2022. Huang zelf noemde ze eerder contraproductief. Politici willen weten wat hij wist en welke stappen hij zette. Volgens Nvidia is er geen bewijs dat de nationale veiligheid in gevaar kwam.\n\nDinsdag verschijnt Huang achter gesloten deuren voor drie Huiscommissies: Inlichtingen, China en Buitenlandse Zaken. Democraat Jim Himes wil weten welke informatie van Huang naar een voormalig topvrouw van Megaspeed ging en welke invloed de andere kant op werkte. Zo wil hij inschatten hoe groot het risico was. Democraat Ro Khanna zegt dat het doorsluizen van chips naar Chinese datacenters een flagrante overtreding zou zijn, maar benadrukt eerst alle feiten te willen kennen.\n\nDonderdag volgt een openbaar verhoor onder ede door de bankencommissie van de Senaat. Republikeins senator Dave McCormick wil drie dingen weten: zijn er wetten overtreden, is de nationale veiligheid in gevaar gekomen, en zijn de regels van het ministerie van Handel omzeild, bijvoorbeeld via toegang op afstand.\n\nHuang staat onder druk. Nvidia zelf, de Amerikaanse autoriteiten (naar Megaspeed) en de FBI (naar Huang) doen onderzoek. De raad van bestuur zegt dat Huangs terugkeer in het belang is van aandeelhouders, medewerkers en klanten. Het bestuur kreeg naar eigen zeggen input van hoge niveaus binnen de Amerikaanse overheid. Huang bood excuses aan zijn personeel aan en zei 'verschrikkelijke fouten' te hebben gemaakt.\n\nPresident Donald Trump drong aan op zijn terugkeer. 'Zonder Jensen zou het niet hetzelfde bedrijf zijn', zei hij zondag. Ook Republikeinen in het Congres eisen toezicht op Huang. In januari krijgen de Democraten de meerderheid in beide Kamers. Senator Elizabeth Warren, die dan de bankencommissie kan leiden, zegt antwoorden van Nvidia te blijven eisen.",
+   "published_at": "2026-11-30T06:04:05+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127282501269803292"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127352865001807873"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4227.jpg",
+    "credit": "BBC News (World)",
+    "credit_url": "https://www.bbc.com/news/articles/c6174w90yr4eo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_id=D56FA02A-EC83-11F1-826E-C278DA744641&at_medium=social&at_link_origin=BBCWorld&at_format=link&at_link_type=web_link&at_campaign=Social_Flow&at_ptr_name=twitter&at_campaign_type=owned&at_bbc_team=editorial",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T11:06:37.542054+00:00"
   },
   {
    "id": "c4234",
@@ -592,6 +726,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T09:52:52.204383+00:00"
+  },
+  {
+   "id": "c4137",
+   "headline": "Indiase economie groeit 7,9 procent in tweede kwartaal, meer dan verwacht",
+   "rubriek": "Economie",
+   "lead": "De Indiase economie is in het tweede kwartaal met 7,9 procent gegroeid. Dat is meer dan de 7,6 procent waar analisten op rekenden. De groei komt vooral uit de financiële sector, vastgoed, IT en zakelijke diensten.",
+   "body": "De groei over de periode tot en met september komt boven de verwachting uit. In een peiling van Reuters rekenden analisten gemiddeld op 7,6 procent. In het eerste kwartaal groeide de economie met 7,8 procent. Ook de binnenlandse vraag en de particuliere investeringen hielden stand.\n\nDe particuliere consumptie nam met 7,1 procent toe. Die post is het grootste onderdeel van het bruto binnenlands product. Het Indiase ministerie van Statistiek meldt dat de vraag stabiel bleef. De export groeide volgens het ministerie sneller, terwijl de bestedingen van de overheid achterbleven.\n\nTegelijk loopt de inflatie op, al meer dan twaalf maanden achter elkaar. In oktober steeg de consumentenprijsinflatie naar 6,09 procent, boven de bovengrens van 6 procent van de Reserve Bank of India. Dat kwam door hogere kosten voor voedsel en vervoer.\n\nDe centrale bank verhoogde vorige maand de beleidsrente met 0,25 procentpunt. Dat was de eerste renteverhoging sinds 2023. De bank schakelde over op een beleid van 'gecalibreerde verkrapping'. Een nieuwe renteverhoging in december wordt breed verwacht. Sterke groeicijfers geven de bank meer ruimte om de rente te verhogen.\n\nBedrijven rekenen hun hogere kosten door aan consumenten. In de landelijke economie zijn volgens experts al tekenen van een afnemende vraag zichtbaar. Zij verwachten dat dit begin volgend jaar ook de consumptie in de steden raakt. De consumptie van huishoudens wordt nu al onder druk gezet door de stijgende prijzen.\n\nAnalisten van HSBC verwachten in een rapport van 27 november dat de inflatie tot halverwege 2027 rond 6 procent blijft. Ze rekenen erop dat de centrale bank de rente binnenkort met minstens 0,5 procentpunt verhoogt. Het Internationaal Monetair Fonds verhoogde in oktober de groeiprognose voor India in 2026 naar 7 procent, van 6,4 procent in juli.",
+   "published_at": "2026-11-30T01:20:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127211043277480345"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127353229465846043"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127352603042283555"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4137.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html?taid=6b0d531fb40adf000184edd4&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T11:06:48.665241+00:00"
   },
   {
    "id": "c4126",
@@ -18099,209 +18265,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:59:42.094214+00:00"
-  },
-  {
-   "id": "c158",
-   "headline": "Anthropic sluit onder IPO-prijs van 83 dollar, derde handelsdag op rij lager",
-   "rubriek": "Tech",
-   "lead": "Het aandeel Anthropic is dinsdag voor het eerst onder de beursintroductieprijs van 83 dollar beland. Het is de derde handelsdag op rij met verlies, vier dagen na het recordmatige debuut op de Nasdaq.",
-   "body": "Tijdens de handel zakte het aandeel op het dieptepunt zo'n 13 procent, naar ongeveer 76 dollar. Anthropic sloot onder de introductieprijs. Bij de opening op 19 november stond de koers nog op 111,50 dollar. Op de debuutdag sloot het aandeel 17 procent boven de introductieprijs. Vrijdag verloor het 14 procent, maandag nog eens 1,5 procent, ondanks een brede rally in AI-aandelen.\n\nHet bedrijf haalde bij de beursgang 81,3 miljard dollar op, het hoogste bedrag ooit. Doordat de banken hun optie op extra aandelen uitoefenden, steeg de opbrengst naar 93,5 miljard dollar. Op de debuutdag raakte de waardering even 2 biljoen dollar. Dinsdag lag die rond 1,5 biljoen dollar, ongeveer 40 keer de omzet van de afgelopen twaalf maanden.\n\nDe beurs staat onder druk door zorgen over hoge AI-waarderingen en de enorme investeringen in rekencapaciteit. Anthropic geldt als eerste grote AI-lab op de beurs als graadmeter voor de sector. Analist Fiona Cincotta van StoneX wijst op een risico: vertraagt de bouw van datacenters, dan kan dat de ontwikkelsnelheid en dus de toekomstige omzet en waardering raken.\n\nOok sprak Dario Amodei, topman van Anthropic, en Daniela Amodei, president, aandelen aan. Volgens een document van maandagavond verkochten ze elk meer dan 3,37 miljoen aandelen ter waarde van meer dan 280 miljoen dollar aan de banken achter de beursgang. Verder noemen marktpartijen de concurrentie van goedkopere open-weight modellen als risico. Ook kunnen bepaalde medewerkers en insiders al aandelen verkopen.\n\nAnalisten blijven overwegend positief. Canaccord Genuity begon met een koopadvies en een koersdoel van 135 dollar. Wedbush komt met outperform en 120 dollar. Oppenheimer houdt het op outperform met 150 dollar. Zij wijzen op de groeiende bestedingen van bedrijven aan AI.\n\nEen snelle val onder de introductieprijs is niet uniek. Facebook zakte in 2012 op de tweede handelsdag onder de uitgifteprijs, SpaceX deed er dit jaar 21 handelsdagen over. Econoom Jay Ritter wijst erop dat Facebook na de beursgang ongeveer 50 procent verloor, maar sindsdien uitstekend presteert.\n\nSteun kan komen van indexfondsen. MSCI neemt Anthropic per slot van 30 november op in zijn wereldindexen. Intropic schat dat passieve fondsen eind dit jaar tot 30 procent van de uitgegeven aandelen kunnen kopen.",
-   "published_at": "2026-11-24T11:40:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125192742657523794"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2125238130194182325"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2125237818091827382"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2125243421845504132"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c158.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html?taid=6b05a1ddb40adf0001a76c10&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:28:56.809467+00:00"
-  },
-  {
-   "id": "c159",
-   "headline": "Moldavië stemt sancties tegen Rusland en Belarus af op EU-regels",
-   "rubriek": "Buitenland",
-   "lead": "Moldavië werkt aan een stappenplan om zijn sanctiebeleid tegen Rusland en Belarus volledig gelijk te trekken met dat van de EU. Het plan moet eind januari 2027 klaar zijn.",
-   "body": "De Moldavische regering bevestigde op 24 november dat het zogeheten routekaart-document er eind januari 2027 ligt. Het moet Moldavië helpen om aan te sluiten bij wat de regering de twee meest complexe sanctieregimes van de EU noemt: de sectorale maatregelen tegen Rusland en de sectorale en individuele sancties tegen Belarus. Het besluit viel in de interministeriële toezichtsraad onder leiding van premier Vasile Tofan.\n\nDe reden is het EU-lidmaatschap. Bij de onderhandelingen over hoofdstuk 31, over buitenlands, veiligheids- en defensiebeleid, moet Moldavië vóór toetreding alle restrictieve maatregelen van het gemeenschappelijk buitenlands en veiligheidsbeleid steunen. Dat betekent dat het land de sancties volledig uitvoert en voorkomt dat ze worden omzeild. De EU heeft door de oorlog in Oekraïne meer dan 4.700 personen en entiteiten gesanctioneerd. Een kandidaat-lidstaat moet elke beperking als eigen regel overnemen.\n\nDe routekaart komt er niet alleen om sancties over te nemen. Hij krijgt ook een beoordeling van de economische en sociale gevolgen. Daarin staan maatregelen om negatieve effecten op te vangen, met een overzicht van kwetsbaarheden, mogelijkheden tot aanpassing en terreinen waar de staat moet ingrijpen. Sommige maatregelen kunnen schade veroorzaken waar nog handelsbanden bestaan. Bijna vijf jaar na het begin van de grootschalige Russische invasie is dat risico voor Moldavië groter dan voor Oekraïne.\n\nAls eerste stap wil de overheid overleggen met vertegenwoordigers van de betrokken sectoren. Ook komen er richtlijnen voor bedrijven over de reikwijdte van de beperkingen, de geldende uitzonderingen en de naleving.\n\nHet is meer dan het overschrijven van een EU-lijst. De EU werkt haar lijsten vaker dan eens per maand bij. In oktober voegde de unie met 1.600 namen de grootste enkele reeks ooit toe, en op 23 november stelde de Europese Commissie een 22e sanctiepakket voor. Sanctiepakketten omvatten ook wijzigingen in uiteenlopende wetten, dus Moldavië heeft een aanpak nodig waarbij de hele overheid meewerkt.\n\nIn de voortgangsrapporten van 4 november schreef de Commissie dat Moldavië en Oekraïne een goed voorbereidingsniveau hebben en zeer goede vooruitgang boekten op hoofdstuk 31. De Commissie verwacht dat Moldavië dat hoofdstuk eind 2027 kan afronden. Voor Oekraïne verwacht ze dat niet.",
-   "published_at": "2026-11-24T11:39:19+00:00",
-   "sources": [
-    {
-     "name": "Ukrainska Pravda (Engels)",
-     "url": "https://x.com/pravda_eng/status/2125192535001923757"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2125217775610180064"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c159.webp",
-    "credit": "Ukrainska Pravda (Engels)",
-    "credit_url": "https://www.pravda.com.ua/eng/news/2026/11/24/8064365/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:00:31.478922+00:00"
-  },
-  {
-   "id": "c146",
-   "headline": "Oekraïne verdedigt zeedroneaanval op Russisch schip in Libië; twee Libische militairen dood",
-   "rubriek": "Buitenland",
-   "lead": "Oekraïne houdt vol dat het gerechtigd was Russische schepen aan te vallen in de Libische haven Benghazi. Bij de aanval met zeedrones kwamen volgens meldingen twee Libische militairen om het leven.",
-   "body": "Oekraïne bracht zondag met onbemande zeedrones het Russische korvet Merkury tot zinken. Het schip lag aangemeerd in de haven van Benghazi in het oosten van Libië. Later die dag raakte ook een Russisch vrachtschip voor de Libische kust beschadigd. Volgens Oekraïne vervoerde dat schip wapens.\n\nDe Oekraïense veiligheidsdienst SBU zegt dat zeven zeedrones zijn ingezet. Die zijn vanaf een moederschip in de buurt van het doelwit te water gelaten. Libische functionarissen stellen dat ten minste vier drones zijn onderschept en twee het schip raakten. Een woordvoerder van het Oekraïense ministerie van Buitenlandse Zaken verdedigde de actie dinsdag. Volgens hem oefent Oekraïne zijn recht op zelfverdediging uit. \"Oekraïne sleept niemand de oorlog in en exporteert het conflict niet\", zei hij. Russische oorlogsschepen, vrachtschepen met militair materieel en tankers van de schaduwvloot noemt Kyiv legitieme doelwitten.\n\nDe autoriteiten in Oost-Libië en de door de VN erkende regering in Tripoli reageerden woedend en spraken van een onacceptabele schending van hun soevereiniteit. Het Oost-Libische bestuur laat weten dat het zich het recht voorbehoudt met alle nodige middelen te reageren. De VN-missie in Libië riep op tot een onafhankelijk onderzoek en waarschuwde dat het land niet in buitenlandse conflicten mag worden meegesleurd. De Russische ambassadeur in Libië zei volgens Russische staatsmedia dat de aanval niet onbeantwoord blijft.\n\nIn Europa klinkt ongemak. De Italiaanse minister van Buitenlandse Zaken Antonio Tajani noemde de aanval zorgwekkend, zeker omdat Italië zich inzet voor stabiliteit in Libië. Rome was vooraf niet ingelicht. Tajani sprak dinsdag met zijn Oekraïense collega Andrii Sybiha en benadrukte dat Italië een uitbreiding van het conflict naar de Middellandse Zee wil voorkomen. Matteo Salvini van regeringspartij Lega zei dat het weinig zin heeft als militaire steun aan Oekraïne ertoe leidt dat er \"over de hele wereld oorlogen worden gevoerd en schepen tot zinken gebracht\". Ook de Griekse regering vreest een nieuw front in het oostelijk deel van de Middellandse Zee, zegt een hoge functionaris.\n\nMarten Zwanenburg, hoogleraar militair recht, stelt dat Oekraïne de schepen niet had mogen aanvallen. Volgens hem verbiedt het neutraliteitsrecht oorlogvoerende landen vijandelijkheden in de wateren van neutrale staten. Zelfverdediging mag volgens hem in principe alleen op eigen of Russisch grondgebied en op internationale wateren. Dat Rusland zich zelf ook niet aan de regels houdt, verandert dat volgens hem niet.\n\nDe NAVO verwacht geen toename van Russische marineschepen in de Middellandse Zee. Een functionaris van het bondgenootschap wijst op problemen bij de Russische oppervlaktevloot. Wel maakt de NAVO zich zorgen over uitstraling van het conflict naar andere gebieden en over aanvallen op de koopvaardij. In de Middellandse Zee zijn de NAVO-schepen volgens de functionaris met een verhouding van ongeveer vijf à zes tegen één in de meerderheid ten opzichte van Rusland.",
-   "published_at": "2026-11-24T11:18:08+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2125187206046257306"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2125358801947894058"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2125505267177869418"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2125512145865515347"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c146.jpg",
-    "credit": "POLITICO Europe",
-    "credit_url": "https://www.politico.eu/article/ukraine-strikes-russian-ships-libya-giorgia-meloni-italy/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:29:18.961389+00:00"
-  },
-  {
-   "id": "c147",
-   "headline": "Libië veroordeelt Oekraïense aanval op Russische schepen bij Benghazi; Italië alarmeert",
-   "rubriek": "Buitenland",
-   "lead": "Libiës erkende regering in Tripoli veroordeelt de Oekraïense aanval op een Russisch oorlogsschip bij Benghazi, waarbij doden vielen. Kyiv noemt de actie wettige zelfverdediging. Italië vreest dat de burgeroorlog in Libië weer oplaait.",
-   "body": "Oekraïense marinedrones troffen zondag de Russische korvet Merkury in de Libische havenstad Benghazi. Volgens lokale autoriteiten kwamen daarbij minstens tien Libische en Russische bemanningsleden om. President Zelensky zegt dat de Oekraïense defensiemacht samen met de veiligheidsdienst SBU zeven drones inzette. Volgens hem is de Merkury tot zinken gebracht, ook is een Russische Ka-27-helikopter vernietigd. Het vrachtschip Angara raakte eveneens beschadigd; volgens Zelensky vervoerde dat wapens. Libische functionarissen zeggen dat de Merkury zwaar beschadigd is. Satellietbeelden tonen een schip dat grotendeels gekapseisd is.\n\nHet Libische ministerie van Buitenlandse Zaken in Tripoli veroordeelde de aanval en noemde die een bedreiging voor de nationale veiligheid. Het land laat zich niet meetrekken in de oorlog tussen Rusland en Oekraïne, stelt het. Soevereiniteit en territoriale integriteit staan niet ter discussie. Volgens het ministerie geeft de oorlog geen van beide partijen het recht militaire operaties uit te voeren op Libisch grondgebied of in Libische wateren. Het Kremlin spreekt van een 'zeer gevaarlijke trend'.\n\nOekraïne houdt vol dat het binnen zijn recht staat. Woordvoerder Heorhii Tykhyi van Buitenlandse Zaken verwijst naar artikel 51 van het VN-Handvest over zelfverdediging. Volgens hem beperkt het internationaal recht dat recht niet tot het eigen grondgebied. De dreiging voor Libië is volgens hem juist veroorzaakt door Russische oorlogsschepen en wapenschepen die er regelmatig aanleggen. Tykhyi zegt dat Oekraïne de soevereiniteit van Libië respecteert.\n\nDe Merkury lag in de haven van Benghazi om brandstof en voorraden in te nemen. Dat gebeurde onder een samenwerkingsakkoord tussen Rusland en de rivaliserende regering in het oosten van Libië. Die regering steunt op commandant Khalifa Haftar. Libië is sinds 2011 verdeeld. De VN erkennen de regering in Tripoli, terwijl Rusland nauwe banden onderhoudt met Haftar. De oostelijke premier Osama Hammad vroeg de Algemene Vergadering en de Veiligheidsraad van de VN om een onderzoek.\n\nIn Rome zorgt de aanval voor onrust. Minister van Buitenlandse Zaken Antonio Tajani sprak zijn zorgen uit tijdens een telefoongesprek met zijn Oekraïense collega Andrii Sybiha. Italië is volgens hem nergens over geïnformeerd en heeft de Oekraïners op geen enkele manier geholpen. Tajani wil voorkomen dat het conflict met Rusland zich uitbreidt over het Middellandse Zeegebied, met respect voor de Libische soevereiniteit. Premier Giorgia Meloni zwijgt publiekelijk, maar noemde de aanvallen volgens Italiaanse media achter gesloten deuren 'onaanvaardbaar'.\n\nOok elders klinkt zorg. Een Duitse regeringswoordvoerder waarschuwde dinsdag voor escalatie in het Oostzeegebied. Een anonieme EU-functionaris zegt dat Oekraïne wil laten zien dat Russische schepen op de Middellandse Zee binnen handbereik liggen. Volgens hem zijn die schepen een legitiem militair doelwit.",
-   "published_at": "2026-11-24T11:11:37+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2125185563741295039"
-    },
-    {
-     "name": "Al Jazeera English",
-     "url": "https://x.com/AJEnglish/status/2125204032016748908"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2125296890036031866"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c147.jpg",
-    "credit": "The Kyiv Independent",
-    "credit_url": "https://kyivindependent.com/strikes-on-russian-ship-in-libya-are-lawful-self-defense-ukraine-says/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:01:18.384598+00:00"
-  },
-  {
-   "id": "c142",
-   "headline": "Boeing krijgt bestelling van 7,4 miljard dollar voor 50 toestellen van Chinese luchtvaartmaatschappij",
-   "rubriek": "Economie",
-   "lead": "Xiamen Airlines, een dochter van China Southern Airlines, koopt 50 Boeing 737 MAX 8-toestellen. De catalogusprijs bedraagt ongeveer 7,4 miljard dollar. Het is de grootste Chinese vliegtuigdeal voor Boeing in bijna tien jaar.",
-   "body": "China Southern Airlines maakte de order dinsdag bekend in een beursmelding. De toestellen worden in delen geleverd tussen 2031 en 2034. De deal moet nog goedgekeurd worden door de aandeelhouders en door de betrokken Chinese overheidsinstanties. Boeing zelf wilde niet reageren. Het aandeel steeg dinsdag 1 procent.\n\nHet genoemde bedrag is de catalogusprijs. Luchtvaartmaatschappijen krijgen van fabrikanten doorgaans flinke kortingen. China Southern, dat 55 procent van Xiamen Airlines bezit, laat weten dat de werkelijke prijs lager uitvalt. De uiteindelijke prijs houdt het bedrijf geheim vanwege vertrouwelijkheidsafspraken. De aankoop wordt betaald uit eigen middelen en externe financiering.\n\nVolgens China Southern helpt de order Xiamen Airlines bij de verhuizing naar het nieuwe Xiamen Xiang'an International Airport en bij de uitbreiding van het routenetwerk. Ook ondersteunt de bestelling de bouw van een luchtvaarthub in de provincie Fujian en maakt ze de vloot beter samengesteld. Xiamen Airlines vloog bijna veertig jaar uitsluitend met Boeing-toestellen. Begin 2023 kwam daar een einde aan met de eerste Airbus A321neo. In april besloten China Southern en Xiamen Airlines bovendien 137 toestellen uit de Airbus A320neo-familie te kopen. Het bedrijf zegt dat bestellen bij verschillende fabrikanten de vloot diversifieert en flexibeler maakt.\n\nDe order volgt op een toezegging van China om 200 Boeing-toestellen te kopen. Die werd in mei gedaan tijdens een topontmoeting tussen president Donald Trump en de Chinese leider Xi Jinping in Beijing. Volgens het Witte Huis was dat de eerste Chinese toezegging voor Amerikaanse Boeings sinds 2017. Analisten van Jefferies begrijpen dat dit de eerste omzetting van die 200 toestellen in een vaste bestelling is. China Southern zegt in de beursmelding niet of de order onder die toezegging valt. China heeft ook geen concrete bestellingen uit die toezegging bekendgemaakt.\n\nTrump zei maandag dat hij verwacht dat China nog eens 250 Boeings koopt. \"Ik heb 250 Boeings aan China verkocht en ik denk dat ze er nog eens 250 gaan doen\", zei hij. Hij ging niet in op details en Chinese functionarissen hebben nieuwe aankopen niet bevestigd. In mei sprak Trump al over een mogelijke order van maximaal 750 toestellen.\n\nBoeing kreeg sinds 2017 vrijwel geen nieuwe orders uit China door handelsspanningen, al leverde het wel toestellen uit oudere bestellingen. Boeing en Airbus verwachten dat China er tot 2045 ongeveer 9.000 nieuwe vliegtuigen bij nodig heeft, meer dan elke andere regio. Eerder deze maand meldden ook Philippine Airlines en Malaysia Aviation Group Boeing-bestellingen.",
-   "published_at": "2026-11-24T10:40:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125177636922003651"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2125295887958360267"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2125327064056172880"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2125403708145938597"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c142.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/business/business-deals/china-southern-orders-50-boeing-jets",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:01:37.043790+00:00"
-  },
-  {
-   "id": "c132",
-   "headline": "Israël doodt Hamas-chef interne veiligheid Naim Abu Nahal bij aanval in Gaza-Stad",
-   "rubriek": "Buitenland",
-   "lead": "Israël heeft Naim Abu Nahal gedood, de chef van de interne veiligheidsdienst van Hamas. Hij kwam om bij een luchtaanval in Gaza-Stad. Hamas bevestigt zijn dood, het Israëlische leger en de Shin Bet ook.",
-   "body": "De aanval vond dinsdagochtend plaats. Het Israëlische leger meldde eerst dat het samen met de veiligheidsdienst Shin Bet een hoge Hamas-commandant had geraakt. Even later noemden Palestijnse media Abu Nahal als doelwit. Het ministerie van Binnenlandse Zaken van Hamas bevestigde in een verklaring dat de 50-jarige directeur-generaal van de interne veiligheidsdienst was gedood.\n\nPremier Benjamin Netanyahu en minister van Defensie Israel Katz bevestigden de liquidatie in een gezamenlijke verklaring. Volgens hen heeft het leger Abu Nahal uitgeschakeld, nadat zijn voorganger drie maanden eerder was opgepakt bij wat zij een gedurfde operatie noemen.\n\nDie voorganger, Muein al-Arabid, werd in september door Israëlische troepen in Gaza-Stad gevangengenomen. Abu Nahal nam zijn functie ongeveer twee maanden geleden over.\n\nHet Israëlische leger zegt dat Abu Nahal tijdens de oorlog, en vooral de afgelopen tijd, aanslagen op Israëlische burgers en militairen bevorderde. Hij zou ook hebben geprobeerd de slagkracht van gewapende groepen in Gaza te herstellen, in strijd met het staakt-het-vuren. Volgens het leger is hij gedood om de dreiging die hij vormde weg te nemen. Zijn dood is volgens het leger een zware klap voor de leidinggevende capaciteiten van de dienst.\n\nBij de Israëlische luchtaanvallen op dinsdag vielen in totaal zeven doden, onder wie Abu Nahal. Dat melden Palestijnse functionarissen en Israël. De aanvallen vonden plaats ondanks het staakt-het-vuren dat sinds vorig jaar geldt.",
-   "published_at": "2026-11-24T10:35:17+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2125176422276739535"
-    },
-    {
-     "name": "Israel Defense Forces",
-     "url": "https://x.com/IDF/status/2125178737482252547"
-    },
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2125180568631431528"
-    },
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2125186349070274810"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/36964698/pexels-photo-36964698.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Th2city Santana",
-    "credit_url": "https://www.pexels.com/@th2city",
-    "pexels_id": 36964698
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:01:45.279090+00:00"
   }
  ]
 }
