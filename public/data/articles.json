@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T18:19:15.432928+00:00",
+ "generated": "2026-11-30T18:24:25.701205+00:00",
  "articles": [
   {
    "id": "c4747",
@@ -496,6 +496,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T14:55:53.468315+00:00"
+  },
+  {
+   "id": "c4552",
+   "headline": "Verdachte opgepakt na mogelijke dreiging bij kerstmarkt in Duitse Trier",
+   "rubriek": "Buitenland",
+   "lead": "De Duitse politie heeft in Trier een 22-jarige Jordaanse student opgepakt na een mogelijke dreiging bij de kerstmarkt. De markt was maandag eerder om veiligheidsredenen gesloten.",
+   "body": "De politie van Trier, in de deelstaat Rijnland-Palts, kreeg maandagochtend informatie over een mogelijke dreiging. De autoriteiten adviseerden inwoners om het stadscentrum te mijden en niet in grote groepen samen te komen. De kerstmarkt ging dicht.\n\nDe politie baseert zich naar eigen zeggen op \"concrete informatie\" van meerdere bronnen. De man zou volgens de politie een \"aanzienlijk gevaar voor de openbare veiligheid kunnen vormen\".\n\nEerder op de dag deed de politie al een huiszoeking in het appartement van de man in Olewig, een stadsdeel van Trier. Hij was toen niet thuis. Later op de dag meldden getuigen een verdacht persoon in de binnenstad. Dat bleek de student te zijn, waarna de politie hem oppakte.\n\nHet onderzoek naar zijn achtergrond en zijn motieven loopt nog. De kerstmarkt in Trier is vanaf 18.00 uur weer open.\n\nDuitse kerstmarkten waren in het verleden vaker het doelwit van aanslagen. Sinds de aanslag op een kerstmarkt in Maagdenburg in 2024 zijn de veiligheidsmaatregelen voor kerstmarkten in Duitsland aangescherpt.",
+   "published_at": "2026-11-30T13:47:17+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127399068758409426"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127461785330421760"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4552.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/buitenland/6418335/verdachte-opgepakt-na-mogelijke-dreiging-bij-kerstmarkt-in-duitse-trier.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T18:24:25.691934+00:00"
   },
   {
    "id": "c4545",
@@ -18113,38 +18141,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:45:43.734401+00:00"
-  },
-  {
-   "id": "c513",
-   "headline": "Coinkite: 1.778 bitcoin gestolen door zwakke sleutelgeneratie Coldcard",
-   "rubriek": "Tech",
-   "lead": "Coinkite, maker van de Coldcard-hardwarewallet, heeft een rapport gepubliceerd over de diefstal van bitcoin. Aanvallers reconstrueerden offline privésleutels, doordat een configuratiefout de seed-generatie verzwakte.",
-   "body": "Volgens Galaxy Research werd 1.778,84 bitcoin gestolen van meer dan 8.600 adressen, ter waarde van circa 107 miljoen dollar. Coinkite benadrukt dat de aanvallers de apparaten niet hackten. Ze maakten de sleutels buiten het apparaat opnieuw aan.\n\nDe oorzaak: firmware van 29 maart 2021 tot en met 30 juli 2026 gebruikte voor het maken van seeds een softwarematige generator voor pseudowillekeurige getallen (Yasmarang van MicroPython). De bedoelde hardwarematige generator werd niet gebruikt. Daardoor hadden seeds ongeveer 40 tot 72 bits aan effectieve willekeur in plaats van de beoogde 128 bits. Dat is zwak genoeg om sleutels te herberekenen.\n\nDe fout bleef ruim vijf jaar verborgen. Coinkite telt minstens 15 onafhankelijke controles tussen 2021 en 2026, waaronder twee betaalde audits van derden, fysiek beveiligingsonderzoek van Ledger Donjon en een AI-gestuurde firmwarereview met 85 bevindingen. Geen enkele vond de fout. Volgens het rapport beantwoordde elke controle een vraag in de buurt van de kritieke vraag. Releasechecks zagen dat de code voor de hardwaregenerator aanwezig was, maar niet of seed-generatie die ook echt gebruikte. Statistische tests konden de uitvoer niet onderscheiden van een goed gevoede generator. Een beveiliging in de libNgU-code die de foute configuratie moest weigeren, werkte niet.\n\nCoinkite kreeg ongeveer 300 meldingen van verlies via support, ongeveer 0,2 procent van het geschatte gebruikersbestand. Het bedrijf zegt dat deze cijfers en de cijfers van Galaxy Research verschillende dingen tellen en niet bij elkaar opgeteld mogen worden tot een totaal aantal slachtoffers.\n\nDe eerste diefstallen begonnen twee dagen nadat de volledige gewichten van het AI-model Kimi K3 openbaar kwamen. Coinkite noemt ontdekking met hulp van AI een plausibele hypothese, maar geen toewijzing. Nadat de fout bekend werd, draaide de Bitcoin Red Team met Kimi K3 een zoektocht van 108 uur. Die leverde bijna 8.000 mogelijke bevindingen op in 501 bitcoinprojecten.\n\nCoinkite bracht op 31 juli verbeterde firmware uit en bouwde de seed-generatie opnieuw op. Die vereist nu verplichte gebruikersentropie, gebruikt meerdere hardwarebronnen en voert checks uit tijdens de build en bij het opstarten. Keylabs concludeert in een onafhankelijke review dat de fout in de huidige standaardfirmware volledig is gesloten. Een update herstelt wel geen seeds die al op getroffen apparaten zijn gemaakt. Die gebruikers moeten overstappen op nieuwe seeds.\n\nHet rapport sluit af met een oproep aan wie de gestolen bitcoin heeft: geef ze terug. Volgens Coinkite verloren sommige slachtoffers levensveranderende bedragen, en teruggave is de enige stap die de schade direct kan verkleinen.",
-   "published_at": "2026-11-24T18:17:07+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2125292646751154614"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2125310989768008139"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2125337976871751686"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c513.jpg",
-    "credit": "Decrypt",
-    "credit_url": "https://decrypt.co/383930/coldcard-bitcoin-exploit-how-hidden-flaw-survived-years-audits?utm_source=twitter&utm_medium=social&utm_campaign=auto",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:46:01.567317+00:00"
   }
  ]
 }

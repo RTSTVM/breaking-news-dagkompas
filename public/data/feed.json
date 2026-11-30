@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T18:03:41.196247+00:00",
+ "generated": "2026-11-30T18:19:12.500058+00:00",
  "news": [
   {
    "id": "c4747",
@@ -382,6 +382,25 @@
    ]
   },
   {
+   "id": "c4552",
+   "headline_nl": "Verdachte opgepakt na mogelijke dreiging bij kerstmarkt in Duitse Trier",
+   "summary_nl": "Na een mogelijke dreiging bij de kerstmarkt in het Duitse Trier is een verdachte opgepakt. De markt was eerder vanwege veiligheidszorgen gesloten en bezoekers kregen het advies weg te blijven.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-11-30T18:19:12.500058+00:00",
+   "posted_at": "2026-11-30T13:47:17+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127399068758409426"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127461785330421760"
+    }
+   ]
+  },
+  {
    "id": "c4545",
    "headline_nl": "China voert exportcontroles in op bepaalde robots",
    "summary_nl": "China gaat exportcontroles opleggen op bepaalde soorten robots. Het besluit raakt de internationale handel in robottechnologie.",
@@ -470,6 +489,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127446337629147189"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2127463817911181743"
     }
    ]
   },
@@ -1606,6 +1629,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2127398852655472729"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2127463359905935724"
     }
    ]
   },
@@ -3405,29 +3432,6 @@
     {
      "name": "OPEC",
      "url": "https://x.com/OPECSecretariat/status/2127043906638315621"
-    }
-   ]
-  },
-  {
-   "id": "c3818",
-   "headline_nl": "Rusland zegt meer dan duizend Oekraïense drones neergehaald; Moskou en regio's geraakt",
-   "summary_nl": "Oekraïne heeft in een nieuwe nacht van zware aanvallen meer dan een dozijn Russische regio's getroffen, waaronder Moskou. Rusland meldt zondag dat het meer dan duizend van de drones heeft onderschept of neergehaald.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-11-29T09:29:55.617338+00:00",
-   "posted_at": "2026-11-29T07:22:02+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2126939729245667582"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2126968520869122322"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126994451465654354"
     }
    ]
   }
