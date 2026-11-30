@@ -1,6 +1,29 @@
 {
- "generated": "2026-11-30T21:25:07.215015+00:00",
+ "generated": "2026-11-30T21:40:40.413493+00:00",
  "news": [
+  {
+   "id": "c4864",
+   "headline_nl": "Ex-premier Olmert plukt olijven met Palestijnen uit protest tegen 'Joodse terreur'",
+   "summary_nl": "Oud-premier Ehud Olmert heeft meegedaan aan de olijfoogst bij Palestijnse boeren. Hij protesteert daarmee tegen geweld van Joodse extremisten in de Westelijke Jordaanoever.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-11-30T21:40:40.413493+00:00",
+   "posted_at": "2026-11-30T20:15:12+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2127496691200806918"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2127502162204692972"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2127513893920510377"
+    }
+   ]
+  },
   {
    "id": "c4828",
    "headline_nl": "Libanon arresteert Syrische ex-generaal die gezocht wordt om chemische wapenaanvallen",
@@ -388,6 +411,25 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2127421938423210056"
+    }
+   ]
+  },
+  {
+   "id": "c4600",
+   "headline_nl": "Galaxy-groep koopt 14 procent van SKY-tokens voor 103 miljoen dollar",
+   "summary_nl": "Een door Galaxy Digital geleide groep neemt ongeveer 14 procent van de SKY-voorraad over voor circa 103 miljoen dollar. Ongeveer 69 miljoen dollar gaat naar aflossing van de grootste lening in de stUSDS-pool.",
+   "rubriek": "Economie",
+   "score": 4.6,
+   "verified_at": "2026-11-30T21:40:40.413493+00:00",
+   "posted_at": "2026-11-30T14:47:57+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2127414334146097238"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127515516277272938"
     }
    ]
   },
@@ -1865,6 +1907,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127372155495100908"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127513642430246915"
     }
    ]
   },
@@ -3374,48 +3420,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2127270182682804661"
-    }
-   ]
-  },
-  {
-   "id": "c3923",
-   "headline_nl": "FC Utrecht wint chaotisch duel van ADO Den Haag",
-   "summary_nl": "FC Utrecht heeft op zondagmiddag gewonnen van ADO Den Haag in een wedstrijd vol chaos. Het duel werd vooral door de vele gebeurtenissen op het veld bepaald.",
-   "rubriek": "Sport",
-   "score": 4.75,
-   "verified_at": "2026-11-29T13:34:52.786739+00:00",
-   "posted_at": "2026-11-29T13:11:33+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127027686728233472"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127028928137003334"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127054066979127768"
-    }
-   ]
-  },
-  {
-   "id": "c3920",
-   "headline_nl": "Gewonde bij schietpartij op N11 is 17-jarige jongen; drie Turkse mannen aangehouden",
-   "summary_nl": "Bij een schietincident op de N11 is een 17-jarige jongen uit Den Haag gewond geraakt. Drie Turkse mannen zijn aangehouden.",
-   "rubriek": "Binnenland",
-   "score": 5.25,
-   "verified_at": "2026-11-29T13:34:52.786739+00:00",
-   "posted_at": "2026-11-29T13:11:28+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127027666846953766"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127030064709619795"
     }
    ]
   }
