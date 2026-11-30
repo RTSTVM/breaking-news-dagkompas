@@ -1,6 +1,33 @@
 {
- "generated": "2026-11-30T15:10:36.671882+00:00",
+ "generated": "2026-11-30T15:26:31.784477+00:00",
  "news": [
+  {
+   "id": "c4613",
+   "headline_nl": "Pochettino: geen keeperwissel, transfers in januari en Mazraoui vertrok met ziekte",
+   "summary_nl": "Trainer Mauricio Pochettino van Manchester United heeft bevestigd dat Noussair Mazraoui zaterdag vroeg het veld verliet door ziekte. Hij verwacht in januari transfers, maar wil eerst de groepsdynamiek op orde krijgen.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-11-30T15:26:31.784477+00:00",
+   "posted_at": "2026-11-30T15:00:03+00:00",
+   "sources": [
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2127417467974934568"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2127417444352299054"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2127417379147727102"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2127421938423210056"
+    }
+   ]
+  },
   {
    "id": "c4579",
    "headline_nl": "Lagarde: ECB houdt rente ongewijzigd en ziet inflatie oplopen door energieprijzen",
@@ -25,6 +52,52 @@
     {
      "name": "Europese Centrale Bank",
      "url": "https://x.com/ecb/status/2127416828263612425"
+    }
+   ]
+  },
+  {
+   "id": "c4585",
+   "headline_nl": "Franse EU-parlementariër Rima Hassan veroordeeld voor goedpraten van terrorisme",
+   "summary_nl": "De Franse Europarlementariër Rima Hassan is veroordeeld voor het goedpraten van terrorisme. Het vonnis is door NU.nl gemeld.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-11-30T15:26:31.784477+00:00",
+   "posted_at": "2026-11-30T14:21:28+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127407669115797540"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2127421185361096810"
+    }
+   ]
+  },
+  {
+   "id": "c4565",
+   "headline_nl": "Anthropic stelt volgend AI-model uit wegens veiligheid en pleit voor noodrem van overheid",
+   "summary_nl": "Anthropic heeft de release van zijn volgende AI-model minstens zes weken uitgesteld en tientallen technische medewerkers verplaatst naar veiligheidsprojecten. CEO Dario Amodei pleit ervoor dat de Amerikaanse overheid tijdelijk de ontwikkeling van geavanceerde AI-systemen kan stilleggen.",
+   "rubriek": "Tech",
+   "score": 6.2,
+   "verified_at": "2026-11-30T15:26:31.784477+00:00",
+   "posted_at": "2026-11-30T14:17:09+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127406581797044427"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127407356493381803"
+    },
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2127422771810463825"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127422436509413867"
     }
    ]
   },
@@ -327,6 +400,25 @@
    ]
   },
   {
+   "id": "c4444",
+   "headline_nl": "IK Sirius wint onverwacht Zweedse titel in de Allsvenskan",
+   "summary_nl": "Het Zweedse IK Sirius is verrassend kampioen geworden van de Allsvenskan. In Zweedse media wordt het kampioenschap breed besproken als een uitzonderlijke prestatie.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-11-30T15:26:31.784477+00:00",
+   "posted_at": "2026-11-30T11:21:33+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127362393105694889"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127420130015502632"
+    }
+   ]
+  },
+  {
    "id": "c4426",
    "headline_nl": "Condé Nast-eigenaar Advance koopt cruisereder Lindblad Expeditions",
    "summary_nl": "Advance, de eigenaar van Condé Nast, koopt cruise-operator Lindblad Expeditions voor 2,7 miljard dollar. Het gaat om een grote overname in de reisbranche.",
@@ -366,8 +458,8 @@
   },
   {
    "id": "c4420",
-   "headline_nl": "EU-handelsministers debatteren over Amerikaanse MATCH Act; Nederland zorgt zich om ASML",
-   "summary_nl": "Op de bijeenkomst van EU-handelsministers in Brussel uiten Nederland, Frankrijk en Ierland zorgen over de Amerikaanse MATCH Act. Die wet kan volgens hen Europese chipbedrijven zoals ASML raken, en de EU overweegt een instrumentarium om te reageren.",
+   "headline_nl": "EU-handelsministers: grote bezwaren tegen Amerikaanse MATCH Act die ASML raakt",
+   "summary_nl": "Na het overleg van EU-handelsministers zegt Šefčovič dat de EU ernstige bezwaren heeft tegen de MATCH Act, die de ASML-verkoop in China verder kan beperken. Nederland lobbyt volgens Bloomberg om Europese steun tegen de wet.",
    "rubriek": "Economie",
    "score": 6.8,
    "verified_at": "2026-11-30T11:32:21.018411+00:00",
@@ -3344,102 +3436,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2126794876054274422"
-    }
-   ]
-  },
-  {
-   "id": "c3666",
-   "headline_nl": "Van Gerwen verslaat Dobey en plaatst zich voor kwartfinale PDC Players Championship",
-   "summary_nl": "Michael van Gerwen heeft Chris Dobey overtuigend verslagen in de derde ronde van de PDC Players Championship Finals in Minehead. Hij is daarmee doorgegaan naar de kwartfinale.",
-   "rubriek": "Sport",
-   "score": 5.35,
-   "verified_at": "2026-11-28T21:34:39.405118+00:00",
-   "posted_at": "2026-11-28T20:53:33+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2126781564948299967"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126787357961605404"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2126788743210082656"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2126787407765008682"
-    }
-   ]
-  },
-  {
-   "id": "c3662",
-   "headline_nl": "World Liberty gebruikte eigen WLFI-tokens als onderpand voor leningen op Dolomite",
-   "summary_nl": "Volgens Bloomberg heeft World Liberty dit jaar de eigen WLFI-tokens als onderpand gebruikt om stablecoins te lenen. Het uitleenplatform Dolomite is mede opgericht door de technisch directeur van het bedrijf.",
-   "rubriek": "Economie",
-   "score": 4.15,
-   "verified_at": "2026-11-29T01:54:01.574504+00:00",
-   "posted_at": "2026-11-28T20:50:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126780707921952769"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2126852195165372739"
-    }
-   ]
-  },
-  {
-   "id": "c3660",
-   "headline_nl": "Houthi's zeggen Saudische gasfaciliteiten en haven van Jeddah te hebben geraakt",
-   "summary_nl": "De Houthi's claimen aanvallen op Saudische gasinstallaties en de haven van Jeddah. De Saudi-coalitie bestookt intussen Houthi-doelen en het verloop van de escalatie is nog onduidelijk.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-11-29T08:29:06.042198+00:00",
-   "posted_at": "2026-11-28T20:45:00+00:00",
-   "sources": [
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/TheStudyofWar/status/2126779414608294262"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126955006066634940"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127035227209879896"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127152378247823589"
-    }
-   ]
-  },
-  {
-   "id": "c3635",
-   "headline_nl": "Demi Vollering wint voor tweede keer Velo d'Or als beste wielrenster ter wereld",
-   "summary_nl": "Demi Vollering is voor de tweede keer in haar carrière verkozen tot beste wielrenster ter wereld en heeft de Velo d'Or gewonnen. De prijs wordt toegekend door het wielertijdschrift Velo.",
-   "rubriek": "Sport",
-   "score": 5.35,
-   "verified_at": "2026-11-28T20:02:44.554177+00:00",
-   "posted_at": "2026-11-28T19:12:03+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2126756023344222527"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2126762269136617657"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126770931498385722"
     }
    ]
   }
