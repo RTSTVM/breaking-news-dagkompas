@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T10:04:29.456458+00:00",
+ "generated": "2026-11-30T10:29:50.645108+00:00",
  "news": [
   {
    "id": "c4347",
@@ -132,6 +132,29 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127327827770941562"
+    }
+   ]
+  },
+  {
+   "id": "c4254",
+   "headline_nl": "Modi-regering brengt grondwetswijziging in om Indiaas parlement uit te breiden",
+   "summary_nl": "De regering van premier Modi heeft een voorstel ingediend om de kiesindeling te herzien en het aantal parlementszetels te vergroten. Eerder dit jaar blokkeerde de oppositie een soortgelijke poging, maar door verdeeldheid onder de partijen lukt het nu wel.",
+   "rubriek": "Buitenland",
+   "score": 5.3,
+   "verified_at": "2026-11-30T10:29:50.645108+00:00",
+   "posted_at": "2026-11-30T06:45:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127294087992586312"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127292833295921627"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2127342192624882167"
     }
    ]
   },
@@ -3481,29 +3504,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2126764353575637353"
-    }
-   ]
-  },
-  {
-   "id": "c3344",
-   "headline_nl": "Rusland en Oekraïne vallen elkaars energie-infrastructuur opnieuw aan",
-   "summary_nl": "Beide landen hebben opnieuw aanvallen gedaan op elkaars energie-infrastructuur. Over de precieze schade en slachtoffers is in het bericht nog weinig bekend.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-11-28T16:57:52.037749+00:00",
-   "posted_at": "2026-11-28T08:27:08+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2126593723542769791"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126716530058539246"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2126766035374329975"
     }
    ]
   }
