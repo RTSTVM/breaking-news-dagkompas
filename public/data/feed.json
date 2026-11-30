@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:39:26.128154+00:00",
+ "generated": "2026-11-30T14:55:07.718109+00:00",
  "news": [
   {
    "id": "c4563",
@@ -17,6 +17,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2127409089718153294"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127412688397426938"
     }
    ]
   },
@@ -48,6 +52,25 @@
    ]
   },
   {
+   "id": "c4555",
+   "headline_nl": "AWS brengt nieuwe AI-productiviteitsapps uit om Microsoft en Google uit te dagen",
+   "summary_nl": "Amazon Web Services heeft updates aangekondigd voor zijn AI-werkomgeving AWS Quick, met nieuwe AI-gestuurde productiviteitsapps. Het bedrijf concurreert hiermee met Microsoft en Google.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-11-30T14:55:07.718109+00:00",
+   "posted_at": "2026-11-30T13:49:04+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127399517192405367"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127414553697022398"
+    }
+   ]
+  },
+  {
    "id": "c4537",
    "headline_nl": "Strategy koopt bitcoin voor 71,5 miljoen dollar en dreigt uit MSCI-indexen te verdwijnen",
    "summary_nl": "Strategy heeft bitcoin gekocht voor 71,5 miljoen dollar, terwijl het bedrijf mogelijk wordt geschrapt uit de MSCI-aandelenindexen. Het bedrijf houdt vast aan zijn bitcoinstrategie.",
@@ -63,6 +86,10 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2127405141099733166"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127411060256739703"
     }
    ]
   },
@@ -636,6 +663,25 @@
    ]
   },
   {
+   "id": "c4313",
+   "headline_nl": "Europees verzet tegen datacenters groeit door stroom- en waterverbruik",
+   "summary_nl": "In heel Europa komen lokale gemeenschappen in verzet tegen de snelle uitbreiding van datacenters voor AI. Zij maken zich zorgen over elektriciteit- en waterverbruik, vervuiling en landgebruik.",
+   "rubriek": "Tech",
+   "score": 3.9,
+   "verified_at": "2026-11-30T14:55:07.718109+00:00",
+   "posted_at": "2026-11-30T08:37:43+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127321160547197427"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127410954891886718"
+    }
+   ]
+  },
+  {
    "id": "c4307",
    "headline_nl": "Laatste F1-race van het seizoen in Abu Dhabi: dit zijn de tijden voor Verstappen",
    "summary_nl": "De laatste Formule 1-race van het seizoen vindt plaats in Abu Dhabi. Max Verstappen komt op de tijden die de media hebben gepubliceerd in actie.",
@@ -1139,8 +1185,8 @@
   },
   {
    "id": "c4143",
-   "headline_nl": "Noord-Korea kondigt staatsbezoek van Kim Jong Un aan China aan",
-   "summary_nl": "Staatsmedia in Noord-Korea en China melden dat Kim Jong Un op bezoek gaat bij China, op uitnodiging van president Xi. Het zou zijn derde ontmoeting met Xi in ruim een jaar worden.",
+   "headline_nl": "Kim Jong Un gaat op staatsbezoek bij Xi Jinping in China",
+   "summary_nl": "Noord-Korea bevestigt het staatsbezoek van Kim Jong Un aan China en Xi Jinping. Er doen geruchten de ronde over een mogelijke ontmoeting met Trump.",
    "rubriek": "Buitenland",
    "score": 6.55,
    "verified_at": "2026-11-30T01:53:27.170127+00:00",
@@ -3378,60 +3424,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2126744269285405105"
-    }
-   ]
-  },
-  {
-   "id": "c3604",
-   "headline_nl": "Netanyahu-Eisenkot-gesprekken eindigen zonder akkoord, ook na aanbod roulerend premierschap",
-   "summary_nl": "De gesprekken tussen Netanyahu en Eisenkot zijn zonder akkoord beëindigd, ondanks een laatste aanbod van Netanyahu voor een roulerend premierschap. Eisenkot wil pas toetreden als er een regering is gevormd.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-11-28T18:15:16.326633+00:00",
-   "posted_at": "2026-11-28T17:46:25+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126734473664360829"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2126737846530629747"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2126737432427352121"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126743285691449810"
-    }
-   ]
-  },
-  {
-   "id": "c3609",
-   "headline_nl": "Aardbeving van 5,0 treft Los Angeles; meer dan 100 naschokken geregistreerd",
-   "summary_nl": "Na de aardbeving van magnitude 5,0 in Los Angeles zijn er inmiddels meer dan honderd naschokken gemeten. Een vliegtuig moest eerder de landing afbreken vanwege rookwolken.",
-   "rubriek": "Buitenland",
-   "score": 6.5,
-   "verified_at": "2026-11-28T18:30:43.858777+00:00",
-   "posted_at": "2026-11-28T17:45:06+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2126734139370213438"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2126745107042894045"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126746731702350241"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2126765611233796133"
     }
    ]
   }

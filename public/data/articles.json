@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:50:39.565898+00:00",
+ "generated": "2026-11-30T14:56:06.629909+00:00",
  "articles": [
   {
    "id": "c4563",
@@ -64,6 +64,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T14:44:37.208344+00:00"
+  },
+  {
+   "id": "c4555",
+   "headline": "AWS brengt nieuwe AI-productiviteitsapps uit om Microsoft en Google uit te dagen",
+   "rubriek": "Tech",
+   "lead": "Amazon Web Services daagt Microsoft en Google uit met drie nieuwe AI-apps voor kantoorwerk. Quick Docs, Quick Sheets en Quick Slides komen beschikbaar binnen de AI-werkomgeving AWS Quick.",
+   "body": "AWS kondigde maandag updates aan voor AWS Quick, zijn werkomgeving met AI-agents. De nieuwe apps zijn bedoeld als AI-alternatieven voor tekstverwerkers, spreadsheets en presentatieprogramma's. Medewerkers en AI-agents werken in de cloud samen aan dezelfde bestanden.\n\nDe agents in de apps, die Quick heten, spelen volgens AWS een actieve rol. Ze kunnen informatie bijwerken, opmerkingen plaatsen, reageren op feedback en wijzigingen doorvoeren die zichtbaar blijven als aanpassingen. Elke agent heeft een eigen cursor, zodat medewerkers precies zien waar hij in een bestand bezig is.\n\nMedewerkers kunnen ook hun eigen context meenemen in een bestand, zoals gegevens over projecten, gesprekken en eerdere beslissingen. Een salesmanager kan een agent bijvoorbeeld vragen een alinea in een presentatie aan te passen met klantfeedback uit een e-mail van de week ervoor. Quick kan bovendien nieuwe informatie signaleren die het lopende werk raakt, zoals een reactie van een collega, een klantmail of actueel nieuws, en past daarop concepten aan.\n\nAWS zegt dat de technologie achter Quick Docs al wordt gebruikt door meer dan 150.000 Amazon-medewerkers per maand. Quick Docs gaat in december in preview. Quick Sheets en Quick Slides volgen in januari 2027. De prijs van AWS Quick begint bij 20 dollar per gebruiker per maand.\n\nAmazon waagt zich niet voor het eerst aan kantoorsoftware. Eerder probeerde het bedrijf het met WorkDocs, maar die dienst kreeg weinig grip en werd stopgezet. Quick kwam vorig jaar uit als Amazon Quick Suite en kreeg later koppelingen met Word, Excel, PowerPoint en Outlook.\n\nDe concurrentie op dit terrein loopt op. OpenAI introduceerde in september Space en Pages in ChatGPT, en Anthropic bracht onlangs Docs en Slides uit voor Claude.",
+   "published_at": "2026-11-30T13:49:04+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127399517192405367"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127414553697022398"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4555.png",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T14:55:53.468315+00:00"
   },
   {
    "id": "c4537",
@@ -882,6 +910,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T09:37:23.943176+00:00"
+  },
+  {
+   "id": "c4313",
+   "headline": "Europees verzet tegen datacenters groeit door stroom- en waterverbruik",
+   "rubriek": "Tech",
+   "lead": "Overal in Europa groeit het verzet tegen datacenters die gebouwd worden voor de AI-hausse. Omwonenden maken zich zorgen over stroom- en waterverbruik, vervuiling en het gebruik van land.",
+   "body": "Het verzet is nog grotendeels lokaal, maar activisten uit verschillende landen trekken steeds vaker samen op. Ze eisen een stop op nieuwe projecten. In november hielden ze gecoördineerde demonstraties onder de leus \"Stop Dirty Data Centres\".\n\nIn Ierland nam het aandeel van datacenters in het gemeten stroomverbruik toe van 5 procent in 2015 naar 23 procent vorig jaar, blijkt uit officiële cijfers. In Naas, ten zuidwesten van Dublin, verzetten bewoners zich tegen twee grote plannen. Voor een ervan is een vergunning verleend, maar daar lopen beroepen tegen. Microsoft wil op grond die al een bestemming voor datacenters heeft bouwen, maar heeft nog geen aanvraag ingediend. Volgens Krystle Foley van actiegroep Data Centre Awareness Kildare ligt de rand van die locatie maar 130 meter van woningen. De groep is niet principieel tegen datacenters, zegt ze, maar vraagt zich af of er in Ierland nog meer nodig zijn. Ze pleit voor een moratorium. Omwonende Louise Finnegan vreest voor de gezondheid en veiligheid van haar kinderen, met jaren bouwwerk en daarna geluidsoverlast. \"Datacenters en AI zijn ons door de strot geduwd\", zegt ze.\n\nIn Finland, waar het koude klimaat en relatief goedkope, koolstofarme stroom veel investeringen aantrekken, demonstreerden volgens de organisatoren zo'n 3.000 mensen. Het land heeft ongeveer 160 datacenterprojecten in verschillende fasen van planning, waarvan er 31 in aanbouw zijn, aldus de Finse industrieorganisatie. Google kondigde in september een investering van 13 miljard euro in Finland aan, de grootste in Europa. Finse autoriteiten legden het werk op twee locaties tijdelijk stil, omdat er illegaal bos was gekapt en verplichte milieueffectrapportages ontbraken. Een burgerinitiatief voor strengere regels haalde in september in drie dagen de 50.000 handtekeningen die nodig zijn voor behandeling in het parlement. Inmiddels staan er meer dan 100.000 achter.\n\nOok elders loopt het project vast. In België stopte Google de bouw van een datacenter bij Charleroi nadat lokale autoriteiten oordeelden dat een goede vergunning ontbrak. In Griekenland liggen datacenters voor de rechter. In het Franse Etrechet traden in september de burgemeester en vier gemeenteraadsleden af uit protest tegen de plannen van Google voor zijn eerste Franse datacenter. Een Frans parlementair rapport adviseerde in juli een moratorium op niet-Europese datacenters, uit vrees dat die de stroomproductie gaan monopoliseren.\n\nIn Duitsland blijft het protest vooral lokaal, onder meer rond Frankfurt. Milieugroep Green League wil een landelijk moratorium. In Groot-Brittannië verzetten bewoners zich tegen meerdere plannen in Schotland, en in de Londense wijk rond Brick Lane vinden activisten dat woningbouw en behoud van erfgoed voorgaan.\n\nIn de Verenigde Staten is de tegenstand sterker. Stijgende stroomrekeningen en de milieugevolgen speelden daar deze maand een belangrijke rol bij de tussentijdse verkiezingen. De EU wil intussen de datacentercapaciteit in zeven jaar verdrievoudigen en heeft milieu-efficiëntielabels voor de installaties voorgesteld.",
+   "published_at": "2026-11-30T08:37:43+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127321160547197427"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127410954891886718"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4313.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/AFP/status/2127321160547197427",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T14:56:06.618113+00:00"
   },
   {
    "id": "c4307",
@@ -18098,74 +18154,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:51:28.362118+00:00"
-  },
-  {
-   "id": "c360",
-   "headline": "Hunger Games: Sunrise on the Reaping opent met 120 miljoen dollar in VS",
-   "rubriek": "Cultuur en leven",
-   "lead": "De Hunger Games-film Sunrise on the Reaping heeft maandag een nieuw maandagrecord voor de reeks gehaald met 12,88 miljoen dollar aan kaartverkoop in de Amerikaanse bioscopen. Daarmee verslaat de film Catching Fire uit 2013, dat op 12,3 miljoen dollar bleef steken.",
-   "body": "De film opende vorig weekend met 119,3 miljoen dollar in de Verenigde Staten en Canada, ruim in lijn met de verwachting van 120 miljoen. Wereldwijd kwam de teller op 225 miljoen dollar. Het is de op één na grootste opening ooit voor een prequel, alleen Rogue One deed beter. Het publiek bestond voor 67 procent uit vrouwen. Voor studio Lionsgate is het de beste openingsweekend op de thuismarkt in twaalf jaar.\n\nBinnen de Hunger Games-reeks is het de vierde beste opening. Catching Fire staat nog bovenaan met 158 miljoen dollar, gevolgd door de eerste film uit 2012 met 152,5 miljoen. Mockingjay Part 1 haalde in 2014 121,8 miljoen. Catching Fire blijft ook de grootste opening ooit voor Lionsgate in Noord-Amerika.\n\nVrijdag bracht de film 55,6 miljoen dollar op, inclusief 21 miljoen aan voorvertoningen. Zaterdag volgde 36,1 miljoen en zondag 27,5 miljoen. Na vier dagen staat de teller op 132,2 miljoen dollar.\n\nDe vorige film, The Ballad of Songbirds & Snakes uit 2023, opende met 44,6 miljoen dollar. Die film haalde in Noord-Amerika uiteindelijk 166,3 miljoen en wereldwijd 363,9 miljoen. Zijn eerste maandag bleef steken op 5,2 miljoen. Sunrise on the Reaping passeert dat Noord-Amerikaanse eindtotaal naar verwachting al voor komend weekend.\n\nTijdens het vijfdaagse Thanksgiving-weekend zal de film waarschijnlijk opnieuw bovenaan de Amerikaanse lijst staan, met minstens 60 miljoen dollar. Sommigen verwachten zelfs 70 miljoen. De nieuwe concurrenten Focker-in-Law en de Disney-animatiefilm Hexed werden begroot op ongeveer 45 miljoen dollar elk. Elke Hunger Games-film die rond Thanksgiving draaide, stond in dat vijfdaagse weekend op één, behalve de eerste, die in maart 2012 uitkwam. De grootste Thanksgiving-opbrengst staat op naam van Catching Fire met 109,9 miljoen dollar.\n\nIn de film spelen onder anderen Joseph Zada, Mckenna Grace, Elle Fanning, Jesse Plemons, Ralph Fiennes en Kieran Culkin.",
-   "published_at": "2026-11-24T15:32:29+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2125251213080080782"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2125252276495261994"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2125269085864726630"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c360.jpg",
-    "credit": "Deadline",
-    "credit_url": "https://deadline.com/2026/11/box-office-hunger-games-sunrise-on-the-reaping-monday-1237231975/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:51:49.323298+00:00"
-  },
-  {
-   "id": "c356",
-   "headline": "Legendarische basketbalcoach Ton Boot (86) overleden",
-   "rubriek": "Sport",
-   "lead": "Ton Boot, een van de succesvolste basketbalcoaches uit de Nederlandse sport, is op 86-jarige leeftijd overleden. De Nederlandse Basketball Bond (NBB) heeft zijn overlijden bevestigd.",
-   "body": "Boot werd als coach veertien keer landskampioen in Nederland en België. Als speler won hij er vijf titels bij, samen goed voor negentien landstitels. De NBB noemt hem een van de meest succesvolle en invloedrijke personen uit de geschiedenis van het Nederlandse basketbal. Bij de millenniumwisseling riep de sportredactie van de Volkskrant hem uit tot beste Nederlandse sportcoach van de twintigste eeuw.\n\nDe Amsterdammer was zelf ook een uitblinker. Met DED pakte hij in 1959 zijn eerste landstitel. Daarna werd hij nog vier keer kampioen met The Wolves en Blue Stars. Hij speelde 148 interlands voor Oranje.\n\nAls trainer won hij prijzen met Den Bosch, Den Helder, Amsterdam en Donar uit Groningen. In 1995 werd hij met Oostende kampioen van België. In 1981 werd hij coach van het Nederlandse team. Daarna volgden jaren van conflicten met bestuurders van de basketbalbond. Toch werd hij in 2019 erelid van de NBB. Zeven keer werd hij door de bond uitgeroepen tot coach van het jaar.\n\nIn 2004 was hij de eerste basketbalcoach die bij NOC*NSF werd verkozen tot Sportcoach van het Jaar. In 2006 werd hij benoemd tot ridder in de Orde van Oranje-Nassau. Een jaar later, in 2007, stopte hij als trainer.\n\nBoot stond bekend als compromisloos en eiste van zijn spelers dat ze hun uiterste best deden. Wie dat niet deed, kreeg de wind van voren. Spelers werden volgens NRC soms afgebrand of vernederd, ook voor de camera. \"Topsport is simpel. Als iemand niet voldoet: inpakken en wegwezen\", zei hij zelf. Over zijn aanpak zei hij in 2020 tegen NRC: \"Ik kijk: is hij veranderbaar?\" Dat hij te ver was gegaan, vond hij niet.\n\nNa zijn trainersloopbaan was hij regelmatig deskundige in sportprogramma's. Tot 2020 schreef hij een column in De Telegraaf. In 2009 verscheen zijn biografie, getiteld Ton Boot, Bezeten.",
-   "published_at": "2026-11-24T15:25:19+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2125249697774219525"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2125249410842153061"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2125267234398388229"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2125267745683939671"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c356.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/sport-overig/6417646/markante-basketbalcoach-ton-boot-86-overleden.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:52:04.827066+00:00"
   }
  ]
 }
