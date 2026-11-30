@@ -1,6 +1,33 @@
 {
- "generated": "2026-11-30T09:17:56.409096+00:00",
+ "generated": "2026-11-30T09:33:35.664133+00:00",
  "news": [
+  {
+   "id": "c4347",
+   "headline_nl": "",
+   "summary_nl": "OH Leuven heeft Dirk Kuyt aangesteld als nieuwe hoofdtrainer als opvolger van Timmy Simons. Kuyt begint zijn nieuwe klus kort na zijn vertrek bij Fenerbahçe.",
+   "rubriek": "Sport",
+   "score": 5.0,
+   "verified_at": "2026-11-30T09:33:35.664133+00:00",
+   "posted_at": "2026-11-30T09:07:05+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127332115742085510"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127330423873135057"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127331062602674670"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127328550902714618"
+    }
+   ]
+  },
   {
    "id": "c4307",
    "headline_nl": "Laatste F1-race van het seizoen in Abu Dhabi: dit zijn de tijden voor Verstappen",
@@ -17,6 +44,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2127319738107715877"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127330843727196367"
     }
    ]
   },
@@ -3469,25 +3500,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2126616273844912428"
-    }
-   ]
-  },
-  {
-   "id": "c3336",
-   "headline_nl": "Kerstbomen tot vijf euro duurder door droogte; prijsstijging dreigt in Nederland",
-   "summary_nl": "Door droogte zijn kerstbomen in Oostenrijk beschadigd, en RTL Nieuws meldt dat ze in Nederland dit jaar 'eurootje of vijf' duurder worden. Verdere droogte kan de prijs nog verder opdrijven.",
-   "rubriek": "Economie",
-   "score": 3.9,
-   "verified_at": "2026-11-28T09:31:18.805734+00:00",
-   "posted_at": "2026-11-28T07:43:02+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126582626517422321"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2126605916615344458"
     }
    ]
   }
