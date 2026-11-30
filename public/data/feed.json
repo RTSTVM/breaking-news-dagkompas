@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:57:52.008435+00:00",
+ "generated": "2026-11-30T23:12:52.403291+00:00",
  "news": [
   {
    "id": "c4936",
@@ -55,6 +55,44 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127526893247225941"
+    }
+   ]
+  },
+  {
+   "id": "c4917",
+   "headline_nl": "Charles Tremblay vertrekt bij TIFF: The Market na de eerste editie",
+   "summary_nl": "Charles Tremblay verlaat TIFF: The Market na de eerste editie van het evenement. Het gaat om nieuws uit de filmindustrie met beperkte maatschappelijke impact.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-11-30T23:12:52.403291+00:00",
+   "posted_at": "2026-11-30T21:37:46+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127517468910604793"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2127535191581495356"
+    }
+   ]
+  },
+  {
+   "id": "c4865",
+   "headline_nl": "VS waarschuwt bedrijven voor 'aanzienlijke verslechtering' van het zakelijk klimaat in China",
+   "summary_nl": "De Amerikaanse regering heeft Amerikaanse bedrijven gewaarschuwd voor een verslechterend ondernemingsklimaat in China. Dat komt na nieuwe Amerikaanse heffingen en spanningen rond Nvidia, en vergroot het risico op Chinese tegenmaatregelen.",
+   "rubriek": "Economie",
+   "score": 6.15,
+   "verified_at": "2026-11-30T23:12:52.403291+00:00",
+   "posted_at": "2026-11-30T20:30:14+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127500473880006948"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127535247768080522"
     }
    ]
   },
@@ -1283,6 +1321,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2127420130015502632"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127533692507894019"
     }
    ]
   },
@@ -3350,56 +3392,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127101833084616989"
-    }
-   ]
-  },
-  {
-   "id": "c3962",
-   "headline_nl": "David Fincher: Cliff Booth-vervolg kan zijn laatste film worden",
-   "summary_nl": "Regisseur David Fincher zegt dat The Further Mis-Adventures of Cliff Booth wel eens zijn laatste film kan zijn. Hij geeft aan minder geduld te hebben en dat zijn prioriteiten zijn veranderd.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-11-29T19:15:07.052934+00:00",
-   "posted_at": "2026-11-29T15:00:14+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127055039109734521"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2127114019857133661"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127149691322401271"
-    }
-   ]
-  },
-  {
-   "id": "c3956",
-   "headline_nl": "Israël eist voor het eerst doodstraf tegen Palestijn onder omstreden wetswijziging",
-   "summary_nl": "Het Israëlische leger wil een Palestijnse aanslagpleger aanklagen en eist de doodstraf. Het is de eerste keer dat dit gebeurt onder de omstreden wetswijziging.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-11-29T17:57:35.080957+00:00",
-   "posted_at": "2026-11-29T14:52:58+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2127053208434430378"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2127069850304409909"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127096854449950917"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2127109476465381632"
     }
    ]
   }
