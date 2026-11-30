@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T20:38:51.575744+00:00",
+ "generated": "2026-11-30T20:54:21.197480+00:00",
  "news": [
   {
    "id": "c4828",
@@ -216,6 +216,25 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2127452732777021458"
+    }
+   ]
+  },
+  {
+   "id": "c4656",
+   "headline_nl": "Zware regenval in Zuid-Californië; Los Angeles geeft evacuatiewaarschuwing",
+   "summary_nl": "Voor Zuid-Californië wordt zware regenval verwacht met risico op modderstromen. Bewoners van Los Angeles zijn onder een evacuatiewaarschuwing gezet vanwege een krachtige storm.",
+   "rubriek": "Buitenland",
+   "score": 6.1,
+   "verified_at": "2026-11-30T20:54:21.197480+00:00",
+   "posted_at": "2026-11-30T15:40:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127427471326732722"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127504970367025398"
     }
    ]
   },
@@ -1058,6 +1077,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2127475270160429519"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127503620358771171"
     }
    ]
   },
@@ -3389,25 +3412,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127035736960455087"
-    }
-   ]
-  },
-  {
-   "id": "c3910",
-   "headline_nl": "Britse regering wil beter beveiligd zijn na cyberaanval op ministerie DWP",
-   "summary_nl": "Britse onderwijsminister Lucy Powell zegt dat het Verenigd Koninkrijk systemen moet hebben om toekomstige cyberaanvallen aan te kunnen. Het ministerie voor Werk en Pensioenen was eerder het doelwit van een cyberaanval.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-11-29T21:48:51.800821+00:00",
-   "posted_at": "2026-11-29T12:52:37+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2127022921646256371"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2127151749437767720"
     }
    ]
   }
