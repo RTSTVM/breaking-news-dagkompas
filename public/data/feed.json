@@ -1,6 +1,25 @@
 {
- "generated": "2026-11-30T19:06:01.796335+00:00",
+ "generated": "2026-11-30T19:21:29.547563+00:00",
  "news": [
+  {
+   "id": "c4800",
+   "headline_nl": "Paul McGuinness, ex-manager van U2, overleden op 75-jarige leeftijd",
+   "summary_nl": "Paul McGuinness, die jarenlang manager was van de Ierse rockband U2, is overleden op 75-jarige leeftijd. Dat meldt de BBC.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.75,
+   "verified_at": "2026-11-30T19:21:29.547563+00:00",
+   "posted_at": "2026-11-30T18:31:58+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127470710142501176"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127477517363888142"
+    }
+   ]
+  },
   {
    "id": "c4735",
    "headline_nl": "Poolse president Nawrocki zet veto uit tegen versoepeling abortuswet",
@@ -163,6 +182,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2127429488292340003"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127479056132161718"
     }
    ]
   },
@@ -695,6 +718,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127431534814617833"
+    }
+   ]
+  },
+  {
+   "id": "c4474",
+   "headline_nl": "Russische arts gedood bij nijlpaardaanval in Zuid-Afrikaans toeristenstadje",
+   "summary_nl": "Een Russische arts is om het leven gekomen na een aanval van een nijlpaard in een toeristenstad in Zuid-Afrika. Verdere details over de toedracht zijn nog niet bekend.",
+   "rubriek": "Buitenland",
+   "score": 4.6,
+   "verified_at": "2026-11-30T19:21:29.547563+00:00",
+   "posted_at": "2026-11-30T12:12:34+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127375232503591411"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127478304177320177"
     }
    ]
   },
@@ -1641,8 +1683,8 @@
   },
   {
    "id": "c4227",
-   "headline_nl": "Jensen Huang verschijnt voor Amerikaans Congres over Nvidia",
-   "summary_nl": "Nvidia-topman Jensen Huang komt voor het Amerikaanse Congres te spreken. Over zijn bedrijf en de rol van chips in de AI-markt worden vragen verwacht.",
+   "headline_nl": "Nvidia past exportbeleid aan; Jensen Huang morgen voor Amerikaans Congres",
+   "summary_nl": "Nvidia heeft een herziening van zijn exportcontrolebeleid aangekondigd, waarbij sommige buitenlandse cloudklanten de locatie van hun AI-chips moeten bijhouden. Jensen Huang moet een dag later vragen beantwoorden van Amerikaanse Kamerleden.",
    "rubriek": "Tech",
    "score": 5.15,
    "verified_at": "2026-11-30T11:00:48.339703+00:00",
@@ -3378,48 +3420,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127199715796115467"
-    }
-   ]
-  },
-  {
-   "id": "c3834",
-   "headline_nl": "Talpa stopt met online roddelrubriek over Yvonne Coldeweijer",
-   "summary_nl": "Talpa haalt de stekker uit de online roddelrubriek van Yvonne Coldeweijer, meldt NU.nl. Het is niet bekend of de rubriek elders wordt voortgezet.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.35,
-   "verified_at": "2026-11-29T09:45:08.938061+00:00",
-   "posted_at": "2026-11-29T08:41:16+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126959668035551507"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126972373580521936"
-    }
-   ]
-  },
-  {
-   "id": "c3831",
-   "headline_nl": "Jens van 't Wout en Xandra Velzeboer winnen goud in Sjanghai",
-   "summary_nl": "Jens van 't Wout en Xandra Velzeboer zijn oppermachtig gebleken bij het schaatstoernooi in Sjanghai. Ze pakten hiermee gouden medailles.",
-   "rubriek": "Sport",
-   "score": 4.55,
-   "verified_at": "2026-11-29T14:05:31.792182+00:00",
-   "posted_at": "2026-11-29T08:22:09+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2126954857429156179"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126977267788107876"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2127038166003577218"
     }
    ]
   }
