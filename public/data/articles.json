@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:01:16.502325+00:00",
+ "generated": "2026-11-30T09:06:43.291748+00:00",
  "articles": [
   {
    "id": "c4307",
@@ -28,6 +28,62 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T08:56:12.680370+00:00"
+  },
+  {
+   "id": "c4310",
+   "headline": "Wout van Aert gaat dit seizoen negen keer veldrijden, met apotheose op BK en WK",
+   "rubriek": "Sport",
+   "lead": "Wout van Aert rijdt dit winterseizoen negen veldritten. Hij begint op 19 december in Antwerpen en sluit af met het Belgisch kampioenschap in Bilzen en het WK in Oostende.",
+   "body": "Van Aert maakte maandag zijn crossprogramma bekend. Eerst gaat hij nog op stage met Visma | Lease a Bike. Daarna start hij op 19 december in Antwerpen. Een dag later rijdt hij in Koksijde, waarna hij het tempo even laat zakken.\n\nTijdens de kerstperiode staan de crossen van Gavere, Diegem, Baal en Zonhoven op zijn lijst. De hoofddoelen zijn het Belgisch kampioenschap in Bilzen en het WK in Oostende op 31 januari. Op het BK start Van Aert voor het eerst sinds 2022.\n\nOpvallend is dat Antwerpen, Koksijde, Gavere, Zonhoven en de generale repetitie in Hamme allemaal manches van de Wereldbeker zijn. Die keuze maakt Van Aert niet zomaar. In die wedstrijden kan hij zijn startpositie voor het WK verbeteren.\n\nVorig jaar werd Van Aert tweede op het WK. In 2024 sloeg hij het toernooi over, omdat hij zich meer op de weg wilde richten. Eerder dit jaar was hij ook van plan het WK te rijden, maar een enkelbreuk gooide roet in het eten.\n\nVan Aert kijkt uit naar het WK in eigen land. \"Uiteraard moet ik daarvoor eerst nog geselecteerd worden, maar de kans om in eigen land en voor eigen publiek te strijden voor de regenboogtrui zou bijzonder zijn. Het veldrijden leeft hier enorm en dat voel je iedere wedstrijd opnieuw.\"\n\nMathieu van der Poel, de achtvoudig wereldkampioen en eeuwige rivaal van Van Aert, wordt in januari voor het eerst vader. Dat speelt een grote rol bij zijn keuzes. Bondscoach Gerben de Knegt liet eerder weten dat alleen het WK rijden voor Van der Poel geen optie is. Vorig jaar maakte hij halverwege december zijn rentree in het veld.",
+   "published_at": "2026-11-30T08:25:51+00:00",
+   "sources": [
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2127318176123773322"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127322047109853362"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4310.jpg",
+    "credit": "WielerFlits",
+    "credit_url": "https://www.wielerflits.nl/nieuws/wout-van-aert-gaat-negen-keer-crossen-apotheose-op-bk-en-wk/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T09:06:33.838407+00:00"
+  },
+  {
+   "id": "c4295",
+   "headline": "Amazon presenteert AI-tekstverwerker en spreadsheetapps om Microsoft uit te dagen",
+   "rubriek": "Tech",
+   "lead": "Amazon daagt Microsoft uit met nieuwe AI-apps voor tekstverwerking, spreadsheets en presentaties. De cloudtak AWS presenteerde Quick Docs, Quick Sheets en Quick Slides tijdens de conferentie re:Invent in Las Vegas.",
+   "body": "De apps nemen het op tegen Word, Excel en PowerPoint van Microsoft. AWS is al jaren marktleider in de cloud en houdt Microsofts Azure op afstand. Azure groeide inmiddels naar een omzet van ongeveer 72 procent van die van AWS. Amazons eigen medewerkers werkten tot nu toe met Microsofts Office-programma's.\n\nDe aankondiging komt enkele weken na een langdurige storing bij Microsofts mailprogramma Outlook. Topman Satya Nadella bood daarvoor zijn excuses aan. Die storing riep vragen op over de afhankelijkheid van de communicatiemiddelen van één bedrijf.\n\nVolgens Swami Sivasubramanian, vicepresident agentic AI bij AWS, begon Amazon aan Quick Docs omdat Word niet het juiste gereedschap was voor samenwerking met AI-agents. Een interne versie kreeg binnen enkele weken veel gebruikers, zegt hij. De motor van Quick Sheets bouwde een handvol Amazon-medewerkers met hulp van AI-agents. Het spreadsheetprogramma draait meer dan 500 functies. Bestanden blijven bovendien bijgewerkt, bijvoorbeeld bij nieuwe records in AWS-databases, zonder handmatig werk.\n\nDe apps komen online beschikbaar. Voor HP-apparaten volgen native versies. Amazon werkt met HP samen om lichtere taken lokaal op AI-pc's uit te voeren en complexe verzoeken naar de cloud te sturen. Dat moet de kosten drukken.\n\nBedrijven kunnen de apps zonder extra kosten uitrollen. Medewerkers hebben wel een AWS Quick-abonnement nodig. De Quick-assistent is niet verplicht om met de programma's te werken. Gebruikers kunnen bestanden van Word, Excel en PowerPoint importeren en in Microsoft-formaten exporteren.\n\nQuick Docs verschijnt in december als preview en wordt later breder beschikbaar. De previews van Quick Sheets en Quick Slides starten in januari 2027. Amazon is nog niet helemaal van Microsoft af, aldus Sivasubramanian: het bedrijf gebruikt nog steeds Outlook en andere programma's van Microsoft.",
+   "published_at": "2026-11-30T08:13:03+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127314954747265186"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127324285886722445"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4295.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html?taid=6b0d300f4e25260001719504&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-11-30T09:06:43.284026+00:00"
   },
   {
    "id": "c4260",
@@ -18258,70 +18314,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T10:03:09.045105+00:00"
-  },
-  {
-   "id": "c102",
-   "headline": "Zelensky bevestigt Oekraïense drone-aanval op Russisch vrachtschip in Finse Golf",
-   "rubriek": "Buitenland",
-   "lead": "President Zelensky heeft bevestigd dat Oekraïne het Russische vrachtschip Sparta II in de Finse Golf heeft aangevallen met een drone. Hij noemt het schip een legitiem doelwit, maar erkent dat bondgenoten zich zorgen kunnen maken.",
-   "body": "Zelensky zei dat in een interview op 24 november. De aanval vond plaats op 21 november. De Sparta II staat op de sanctielijsten van zowel de Verenigde Staten als Oekraïne. Volgens Zelensky had het schip wapens aan boord en was het daarom een legitiem doelwit voor Oekraïense zelfverdediging.\n\nDe Finse grensbewaking meldde dat het schip na de treffer niet meer bestuurbaar was. Commandant Ilja Iljin zei dat het was geraakt door wat hij omschreef als Oekraïense drones in Russische territoriale wateren. Daarna dreef het de Finse territoriale wateren in, nabij Loviisa. Aan boord brak brand uit die op 21 november nog niet onder controle was. De Finse autoriteiten waarschuwden voor mogelijke nieuwe explosies en zeiden dat het schip kon zinken als het vuur doorwoedde.\n\nDe bemanning werd geëvacueerd. De zeelieden ontsnapten in reddingssloepen en gingen over op een nabijgelegen vrachtschip. Er vielen geen gewonden. Rond het schip kwam een afgesloten zone. Volgens de autoriteiten was er geen direct gevaar voor ander scheepvaartverkeer of voor de bevolking.\n\nDe Finse minister van Defensie zei tegen de Finse omroep Yle dat Finland Oekraïne eerder en ook nu heeft gewezen op de gevoeligheid van dit smalle stuk van de Finse Golf, tussen Finland en Estland. Het gaat daarbij om milieuveiligheid en de veiligheid van de burgerscheepvaart. Premier Petteri Orpo benadrukte tegelijk dat Oekraïne het recht heeft zich te verdedigen tegen de agressor.\n\nOekraïne raakte de afgelopen week meer Russische doelen op de Oostzee, de Zwarte Zee en de Middellandse Zee. Op 24 november zei woordvoerder Heorhii Tykhyi van het Oekraïense ministerie van Buitenlandse Zaken dat ook de aanvallen op een Russische korvet en een militaire helikopter voor de kust van het Libische Benghazi op 22 november rechtmatig waren. Hij beriep zich op het recht op zelfverdediging uit artikel 51 van het VN-Handvest.\n\nOp beelden die de overheid vrijgaf, is te zien hoe het beschadigde schip met water wordt besproeid nadat het naar thuiswateren is gesleept.",
-   "published_at": "2026-11-24T09:16:02+00:00",
-   "sources": [
-    {
-     "name": "Al Arabiya English",
-     "url": "https://x.com/AlArabiya_Eng/status/2125156477442617351"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125181413313941807"
-    },
-    {
-     "name": "Al Arabiya English",
-     "url": "https://x.com/AlArabiya_Eng/status/2125193474706194519"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2125237024231747885"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c102.jpg",
-    "credit": "The Kyiv Independent",
-    "credit_url": "https://kyivindependent.com/zelensky-confirms-ukrainian-attack-on-russian-ship-in-gulf-of-finland/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:03:28.265912+00:00"
-  },
-  {
-   "id": "c106",
-   "headline": "Duitsland eerste Oekraïense partner met toegang tot gevechtssysteem Delta",
-   "rubriek": "Buitenland",
-   "lead": "Duitsland wordt het eerste land dat toegang krijgt tot Delta, het Oekraïense digitale systeem voor slagveldbeheer. Oekraïne benadrukt dat Berlijn geen gevechts- of operationele data van het Oekraïense leger krijgt.",
-   "body": "De Oekraïense minister van Defensie Yevhen Khmara en zijn Duitse collega Boris Pistorius tekenden in Berlijn een intentieverklaring over de gezamenlijke ontwikkeling en het gebruik van Delta. Het Oekraïense ministerie maakte dat op 24 november bekend. De praktische, technische en juridische voorwaarden komen in een aparte overeenkomst.\n\nDelta combineert planning, operationeel beheer en analyse van de situatie op het slagveld. Het Duitse leger kan er de toestand aan het front mee beoordelen en operaties mee plannen. Het systeem wordt ontwikkeld door het Innovatiecentrum voor de ontwikkeling van defensietechnologieën van het Oekraïense ministerie van Defensie. Het bevat ook hulpmiddelen voor inlichtingenvergaring en het aansturen van gevechtsmissies.\n\nVia het initiatief Delta Lab kan Duitsland het systeem aanpassen aan de behoeften van de eigen strijdkrachten en nieuwe functies helpen bouwen. Berlijn wil de verdere ontwikkeling ook financieren, onder meer via de IT-coalitie voor Oekraïne.\n\nTegelijk trok Kyiv een duidelijke grens. Oekraïne draagt geen gevechtsdata of andere operationele gegevens van zijn strijdkrachten over aan Duitsland en geeft er ook geen toegang toe.\n\nKhmara zegt dat Oekraïne technologie heeft die op het slagveld is beproefd. Volgens hem helpt Duitse technologische kennis om de mogelijkheden van het systeem verder te ontwikkelen en op te schalen.\n\nTijdens de ontmoeting op 23 november, onderdeel van Khmara's eerste bezoek aan Berlijn, bereikten de twee ministers ook een voorlopig akkoord over extra raketten voor luchtverdediging. Het ministerie noemde geen aantallen of types.\n\nEen week eerder maakte Pistorius bekend dat Duitsland en Noorwegen samen een nieuw pakket Amerikaanse Patriot-raketten financieren via het PURL-initiatief. Duitsland wil bovendien zijn eigen IRIS-T-raketten inpassen in het NASAMS-luchtverdedigingssysteem dat Noorwegen aan Oekraïne levert.",
-   "published_at": "2026-11-24T09:06:20+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2125154038169932018"
-    },
-    {
-     "name": "Ukrainska Pravda (Engels)",
-     "url": "https://x.com/pravda_eng/status/2125168884626215264"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c106.jpg",
-    "credit": "The Kyiv Independent",
-    "credit_url": "https://kyivindependent.com/germany-first-country-to-receive-access-to-ukraines-delta-combat-system/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:03:39.423502+00:00"
   }
  ]
 }

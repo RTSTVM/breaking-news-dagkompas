@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:47:00.951967+00:00",
+ "generated": "2026-11-30T09:02:34.198985+00:00",
  "news": [
   {
    "id": "c4307",
@@ -17,6 +17,44 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2127319738107715877"
+    }
+   ]
+  },
+  {
+   "id": "c4310",
+   "headline_nl": "Wout van Aert gaat dit seizoen negen keer veldrijden, met apotheose op BK en WK",
+   "summary_nl": "Wout van Aert komt dit veldrijdseizoen negen keer aan de start. Het programma sluit af met het Belgisch kampioenschap en het wereldkampioenschap.",
+   "rubriek": "Sport",
+   "score": 4.95,
+   "verified_at": "2026-11-30T09:02:34.198985+00:00",
+   "posted_at": "2026-11-30T08:25:51+00:00",
+   "sources": [
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2127318176123773322"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127322047109853362"
+    }
+   ]
+  },
+  {
+   "id": "c4295",
+   "headline_nl": "Amazon presenteert AI-tekstverwerker en spreadsheetapps om Microsoft uit te dagen",
+   "summary_nl": "Amazon heeft nieuwe AI-aangedreven tekstverwerk- en spreadsheetapps onthuld. Daarmee komt het bedrijf rechtstreeks in concurrentie met Microsoft Office.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-11-30T09:02:34.198985+00:00",
+   "posted_at": "2026-11-30T08:13:03+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127314954747265186"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127324285886722445"
     }
    ]
   },
@@ -419,6 +457,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127313931811049683"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127322729321836927"
     }
    ]
   },
@@ -3396,25 +3438,6 @@
    ]
   },
   {
-   "id": "c3348",
-   "headline_nl": "Xandra Velzeboer verliest 1.000 meter in Shanghai",
-   "summary_nl": "Xandra Velzeboer is op de 1.000 meter in Shanghai verslagen en eindigt daarmee niet bovenaan. Jens van 't Wout won eerder op de 500 meter van Teun Boer tijdens de World Tour.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-11-28T09:00:58.523608+00:00",
-   "posted_at": "2026-11-28T08:21:36+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126592330404692075"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126597827111362641"
-    }
-   ]
-  },
-  {
    "id": "c3340",
    "headline_nl": "Nieuwe biografie Jaap Stam: van bang jongetje uit Kampen tot topverdediger",
    "summary_nl": "Er verschijnt een nieuwe biografie over oud-verdediger Jaap Stam, die opgroeide in Kampen en uitgroeide tot een gevreesde topverdediger. Stam vertelt daarin onder meer dat hij niet aan Feyenoord had moeten beginnen.",
@@ -3449,33 +3472,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2126605916615344458"
-    }
-   ]
-  },
-  {
-   "id": "c3328",
-   "headline_nl": "Amerikaanse toezichthouders sluiten bank United Fidelity; grootste faillissement in twee jaar",
-   "summary_nl": "Amerikaanse toezichthouders hebben de Indiaanse bank United Fidelity gesloten, omdat de bank waarschijnlijk haar verplichtingen niet kan nakomen. Het is het grootste bankfaillissement in de VS sinds twee jaar.",
-   "rubriek": "Economie",
-   "score": 5.75,
-   "verified_at": "2026-11-28T09:16:08.833864+00:00",
-   "posted_at": "2026-11-28T07:20:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126576860611916009"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126599879778578765"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2126737607157788870"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2126806284972269900"
     }
    ]
   }
