@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T02:08:50.056395+00:00",
+ "generated": "2026-11-30T02:23:58.813551+00:00",
  "news": [
   {
    "id": "c4141",
@@ -3357,25 +3357,6 @@
    ]
   },
   {
-   "id": "c3233",
-   "headline_nl": "Twee American Airlines-toestellen raken elkaars vleugels op Washington Reagan-luchthaven",
-   "summary_nl": "Twee Boeing 737's van American Airlines raakten elkaars vleugels op de grond op Washington Reagan National Airport. Piloten meldden aan de verkeerstoren dat ze niet zeker wisten of de toestellen vast kwamen te zitten.",
-   "rubriek": "Buitenland",
-   "score": 5.25,
-   "verified_at": "2026-11-28T02:10:57.040451+00:00",
-   "posted_at": "2026-11-27T23:24:38+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2126469516267856346"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126495072011137209"
-    }
-   ]
-  },
-  {
    "id": "c3226",
    "headline_nl": "Xabi Alonso roept op tot steun voor Wesley Fofana",
    "summary_nl": "Chelsea-trainer Xabi Alonso zegt dat de groep iedereen moet steunen en dat de spelers bij elkaar horen. Hij reageerde daarmee op de situatie rond verdediger Wesley Fofana.",
@@ -3418,25 +3399,6 @@
    ]
   },
   {
-   "id": "c3175",
-   "headline_nl": "Libanese premier wil VN-vredesmacht langer in Libanon laten blijven",
-   "summary_nl": "De Libanese premier meldt dat er een voorstel wordt uitgewerkt om VN-vredestroepen in Libanon te houden. Details over de duur en de voorwaarden zijn nog niet bekend.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-11-28T02:10:57.040451+00:00",
-   "posted_at": "2026-11-27T20:45:11+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2126417071881773375"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2126496424456012259"
-    }
-   ]
-  },
-  {
    "id": "c3153",
    "headline_nl": "XDS Astana schorst Harold Tejada; Tejada: 'Geen definitieve beslissing'",
    "summary_nl": "Harold Tejada reageert op zijn schorsing door XDS Astana, na afwijkingen in zijn bloedpaspoort. Hij stelt dat er nog geen definitieve beslissing is genomen.",
@@ -3460,6 +3422,60 @@
     {
      "name": "Daniel Benson",
      "url": "https://x.com/dnlbenson/status/2126582075654304175"
+    }
+   ]
+  },
+  {
+   "id": "c3139",
+   "headline_nl": "Lapid wijst nieuw Netanyahu-aanbod voor roulerend premierschap af",
+   "summary_nl": "Yair Lapid verwerpt het nieuwe voorstel van Netanyahu om in een roulerende regering als tweede premier te dienen. Het voorstel past niet in de coalitiegesprekken, die daarmee vastlopen.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-11-28T09:31:18.805734+00:00",
+   "posted_at": "2026-11-27T19:15:11+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2126394423068020998"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2126530309122404582"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2126604542061973713"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2126716204542820680"
+    }
+   ]
+  },
+  {
+   "id": "c3126",
+   "headline_nl": "Yesilgöz blijft VVD-leider na congres en erkent fouten; liberale moties verworpen",
+   "summary_nl": "Dilan Yesilgöz blijft aan als politiek leider van de VVD, al erkent ze dat ze fouten heeft gemaakt. Op het partijcongres werden alle moties voor een liberale koers verworpen.",
+   "rubriek": "Binnenland",
+   "score": 5.4,
+   "verified_at": "2026-11-28T04:42:17.535380+00:00",
+   "posted_at": "2026-11-27T19:08:20+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2126392699116793907"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2126530589519904795"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2126535590527012871"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2126543663618486336"
     }
    ]
   }
