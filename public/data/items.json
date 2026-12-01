@@ -135,6 +135,29 @@
      "posted_at": "2026-12-01T09:13:34+00:00"
     }
    ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c5296",
+   "headline_nl": "Ford stopt autoproductie in Keulen, minstens 2.300 banen verdwijnen",
+   "summary_nl": "Ford stopt in 2028 met de autoproductie in Keulen, waardoor minstens 2.300 banen verloren gaan. Het ontwikkelingscentrum, onderdelen- en servicecentrum blijven behouden.",
+   "rubriek": "Economie",
+   "score": 6.8,
+   "chosen_at": "2026-12-01T10:29:45.288197+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Finbarr Bermingham",
+     "url": "https://x.com/fbermingham/status/2127706907527839998",
+     "posted_at": "2026-12-01T10:10:32+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127705511235555435",
+     "posted_at": "2026-12-01T10:04:59+00:00"
+    }
+   ]
   }
  ]
 }
