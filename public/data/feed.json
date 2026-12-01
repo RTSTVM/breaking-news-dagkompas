@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-01T12:19:50.682461+00:00",
+ "generated": "2026-12-01T12:35:29.387378+00:00",
  "news": [
+  {
+   "id": "c5403",
+   "headline_nl": "Jason Wilcox vertrekt als directeur voetbalzaken bij Manchester United",
+   "summary_nl": "Jason Wilcox verlaat zijn functie als directeur voetbalzaken bij Manchester United. Hij kwam de afgelopen maanden onder grote druk te staan na de transferactiviteiten, tegenvallende resultaten en het wisselen van hoofdtrainer.",
+   "rubriek": "Sport",
+   "score": 5.65,
+   "verified_at": "2026-12-01T12:35:29.387378+00:00",
+   "posted_at": "2026-12-01T12:07:53+00:00",
+   "sources": [
+    {
+     "name": "David Ornstein",
+     "url": "https://x.com/David_Ornstein/status/2127736441933291592"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2127737891652825152"
+    }
+   ]
+  },
   {
    "id": "c5384",
    "headline_nl": "Rutte: NAVO-landen steunen niet het neerhalen van Russische raketten boven Oekraïne",
@@ -874,6 +893,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2127670172345307277"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127739566480122134"
     }
    ]
   },
@@ -3277,25 +3300,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2127374887513968818"
-    }
-   ]
-  },
-  {
-   "id": "c4371",
-   "headline_nl": "Singapore betwist Amerikaanse plan voor hogere tarieven; premier Wong noemt het 'verkeerd'",
-   "summary_nl": "Singapore gaat de bevindingen van de Verenigde Staten aanvechten die hogere tarieven voor het stadsstaatje voorstellen. Premier Lawrence Wong noemt de Amerikaanse conclusies 'misleidend en onjuist'.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-11-30T17:16:13.896845+00:00",
-   "posted_at": "2026-11-30T09:40:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127336871298490743"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2127444493099991454"
     }
    ]
   }
