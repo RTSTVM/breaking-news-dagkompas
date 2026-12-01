@@ -21,7 +21,7 @@ function Header({ active, home, videos }: { active?: Rubriek; home: boolean; vid
   const heads = (data?.latest ?? []).slice(0, 8);
   return <>{heads.length > 0 && <div className="mq" aria-hidden="true"><div className="mq-track">{heads.map(h => <span key={h.id}><b>{h.time}</b>{h.headline}</span>)}</div></div>}<header className="public-header"><div className="wrap header-inner">
     <Link to="/" aria-label="Breaking News — Laatste nieuws"><img className="logo" src={logo.url} alt="Breaking News" /></Link><span className="bn24" aria-hidden="true">24</span>
-    <span className="header-spacer" /><span className="m header-date">{useHydrated() ? amsDate() : ""}</span>
+    <span className="header-spacer" /><span className="header-slogan">Het allerlaatste nieuws, door AI gevonden, geverifieerd en direct online.</span>
     <button type="button" className="live live-link" onClick={() => { if (data && data.show) setLive(true); else { const el = document.getElementById("live"); if (el) el.scrollIntoView({ behavior: "smooth" }); } }}>Kijk live</button>
   </div></header><nav className="rubric-nav" aria-label="Rubrieken"><div className="wrap">
     <Link to="/" className={home ? "active" : ""} aria-current={home ? "page" : undefined}>Laatste nieuws</Link>
