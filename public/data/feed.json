@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-01T16:32:33.600578+00:00",
+ "generated": "2026-12-01T16:48:18.256685+00:00",
  "news": [
+  {
+   "id": "c5677",
+   "headline_nl": "Anderlecht verliest punt door administratieve fout tegen Club Brugge",
+   "summary_nl": "Anderlecht moet een punt inleveren na een administratieve blunder in de wedstrijd tegen Club Brugge. De beslissing betreft de speelgerechtigdheid van een speler.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-12-01T16:48:18.256685+00:00",
+   "posted_at": "2026-12-01T16:16:38+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127799041014595996"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127804879334699099"
+    }
+   ]
+  },
   {
    "id": "c5657",
    "headline_nl": "Disney+ en Hulu samen in één app; Hulu + Live TV komt naar Disney+",
@@ -17,6 +36,10 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2127795094384500887"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127805555804954912"
     }
    ]
   },
@@ -178,6 +201,29 @@
    ]
   },
   {
+   "id": "c5589",
+   "headline_nl": "Eerste trailer live-action Voltron met Henry Cavill verschenen",
+   "summary_nl": "The Hollywood Reporter toont de eerste trailer van de live-action remake van Voltron, met Henry Cavill in de hoofdrol. De serie is gebaseerd op de jaren tachtig-tekenserie.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.55,
+   "verified_at": "2026-12-01T16:48:18.256685+00:00",
+   "posted_at": "2026-12-01T15:01:04+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127780021779775627"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127781656102895972"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127802653677953480"
+    }
+   ]
+  },
+  {
    "id": "c5558",
    "headline_nl": "HBO's Harry Potter-serie krijgt twee afleveringen en premièretijden",
    "summary_nl": "HBO start de Harry Potter-serie met twee afleveringen en heeft de exacte premièretijden bekendgemaakt. Ook zijn er nieuwe foto's verschenen.",
@@ -262,6 +308,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2127776684862779419"
+    }
+   ]
+  },
+  {
+   "id": "c5500",
+   "headline_nl": "Meer dan 220 migranten omgekomen na zinken van boot voor Mauritanië",
+   "summary_nl": "Volgens een officiële bron zijn meer dan 220 migranten omgekomen toen hun boot voor de kust van Mauritanië kapseisde. Eerder werd gemeld dat zeker vijftig mensen waren omgekomen.",
+   "rubriek": "Buitenland",
+   "score": 7.75,
+   "verified_at": "2026-12-01T16:48:18.256685+00:00",
+   "posted_at": "2026-12-01T14:01:36+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127765058046296474"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127804125316366596"
     }
    ]
   },
@@ -408,6 +473,25 @@
     {
      "name": "FT Europe",
      "url": "https://x.com/ftbrussels/status/2127766163677384942"
+    }
+   ]
+  },
+  {
+   "id": "c5445",
+   "headline_nl": "NOS-nieuwslezer Rob Trip gaat met pensioen",
+   "summary_nl": "NOS-presentator en nieuwslezer Rob Trip gaat met pensioen. Hij was lange tijd een vaste gezicht van de NOS-journaals.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-01T16:48:18.256685+00:00",
+   "posted_at": "2026-12-01T12:41:35+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127744919439647170"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127803924048453645"
     }
    ]
   },
@@ -1815,8 +1899,8 @@
   },
   {
    "id": "c5049",
-   "headline_nl": "Wetsvoorstellen om Indiaas parlement te vergroten halen eerste hindernis",
-   "summary_nl": "De plannen van premier Modi om het Indiase parlement uit te breiden hebben de eerste parlementaire hindernis genomen, ondanks verzet van de oppositie. De wetsvoorstellen moeten nog verdere stappen doorlopen.",
+   "headline_nl": "Modi wint stemming over uitbreiding Indiaas parlement; oppositie spreekt van fraude",
+   "summary_nl": "Het Indiase parlement heeft ingestemd met wetsvoorstellen om het parlement uit te breiden. De oppositie klaagt over onregelmatigheden bij de stemming.",
    "rubriek": "Buitenland",
    "score": 4.95,
    "verified_at": "2026-12-01T13:53:29.358498+00:00",
@@ -1829,6 +1913,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2127759405089206714"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127805642115096988"
     }
    ]
   },
@@ -3256,102 +3344,6 @@
     {
      "name": "Stephen Stapczynski",
      "url": "https://x.com/SStapczynski/status/2127574683432415721"
-    }
-   ]
-  },
-  {
-   "id": "c4563",
-   "headline_nl": "Hof bevestigt veroordeling Sarkozy in Libische zaak; hij hoeft niet meteen de cel in",
-   "summary_nl": "Het hof van beroep bevestigt de veroordeling van Nicolas Sarkozy wegens criminele samenspanning in de Libische campagne. Hij gaat echter niet direct terug de gevangenis in.",
-   "rubriek": "Buitenland",
-   "score": 7.15,
-   "verified_at": "2026-11-30T14:39:26.128154+00:00",
-   "posted_at": "2026-11-30T14:04:11+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127403322504057123"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127409089718153294"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127412688397426938"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2127425136676552823"
-    }
-   ]
-  },
-  {
-   "id": "c4556",
-   "headline_nl": "Film-vervolg op The Summer I Turned Pretty krijgt bioscoopdatum eind juni 2027",
-   "summary_nl": "De finalefilm van The Summer I Turned Pretty heeft een titel gekregen en gaat in de bioscoop op 30 juni 2027. Het is een bigscreen-vervolg op de Prime Video-serie.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-11-30T14:39:26.128154+00:00",
-   "posted_at": "2026-11-30T14:00:10+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127402310007652675"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127402518829551896"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127402406778724599"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127406624839209078"
-    }
-   ]
-  },
-  {
-   "id": "c4555",
-   "headline_nl": "AWS brengt nieuwe AI-productiviteitsapps uit om Microsoft en Google uit te dagen",
-   "summary_nl": "Amazon Web Services heeft updates aangekondigd voor zijn AI-werkomgeving AWS Quick, met nieuwe AI-gestuurde productiviteitsapps. Het bedrijf concurreert hiermee met Microsoft en Google.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-11-30T14:55:07.718109+00:00",
-   "posted_at": "2026-11-30T13:49:04+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2127399517192405367"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127414553697022398"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127547755761414635"
-    }
-   ]
-  },
-  {
-   "id": "c4552",
-   "headline_nl": "Verdachte opgepakt na mogelijke dreiging bij kerstmarkt in Duitse Trier",
-   "summary_nl": "Na een mogelijke dreiging bij de kerstmarkt in het Duitse Trier is een verdachte opgepakt. De markt was eerder vanwege veiligheidszorgen gesloten en bezoekers kregen het advies weg te blijven.",
-   "rubriek": "Buitenland",
-   "score": 4.8,
-   "verified_at": "2026-11-30T18:19:12.500058+00:00",
-   "posted_at": "2026-11-30T13:47:17+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127399068758409426"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127461785330421760"
     }
    ]
   }
