@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-01T22:32:01.873288+00:00",
+ "generated": "2026-12-01T22:47:40.891041+00:00",
  "news": [
+  {
+   "id": "c5939",
+   "headline_nl": "NAC wint bekerduel tegen Genemuiden; Egbers opnieuw trefzeker",
+   "summary_nl": "NAC Breda boekte in de KNVB Beker een zege op SC Genemuiden en blijft ongeslagen sinds 11 september. Sander Egbers was opnieuw trefzeker na zijn hattrick in de vorige competitieronde.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-01T22:47:40.891041+00:00",
+   "posted_at": "2026-12-01T22:14:01+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127889101676548237"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127888977235476632"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127892206086201759"
+    }
+   ]
+  },
   {
    "id": "c5931",
    "headline_nl": "Orange County stemt voor verwijdering van John Wayne uit naam luchthaven",
@@ -21,6 +44,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2127887892231983191"
+    }
+   ]
+  },
+  {
+   "id": "c5901",
+   "headline_nl": "Proces tegen ruim 560 vermeende bendeleden in El Salvador van start",
+   "summary_nl": "In El Salvador is het massaproces begonnen tegen meer dan 560 vermeende leden van criminele bendes. Het is een van de grootste rechtszaken in de recente geschiedenis van het land.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-01T22:47:40.891041+00:00",
+   "posted_at": "2026-12-01T21:30:23+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127877999785595069"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127894690234056892"
     }
    ]
   },
@@ -903,8 +945,8 @@
   },
   {
    "id": "c5462",
-   "headline_nl": "Democratische leiding in Huis stemt tegen vergunningswet voor infrastructuur",
-   "summary_nl": "De Democratische fractieleiding in het Huis van Afgevaardigden stemt nee tegen de vergunningshervorming voor infrastructuur. Enkele Democratische Kamerleden zullen wel voor stemmen.",
+   "headline_nl": "Vergunningswet voor energie- en infrastructuurprojecten haalt procedurele hindernis in Huis",
+   "summary_nl": "Een belangrijk wetsvoorstel om goedkeuringsprocedures voor grote Amerikaanse energie- en infrastructuurprojecten te versnellen heeft een procedurele stemming in het Huis doorstaan. Daarmee komt een eindstemming dichterbij, ondanks verzet van de Democratische leiding.",
    "rubriek": "Buitenland",
    "score": 4.55,
    "verified_at": "2026-12-01T22:00:56.738696+00:00",
@@ -2727,8 +2769,8 @@
   },
   {
    "id": "c4990",
-   "headline_nl": "Sara Brenner wordt waarnemend hoofd van de Amerikaanse FDA",
-   "summary_nl": "Gezondheidsminister Robert F. Kennedy Jr. heeft maandagavond aangekondigd dat Sara Brenner tijdelijk de leiding over de Food and Drug Administration overneemt. De FDA houdt toezicht op geneesmiddelen en voedsel in de Verenigde Staten.",
+   "headline_nl": "Sara Brenner en Jeff Vacirca krijgen grote rol bij Amerikaanse FDA",
+   "summary_nl": "Sara Brenner wordt waarnemend hoofd van de FDA, samen met Jeff Vacirca die eveneens een belangrijke functie krijgt. Beide artsen worden beschreven als MAHA-gezind.",
    "rubriek": "Buitenland",
    "score": 5.55,
    "verified_at": "2026-12-01T01:15:41.225805+00:00",
@@ -3326,52 +3368,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2127489125230002269"
-    }
-   ]
-  },
-  {
-   "id": "c4821",
-   "headline_nl": "Zelensky overlegt in Kyiv met NAVO-commandant en EU over veiligheidsgaranties",
-   "summary_nl": "Zelensky sprak in Kyiv met een NAVO-commandant en EU-functionarissen over veiligheidsgaranties voor Oekraïne, als onderdeel van gesprekken met Amerikaanse gezanten. Hij kondigde aan dat de teams de komende weken een topontmoeting tussen Oekraïne en de VS moeten voorbereiden.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-11-30T21:56:12.811236+00:00",
-   "posted_at": "2026-11-30T19:15:49+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2127481748820787437"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2127481746744615254"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127519338722677022"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2127586305995411486"
-    }
-   ]
-  },
-  {
-   "id": "c4822",
-   "headline_nl": "Sterk 'Super El Niño' verwacht rond de jaarwisseling",
-   "summary_nl": "Een historisch sterke 'Super El Niño' zal naar verwachting rond de jaarwisseling zijn piek bereiken. De effecten op het wereldwijde weer kunnen ook gevolgen hebben voor Europa.",
-   "rubriek": "Buitenland",
-   "score": 3.5,
-   "verified_at": "2026-11-30T22:11:43.094904+00:00",
-   "posted_at": "2026-11-30T19:14:14+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127481345995862432"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127523203606061167"
     }
    ]
   }
