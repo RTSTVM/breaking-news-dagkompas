@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T09:49:29.891461+00:00",
+ "generated": "2026-12-01T09:54:34.097398+00:00",
  "articles": [
   {
    "id": "c5272",
@@ -113,7 +113,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_5_095127.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_5_095127.jpg",
+    "duration_s": 29
+   },
    "version": 2,
    "written_at": "2026-12-01T09:33:22.101646+00:00"
   },
