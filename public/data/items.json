@@ -1,4 +1,33 @@
 {
  "date": "2026-12-02",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c5969",
+   "headline_nl": "Warren Buffett overleden op 96-jarige leeftijd",
+   "summary_nl": "Beleggingslegende Warren Buffett, een van de rijkste en meest gerespecteerde investeerders ter wereld, is overleden op 96-jarige leeftijd. Collega's en beleggers brengen hulde aan zijn nalatenschap.",
+   "rubriek": "Economie",
+   "score": 7.2,
+   "chosen_at": "2026-12-01T23:18:32.254291+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127902530050892144",
+     "posted_at": "2026-12-01T23:07:52+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127901291804250454",
+     "posted_at": "2026-12-01T23:02:57+00:00"
+    },
+    {
+     "name": "Javier Blas",
+     "url": "https://x.com/JavierBlas/status/2127903169292206393",
+     "posted_at": "2026-12-01T23:10:24+00:00"
+    }
+   ]
+  }
+ ]
 }
