@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:40:44.608285+00:00",
+ "generated": "2026-12-01T19:56:26.303082+00:00",
  "news": [
   {
    "id": "c5809",
@@ -17,6 +17,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2127840279646658759"
+    }
+   ]
+  },
+  {
+   "id": "c5774",
+   "headline_nl": "Californië klaagt Berkshire Hathaway-onderdelen aan om manipulatie van benzineprijzen",
+   "summary_nl": "Californië heeft onderdelen van Berkshire Hathaway aangeklaagd, waaronder Pilot Travel Centers. De staat beschuldigt hen van het manipuleren van benzineprijzen, waardoor consumenten naar schatting honderden miljoenen dollars hebben verloren.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-01T19:56:26.303082+00:00",
+   "posted_at": "2026-12-01T18:10:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127827612202307696"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127849763232010566"
     }
    ]
   },
@@ -101,6 +120,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127826345602261034"
+    }
+   ]
+  },
+  {
+   "id": "c5723",
+   "headline_nl": "Cambuur schakelt RKC Waalwijk uit in KNVB-beker",
+   "summary_nl": "Eredivisionist Cambuur heeft dinsdagavond RKC Waalwijk uitgeschakeld in de KNVB-beker. Het duel in Waalwijk werd laat in de wedstrijd beslist.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-01T19:56:26.303082+00:00",
+   "posted_at": "2026-12-01T17:11:21+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127812809941561847"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127850254313632010"
     }
    ]
   },
@@ -2139,6 +2177,29 @@
    ]
   },
   {
+   "id": "c5087",
+   "headline_nl": "Twijfel onder OpenAI-investeerders groeit over waardering en kasbehoefte",
+   "summary_nl": "Investeerders in OpenAI twijfelen steeds vaker aan de waardering van het bedrijf en de hoeveelheid geld die het nodig heeft. Dat meldt de Financial Times.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-01T19:56:26.303082+00:00",
+   "posted_at": "2026-12-01T05:15:14+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127632592950145169"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127715968726024689"
+    },
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2127847733964779544"
+    }
+   ]
+  },
+  {
    "id": "c5083",
    "headline_nl": "Russische drone-aanval op Kyiv veroorzaakt branden bij magazijn nabij kritieke infrastructuur",
    "summary_nl": "Bij een nachtelijke Russische dronenaanval op Kyiv zijn in de stad meerdere branden ontstaan, waaronder bij een magazijn nabij kritieke infrastructuur. Er is minstens één gebouw getroffen, volgens autoriteiten.",
@@ -2286,8 +2347,8 @@
   },
   {
    "id": "c5056",
-   "headline_nl": "Canada haalt overheidsdienst offline na cyberinbreuk met AI-hulpmiddelen",
-   "summary_nl": "Canada heeft een overheidswebdienst uit de lucht gehaald om een cyberinbreuk aan te pakken, die volgens het land met behulp van AI-tools is uitgevoerd. De autoriteiten waarschuwen dat andere diensten mogelijk ook worden getroffen.",
+   "headline_nl": "Canada bevestigt datadiefstal bij AI-gestuurde cyberaanval op overheidsnetwerken",
+   "summary_nl": "Canada heeft overheidsnetwerken offline gehaald na een vermoedelijke AI-gestuurde cyberaanval en bevestigt dat er gegevens zijn gestolen. De aanvallers maakten vermoedelijk gebruik van AI-tools.",
    "rubriek": "Tech",
    "score": 5.4,
    "verified_at": "2026-12-01T04:04:34.348739+00:00",
@@ -3295,67 +3356,6 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2127442575112208826"
-    }
-   ]
-  },
-  {
-   "id": "c4680",
-   "headline_nl": "AI-chipstartup Nuvacore haalt meer dan 200 miljoen dollar op",
-   "summary_nl": "Het AI-chipbedrijf Nuvacore heeft meer dan 200 miljoen dollar opgehaald in een ronde die het bedrijf waardeert op 2,2 miljard dollar. Het geld moet helpen bij het afronden van productontwerp en tests.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-11-30T22:42:25.711108+00:00",
-   "posted_at": "2026-11-30T16:25:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127438790998261943"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127530613544563121"
-    }
-   ]
-  },
-  {
-   "id": "c4685",
-   "headline_nl": "Chipbedrijf wil samenwerken met Congres tegen smokkel van AI-chips",
-   "summary_nl": "Een chipbedrijf zegt samen te willen werken met het Amerikaanse Congres en de regering om smokkel en omleiding van chips tegen te gaan. Het bedrijf reageert daarmee op de toenemende zorgen rond exportcontroles.",
-   "rubriek": "Tech",
-   "score": 4.2,
-   "verified_at": "2026-11-30T17:47:38.742807+00:00",
-   "posted_at": "2026-11-30T16:19:04+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2127437263923462410"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127454288355926307"
-    }
-   ]
-  },
-  {
-   "id": "c4666",
-   "headline_nl": "Goud zakt van bijna 3.700 naar 3.634 dollar terwijl de dollar sterker wordt",
-   "summary_nl": "Zilver daalde ook, tot 43,05 dollar per ons. Beleggers houden rekening met een renteverhoging door de Fed in december.",
-   "rubriek": "Economie",
-   "score": 4.6,
-   "verified_at": "2026-12-01T02:02:02.722728+00:00",
-   "posted_at": "2026-11-30T15:55:24+00:00",
-   "sources": [
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2127431309777654094"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2127578241628098743"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2127614916022407605"
     }
    ]
   }
