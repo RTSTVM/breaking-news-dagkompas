@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T00:27:44.073220+00:00",
+ "generated": "2026-12-01T00:33:17.293911+00:00",
  "articles": [
   {
    "id": "c4950",
@@ -720,6 +720,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T20:28:50.187038+00:00"
+  },
+  {
+   "id": "c4693",
+   "headline": "Anthropic publiceert cryptografiepapers; geen directe bedreiging voor echte systemen",
+   "rubriek": "Tech",
+   "lead": "Anthropic heeft een reeks papers gepubliceerd over een type cryptografie. Volgens het bedrijf vormt het resultaat geen directe bedreiging voor systemen in de praktijk, maar het kan later wel gevolgen hebben.",
+   "body": "Dagenlang deden geruchten de ronde dat kunstmatige intelligentie de cryptografie achter crypto had gekraakt. Met de publicatie van de papers geeft Anthropic nu zelf duiding. Het bedrijf stelt dat er op dit moment geen direct gevaar is voor systemen die echt in gebruik zijn.\n\nEerder op maandag zei cryptograaf Nadim Kobeissi, bekend van de versleutelde chat-app Cryptocat, dat hij een kopie van het resultaat had gezien. Volgens hem is het resultaat zeer significant en is het vrijwel geheel ontdekt door Claude, het AI-model van Anthropic, te prompten. Het gerucht dat de versleutelingsmethode RSA was gekraakt, noemde hij onzin. Het resultaat gaat daar volgens hem niet over. Ook verwacht hij geen gevolgen voor grote cryptovaluta zoals Bitcoin en Ethereum, zoals die nu werken.\n\nElon Musk had zondag gezegd het van enkele mensen te hebben gehoord. Daarna meldde Reuters op basis van drie ingewijden dat Anthropic een aankondiging voorbereidde over de veiligheid van post-quantumversleuteling.\n\nEen titel die online rondging, komt overeen met een cryptografische hash van de titel die Kobeissi had gedeeld. Die titel verwijst naar quantumalgoritmes voor 'module lattices'. Lattices vormen de basis van de post-quantumstandaarden die overheden en bedrijven invoeren als bescherming tegen toekomstige quantumcomputers. Een zwakte daarin kan die voorbereidingen bemoeilijken, afhankelijk van of die theoretisch of praktisch is. Computerwetenschapper Scott Aaronson schreef dat de doorbraak niet leidt tot dreigend gevaar voor cryptosystemen die nu in gebruik zijn.\n\nBitcoin en Ethereum beveiligen wallets met handtekeningen op basis van elliptische krommen, en die zijn niet op lattices gebouwd. Wel wegen meerdere blockchains hoe ze hun huidige handtekeningen kunnen vervangen voordat quantumcomputers ze kunnen breken. Op lattices gebaseerde methodes behoren daarbij tot de belangrijkste kandidaten. Ethereum Foundation-onderzoeker Justin Drake pleit voor hash-gebaseerde cryptografie.\n\nIn het weekend begonnen 21 prominente cryptografen de Cryptography Incident Review Group. De groep kondigde een verklaring aan. Anthropic-ingenieur Steve Weis, die de website van de groep deelde, benadrukte dat de groep los van het bedrijf staat. Blockstream-topman Adam Back zei: 'The cryptography sky is not falling.'",
+   "published_at": "2026-11-30T16:37:45+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127441965763514677"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127467448907751478"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127557074909360340"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4693.jpg",
+    "credit": "Decrypt",
+    "credit_url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography?utm_source=twitter&utm_medium=social&utm_campaign=auto",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T00:33:17.283513+00:00"
   },
   {
    "id": "c4699",
@@ -17947,33 +17979,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:34:18.635397+00:00"
-  },
-  {
-   "id": "c816",
-   "headline": "Bellingham: Zidane was veel beter dan ik, hij is een legende",
-   "rubriek": "Sport",
-   "lead": "Jude Bellingham wuift vergelijkingen met Zinedine Zidane weg. De middenvelder van Real Madrid noemt de Fransman een legende die veel beter was dan hijzelf.",
-   "body": "Na afloop van de Champions League-wedstrijd tegen PSV werd Bellingham in de mixed zone vergeleken met Zidane. Hij kon een glimlach niet bedwingen. Bellingham draagt bij Real Madrid hetzelfde rugnummer als Zidane.\n\n\"Nee, nee. Hij was veel beter dan ik. Hij is een legende\", zei de Engelsman over de vergelijking. Hij voegde eraan toe dat Zidane een van zijn idolen was.\n\nBellingham speelde dinsdagavond een sterke wedstrijd tegen PSV. Hij maakte ook een fraaie treffer.",
-   "published_at": "2026-11-25T03:47:00+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2125436060670824670"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2125561964717867208"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/27642344/pexels-photo-27642344.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Franco Monsalvo",
-    "credit_url": "https://www.pexels.com/@franco-monsalvo-252430633",
-    "pexels_id": 27642344
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:34:23.033659+00:00"
   }
  ]
 }
