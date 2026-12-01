@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:45:38.736476+00:00",
+ "generated": "2026-12-01T01:50:50.725310+00:00",
  "articles": [
   {
    "id": "c4990",
@@ -1476,6 +1476,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T15:32:51.259327+00:00"
+  },
+  {
+   "id": "c4570",
+   "headline": "Eni bouwt grootste drijvende LNG-project ter wereld in Argentinië",
+   "rubriek": "Economie",
+   "lead": "Het Italiaanse energiebedrijf Eni gaat in Argentinië het grootste drijvende LNG-project ter wereld bouwen. Samen met XRG en YPF investeert het 50 miljard dollar in het project.",
+   "body": "Eni zet daarmee in op drijvende LNG-technologie, bekend als FLNG. De investering van 50 miljard dollar, die Eni samen met XRG en YPF doet, onderstreept volgens de berichtgeving een verschuiving in de sector naar die techniek.\n\nHet project komt voort uit de zoektocht naar meer verschillende leveranciers en energiebronnen. Aanleiding is het conflict in het Midden-Oosten, dat de wereldwijde gasvoorziening onder druk zet.\n\nOok elders trekken LNG-projecten aan door de verstoring rond de Straat van Hormuz. In de afgelopen 24 uur ging Argentinië verder met een LNG-exportfabriek van 24 miljard dollar. In de Verenigde Staten besloot Cheniere nog een productielijn te bouwen bij de LNG-exportfabriek Sabine Pass.",
+   "published_at": "2026-11-30T14:11:19+00:00",
+   "sources": [
+    {
+     "name": "Jamie Smyth",
+     "url": "https://x.com/JamieSmythF/status/2127405115061465460"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127440141312499795"
+    },
+    {
+     "name": "Stephen Stapczynski",
+     "url": "https://x.com/SStapczynski/status/2127574683432415721"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4570.jpg",
+    "credit": "Stephen Stapczynski",
+    "credit_url": "https://x.com/SStapczynski/status/2127574683432415721",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T01:50:50.717172+00:00"
   },
   {
    "id": "c4563",
@@ -17957,33 +17989,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:33:15.231986+00:00"
-  },
-  {
-   "id": "c860",
-   "headline": "Bitcoin-ETF's in VS op weg naar slechtste uittreemaand sinds lancering",
-   "rubriek": "Economie",
-   "lead": "Amerikaanse beursgenoteerde bitcoin-ETF's stevenen af op de grootste maandelijkse uitstroom van geld sinds hun debuut in 2024. Een aanhoudende koersdaling van bitcoin jaagt beleggers weg.",
-   "body": "Beleggers trekken al maanden geld terug uit fondsen die direct in bitcoin beleggen. De verkoopgolf in de grootste cryptomunt ter wereld houdt aan en dat drukt op de populariteit van deze ETF's. Zo'n fonds is een beursgenoteerd product waarmee je in bitcoin belegt zonder de munt zelf te kopen.\n\nOp 24 november (Amerikaanse oostkusttijd) liep het totaal van de spot-bitcoin-ETF's 232 miljoen dollar netto uit. Dat blijkt uit data van SoSoValue. Het is de zesde dag op rij met netto uitstroom.\n\nOok de spot-ether-ETF's verloren geld. Zij zagen op dezelfde dag een netto uitstroom van 64,02 miljoen dollar. Daarmee houdt de reeks van netto uitstroom bij die fondsen acht dagen op rij aan.",
-   "published_at": "2026-11-25T05:10:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125456979485135301"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2125506579441340559"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/38796151/pexels-photo-38796151.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Rafael Minguet Delgado",
-    "credit_url": "https://www.pexels.com/@thales13",
-    "pexels_id": 38796151
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:33:20.013897+00:00"
   }
  ]
 }

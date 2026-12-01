@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:31:15.259646+00:00",
+ "generated": "2026-12-01T01:46:36.662325+00:00",
  "news": [
   {
    "id": "c4990",
@@ -1076,6 +1076,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127422436509413867"
+    }
+   ]
+  },
+  {
+   "id": "c4570",
+   "headline_nl": "Eni bouwt grootste drijvende LNG-project ter wereld in Argentinië",
+   "summary_nl": "Eni, samen met XRG en YPF, investeert 50 miljard dollar in het grootste drijvende LNG-project ter wereld in Argentinië. Het project past in de zoektocht naar diversificatie van energiebronnen na het Midden-Oosten-conflict.",
+   "rubriek": "Economie",
+   "score": 4.5,
+   "verified_at": "2026-12-01T01:46:36.662325+00:00",
+   "posted_at": "2026-11-30T14:11:19+00:00",
+   "sources": [
+    {
+     "name": "Jamie Smyth",
+     "url": "https://x.com/JamieSmythF/status/2127405115061465460"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127440141312499795"
+    },
+    {
+     "name": "Stephen Stapczynski",
+     "url": "https://x.com/SStapczynski/status/2127574683432415721"
     }
    ]
   },
@@ -3361,25 +3384,6 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2127151796875637162"
-    }
-   ]
-  },
-  {
-   "id": "c4025",
-   "headline_nl": "VS beperkt toegang Chinese AI-ontwikkelaars tot Nvidia-chips in het buitenland",
-   "summary_nl": "De Amerikaanse overheid beperkt de toegang van Chinese AI-ontwikkelaars tot Nvidia-chips buiten China, meldt The Information. Tegelijk maken OpenAI en Anthropic het steeds moeilijker om modellen te trainen op hun uitvoer.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-11-29T23:36:12.134367+00:00",
-   "posted_at": "2026-11-29T17:30:02+00:00",
-   "sources": [
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2127092734460563836"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127179069594673644"
     }
    ]
   }
