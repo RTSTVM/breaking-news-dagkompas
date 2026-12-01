@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-01T18:07:54.799194+00:00",
+ "generated": "2026-12-01T18:13:35.138226+00:00",
  "articles": [
+  {
+   "id": "c5750",
+   "headline": "AWS presenteert eerste eigen open-weight AI-model als Amerikaans alternatief",
+   "rubriek": "Tech",
+   "lead": "Amazon Web Services heeft Ergo gepresenteerd, het eerste open-weight AI-model dat het bedrijf zelf ontwikkelde. Het is bedoeld als Amerikaans alternatief voor bedrijven die hun prompts en data niet willen delen met commerciële modelmakers.",
+   "body": "AWS maakte Ergo bekend op de eigen conferentie re:Invent in Las Vegas. Het model heeft 1,1 biljoen parameters en is ontworpen voor taken die lang duren. Daardoor is het vooral geschikt voor AI-agents. Het is al afgestemd op programmeertaken. Bedrijven kunnen het model zelf trainen voor andere taken.\n\nBedrijven kunnen Ergo downloaden en op hun eigen infrastructuur draaien, of via de tools SGLang en vLLM. De gewichten staan onder een gratis licentie bij Hugging Face. Bedrijven mogen het model aanpassen en in commerciële producten gebruiken. Ergo is wel geoptimaliseerd voor Amazons eigen chips en AI-systemen. Via Amazon Bedrock draait het op de Trainium3-chip en haalt het meer dan 400 tokens per seconde. In een turbostand zijn dat er volgens AWS meer dan 2.000. Amazon test daarvoor een tweede chip, de Trainium3SR, met SRAM-geheugen. Later kunnen ook andere modellen daar gebruik van maken.\n\nOp Bedrock kost Ergo 1 dollar per miljoen invoertokens en 3 dollar per miljoen uitvoertokens. Dat ligt onder de prijs van veel andere modellen. Peter DeSantis, topman bij Amazon en leider van de AGI-eenheid, noemt Ergo voor het meeste werk dat bedrijven nu met modellen doen een toonaangevend model. Amazons eerdere Nova-modellen staan niet bovenaan de openbare ranglijsten.\n\nAWS wil met Ergo twee wensen van klanten invullen. Ze willen dat hun prompts privé blijven en ze willen de kosten beheersen, zegt Ron Diamant, vicepresident chips bij AWS. Binnen Amazon gebruiken engineeringteams Ergo als tijd en kosten per taak voorop staan. Is dat minder belangrijk, dan kiezen ze soms voor Claude.\n\nDe timing hangt samen met onzekerheid over Chinese open modellen. Die zijn populair door hun lage prijzen en staan ook op Bedrock, onder meer van DeepSeek, MiniMax en Z.ai. In juli meldde Axios dat het Amerikaanse ministerie van Handel overwoog Chinese labs op de entity list te zetten. Bedrijven zouden dan een licentie nodig hebben. Op 18 november meldde Reuters dat de regering overwoog bedrijven te verplichten het gebruik van Chinese modellen op hun website te vermelden. Klanten zijn volgens DeSantis bezorgd over beveiliging, regelgeving en toegang. Ze vragen zich af of ze over drie of zes maanden nog toegang hebben tot een niet-Amerikaans model.\n\nErgo is zo'n half jaar in ontwikkeling. Het kwam voort uit een samenwerking tussen de chip- en modelteams, nadat DeSantis een groep ging leiden waarin AGI, chips en quantumcomputing zijn samengebracht. Beide teams moesten een dag per week bij elkaar op kantoor werken. Daarbij bleek volgens Diamant dat bestaande modelvormen niet ideaal zijn voor de hardware.",
+   "published_at": "2026-12-01T17:49:05+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127822305673843197"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127822346648011229"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5750.png",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T18:13:11.610679+00:00"
+  },
   {
    "id": "c5749",
    "headline": "Acteur Michael Caine overleden op 93-jarige leeftijd",
@@ -28,6 +56,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T17:57:00.347518+00:00"
+  },
+  {
+   "id": "c5733",
+   "headline": "Meta brengt AI-apparaat Muse Charm uit voor 299 dollar",
+   "rubriek": "Tech",
+   "lead": "Meta verkoopt vanaf vandaag de Muse Charm, een AI-hanger van 299 dollar die werkt via de Muse-app. Het bedrijf hoopt dat de interesse in persoonlijke AI-agents genoeg kopers oplevert.",
+   "body": "De Muse Charm kost 299 dollar en wordt in de Verenigde Staten geleverd met een jaar gratis 5G-abonnement van Verizon. Klanten bestellen het apparaat via de Muse-app en de bijbehorende website. Mark Zuckerberg onthulde het product in september tijdens de jaarlijkse Connect-conferentie.\n\nHet apparaat past in de hand en is bedoeld voor gebruikers van de Muse AI-app. Die app staat sinds de start begin september stevig in de appstores. Gebruikers laten AI-agents bijvoorbeeld e-mails beantwoorden en ordenen, of online naar reisdeals zoeken.\n\nDe Charm houdt het volgens de specificaties tot 24 uur vol op één lading. Hij heeft een microfoon, een speaker, een camera aan de voorkant van 5 megapixel en een camera aan de achterkant van 9 megapixel. Je bedient hem met je stem of met een tik op het 2 inch grote OLED-scherm. Ontgrendelen gaat met een vingerafdruksensor. Via wifi en bluetooth koppel je hem aan AI-brillen of draadloze oordopjes. Meta zegt dat gebruikers de microfoon en camera zelf activeren. Ze staan niet permanent aan en nemen niet uit zichzelf op.\n\nMet de Charm probeert Zuckerberg opnieuw hardware aan consumenten te slijten en minder afhankelijk te worden van appstore-poortwachters als Apple. Quest-headsets leverden nog geen mainstream hit op. Meta richt zich inmiddels meer op de Ray-Ban Meta-slimme bril, die het samen met EssilorLuxottica maakt.\n\nOf consumenten op een nieuw type apparaat zitten te wachten, is de vraag. Eerdere AI-hangers, zoals de inmiddels gestopte Humane AI Pin en de Friend-hanger, wisten het grote publiek niet te overtuigen. Ook kunnen mensen AI-agents al gebruiken op hun telefoon en slimme bril. Winkelen, een van de meest aangeprezen toepassingen, blijft bovendien achter: Amazon, eBay en Kohl's blokkeren of beperken de toegang van persoonlijke AI-agents.\n\nMark Gurman van Bloomberg testte de Charm en noemt het apparaat het duidelijkste teken tot nu toe dat speciale AI-apparaten uiteindelijk veel van wat we op onze telefoon doen kunnen overnemen. Zuckerberg ziet Muse als de kern van de AI-strategie van Meta. Abonnementen en transactiekosten kunnen volgens hem grote inkomsten buiten advertenties opleveren. Meerdere mensen vertellen CNBC dat Meta al meer advertentie-inkomsten ziet doordat Instagram-gebruikers berichten bewaren en naar Muse sturen.",
+   "published_at": "2026-12-01T17:31:48+00:00",
+   "sources": [
+    {
+     "name": "Mark Gurman",
+     "url": "https://x.com/markgurman/status/2127817958038949948"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127822907569020934"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5733.jpg",
+    "credit": "Mark Gurman",
+    "credit_url": "https://x.com/markgurman/status/2127817958038949948",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T18:13:25.463792+00:00"
   },
   {
    "id": "c5724",
@@ -2294,6 +2350,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T08:11:09.464009+00:00"
+  },
+  {
+   "id": "c5153",
+   "headline": "Xerox vervangt QR-codes op printers in VK na pornodomein",
+   "rubriek": "Tech",
+   "lead": "Xerox vervangt in het Verenigd Koninkrijk servicelabels op printers. De QR-codes erop leidden naar een pornosite, nadat een oud domein van overgenomen bedrijf Arena Group was verlopen.",
+   "body": "De QR-codes staan op servicelabels van bepaalde Xerox-printers in het Verenigd Koninkrijk. Klanten kunnen ermee snel ondersteuning vinden of een serviceticket aanmaken. De codes verwijzen naar het domein arenagroupservice.net, dat van Arena Group was. Xerox nam dat bedrijf in 2020 over.\n\nHet domein verliep dit jaar en werd in oktober door een nieuwe eigenaar geregistreerd. Wie de QR-code nu scant, komt op een Chineestalige pornosite terecht. Die eigenaar blijft anoniem, want de registratiegegevens zijn afgeschermd door een privacydienst. Het domein verwees eerder door naar de officiële website van Arena Group.\n\nVolgens een lezer die zich meldde bij BleepingComputer hoorde zijn organisatie van een Xerox-monteur dat de QR-codes waren aangetast. De organisatie beheert naar eigen zeggen een paar honderd Xerox-printers. Ze kreeg het advies de labels te verwijderen. De lezer stelt dat het probleem het hele land kan treffen, ook printers op scholen. Dat is niet onafhankelijk bevestigd. Wel zag BleepingComputer zelf dat het oude domein, dat in meerdere verouderde pdf-handleidingen staat, nu pornografische inhoud toont.\n\nXerox bevestigt het probleem. Het bedrijf zegt dat het oude domein is verlopen en niet meer bij Xerox hoort. Het zou niet gaan om een hack van systemen of accounts van Xerox. Klanten krijgen het advies de QR-code op de oude labels niet te gebruiken. Xerox is een programma gestart om de labels te vervangen.\n\nOrganisaties met printers die eerder door Arena werden onderhouden, kunnen hun labels controleren. Tot er nieuwe labels zijn, kunnen klanten terecht via de gebruikelijke servicekanalen van Xerox.",
+   "published_at": "2026-12-01T07:00:14+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2127659015870001660"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127822879823650950"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5153.jpg",
+    "credit": "BleepingComputer",
+    "credit_url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T18:13:35.128100+00:00"
   },
   {
    "id": "c5159",
@@ -17631,98 +17715,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:09:34.110865+00:00"
-  },
-  {
-   "id": "c1717",
-   "headline": "Microdrama-omzet bereikt 20 miljard dollar, maar winst buiten China blijft zwak",
-   "rubriek": "Cultuur en leven",
-   "lead": "De wereldwijde omzet van microdrama's, korte serials voor op de smartphone, stijgt dit jaar naar naar schatting 20 miljard dollar. Buiten China blijven de winsten volgens onderzoeksbureau Media Partners Asia (MPA) nog dun.",
-   "body": "De omzet groeit in 2026 met 24 procent ten opzichte van een jaar eerder, schat MPA in zijn tweede jaarlijkse Micro-Drama Economy-rapport. Tegen 2031 loopt het bedrag op tot 32 miljard dollar, een groei van 9,8 procent per jaar. China, waar het genre ontstond, neemt 76 procent van de omzet voor zijn rekening: 15,2 miljard dollar. ByteDance, Tencent en Kuaishou hebben samen 82 procent van die markt. ByteDance alleen haalt 59 procent binnen.\n\nBuiten China is de markt 4,87 miljard dollar waard. De Verenigde Staten zijn daar met 1,71 miljard dollar de grootste, maar die omzet daalde met 2 procent. Azië-Pacific, zonder China, haalt de VS volgens MPA in 2029 in. India groeit het snelst: de omzet verdrievoudigde dit jaar. Het land is met 322 miljoen dollar ook de grootste Aziatische markt buiten China. Lokale platforms als Kuku TV en Story TV bloeien, en JioStar begon in april met de dienst Tadka.\n\nHet geld blijft er niet hangen. Buiten China gaat 56 cent van elke dollar naar marketing en nog eens 18 cent naar appstores en betalingsdiensten. DramaBox haalde in 2025 een nettomarge van 3,2 procent. ReelShort leed een verlies van 12 miljoen dollar, al maakte die app in het eerste kwartaal van dit jaar 8 miljoen dollar winst. DramaBox, GoodShort, ReelShort, Kunlun en NetShort halen samen 65 procent van de omzet buiten China. Alle vier de apps zijn Chinees of hebben Chinese steun. DramaBox en GoodShort kondigden eind oktober een fusie aan.\n\nMPA verwacht dat TikTok een dominante rol speelt, omdat het bedrijf overal in de keten zit: het verkoopt advertenties aan apps, toont hun series en concurreert met de gratis app PineDrama. Moederbedrijf ByteDance volgt het Chinese model: eerst een publiek opbouwen met gratis, door advertenties betaalde apps en later geld verdienen. MPA voorspelt dat ByteDance in 2031 flinke omvang bereikt in de VS en Zuidoost-Azië. YouTube en Meta maken volgens het bureau weinig indruk op dit gebied.\n\nIn China sloeg reclame vorig jaar het betaalde kijken voorbij. Dit jaar is dat goed voor 69 procent van de omzet, in 2031 wordt dat 79 procent.\n\nOok AI speelt mee. Het aantal nieuwe titels op apps buiten China steeg van ongeveer 100.000 in 2025 naar 440.000 in 2026, en 75 procent daarvan is met AI gemaakt. Een AI-titel kost volgens MPA ongeveer een tiende van een serie die in Los Angeles is gefilmd. Toch domineren series met echte acteurs volgens analist Myat Pan Phyu nog steeds de populairste titels.\n\nMPA-topman Vivek Couto zegt dat de vraag naar microdrama's in elke grote markt bestaat, maar dat de business buiten China nog niet heeft laten zien dat die duurzaam winst kan maken. Volgens hem geven de grootste apps meer dan de helft van hun omzet uit aan het werven van kijkers, terwijl de meeste kijkers niet betalen.",
-   "published_at": "2026-11-26T03:00:03+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2125786636319666438"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125794250679808290"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1717.jpg",
-    "credit": "Deadline",
-    "credit_url": "https://deadline.com/2026/11/microdrama-revenues-boom-profits-outside-china-weak-report-1237233205/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:09:46.700059+00:00"
-  },
-  {
-   "id": "c1688",
-   "headline": "VS besluiten tot nieuwe tarieven op Brazilië; Brasilia wijst dreiging af",
-   "rubriek": "Economie",
-   "lead": "De Verenigde Staten leggen nieuwe importheffingen op aan Brazilië. De Braziliaanse regering reageert scherp en zegt dat ze niet zal zwichten voor dit soort dreigementen.",
-   "body": "Washington heeft besloten opnieuw tarieven in te voeren op Braziliaanse goederen. De regering in Brasília reageerde in felle bewoordingen. Ze liet weten dat ze 'niet zal zwichten voor dit soort bedreigingen'.\n\nHet nieuws komt op een gevoelig moment. Brazilië wacht sinds augustus op een schets van een mogelijk handelsakkoord, die Washington zou toesturen. Die kwam woensdag niet. In plaats daarvan kreeg het land een nieuwe tariefdreiging te horen.",
-   "published_at": "2026-11-26T01:55:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125770294887370839"
-    },
-    {
-     "name": "The Brazilian Report",
-     "url": "https://x.com/BrazilianReport/status/2125919588139364554"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1688.jpg",
-    "credit": "The Brazilian Report",
-    "credit_url": "https://x.com/BrazilianReport/status/2125919588139364554",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T12:08:32.569357+00:00"
-  },
-  {
-   "id": "c1682",
-   "headline": "FedEx-vrachtvliegtuig schiet landingsbaan voorbij op Miami International",
-   "rubriek": "Buitenland",
-   "lead": "Een vrachtvliegtuig van FedEx is woensdagavond op Miami International Airport voorbij het einde van een landingsbaan geschoten. Het vliegverkeer lag daardoor tijdelijk stil.",
-   "body": "Het toestel, een MD-11F met registratie N605FE, voerde vlucht FX910 uit van Memphis naar Miami. Het schoot over de baan heen. Beelden van het vliegtuig na het voorval gingen snel rond op sociale media. Gewonden zijn er volgens de huidige meldingen niet. De Amerikaanse luchtvaartautoriteit FAA onderzoekt het incident.\n\nDe FAA legde kort na kwart over acht lokale tijd (01.15 uur GMT) het verkeer naar Miami stil. Alle banen op één na gingen dicht. Vliegtuigen onderweg naar Miami moesten uitwijken of in de wacht. Rond 21.41 uur lokale tijd meldde de FAA dat vluchten binnenkort weer zouden vertrekken. Ongeveer anderhalf uur na de stop kwam het verkeer weer op gang.\n\nDe vertragingen liepen op tot een uur. Later op de avond leken ze af te nemen. Passagiers die woensdagavond zouden reizen, kregen het advies om bij hun luchtvaartmaatschappij de laatste informatie op te vragen. Greg Chin, woordvoerder van de luchthavenautoriteit Miami-Dade Aviation Department, liet weten dat de luchthaven de geduld van passagiers waardeert terwijl zij de normale gang van zaken veilig herstellen.\n\nHet voorval viel op de vooravond van Thanksgiving, een van de drukste reisdagen van het jaar in de Verenigde Staten. Volgens zakenzender Bloomberg wordt het de drukste Thanksgiving-periode in zestien jaar. Volgens de American Automobile Association hoort Miami deze week bij de vijf populairste binnenlandse bestemmingen.\n\nIn de regio Miami-Dade gold bovendien een waarschuwing voor overstromingen tot laat woensdagavond. De Nationale Weerdienst verwachtte die dag periodes met zware regen.",
-   "published_at": "2026-11-26T01:44:04+00:00",
-   "sources": [
-    {
-     "name": "AirNav Radar",
-     "url": "https://x.com/AirNavRadar/status/2125767510536437777"
-    },
-    {
-     "name": "AirNav Radar",
-     "url": "https://x.com/AirNavRadar/status/2125770242718630397"
-    },
-    {
-     "name": "AirNav Radar",
-     "url": "https://x.com/AirNavRadar/status/2125769659974861180"
-    },
-    {
-     "name": "AirNav Radar",
-     "url": "https://x.com/AirNavRadar/status/2125769357901066707"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1682.jpg",
-    "credit": "BBC News (World)",
-    "credit_url": "https://www.bbc.com/news/articles/ckm2mz3prq77o?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_origin=BBCWorld&at_bbc_team=editorial&at_format=link&at_medium=social&at_link_id=78378CF2-E949-11F1-B622-C463FB7F7902&at_link_type=web_link&at_campaign_type=owned&at_campaign=Social_Flow&at_ptr_name=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:10:10.368669+00:00"
   }
  ]
 }
