@@ -1,6 +1,63 @@
 {
- "generated": "2026-12-01T12:04:13.311355+00:00",
+ "generated": "2026-12-01T12:19:50.682461+00:00",
  "news": [
+  {
+   "id": "c5384",
+   "headline_nl": "Rutte: NAVO-landen steunen niet het neerhalen van Russische raketten boven Oekraïne",
+   "summary_nl": "NAVO-secretaris-generaal Mark Rutte zegt dat bondgenoten het neerschieten van Russische raketten boven Oekraïne op dit moment niet steunen. Het standpunt komt naar voren in het debat over extra veiligheidsgaranties voor Kyiv.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-01T12:19:50.682461+00:00",
+   "posted_at": "2026-12-01T11:50:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127731948126638376"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127735605962719649"
+    }
+   ]
+  },
+  {
+   "id": "c5390",
+   "headline_nl": "Frenkie de Jong mist door nieuwe blessure rest van kalenderjaar bij Barcelona",
+   "summary_nl": "Middenvelder Frenkie de Jong raakt opnieuw geblesseerd en valt de rest van 2025 uit bij Barcelona. Het is een nieuwe tegenslag voor de international.",
+   "rubriek": "Sport",
+   "score": 4.3,
+   "verified_at": "2026-12-01T12:19:50.682461+00:00",
+   "posted_at": "2026-12-01T11:46:21+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127731023525949732"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127733636476842036"
+    }
+   ]
+  },
+  {
+   "id": "c5365",
+   "headline_nl": "Apeldoorner verdiende 50.000 euro met bangalijst om gokverslaving te bekostigen",
+   "summary_nl": "Een man uit Apeldoorn heeft ruim 50.000 euro verdiend met een zogenoemde bangalijst. Hij gebruikte het geld om zijn gokverslaving te bekostigen.",
+   "rubriek": "Binnenland",
+   "score": 3.2,
+   "verified_at": "2026-12-01T12:19:50.682461+00:00",
+   "posted_at": "2026-12-01T11:11:07+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127722155462803646"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127733486349955100"
+    }
+   ]
+  },
   {
    "id": "c5363",
    "headline_nl": "Amerikaanse bevolking krimpt voor het eerst sinds het begin van de metingen",
@@ -64,8 +121,8 @@
   },
   {
    "id": "c5303",
-   "headline_nl": "DNA van gewonde verdachte gekoppeld aan eerdere explosie in Osdorp",
-   "summary_nl": "Het DNA van de gewonde verdachte van de explosie in Osdorp blijkt gelinkt aan een eerdere explosie. De politie onderzoekt of beide zaken met elkaar verband houden.",
+   "headline_nl": "Gewonde verdachte van explosie in Osdorp ook gelinkt aan ontploffing in 2023",
+   "summary_nl": "Het DNA van de zwaargewonde verdachte is gekoppeld aan de eerdere explosie in Osdorp. Hij blijkt ook betrokken bij een ontploffing bij een woning in 2023.",
    "rubriek": "Binnenland",
    "score": 6.05,
    "verified_at": "2026-12-01T11:48:31.419708+00:00",
@@ -78,6 +135,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2127724561542320462"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127736313658974452"
     }
    ]
   },
@@ -124,6 +185,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127726931420254231"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127735871306613002"
     }
    ]
   },
@@ -254,6 +319,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127699560357126588"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127736075720278087"
     }
    ]
   },
@@ -571,6 +640,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2127726941457338619"
+    }
+   ]
+  },
+  {
+   "id": "c5123",
+   "headline_nl": "Bitcoin boven 60.000 dollar bij start van december",
+   "summary_nl": "De bitcoinkoers staat aan het begin van december boven de 60.000 dollar. Toenemende risicobereidheid rond AI-aandelen zorgde dinsdag voor stijgende beurskoersen.",
+   "rubriek": "Economie",
+   "score": 3.8,
+   "verified_at": "2026-12-01T12:19:50.682461+00:00",
+   "posted_at": "2026-12-01T06:05:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127645151153561666"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127732444115702234"
     }
    ]
   },
@@ -3208,94 +3296,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2127444493099991454"
-    }
-   ]
-  },
-  {
-   "id": "c4359",
-   "headline_nl": "Wolters Kluwer onderzoekt mogelijke megahack",
-   "summary_nl": "Wolters Kluwer onderzoekt een mogelijke grootschalige hack van zijn systemen. Het is nog onduidelijk welke gegevens er eventueel zijn buitgemaakt.",
-   "rubriek": "Tech",
-   "score": 6.45,
-   "verified_at": "2026-11-30T11:47:38.979192+00:00",
-   "posted_at": "2026-11-30T09:35:47+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127335776476111290"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127363657235320993"
-    }
-   ]
-  },
-  {
-   "id": "c4352",
-   "headline_nl": "Knesset-commissie stemt in met intrekking van wet die bevoegdheden procureur-generaal beperkt",
-   "summary_nl": "Een panel van de Israëlische Knesset heeft ingestemd met het voorstel om de wet die de bevoegdheden van de procureur-generaal beperkt, in te trekken. Het voorstel moet nog verder door het parlement voordat het van kracht kan worden.",
-   "rubriek": "Buitenland",
-   "score": 5.95,
-   "verified_at": "2026-11-30T11:00:48.339703+00:00",
-   "posted_at": "2026-11-30T09:32:08+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2127334858523553922"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2127353231948824596"
-    }
-   ]
-  },
-  {
-   "id": "c4360",
-   "headline_nl": "Duitse journalisten aangevallen door Israëlische kolonisten; aanval moest berichtgeving ontmoedigen",
-   "summary_nl": "Duitse journalisten op de Westelijke Jordaanoever zijn met knuppels aangevallen door Israëlische kolonisten. Volgens de journalisten was het doel hen af te schrikken van verslaggeving.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-11-30T10:45:18.899894+00:00",
-   "posted_at": "2026-11-30T09:31:40+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127334740348817756"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127348695976849434"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2127398533854535847"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2127406095383609706"
-    }
-   ]
-  },
-  {
-   "id": "c4361",
-   "headline_nl": "Dirk Kuyt is nieuwe trainer van OH Leuven",
-   "summary_nl": "Oud-international Dirk Kuyt (46) is aangesteld als nieuwe hoofdtrainer van de Belgische voetbalclub OH Leuven. Hij neemt de rol over van zijn voorganger bij de club.",
-   "rubriek": "Sport",
-   "score": 5.0,
-   "verified_at": "2026-11-30T19:06:01.796335+00:00",
-   "posted_at": "2026-11-30T09:31:28+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127334690860265724"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127473538781044903"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2127495836758425823"
     }
    ]
   }
