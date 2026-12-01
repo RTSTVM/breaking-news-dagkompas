@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T16:16:22.076752+00:00",
+ "generated": "2026-12-01T16:32:33.600578+00:00",
  "news": [
   {
    "id": "c5657",
@@ -17,6 +17,25 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2127795094384500887"
+    }
+   ]
+  },
+  {
+   "id": "c5662",
+   "headline_nl": "Kansen voor vrouwen in televisie staan stil tijdens Hollywood-krimp",
+   "summary_nl": "Een studie laat zien dat de kansen voor vrouwen in de televisie-industrie stilstaan tijdens de krimp van Hollywood. Het gaat om een onderzoeksbevinding.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.55,
+   "verified_at": "2026-12-01T16:32:33.600578+00:00",
+   "posted_at": "2026-12-01T16:00:07+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127794882727317892"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127800793239851027"
     }
    ]
   },
@@ -1718,6 +1737,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2127772679855907203"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127798642241163553"
     }
    ]
   },
@@ -3329,33 +3352,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127461785330421760"
-    }
-   ]
-  },
-  {
-   "id": "c4545",
-   "headline_nl": "China voert exportcontroles in op bepaalde robots",
-   "summary_nl": "China gaat exportcontroles opleggen op bepaalde soorten robots. Het besluit raakt de internationale handel in robottechnologie.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-11-30T16:29:17.136302+00:00",
-   "posted_at": "2026-11-30T13:46:50+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2127398954597818375"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127436288089268591"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127489322567831788"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2127494633022271859"
     }
    ]
   }
