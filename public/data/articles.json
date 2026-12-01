@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T09:28:12.945312+00:00",
+ "generated": "2026-12-01T09:33:33.416156+00:00",
  "articles": [
   {
    "id": "c5222",
@@ -34,6 +34,34 @@
    "written_at": "2026-12-01T09:18:04.419106+00:00"
   },
   {
+   "id": "c5220",
+   "headline": "Pandu Sjahrir stapt op als topbelegger van Indonesische fonds Danantara",
+   "rubriek": "Economie",
+   "lead": "Pandu Sjahrir, de chief investment officer van het Indonesische staatsfonds Danantara, heeft zijn ontslag ingediend. Dat blijkt uit een verklaring van het fonds op dinsdag.",
+   "body": "Sjahrir stapt op als topbelegger van Danantara. Het Indonesische staatsfonds maakte het vertrek dinsdag bekend in een verklaring.\n\nHet vertrek komt op een moment dat de winstverwachting van het fonds zwak is. Dat verband legt Nikkei Asia: volgens die krant treedt de beleggingschef af te midden van die tegenvallende vooruitzichten.",
+   "published_at": "2026-12-01T08:25:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127680356367147484"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127692573758144907"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5220.jpg",
+    "credit": "Nikkei Asia",
+    "credit_url": "https://asia.nikkei.com/business/finance/indonesian-sovereign-fund-s-cio-resigns-amid-weak-profit-outlook",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T09:33:22.101646+00:00"
+  },
+  {
    "id": "c5165",
    "headline": "General Catalyst investeert 500 miljoen dollar in Aries Global",
    "rubriek": "Economie",
@@ -60,6 +88,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T08:11:09.464009+00:00"
+  },
+  {
+   "id": "c5151",
+   "headline": "ASR schrapt 1300 banen door inzet van AI",
+   "rubriek": "Economie",
+   "lead": "Verzekeraar ASR verwacht dat ongeveer duizend banen verdwijnen door AI en vergrijzing. Volgens andere berichtgeving gaat het om 1300 banen. Het bedrijf zegt dat de manier van werken verandert.",
+   "body": "Het banenverlies komt neer op ongeveer 15 procent van het personeelsbestand. ASR heeft nu zo'n 6.600 werknemers. Een deel van de banen verdwijnt via natuurlijk verloop.\n\nDe plannen horen bij de nieuwe strategie Evolution+ voor 2027 tot en met 2029. In die periode investeert ASR 250 miljoen euro in AI en nieuwe technologie. Het doel is efficiënter werken en een hogere productiviteit. Vanaf 2029 moet dat volgens het bedrijf 70 miljoen euro aan kostenbesparing opleveren.\n\nTopvrouw Ingrid de Swart zegt dat ASR AI bijvoorbeeld inzet als slimme assistent, zodat claims sneller worden afgehandeld. Ook noemt ze AI belangrijk om bedrijfsprocessen efficiënter te maken. ASR kijkt volgens haar goed waar AI waarde kan toevoegen.\n\n\"AI en nieuwe technologie veranderen de manier waarop we onze klanten bedienen en hoe we werken\", zegt De Swart. Het bedrijf is volgens haar al volop bezig om medewerkers hierin mee te nemen en hun kennis van AI te vergroten.\n\nDaarvoor investeert ASR in een opleidings- en trainingsprogramma dat aansluit op de ontwikkelbehoeften van medewerkers in de hele organisatie. Met nieuwe technologie en nieuwe vaardigheden wil het bedrijf klanten beter bedienen, de productiviteit verhogen en ruimte maken voor verdere groei.",
+   "published_at": "2026-12-01T06:53:14+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127657254925008897"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127691962950050043"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5151.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6418374/asr-verwacht-dat-ongeveer-duizend-banen-verdwijnen-door-ai-en-vergrijzing.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T09:33:33.411261+00:00"
   },
   {
    "id": "c5138",
@@ -1079,7 +1135,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_1_093011.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_1_093011.jpg",
+    "duration_s": 32
+   },
    "version": 2,
    "written_at": "2026-11-30T23:14:32.517630+00:00"
   },
@@ -17847,70 +17907,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:27:26.759767+00:00"
-  },
-  {
-   "id": "c1060",
-   "headline": "Eurostar raadt reizigers aan reizen uit te stellen door onverwachte stakingen",
-   "rubriek": "Buitenland",
-   "lead": "Eurostar kampt tussen Londen en Parijs met ernstige verstoringen door onverwachte stakingen. Het spoorbedrijf raadt reizigers aan hun reis uit te stellen en waarschuwt dat ook andere routes hinder kunnen krijgen.",
-   "body": "Verschillende Eurostar-treinen tussen Parijs en Londen rijden niet vanwege acties van personeel in Parijs. Onder de stakers zijn machinisten en leidinggevenden. Het bedrijf hoorde pas in de nacht van de aangekondigde acties.\n\nEen woordvoerder liet weten dat reizigers tussen Parijs en Londen hinder ondervinden van acties waarover het bedrijf 's nachts werd geïnformeerd. Dat leidt volgens hem tot geschrapte diensten. Andere routes worden niet direct geraakt, maar kunnen wel gevolgen merken.\n\nMinstens zes treinen zijn geschrapt, onder wie een trein die in Brussel vertrok. Vijf andere treinen kampen met vertraging.\n\nEen reiziger op weg van Parijs Gare du Nord naar Londen St Pancras International kreeg eerst te horen dat de vertraging kwam door een onverwacht groot aantal reizigers. Later volgde een e-mail met een correctie. Daarin stond dat de trein ongeveer 90 minuten vertraging zou oplopen door een niet-aangekondigde staking van een deel van het personeel. Reizigers met een aansluitende reis konden zich melden bij het personeel.\n\nReizigers van wie de trein is geschrapt, kunnen kosteloos naar een andere datum boeken of hun geld volledig terugkrijgen.",
-   "published_at": "2026-11-25T10:10:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125532480203608213"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2125681799426642346"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1060.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/11/25/unannounced-strike-by-eurostar-staff-halts-paris-london-trains",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:27:34.406526+00:00"
-  },
-  {
-   "id": "c1061",
-   "headline": "Dode in vrieskist in Utrecht vermoedelijk niet door misdrijf omgekomen",
-   "rubriek": "Binnenland",
-   "lead": "De 20-jarige man die dinsdag dood in een vrieskist op straat in Utrecht werd gevonden, is vermoedelijk niet door een misdrijf om het leven gekomen. Dat is de voorlopige conclusie van de politie.",
-   "body": "Een voorbijganger ontdekte dinsdag rond 13.20 uur het lichaam in een vrieskist aan de Timmerstraat in de wijk Pijlsweerd. De kist stond op de stoep bij een woning, gedeeltelijk onder het groen. Omwonenden zeiden dat de vrieskist er al ongeveer twee weken stond. De politie sloot de straat af voor onderzoek. Er is niemand aangehouden.\n\nDe burgemeester van Utrecht, Sharon Dijksma, hoorde woensdag van de politie dat men voorlopig niet uitgaat van een misdrijf. De politie houdt wel rekening met alle scenario's. Een woordvoerder van de burgemeester benadrukt dat politie en Openbaar Ministerie hard werken om de mogelijkheid van een misdrijf uit te sluiten. Dijksma zegt enorm geschrokken te zijn en spreekt haar medeleven uit met de nabestaanden. De gemeente start ook een eigen onderzoek.\n\nHet slachtoffer is Mohamed, een Syrische man die ongeveer drieënhalf jaar geleden naar Nederland kwam. Volgens Nael Shami, een vriend van de familie die als contactpersoon optreedt, raakte hij in Nederland op het verkeerde pad. Hij was in beeld bij hulporganisaties en kreeg begeleiding van Buurtteam Ondiep. Zijn familie had die hulp zelf aangevraagd. De gemeente bevestigt dat.\n\nZondag stond Mohamed volgens Shami in de nacht aan de deur van zijn ouderlijk huis. Hij zou hebben gezegd dat hij het koud had. Zijn vader liet hem niet binnen, met tranen in zijn ogen, zegt Shami. De ouders vreesden voor de rest van het gezin, dat nog vijf andere kinderen telt. Volgens de vader en Shami had het buurtteam geadviseerd Mohamed niet binnen te laten. Anders zouden de andere kinderen mogelijk uit huis worden geplaatst. De ouders zijn achteraf boos over dat advies.\n\nDe familie denkt dat Mohamed zelf in de vrieskist is gekropen en er niet meer uit kon. Shami zegt dat de familie zich nu afvraagt wat er was gebeurd als ze hem wel hadden binnengelaten. Buurtteam Ondiep was niet bereikbaar voor commentaar. De gemeente zegt in kaart te brengen hoe de hulpverlening is verlopen en noemt zorgvuldigheid geboden.",
-   "published_at": "2026-11-25T10:06:07+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2125532225844232426"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2125531468365447291"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2125538415659630881"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2125545825233174565"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1061.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/binnenland/6417726/lichaam-dat-in-vriezer-op-straat-in-utrecht-werd-gevonden-is-van-20-jarige-man.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:27:53.766684+00:00"
   }
  ]
 }
