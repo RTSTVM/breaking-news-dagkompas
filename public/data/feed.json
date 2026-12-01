@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-01T01:00:18.508377+00:00",
+ "generated": "2026-12-01T01:15:41.225805+00:00",
  "news": [
+  {
+   "id": "c4990",
+   "headline_nl": "Sara Brenner wordt waarnemend hoofd van de Amerikaanse FDA",
+   "summary_nl": "Gezondheidsminister Robert F. Kennedy Jr. heeft maandagavond aangekondigd dat Sara Brenner tijdelijk de leiding over de Food and Drug Administration overneemt. De FDA houdt toezicht op geneesmiddelen en voedsel in de Verenigde Staten.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-01T01:15:41.225805+00:00",
+   "posted_at": "2026-12-01T00:49:02+00:00",
+   "sources": [
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2127565601224663481"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127568440642687408"
+    }
+   ]
+  },
   {
    "id": "c4980",
    "headline_nl": "Gotham Awards 2026: volledige lijst met winnaars bekend",
@@ -86,6 +105,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2127545338252681307"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127567044002422956"
     }
    ]
   },
@@ -2571,8 +2594,8 @@
   },
   {
    "id": "c4200",
-   "headline_nl": "Estland sluit grens met Rusland na vermeende door Moskou gestuurde sabotage",
-   "summary_nl": "Estland laat de laatste mensen de grens met Rusland oversteken voordat de grens wordt gesloten. Tallinn beschuldigt Moskou van een poging tot sabotage.",
+   "headline_nl": "Estland sluit grens met Rusland; Moskou noemt besluit escalatie",
+   "summary_nl": "Estland heeft het wegverkeer over de grens met Rusland opgeschort na vermeende door Moskou gestuurde sabotage. Russische functionarissen beweren ten onrechte dat het Estse besluit een escalatie is.",
    "rubriek": "Buitenland",
    "score": 6.4,
    "verified_at": "2026-11-30T14:08:09.411433+00:00",
@@ -3361,29 +3384,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127217735629197419"
-    }
-   ]
-  },
-  {
-   "id": "c4011",
-   "headline_nl": "Drie doden bij frontale botsing taxi en auto op Drentse N-weg",
-   "summary_nl": "Bij een frontale botsing tussen een taxi en een auto op een N-weg in Drenthe zijn drie mensen om het leven gekomen. De weg en de toedracht van het ongeval worden nog onderzocht.",
-   "rubriek": "Binnenland",
-   "score": 6.45,
-   "verified_at": "2026-11-29T17:41:49.293824+00:00",
-   "posted_at": "2026-11-29T17:12:35+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127088344098017301"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127091813634736627"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127089348239651273"
     }
    ]
   }
