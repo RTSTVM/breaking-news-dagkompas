@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:24:13.356913+00:00",
+ "generated": "2026-12-01T07:39:39.335379+00:00",
  "news": [
   {
    "id": "c5117",
@@ -44,6 +44,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127651574965211466"
+    }
+   ]
+  },
+  {
+   "id": "c5086",
+   "headline_nl": "Nvidia-topman Jensen Huang verschijnt deze week voor Congres onder druk",
+   "summary_nl": "Nvidia-topman Jensen Huang moet deze week voor het Amerikaanse Congres verschijnen, terwijl zijn reputatie op het spel staat. Het verhoor volgt op eerdere discussie over zijn gesloten verklaring.",
+   "rubriek": "Tech",
+   "score": 5.4,
+   "verified_at": "2026-12-01T07:39:39.335379+00:00",
+   "posted_at": "2026-12-01T05:20:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127633829741441128"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127666513632989488"
     }
    ]
   },
@@ -3313,33 +3332,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127335262099255416"
-    }
-   ]
-  },
-  {
-   "id": "c4137",
-   "headline_nl": "Indiase economie groeit 7,9 procent in tweede kwartaal, meer dan verwacht",
-   "summary_nl": "De Indiase economie is in het tweede kwartaal met 7,9 procent gegroeid, meer dan analisten hadden verwacht. Ook binnenlandse vraag en particuliere investeringen bleven sterk.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-11-30T11:00:48.339703+00:00",
-   "posted_at": "2026-11-30T01:20:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127211043277480345"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127353229465846043"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127352603042283555"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2127376370036621440"
     }
    ]
   }
