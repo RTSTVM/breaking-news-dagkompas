@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:37:55.192175+00:00",
+ "generated": "2026-12-01T06:53:21.501664+00:00",
  "news": [
   {
    "id": "c5117",
@@ -29,6 +29,25 @@
    ]
   },
   {
+   "id": "c5108",
+   "headline_nl": "Anya Taylor-Joy over haar rol als Alia Atreides en loyaliteit aan Paul",
+   "summary_nl": "Actrice Anya Taylor-Joy vertelt hoe zij haar rol als Alia Atreides in Dune heeft leren begrijpen. Ze praat ook over haar band met haar broer Paul in het verhaal.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.2,
+   "verified_at": "2026-12-01T06:53:21.501664+00:00",
+   "posted_at": "2026-12-01T05:38:56+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127638558332895563"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127651574965211466"
+    }
+   ]
+  },
+  {
    "id": "c5084",
    "headline_nl": "Kolonisten steken kerk in Taybeh in brand; burgemeester noemt explosieven",
    "summary_nl": "Kolonisten hebben de ingang van een kerk in Taybeh in brand gestoken. De burgemeester zegt dat bij de aanval ook explosieven zijn gebruikt, en er zijn nog geen arrestaties.",
@@ -48,6 +67,10 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2127644893883314259"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2127654631060734458"
     }
    ]
   },
@@ -3313,33 +3336,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2127376370036621440"
-    }
-   ]
-  },
-  {
-   "id": "c4126",
-   "headline_nl": "Zuid-Koreaanse toezichthouders verruimen stabilisatiefonds naar 10,8 biljoen won",
-   "summary_nl": "Zuid-Koreaanse financiële toezichthouders hebben in een spoedoverleg met bankdirecteuren besloten het stabilisatiefonds uit te breiden. Het fonds gaat van 10,8 biljoen won (8,1 miljard dollar) omhoog om de volatiliteit op de beurs op te vangen.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-11-30T01:38:09.363249+00:00",
-   "posted_at": "2026-11-30T00:20:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127195941409034249"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127212319251775854"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127245668502679894"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2127260839304384769"
     }
    ]
   }
