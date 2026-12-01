@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-01T03:48:58.562528+00:00",
+ "generated": "2026-12-01T04:04:34.348739+00:00",
  "news": [
+  {
+   "id": "c5056",
+   "headline_nl": "Canada haalt overheidsdienst offline na cyberinbreuk met AI-hulpmiddelen",
+   "summary_nl": "Canada heeft een overheidswebdienst uit de lucht gehaald om een cyberinbreuk aan te pakken, die volgens het land met behulp van AI-tools is uitgevoerd. De autoriteiten waarschuwen dat andere diensten mogelijk ook worden getroffen.",
+   "rubriek": "Tech",
+   "score": 5.4,
+   "verified_at": "2026-12-01T04:04:34.348739+00:00",
+   "posted_at": "2026-12-01T03:40:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127608672301830332"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127611043014717922"
+    }
+   ]
+  },
   {
    "id": "c4990",
    "headline_nl": "Sara Brenner wordt waarnemend hoofd van de Amerikaanse FDA",
@@ -67,6 +86,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127541973917553063"
+    }
+   ]
+  },
+  {
+   "id": "c4942",
+   "headline_nl": "Queensland stelt beoordeling van datacenter met Anthropic als huurder uit",
+   "summary_nl": "De Australische deelstaat Queensland heeft de beoordeling van een groot geplande datacenter uitgesteld. Het datacenter heeft Anthropic als belangrijkste huurder, en de regio wil eerst de gevolgen voor stroomverbruik, water en de lokale gemeenschap onderzoeken.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-01T04:04:34.348739+00:00",
+   "posted_at": "2026-11-30T22:55:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127536933949607965"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127611081447088602"
     }
    ]
   },
@@ -3326,56 +3364,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127166494278660296"
-    }
-   ]
-  },
-  {
-   "id": "c4055",
-   "headline_nl": "Frankrijk wint Nations Championship-finale van Zuid-Afrika in de laatste seconden",
-   "summary_nl": "Frankrijk heeft de finale van het Nations Championship in rugby gewonnen na een try in de laatste seconden. Zuid-Afrika had nog een indrukwekkende comeback gemaakt.",
-   "rubriek": "Sport",
-   "score": 4.25,
-   "verified_at": "2026-11-29T21:33:33.699055+00:00",
-   "posted_at": "2026-11-29T18:57:32+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2127114757807444086"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2127123033198338472"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127149398329118751"
-    }
-   ]
-  },
-  {
-   "id": "c4053",
-   "headline_nl": "Maresca boos over uitgebleven penalty; Premier League bevestigt geen ingreep van VAR",
-   "summary_nl": "Chelsea-trainer Enzo Maresca vindt dat er een duidelijke penalty had moeten worden gegeven. In een verklaring van de Premier League staat dat scheidsrechter John Brooks en VAR Darren England geen overtreding zagen.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-11-29T20:32:19.757831+00:00",
-   "posted_at": "2026-11-29T18:54:25+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127115373694644638"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127115052696195224"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127113973770178587"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127135741767766109"
     }
    ]
   }

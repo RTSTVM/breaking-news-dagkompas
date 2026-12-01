@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-01T04:03:48.341546+00:00",
+ "generated": "2026-12-01T04:09:04.392862+00:00",
  "articles": [
+  {
+   "id": "c5056",
+   "headline": "Canada haalt overheidsdienst offline na cyberinbreuk met AI-hulpmiddelen",
+   "rubriek": "Tech",
+   "lead": "Canada heeft een webdienst van de overheid offline gehaald na een cyberinbreuk. Volgens de Canadese autoriteiten is de aanval uitgevoerd met hulp van AI-hulpmiddelen. Ze waarschuwen dat andere diensten kunnen volgen.",
+   "body": "De Canadese overheid zegt het doelwit te zijn van een cyberaanval waarbij kunstmatige intelligentie is ingezet. Om de inbreuk aan te pakken is een overheidswebdienst uit de lucht gehaald. Of en welke andere diensten dat lot treft, is nog niet duidelijk, maar de autoriteiten sluiten dat niet uit.\n\nHet kantoor van de Chief Information Officer van de Canadese overheid maakte de aanval bekend in een verklaring. Daarin staat dat de overheid de afgelopen weken ongeautoriseerde activiteit heeft opgemerkt binnen haar netwerken. Die lijkt het werk van kwaadwillende cybercriminelen die gebruikmaken van hulpmiddelen met AI.\n\nDe melding kwam op 1 december naar buiten. Canada spreekt zelf van een inbreuk die met AI-ondersteuning is uitgevoerd.",
+   "published_at": "2026-12-01T03:40:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127608672301830332"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127611043014717922"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5935787/pexels-photo-5935787.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Sora Shimazaki",
+    "credit_url": "https://www.pexels.com/@sora-shimazaki",
+    "pexels_id": 5935787,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T04:08:57.566901+00:00"
+  },
   {
    "id": "c4990",
    "headline": "Sara Brenner wordt waarnemend hoofd van de Amerikaanse FDA",
@@ -92,6 +120,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T23:45:25.654766+00:00"
+  },
+  {
+   "id": "c4942",
+   "headline": "Queensland stelt beoordeling van datacenter met Anthropic als huurder uit",
+   "rubriek": "Tech",
+   "lead": "De Australische deelstaat Queensland heeft de beoordeling van een groot gepland datacenter uitgesteld. Anthropic is de belangrijkste huurder. Eerst volgt onderzoek naar de gevolgen voor stroomverbruik, water en de lokale gemeenschap.",
+   "body": "Queensland zet de beoordeling van het geplande datacenter in de wacht. De autoriteiten willen eerst weten wat de bouw betekent voor het elektriciteitsverbruik, de watervoorziening en de omwonenden. Het Amerikaanse AI-bedrijf Anthropic is de belangrijkste huurder van de locatie.\n\nHet gaat om een project van 10,5 miljard dollar. De Australische autoriteiten hebben de ontwikkeling van het datacenter op pauze gezet.\n\nDe stap komt op een moment dat Australië een balans zoekt. Het land wil investeren in digitale infrastructuur, maar de zorgen onder de bevolking over de impact van zulke locaties nemen toe. Dat verzet is zichtbaar. In augustus hing in de Sydneyse buitenwijk Lane Cove een bord tegen een datacenter buiten een woning.",
+   "published_at": "2026-11-30T22:55:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127536933949607965"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127611081447088602"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4942.jpg",
+    "credit": "Nikkei Asia",
+    "credit_url": "https://asia.nikkei.com/business/technology/australia-pauses-anthropic-backed-data-center-to-assess-impact",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T04:09:04.385320+00:00"
   },
   {
    "id": "c4936",
@@ -17922,65 +17978,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:32:10.481760+00:00"
-  },
-  {
-   "id": "c893",
-   "headline": "Negen doden en zeventien vermisten door onderlopen illegale goudmijn in Indonesië",
-   "rubriek": "Buitenland",
-   "lead": "Bij het onderlopen van een illegale goudmijn op Java zijn negen mijnwerkers omgekomen. Volgens de autoriteiten zitten nog zeventien mijnwerkers vast in de schacht.",
-   "body": "De ramp begon maandag. Door zware regenval overstroomde de rivier Ciseureuh. Het water stroomde de nabijgelegen mijn in, waar op dat moment tientallen mensen aan het werk waren. De mijn ligt in het district Bogor, zo'n 60 kilometer ten zuiden van Jakarta, in een bergachtig gebied in het westen van Java.\n\nElf mijnwerkers wisten te ontsnappen voordat de schacht van ongeveer 100 meter diep helemaal volliep. Omwonenden probeerden het water nog weg te pompen. Dat kon niet voorkomen dat tientallen mijnwerkers bleven vastzitten.\n\nHulpdiensten werden eerst niet gewaarschuwd, omdat de mannen illegaal naar goud zochten, melden de Indonesische autoriteiten. De eerste melding kwam daardoor pas zestien uur na de overstroming. Woensdag even na middernacht lokale tijd ging de reddingsoperatie van start.\n\nHet werk van de hulpverleners is zwaar. Het waterpeil is hoog, de doorgangen in de mijn zijn nauw en de ondergrond is glad. Het reddingsteam gebruikt dompelpompen, een soort onderwaterpompen, om het water weg te krijgen. In totaal zijn meer dan driehonderd reddingswerkers ingezet, onder wie politie, leger, zorgautoriteiten en vrijwilligers.\n\nWoensdag rond het middaguur vonden zij het eerste lichaam. Kort daarna volgden er nog twee. Inmiddels staat de teller op negen doden. Alle slachtoffers lagen op een diepte tussen de 30 en 70 meter. De hulpdiensten houden er rekening mee dat nog zeventien mijnwerkers vastzitten.",
-   "published_at": "2026-11-25T06:01:38+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2125469942422090102"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2125542782190145613"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2125602011450126689"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c893.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/buitenland/6417694/26-mijnwerkers-na-hevige-regenval-vast-in-ondergelopen-mijn-indonesie.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:32:18.346858+00:00"
-  },
-  {
-   "id": "c877",
-   "headline": "Half van Europese industriële bedrijven onder ernstige financiële druk",
-   "rubriek": "Economie",
-   "lead": "De helft van de Europese industriële bedrijven verkeert in zwaar weer. Dat blijkt uit een rapport van McKinsey & Co over de financiële positie van de sector.",
-   "body": "Ongeveer de helft van de industriële bedrijven in Europa kampt met ernstige financiële druk. Dat zegt McKinsey & Co in een nieuw rapport.\n\nHet rapport schetst daarmee een somber beeld van de Europese industrie. Een van de twee bedrijven in de sector heeft het financieel zwaar.",
-   "published_at": "2026-11-25T05:55:50+00:00",
-   "sources": [
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2125468482233860603"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125589100266717669"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/34221997/pexels-photo-34221997.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Freek Wolsink",
-    "credit_url": "https://www.pexels.com/@freek-wolsink-508219",
-    "pexels_id": 34221997
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:32:24.066109+00:00"
   }
  ]
 }
