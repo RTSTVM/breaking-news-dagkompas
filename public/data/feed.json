@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-01T05:20:33.504295+00:00",
+ "generated": "2026-12-01T05:35:54.777518+00:00",
  "news": [
+  {
+   "id": "c5089",
+   "headline_nl": "Blankenburgverbinding en A24 bij Vlaardingen dicht door technische storing",
+   "summary_nl": "De Blankenburgverbinding op de A24 is in beide richtingen dicht door een technische storing, en ook bij Vlaardingen blijft de weg langer dicht door softwareproblemen na werkzaamheden. Het is nog onbekend wanneer de storing is opgelost; verkeer wordt omgeleid via de A4.",
+   "rubriek": "Binnenland",
+   "score": 6.15,
+   "verified_at": "2026-12-01T05:35:54.777518+00:00",
+   "posted_at": "2026-12-01T05:11:26+00:00",
+   "sources": [
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2127631635801612405"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127634111766348198"
+    }
+   ]
+  },
   {
    "id": "c5056",
    "headline_nl": "Canada haalt overheidsdienst offline na cyberinbreuk met AI-hulpmiddelen",
@@ -227,6 +246,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127539852157579334"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127633663927984364"
     }
    ]
   },
@@ -536,6 +559,10 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2127513893920510377"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2127632570191921254"
     }
    ]
   },
@@ -3333,33 +3360,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2127162309017776355"
-    }
-   ]
-  },
-  {
-   "id": "c4075",
-   "headline_nl": "Neymar bereikt 500 carrièredoelpunten voor club en land",
-   "summary_nl": "Braziliaanse voetbalster Neymar heeft 500 doelpunten in zijn carrière bereikt. Hij scoorde het meest voor Santos, daarna voor PSG en Barcelona.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-11-30T08:31:25.121740+00:00",
-   "posted_at": "2026-11-29T20:42:28+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127141165925593585"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127221262951063996"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127314911013306877"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127324900746531055"
     }
    ]
   }

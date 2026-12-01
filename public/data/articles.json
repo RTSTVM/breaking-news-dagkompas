@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-01T05:36:19.976408+00:00",
+ "generated": "2026-12-01T05:41:32.687991+00:00",
  "articles": [
+  {
+   "id": "c5089",
+   "headline": "Blankenburgverbinding en A24 bij Vlaardingen dicht door technische storing",
+   "rubriek": "Binnenland",
+   "lead": "De Blankenburgverbinding (A24) in de Rotterdamse haven is in beide richtingen dicht. Een technische storing zorgt voor de afsluiting. Rijkswaterstaat leidt het verkeer om en waarschuwt voor extra reistijd.",
+   "body": "Rijkswaterstaat meldt dat de Blankenburgverbinding voorlopig dicht blijft. De weg kon na werkzaamheden niet opnieuw open, omdat softwareproblemen roet in het eten gooien. Daardoor kan Rijkswaterstaat de tunnels in de snelweg niet bedienen.\n\nAutomobilisten moeten omrijden. Rijkswaterstaat leidt het verkeer om via de Beneluxtunnel op de A4. Ook de A20 en de A15 zijn alternatieven. Weggebruikers moeten rekening houden met extra reistijd.\n\nDe A24 verbindt de A20 bij Vlaardingen met de A15 bij Rozenbrug. De tolweg bestaat uit de Maasdeltatunnel en de Hollandtunnel en loopt onder de Nieuwe Waterweg door.\n\nRijkswaterstaat laat op X weten dat het aan een oplossing werkt.",
+   "published_at": "2026-12-01T05:11:26+00:00",
+   "sources": [
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2127631635801612405"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127634111766348198"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5089.jpg",
+    "credit": "Rijkswaterstaat Verkeersinformatie",
+    "credit_url": "https://x.com/RWSverkeersinfo/status/2127631635801612405",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T05:41:32.678201+00:00"
+  },
   {
    "id": "c5056",
    "headline": "Canada haalt overheidsdienst offline na cyberinbreuk met AI-hulpmiddelen",
@@ -17931,42 +17959,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:30:55.686253+00:00"
-  },
-  {
-   "id": "c937",
-   "headline": "Energierekeningen in Verenigd Koninkrijk stijgen 26 procent vanaf januari",
-   "rubriek": "Economie",
-   "lead": "De Britse energieprijzen stijgen vanaf januari met 26 procent. Toezichthouder Ofgem verhoogt het prijsplafond door de forse stijging van de groothandelsprijzen voor gas.",
-   "body": "Het prijsplafond voor energie in het Verenigd Koninkrijk gaat omhoog naar 2.166 pond per jaar voor de periode van januari tot en met maart. Dat maakte Ofgem bekend. Voor huishoudens is het een van de grootste sprongen in de energierekening van de afgelopen jaren.\n\nDe stijging komt volgens de berichtgeving door de oorlog in het Midden-Oosten. Die jaagt de groothandelsprijzen voor gas op. Een gemiddeld huishouden betaalt daardoor 443 pond per jaar extra.\n\nDe Britse regering wijst op de Household Energy Payment van 100 pond. Huishoudens in de belastingklassen A tot en met D van de gemeentebelasting (council tax) komen daarvoor in aanmerking. Gemeenten beginnen op 4 januari met uitbetalen, meldt het ministerie van Financiën. Dat bedrag dekt maar een klein deel van de extra kosten. Er lijkt geen concrete extra steun aan te komen.\n\nDe prijsstijging speelt meteen in de Britse politiek. Tory-leider Kemi Badenoch kan het onderwerp vandaag aansnijden tijdens de wekelijkse vragenronde met premier Andy Burnham in het Lagerhuis. Ze heeft eerder in drie van haar zeven vragenrondes met hem het Rosebank-olieveld ter sprake gebracht. Haar partij pleit voor goedkeuring ervan.\n\nVoorstanders van Rosebank erkennen grotendeels dat het veld de gas- en elektriciteitsprijzen niet snel omlaag brengt, omdat het grootste deel van de olie naar het buitenland gaat. Energieminister Miatta Fahnbulleh benadrukte dat afgelopen weekend. Voorstanders wijzen liever op banen en extra inkomsten voor de schatkist. Binnen Labour zijn parlementsleden openlijk verdeeld over het olieveld.",
-   "published_at": "2026-11-25T07:26:01+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2125491177478570142"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125498501521957269"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2125504705337958703"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125526195718472055"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c937.png",
-    "credit": "POLITICO Europe",
-    "credit_url": "https://www.politico.eu/newsletter/london-playbook/feeling-the-lack-of-heat/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:31:05.665595+00:00"
   }
  ]
 }
