@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-01T11:32:29.763331+00:00",
+ "generated": "2026-12-01T11:48:31.419708+00:00",
  "news": [
+  {
+   "id": "c5363",
+   "headline_nl": "Amerikaanse bevolking krimpt voor het eerst sinds het begin van de metingen",
+   "summary_nl": "Nieuwe schattingen laten zien dat de Amerikaanse bevolking is gedaald, een eerste daling in de meetreeks. Volgens Bloomberg hangt dit samen met het migratiebeleid van Trump.",
+   "rubriek": "Buitenland",
+   "score": 4.5,
+   "verified_at": "2026-12-01T11:48:31.419708+00:00",
+   "posted_at": "2026-12-01T11:10:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127721881658610155"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127726498291294324"
+    }
+   ]
+  },
   {
    "id": "c5368",
    "headline_nl": "Willem Dafoe wordt jury-voorzitter van de Berlinale in 2027",
@@ -17,6 +36,10 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2127721872733462708"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127725799000485925"
     }
    ]
   },
@@ -36,6 +59,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127719825245954546"
+    }
+   ]
+  },
+  {
+   "id": "c5303",
+   "headline_nl": "DNA van gewonde verdachte gekoppeld aan eerdere explosie in Osdorp",
+   "summary_nl": "Het DNA van de gewonde verdachte van de explosie in Osdorp blijkt gelinkt aan een eerdere explosie. De politie onderzoekt of beide zaken met elkaar verband houden.",
+   "rubriek": "Binnenland",
+   "score": 6.05,
+   "verified_at": "2026-12-01T11:48:31.419708+00:00",
+   "posted_at": "2026-12-01T10:11:07+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127707054114545953"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127724561542320462"
     }
    ]
   },
@@ -78,6 +120,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2127705511235555435"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127726931420254231"
     }
    ]
   },
@@ -342,6 +388,25 @@
    ]
   },
   {
+   "id": "c5215",
+   "headline_nl": "Oranje Leeuwinnen spelen om WK-ticket tegen Slovenië; Lize Kop in doel",
+   "summary_nl": "De Oranje Leeuwinnen strijden deze maand tegen Slovenië om een ticket voor het WK. Lize Kop staat in doel, en Daphne van Domselaar blijft op de bank.",
+   "rubriek": "Sport",
+   "score": 4.15,
+   "verified_at": "2026-12-01T11:48:31.419708+00:00",
+   "posted_at": "2026-12-01T08:15:45+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127678022816092622"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127726005569692083"
+    }
+   ]
+  },
+  {
    "id": "c5214",
    "headline_nl": "Rijksmuseum vindt uniek 17e-eeuws prentenboek van jonge graveerster",
    "summary_nl": "Het Rijks heeft een uniek prentenboek uit de 17e eeuw verworven, gemaakt door een jonge graveerster. Het boek wordt door het museum als bijzondere vondst gezien.",
@@ -483,6 +548,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2127719425000235165"
+    }
+   ]
+  },
+  {
+   "id": "c5133",
+   "headline_nl": "Indiase economie groeit sterker dan verwacht; oproep tot forse renteverhoging",
+   "summary_nl": "De sterkere Indiase economische groei geeft steun aan oproepen aan de centrale bank om deze week de rente fors te verhogen. Beleidsmakers zien tegelijk dat de inflatiedruk breder wordt.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-01T11:48:31.419708+00:00",
+   "posted_at": "2026-12-01T06:15:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127647666632855965"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127726941457338619"
     }
    ]
   },
@@ -717,6 +801,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127629116396429536"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127727957762314538"
     }
    ]
   },
@@ -3200,94 +3288,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2127495836758425823"
-    }
-   ]
-  },
-  {
-   "id": "c4356",
-   "headline_nl": "Iraanse rial zakt naar recordlaagste stand van meer dan 3 miljoen per dollar",
-   "summary_nl": "De Iraanse munt is op zondag gedaald tot een recordlaag van ruim 3 miljoen rial per dollar. De daling laat zien hoe sterk de Amerikaanse marineblokkade de Iraanse economie onder druk zet.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-11-30T12:34:27.751520+00:00",
-   "posted_at": "2026-11-30T09:30:14+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127334377042391500"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127375086135173518"
-    }
-   ]
-  },
-  {
-   "id": "c4347",
-   "headline_nl": "",
-   "summary_nl": "OH Leuven heeft Dirk Kuyt aangesteld als nieuwe hoofdtrainer als opvolger van Timmy Simons. Kuyt begint zijn nieuwe klus kort na zijn vertrek bij Fenerbahçe.",
-   "rubriek": "Sport",
-   "score": 5.0,
-   "verified_at": "2026-11-30T09:33:35.664133+00:00",
-   "posted_at": "2026-11-30T09:07:05+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127332115742085510"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127330423873135057"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2127331062602674670"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2127328550902714618"
-    }
-   ]
-  },
-  {
-   "id": "c4313",
-   "headline_nl": "Europees verzet tegen datacenters groeit door stroom- en waterverbruik",
-   "summary_nl": "In heel Europa komen lokale gemeenschappen in verzet tegen de snelle uitbreiding van datacenters voor AI. Zij maken zich zorgen over elektriciteit- en waterverbruik, vervuiling en landgebruik.",
-   "rubriek": "Tech",
-   "score": 3.9,
-   "verified_at": "2026-11-30T14:55:07.718109+00:00",
-   "posted_at": "2026-11-30T08:37:43+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127321160547197427"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127410954891886718"
-    }
-   ]
-  },
-  {
-   "id": "c4307",
-   "headline_nl": "Laatste F1-race van het seizoen in Abu Dhabi: dit zijn de tijden voor Verstappen",
-   "summary_nl": "De laatste Formule 1-race van het seizoen vindt plaats in Abu Dhabi. Max Verstappen komt op de tijden die de media hebben gepubliceerd in actie.",
-   "rubriek": "Sport",
-   "score": 4.45,
-   "verified_at": "2026-11-30T08:47:00.951967+00:00",
-   "posted_at": "2026-11-30T08:29:55+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127319199684964792"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2127319738107715877"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127330843727196367"
     }
    ]
   }
