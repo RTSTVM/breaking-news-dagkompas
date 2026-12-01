@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-01T17:36:12.426970+00:00",
+ "generated": "2026-12-01T17:51:53.066545+00:00",
  "news": [
+  {
+   "id": "c5749",
+   "headline_nl": "Acteur Michael Caine overleden op 93-jarige leeftijd",
+   "summary_nl": "De Britse acteur Michael Caine is dinsdag in Londen overleden, 93 jaar oud. Hij won twee Oscars en was bekend van films als Zulu, The Ipcress File en Batman Begins.",
+   "rubriek": "Cultuur en leven",
+   "score": 6.55,
+   "verified_at": "2026-12-01T17:51:53.066545+00:00",
+   "posted_at": "2026-12-01T17:33:36+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127820682587238502"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127818409286979999"
+    }
+   ]
+  },
+  {
+   "id": "c5724",
+   "headline_nl": "Arrestanten N11 verdacht van poging tot moord of doodslag",
+   "summary_nl": "De aangehouden verdachten van het incident op de N11 worden verdacht van een poging tot moord of doodslag en het bezit van een vuurwapen. Het onderzoek loopt.",
+   "rubriek": "Binnenland",
+   "score": 4.8,
+   "verified_at": "2026-12-01T17:51:53.066545+00:00",
+   "posted_at": "2026-12-01T17:11:20+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127812807676613106"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127818722043654158"
+    }
+   ]
+  },
   {
    "id": "c5715",
    "headline_nl": "Acteur Michael Caine overleden op 93-jarige leeftijd",
@@ -324,6 +362,25 @@
    ]
   },
   {
+   "id": "c5514",
+   "headline_nl": "Europese Commissie: Cyprus voldoet aan eisen voor Schengen, lidstaten moeten snel instemmen",
+   "summary_nl": "De Europese Commissie stelt dat Cyprus voldoet aan de voorwaarden om toe te treden tot het Schengengebied. Ze dringt er bij de EU-lidstaten op aan de toetreding zo snel mogelijk goed te keuren.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-01T17:51:53.066545+00:00",
+   "posted_at": "2026-12-01T14:15:27+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2127768545534583109"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127821080295583986"
+    }
+   ]
+  },
+  {
    "id": "c5532",
    "headline_nl": "The Studio seizoen 2 krijgt gastrollen van onder meer Paul Rudd en Emma Stone",
    "summary_nl": "Voor het tweede seizoen van de serie 'The Studio' zijn onder meer Paul Rudd, Emma Stone, A$AP Rocky en Channing Tatum als gaststerren aangekondigd.",
@@ -427,6 +484,25 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/BarakRavid/status/2127783104127303949"
+    }
+   ]
+  },
+  {
+   "id": "c5512",
+   "headline_nl": "WSJ en Rupert Murdoch eisen ruim 1 miljoen dollar advocatenkosten van Trump",
+   "summary_nl": "The Wall Street Journal en Rupert Murdoch vragen na het verwerpen van de smaadzaak van Donald Trump om meer dan 1 miljoen dollar aan advocatenkosten. De rechter had de rechtszaak eerder afgewezen.",
+   "rubriek": "Buitenland",
+   "score": 3.95,
+   "verified_at": "2026-12-01T17:51:53.066545+00:00",
+   "posted_at": "2026-12-01T14:00:19+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127764735827599821"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127822386871652514"
     }
    ]
   },
@@ -1576,6 +1652,25 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2127764074150740230"
+    }
+   ]
+  },
+  {
+   "id": "c5180",
+   "headline_nl": "Amerikaanse staatsrentes stijgen door Wall Street-optimisme en renteverhoging",
+   "summary_nl": "De rendementen op Amerikaanse staatsobligaties zijn gestegen door optimisme op Wall Street en verwachtingen van een renteverhoging door de Fed. Dit meldt het Wall Street Journal.",
+   "rubriek": "Economie",
+   "score": 4.95,
+   "verified_at": "2026-12-01T17:51:53.066545+00:00",
+   "posted_at": "2026-12-01T07:21:03+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2127664257214906569"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127818797411143835"
     }
    ]
   },
@@ -3233,117 +3328,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127479056132161718"
-    }
-   ]
-  },
-  {
-   "id": "c4603",
-   "headline_nl": "Uganda en Marokko leveren eerste troepen voor Gaza-vredesmacht ISF",
-   "summary_nl": "Israël heeft de inzet van de vredesmacht goedgekeurd onder druk van Amerikaanse bemiddelaars. Uganda en Marokko zullen volgens een Israëlische functionaris de eerste troepen leveren.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-11-30T16:13:36.333526+00:00",
-   "posted_at": "2026-11-30T15:00:57+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2127417608110555486"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127433758622023895"
-    }
-   ]
-  },
-  {
-   "id": "c4613",
-   "headline_nl": "Pochettino: geen keeperwissel, transfers in januari en Mazraoui vertrok met ziekte",
-   "summary_nl": "Trainer Mauricio Pochettino van Manchester United heeft bevestigd dat Noussair Mazraoui zaterdag vroeg het veld verliet door ziekte. Hij verwacht in januari transfers, maar wil eerst de groepsdynamiek op orde krijgen.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-11-30T15:26:31.784477+00:00",
-   "posted_at": "2026-11-30T15:00:03+00:00",
-   "sources": [
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2127417467974934568"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2127417444352299054"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2127417379147727102"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127421938423210056"
-    }
-   ]
-  },
-  {
-   "id": "c4600",
-   "headline_nl": "Galaxy-groep koopt 14 procent van SKY-tokens voor 103 miljoen dollar",
-   "summary_nl": "Een door Galaxy Digital geleide groep neemt ongeveer 14 procent van de SKY-voorraad over voor circa 103 miljoen dollar. Ongeveer 69 miljoen dollar gaat naar aflossing van de grootste lening in de stUSDS-pool.",
-   "rubriek": "Economie",
-   "score": 4.6,
-   "verified_at": "2026-11-30T21:40:40.413493+00:00",
-   "posted_at": "2026-11-30T14:47:57+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2127414334146097238"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127515516277272938"
-    }
-   ]
-  },
-  {
-   "id": "c4582",
-   "headline_nl": "UEFA: Marseille speelt volgende Europa League-thuiswedstrijd achter gesloten deuren",
-   "summary_nl": "UEFA heeft bepaald dat Marseille zijn volgende thuiswedstrijd in de Europa League tegen Celta Vigo zonder publiek moet spelen. Twaalf Bulgaarse supporters raakten gewond tijdens het duel met Levski Sofia.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-11-30T23:58:56.346031+00:00",
-   "posted_at": "2026-11-30T14:31:35+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127410215419097095"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127545773944414352"
-    }
-   ]
-  },
-  {
-   "id": "c4579",
-   "headline_nl": "Lagarde: ECB houdt rente ongewijzigd en ziet inflatie oplopen door energieprijzen",
-   "summary_nl": "Lagarde zegt in het Europees Parlement dat de ECB de rente ongewijzigd heeft gelaten na verhogingen in juni en september. Zij waarschuwt dat de inflatie stijgt door aanhoudende energieprijzen en dat de risico's onzeker blijven.",
-   "rubriek": "Economie",
-   "score": 5.6,
-   "verified_at": "2026-11-30T15:10:36.671882+00:00",
-   "posted_at": "2026-11-30T14:29:51+00:00",
-   "sources": [
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2127409778947498323"
-    },
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2127414406883749944"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127418656229380298"
-    },
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2127416828263612425"
     }
    ]
   }
