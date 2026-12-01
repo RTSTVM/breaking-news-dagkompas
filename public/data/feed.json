@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-01T07:55:09.639472+00:00",
+ "generated": "2026-12-01T08:10:31.474207+00:00",
  "news": [
+  {
+   "id": "c5165",
+   "headline_nl": "General Catalyst investeert 500 miljoen dollar in Aries Global",
+   "summary_nl": "Investeerder General Catalyst steekt 500 miljoen dollar in softwarebedrijf Aries Global. Aries Global is een rollup van softwarebedrijven.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-01T08:10:31.474207+00:00",
+   "posted_at": "2026-12-01T07:05:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127660248680866120"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127674833164976487"
+    }
+   ]
+  },
   {
    "id": "c5117",
    "headline_nl": "Cast Dune: Part Three toont zich op podium bij vroege vertoning",
@@ -3313,29 +3332,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2127257668716781954"
-    }
-   ]
-  },
-  {
-   "id": "c4138",
-   "headline_nl": "Olieprijs op weg naar eerste maandelijkse daling sinds juni door onenigheid bij OPEC+",
-   "summary_nl": "De olieprijs is op weg naar de eerste maandelijkse daling sinds juni, nadat er scheuren zijn ontstaan tijdens een OPEC+-vergadering. Zorgen over het aanbod kunnen de prijzen nog steunen.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-11-30T09:49:04.151877+00:00",
-   "posted_at": "2026-11-30T01:24:51+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2127212226096312576"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2127323076157145483"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127335262099255416"
     }
    ]
   }
