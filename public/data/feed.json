@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-01T13:06:39.745779+00:00",
+ "generated": "2026-12-01T13:22:10.046969+00:00",
  "news": [
+  {
+   "id": "c5454",
+   "headline_nl": "Residentie Britse ambassadeur in Kyiv geraakt door shrapnel bij Russische aanval",
+   "summary_nl": "De residentie van de Britse ambassadeur in Kyiv is geraakt door shrapnel tijdens een Russische aanval. Premier Andy Burnham heeft dit bevestigd.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "verified_at": "2026-12-01T13:22:10.046969+00:00",
+   "posted_at": "2026-12-01T12:58:35+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127749199668097181"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127752078822924769"
+    }
+   ]
+  },
+  {
+   "id": "c5414",
+   "headline_nl": "Nederlander veroordeeld tot 14 jaar cel in Malawi wegens misbruik van kinderen",
+   "summary_nl": "Een Nederlander is in Malawi veroordeeld tot veertien jaar gevangenisstraf wegens misbruik van kinderen. Het vonnis is door een rechtbank in Malawi uitgesproken.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-01T13:22:10.046969+00:00",
+   "posted_at": "2026-12-01T12:23:08+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127740277809140101"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2127751232022315505"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127749982895706123"
+    }
+   ]
+  },
   {
    "id": "c5403",
    "headline_nl": "Jason Wilcox vertrekt als directeur voetbalzaken bij Manchester United",
@@ -109,6 +151,25 @@
    ]
   },
   {
+   "id": "c5359",
+   "headline_nl": "Prada Group verandert van naam en wordt 1913",
+   "summary_nl": "De Italiaanse modegroep Prada Group wijzigt zijn naam in 1913, naar het oprichtingsjaar van het bedrijf. De stap is volgens de Financial Times bedoeld als herpositionering.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-01T13:22:10.046969+00:00",
+   "posted_at": "2026-12-01T11:19:16+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127724207635059110"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127752055796240841"
+    }
+   ]
+  },
+  {
    "id": "c5365",
    "headline_nl": "Apeldoorner verdiende 50.000 euro met bangalijst om gokverslaving te bekostigen",
    "summary_nl": "Een man uit Apeldoorn heeft ruim 50.000 euro verdiend met een zogenoemde bangalijst. Hij gebruikte het geld om zijn gokverslaving te bekostigen.",
@@ -174,6 +235,25 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2127725799000485925"
+    }
+   ]
+  },
+  {
+   "id": "c5350",
+   "headline_nl": "CISA waarschuwt dat hackers AI-tools gebruiken tegen Amerikaanse overheidsinstanties",
+   "summary_nl": "De Amerikaanse cyberwaakhond CISA waarschuwt dat hackers kunstmatige intelligentie inzetten om federale overheidsinstanties aan te vallen. Er wordt opgeroepen tot extra alertheid.",
+   "rubriek": "Tech",
+   "score": 5.4,
+   "verified_at": "2026-12-01T13:22:10.046969+00:00",
+   "posted_at": "2026-12-01T10:47:44+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2127716270376132919"
+    },
+    {
+     "name": "CISA Cyber",
+     "url": "https://x.com/CISACyber/status/2127749432837873840"
     }
    ]
   },
@@ -3224,94 +3304,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2127525721958396382"
-    }
-   ]
-  },
-  {
-   "id": "c4398",
-   "headline_nl": "Wout van Aert doet mee aan WK veldrijden, Van der Poel nog onzeker",
-   "summary_nl": "Wout van Aert start op het WK veldrijden. Of Mathieu van der Poel ook meedoet, is nog onduidelijk.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-11-30T10:45:18.899894+00:00",
-   "posted_at": "2026-11-30T10:12:37+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127347070331654575"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2127345043228766287"
-    }
-   ]
-  },
-  {
-   "id": "c4401",
-   "headline_nl": "Sky haalt eerste YouTube-chief binnen",
-   "summary_nl": "Sky heeft een eerste YouTube-chief aangesteld. De omroep versterkt daarmee zijn positie op het platform.",
-   "rubriek": "Tech",
-   "score": 2.2,
-   "verified_at": "2026-11-30T15:42:21.819618+00:00",
-   "posted_at": "2026-11-30T10:12:01+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127344894322843945"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127356751867740585"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2127425665641144828"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127553369623482524"
-    }
-   ]
-  },
-  {
-   "id": "c4383",
-   "headline_nl": "RuneScape-ontwikkelaar meldt datalek en waarschuwt spelers wachtwoorden te wijzigen",
-   "summary_nl": "De ontwikkelaar van RuneScape heeft een datalek bekendgemaakt en roept spelers op hun wachtwoorden te veranderen. Het is nog niet duidelijk hoeveel accounts zijn getroffen.",
-   "rubriek": "Tech",
-   "score": 4.85,
-   "verified_at": "2026-11-30T11:00:48.339703+00:00",
-   "posted_at": "2026-11-30T10:10:30+00:00",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2127344512179556372"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127352266516537551"
-    }
-   ]
-  },
-  {
-   "id": "c4377",
-   "headline_nl": "OM eist tot 2,5 jaar cel tegen moeder en zus van Bolle Jos voor witwassen",
-   "summary_nl": "Het Openbaar Ministerie eist tot twee en een half jaar cel tegen de moeder en zus van Bolle Jos wegens witwassen. Moeder Bolle Jos zegt eerder dat zij de dure cadeaus niet wilde hebben.",
-   "rubriek": "Binnenland",
-   "score": 4.2,
-   "verified_at": "2026-11-30T11:16:41.789652+00:00",
-   "posted_at": "2026-11-30T10:08:05+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127343902143242599"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127356022217932949"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127397610558247180"
     }
    ]
   }
