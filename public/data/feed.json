@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T12:50:50.905744+00:00",
+ "generated": "2026-12-01T13:06:39.745779+00:00",
  "news": [
   {
    "id": "c5403",
@@ -21,6 +21,29 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2127743405950406788"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2127747517047619778"
+    }
+   ]
+  },
+  {
+   "id": "c5399",
+   "headline_nl": "Stakingen streekvervoer donderdag en vrijdag van de baan na cao-akkoord",
+   "summary_nl": "Na het bereiken van een cao-akkoord zijn de geplande stakingen in het streekvervoer voor donderdag en vrijdag afgeblazen. Reizigers kunnen dan weer rekenen op normale dienstregelingen.",
+   "rubriek": "Binnenland",
+   "score": 5.45,
+   "verified_at": "2026-12-01T13:06:39.745779+00:00",
+   "posted_at": "2026-12-01T12:01:40+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127734874274779255"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127746212044394790"
     }
    ]
   },
@@ -101,6 +124,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127733486349955100"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127747649461686431"
     }
    ]
   },
@@ -3285,33 +3312,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127397610558247180"
-    }
-   ]
-  },
-  {
-   "id": "c4378",
-   "headline_nl": "Bitcoin-ETF's negen handelsdagen op rij met uitstroom; maandverlies dreigt",
-   "summary_nl": "Amerikaanse spot-bitcoin-ETF's kenden op 30 november een uitstroom van 423 miljoen dollar, de negende opeenvolgende handelsdag met onttrekkingen. Bitcoin is op weg naar het grootste maandverlies in vier jaar.",
-   "rubriek": "Economie",
-   "score": 5.2,
-   "verified_at": "2026-11-30T11:00:48.339703+00:00",
-   "posted_at": "2026-11-30T10:07:16+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127343699549966337"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127351970067267933"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127383078163075559"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127499721350533219"
     }
    ]
   }
