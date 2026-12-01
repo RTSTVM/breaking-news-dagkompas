@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T14:25:28.152632+00:00",
+ "generated": "2026-12-01T14:41:18.450732+00:00",
  "news": [
   {
    "id": "c5472",
@@ -90,6 +90,25 @@
    ]
   },
   {
+   "id": "c5423",
+   "headline_nl": "Netflix en Panorama moeten 420.000 euro betalen om grap over David-beeld",
+   "summary_nl": "Netflix en Panorama moeten 420.000 euro betalen vanwege een grap over Michelangelo's David in een film uit 2019. De uitspraak gaat over het gebruik van het beroemde beeld in de film.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.2,
+   "verified_at": "2026-12-01T14:41:18.450732+00:00",
+   "posted_at": "2026-12-01T12:36:09+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2127743552524308883"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127772687368155269"
+    }
+   ]
+  },
+  {
    "id": "c5432",
    "headline_nl": "Simeone: Romero mist duel met Barça; Lamine 'moet gewoon voetballen'",
    "summary_nl": "Atlético-trainer Diego Simeone bevestigt dat Cristian Romero de volgende wedstrijd tegen Barcelona mist. Hij prijst daarnaast Julián Álvarez en vindt vergelijkingen tussen Lamine Yamal en Messi onzinnig.",
@@ -136,6 +155,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127749982895706123"
+    }
+   ]
+  },
+  {
+   "id": "c5418",
+   "headline_nl": "Dief zet per ongeluk Meta-bril aan tijdens diefstal",
+   "summary_nl": "Een dief die een Meta-bril had gestolen, zette die per ongeluk aan. Daardoor werd de actie van de dief zichtbaar.",
+   "rubriek": "Tech",
+   "score": 2.6,
+   "verified_at": "2026-12-01T14:41:18.450732+00:00",
+   "posted_at": "2026-12-01T12:18:41+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127739159292891309"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127771531128263142"
     }
    ]
   },
@@ -289,6 +327,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127768439984947327"
+    }
+   ]
+  },
+  {
+   "id": "c5360",
+   "headline_nl": "Verdachte in Vlaamse cold case pleegt zelfmoord na doorbraak in zaak van 30 jaar oud",
+   "summary_nl": "Na een doorbraak in een Vlaamse cold case van ruim dertig jaar oud heeft de verdachte zelfmoord gepleegd. Meer details zijn nog niet bekend.",
+   "rubriek": "Binnenland",
+   "score": 4.8,
+   "verified_at": "2026-12-01T14:41:18.450732+00:00",
+   "posted_at": "2026-12-01T11:15:11+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127723178201903345"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127771273786732762"
     }
    ]
   },
@@ -1090,8 +1147,8 @@
   },
   {
    "id": "c5086",
-   "headline_nl": "Jensen Huang: geen gevoelige informatie gegeven aan vermeende Chinese spion",
-   "summary_nl": "Nvidia-topman Jensen Huang zegt in een voorbereide verklaring voor het Congres dat hij geen gevoelige informatie gaf aan een vermeende Chinese spion met wie hij een buitenechtelijke relatie had. Hij erkent 'ernstige fouten' in zijn persoonlijke leven en zegt nooit een defensief inlichtingenbriefing over haar te hebben gehad.",
+   "headline_nl": "Jensen Huang: relatie met vermeende Chinese spion leidde niet tot doorgeven geheimen",
+   "summary_nl": "Nvidia-topman Jensen Huang heeft het Amerikaanse Congres verteld dat zijn vermeende romantische betrokkenheid bij een Chinese spion niet heeft geleid tot het doorgeven van geheimen aan Peking. De zaak zet de nationale veiligheid rond het bedrijf onder druk.",
    "rubriek": "Tech",
    "score": 5.4,
    "verified_at": "2026-12-01T07:39:39.335379+00:00",
@@ -1189,6 +1246,25 @@
     {
      "name": "Rijkswaterstaat Verkeersinformatie",
      "url": "https://x.com/RWSverkeersinfo/status/2127689179601715209"
+    }
+   ]
+  },
+  {
+   "id": "c5090",
+   "headline_nl": "Hull City verrast in Premier League; Turkse eigenaar wil succes behouden",
+   "summary_nl": "Hull City presteert verrassend goed in de Premier League en doet het tegen de verwachtingen in. De Turkse eigenaar van de club wil dit succes graag laten voortduren.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-01T14:41:18.450732+00:00",
+   "posted_at": "2026-12-01T05:10:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127631309040222263"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127772679855907203"
     }
    ]
   },
@@ -1403,6 +1479,10 @@
     {
      "name": "STAT",
      "url": "https://x.com/statnews/status/2127606108684501136"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127771009012871301"
     }
    ]
   },
@@ -3232,94 +3312,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2127390456783032449"
-    }
-   ]
-  },
-  {
-   "id": "c4468",
-   "headline_nl": "Pogačar laat fietsen veilen ter nagedachtenis aan verongelukte Finlay Tarling",
-   "summary_nl": "Tour-winnaar Tadej Pogačar laat zijn fietsen veilen ter ere van wielerbelofte Finlay Tarling, die om het leven kwam bij een ongeluk. De opbrengst gaat naar een goed doel.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-11-30T12:49:50.092145+00:00",
-   "posted_at": "2026-11-30T11:58:27+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2127371679525396792"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127379684329398505"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2127415412346458399"
-    }
-   ]
-  },
-  {
-   "id": "c4446",
-   "headline_nl": "Meta belooft makkelijker illegale content te melden in Europa",
-   "summary_nl": "Meta heeft zich in een nieuwe afspraak met de Europese Commissie verplicht om het voor gebruikers in Europa eenvoudiger te maken illegale content te melden en klachten over moderatie in te dienen. Het bedrijf doet dit om boetes te voorkomen.",
-   "rubriek": "Tech",
-   "score": 5.15,
-   "verified_at": "2026-11-30T12:03:18.420906+00:00",
-   "posted_at": "2026-11-30T11:35:36+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2127365926798463423"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127368331027972200"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127374859617370413"
-    }
-   ]
-  },
-  {
-   "id": "c4441",
-   "headline_nl": "Binance verplaatst 7.500 bitcoin uit SAFU-noodfonds naar eigen treasury",
-   "summary_nl": "Binance haalt 7.500 bitcoin uit zijn SAFU-noodfonds en voegt 500 miljoen dollar aan USDC toe. Het beursbedrijf noemt de stap een interne herschikking die voldoet aan een regelgevende eis, geen verkoop.",
-   "rubriek": "Economie",
-   "score": 5.85,
-   "verified_at": "2026-11-30T17:00:33.610335+00:00",
-   "posted_at": "2026-11-30T11:32:00+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127365021315514618"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2127441940853530960"
-    }
-   ]
-  },
-  {
-   "id": "c4444",
-   "headline_nl": "IK Sirius wint onverwacht Zweedse titel in de Allsvenskan",
-   "summary_nl": "Het Zweedse IK Sirius is verrassend kampioen geworden van de Allsvenskan. In Zweedse media wordt het kampioenschap breed besproken als een uitzonderlijke prestatie.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-11-30T15:26:31.784477+00:00",
-   "posted_at": "2026-11-30T11:21:33+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127362393105694889"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2127420130015502632"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127533692507894019"
     }
    ]
   }
