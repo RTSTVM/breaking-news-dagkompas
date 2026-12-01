@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T08:25:59.231615+00:00",
+ "generated": "2026-12-01T08:41:35.578431+00:00",
  "news": [
   {
    "id": "c5165",
@@ -17,6 +17,44 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2127674833164976487"
+    }
+   ]
+  },
+  {
+   "id": "c5138",
+   "headline_nl": "Von der Leyen schuift aan om EU-begrotingsdeal voor jaarwisseling rond te krijgen",
+   "summary_nl": "Europese Commissievoorzitter Von der Leyen mengt zich in de onderhandelingen over de EU-begroting om voor het einde van het jaar een akkoord te bereiken. Het is nog onduidelijk welke knelpunten nog openstaan.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-01T08:41:35.578431+00:00",
+   "posted_at": "2026-12-01T06:42:55+00:00",
+   "sources": [
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2127654660420891105"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2127683051043819777"
+    }
+   ]
+  },
+  {
+   "id": "c5143",
+   "headline_nl": "Inflatie zakt naar 3,4 procent door minder sterke stijging energieprijzen",
+   "summary_nl": "De inflatie is afgezwakt naar 3,4 procent, mede doordat energieprijzen minder hard stijgen. Het is een verdere daling ten opzichte van de vorige meting.",
+   "rubriek": "Economie",
+   "score": 6.4,
+   "verified_at": "2026-12-01T08:41:35.578431+00:00",
+   "posted_at": "2026-12-01T06:31:10+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127651701167366518"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127681020753269053"
     }
    ]
   },
@@ -132,6 +170,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2127643559150956726"
+    }
+   ]
+  },
+  {
+   "id": "c5067",
+   "headline_nl": "Netanyahu roept op tot betoging in Knesset tegen regering met Eisenkot",
+   "summary_nl": "Oppositieleider Netanyahu heeft aanhangers opgeroepen naar een manifestatie bij de Knesset. Hij keert zich tegen een regering onder leiding van Eisenkot die volgens hem steunt op Arabische partijen.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-01T08:41:35.578431+00:00",
+   "posted_at": "2026-12-01T04:15:11+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2127617480336056574"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127682204297748603"
     }
    ]
   },
@@ -319,6 +376,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2127629552889254193"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127681683142984108"
     }
    ]
   },
@@ -346,6 +407,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127560028274250137"
+    }
+   ]
+  },
+  {
+   "id": "c4964",
+   "headline_nl": "Zzp'ers met laag inkomen kunnen zich vaak niet verzekeren tegen uitval door ziekte",
+   "summary_nl": "Zelfstandigen zonder personeel met een laag inkomen kunnen zich niet of nauwelijks verzekeren tegen arbeidsongeschiktheid door ziekte. Het probleem raakt een grote groep ondernemers die bij uitval zonder inkomen komt te zitten.",
+   "rubriek": "Binnenland",
+   "score": 5.55,
+   "verified_at": "2026-12-01T08:41:35.578431+00:00",
+   "posted_at": "2026-11-30T23:41:27+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127548595326853441"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127683216362422386"
     }
    ]
   },
@@ -571,6 +651,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2127610098478350460"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2127679513928548413"
     }
    ]
   },
@@ -3240,98 +3324,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127363655301726473"
-    }
-   ]
-  },
-  {
-   "id": "c4141",
-   "headline_nl": "BoJ-chef signaleert grote kans op renteverhoging in december",
-   "summary_nl": "De gouverneur van de Bank of Japan geeft aan dat een renteverhoging in december sterk waarschijnlijk is. Eerder werd al gesproken over een mogelijke verhoging bij elke vergadering.",
-   "rubriek": "Economie",
-   "score": 6.55,
-   "verified_at": "2026-11-30T02:08:50.056395+00:00",
-   "posted_at": "2026-11-30T01:50:00+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2127218555938885714"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127222362802200884"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2127241723331973251"
-    }
-   ]
-  },
-  {
-   "id": "c4146",
-   "headline_nl": "Chinese fabrieksactiviteit krimpt voor tweede maand op rij in november",
-   "summary_nl": "De Chinese industriële activiteit is in november volgens verwachting verder gekrompen, de tweede maand op rij. Dat wijst op een zwakke industrie in de grootste economie van Azië.",
-   "rubriek": "Economie",
-   "score": 4.95,
-   "verified_at": "2026-11-30T02:08:50.056395+00:00",
-   "posted_at": "2026-11-30T01:42:36+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127216693323747825"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127219844655329662"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127316296752935387"
-    }
-   ]
-  },
-  {
-   "id": "c4143",
-   "headline_nl": "Kim Jong Un arriveert in Peking voor staatsbezoek aan Xi Jinping",
-   "summary_nl": "De Noord-Koreaanse leider Kim Jong Un is dinsdag in Peking aangekomen voor een staatsbezoek op uitnodiging van president Xi Jinping. Tijdens het bezoek overleggen beide leiders mogelijk over hun beleid tegenover de Verenigde Staten.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-11-30T01:53:27.170127+00:00",
-   "posted_at": "2026-11-30T01:40:09+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2127216729122382327"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127216077503431050"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2127226422129275234"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2127249081286250833"
-    }
-   ]
-  },
-  {
-   "id": "c4135",
-   "headline_nl": "Japanse kroonprins Fumihito: er moet een pensioenleeftijd voor leden van het keizerlijk huis komen",
-   "summary_nl": "Kroonprins Fumihito, broer van keizer Naruhito en eerste in lijn voor de troon, vindt dat er een leeftijd moet komen waarop hij zich terugtrekt. Hij zei dit op de vooravond van zijn 61e verjaardag.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-11-30T04:41:26.916282+00:00",
-   "posted_at": "2026-11-30T01:25:20+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2127212351246201241"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127257668716781954"
     }
    ]
   }
