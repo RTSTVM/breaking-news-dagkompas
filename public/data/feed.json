@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:07:01.661589+00:00",
+ "generated": "2026-12-01T06:22:29.911921+00:00",
  "news": [
   {
    "id": "c5117",
@@ -44,6 +44,10 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2127640124699615457"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2127644893883314259"
     }
    ]
   },
@@ -63,6 +67,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127634111766348198"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127643559150956726"
     }
    ]
   },
@@ -200,6 +208,25 @@
     {
      "name": "STAT",
      "url": "https://x.com/statnews/status/2127606108684501136"
+    }
+   ]
+  },
+  {
+   "id": "c4987",
+   "headline_nl": "Groen licht in Australische Senaat voor vrijhandelsakkoord met EU",
+   "summary_nl": "De Groenen steunen het handelsakkoord van 10 miljard dollar, waardoor de Senaat het kan ratificeren. Europese tarieven op Australische zeevruchten, wijn en tarwe verdwijnen daarmee.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-01T06:22:29.911921+00:00",
+   "posted_at": "2026-12-01T00:45:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127564621024203047"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://x.com/SBSNews/status/2127643899975843874"
     }
    ]
   },
@@ -395,6 +422,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2127531735713775991"
+    }
+   ]
+  },
+  {
+   "id": "c4927",
+   "headline_nl": "Nvidia eist lijst met eindklanten van neoclouds als voorwaarde voor GPU-levering",
+   "summary_nl": "Neocloud-bedrijven zeggen dat Nvidia een lijst met eindklanten verlangt voordat het GPU's levert. Ook zou Nvidia een richtlijn hebben dat China-gebaseerde AI-bedrijven niet meer dan 51 procent van de klantenbasis van een neocloud mogen uitmaken.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-01T06:22:29.911921+00:00",
+   "posted_at": "2026-11-30T22:00:12+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2127523113122287998"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127643768597950717"
     }
    ]
   },
@@ -3294,56 +3340,6 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2127260839304384769"
-    }
-   ]
-  },
-  {
-   "id": "c4121",
-   "headline_nl": "Leonardo DiCaprio sloeg Cliff Booth-vervolg af; Fincher onthult oorspronkelijke rol",
-   "summary_nl": "Regisseur David Fincher onthult dat Leonardo DiCaprio's personage Rick Dalton al in het oorspronkelijke Cliff Booth-scenario was geschreven voordat de acteur weigerde terug te keren. Volgens een andere bron zou DiCaprio zijn afgehaakt nadat hij moest leren dat hij opvulling moest dragen voor het rol.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-11-30T00:21:57.815243+00:00",
-   "posted_at": "2026-11-30T00:10:45+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2127194880451477523"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127193579777065020"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127294438430941347"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127415797303984349"
-    }
-   ]
-  },
-  {
-   "id": "c4097",
-   "headline_nl": "Chili arresteert veertien Franse atleten om beschadiging archeologische site",
-   "summary_nl": "Chileense autoriteiten hebben veertien Franse atleten opgepakt. Ze worden ervan verdacht een archeologische vindplaats te hebben beschadigd.",
-   "rubriek": "Buitenland",
-   "score": 5.0,
-   "verified_at": "2026-11-30T07:45:06.629793+00:00",
-   "posted_at": "2026-11-29T22:16:35+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127164847892644302"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127301961473012038"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127347301018431500"
     }
    ]
   }
