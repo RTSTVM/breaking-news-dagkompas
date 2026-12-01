@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-01T14:53:33.732732+00:00",
+ "generated": "2026-12-01T14:58:52.995300+00:00",
  "articles": [
+  {
+   "id": "c5534",
+   "headline": "Eerste trailer Netflix-film 'The Take' met Denzel Washington en Pattinson",
+   "rubriek": "Cultuur en leven",
+   "lead": "Netflix heeft de eerste trailer uitgebracht van de heistfilm 'The Take' met Denzel Washington en Robert Pattinson. De thriller verschijnt op 15 januari 2027 op het platform.",
+   "body": "In 'The Take' speelt Pattinson Noah, een oud-kapitein van het leger die moeite heeft om zijn draai te vinden in het burgerleven. Meestersdief Christian Carter, gespeeld door Washington, haalt hem erbij voor een overval op de rijkste bank van Manhattan.\n\nEr zit één addertje in het plan. De vriendin van Noah, gespeeld door Daisy Edgar-Jones, werkt als baliemedewerker bij diezelfde bank. Volgens de officiële synopsis staan tijd en liefde op het spel. Noah moet uitzoeken wie hij kan vertrouwen als hij de overval wil overleven.\n\nDe film heeft een R-rating. Fernando Meirelles regisseert en produceert. Hij werd eerder genomineerd voor een Oscar en maakte voor Netflix 'The Two Popes'. Simon Kinberg schreef het script en produceert mee. Kinberg is bekend van 'Mr. & Mrs. Smith' en werd genomineerd voor een Oscar. Audrey Chon produceert mee voor Genre Films. Samson Mucke en Katia Washington zijn uitvoerend producent.\n\nOok Danai Gurira, Sean Harris, Moisés Arias en Justin Kirk spelen mee.\n\nNetflix kocht het script al in 2020, toen nog onder de titel 'Here Comes the Flood'. Jason Bateman was eerst geïnteresseerd om de film te maken en er zelf in te spelen. Meirelles nam later de regie over.\n\nDe trailer verschijnt ongeveer twee weken nadat bekend werd dat Pattinson de nieuwe James Bond wordt. Hij volgt Daniel Craig op in de versie van Denis Villeneuve, die nu onder Amazon MGM Studios valt.",
+   "published_at": "2026-12-01T14:06:24+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127766265926455503"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127776684862779419"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5534.jpg",
+    "credit": "TheWrap",
+    "credit_url": "https://www.thewrap.com/creative-content/movies/the-take-trailer-robert-pattinson-denzel-washington-netflix/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T14:58:46.292860+00:00"
+  },
   {
    "id": "c5472",
    "headline": "Nadal en Federer slaan samen balletje op tennisbaan op Mallorca",
@@ -1130,6 +1158,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T11:54:45.860855+00:00"
+  },
+  {
+   "id": "c5211",
+   "headline": "Cosmos Hub weer live na voorzorgspatch; kwetsbaarheid niet misbruikt",
+   "rubriek": "Tech",
+   "lead": "Cosmos Hub produceert weer blokken na een noodstop. Validators pasten een voorzorgspatch toe voor een kwetsbaarheid die niet is misbruikt. Het netwerk meldt dat het geld van gebruikers veilig is.",
+   "body": "Validators legden de blokproductie op 30 november rond 22:51 UTC stil. Ze wilden een beveiligingslek dichten voordat iemand er misbruik van kon maken. Daarvoor kwam noodupdate v29.2.0 uit.\n\nDe herstart stond gepland voor 1 december om 11:00 UTC. De blokproductie kon pas hervat worden zodra validators met samen minstens 67 procent van de stemkracht de patch hadden toegepast.\n\nDat is gelukt. Validators hebben de update doorgevoerd en het netwerk draait weer. Inmiddels is meer dan 90 procent van de stemkracht online, en dat percentage loopt nog op. Cosmos Hub benadrukt dat alle gebruikersfondsen veilig zijn.\n\nTijdens de stop schortte beurs Gemini de stortingen en opnames van ATOM op, de munt van Cosmos Hub.\n\nHet is de tweede keer in minder dan drie maanden dat Cosmos Hub vanwege een beveiligingskwestie stilvalt. In september werd Neutron getroffen door een exploit.",
+   "published_at": "2026-12-01T08:15:07+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2127677863143100899"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127775979766497749"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5211.jpg",
+    "credit": "Wu Blockchain (Colin Wu)",
+    "credit_url": "https://x.com/WuBlockchain/status/2127677863143100899",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T14:58:52.989023+00:00"
   },
   {
    "id": "c5214",
@@ -17761,78 +17817,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:17:30.518054+00:00"
-  },
-  {
-   "id": "c1429",
-   "headline": "Ruimtesonde-inslag op planetoïde bleek spectaculair; nieuwe missie onderzoekt schade",
-   "rubriek": "Tech",
-   "lead": "Vier jaar na de botsing van het NASA-ruimtevaartuig DART laten de eerste beelden van de Europese sonde Hera een krater zien die bijna zo groot is als de planetoïde Dimorphos zelf. De ruimtesteen tuimelt bovendien chaotisch door de ruimte.",
-   "body": "DART knalde op 26 september 2022 met ruim 6 kilometer per seconde op Dimorphos, een planetoïde van zo'n 151 meter breed. De botsing was een test: lukt het om een ruimtesteen van koers te brengen? Dat zou van pas komen als er ooit een gevaarlijk object op ramkoers met de aarde wordt ontdekt. Dimorphos vormde geen bedreiging.\n\nNu is de Europese ruimtevaartorganisatie ESA ter plaatse. De sonde Hera arriveerde de afgelopen weken bij het stelsel van Dimorphos en de grotere planetoïde Didymos, op 192 miljoen kilometer van de aarde. De beelden hebben een resolutie van 2,7 meter per pixel. Op de foto's is een inslaggebied te zien ter grootte van een stadion. Dimorphos is aan één kant afgeplat.\n\n\"De krater is bijna net zo groot als het hemellichaam zelf, dat is echt spectaculair\", zei planeetwetenschapper Sabina Raducan van het Hera-team. Volgens Patrick Michel, hoofdonderzoeker van de missie, heeft de inslag de planetoïde niet vernietigd. In het midden van de krater zit bovendien iets wat de wetenschappers nog niet begrijpen: een donkere, sigaarvormige plek.\n\nOok de beweging van Dimorphos is veranderd. Voor de inslag liet het hemellichaam steeds dezelfde kant aan Didymos zien, net als onze maan. Nu tuimelt het. Raducan vergelijkt het met een ton die van de trap rolt. Volgens Michel draait Dimorphos niet meer om één vaste as.\n\nDe baan veranderde al direct na de inslag. Dimorphos deed er voor de botsing 11 uur en 55 minuten over om rond Didymos te draaien, daarna ruim een halfuur minder. Hera moet onder meer de massa van Dimorphos bepalen, om te berekenen hoe effectief de duw was. Ook moet de sonde duidelijk maken of Dimorphos een massief blok is of een losse hoop stenen.\n\nOp de beelden zweeft een wolk van rotsblokken rond beide planetoïden, van tientallen centimeters tot meters groot. Dat bemoeilijkt de operatie. Een botsing met zo'n blok kan Hera of een van de twee cubesats fataal worden. \"Een volledige verrassing\", zei planeetwetenschapper Naomi Murdoch, die het een interessante ontdekking noemde, maar ook \"een nachtmerrie voor de missie\". Of de blokken uit de inslag stammen, kon zij nog niet zeggen.\n\nHera blijft minstens zes maanden in de buurt. De sonde vliegt dichterbij dan de huidige afstand van zo'n 30 kilometer en zet twee cubesats uit, kleine satellieten ter grootte van een schoenendoos. Een daarvan probeert op Dimorphos te landen. Projectmanager Ian Carnelli bereidt ondertussen een aanvraag voor om de missie te verlengen, zodat Hera na een rondreis langs twee andere planetoïden terugkeert naar Didymos.",
-   "published_at": "2026-11-25T17:30:11+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2125643224467321130"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2125664874814390371"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2125700570463756674"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2125725717199466556"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1429.jpg",
-    "credit": "NRC",
-    "credit_url": "https://www.nrc.nl/nieuws/2026/11/25/inslag-van-ruimtevaartuig-op-planetoide-had-een-spectaculair-effect-laat-een-missie-zien-die-vier-jaar-later-de-schade-komt-opnemen-a4942295?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261125",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:17:50.008470+00:00"
-  },
-  {
-   "id": "c1437",
-   "headline": "Barcelona wint ruim van Sabah in Champions League; Frenkie de Jong centrale verdediger",
-   "rubriek": "Sport",
-   "lead": "FC Barcelona heeft in de Champions League met 1-4 gewonnen van Sabah. Frenkie de Jong speelde in Bakoe opnieuw als centrale verdediger en verstuurde 69 passes, die allemaal aankwamen.",
-   "body": "Barcelona had in Azerbeidzjan een moeizame start. Sabah kreeg in het begin de beste kansen en raakte onder meer de lat. De Jong zette zijn eigen doelman in de openingsfase met een slordige terugspeelbal voor een lastig moment, maar dat liep goed af. Voor Barcelona was het met zo'n vierduizend kilometer de verste Europese uitwedstrijd ooit.\n\nGeleidelijk nam Barcelona het initiatief. Anthony Gordon opende voor rust de score en scoorde kort na de pauze opnieuw: 0-2. Daarna volgden treffers van Karim Adeyemi en Gabriel Jesus, die uit een corner scoorde. Invaller Joy-Lance Mickels bepaalde de eindstand op 1-4. Barcelona speelde zonder Lamine Yamal, die uit voorzorg niet in de selectie zat vanwege lichte klachten. Adeyemi nam zijn plek in.\n\nDe Jong ging na 65 minuten naar de kant. Hij gaf 51 passes op de eigen helft en 18 op de helft van de tegenstander, en geen enkele miste zijn doel. Spaanse media prijzen de Nederlander. Ze noemen hem een klassieke libero die de opbouw verzorgt en daarbij vaak Pedri zocht. Een van die media schrijft dat zijn rol geen experiment meer is.\n\nOok Barcelona-president Joan Laporta was eerder deze week lovend over De Jong. 'Hij komt uit de voetbalschool die ons onze identiteit geeft', zei hij. Trainer Hansi Flick prees na afloop Alejandro Balde, die volgens hem een uitstekende wedstrijd speelde. Het is volgens Flick niet makkelijk voor een speler met weinig speeltijd om zomaar in zo'n wedstrijd te komen.\n\nBij Sabah stond met Xander Severina een oud-speler van ADO Den Haag in de basis. Hij speelde een uur en beleefde zijn eerste basisplaats in de Champions League.\n\nBarcelona staat na vijf duels op twaalf punten en verloor eerder alleen van Paris Saint-Germain. Sabah heeft drie punten. Op 8 december komt Manchester City op bezoek in Barcelona. Eerst speelt Barcelona zondag in La Liga uit bij Deportivo de A Coruña en volgende week woensdag thuis tegen Atlético Madrid.",
-   "published_at": "2026-11-25T17:26:21+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2125642259093705063"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2125675464387625149"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2125674879408021693"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2125675357584216538"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1437.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/voetbal/6417770/teruglezen-psg-verliest-perfecte-score-na-penalty-malen.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:22:21.055402+00:00"
   }
  ]
 }

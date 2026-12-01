@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-01T14:41:18.450732+00:00",
+ "generated": "2026-12-01T14:57:08.575822+00:00",
  "news": [
+  {
+   "id": "c5534",
+   "headline_nl": "Eerste trailer Netflix-film 'The Take' met Denzel Washington en Pattinson",
+   "summary_nl": "Netflix heeft de eerste trailer van 'The Take' uitgebracht, met Denzel Washington en Robert Pattinson in de hoofdrollen.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.2,
+   "verified_at": "2026-12-01T14:57:08.575822+00:00",
+   "posted_at": "2026-12-01T14:06:24+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127766265926455503"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127776684862779419"
+    }
+   ]
+  },
   {
    "id": "c5472",
    "headline_nl": "Nadal en Federer slaan samen balletje op tennisbaan op Mallorca",
@@ -36,6 +55,10 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/WielerFlits/status/2127757242342764724"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2127776536015307237"
     }
    ]
   },
@@ -277,6 +300,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2127735605962719649"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2127776773223973185"
     }
    ]
   },
@@ -867,6 +894,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127726005569692083"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2127776519485628569"
+    }
+   ]
+  },
+  {
+   "id": "c5211",
+   "headline_nl": "Cosmos Hub weer live na voorzorgspatch; kwetsbaarheid niet misbruikt",
+   "summary_nl": "Validators hebben de patch toegepast en de blokproductie is hervat, met meer dan 90 procent van de stemkracht weer online. Cosmos Hub meldt dat gebruikersgeld veilig is.",
+   "rubriek": "Tech",
+   "score": 4.25,
+   "verified_at": "2026-12-01T14:57:08.575822+00:00",
+   "posted_at": "2026-12-01T08:15:07+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2127677863143100899"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127775979766497749"
     }
    ]
   },
@@ -3266,52 +3316,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127372462178382136"
-    }
-   ]
-  },
-  {
-   "id": "c4467",
-   "headline_nl": "Seixas in gesprek met meerdere ploegen; Red Bull-Bora houdt deur open",
-   "summary_nl": "Paul Seixas staat centraal in een grote transferstrijd in het wielrennen. Ploegleider Ralph Denk van Red Bull-Bora-Hansgrohe zegt dat zijn ploeg aan tafel komt als Seixas interesse toont.",
-   "rubriek": "Sport",
-   "score": 2.6,
-   "verified_at": "2026-11-30T21:25:07.215015+00:00",
-   "posted_at": "2026-11-30T11:59:49+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2127372024171610615"
-    },
-    {
-     "name": "Daniel Benson",
-     "url": "https://x.com/dnlbenson/status/2127509248422580505"
-    }
-   ]
-  },
-  {
-   "id": "c4466",
-   "headline_nl": "Cristiano Ronaldo Jr traint voor het eerst mee met het eerste elftal van Al Nassr",
-   "summary_nl": "De zoon van Cristiano Ronaldo heeft zijn eerste trainingssessie met het eerste elftal van Al Nassr afgerond. Trainer Ange Postecoglou wil jonge spelers integreren.",
-   "rubriek": "Sport",
-   "score": 3.0,
-   "verified_at": "2026-11-30T12:49:50.092145+00:00",
-   "posted_at": "2026-11-30T11:59:41+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127371988666905075"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127379841595146318"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127393856425468383"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127390456783032449"
     }
    ]
   }
