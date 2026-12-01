@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:39:05.457263+00:00",
+ "generated": "2026-12-01T18:44:20.967763+00:00",
  "articles": [
   {
    "id": "c5750",
@@ -416,6 +416,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T15:50:28.235883+00:00"
+  },
+  {
+   "id": "c5612",
+   "headline": "Nvidia en Cerebras werken samen; aandeel Cerebras stijgt 19 procent",
+   "rubriek": "Tech",
+   "lead": "Nvidia en chipbouwer Cerebras starten een meerjarige samenwerking om AI-agents sneller te maken. Het aandeel Cerebras schoot daarop dinsdag ruim 19 procent omhoog.",
+   "body": "De twee bedrijven richten zich op ontwikkelaars en op de inferencemarkt, waar getrainde AI-modellen daadwerkelijk worden gebruikt. Het doel is agentachtig werk binnen AI-systemen te versnellen, zodat agents productiever zijn en sneller reageren. Nvidia en Cerebras zijn eigenlijk concurrenten.\n\nIn de eerste stap neemt Nvidia het verwerken van prompts voor zijn rekening. Het systeem gebruikt daarvoor GB300 NVL72-systemen. Cerebras genereert de tokens met zijn CS-3-systemen. Nvidia's opensourcesoftware Dynamo coördineert dat proces. Datacenterbeheerders kunnen de grafische processors van Nvidia volgens een gezamenlijk persbericht flexibel inzetten, afhankelijk van de vraag.\n\nDe gecombineerde oplossing komt dit jaar beschikbaar via Cerebras Cloud en wordt al in datacenters ingezet. Cerebras wil volgend jaar Nvidia's Vera Rubin-chips en zijn eigen CS-4- en CS-5-systemen in het ontwerp opnemen. Het bedrijf onderzoekt ook koppelingen met andere Nvidia-infrastructuur.\n\n\"Agents drijven de vraag naar snellere en nieuwe inferencetaken op\", zegt Ian Buck, vicepresident hyperscale en high-performance computing bij Nvidia. Volgens hem biedt de oplossing inferentie met lange context en extreem lage vertraging, wat de kansen voor agentdiensten vergroot. Cerebras-medeoprichter en technisch directeur Sean Lie stelt dat elke nieuwe generatie modellen de vorm van inference verandert. Volgens hem profiteert het hele ecosysteem als ontwikkelaars beide architecturen in hetzelfde systeem kunnen inzetten.\n\nIn het persbericht noemen de bedrijven mogelijke toepassingen in wetenschappelijk onderzoek, e-commerce en retail, financieel onderzoek en softwareontwikkeling.\n\nHet aandeel Nvidia won dinsdag zo'n 3 procent. Die dag begon ook de conferentie GTC DC van het bedrijf, waar Buck de keynote zou geven. Cerebras maakte vorige maand een clouddeal met Microsoft bekend, naast bestaande afspraken met onder meer Amazon en Oracle. Het bedrijf ging in mei van dit jaar naar de beurs. De koers zakte de afgelopen weken onder de beursintroductieprijs.",
+   "published_at": "2026-12-01T15:30:00+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127787306795090250"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127832523950465054"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5612.png",
+    "credit": "Decrypt",
+    "credit_url": "https://x.com/DecryptMedia/status/2127787306795090250",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-01T18:44:20.959460+00:00"
   },
   {
    "id": "c5592",
@@ -17671,46 +17699,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T09:09:05.586937+00:00"
-  },
-  {
-   "id": "c1732",
-   "headline": "Trump en Rutte roepen Rusland op oorlog in Oekraïne niet uit te breiden",
-   "rubriek": "Buitenland",
-   "lead": "Donald Trump en NAVO-chef Mark Rutte roepen Rusland op niets te doen wat de oorlog in Oekraïne verder laat uitbreiden. Dat staat in een gezamenlijke verklaring na hun overleg in Florida.",
-   "body": "De twee ontmoetten elkaar woensdagavond lokale tijd achter gesloten deuren in Mar-a-Lago, het resort van de Amerikaanse president. In hun verklaring benadrukken ze dat Rusland acties moet vermijden die de oorlog, bewust of onbewust, kunnen laten escaleren. Ook moet het conflict zo snel mogelijk op vreedzame wijze worden beëindigd.\n\nBehalve over Oekraïne spraken Trump en Rutte over hogere defensie-uitgaven en over investeringen in de Verenigde Staten en andere NAVO-landen. Ook de oorlog met Iran kwam aan bod. Wat daarover precies is besproken, staat niet in de verklaring. Trump bekritiseerde NAVO-lidstaten eerder vaker om hun uitgaven aan defensie. Hun steun aan zijn oorlog tegen Iran noemde hij ontoereikend.\n\nDe ontmoeting volgt op Trumps gesprekken met de Russische president Vladimir Poetin en de Chinese leider Xi Jinping, vorige week in Azië. Trump noemde beiden zijn vriend. Democratische politici in de VS en Europese bondgenoten reageerden fel. De Europeanen willen worden betrokken bij de door Washington gesteunde onderhandelingen over een einde aan de oorlog.\n\nVoorafgaand aan de ontmoeting verdedigde Rutte Trumps aanpak in het programma Fox & Friends. Volgens hem stelt de president Poetin op de proef om te zien of die echt wil onderhandelen. Rutte vindt dat de druk op Rusland moet blijven oplopen: hij denkt dat dit werkt. Dat grote kernmachten elkaar ontmoeten, noemde hij normaal.\n\nRutte zei ook dat Oekraïne veiligheidsgaranties nodig heeft na een vredesakkoord of een langdurig staakt-het-vuren. Tot die tijd moet het land genoeg middelen krijgen om door te vechten en de druk op Rusland hoog te houden.\n\nIntussen is het luchtruim van onder meer Polen de afgelopen weken geschonden door drones. Warschau wijst Rusland aan als schuldige. Polen wil binnenkort een vliegverbod instellen aan de grens met Oekraïne.",
-   "published_at": "2026-11-26T03:50:28+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2125799321920500040"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2125814584934043716"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2125815877052338543"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2125858017665015862"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1732.jpg",
-    "credit": "NRC",
-    "credit_url": "https://www.nrc.nl/nieuws/2026/11/26/trump-en-rutte-roepen-rusland-op-de-oorlog-in-oekraine-niet-verder-uit-te-breiden-a4942340?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261126",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_1_051414.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_1_051414.jpg",
-    "duration_s": 33
-   },
-   "version": 2,
-   "written_at": "2026-11-26T09:09:20.563742+00:00"
   }
  ]
 }
