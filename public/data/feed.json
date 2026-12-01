@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:43:35.301942+00:00",
+ "generated": "2026-11-30T23:58:56.346031+00:00",
  "news": [
   {
    "id": "c4950",
@@ -116,6 +116,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127526893247225941"
+    }
+   ]
+  },
+  {
+   "id": "c4916",
+   "headline_nl": "Patholoog Thomas Noguchi, 'lijkschouwer van de sterren', op 99-jarige leeftijd overleden",
+   "summary_nl": "Dr. Thomas Noguchi, de omstreden patholoog die bekendstond als 'coroner to the stars', is overleden op 99-jarige leeftijd. Hij werkte jarenlang aan de onderzoeken naar overlijdens van beroemdheden in Los Angeles.",
+   "rubriek": "Cultuur en leven",
+   "score": 5.0,
+   "verified_at": "2026-11-30T23:58:56.346031+00:00",
+   "posted_at": "2026-11-30T21:47:23+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127519890248778116"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127525200447394262"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127549486511862076"
     }
    ]
   },
@@ -238,6 +261,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2127538216274104588"
+    }
+   ]
+  },
+  {
+   "id": "c4850",
+   "headline_nl": "Ebola-uitbraak in oostelijk Congo eist meer dan 6.000 levens",
+   "summary_nl": "De Ebola-uitbraak in het oosten van Congo heeft meer dan 6.000 doden geëist. Zorgverleners worden aangevallen en er verspreidt zich veel desinformatie.",
+   "rubriek": "Buitenland",
+   "score": 7.1,
+   "verified_at": "2026-11-30T23:58:56.346031+00:00",
+   "posted_at": "2026-11-30T19:54:02+00:00",
+   "sources": [
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2127491365072244742"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127548826374521189"
     }
    ]
   },
@@ -716,6 +758,25 @@
    ]
   },
   {
+   "id": "c4582",
+   "headline_nl": "UEFA: Marseille speelt volgende Europa League-thuiswedstrijd achter gesloten deuren",
+   "summary_nl": "UEFA heeft bepaald dat Marseille zijn volgende thuiswedstrijd in de Europa League tegen Celta Vigo zonder publiek moet spelen. Twaalf Bulgaarse supporters raakten gewond tijdens het duel met Levski Sofia.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-11-30T23:58:56.346031+00:00",
+   "posted_at": "2026-11-30T14:31:35+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127410215419097095"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127545773944414352"
+    }
+   ]
+  },
+  {
    "id": "c4579",
    "headline_nl": "Lagarde: ECB houdt rente ongewijzigd en ziet inflatie oplopen door energieprijzen",
    "summary_nl": "Lagarde zegt in het Europees Parlement dat de ECB de rente ongewijzigd heeft gelaten na verhogingen in juni en september. Zij waarschuwt dat de inflatie stijgt door aanhoudende energieprijzen en dat de risico's onzeker blijven.",
@@ -804,6 +865,29 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2127421185361096810"
+    }
+   ]
+  },
+  {
+   "id": "c4591",
+   "headline_nl": "Zoon van John Wayne reageert op plan om naam van luchthaven te schrappen",
+   "summary_nl": "Orange County overweegt de naam van John Wayne van de luchthaven te halen. De zoon van de acteur heeft inmiddels op dat plan gereageerd.",
+   "rubriek": "Buitenland",
+   "score": 2.95,
+   "verified_at": "2026-11-30T23:58:56.346031+00:00",
+   "posted_at": "2026-11-30T14:19:18+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127407123101352311"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127478490291449956"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127547654473236704"
     }
    ]
   },
@@ -904,6 +988,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2127414553697022398"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127547755761414635"
     }
    ]
   },
@@ -2571,8 +2659,8 @@
   },
   {
    "id": "c4143",
-   "headline_nl": "Kim Jong Un gaat op staatsbezoek bij Xi Jinping in China",
-   "summary_nl": "Noord-Korea bevestigt het staatsbezoek van Kim Jong Un aan China en Xi Jinping. Er doen geruchten de ronde over een mogelijke ontmoeting met Trump.",
+   "headline_nl": "Kim Jong Un vertrekt per privétrein naar China voor staatsbezoek aan Xi Jinping",
+   "summary_nl": "Kim Jong Un is per privétrein uit Pyongyang vertrokken voor een staatsbezoek aan China op uitnodiging van Xi Jinping, meldt de Noord-Koreaanse nieuwsdienst KCNA. Het bezoek is het nieuwste teken van nauwere banden tussen beide landen.",
    "rubriek": "Buitenland",
    "score": 6.55,
    "verified_at": "2026-11-30T01:53:27.170127+00:00",
@@ -3288,94 +3376,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127133742154006970"
-    }
-   ]
-  },
-  {
-   "id": "c3991",
-   "headline_nl": "Kluivert scoort en krijgt rood bij zege Bournemouth",
-   "summary_nl": "Kluivert was de matchwinner in de zege van Bournemouth, maar kreeg daarna ook een rode kaart. Zijn optreden geeft de zegereeks van de club een nieuwe dimensie.",
-   "rubriek": "Sport",
-   "score": 4.55,
-   "verified_at": "2026-11-29T17:26:14.063462+00:00",
-   "posted_at": "2026-11-29T16:06:55+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127071821132447951"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127085539626991748"
-    }
-   ]
-  },
-  {
-   "id": "c3977",
-   "headline_nl": "Twee doden bij onrust in Bangladesh nadat Hasina terugkeer uit ballingschap aankondigt",
-   "summary_nl": "Bij onrust in Bangladesh zijn twee mensen om het leven gekomen, nadat oud-premier Sheikh Hasina heeft aangekondigd een einde te maken aan haar ballingschap. De spanningen in het land lopen hierdoor verder op.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-11-29T19:46:14.279234+00:00",
-   "posted_at": "2026-11-29T15:53:41+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2127068489521250370"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127124217413910952"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127172013550706891"
-    }
-   ]
-  },
-  {
-   "id": "c3980",
-   "headline_nl": "Cherki ontbreekt bij Manchester City tegen Arsenal",
-   "summary_nl": "Rayan Cherki zit niet in de selectie van Manchester City voor het duel met Arsenal, meldt Fabrizio Romano. Trainer Enzo Maresca zegt dat de afwezigheid alleen voor deze wedstrijd geldt.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-11-29T16:55:26.894434+00:00",
-   "posted_at": "2026-11-29T15:47:22+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127066898877784380"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127080872008392835"
-    }
-   ]
-  },
-  {
-   "id": "c3969",
-   "headline_nl": "City dient formele klacht in bij Pro:Ref over vijf incidenten bij 2-2 tegen Arsenal",
-   "summary_nl": "Manchester City heeft maandag in een formele brief aan Pro:Ref klachten ingediend over vijf afzonderlijke incidenten uit het gelijkspel bij Arsenal. De club eist uitleg over de scheidsrechterlijke beslissingen.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-11-29T16:55:26.894434+00:00",
-   "posted_at": "2026-11-29T15:25:50+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127062569227563495"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127061481984500101"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2127079320539607248"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2127078821509878040"
     }
    ]
   }
