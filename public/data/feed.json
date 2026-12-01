@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:15:41.225805+00:00",
+ "generated": "2026-12-01T01:31:15.259646+00:00",
  "news": [
   {
    "id": "c4990",
@@ -109,6 +109,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2127567044002422956"
+    }
+   ]
+  },
+  {
+   "id": "c4931",
+   "headline_nl": "Knicks gaan niet op bezoek bij Trump in het Witte Huis",
+   "summary_nl": "De basketbalploeg New York Knicks heeft besloten geen Witte Huis-bezoek te brengen aan president Trump. Eigenaren van het team reageren verdeeld op die keuze, meldt Deadline.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-01T01:31:15.259646+00:00",
+   "posted_at": "2026-11-30T22:15:34+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127526979155251570"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127573599506800942"
     }
    ]
   },
@@ -330,6 +349,29 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2127538216274104588"
+    }
+   ]
+  },
+  {
+   "id": "c4841",
+   "headline_nl": "Canada teleurgesteld na verplaatsing sportevenementen om beperkingen voor Russische atleten",
+   "summary_nl": "Internationale sportevenementen worden verplaatst vanwege de beperkingen voor Russische atleten. Canada reageert teleurgesteld op het besluit.",
+   "rubriek": "Sport",
+   "score": 4.25,
+   "verified_at": "2026-12-01T01:31:15.259646+00:00",
+   "posted_at": "2026-11-30T19:55:11+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127491654214979914"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2127570400615993531"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2127570338347380920"
     }
    ]
   },
@@ -2782,8 +2824,8 @@
   },
   {
    "id": "c4143",
-   "headline_nl": "Kim Jong Un vertrekt per privétrein naar China voor staatsbezoek aan Xi Jinping",
-   "summary_nl": "Kim Jong Un is per privétrein uit Pyongyang vertrokken voor een staatsbezoek aan China op uitnodiging van Xi Jinping, meldt de Noord-Koreaanse nieuwsdienst KCNA. Het bezoek is het nieuwste teken van nauwere banden tussen beide landen.",
+   "headline_nl": "Kim Jong Un in China voor gesprekken met Xi Jinping",
+   "summary_nl": "Noord-Koreaans leider Kim Jong Un is in China aangekomen voor gesprekken met Xi Jinping. Het bezoek is een staatsbezoek waarbij de betrekkingen tussen beide landen centraal staan.",
    "rubriek": "Buitenland",
    "score": 6.55,
    "verified_at": "2026-11-30T01:53:27.170127+00:00",
@@ -3338,52 +3380,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127179069594673644"
-    }
-   ]
-  },
-  {
-   "id": "c4026",
-   "headline_nl": "Malen scoort bij 4-0 zege Roma op Monza; hielblessure valt mee",
-   "summary_nl": "Donyell Malen scoorde bij de 4-0 zege van AS Roma op Monza en brak daarmee een 66 jaar oud record. Volgens Gasperini is zijn blessure aan de hiel niet ernstig en heeft hij naar verwachting maar enkele dagen nodig om te herstellen.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-11-29T19:15:07.052934+00:00",
-   "posted_at": "2026-11-29T17:28:28+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2127092341085512109"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127114839269265605"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2127114603268014114"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127119141471732110"
-    }
-   ]
-  },
-  {
-   "id": "c4020",
-   "headline_nl": "Kevin McHale reageert op MAGA-ophef over Macy's-optreden",
-   "summary_nl": "Acteur Kevin McHale reageert op de MAGA-ophef na zijn optreden in de Macy's Thanksgiving Parade. Hij noemt de critici 'losers'.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-11-30T01:53:27.170127+00:00",
-   "posted_at": "2026-11-29T17:13:30+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127088574042722452"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2127217735629197419"
     }
    ]
   }
