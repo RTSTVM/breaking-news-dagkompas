@@ -206,6 +206,7 @@ function Footer() {
     <Link to="/info/$slug" params={{ slug: "over-ons" }}>Over ons</Link><span aria-hidden="true">·</span>
     <Link to="/info/$slug" params={{ slug: "verificatie" }}>Zo werkt verificatie</Link><span aria-hidden="true">·</span>
     <Link to="/info/$slug" params={{ slug: "contact" }}>Contact</Link><span aria-hidden="true">·</span>
+    <Link to="/info/$slug" params={{ slug: "melden" }}>Foto of bericht melden</Link><span aria-hidden="true">·</span>
     <Link to="/info/$slug" params={{ slug: "privacy" }}>Privacy</Link>
   </div></footer>;
 }
@@ -304,6 +305,13 @@ export function PublicVideos() {
 }
 
 const INFO: Record<string, { title: string; text: ReactNode }> = {
+  "melden": { title: "Foto of bericht melden", text: <>
+    <p>Breaking News gebruikt bij berichten foto's van de bronnen en van stockbeeldbanken, altijd met bronvermelding. Bent u de maker of rechthebbende van een foto op deze site en wilt u dat wij die aanpassen of verwijderen, of klopt er iets niet in een bericht? Laat het ons dan weten.</p>
+    <h2>Wat u ons stuurt</h2>
+    <p>Mail naar <a href="mailto:info@ondernemerstv.nl">info@ondernemerstv.nl</a> en vermeld de link (URL) naar het bericht of de video, om welke foto of welk beeld het gaat, en waarom u daar rechten op heeft of wat er niet klopt.</p>
+    <h2>Wat wij doen</h2>
+    <p>Wij lezen elke melding en nemen contact met u op als er vragen zijn. Blijkt de melding terecht, dan passen wij de foto of het bericht aan of halen wij het weg.</p>
+  </> },
   "over-ons": { title: "Over Breaking News", text: <>
     <p>Breaking News is een Nederlandstalig nieuwsprogramma en nieuwssite van TV Media Partners, de organisatie achter Ondernemers TV. Elke dag brengen we het belangrijkste nieuws uit binnen- en buitenland, economie, tech, sport en cultuur, als artikel en als korte video.</p>
     <h2>Gemaakt met AI</h2>
