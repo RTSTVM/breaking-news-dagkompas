@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T05:05:22.472209+00:00",
+ "generated": "2026-12-01T05:20:33.504295+00:00",
  "news": [
   {
    "id": "c5056",
@@ -17,6 +17,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2127611043014717922"
+    }
+   ]
+  },
+  {
+   "id": "c5035",
+   "headline_nl": "VS voert opnieuw aanval uit op vermeende drugsboot in Caribisch gebied: zes doden",
+   "summary_nl": "Het Amerikaanse leger heeft opnieuw een boot aangevallen die werd verdacht van drugssmokkel in het Caribisch gebied. Bij de aanval kwamen zes mensen om het leven.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-01T05:20:33.504295+00:00",
+   "posted_at": "2026-12-01T02:33:12+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2127591818514591948"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127629116396429536"
     }
    ]
   },
@@ -59,6 +78,25 @@
    ]
   },
   {
+   "id": "c4997",
+   "headline_nl": "Greens worden voor het eerst officiële oppositie in Australische deelstaat Victoria",
+   "summary_nl": "De Greens zijn in de deelstaat Victoria officieel oppositiepartij geworden, voor het eerst in de geschiedenis. Daarmee nemen zij de rol van hoofdoppositie over.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-01T05:20:33.504295+00:00",
+   "posted_at": "2026-12-01T01:00:12+00:00",
+   "sources": [
+    {
+     "name": "SBS News",
+     "url": "https://x.com/SBSNews/status/2127568413950095749"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127630336410505219"
+    }
+   ]
+  },
+  {
    "id": "c4990",
    "headline_nl": "Sara Brenner wordt waarnemend hoofd van de Amerikaanse FDA",
    "summary_nl": "Gezondheidsminister Robert F. Kennedy Jr. heeft maandagavond aangekondigd dat Sara Brenner tijdelijk de leiding over de Food and Drug Administration overneemt. De FDA houdt toezicht op geneesmiddelen en voedsel in de Verenigde Staten.",
@@ -83,8 +121,8 @@
   },
   {
    "id": "c4985",
-   "headline_nl": "Zuid-Koreaanse export stijgt flink in november door vraag naar chips",
-   "summary_nl": "De Zuid-Koreaanse export is in november opnieuw sterk gestegen, vooral dankzij de wereldwijde vraag naar halfgeleiders. Tegelijk groeit de zorg over de houdbaarheid van de investeringen in AI.",
+   "headline_nl": "Zuid-Koreaanse export passeert 1.000 miljard dollar per jaar door chipboom",
+   "summary_nl": "Zuid-Korea is het vierde land dat jaarlijks meer dan 1.000 miljard dollar aan export haalt. Chipexport steeg in november met 265 procent naar 63 miljard dollar.",
    "rubriek": "Economie",
    "score": 4.55,
    "verified_at": "2026-12-01T04:34:53.328809+00:00",
@@ -97,6 +135,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2127617269727412521"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127629552889254193"
     }
    ]
   },
@@ -3318,48 +3360,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127324900746531055"
-    }
-   ]
-  },
-  {
-   "id": "c4074",
-   "headline_nl": "Code geel door dichte mist in westen van Nederland tot maandagochtend",
-   "summary_nl": "Het KNMI heeft voor het westen van het land code geel afgegeven vanwege dichte mist. De waarschuwing geldt tot en met maandagochtend.",
-   "rubriek": "Binnenland",
-   "score": 4.85,
-   "verified_at": "2026-11-29T23:36:12.134367+00:00",
-   "posted_at": "2026-11-29T20:41:37+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127140948027097486"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127179621162488215"
-    }
-   ]
-  },
-  {
-   "id": "c4071",
-   "headline_nl": "Liberale Jess Wilson beëdigd als premier van Victoria na historische Labor-nederlaag",
-   "summary_nl": "Jess Wilson (36) is beëdigd als 51e premier van Victoria en de eerste vrouwelijke liberale premier van de staat. Ze is daarnaast benoemd tot minister van Financiën en is de jongste premier sinds de federatie.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-11-30T01:07:50.682313+00:00",
-   "posted_at": "2026-11-29T20:20:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127135545583104165"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://x.com/SBSNews/status/2127206014780953057"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://x.com/SBSNews/status/2127270272466133126"
     }
    ]
   }
