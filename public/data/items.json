@@ -1,4 +1,117 @@
 {
  "date": "2026-12-01",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c4865",
+   "headline_nl": "VS waarschuwt bedrijven voor 'aanzienlijke verslechtering' van het zakelijk klimaat in China",
+   "summary_nl": "De Amerikaanse regering heeft Amerikaanse bedrijven gewaarschuwd voor een verslechterend ondernemingsklimaat in China. Dat komt na nieuwe Amerikaanse heffingen en spanningen rond Nvidia, en vergroot het risico op Chinese tegenmaatregelen.",
+   "rubriek": "Economie",
+   "score": 6.15,
+   "chosen_at": "2026-12-01T09:12:45.483544+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127500473880006948",
+     "posted_at": "2026-11-30T20:30:14+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127535247768080522",
+     "posted_at": "2026-11-30T22:48:25+00:00"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127582755185738043",
+     "posted_at": "2026-12-01T01:57:12+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127606142293479608",
+     "posted_at": "2026-12-01T03:30:07+00:00"
+    }
+   ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c5035",
+   "headline_nl": "VS voert opnieuw aanval uit op vermeende drugsboot in Caribisch gebied: zes doden",
+   "summary_nl": "Het Amerikaanse leger heeft opnieuw een boot aangevallen die werd verdacht van drugssmokkel in het Caribisch gebied. Bij de aanval kwamen zes mensen om het leven.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "chosen_at": "2026-12-01T09:12:45.483544+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2127591818514591948",
+     "posted_at": "2026-12-01T02:33:12+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127629116396429536",
+     "posted_at": "2026-12-01T05:01:25+00:00"
+    }
+   ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c5089",
+   "headline_nl": "Storing Blankenburgverbinding opgelost; A24 weer open in beide richtingen",
+   "summary_nl": "De technische storing bij de Blankenburgverbinding is opgelost en de weg is in beide richtingen weer vrijgegeven. Omrijden is niet meer nodig.",
+   "rubriek": "Binnenland",
+   "score": 6.15,
+   "chosen_at": "2026-12-01T09:12:45.483544+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2127631635801612405",
+     "posted_at": "2026-12-01T05:11:26+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127634111766348198",
+     "posted_at": "2026-12-01T05:21:16+00:00"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2127643559150956726",
+     "posted_at": "2026-12-01T05:58:48+00:00"
+    },
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2127689179601715209",
+     "posted_at": "2026-12-01T09:00:05+00:00"
+    }
+   ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c5143",
+   "headline_nl": "Inflatie zakt naar 3,4 procent door minder sterke stijging energieprijzen",
+   "summary_nl": "De inflatie is afgezwakt naar 3,4 procent, mede doordat energieprijzen minder hard stijgen. Het is een verdere daling ten opzichte van de vorige meting.",
+   "rubriek": "Economie",
+   "score": 6.4,
+   "chosen_at": "2026-12-01T09:12:45.483544+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127651701167366518",
+     "posted_at": "2026-12-01T06:31:10+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2127681020753269053",
+     "posted_at": "2026-12-01T08:27:40+00:00"
+    }
+   ]
+  }
+ ]
 }
