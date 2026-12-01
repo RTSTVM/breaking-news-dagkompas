@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-01T11:16:54.976001+00:00",
+ "generated": "2026-12-01T11:32:29.763331+00:00",
  "news": [
+  {
+   "id": "c5368",
+   "headline_nl": "Willem Dafoe wordt jury-voorzitter van de Berlinale in 2027",
+   "summary_nl": "Acteur Willem Dafoe wordt voorzitter van de internationale competitiejury op het filmfestival van Berlijn in 2027. Hij bezoekt het festival al sinds 1986.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.3,
+   "verified_at": "2026-12-01T11:32:29.763331+00:00",
+   "posted_at": "2026-12-01T11:10:00+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127722734130287061"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2127721872733462708"
+    }
+   ]
+  },
   {
    "id": "c5338",
    "headline_nl": "Dronken bestuurder die Johnny Gaudreau doodreed bekent schuld",
@@ -259,8 +278,8 @@
   },
   {
    "id": "c5239",
-   "headline_nl": "Kenianen schrijven in voor Dangote-aandelen voor 8,5 miljard via NSE",
-   "summary_nl": "Kenianen hebben via de Nairobi Securities Exchange voor ongeveer 8,5 miljard ingeschreven op aandelen van Dangote. Het gaat om een grote belangstelling voor het aandelenaanbod.",
+   "headline_nl": "Dangote start beursnotering raffinaderij met bijzonder dividend van 1,5 miljard dollar",
+   "summary_nl": "Dangote is begonnen met de beursnotering van zijn raffinaderij van 48 miljard dollar en kondigde een bijzonder dividend van ongeveer 1,5 miljard dollar aan voor kleine beleggers. Kenianen kunnen via de NSE inschrijven op de aandelen.",
    "rubriek": "Economie",
    "score": 4.35,
    "verified_at": "2026-12-01T10:29:45.288197+00:00",
@@ -273,6 +292,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127706780931084341"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127720720432070866"
     }
    ]
   },
@@ -334,6 +357,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127718491348197637"
+    }
+   ]
+  },
+  {
+   "id": "c5169",
+   "headline_nl": "Franse moeder veroordeeld tot 16 jaar cel om IS-propaganda",
+   "summary_nl": "Een Parijse rechtbank heeft Emilie König veroordeeld tot 16 jaar gevangenisstraf. Zij wordt ervan beschuldigd andere vrouwen te hebben aangezet zich bij de jihadistische groep Islamitische Staat aan te sluiten.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-01T11:32:29.763331+00:00",
+   "posted_at": "2026-12-01T07:16:12+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127663033929379975"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127723726615543976"
     }
    ]
   },
@@ -510,6 +552,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2127706654103732635"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127721248960475605"
     }
    ]
   },
@@ -3242,48 +3288,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127330843727196367"
-    }
-   ]
-  },
-  {
-   "id": "c4310",
-   "headline_nl": "Wout van Aert gaat dit seizoen negen keer veldrijden, met apotheose op BK en WK",
-   "summary_nl": "Wout van Aert komt dit veldrijdseizoen negen keer aan de start. Het programma sluit af met het Belgisch kampioenschap en het wereldkampioenschap.",
-   "rubriek": "Sport",
-   "score": 4.95,
-   "verified_at": "2026-11-30T09:02:34.198985+00:00",
-   "posted_at": "2026-11-30T08:25:51+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2127318176123773322"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127322047109853362"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2127326920769429535"
-    }
-   ]
-  },
-  {
-   "id": "c4295",
-   "headline_nl": "Amazon presenteert AI-tekstverwerker en spreadsheetapps om Microsoft uit te dagen",
-   "summary_nl": "Amazon heeft nieuwe AI-aangedreven tekstverwerk- en spreadsheetapps onthuld. Daarmee komt het bedrijf rechtstreeks in concurrentie met Microsoft Office.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-11-30T09:02:34.198985+00:00",
-   "posted_at": "2026-11-30T08:13:03+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127314954747265186"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127324285886722445"
     }
    ]
   }
