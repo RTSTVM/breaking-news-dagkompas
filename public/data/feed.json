@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T02:02:02.722728+00:00",
+ "generated": "2026-12-01T02:17:19.454341+00:00",
  "news": [
   {
    "id": "c4990",
@@ -250,6 +250,25 @@
    ]
   },
   {
+   "id": "c4918",
+   "headline_nl": "Spaanse filmsector reageert op verkiezingszege van rechtse partijen",
+   "summary_nl": "De Spaanse filmindustrie reageert op de verkiezingszege van rechtse partijen. Zorgen en onzekerheid over het toekomstige cultuurbeleid spelen daarbij een rol.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-01T02:17:19.454341+00:00",
+   "posted_at": "2026-11-30T21:38:42+00:00",
+   "sources": [
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2127517704966074620"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127583531526185096"
+    }
+   ]
+  },
+  {
    "id": "c4917",
    "headline_nl": "Charles Tremblay vertrekt bij TIFF: The Market na de eerste editie",
    "summary_nl": "Charles Tremblay verlaat TIFF: The Market na de eerste editie van het evenement. Het gaat om nieuws uit de filmindustrie met beperkte maatschappelijke impact.",
@@ -284,6 +303,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2127535247768080522"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127582755185738043"
     }
    ]
   },
@@ -3353,29 +3376,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127111021265387894"
-    }
-   ]
-  },
-  {
-   "id": "c4035",
-   "headline_nl": "Frenkie de Jong opnieuw geblesseerd, bevestigt Hansi Flick",
-   "summary_nl": "Barcelona-trainer Hansi Flick bevestigt dat Frenkie de Jong opnieuw een kwetsuur heeft aan zijn kuit en waarschijnlijk weer uitvalt. De Nederlandse middenvelder kampt daarmee opnieuw met blessureleed.",
-   "rubriek": "Sport",
-   "score": 5.6,
-   "verified_at": "2026-11-29T18:28:25.222398+00:00",
-   "posted_at": "2026-11-29T17:48:20+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127097340389376132"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127105148959043859"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127106178513616930"
     }
    ]
   }
