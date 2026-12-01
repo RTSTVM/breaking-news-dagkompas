@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:47:40.891041+00:00",
+ "generated": "2026-12-01T23:03:09.108388+00:00",
  "news": [
   {
    "id": "c5939",
@@ -25,6 +25,25 @@
    ]
   },
   {
+   "id": "c5936",
+   "headline_nl": "Lutnick weigert te verschijnen voor Senaatscommissie; senator dreigt met dagvaarding",
+   "summary_nl": "Handelsminister Howard Lutnick weigert te verschijnen bij een geplande hoorzitting van de Senaatscommissie voor Banken. Een belangrijke senator zegt dat hij mogelijk gedagvaard wordt.",
+   "rubriek": "Tech",
+   "score": 6.2,
+   "verified_at": "2026-12-01T23:03:09.108388+00:00",
+   "posted_at": "2026-12-01T22:12:34+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127888615682285981"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127898076324995142"
+    }
+   ]
+  },
+  {
    "id": "c5931",
    "headline_nl": "Orange County stemt voor verwijdering van John Wayne uit naam luchthaven",
    "summary_nl": "De toezichthouders van Orange County stemmen ervoor om de naam van John Wayne van de luchthaven te halen. Het voorstel gaat verder in het proces.",
@@ -44,6 +63,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2127887892231983191"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127899535586312596"
     }
    ]
   },
@@ -136,6 +159,10 @@
     {
      "name": "Eleanor Terrett",
      "url": "https://x.com/EleanorTerrett/status/2127881919304212513"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127896822202941497"
     }
    ]
   },
@@ -2277,6 +2304,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127795907509023136"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127899817745756414"
     }
    ]
   },
@@ -2585,8 +2616,8 @@
   },
   {
    "id": "c5067",
-   "headline_nl": "Netanyahu roept op tot betoging in Knesset tegen regering met Eisenkot",
-   "summary_nl": "Oppositieleider Netanyahu heeft aanhangers opgeroepen naar een manifestatie bij de Knesset. Hij keert zich tegen een regering onder leiding van Eisenkot die volgens hem steunt op Arabische partijen.",
+   "headline_nl": "Duizenden betogen tegen regering met Eisenkot, na oproep van Netanyahu",
+   "summary_nl": "Netanyahu en zijn bondgenoten hebben duizenden mensen op de been gebracht tegen een regering die gesteund wordt door Arabische partijen. Netanyahu had eerder opgeroepen tot een betoging in de Knesset.",
    "rubriek": "Buitenland",
    "score": 5.55,
    "verified_at": "2026-12-01T08:41:35.578431+00:00",
@@ -3349,25 +3380,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2127548826374521189"
-    }
-   ]
-  },
-  {
-   "id": "c4828",
-   "headline_nl": "Libanon arresteert Syrische ex-generaal die gezocht wordt om chemische wapenaanvallen",
-   "summary_nl": "De Libanese autoriteiten hebben een voormalige Syrische generaal opgepakt die wordt gezocht in verband met chemische wapenaanvallen. Het is onduidelijk wanneer hij wordt overgedragen of berecht.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-11-30T20:07:53.424107+00:00",
-   "posted_at": "2026-11-30T19:41:38+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127488242500935877"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127489125230002269"
     }
    ]
   }
