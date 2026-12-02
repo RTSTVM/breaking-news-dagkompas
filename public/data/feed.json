@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T16:51:31.998415+00:00",
+ "generated": "2026-12-02T17:06:58.045307+00:00",
  "news": [
   {
    "id": "c6657",
@@ -44,6 +44,29 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2128166649882882346"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128171440172077159"
+    }
+   ]
+  },
+  {
+   "id": "c6616",
+   "headline_nl": "Zelensky bezoekt commandoposten op het front bij Zaporizhzhia",
+   "summary_nl": "Oekraïense president Zelensky heeft commandoposten aan het Zaporizhzhia-front bezocht en meldt er gevechtswinst. Het bezoek komt op een moment dat Rusland de druk op dit front opvoert.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-02T17:06:58.045307+00:00",
+   "posted_at": "2026-12-02T16:07:30+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2128159130468647138"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128172470112780779"
     }
    ]
   },
@@ -728,6 +751,25 @@
    ]
   },
   {
+   "id": "c6339",
+   "headline_nl": "Macron: Europa loopt achter op AI en moet meer investeren",
+   "summary_nl": "Frankrijks president Macron zegt in een interview met POLITICO dat Europa op het gebied van AI achterloopt. Hij pleit voor meer publieke en private investeringen.",
+   "rubriek": "Tech",
+   "score": 4.3,
+   "verified_at": "2026-12-02T17:06:58.045307+00:00",
+   "posted_at": "2026-12-02T10:54:04+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2128080250814828776"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128168700713009423"
+    }
+   ]
+  },
+  {
    "id": "c6341",
    "headline_nl": "Russische aanvallen doden tien mensen in Oekraïne; zware aanval op Kyiv",
    "summary_nl": "Binnen één dag doodden Russische aanvallen in Oekraïne tien mensen en raakten er 107 gewond. Volgens de luchtmacht vloog Rusland 77 drones over het land, waaronder een zware overdagaanval op Kyiv.",
@@ -1221,6 +1263,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2128159396043653553"
+    }
+   ]
+  },
+  {
+   "id": "c6219",
+   "headline_nl": "Nick Reiner wil psychiater aanklagen voor medische fout in strijd om trustfonds",
+   "summary_nl": "Nick Reiner overweegt een psychiater aan te klagen wegens medische nalatigheid, terwijl de strijd om een trustfonds oploopt. Deadline meldt het.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-02T17:06:58.045307+00:00",
+   "posted_at": "2026-12-02T08:13:06+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128039741929177310"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2128169137826603060"
     }
    ]
   },
@@ -3267,63 +3328,6 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/BarakRavid/status/2127783104127303949"
-    }
-   ]
-  },
-  {
-   "id": "c5512",
-   "headline_nl": "WSJ en Rupert Murdoch eisen ruim 1 miljoen dollar advocatenkosten van Trump",
-   "summary_nl": "The Wall Street Journal en Rupert Murdoch vragen na het verwerpen van de smaadzaak van Donald Trump om meer dan 1 miljoen dollar aan advocatenkosten. De rechter had de rechtszaak eerder afgewezen.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-01T17:51:53.066545+00:00",
-   "posted_at": "2026-12-01T14:00:19+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127764735827599821"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2127822386871652514"
-    }
-   ]
-  },
-  {
-   "id": "c5513",
-   "headline_nl": "Jack Lowden grapt over James Bond-auditie en mogelijke Batman-rol",
-   "summary_nl": "Acteur Jack Lowden reageerde met een grap op vragen over zijn James Bond-auditie en een mogelijke rol als Batman. Hij wilde niet bevestigen of ontkennen dat hij een van die rollen zou krijgen.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-01T20:27:52.570100+00:00",
-   "posted_at": "2026-12-01T13:54:41+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127763315623432439"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2127858143912943835"
-    }
-   ]
-  },
-  {
-   "id": "c5504",
-   "headline_nl": "Rechter schrapt kritisch inspectierapport over Haga Lyceum",
-   "summary_nl": "Een rechter heeft het kritische inspectierapport over het Haga Lyceum geschrapt. Volgens de rechter was het onderwijs niet 'zeer zwak'.",
-   "rubriek": "Binnenland",
-   "score": 3.95,
-   "verified_at": "2026-12-01T17:20:24.534131+00:00",
-   "posted_at": "2026-12-01T13:46:40+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127761300243542301"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127813768767779059"
     }
    ]
   }
