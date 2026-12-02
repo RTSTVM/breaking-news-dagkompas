@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-02T15:48:39.812109+00:00",
+ "generated": "2026-12-02T16:04:26.285996+00:00",
  "news": [
+  {
+   "id": "c6588",
+   "headline_nl": "Nvidia-topman Huang duikt onverwacht op op conferentie na verhoor in Congres",
+   "summary_nl": "Jensen Huang was de eerste dag van de GTC-conferentie in Washington afwezig omdat hij in het Congres werd verhoord. Op woensdag verscheen hij onverwacht op het evenement.",
+   "rubriek": "Tech",
+   "score": 5.6,
+   "verified_at": "2026-12-02T16:04:26.285996+00:00",
+   "posted_at": "2026-12-02T15:36:57+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128151567387824531"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128151443232215256"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128156019293372514"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128155478102311059"
+    }
+   ]
+  },
   {
    "id": "c6564",
    "headline_nl": "Verstappen rijdt eind januari 2027 de 24 Uur van Daytona",
@@ -44,6 +71,25 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2128151243491319844"
+    }
+   ]
+  },
+  {
+   "id": "c6558",
+   "headline_nl": "Ford roept 704.000 SUV's terug na koolmonoxidelekken en twee doden",
+   "summary_nl": "Ford roept in de VS 704.000 SUV's terug vanwege lekkende koolmonoxide die al tot twee doden leidde. Het gaat om voertuigen die op de Amerikaanse markt zijn verkocht.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-02T16:04:26.285996+00:00",
+   "posted_at": "2026-12-02T15:02:35+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128142793629450698"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128153507240763897"
     }
    ]
   },
@@ -670,6 +716,33 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128089867041251511"
+    }
+   ]
+  },
+  {
+   "id": "c6318",
+   "headline_nl": "Kroonprinses Amalia verwelkomt Jordaanse kroonprins in primeur",
+   "summary_nl": "Kroonprinses Amalia heeft de Jordaanse kroonprins verwelkomd, een primeur voor de 'koningin in opleiding'. Het bezoek wordt door De Telegraaf als eerste gemeld.",
+   "rubriek": "Binnenland",
+   "score": 3.95,
+   "verified_at": "2026-12-02T16:04:26.285996+00:00",
+   "posted_at": "2026-12-02T10:20:25+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128071781785182360"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128150585123721387"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128155615390548023"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128152977638580723"
     }
    ]
   },
@@ -3259,79 +3332,6 @@
     {
      "name": "FT Europe",
      "url": "https://x.com/ftbrussels/status/2127766163677384942"
-    }
-   ]
-  },
-  {
-   "id": "c5445",
-   "headline_nl": "NOS-nieuwslezer Rob Trip gaat met pensioen",
-   "summary_nl": "NOS-presentator en nieuwslezer Rob Trip gaat met pensioen. Hij was lange tijd een vaste gezicht van de NOS-journaals.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.95,
-   "verified_at": "2026-12-01T16:48:18.256685+00:00",
-   "posted_at": "2026-12-01T12:41:35+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127744919439647170"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127803924048453645"
-    }
-   ]
-  },
-  {
-   "id": "c5423",
-   "headline_nl": "Netflix en Panorama moeten 420.000 euro betalen om grap over David-beeld",
-   "summary_nl": "Netflix en Panorama moeten 420.000 euro betalen vanwege een grap over Michelangelo's David in een film uit 2019. De uitspraak gaat over het gebruik van het beroemde beeld in de film.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.2,
-   "verified_at": "2026-12-01T14:41:18.450732+00:00",
-   "posted_at": "2026-12-01T12:36:09+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127743552524308883"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127772687368155269"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127794712220414019"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2127832108102013088"
-    }
-   ]
-  },
-  {
-   "id": "c5432",
-   "headline_nl": "Simeone: Romero mist duel met Barça; Lamine 'moet gewoon voetballen'",
-   "summary_nl": "Atlético-trainer Diego Simeone bevestigt dat Cristian Romero de volgende wedstrijd tegen Barcelona mist. Hij prijst daarnaast Julián Álvarez en vindt vergelijkingen tussen Lamine Yamal en Messi onzinnig.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-01T14:09:17.657710+00:00",
-   "posted_at": "2026-12-01T12:30:38+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127742922967646523"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127742336687812793"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127742164885029350"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127764741938401630"
     }
    ]
   }
