@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-02T15:17:06.465192+00:00",
+ "generated": "2026-12-02T15:33:01.426802+00:00",
  "news": [
+  {
+   "id": "c6564",
+   "headline_nl": "Verstappen rijdt eind januari 2027 de 24 Uur van Daytona",
+   "summary_nl": "Max Verstappen heeft bevestigd dat hij eind januari 2027 meedoet aan de 24 Uur van Daytona. Hij rijdt in de GTD Pro-klasse in een Mercedes-AMG GT3 met Dani Juncadella en Jules Gounon als teamgenoten.",
+   "rubriek": "Sport",
+   "score": 4.55,
+   "verified_at": "2026-12-02T15:33:01.426802+00:00",
+   "posted_at": "2026-12-02T15:04:48+00:00",
+   "sources": [
+    {
+     "name": "Erik van Haren",
+     "url": "https://x.com/ErikvHaren/status/2128143349123060137"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128146359643492841"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128145539568906433"
+    }
+   ]
+  },
   {
    "id": "c6542",
    "headline_nl": "Giovanni Leoni keert terug bij Liverpool U21 na blessure",
@@ -17,6 +40,10 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2128139155456528648"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128144913921437970"
     }
    ]
   },
@@ -422,6 +449,25 @@
    ]
   },
   {
+   "id": "c6338",
+   "headline_nl": "Knesset kiest oud-Hooggerechtshofrechter Yosef Elron als staatscontroleur",
+   "summary_nl": "De Israëlische Knesset heeft oud-rechter van het Hooggerechtshof Yosef Elron gekozen als staatscontroleur. De post was vijf maanden onbezet.",
+   "rubriek": "Buitenland",
+   "score": 4.75,
+   "verified_at": "2026-12-02T15:33:01.426802+00:00",
+   "posted_at": "2026-12-02T11:01:11+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2128082043980353803"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2128145969480892869"
+    }
+   ]
+  },
+  {
    "id": "c6349",
    "headline_nl": "Toezichthouder OCC onderzoekt depeg van stablecoin USD1 van World Liberty",
    "summary_nl": "De Amerikaanse toezichthouder OCC gaat kijken naar de koersafwijking van de stablecoin USD1 van World Liberty. De comptroller meldde dit aan het Congres.",
@@ -437,6 +483,25 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2128111894518956445"
+    }
+   ]
+  },
+  {
+   "id": "c6341",
+   "headline_nl": "Russische aanvallen doden tien mensen in Oekraïne; zware aanval op Kyiv",
+   "summary_nl": "Binnen één dag doodden Russische aanvallen in Oekraïne tien mensen en raakten er 107 gewond. Volgens de luchtmacht vloog Rusland 77 drones over het land, waaronder een zware overdagaanval op Kyiv.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-02T15:33:01.426802+00:00",
+   "posted_at": "2026-12-02T10:49:17+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2128079049641677261"
+    },
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/ChristopherJM/status/2128147743751422077"
     }
    ]
   },
@@ -1110,6 +1175,25 @@
    ]
   },
   {
+   "id": "c6132",
+   "headline_nl": "Uitkleed-apps vanaf vandaag verboden in EU, maar handhaving blijft onzeker",
+   "summary_nl": "Vanaf vandaag is het in de EU verboden om apps te gebruiken waarmee mensen worden uitgekleed. Experts waarschuwen dat het verbod weinig waard is zonder goede handhaving.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "verified_at": "2026-12-02T15:33:01.426802+00:00",
+   "posted_at": "2026-12-02T05:57:46+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2128005684495065169"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2128143896966295638"
+    }
+   ]
+  },
+  {
    "id": "c6122",
    "headline_nl": "Christa Pike mag ziekenboeg verlaten en weer contact met medegevangenen hebben",
    "summary_nl": "De in de VS veroordeelde Christa Pike mag de ziekenboeg verlaten en weer omgaan met andere gevangenen. Het besluit volgt op eerdere beperkingen rond haar detentie.",
@@ -1175,6 +1259,10 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/NationAfrica/status/2128090957417742629"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2128146204488020366"
     }
    ]
   },
@@ -3248,94 +3336,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127746212044394790"
-    }
-   ]
-  },
-  {
-   "id": "c5408",
-   "headline_nl": "Marrit Steenbergen mist WK-medaille op 200 meter wisselslag; Douglass vestigt wereldrecord",
-   "summary_nl": "Marrit Steenbergen greep net naast een medaille in de finale van de 200 meter wisselslag op het WK zwemmen. Kate Douglass verbeterde in dezelfde week het wereldrecord.",
-   "rubriek": "Sport",
-   "score": 5.6,
-   "verified_at": "2026-12-01T12:50:50.905744+00:00",
-   "posted_at": "2026-12-01T11:55:12+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2127733249208090836"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127741098642506214"
-    }
-   ]
-  },
-  {
-   "id": "c5384",
-   "headline_nl": "Rutte: NAVO-landen steunen niet het neerhalen van Russische raketten boven Oekraïne",
-   "summary_nl": "NAVO-secretaris-generaal Mark Rutte zegt dat bondgenoten het neerschieten van Russische raketten boven Oekraïne op dit moment niet steunen. Het standpunt komt naar voren in het debat over extra veiligheidsgaranties voor Kyiv.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-01T12:19:50.682461+00:00",
-   "posted_at": "2026-12-01T11:50:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127731948126638376"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2127735605962719649"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127776773223973185"
-    }
-   ]
-  },
-  {
-   "id": "c5389",
-   "headline_nl": "Veel minder mbo'ers lopen stage doordat bedrijven geen begeleider hebben",
-   "summary_nl": "Het aantal mbo-studenten met een stageplek is sterk gedaald, omdat bedrijven geen begeleider beschikbaar hebben. Dat meldt NU.nl.",
-   "rubriek": "Binnenland",
-   "score": 3.9,
-   "verified_at": "2026-12-01T16:16:22.076752+00:00",
-   "posted_at": "2026-12-01T11:46:22+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127731026004787657"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127796403220947018"
-    }
-   ]
-  },
-  {
-   "id": "c5390",
-   "headline_nl": "Frenkie de Jong mist door nieuwe blessure rest van kalenderjaar bij Barcelona",
-   "summary_nl": "Middenvelder Frenkie de Jong raakt opnieuw geblesseerd en valt de rest van 2025 uit bij Barcelona. Het is een nieuwe tegenslag voor de international.",
-   "rubriek": "Sport",
-   "score": 4.3,
-   "verified_at": "2026-12-01T12:19:50.682461+00:00",
-   "posted_at": "2026-12-01T11:46:21+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127731023525949732"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127733636476842036"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127744042804892098"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127754970795487497"
     }
    ]
   }
