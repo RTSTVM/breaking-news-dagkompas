@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T04:10:20.475595+00:00",
+ "generated": "2026-12-02T04:25:41.013927+00:00",
  "news": [
   {
    "id": "c6028",
@@ -476,6 +476,52 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2127888317714977020"
+    }
+   ]
+  },
+  {
+   "id": "c5864",
+   "headline_nl": "Yen zakt voorbij 160 per dollar; markt let op ingrijpen Japanse autoriteiten",
+   "summary_nl": "De yen is verder verzwakt tot voorbij de grens van 160 yen per dollar. Beleggers houden rekening met mogelijke stappen van de Japanse autoriteiten om de munt te steunen.",
+   "rubriek": "Economie",
+   "score": 6.45,
+   "verified_at": "2026-12-02T04:25:41.013927+00:00",
+   "posted_at": "2026-12-01T20:30:17+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127862873485402261"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127969794532012335"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2127979916515811733"
+    }
+   ]
+  },
+  {
+   "id": "c5862",
+   "headline_nl": "Trump roemt Amerikaanse ruimtetests na bericht over Chinees anti-satellietwapen",
+   "summary_nl": "President Trump benadrukt de Amerikaanse ruimtetests na berichten over een Chinees wapen tegen satellieten. De ontwikkelingen versterken de geopolitieke spanningen rond militaire activiteiten in de ruimte.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-02T04:25:41.013927+00:00",
+   "posted_at": "2026-12-01T20:28:16+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2127862365051826453"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2127882563054145856"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127980625189556717"
     }
    ]
   },
@@ -3330,60 +3376,6 @@
     {
      "name": "SBS News",
      "url": "https://x.com/SBSNews/status/2127643899975843874"
-    }
-   ]
-  },
-  {
-   "id": "c4985",
-   "headline_nl": "Zuid-Koreaanse export passeert 1.000 miljard dollar per jaar door chipboom",
-   "summary_nl": "Zuid-Korea is het vierde land dat jaarlijks meer dan 1.000 miljard dollar aan export haalt. Chipexport steeg in november met 265 procent naar 63 miljard dollar.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-01T04:34:53.328809+00:00",
-   "posted_at": "2026-12-01T00:20:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127558334257463599"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127617269727412521"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127629552889254193"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127681683142984108"
-    }
-   ]
-  },
-  {
-   "id": "c4980",
-   "headline_nl": "Gotham Awards 2026: volledige lijst met winnaars bekend",
-   "summary_nl": "De winnaars van de Gotham Film Awards in New York zijn bekendgemaakt. De volledige lijst met prijswinnaars is nu beschikbaar.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.0,
-   "verified_at": "2026-12-01T00:45:04.130682+00:00",
-   "posted_at": "2026-12-01T00:03:08+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127555517887512917"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127557480557527325"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127554050401112379"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2127560028274250137"
     }
    ]
   }
