@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-02T10:05:28.073489+00:00",
+ "generated": "2026-12-02T10:20:48.059359+00:00",
  "news": [
+  {
+   "id": "c6305",
+   "headline_nl": "Les Arcs kiest twaalf projecten voor Work in Progress-selectie 2026",
+   "summary_nl": "Het Industry Village van filmfestival Les Arcs heeft twaalf films geselecteerd voor de Work in Progress-strand. De selectie wordt volgende week bekendgemaakt op het festival.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.2,
+   "verified_at": "2026-12-02T10:20:48.059359+00:00",
+   "posted_at": "2026-12-02T10:00:23+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128066789192216703"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2128066742748360712"
+    }
+   ]
+  },
   {
    "id": "c6264",
    "headline_nl": "Hack reserveringssystemen restaurants treft door heel Nederland ook Librije",
@@ -36,6 +55,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128059138823368753"
+    }
+   ]
+  },
+  {
+   "id": "c6222",
+   "headline_nl": "Aandeel Berkeley keldert 30 procent na winstwaarschuwing huizenbouwer",
+   "summary_nl": "Het aandeel van de Britse huizenbouwer Berkeley daalt met ruim 30 procent. Het bedrijf waarschuwt voor lagere winst en is daarmee de nieuwste huizenbouwer die tegenvalt.",
+   "rubriek": "Economie",
+   "score": 4.85,
+   "verified_at": "2026-12-02T10:20:48.059359+00:00",
+   "posted_at": "2026-12-02T08:27:03+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128043252792078530"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128066720522776605"
     }
    ]
   },
@@ -655,6 +693,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127923619607048518"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128069194755223770"
     }
    ]
   },
@@ -3318,52 +3360,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2127899817745756414"
-    }
-   ]
-  },
-  {
-   "id": "c5138",
-   "headline_nl": "Von der Leyen schuift aan om EU-begrotingsdeal voor jaarwisseling rond te krijgen",
-   "summary_nl": "Europese Commissievoorzitter Von der Leyen mengt zich in de onderhandelingen over de EU-begroting om voor het einde van het jaar een akkoord te bereiken. Het is nog onduidelijk welke knelpunten nog openstaan.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-01T08:41:35.578431+00:00",
-   "posted_at": "2026-12-01T06:42:55+00:00",
-   "sources": [
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2127654660420891105"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2127683051043819777"
-    }
-   ]
-  },
-  {
-   "id": "c5143",
-   "headline_nl": "Inflatie zakt naar 3,4 procent door minder sterke stijging energieprijzen",
-   "summary_nl": "De inflatie is afgezwakt naar 3,4 procent, mede doordat energieprijzen minder hard stijgen. Het is een verdere daling ten opzichte van de vorige meting.",
-   "rubriek": "Economie",
-   "score": 6.4,
-   "verified_at": "2026-12-01T08:41:35.578431+00:00",
-   "posted_at": "2026-12-01T06:31:10+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127651701167366518"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127681020753269053"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127719425000235165"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127765901860573232"
     }
    ]
   }
