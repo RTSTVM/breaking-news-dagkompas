@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-02T00:50:46.475226+00:00",
+ "generated": "2026-12-02T01:05:46.925045+00:00",
  "news": [
+  {
+   "id": "c6006",
+   "headline_nl": "Australische economie groeit in derde kwartaal minder hard dan verwacht",
+   "summary_nl": "De Australische economie groeide in het derde kwartaal van dit jaar minder sterk dan economen hadden verwacht. Ook de loongroei vertraagt, wat de druk op de economie verder doet afnemen.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-02T01:05:46.925045+00:00",
+   "posted_at": "2026-12-02T00:44:11+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2127926770036810122"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2127927519080743003"
+    }
+   ]
+  },
   {
    "id": "c6000",
    "headline_nl": "Davita Scarlett wordt co-showrunner van The Gilded Age voor seizoen 5",
@@ -151,6 +170,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127898076324995142"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2127928297824628756"
     }
    ]
   },
@@ -3349,29 +3372,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127549486511862076"
-    }
-   ]
-  },
-  {
-   "id": "c4909",
-   "headline_nl": "Macron: Trump mag zich niet mengen in Franse presidentsverkiezingen",
-   "summary_nl": "De Franse president Emmanuel Macron zegt in een interview met POLITICO dat Trump zich niet moet bemoeien met de komende presidentsverkiezingen in Frankrijk. Het volledige interview wordt dinsdag uitgezonden tijdens de Decoded Summit.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-01T03:48:58.562528+00:00",
-   "posted_at": "2026-11-30T21:42:44+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2127518718066380922"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127610098478350460"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2127679513928548413"
     }
    ]
   }
