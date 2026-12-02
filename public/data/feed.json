@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:58:40.978000+00:00",
+ "generated": "2026-12-02T14:14:19.477557+00:00",
  "news": [
   {
    "id": "c6455",
@@ -63,6 +63,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128122079299911844"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128124938376630578"
     }
    ]
   },
@@ -120,6 +124,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128114968495325428"
+    }
+   ]
+  },
+  {
+   "id": "c6411",
+   "headline_nl": "NS haalt treinen uit dienst vanwege vuile trein door staking schoonmakers",
+   "summary_nl": "NS haalt treinen die te vies zijn uit de dienstregeling door een staking van schoonmakers. Reizigers moeten rekening houden met minder treinen.",
+   "rubriek": "Binnenland",
+   "score": 6.05,
+   "verified_at": "2026-12-02T14:14:19.477557+00:00",
+   "posted_at": "2026-12-02T12:01:43+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128097276492943661"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128125573155217770"
     }
    ]
   },
@@ -1369,6 +1392,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128069194755223770"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2128125291952316826"
     }
    ]
   },
@@ -3309,29 +3336,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127719825245954546"
-    }
-   ]
-  },
-  {
-   "id": "c5324",
-   "headline_nl": "Frankrijk dreigt 'Made in Europe'-deal te blokkeren om Japan en Zuid-Korea",
-   "summary_nl": "Frankrijk verzet zich tegen een Europees 'Made in Europe'-akkoord omdat Japan en Zuid-Korea erin worden opgenomen. Het land dreigt de deal te blokkeren als dit niet wordt aangepast.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-01T12:50:50.905744+00:00",
-   "posted_at": "2026-12-01T10:45:47+00:00",
-   "sources": [
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2127715781014077705"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2127743220075450547"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2127761564673491418"
     }
    ]
   }
