@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:36:49.025906+00:00",
+ "generated": "2026-12-02T23:52:10.414582+00:00",
  "news": [
   {
    "id": "c6932",
@@ -511,6 +511,25 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2128215070526095742"
+    }
+   ]
+  },
+  {
+   "id": "c6800",
+   "headline_nl": "Warren en Wyden vragen of Nvidia boekhouding aanpaste bij verdachte chipverkopen",
+   "summary_nl": "De senatoren Warren en Wyden willen weten of Nvidia zijn boekhoudpraktijken heeft veranderd om verdachte verkopen van chips te verhullen. Het onderzoek naar de chipverkopen loopt al langer.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-02T23:52:10.414582+00:00",
+   "posted_at": "2026-12-02T19:12:23+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128205656947638583"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128273051057856764"
     }
    ]
   },
@@ -3289,29 +3308,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2127899535586312596"
-    }
-   ]
-  },
-  {
-   "id": "c5901",
-   "headline_nl": "Proces tegen ruim 560 vermeende bendeleden in El Salvador van start",
-   "summary_nl": "In El Salvador is het massaproces begonnen tegen meer dan 560 vermeende leden van criminele bendes. Het is een van de grootste rechtszaken in de recente geschiedenis van het land.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-01T22:47:40.891041+00:00",
-   "posted_at": "2026-12-01T21:30:23+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127877999785595069"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127894690234056892"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2128035013006352498"
     }
    ]
   }
