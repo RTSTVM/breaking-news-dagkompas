@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T09:03:11.958040+00:00",
+ "generated": "2026-12-02T09:08:24.010672+00:00",
  "articles": [
   {
    "id": "c6203",
@@ -84,6 +84,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T08:06:31.105046+00:00"
+  },
+  {
+   "id": "c6155",
+   "headline": "Argenx boekt positief resultaat in late studie naar zeldzame auto-immuunziekte",
+   "rubriek": "Economie",
+   "lead": "Het Belgische biotechbedrijf Argenx meldt positieve resultaten uit een late fase-studie naar een middel tegen een zeldzame auto-immuunziekte. Dat kan de weg openen naar goedkeuring van het tweede medicijn van het bedrijf.",
+   "body": "Argenx maakte woensdag bekend dat het experimentele middel empasiprubart het doel van een fase 3-studie haalde. Het medicijn is getest bij volwassenen met multifocale motorische neuropathie, een zeldzame spierziekte. Het bedrijf heeft hiermee een route naar goedkeuring van zijn tweede geneesmiddel.\n\nDe ziekte is auto-immuun: het afweersysteem valt daarbij de motorische zenuwen aan. Patiënten krijgen progressieve spierzwakte. Nu behandelen artsen de aandoening met intraveneuze immunoglobulinen, kortweg IVIg. Dat is een infuus met antistoffen dat de motoriek kan verbeteren of verdere achteruitgang kan afremmen.\n\nDe EMPASSION-studie was opgezet als non-inferioriteitsstudie. Die moest laten zien of empasiprubart een vergelijkbaar resultaat haalt als IVIg, gemeten aan de handknijpkracht van de deelnemers. Dat lukte.\n\nArgenx zegt dat het middel de standaardbehandeling zelfs overtrof. Patiënten op empasiprubart verbeterden gemiddeld 18,82 kilopascal in handknijpkracht ten opzichte van de patiënten die IVIg kregen.",
+   "published_at": "2026-12-02T07:00:13+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128021401856520691"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2128048562252492832"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6155.jpg",
+    "credit": "STAT",
+    "credit_url": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=twitter_organic&utm_source=twitter&utm_medium=social",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T09:08:23.999718+00:00"
   },
   {
    "id": "c6143",
@@ -17632,34 +17660,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T14:28:14.953667+00:00"
-  },
-  {
-   "id": "c2078",
-   "headline": "Moeder (34) doodgestoken in Houten; eerder noodhulp vanwege huiselijk geweld",
-   "rubriek": "Binnenland",
-   "lead": "In Houten is woensdag een 34-jarige moeder van drie kinderen doodgestoken. Ze kreeg eerder noodhulp vanwege huiselijk geweld. In de gemeente hangen de vlaggen halfstok.",
-   "body": "De vrouw fietste woensdag rond 8.30 uur op haar bakfiets door Houten. Daar werd ze aangevallen door haar 39-jarige ex-partner, die een mes bij zich had. Ze overleed niet veel later aan haar verwondingen.\n\nDe ex-partner meldde zich rond 10.00 uur op het politiebureau in Houten. De politie doet verder onderzoek naar het steekincident.\n\nDe vrouw was eerder cliënt van het Oranje Huis in Utrecht, een organisatie voor hulp bij huiselijk geweld. Wanneer dat was, wil de organisatie om privacyredenen niet zeggen. Het Oranje Huis valt onder Moviera.\n\n\"We hebben geen zicht op haar situatie voor haar dood, omdat we geen betrokkenheid meer bij het slachtoffer hadden\", zegt een woordvoerder van Moviera. Het grootste deel van de cliënten krijgt ambulante hulp thuis of voert gesprekken. \"Weinig cliënten komen in de noodopvang.\" De vrouw uit Houten heeft daar ook niet gezeten.\n\nDe politie heeft nog geen contact opgenomen met Moviera over de zaak. Gebeurt dat wel, dan werkt de organisatie mee, laat de woordvoerder weten.",
-   "published_at": "2026-11-26T12:18:21+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2125927135197970553"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2125956921396019689"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c2078.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/binnenland/6417891/doodgestoken-vrouw-uit-houten-kreeg-eerder-noodhulp-vanwege-huiselijk-geweld.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T14:28:24.711163+00:00"
   }
  ]
 }
