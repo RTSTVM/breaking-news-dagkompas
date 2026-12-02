@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-02T20:14:18.158472+00:00",
+ "generated": "2026-12-02T20:29:49.653359+00:00",
  "news": [
+  {
+   "id": "c6817",
+   "headline_nl": "Project Hail Mary uitgeroepen tot beste film van 2026 door National Board of Review",
+   "summary_nl": "De National Board of Review heeft Project Hail Mary gekozen als beste film van 2026. De film wordt ook onderscheiden voor regie en scenario.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-02T20:29:49.653359+00:00",
+   "posted_at": "2026-12-02T19:30:15+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128210363812651045"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128210154202317197"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2128219426344608202"
+    }
+   ]
+  },
+  {
+   "id": "c6798",
+   "headline_nl": "Google investeert 17 miljard dollar in nieuwe datacentercampus in Georgia",
+   "summary_nl": "Google plant een investering van 17 miljard dollar in een nieuwe datacentercampus in de Amerikaanse staat Georgia. Het bedrijf breidt daarmee verder uit om de groeiende AI-vraag te bedienen.",
+   "rubriek": "Economie",
+   "score": 4.7,
+   "verified_at": "2026-12-02T20:29:49.653359+00:00",
+   "posted_at": "2026-12-02T19:20:12+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128207625586164161"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128217993465176156"
+    }
+   ]
+  },
   {
    "id": "c6803",
    "headline_nl": "Real Madrid wint met 4-0 bij Real Sociedad; Güler scoort en geeft twee assists",
@@ -3254,48 +3296,6 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2127822256781054285"
-    }
-   ]
-  },
-  {
-   "id": "c5677",
-   "headline_nl": "Anderlecht verliest punt door administratieve fout tegen Club Brugge",
-   "summary_nl": "Anderlecht moet een punt inleveren na een administratieve blunder in de wedstrijd tegen Club Brugge. De beslissing betreft de speelgerechtigdheid van een speler.",
-   "rubriek": "Sport",
-   "score": 4.35,
-   "verified_at": "2026-12-01T16:48:18.256685+00:00",
-   "posted_at": "2026-12-01T16:16:38+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127799041014595996"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127804879334699099"
-    }
-   ]
-  },
-  {
-   "id": "c5657",
-   "headline_nl": "Disney+ en Hulu samen in één app; Hulu + Live TV komt naar Disney+",
-   "summary_nl": "Disney+ en Hulu zijn officieel samengevoegd in één app. Daarnaast komen Hulu + Live TV en premium-add-ons naar Disney+.",
-   "rubriek": "Tech",
-   "score": 3.6,
-   "verified_at": "2026-12-01T16:16:22.076752+00:00",
-   "posted_at": "2026-12-01T16:00:57+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2127797137974915481"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127795094384500887"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2127805555804954912"
     }
    ]
   }
