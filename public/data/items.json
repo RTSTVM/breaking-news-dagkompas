@@ -112,6 +112,57 @@
      "posted_at": "2026-12-02T01:33:16+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c5933",
+   "headline_nl": "EU-marine entert voor het eerst Russisch schaduwvlootschip in de Arabische Zee",
+   "summary_nl": "Een schip van de EU-marine heeft in de Arabische Zee een Russisch schip van de schaduwvloot geenterd. Het gebeurde in het kader van de lopende EU-missie Atalanta, die oorspronkelijk piraterij voor Somalië moest bestrijden.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "chosen_at": "2026-12-02T13:11:51.260166+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2127889156340888051",
+     "posted_at": "2026-12-01T22:14:43+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2127923619607048518",
+     "posted_at": "2026-12-02T00:31:40+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128069194755223770",
+     "posted_at": "2026-12-02T10:10:08+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c5985",
+   "headline_nl": "Poolse straaljagers onderscheppen Russisch verkenningsvliegtuig boven de Oostzee",
+   "summary_nl": "Twee Poolse jachtvliegtuigen onderschepten een Russische Il-20 ongeveer 50 kilometer ten noorden van Ustka. Het Russische toestel keerde terug zonder het Poolse luchtruim te schenden.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "chosen_at": "2026-12-02T13:11:51.260166+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2127911351146209632",
+     "posted_at": "2026-12-01T23:42:55+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128029459152355817",
+     "posted_at": "2026-12-02T07:32:14+00:00"
+    }
+   ]
   }
  ]
 }
