@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:25:09.743881+00:00",
+ "generated": "2026-12-02T18:40:52.874823+00:00",
  "news": [
   {
    "id": "c6737",
@@ -45,8 +45,8 @@
   },
   {
    "id": "c6697",
-   "headline_nl": "Heerenveen leidt 1-0 tegen De Treffers in KNVB-beker",
-   "summary_nl": "Luca Oyen heeft Heerenveen na twintig minuten op 1-0 gezet tegen De Treffers in de KNVB-beker. Later speelt ook Fortuna Sittard tegen Twente.",
+   "headline_nl": "Heerenveen loopt uit naar 2-0 tegen De Treffers in KNVB-beker",
+   "summary_nl": "Heerenveen staat in de bekerwedstrijd tegen De Treffers op 2-0 na een doelpunt van Trenskow uit de omschakeling. De amateurploeg kreeg eerder zelf nog een kans.",
    "rubriek": "Sport",
    "score": 5.25,
    "verified_at": "2026-12-02T17:53:57.578834+00:00",
@@ -63,6 +63,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128188902167200241"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128194254157566206"
     }
    ]
   },
@@ -189,6 +193,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2128156901334741035"
+    }
+   ]
+  },
+  {
+   "id": "c6612",
+   "headline_nl": "Ronaldo was nerveus toen zoon voor het eerst met eerste elftal trainde",
+   "summary_nl": "Trainer Ange Postecoglou vertelt dat Cristiano Ronaldo emotioneel en nerveus was toen zijn zoon Cristiano Jr. met het eerste elftal trainde. Volgens Postecoglou waren die gevoelens volkomen normaal voor een vader.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-02T18:40:52.874823+00:00",
+   "posted_at": "2026-12-02T15:41:46+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128152651762176267"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128196436617466330"
     }
    ]
   },
@@ -995,6 +1018,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128106564108071370"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128194998327779797"
     }
    ]
   },
@@ -1817,6 +1844,10 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2128143896966295638"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128195147603042477"
     }
    ]
   },
@@ -3261,25 +3292,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2127815904767422898"
-    }
-   ]
-  },
-  {
-   "id": "c5597",
-   "headline_nl": "Student dreigde met zelfmoordaanslag op kerstmarkt in Duitse Trier",
-   "summary_nl": "Een student heeft op een kerstmarkt in het Duitse Trier gedreigd met een zelfmoordaanslag. Het verhaal werd door NU.nl gemeld; verdere details zijn nog beperkt.",
-   "rubriek": "Buitenland",
-   "score": 4.45,
-   "verified_at": "2026-12-01T16:16:22.076752+00:00",
-   "posted_at": "2026-12-01T15:16:42+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127783957731090738"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127796409982149093"
     }
    ]
   }
