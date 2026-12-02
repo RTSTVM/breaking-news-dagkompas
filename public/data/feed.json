@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-02T05:11:45.050738+00:00",
+ "generated": "2026-12-02T05:27:03.189538+00:00",
  "news": [
+  {
+   "id": "c6080",
+   "headline_nl": "Nvidia-topman Huang geeft onder ede toe dat AI-chips naar China zijn omgeleid",
+   "summary_nl": "Huang heeft onder ede toegegeven dat Nvidia's gewilde AI-chips naar China zijn omgeleid, in strijd met Amerikaanse handelsbeperkingen. Hij keert daarmee eerdere ontkenningen om, terwijl de VS het toezicht op chipsmokkel verscherpen.",
+   "rubriek": "Tech",
+   "score": 5.9,
+   "verified_at": "2026-12-02T05:27:03.189538+00:00",
+   "posted_at": "2026-12-02T04:15:12+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127979873910009939"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127989921818235244"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127995979014307879"
+    }
+   ]
+  },
   {
    "id": "c6060",
    "headline_nl": "Ugandese muziekicoon Jose Chameleone (47) overleden, dagen voor groot concert",
@@ -3001,8 +3024,8 @@
   },
   {
    "id": "c5086",
-   "headline_nl": "Huang ontkent in besloten zitting dat hij geheimen gaf aan vermoedelijke Chinese spion",
-   "summary_nl": "Nvidia-topman Jensen Huang ontkende in een lange besloten zitting met Congresleden dat hij geheimen heeft weggegeven tijdens een relatie met een vermoedelijke Chinese spion. Een vooraanstaande Republikein beschuldigt Huang van 'willful blindness' voor de nationale veiligheid.",
+   "headline_nl": "Huang ondervraagd door Congres: ontkent dat hij geheimen gaf aan Chinese spion",
+   "summary_nl": "Nvidia-topman Jensen Huang is twaalf uur lang besloten ondervraagd door het Amerikaanse Congres. Hij zei niet te geloven dat de Chinese vrouw met wie hij een relatie had een spion was, maar een parlementslid sprak van 'willful blindness'.",
    "rubriek": "Tech",
    "score": 5.4,
    "verified_at": "2026-12-01T07:39:39.335379+00:00",
@@ -3353,33 +3376,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2127630336410505219"
-    }
-   ]
-  },
-  {
-   "id": "c4990",
-   "headline_nl": "Sara Brenner en Jeff Vacirca krijgen grote rol bij Amerikaanse FDA",
-   "summary_nl": "Sara Brenner wordt waarnemend hoofd van de FDA, samen met Jeff Vacirca die eveneens een belangrijke functie krijgt. Beide artsen worden beschreven als MAHA-gezind.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-01T01:15:41.225805+00:00",
-   "posted_at": "2026-12-01T00:49:02+00:00",
-   "sources": [
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2127565601224663481"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127568440642687408"
-    },
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2127606108684501136"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127771009012871301"
     }
    ]
   }
