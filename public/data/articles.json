@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-02T02:06:34.070917+00:00",
+ "generated": "2026-12-02T02:12:14.526239+00:00",
  "articles": [
+  {
+   "id": "c6028",
+   "headline": "Warren Buffett overleden op 96-jarige leeftijd",
+   "rubriek": "Economie",
+   "lead": "Warren Buffett is dinsdag overleden, 96 jaar oud. De Amerikaanse miljardair maakte van een noodlijdende textielfabriek het beleggingsconglomeraat Berkshire Hathaway en gold als een van de succesvolste beleggers ooit.",
+   "body": "Berkshire Hathaway maakte het overlijden dinsdag bekend. Buffett is 'in vrede overleden', meldt het bedrijf. Hij was geboren in 1930 in Omaha, Nebraska, en stond bekend als het 'Orakel van Omaha'.\n\nMeer dan zestig jaar bouwde Buffett aan Berkshire. Het concern groeide uit tot een uitgestrekt conglomeraat met een waarde van ongeveer 1.000 miljard dollar. Volgens Forbes bedroeg zijn persoonlijke vermogen dinsdag 157,5 miljard dollar. Miljoenen beleggers wereldwijd volgden zijn volkse jaarbrieven en zijn pleidooi voor geduldig beleggen op de lange termijn.\n\nZoon Howard Buffett, inmiddels voorzitter van de raad van bestuur van Berkshire, sprak namens de familie. 'Vandaag verloor onze familie een vader, grootvader en overgrootvader wiens raad, humor en rustige aanwezigheid ons leven hebben gevormd, ver voorbij zijn publieke prestaties', zei hij. Na familie en vrienden hield zijn vader volgens hem het meest van Berkshire. Hij maakte zich zorgen over de vraag of het bedrijf ook zonder hem zou blijven bloeien.\n\nBuffett trad in september terug als voorzitter en werd erevoorzitter. Daarmee rondde hij een lang geplande opvolging af. Begin 2026 droeg hij de functie van topman al over aan zijn vertrouweling Greg Abel.\n\nIn de zakenwereld kwamen lovende reacties. Oud-Apple-topman Tim Cook noemde hem 'uniek'. 'Hij geloofde in Apple toen anderen dat niet deden', schreef Cook op X. Bill Gates, medeoprichter van Microsoft, schreef dat Buffett succes simpel definieerde: houden de mensen van wie je houdt ook van jou? 'Naar die maatstaf was Warren enorm succesvol.' Goldman Sachs-topman David Solomon noemde hem een van de grootste beleggers aller tijden, maar vooral 'een buitengewoon mens'. Belegger Michael Burry, bekend van zijn weddenschap tegen de Amerikaanse huizenmarkt voor de crisis van 2008, schreef dat hij zonder Buffett nooit had gedaan wat hij deed.\n\nIn zijn Thanksgiving-brief aan aandeelhouders van november 2025 schreef Buffett dat hij een flink deel van zijn Berkshire-aandelen zou houden tot beleggers vertrouwen hadden in Abel. Ook liet hij weten dat hij langzamer werd en moeilijker las. Het jaarverslag zou hij niet meer schrijven, de Thanksgiving-brief wel. Die laatste brief verscheen enkele dagen voor zijn dood. Daarin schreef hij dat vriendelijkheid rente op rente oplevert, tegen een beter rendement dan alles wat hij en zijn zakenpartner Charlie Munger ooit kochten.",
+   "published_at": "2026-12-02T01:40:45+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127941005966004577"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2127944440803406079"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6028.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/AFP/status/2127941005966004577",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T02:11:54.726553+00:00"
+  },
   {
    "id": "c6006",
    "headline": "Australische economie groeit in derde kwartaal minder hard dan verwacht",
@@ -128,6 +156,34 @@
    },
    "version": 2,
    "written_at": "2026-12-01T23:21:52.522975+00:00"
+  },
+  {
+   "id": "c5956",
+   "headline": "OpenAI wil beperken hoeveel slimmer AI de mens kan worden",
+   "rubriek": "Tech",
+   "lead": "OpenAI wil een grens stellen aan hoeveel slimmer AI mag worden dan de mens, ook als ontwikkelaars systemen bouwen die precies doen wat mensen willen. Dat schrijven topmannen Sam Altman en Greg Brockman.",
+   "body": "In een verklaring van maandag waarschuwen Altman en Brockman voor controleverlies. \"Zelfs als we erin slagen perfect afgestemde AI te bouwen, kan iets dat ons begrip ver te boven gaat ook buiten onze controle liggen\", schrijven ze.\n\nDat is een andere invalshoek dan veel veiligheidsonderzoek. Dat draait vooral om alignment: modellen laten handelen naar menselijke bedoelingen. OpenAI stelt nu dat ook een model dat alles doet wat we vragen, op termijn zo geavanceerd kan worden dat mensen het werk niet meer begrijpen of goed kunnen controleren.\n\nEen permanent plafond wil het bedrijf niet. De grenzen moeten meebewegen, zeggen Altman en Brockman. Ze kunnen omhoog naarmate het vertrouwen in veiligheids- en afstemmingstechnieken groeit en de mogelijkheden van mensen zelf toenemen. Ook pleiten ze voor gedeelde veiligheidsstandaarden. Die moeten ruimte laten voor verschillende aanpakken, maar de kans verkleinen dat derden AI gebruiken voor cyberaanvallen en ander kwaadwillend gebruik. Wie voorzichtiger is, mag volgens hen niet het kind van de rekening worden. \"Gedeelde veiligheidsstandaarden zijn essentieel om vooruitgang mogelijk te houden zonder dat wie meer voorzichtigheid betracht, een concurrentienadeel oploopt.\"\n\nOpenAI-hoofdwetenschapper Jakub Pachocki stelde vorige week voor om de voortgang te meten met perplexity. Die maatstaf laat zien hoe nauwkeurig een model het volgende token voorspelt, bijvoorbeeld een woord of een deel van een woord. Een lagere score betekent betere voorspellingen. Pachocki erkende dat scores van verschillende labs lastig te vergelijken zijn, omdat zij hun modellen op andere datasets testen. Een model kan bovendien flink beter worden in het oplossen van problemen door langer te redeneren, zonder dat de perplexityscore verbetert. OpenAI wil daarom dat ontwikkelaars de maatstaf combineren met andere tests. Voordat ze de eerste afgesproken intelligentiedrempel passeren, moeten ze bewijzen dat hun modellen voldoende te monitoren zijn.\n\nVolgens OpenAI heeft het zelf al kostbare stappen gezet. Het bedrijf liet weten dat het in september het trainen en testen van zijn krachtigste modellen pauzeerde om aan veiligheid en beveiliging te werken. Dat ging ten koste van zijn concurrentiepositie, aldus OpenAI.\n\nOok concurrent Anthropic kwam maandag met een blogbericht. Het bedrijf stelt de training van zijn volgende model minstens zes weken uit. Daarnaast test het een wachttijd van veertien dagen voordat nieuwe frontiermodellen mogen helpen hun opvolgers te bouwen. Anthropic-topman Dario Amodei noemde principes voor AI-wetgeving, waaronder risicobeoordeling, testen en auditen, een snelheidslimiet tegen recursieve zelfverbetering en het afremmen van de frontier. Vrijwillige afspraken zijn volgens hem niet genoeg: \"De enige manier om naleving door iedereen te garanderen, is het wettelijk verplicht te stellen.\" Anthropic zegt regelmatig updates te publiceren over zijn aanpak.",
+   "published_at": "2026-12-01T22:37:15+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2127894825143824519"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2127942628020736305"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5956.jpg",
+    "credit": "Decrypt",
+    "credit_url": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans?utm_source=twitter&utm_medium=social&utm_campaign=auto",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T02:12:14.521320+00:00"
   },
   {
    "id": "c5942",
@@ -17624,70 +17680,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T17:06:04.020780+00:00"
-  },
-  {
-   "id": "c1925",
-   "headline": "Haas verlengt contract van Ollie Bearman tot en met 2027",
-   "rubriek": "Sport",
-   "lead": "Haas heeft bevestigd dat Ollie Bearman zijn contract heeft verlengd. De coureur rijdt ook in het seizoen 2027 in de Formule 1 voor het Amerikaanse team.",
-   "body": "Bearman blijft dus bij Haas. Het team maakte de verlenging donderdagochtend bekend. De Formule 1 meldde kort daarop zelf ook dat hij in 2027 doorgaat bij de ploeg.\n\nBearman kon zijn contract voor 2027 nu eindelijk tekenen. Met de bevestiging van Haas is ook de laatste plek ingevuld: de hele grid voor volgend jaar is nu officieel bekend.",
-   "published_at": "2026-11-26T09:01:30+00:00",
-   "sources": [
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2125880885442425340"
-    },
-    {
-     "name": "Chris Medland",
-     "url": "https://x.com/ChrisMedlandF1/status/2125877776247103652"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2125877595233497091"
-    },
-    {
-     "name": "Erik van Haren",
-     "url": "https://x.com/ErikvHaren/status/2125884409920573806"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1925.jpg",
-    "credit": "Formula 1",
-    "credit_url": "https://x.com/F1/status/2125877595233497091",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:09:11.698501+00:00"
-  },
-  {
-   "id": "c1911",
-   "headline": "Kimmich niet blij met aanpak Bayern-leiding rond Jamal Musiala",
-   "rubriek": "Sport",
-   "lead": "Joshua Kimmich is boos over de manier waarop de clubleiding van Bayern München in het openbaar over zijn ploeggenoot Jamal Musiala praat. Hij noemt die aanpak onacceptabel.",
-   "body": "Kimmich uitte zijn kritiek woensdag na de nederlaag van Bayern tegen Lille in de Champions League. Volgens hem mag een discussie als deze nooit over de rug van een speler worden gevoerd. \"De club is niet groter dan de mens\", zei hij. Zo'n aanpak past volgens hem niet bij Bayern.\n\nAanleiding zijn uitspraken van twee clubprominenten. Erevoorzitter Uli Hoeness twijfelde openlijk of Musiala ooit nog op zijn oude niveau komt. Hij noemde het een dilemma dat de 23-jarige middenvelder tot 2030 vastligt. Karl-Heinz Rummenigge zei dat het salaris van Musiala niet langer te rechtvaardigen is als hij zijn oude vorm niet terugvindt. Musiala verdient naar verluidt 25 miljoen euro per jaar.\n\nKimmich zegt begrip te hebben voor de zorgen binnen de club. Kritiek op prestaties vindt hij toelaatbaar. Maar dit hoort volgens hem intern aan tafel besproken te worden, niet in de pers. Hij benadrukt dat Musiala de volle steun van de spelersgroep heeft. Dat een enkeling zich anders uitlaat, had hij bij een familieclub als Bayern niet verwacht.\n\nOok wijst Kimmich op de loopbaan van Musiala de afgelopen tijd. Die is nog niet zo lang geleden de grote man bij Bayern en draagt Duitsland op het EK. Maar in anderhalf jaar speelde hij nooit vier of vijf wedstrijden achter elkaar. Dat hij nog niet op zijn oude niveau zit, vindt Kimmich daarom logisch. Musiala maakte vrijdag tegen 1. FC Köln na twee maanden zijn rentree en viel woensdag in tegen Lille.\n\nTechnisch directeur Max Eberl voerde dinsdag een constructief gesprek met de belangenbehartigers van Musiala. Hij zegt dat de club de speler vertrouwen moet geven en het niet over geld of andere zaken moet hebben. Beide partijen lieten woensdag weten dat de gezondheid van Musiala vooropstaat en dat hij alle steun krijgt. Ze spraken af verdere gesprekken achter gesloten deuren te voeren.\n\nSportief staat Bayern na vijf speelrondes met acht punten op de vijftiende plaats in de Champions League. Trainer Vincent Kompany maakt zich voorlopig geen zorgen en verwees naar Paris Saint-Germain, dat in 2025 de Champions League won na een plek buiten de top acht in de competitiefase. \"Er wordt vandaag nog niets beslist\", zei hij.",
-   "published_at": "2026-11-26T08:50:41+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2125874875709448537"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2125989598748647503"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1911.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/kimmich-verdedigt-musiala-en-haalt-uit-naar-clubleiding-onacceptabel",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T16:49:44.315595+00:00"
   }
  ]
 }

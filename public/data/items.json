@@ -28,6 +28,29 @@
      "posted_at": "2026-12-01T23:10:24+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c6028",
+   "headline_nl": "Warren Buffett overleden op 96-jarige leeftijd",
+   "summary_nl": "Investeringslegende Warren Buffett, die van het failliete textielbedrijf Berkshire Hathaway een van de grootste beleggingsconglomeraten maakte, is overleden. Zakenleiders wereldwijd reageren met lof voor zijn inzicht en integriteit.",
+   "rubriek": "Economie",
+   "score": 6.85,
+   "chosen_at": "2026-12-02T02:07:02.268585+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127941005966004577",
+     "posted_at": "2026-12-02T01:40:45+00:00"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2127944440803406079",
+     "posted_at": "2026-12-02T01:54:24+00:00"
+    }
+   ]
   }
  ]
 }
