@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:58:07.910583+00:00",
+ "generated": "2026-12-02T19:03:27.501882+00:00",
  "articles": [
   {
    "id": "c6727",
@@ -60,6 +60,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T18:30:28.131407+00:00"
+  },
+  {
+   "id": "c6724",
+   "headline": "Twitch-topman Dan Clancy vertrekt bij livestreamplatform",
+   "rubriek": "Tech",
+   "lead": "Dan Clancy stapt op als CEO van livestreamplatform Twitch. Hij maakte zijn vertrek bekend in een blogpost en blijft aan tot er een opvolger is gevonden.",
+   "body": "Clancy kondigde zijn afscheid aan in een persoonlijke blogpost. Hij schrijft dat het voor veel mensen als een verrassing zal komen. Het schrijven van de post noemt hij \"een beetje surrealistisch\". Van alle functies in zijn loopbaan was die van Twitch-CEO volgens hem veruit de belangrijkste.\n\nAls reden noemt hij de enorme eisen van de baan. Het CEO-schap heeft een groot deel van zijn tijd en energie opgeslokt, schrijft hij. Nu wil hij nadenken over hoe hij zijn tijd besteedt. Hij wil zich verdiepen in de rol van technologie in de samenleving en in hoe mensen met elkaar omgaan.\n\nClancy kwam in 2019 bij Twitch in een senior functie voor product en techniek. In 2023 werd hij CEO, als opvolger van medeoprichter Emmett Shear. Daarvoor was hij president van het bedrijf. Eerder werkte hij negen jaar bij Google en bij het NASA Ames Research Center.\n\nTwitch had het financieel zwaar toen hij het roer overnam. In zijn eerste dagen als CEO ontsloeg het bedrijf honderden medewerkers. Een jaar later volgde een nieuwe ontslagronde. Clancy zegt nu dat Twitch er heel anders voor staat. Het bedrijf moest een gezonde basis krijgen om jarenlang levensvatbaar te blijven, schrijft hij, en hij is tevreden over de voortgang van de afgelopen vier jaar. \"Ik blijf ontzettend optimistisch over de toekomst van Twitch\", aldus Clancy.\n\nTwitch is sinds 2014 eigendom van Amazon, dat er bijna 1 miljard dollar voor betaalde. Het platform werkt relatief zelfstandig.\n\nClancy zegt de Twitch-gemeenschap niet de rug toe te keren. Hij wil vaker zelf streamen en heeft nog allerlei ideeën die hij nooit heeft uitgewerkt. Hij hoopt dat kijkers af en toe bij zijn kanaal langskomen.",
+   "published_at": "2026-12-02T17:43:59+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128183410778915169"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128189336420290828"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2128197280020725897"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6724.jpg",
+    "credit": "The Hollywood Reporter",
+    "credit_url": "https://www.hollywoodreporter.com/business/digital/twitch-ceo-dan-clancy-out-livestream-platform-1236767561/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T19:03:27.487510+00:00"
   },
   {
    "id": "c6694",
@@ -17608,34 +17640,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-27T16:30:08.162374+00:00"
-  },
-  {
-   "id": "c2685",
-   "headline": "Rotterdam heeft primeur met trajectcontrole binnen de bebouwde kom",
-   "rubriek": "Binnenland",
-   "lead": "Rotterdam krijgt als eerste stad van Nederland trajectcontrole binnen de bebouwde kom. Op de Matlingeweg wordt de gemiddelde snelheid van automobilisten gemeten over een stuk van 1,2 kilometer.",
-   "body": "Op het traject geldt een maximumsnelheid van 50 kilometer per uur. Bij een trajectcontrole kijkt de apparatuur niet naar de snelheid op één punt, maar naar de gemiddelde snelheid waarmee een automobilist het hele traject aflegt.\n\nDe installatie van alle camera's en apparatuur is vrijdag afgerond. Wanneer de camera's daadwerkelijk gaan registreren, is nog niet bekend. Voorlopig hoeven automobilisten die te hard rijden dus nog geen boete te verwachten.\n\nOp snelwegen is trajectcontrole volgens het Openbaar Ministerie (OM) erg effectief. De Rotterdamse proef moet uitwijzen of dat binnen de bebouwde kom ook geldt.\n\n\"De resultaten laten zien dat automobilisten hun rijgedrag aanpassen. Dat is belangrijk, want snelheid heeft invloed op de verkeersveiligheid\", zegt Marc Pluimers van het OM.",
-   "published_at": "2026-11-27T08:56:22+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126238694344392809"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126246916241400318"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c2685.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/binnenland/6417973/rotterdam-heeft-primeur-met-trajectcontrole-binnen-de-bebouwde-kom.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T10:02:18.296928+00:00"
   }
  ]
 }
