@@ -1,6 +1,66 @@
 {
- "generated": "2026-12-02T21:48:26.762735+00:00",
+ "generated": "2026-12-02T21:54:40.006693+00:00",
  "articles": [
+  {
+   "id": "c6875",
+   "headline": "Dow stijgt, Nasdaq daalt door verkoop van AI-aandelen",
+   "rubriek": "Economie",
+   "lead": "De Dow Jones sloot woensdag hoger, terwijl de Nasdaq verloor. Beleggers verkochten opnieuw aandelen die aan de AI-handel hangen. Nvidia zakte 3 procent.",
+   "body": "De Dow Jones Industrial Average won 321,99 punten (0,63 procent) en eindigde op 51.257,32. Het was de zevende winstdag op rij voor de index. Zo'n reeks was er sinds mei 2025 niet meer. De technologiebeurs Nasdaq leverde 0,45 procent in en sloot op 24.689,01. De S&P 500 verloor 0,04 procent en kwam uit op 7.401,26.\n\nDe Dow kreeg steun van gezondheidszorg- en financiële aandelen, omdat beleggers uit technologie stapten. Amgen steeg 3 procent en UnitedHealth 2 procent. Visa won bijna 2 procent.\n\nNvidia kreeg juist klappen en daalde 3 procent. Topman Jensen Huang verscheen dinsdag voor leden van het Amerikaanse Congres. Daar erkende hij dat een deel van de chips van het bedrijf was omgeleid naar China. Ook andere chipbedrijven stonden onder druk. Qualcomm verloor ruim 2 procent en Intel 3 procent. Geheugenbedrijf Sandisk zakte 4 procent. Oracle, ook een AI-gerelateerd aandeel, leverde bijna 2 procent in.\n\nVolgens Terry Sandven, hoofdstrateeg aandelen bij U.S. Bank Asset Management Group, blijft Nvidia de aandacht trekken. Dat kan richting het einde van het jaar op de stemming blijven drukken. \"In grote mate geldt: zoals tech gaat, gaat ook de brede markt\", zei hij. Tegelijk wijst Sandven op kracht in sectoren buiten technologie. Hij verwacht dat de rotatie tussen sectoren nog een flinke tijd aanhoudt. Wel denkt hij dat er meer rotatie binnen sectoren komt dan eruit.\n\nVoor de rest van de periode verwacht Sandven dat aandelen over het algemeen zijwaarts bewegen, met een opwaartse neiging. Dat komt door de nog steeds sterke verwachtingen voor winstgroei in het nieuwe jaar.\n\nDe Russell 2000, de index van kleinere beursgenoteerde bedrijven, steeg woensdag 0,6 procent. Daarmee deed hij het beter dan de S&P 500 en de Nasdaq. Sinds het begin van het jaar staat de index ongeveer 12 procent hoger. Dat is bijna twee keer zoveel als de winst van de Nasdaq en de Dow in dezelfde periode. De S&P 500 staat ruim 8 procent hoger.",
+   "published_at": "2026-12-02T21:13:42+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128236313161957376"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128236189366751234"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2128241497300472194"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6875.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html?__source=twitter%7Cmain",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T21:53:46.723542+00:00"
+  },
+  {
+   "id": "c6855",
+   "headline": "NSA dringt aan op snellere upgrade van encryptie door AI-risico's",
+   "rubriek": "Tech",
+   "lead": "De Amerikaanse inlichtingendienst NSA dringt aan op een snellere overstap naar nieuwe encryptie. Aanleiding zijn recente ontdekkingen van AI-bedrijven die de beveiliging van sommige gebruikte cryptografie raken.",
+   "body": "De NSA publiceerde woensdag een advies waarin de dienst federale instanties en aannemers oproept hun overstap naar post-quantumcryptografie onmiddellijk te versnellen. Het gaat om organisaties die officieel aangewezen nationale veiligheidssystemen beschermen. Ook bedrijven moeten volgens de dienst snel hun digitale systemen moderniseren.\n\nVolgens de NSA hebben toonaangevende AI-bedrijven recente ontdekkingen verantwoord met de Amerikaanse overheid gedeeld. Die raken de veiligheid van sommige cryptografische systemen die nu in gebruik zijn. \"Deze dreiging vormt, naast de bestaande zorgen over quantumcomputing, een aanzienlijk risico voor cryptografische systemen die gevoelige informatie beschermen\", aldus de dienst. Tegenstanders verzamelen volgens de NSA nu al versleutelde gegevens om die te ontcijferen zodra de techniek dat toelaat. Organisaties moeten de overstap daarom prioriteit geven, voordat verouderde systemen kunnen worden misbruikt.\n\nPost-quantumcryptografie is bedoeld als verdediging tegen een krachtige quantumcomputer die veelgebruikte versleuteling kan kraken, zoals het algoritme RSA. Zo'n computer bestaat voor zover bekend nog niet. Experts waarschuwen wel dat kwaadwillenden nu al data kunnen opslaan om die later te lezen. Die aanpak heet \"harvest now, decrypt later\".\n\nDe oproep om direct te handelen komt eerder dan de bestaande planning. De NSA had instanties tot 2030 gegeven om verouderde nationale veiligheidssystemen uit te faseren. Nieuwe aanschaf moet vanaf 2027 voldoen aan de nieuwe standaard, de Commercial National Security Algorithm Suite 2.0. Wat de nieuwe urgentie precies veroorzaakte, meldde de NSA niet.\n\nIn een aparte verklaring probeerden de NSA, het cyberagentschap CISA en het Witte Huis-kantoor van de National Cyber Director het publiek gerust te stellen. Volgens hun huidige inschatting, in overleg met de technologiebedrijven, vormen de recente AI-ontwikkelingen geen onmiddellijke en wijdverbreide dreiging voor de gebruikte cryptografie. Wel moeten overheid en bedrijfsleven samen snel de digitale infrastructuur en cyberbeveiliging verbeteren.\n\nAnthropic zei maandag dat een intern Claude-model een manier had gevonden om al lang openstaande wiskundige problemen aan te pakken die cruciaal zijn voor post-quantumcryptografie. Er ging speculatie rond dat het bedrijf kwetsbaarheden had ontdekt in huidige encryptie zoals RSA. Anthropic zwakte die geruchten af met de mededeling dat het alleen theoretische aanvallen op post-quantumalgoritmen had onderzocht.\n\nOok het Britse National Cyber Security Centre verwees woensdag naar het Amerikaanse advies en riep op tot dringende actie. De Britse planning blijft ongewijzigd: de belangrijkste migratiestappen moeten uiterlijk 1 januari 2031 klaar zijn.",
+   "published_at": "2026-12-02T20:41:46+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128228149909471483"
+    },
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/BreakingDefense/status/2128241809256063212"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6855.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html?taid=6b10828a62053c00016cb3c5&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T21:54:16.882191+00:00"
+  },
   {
    "id": "c6829",
    "headline": "Grant Gustin hoofdrol in nieuwe medische serie 'Diplomatic Immunity'",
@@ -2190,6 +2250,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T10:24:53.443096+00:00"
+  },
+  {
+   "id": "c6285",
+   "headline": "Leerling van school gestuurd na wangedrag moeder, ook in hoger beroep terecht",
+   "rubriek": "Binnenland",
+   "lead": "Het gerechtshof vindt dat een school in Roosendaal een veertienjarig meisje terecht heeft weggestuurd vanwege het gedrag van haar moeder. Het meisje zit inmiddels thuis zonder onderwijs.",
+   "body": "Het conflict begon met het schooladvies. De moeder wilde dat haar dochter doorstroomde naar 3 vwo. De school vond dat geen goed idee, omdat de cijfers van de leerling daarvoor te laag waren. De moeder vroeg daarna herhaaldelijk om inzage in toetsen en antwoordmodellen en om correctie, omdat ze vond dat haar dochter te lage cijfers kreeg.\n\nDaarna liep de situatie uit de hand. In e-mails aan de school, met verschillende instanties in de cc, deed de moeder vergaande beschuldigingen aan docenten en de school. Ook nam ze zonder toestemming gesprekken met docenten op. Die plaatste ze op een afgeschermd YouTubekanaal.\n\nVolgens het hof leidde dit tot een vertrouwensbreuk. Docenten spraken van een onveilige situatie. Een traject om de relatie te herstellen, wees de moeder af. Het hof oordeelt dat de school het meisje daarom terecht heeft verwijderd. De moeder heeft ook geen recht op inzage in de gevraagde schoolstukken of op een nieuwe beoordeling van het schooladvies.\n\nHet hof erkent dat de gevolgen voor de leerling groot zijn. Zij was volgens de rechters een goede en prettige leerling en is de dupe van de vertrouwensbreuk tussen haar moeder en de school. De rechter roept de moeder op haar dochter zo snel mogelijk aan te melden bij een andere school, zodat ze haar opleiding kan hervatten en weer kan deelnemen aan het sociale leven met leeftijdsgenoten.\n\nDe zaak staat niet op zichzelf. In Maastricht moest een scholiere die goed presteerde en komend voorjaar eindexamen zou doen, de school verlaten na een slepend conflict tussen haar vader en de school. De rechtbank in Roermond noemde dat een uiterste middel. Een rechtbank oordeelde eind vorig jaar ook dat een negenjarige jongen van school mocht na een jarenlang conflict tussen zijn ouders en de school. Rechters benadrukken dat verwijdering alleen is toegestaan als laatste redmiddel, nadat scholen gesprekken hebben gevoerd en alternatieven hebben onderzocht.\n\nHet aantal klachten in het onderwijs groeit. Volgens ongepubliceerde cijfers van Stichting Onderwijsgeschillen komt het dit jaar uit tussen 760 en 800, na jaren van 5 tot 10 procent groei. In een peiling van de Academie en Vakvereniging Schoolleiders onder 414 basisschooldirecteuren zegt 61 procent dat hun school het afgelopen schooljaar minstens één keer een escalatie of conflict met ouders meemaakte. Bijna de helft zegt dat spanningen met ouders het werkplezier of de belastbaarheid van het team in hoge of zeer hoge mate raken. Onderzoeker Peter de Vries van de Rijksuniversiteit Groningen noemt een verstoorde relatie tussen ouders en school een groot probleem.",
+   "published_at": "2026-12-02T09:48:18+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2128063700968046827"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128238534024708522"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6285.jpg",
+    "credit": "NRC",
+    "credit_url": "https://www.nrc.nl/nieuws/2026/12/02/ouders-en-scholen-vechten-conflicten-uit-tot-aan-de-rechtbank-misschien-moeten-we-serieuzer-nadenken-over-hoe-scholen-leren-omgaan-met-ouders-a4942872?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261202",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T21:54:39.993639+00:00"
   },
   {
    "id": "c6274",
@@ -17562,94 +17650,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-27T15:12:48.537985+00:00"
-  },
-  {
-   "id": "c2795",
-   "headline": "Backstreet Boys komen volgend jaar naar Amsterdam en Johan Cruijff ArenA",
-   "rubriek": "Cultuur en leven",
-   "lead": "De Backstreet Boys geven volgend jaar een concert in de Johan Cruijff ArenA in Amsterdam. De Amerikaanse boyband komt daarmee alsnog naar Nederland.",
-   "body": "Het optreden in Amsterdam maakt deel uit van de Europese tour Into The Millennium: HOMECOMING. Naast Amsterdam doet de groep ook Wenen, Berlijn, Zürich, Hamburg en München aan.\n\nDe Backstreet Boys stonden in 2022 voor het laatst in Nederland, tijdens de DNA Tour. Die show in de Ziggo Dome was toen uitverkocht. Bandlid Carter kwam in 2024 nog naar Nederland voor meerdere soloconcerten.\n\nDe groep was in de jaren negentig en het begin van de jaren 2000 razend populair. Grote hits zijn Everybody (Backstreet's Back), I Want It That Way en Quit Playing Games (With My Heart).\n\nDe kaarten voor het concert in de ArenA gaan volgende week vrijdag in de verkoop.",
-   "published_at": "2026-11-27T11:41:28+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126281711214354862"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126280240343216471"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c2795.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/muziek/6417998/backstreet-boys-komen-volgend-jaar-naar-johan-cruijff-arena.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T12:05:58.004545+00:00"
-  },
-  {
-   "id": "c2775",
-   "headline": "Inflatie zet consumenten op jacht naar koopjes, goed nieuws voor Black Friday",
-   "rubriek": "Economie",
-   "lead": "Ondanks hoge inflatie en een zwak consumentenvertrouwen blijven Amerikaanse consumenten uitgeven. Ze letten wel scherper op prijs en jagen op koopjes, ook op Black Friday, waarop alleen al bijna 13 miljard dollar werd besteed.",
-   "body": "Winkelaars snoeien in hun cadeaulijstjes en zoeken actief naar aanbiedingen. Toch groeien de totale bestedingen in de feestdagenperiode nog altijd. De economische omstandigheden knijpen de portemonnee wel dicht: de consumentenprijzen stegen in oktober met 0,4 procent, meer dan verwacht. De prijsindex voor consumentenbestedingen (PCE) kwam in oktober uit op 3,8 procent op jaarbasis. De detailhandelsverkopen groeiden in oktober het langzaamst in bijna een jaar, volgens de CNBC/NRF Retail Monitor.\n\nHet consumentenvertrouwen van de Conference Board zakte in september naar het laagste niveau sinds 2014. Mensen noemden zorgen over inflatie en de arbeidsmarkt. Retailers als Walmart en Lowe's meldden tragere verkopen, kleinere winkelmandjes en minder grote en niet-noodzakelijke aankopen.\n\nToch wijzen cijfers en prognoses op ruime uitgaven. Volgens de Conference Board geeft de gemiddelde Amerikaan dit jaar 1.049 dollar uit aan cadeaus en andere aankopen, 5,9 procent meer dan vorig jaar (990 dollar). Gecorrigeerd voor inflatie is dat nog 3,2 procent meer. De verwachting is dat de feestdagenverkoop boven de 1 biljoen dollar uitkomt, al helpt de inflatie die groei een handje.\n\nAdobe zag dat consumenten in de eerste 22 dagen van november 82,5 miljard dollar online uitgaven, 9,1 procent meer dan een jaar eerder. Salesforce verwacht in de week van 24 tot en met 30 november een recordomzet: 357 miljard dollar online wereldwijd en 84 miljard dollar in de VS, beide 6 procent meer dan vorig jaar. Winkeliers geven bovendien meer korting: in de VS lag het kortingspercentage in november 8 procent hoger.\n\nUit de Black Friday-enquête van Deloitte blijkt dat 87 procent van de ondervraagden van plan is te kopen tijdens Black Friday en Cyber Monday. Dat is het hoogste sinds 2016; vorig jaar was het 82 procent. Gemiddeld willen consumenten 624 dollar uitgeven, vergelijkbaar met vorig jaar. Deloitte hield de enquête half oktober onder 1.200 consumenten. Generatie Z doet volop mee, en 40 procent van hen wil achteraf betalen via 'buy now, pay later'.\n\nBrian McCarthy van Deloitte zegt dat mensen de prijsdruk voelen en nadenken over hun financiële positie, maar de feestdagen toch willen beschermen. Uitgaven die de afgelopen maanden werden uitgesteld, concentreren zich nu in aanbiedingsperiodes. Over 'buy now, pay later' zegt hij dat het een manier is om het moment van betalen uit te stellen.\n\nOok retailers zijn optimistisch. Walmart-financieel directeur John David Rainey spreekt van een veerkrachtige consument en een feestdagenkwartaal dat 'redelijk goed is begonnen'. Target zet duizenden producten in de aanbieding voor 5 dollar of minder. Topman Michael Fiddelke zei aangemoedigd te zijn door de start van het kwartaal.",
-   "published_at": "2026-11-27T11:05:36+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2126271214515572926"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126301293517967361"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c2775.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html?taid=6b096400ea3e5e0001e1e49c&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T13:23:23.757238+00:00"
-  },
-  {
-   "id": "c2764",
-   "headline": "Rabobank keert terug als hoofdsponsor van Visma | Lease a Bike",
-   "rubriek": "Sport",
-   "lead": "Rabobank keert vanaf 2027 terug als hoofdsponsor van de vrouwenploeg van Visma | Lease a Bike. De bank was veertien jaar geleden gestopt met het wielrennen.",
-   "body": "Rabobank wordt volgend seizoen titelsponsor van de vrouwenploeg. Teambaas Richard Plugge noemt het een bijzonder moment, gezien de gezamenlijke geschiedenis. \"Het laat zien dat Rabobank vertrouwen heeft in onze ploeg en in de toekomst van het vrouwenwielrennen\", laat hij weten.\n\nDe bank trok zich in 2012 terug uit het wielrennen, na onthullingen over dopinggebruik binnen de toenmalige Rabobank-ploeg. Dat team was een voorloper van het huidige Visma. De vrouwenploeg bleef Rabobank nog tot 2016 trouw. Carlo van Kemenade, directielid van Rabobank, zegt in het persbericht: \"Dit past bij ons. Van de eerste kennismaking met de sport tot presteren op het hoogste niveau: we willen bijdragen aan een sport waarin talent nog meer ruimte verdient.\"\n\nDe terugkeer gebeurt stap voor stap. Halverwege 2025 omarmde de bank de Rabo Dikke Banden Races weer. Sinds 1 juli is Rabobank ook shirtsponsor van de mannen- en vrouwenploeg. Vorige week presenteerde de bank zich bovendien als titelsponsor van de Rabo NXT Classic, de voormalige Hel van het Mergelland.\n\nOok sportief sluit de cirkel zich. In 2016 reden Marianne Vos en Pauline Ferrand-Prévot voor het Rabobank Liv Cycling Team, samen met onder anderen Katarzyna Niewiadoma en Anna van der Breggen. Vos en Ferrand-Prévot zijn volgend jaar de kopvrouwen van de ploeg en dragen dan opnieuw een Rabobank-shirt. Vos speelt ook een rol in de aankondigingsvideo.\n\nRabobank wordt niet de hoofdsponsor van de mannenploeg. Van Kemenade zei in mei in een podcast dat de bank daar voorlopig geen ambitie voor heeft. Een woordvoerder van de ploeg liet eerder deze week weten dat de sponsor van de mannen naar verwachting in december wordt bekendgemaakt.\n\nDonderdag werd bekend dat softwareleverancier Visma na dit seizoen stopt als naamsponsor van de mannen- en vrouwenploeg. Het bedrijf blijft wel aan het team verbonden en verlengde de samenwerking. Vanaf volgend seizoen verschijnen verschillende nationale merken van Visma uit heel Europa met hun logo op het wedstrijdshirt.",
-   "published_at": "2026-11-27T10:55:52+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2126268765935407463"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126287791373840521"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2126287443569651799"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c2764.jpg",
-    "credit": "WielerFlits",
-    "credit_url": "https://www.wielerflits.nl/nieuws/rabobank-keert-terug-als-hoofdsponsor-van-visma-lease-a-bike-vrouwen/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T12:36:57.777152+00:00"
   }
  ]
 }
