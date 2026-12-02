@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-02T08:01:00.102406+00:00",
+ "generated": "2026-12-02T08:16:43.002732+00:00",
  "news": [
+  {
+   "id": "c6191",
+   "headline_nl": "Thijs Kraaijeveld trapt af in Rotterdam; Aagaard en Malmberg pakken eerste gele trui",
+   "summary_nl": "Feyenoorder Thijs Kraaijeveld is van start gegaan, en Tobias Aagaard en Matias Malmberg hebben de eerste gele trui veroverd, meldt Telesport. Het gaat om een sportief evenement in Rotterdam.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-02T08:16:43.002732+00:00",
+   "posted_at": "2026-12-02T07:45:47+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128032867770908903"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128035638872064411"
+    }
+   ]
+  },
   {
    "id": "c6172",
    "headline_nl": "Navo-buitenlandministers bijeen; Rutte spreekt pers toe",
@@ -17,6 +36,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128032534629917018"
+    },
+    {
+     "name": "Germany at NATO",
+     "url": "https://x.com/GermanyNATO/status/2128037158871064714"
     }
    ]
   },
@@ -445,6 +468,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128009169324122274"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128034955406057833"
     }
    ]
   },
@@ -663,6 +690,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2127894690234056892"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2128035013006352498"
     }
    ]
   },
@@ -3329,29 +3360,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127721248960475605"
-    }
-   ]
-  },
-  {
-   "id": "c5087",
-   "headline_nl": "Twijfel onder OpenAI-investeerders groeit over waardering en kasbehoefte",
-   "summary_nl": "Investeerders in OpenAI twijfelen steeds vaker aan de waardering van het bedrijf en de hoeveelheid geld die het nodig heeft. Dat meldt de Financial Times.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-01T19:56:26.303082+00:00",
-   "posted_at": "2026-12-01T05:15:14+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127632592950145169"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127715968726024689"
-    },
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2127847733964779544"
     }
    ]
   }
