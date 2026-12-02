@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:09:50.274107+00:00",
+ "generated": "2026-12-02T18:15:03.467195+00:00",
  "articles": [
   {
    "id": "c6694",
@@ -240,6 +240,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T16:09:16.811318+00:00"
+  },
+  {
+   "id": "c6581",
+   "headline": "EU wil miljarden investeren in uitbreiding van het stroomnet",
+   "rubriek": "Economie",
+   "lead": "EU-landen en het Europees Parlement hebben afspraken gemaakt om de stroomnetten beter op elkaar aan te sluiten. Zo moet groene stroom makkelijker de grens over en gaat er minder energie verloren.",
+   "body": "Europese landen wekken steeds meer stroom op met wind en zon. Die elektriciteit komt alleen niet altijd terecht waar ze nodig is. Sommige landen houden stroom over, andere komen tekort. De EU wil dat landen hun elektriciteit makkelijker met elkaar delen.\n\nDe verbindingen tussen landen hebben nu vaak te weinig capaciteit. Windmolens en zonnepanelen kunnen daardoor volop stroom opwekken die niet kan worden afgevoerd. Die groene stroom wordt dan soms niet gebruikt, terwijl een buurland er juist om vraagt.\n\nDat kost veel geld. De Europese Commissie schat dat overbelasting van stroomnetten in de EU in 2022 al 5,2 miljard euro kostte. Zonder maatregelen kan dat bedrag in 2030 oplopen tot 26 miljard euro. In 2040 kan het mogelijk gaan om 310 terawattuur aan groene stroom die verloren gaat. Europese netbeheerders moeten daarom meer geld steken in de uitbreiding van het netwerk.\n\nEU-energiecommissaris Dan Jørgensen benadrukt het belang van betere verbindingen. \"We moeten beter verbonden zijn. Om redenen van energiezekerheid, maar ook vanwege de prijzen. Hoe beter verbonden, hoe lager de prijzen\", zei hij tegen Euronews.\n\nOok Nederland kampt met een overvol stroomnet. Op steeds meer plekken kunnen bedrijven en woningbouwprojecten niet worden aangesloten, omdat er onvoldoende capaciteit is. Betere verbindingen met buurlanden kunnen helpen om stroom beter te verdelen.\n\nHet akkoord moet nog formeel worden goedgekeurd door de EU-landen en het Europees Parlement.",
+   "published_at": "2026-12-02T15:16:45+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128146357676360028"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128185962647724458"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6581.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6418548/eu-wil-miljarden-in-uitbreiding-stroomnet-steken-om-verspilling-tegen-te-gaan.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T18:15:03.455035+00:00"
   },
   {
    "id": "c6564",
@@ -17612,38 +17640,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-27T13:24:13.843794+00:00"
-  },
-  {
-   "id": "c2652",
-   "headline": "Franse economie krimpt 0,2 procent in derde kwartaal",
-   "rubriek": "Economie",
-   "lead": "De Franse economie is in het derde kwartaal met 0,2 procent gekrompen. De vertraging blijkt daarmee scherper dan eerst werd gedacht.",
-   "body": "Het bruto binnenlands product van Frankrijk daalde in het derde kwartaal met 0,2 procent. Eerdere cijfers gaven nog een gunstiger beeld van de ontwikkeling.\n\nDe neerwaartse bijstelling komt boven op andere waarschuwingssignalen voor het land. De krimp past in een patroon waarin de Franse economie onder druk staat.",
-   "published_at": "2026-11-27T08:00:13+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126224561020567823"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126236818441912642"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/17307609/pexels-photo-17307609.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Miloš Steklý",
-    "credit_url": "https://www.pexels.com/@milos-stekly-99816836",
-    "pexels_id": 17307609,
-    "origin": "pexels"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_4_131351.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_4_131351.jpg",
-    "duration_s": 30
-   },
-   "version": 2,
-   "written_at": "2026-11-27T09:16:01.415180+00:00"
   }
  ]
 }

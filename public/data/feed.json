@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:53:57.578834+00:00",
+ "generated": "2026-12-02T18:09:30.073238+00:00",
  "news": [
   {
    "id": "c6694",
@@ -22,8 +22,8 @@
   },
   {
    "id": "c6697",
-   "headline_nl": "Live KNVB-beker: Heerenveen tegen De Treffers, later Fortuna Sittard-Twente",
-   "summary_nl": "In de KNVB-beker speelt sc Heerenveen tegen De Treffers. Later op de avond volgt het duel Fortuna Sittard tegen FC Twente.",
+   "headline_nl": "Heerenveen leidt 1-0 tegen De Treffers in KNVB-beker",
+   "summary_nl": "Luca Oyen heeft Heerenveen na twintig minuten op 1-0 gezet tegen De Treffers in de KNVB-beker. Later speelt ook Fortuna Sittard tegen Twente.",
    "rubriek": "Sport",
    "score": 5.25,
    "verified_at": "2026-12-02T17:53:57.578834+00:00",
@@ -36,6 +36,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128182969210638358"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128188902167200241"
     }
    ]
   },
@@ -170,6 +174,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128155478102311059"
+    }
+   ]
+  },
+  {
+   "id": "c6581",
+   "headline_nl": "EU wil miljarden investeren in uitbreiding van het stroomnet",
+   "summary_nl": "De Europese Unie wil miljarden euro's steken in de uitbreiding van het stroomnet om verspilling tegen te gaan. Het plan moet de netcongestie in Europa verminderen.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-02T18:09:30.073238+00:00",
+   "posted_at": "2026-12-02T15:16:45+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128146357676360028"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128185962647724458"
     }
    ]
   },
@@ -2485,8 +2508,8 @@
   },
   {
    "id": "c5862",
-   "headline_nl": "Trump roemt Amerikaanse ruimtetests na bericht over Chinees anti-satellietwapen",
-   "summary_nl": "President Trump benadrukt de Amerikaanse ruimtetests na berichten over een Chinees wapen tegen satellieten. De ontwikkelingen versterken de geopolitieke spanningen rond militaire activiteiten in de ruimte.",
+   "headline_nl": "Pentagon bevestigt Chinese test van wapen in de ruimte; Trump roemt eigen ruimtetests",
+   "summary_nl": "Het Pentagon heeft bevestigd dat China een wapen in de ruimte heeft getest. Trump roemt intussen de Amerikaanse ruimtetests als reactie op het bericht.",
    "rubriek": "Buitenland",
    "score": 4.55,
    "verified_at": "2026-12-02T04:25:41.013927+00:00",
@@ -3269,33 +3292,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2127953649460466058"
-    }
-   ]
-  },
-  {
-   "id": "c5572",
-   "headline_nl": "Goud zakt richting 3.600 dollar nu rentes en dollar stijgen",
-   "summary_nl": "Goud zakte richting 3.600 dollar nu de Amerikaanse staatsrentes en de dollar stijgen. Zilver hield beperkte winst vast mee met de Wall Street-rally.",
-   "rubriek": "Economie",
-   "score": 5.0,
-   "verified_at": "2026-12-02T03:24:06.575840+00:00",
-   "posted_at": "2026-12-01T14:41:40+00:00",
-   "sources": [
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2127775140486516845"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2127786574859386930"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2127955524318552568"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127961036514873770"
     }
    ]
   }
