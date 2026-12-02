@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-02T21:32:21.066552+00:00",
+ "generated": "2026-12-02T21:47:48.252589+00:00",
  "news": [
+  {
+   "id": "c6875",
+   "headline_nl": "Dow stijgt, Nasdaq daalt door verkoop van AI-aandelen",
+   "summary_nl": "De Dow Jones steeg woensdag, terwijl de Nasdaq daalde door aanhoudende verkopen in aandelen die aan de AI-handel gekoppeld zijn. Het beeld komt van de Amerikaanse beursslot.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-02T21:47:48.252589+00:00",
+   "posted_at": "2026-12-02T21:13:42+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128236313161957376"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128236189366751234"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2128241497300472194"
+    }
+   ]
+  },
+  {
+   "id": "c6855",
+   "headline_nl": "NSA dringt aan op snellere upgrade van encryptie door AI-risico's",
+   "summary_nl": "De Amerikaanse inlichtingendienst NSA roept organisaties op hun encryptie sneller te moderniseren. Volgens de NSA maakt AI-ontdekking van kwetsbaarheden de beveiligingsrisico's groter.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2026-12-02T21:47:48.252589+00:00",
+   "posted_at": "2026-12-02T20:41:46+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128228149909471483"
+    },
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/BreakingDefense/status/2128241809256063212"
+    }
+   ]
+  },
   {
    "id": "c6829",
    "headline_nl": "Grant Gustin hoofdrol in nieuwe medische serie 'Diplomatic Immunity'",
@@ -67,6 +109,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128235645361377334"
+    }
+   ]
+  },
+  {
+   "id": "c6827",
+   "headline_nl": "Liverpool wint met 2-1 van Sunderland; Wirtz scoort",
+   "summary_nl": "Liverpool heeft Sunderland in de Premier League met 2-1 verslagen. Florian Wirtz was een van de doelpuntenmakers voor de thuisploeg.",
+   "rubriek": "Sport",
+   "score": 5.05,
+   "verified_at": "2026-12-02T21:47:48.252589+00:00",
+   "posted_at": "2026-12-02T19:44:00+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128213613747810487"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128239773785448497"
     }
    ]
   },
@@ -568,6 +629,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128212647095001541"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128240567926587646"
     }
    ]
   },
@@ -1192,8 +1257,8 @@
   },
   {
    "id": "c6396",
-   "headline_nl": "Man United onderaan na 0-1 bij Newcastle; Palace wint bij Chelsea",
-   "summary_nl": "Manchester United verliest bij Newcastle en staat daardoor onderaan de Premier League-stand. Crystal Palace wint intussen bij Chelsea.",
+   "headline_nl": "Man United onderaan na 0-1 bij Newcastle; Chelsea wint 2-1 van Palace",
+   "summary_nl": "Chelsea heeft Crystal Palace met 2-1 verslagen na een late omslag in Londen. Manchester United staat na een 0-1 nederlaag bij Newcastle nog steeds onderaan, al kan de ploeg de degradatiezone verlaten.",
    "rubriek": "Sport",
    "score": 3.85,
    "verified_at": "2026-12-02T18:25:09.743881+00:00",
@@ -1364,8 +1429,8 @@
   },
   {
    "id": "c6341",
-   "headline_nl": "Russische aanvallen op Kyiv en Kharkiv doden vijftien mensen; Duitse ambassade beschadigd",
-   "summary_nl": "Een golf van Russische drone- en raketaanvallen op Kyiv en Kharkiv heeft volgens POLITICO vijftien doden gemaakt. De Duitse ambassade in Kyiv is bij de aanvallen beschadigd.",
+   "headline_nl": "Russische aanvallen in Oekraïne doden zeventien mensen; Duitse ambassade beschadigd",
+   "summary_nl": "Het dodental van de Russische aanvallen op Oekraïne is opgelopen tot zeventien, meldt de South China Morning Post. Bij de aanvallen is ook de Duitse ambassade in Kyiv geraakt.",
    "rubriek": "Buitenland",
    "score": 6.15,
    "verified_at": "2026-12-02T15:33:01.426802+00:00",
@@ -1619,6 +1684,25 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2128066742748360712"
+    }
+   ]
+  },
+  {
+   "id": "c6285",
+   "headline_nl": "Leerling van school gestuurd na wangedrag moeder, ook in hoger beroep terecht",
+   "summary_nl": "Een school heeft een leerling weggestuurd vanwege het wangedrag van de moeder. De zaak is ook in hoger beroep behandeld.",
+   "rubriek": "Binnenland",
+   "score": 2.8,
+   "verified_at": "2026-12-02T21:47:48.252589+00:00",
+   "posted_at": "2026-12-02T09:48:18+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2128063700968046827"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128238534024708522"
     }
    ]
   },
@@ -3220,94 +3304,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2127840279646658759"
-    }
-   ]
-  },
-  {
-   "id": "c5780",
-   "headline_nl": "Bloom Energy-aandeel stijgt sterk na deal voor SpaceX-datacenter in Texas",
-   "summary_nl": "Het aandeel van Bloom Energy schoot omhoog na berichten dat het bedrijf stroomsystemen levert voor een datacenterproject van 24 miljard dollar van SpaceX in Texas. Het is de grootste deal tot nu toe voor het bedrijf.",
-   "rubriek": "Economie",
-   "score": 4.6,
-   "verified_at": "2026-12-01T20:43:30.666047+00:00",
-   "posted_at": "2026-12-01T18:35:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127833898511999132"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2127860052488839603"
-    }
-   ]
-  },
-  {
-   "id": "c5774",
-   "headline_nl": "Californië klaagt Berkshire Hathaway-onderdelen aan om manipulatie van benzineprijzen",
-   "summary_nl": "Californië heeft onderdelen van Berkshire Hathaway aangeklaagd, waaronder Pilot Travel Centers. De staat beschuldigt hen van het manipuleren van benzineprijzen, waardoor consumenten naar schatting honderden miljoenen dollars hebben verloren.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-01T19:56:26.303082+00:00",
-   "posted_at": "2026-12-01T18:10:10+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127827612202307696"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127849763232010566"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127869375499669986"
-    }
-   ]
-  },
-  {
-   "id": "c5750",
-   "headline_nl": "AWS presenteert eerste eigen open-weight AI-model als Amerikaans alternatief",
-   "summary_nl": "Amazon Web Services heeft zijn eerste intern ontwikkelde open-weight AI-model uitgebracht. Het model is bedoeld als Amerikaans alternatief dat bedrijven beschermt tegen het delen van prompts en data met commerciële modelmakers.",
-   "rubriek": "Tech",
-   "score": 5.35,
-   "verified_at": "2026-12-01T18:07:39.357091+00:00",
-   "posted_at": "2026-12-01T17:49:05+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2127822305673843197"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127822346648011229"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127882242005295182"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2128028898026008646"
-    }
-   ]
-  },
-  {
-   "id": "c5749",
-   "headline_nl": "Acteur Michael Caine overleden op 93-jarige leeftijd",
-   "summary_nl": "De Britse acteur Michael Caine is dinsdag in Londen overleden, 93 jaar oud. Hij won twee Oscars en was bekend van films als Zulu, The Ipcress File en Batman Begins.",
-   "rubriek": "Cultuur en leven",
-   "score": 6.55,
-   "verified_at": "2026-12-01T17:51:53.066545+00:00",
-   "posted_at": "2026-12-01T17:33:36+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127820682587238502"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127818409286979999"
     }
    ]
   }
