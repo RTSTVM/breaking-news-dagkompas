@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-02T09:34:22.129990+00:00",
+ "generated": "2026-12-02T09:49:54.494184+00:00",
  "news": [
+  {
+   "id": "c6264",
+   "headline_nl": "Hack reserveringssystemen restaurants treft door heel Nederland ook Librije",
+   "summary_nl": "Gehackte reserveringssystemen van restaurants in heel Nederland, waaronder die van Librije, sturen klanten valse aanbetalingsverzoeken. Klanten worden gewaarschuwd geen betaling te doen zonder controle.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "verified_at": "2026-12-02T09:49:54.494184+00:00",
+   "posted_at": "2026-12-02T09:16:18+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128055647442817026"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128062087876272326"
+    }
+   ]
+  },
+  {
+   "id": "c6255",
+   "headline_nl": "Israëlische troepen ontruimen vier illegale buitenposten op de Westelijke Jordaanoever",
+   "summary_nl": "Israëlische troepen hebben vier van de zes illegale buitenposten op de Westelijke Jordaanoever ontruimd. Dertien mensen werden aangehouden.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-02T09:49:54.494184+00:00",
+   "posted_at": "2026-12-02T09:15:09+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2128055359013023945"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128059138823368753"
+    }
+   ]
+  },
   {
    "id": "c6203",
    "headline_nl": "Bayern wint met 6-0 van Hertha; Urbig en Upamecano geblesseerd",
@@ -243,6 +281,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128044363821256727"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128060378055852268"
     }
    ]
   },
@@ -970,6 +1012,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2128029666334159202"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128060606720651668"
     }
    ]
   },
@@ -3318,44 +3364,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2127765901860573232"
-    }
-   ]
-  },
-  {
-   "id": "c5133",
-   "headline_nl": "Indiase economie groeit sterker dan verwacht; oproep tot forse renteverhoging",
-   "summary_nl": "De sterkere Indiase economische groei geeft steun aan oproepen aan de centrale bank om deze week de rente fors te verhogen. Beleidsmakers zien tegelijk dat de inflatiedruk breder wordt.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-01T11:48:31.419708+00:00",
-   "posted_at": "2026-12-01T06:15:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127647666632855965"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2127726941457338619"
-    }
-   ]
-  },
-  {
-   "id": "c5123",
-   "headline_nl": "Bitcoin boven 60.000 dollar bij start van december",
-   "summary_nl": "De bitcoinkoers staat aan het begin van december boven de 60.000 dollar. Toenemende risicobereidheid rond AI-aandelen zorgde dinsdag voor stijgende beurskoersen.",
-   "rubriek": "Economie",
-   "score": 3.8,
-   "verified_at": "2026-12-01T12:19:50.682461+00:00",
-   "posted_at": "2026-12-01T06:05:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127645151153561666"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127732444115702234"
     }
    ]
   }
