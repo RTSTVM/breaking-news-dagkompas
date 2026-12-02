@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T03:08:55.389066+00:00",
+ "generated": "2026-12-02T03:14:14.016960+00:00",
  "articles": [
   {
    "id": "c6028",
@@ -152,6 +152,62 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T00:24:26.265989+00:00"
+  },
+  {
+   "id": "c5968",
+   "headline": "Vance wil Republikeinen laten inspelen op zorg en ongelijkheid na nederlaag",
+   "rubriek": "Buitenland",
+   "lead": "Vicepresident JD Vance wil dat Republikeinen na hun zware nederlaag bij de tussentijdse verkiezingen laten zien dat ze bereid zijn werk te maken van zorg, vermogensongelijkheid en andere kwesties die Amerikanen raken.",
+   "body": "Vance dringt erop aan dat de partij zich herstelt door deze kernonderwerpen op te pakken. Het gaat om Amerikanen die het vertrouwen in Washington zijn kwijtgeraakt. Met een nieuwe bereidheid om hun zorgen aan te pakken moet de partij dat vertrouwen terugwinnen.\n\nOver de boodschap van de kiezers was Vance duidelijk. \"Ze waren het met Donald Trump eens dat het systeem corrupt is, maar ze willen dat het Congres, dat hun hele overheid sneller werkt om daar meer aan te doen\", zei hij. \"Ze willen niet alleen presidentiële decreten of belastingverlagingen. Ze willen echte verandering.\"",
+   "published_at": "2026-12-01T23:10:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127903106918654222"
+    },
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2127960556799664586"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/32177182/pexels-photo-32177182.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Ramaz Bluashvili",
+    "credit_url": "https://www.pexels.com/@ramazphotos",
+    "pexels_id": 32177182,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T03:14:03.872688+00:00"
+  },
+  {
+   "id": "c5970",
+   "headline": "Prijzen lithium-ionbatterijen stijgen dit jaar 5 procent",
+   "rubriek": "Tech",
+   "lead": "De prijzen van lithium-ionbatterijen zijn dit jaar met 5 procent gestegen. Toch zijn ze nog altijd 92 procent goedkoper dan in 2010, een daling die energiemarkten wereldwijd heeft veranderd.",
+   "body": "Het is pas de tweede keer sinds 2010 dat de prijzen van lithium-ionbatterijen over een heel jaar stijgen. Dat blijkt uit cijfers van BloombergNEF, dat de prijzen sinds dat jaar bijhoudt. Een batterijpakket kostte dit jaar gemiddeld 117 dollar per kilowattuur, tegen 111 dollar in 2025. Eerder gebeurde dit in 2022.\n\nGrondstoffen werden duurder, net als toen. Daar kwamen dit jaar andere factoren bij. In de Verenigde Staten kregen batterijen te maken met importheffingen. In China veranderde het beleid: het land verlaagde de belastingteruggave voor geëxporteerde batterijen en voerde een verbruiksbelasting in op nieuwe cellen. Ook de vraag naar vaste opslag in China viel onverwacht sterk uit, aldus BloombergNEF.\n\nOver een langere periode is het beeld nog altijd een dalend prijsverloop. Gecorrigeerd voor inflatie zijn de pakketprijzen sinds 2010 met 92 procent gedaald. Lithium-ionbatterijen zitten inmiddels in elektrische auto's en e-bikes, maar ook in opslag voor het stroomnet en in noodstroomsystemen van datacenters. In het begin waren ze beperkt tot consumentenelektronica, waar energiedichtheid een meerprijs opleverde. Toen de markt voor elektrische auto's op gang kwam, schoot de productiecapaciteit omhoog.\n\nHet afgelopen decennium verdubbelde de productie, terwijl de prijzen jaarlijks met 17 tot 19 procent daalden. Batterijen drukken volgens een recente studie ook de stroomprijzen. In Californië verlaagde elke geïnstalleerde megawattuur aan opslag de avondpiekprijs met 1,11 dollar per megawattuur, zonder effect op de prijzen buiten de piek.\n\nBloombergNEF verwacht dat de prijsdaling doorzet, ondanks tijdelijke verstoringen. Eind van dit decennium zou een pakket 88 dollar per kilowattuur kosten, in 2035 nog 71 dollar. Pakketten met lithium-ijzerfosfaatcellen, die goedkopere grondstoffen gebruiken, zijn al goedkoper. Die worden nu gemiddeld voor 88 dollar per kilowattuur geproduceerd.",
+   "published_at": "2026-12-01T23:05:05+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127901828775919813"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127957224152527246"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5970.jpg",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T03:14:14.005440+00:00"
   },
   {
    "id": "c5969",
@@ -17608,62 +17664,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T21:38:13.794844+00:00"
-  },
-  {
-   "id": "c1963",
-   "headline": "Huawei en lokale partner melden doorbraak in chipontwerpsoftware",
-   "rubriek": "Tech",
-   "lead": "Huawei en een lokale softwarepartner zeggen een doorbraak te hebben bereikt in Chinese tools voor chipontwerp. Zo willen ze de Amerikaanse beperkingen op dit gebied omzeilen.",
-   "body": "Huawei en een Chinese softwareleverancier stellen dat ze de Amerikaanse maatregelen tegen het gebruik van geavanceerde chipontwerpsoftware hebben overwonnen. Het gaat om een binnenlands alternatief voor programma's waarmee chips worden ontworpen.\n\nDie markt wordt al lange tijd gedomineerd door twee Amerikaanse bedrijven: Synopsys en Cadence. Volgens Huawei en de partner maakt de nieuwe software het mogelijk om chips van de volgende generatie voor telefoons en servers in eigen land te ontwerpen.\n\nHuawei en de softwareleverancier werken samen aan deze producten van de volgende generatie. Over de precieze werking en de prestaties van de tools zijn geen details genoemd.\n\nHuawei heeft meer dan 8.000 patenten die met kunstmatige intelligentie te maken hebben. Het techbedrijf besteedt meer dan 20 procent van zijn omzet aan onderzoek en ontwikkeling.\n\nDe aankondiging past in de Chinese inspanningen om minder afhankelijk te worden van buitenlandse technologie.",
-   "published_at": "2026-11-26T09:39:31+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2125887163736764429"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2125945205069107676"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1963.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/spotlight/huawei-crackdown/china-s-huawei-says-it-has-homegrown-answer-to-us-chip-design-tool-curbs",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T13:41:05.563980+00:00"
-  },
-  {
-   "id": "c1928",
-   "headline": "Letse premier wil dat EU naar bevroren Russische tegoeden kijkt voor steun Oekraïne",
-   "rubriek": "Buitenland",
-   "lead": "De Letse premier Andris Kulbergs wil dat de EU serieus onderzoekt of bevroren Russische tegoeden kunnen dienen om Oekraïne te financieren. Hij zegt dat Europeanen daarvoor de moed missen.",
-   "body": "Kulbergs riep de EU op om het gebruik van geblokkeerde Russische tegoeden voor steun aan Oekraïne \"volledig\" te bekijken. Hij wees erop dat Letland 6,4 procent van zijn bbp aan defensie uitgeeft en Kyiv ook op andere manieren flink financieel steunt.\n\nOok in andere woorden was de premier scherp. Volgens hem hebben Europeanen niet de \"ballen\" om de bevroren Russische tegoeden in te zetten voor Oekraïne.\n\nHet Tsjechische Europarlementslid Ondřej Kolář deelt die mening. \"We zijn bang voor Rusland, en hoe meer angst we tonen, hoe sterker we hen maken\", zei hij in het Euronews-programma The Ring.\n\nDe oproep van Kulbergs komt op een moment dat EU-leiders ook praten over de volgende meerjarenbegroting. Ze willen die voor het einde van het jaar rond krijgen. Donderdag en vrijdag intensiveren ze het overleg, in december volgt een nieuwe top in Brussel over hetzelfde onderwerp.\n\nDe lidstaten zijn verdeeld over de totale omvang van die begroting. Duitsland leidt een groep landen die er nog tientallen miljarden vanaf wil halen ten opzichte van het voorstel van de Europese Commissie.",
-   "published_at": "2026-11-26T09:24:01+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2125883263910637749"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2125899433745285556"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1928.jpg",
-    "credit": "POLITICO Europe",
-    "credit_url": "https://x.com/POLITICOEurope/status/2125883263910637749",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T10:51:05.560271+00:00"
   }
  ]
 }

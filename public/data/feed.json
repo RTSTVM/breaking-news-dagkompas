@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:53:24.379484+00:00",
+ "generated": "2026-12-02T03:08:49.044233+00:00",
  "news": [
   {
    "id": "c6028",
@@ -101,6 +101,44 @@
     {
      "name": "Breaking Defense",
      "url": "https://x.com/BreakingDefense/status/2127917711543959906"
+    }
+   ]
+  },
+  {
+   "id": "c5968",
+   "headline_nl": "Vance wil Republikeinen laten inspelen op zorg en ongelijkheid na nederlaag",
+   "summary_nl": "Vicepresident JD Vance dringt er bij Republikeinen op aan om zich na de tussentijdse verkiezingsnederlaag te richten op onderwerpen als zorg en vermogensongelijkheid. Hij wil zo het vertrouwen van Amerikanen terugwinnen die het vertrouwen in Washington zijn verloren.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-02T03:08:49.044233+00:00",
+   "posted_at": "2026-12-01T23:10:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127903106918654222"
+    },
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2127960556799664586"
+    }
+   ]
+  },
+  {
+   "id": "c5970",
+   "headline_nl": "Prijzen lithium-ionbatterijen stijgen dit jaar 5 procent",
+   "summary_nl": "De prijzen van lithium-ionbatterijen zijn dit jaar met 5 procent gestegen, maar liggen nog altijd 92 procent lager dan in 2010. De ontwikkeling beïnvloedt de energiemarkten wereldwijd.",
+   "rubriek": "Tech",
+   "score": 3.55,
+   "verified_at": "2026-12-02T03:08:49.044233+00:00",
+   "posted_at": "2026-12-01T23:05:05+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127901828775919813"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127957224152527246"
     }
    ]
   },
@@ -3326,56 +3364,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2127611081447088602"
-    }
-   ]
-  },
-  {
-   "id": "c4936",
-   "headline_nl": "Rechter stelt executie van Fort Hood-schutter Nidal Hasan uit",
-   "summary_nl": "Een Amerikaanse rechter heeft de geplande executie van Nidal Hasan, de schutter van de aanslag op de militaire basis Fort Hood, uitgesteld. Hasan werd eerder veroordeeld voor de moordpartij waarbij dertien mensen om het leven kwamen.",
-   "rubriek": "Buitenland",
-   "score": 4.95,
-   "verified_at": "2026-11-30T22:42:25.711108+00:00",
-   "posted_at": "2026-11-30T22:30:13+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127530668187959355"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127531614154502350"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127539852157579334"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127633663927984364"
-    }
-   ]
-  },
-  {
-   "id": "c4939",
-   "headline_nl": "Trump Media verkoopt bitcoin om schuld van 1 miljard dollar af te lossen",
-   "summary_nl": "Trump Media heeft bitcoin verkocht om een schuld van ruim 1 miljard dollar af te lossen, meldt de Financial Times. Eerder was al bekend dat het bedrijf 450 miljoen dollar ophaalde met bitcoin voor dit doel.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-11-30T23:43:35.301942+00:00",
-   "posted_at": "2026-11-30T22:29:49+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2127530565197070482"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127545338252681307"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127567044002422956"
     }
    ]
   }
