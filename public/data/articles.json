@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T00:03:20.180762+00:00",
+ "generated": "2026-12-02T00:08:57.469839+00:00",
  "articles": [
   {
    "id": "c5969",
@@ -98,6 +98,34 @@
    "written_at": "2026-12-01T23:06:25.310548+00:00"
   },
   {
+   "id": "c5929",
+   "headline": "Versant-voorzitter David Novak stapt om gezondheidsredenen op uit bestuur",
+   "rubriek": "Economie",
+   "lead": "David Novak stapt om persoonlijke gezondheidsredenen op als voorzitter van het bestuur van Versant, het mediabedrijf dat uit Comcast is voortgekomen. Gerald Hassell neemt het voorzitterschap over.",
+   "body": "Novak liet het bestuur maandag weten dat hij vertrekt. Dat blijkt uit een melding aan de Amerikaanse beurstoezichthouder SEC. Met zijn vertrek krimpt het bestuur van tien naar negen leden.\n\nHassell, oud-topman van Bank of New York Mellon, zit sinds de afsplitsing in het Versant-bestuur. Hij was eerder ook bestuurslid bij Comcast en MetLife. Rebecca Campbell neemt de plek van Novak over in de commissie voor beloning en cultuur. Zij was eerder bij Disney verantwoordelijk voor internationale content en operaties en is bestuurslid en voormalig interim-topvrouw van Meow Wolf.\n\nNovak blijft een jaar lang betrokken als director emeritus. Al zijn uitstaande, nog niet definitieve aandelenrechten zijn per direct onvoorwaardelijk geworden.\n\nNovak is medeoprichter van Yum! Brands, het bedrijf achter KFC en Taco Bell. Hij was daar van 2000 tot 2014 topman en van 2001 tot 2014 bestuursvoorzitter. Daarna was hij tot 2016 executive chairman. Van 2001 tot 2012 zat hij in het bestuur van JPMorgan Chase. Sinds december 2016 zat hij in het bestuur van Comcast. Bij Versant kwam hij in januari binnen, na de afsplitsing van de kabelzenders van Comcast.\n\nTot Versant horen onder meer USA Network, CNBC, MS NOW (voorheen MSNBC), Oxygen, E!, SYFY, Golf Channel, Fandango, Rotten Tomatoes en GolfNow.\n\nNaast Hassell en Campbell zitten onder meer topman Mark Lazarus, Creighton Condon, Michael Conway, David Eun, Scott Mahoney, Maritza Montiel en Len Potter in het bestuur.",
+   "published_at": "2026-12-01T22:08:44+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127887651152019484"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127916108716069179"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5929.jpg",
+    "credit": "The Hollywood Reporter",
+    "credit_url": "https://www.hollywoodreporter.com/business/business-news/versant-chairman-david-novak-resigns-health-reasons-1236766501/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T00:08:34.140208+00:00"
+  },
+  {
    "id": "c5931",
    "headline": "Orange County stemt voor verwijdering van John Wayne uit naam luchthaven",
    "rubriek": "Buitenland",
@@ -156,6 +184,66 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T22:51:04.572860+00:00"
+  },
+  {
+   "id": "c5883",
+   "headline": "Federal Reserve legt regel vast voor overboekingen via FedNow via tussenpartijen",
+   "rubriek": "Economie",
+   "lead": "De Federal Reserve heeft een definitieve regel vastgesteld waarmee Amerikaanse banken en kredietunies tussenpartijen mogen inzetten bij geldoverdrachten via FedNow, het instantbetaalsysteem van de Amerikaanse centrale bank.",
+   "body": "De Fed maakte de regel dinsdag bekend. Hij komt overeen met het voorstel dat de centrale bank in april 2026 presenteerde. De regel treedt 30 dagen na publicatie in het Federal Register in werking.\n\nTot nu toe kon een overboeking via FedNow maar twee Amerikaanse banken omvatten. Met de nieuwe regel verandert dat. Deelnemers aan FedNow mogen het systeem ook gebruiken om zaken te doen met correspondentbanken.\n\nDie extra ruimte moet nieuwe toepassingen in de private sector mogelijk maken. De Fed noemt als voorbeeld het internationale deel van een grensoverschrijdende betaling. Banken kunnen daarvoor straks een correspondentbank inschakelen via FedNow.\n\nDe wijziging staat in Regulation J. Die regelt hoe de Federal Reserve Banks cheques en andere betaalopdrachten innen en hoe geldoverdrachten via de diensten Fedwire Funds Service en FedNow Service verlopen.",
+   "published_at": "2026-12-01T21:01:48+00:00",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://x.com/federalreserve/status/2127870806701302146"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127915770537513378"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5717950/pexels-photo-5717950.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "kaboompics",
+    "credit_url": "https://www.pexels.com/@karola-g",
+    "pexels_id": 5717950,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T00:08:39.651374+00:00"
+  },
+  {
+   "id": "c5888",
+   "headline": "Meerderheid tegen rol Trump bij terugkeer Jensen Huang als Nvidia-topman",
+   "rubriek": "Tech",
+   "lead": "Een meerderheid van de Amerikanen keurt de rol van president Trump bij de terugkeer van Jensen Huang als Nvidia-topman af. Dat blijkt uit een peiling van Blue Rose Research: 53 procent is tegen, 24 procent steunt hem.",
+   "body": "Huang was kort eerder opgestapt na ophef over zijn privéleven. Minder dan twee weken later keerde hij terug als topman en president van Nvidia, nadat Trump zich persoonlijk voor hem had ingezet. Dat besluit kwam onverwacht. Dagen eerder had de raad van bestuur beleggers nog verzekerd dat een terugkeer niet in de planning zat. Het bedrijf had zelfs een bureau ingehuurd om een vaste opvolger te vinden.\n\nIn Silicon Valley werd de terugkeer toegejuicht, maar onder de ondervraagden van Blue Rose Research ligt de steun voor Trumps bemoeienis laag. Peiler David Shor waarschuwt dat de tegenreactie Nvidia nadrukkelijk in beeld kan brengen bij toezichthouders en politici.\n\nHuang moet al verantwoording afleggen in Washington. Hij verscheen al in het Congres en ontkende dat hij nationale veiligheidsregels heeft geschonden. In zijn schriftelijke verklaring betoogde hij dat beperkingen voor Amerikaanse leveranciers bedrijven als Huawei een beschermde thuismarkt geven. Volgens hem kunnen die bedrijven daardoor groeien en technologie en standaarden ontwikkelen die concurreren met die van de VS. Later deze week getuigt hij in een openbare hoorzitting van de bankencommissie van de Senaat.\n\nNvidia probeert intussen het vertrouwen te herstellen. Het bedrijf voert nieuwe topfuncties in, waaronder een chief compliance officer en een chief security officer. Ook moeten alle neocloud-klanten buiten de VS voortaan de software Fleet Intelligence gebruiken. Dat is een open source-programma dat Nvidia in mei lanceerde om het gebruik van gpu's na installatie te volgen.\n\nHuang kreeg ook steun uit onverwachte hoek. Changpeng Zhao, oprichter van Binance, zei op 28 november tijdens een gesprek van YZi Labs in Bangkok dat het ontslag van Huang duidelijk een fout van de raad van bestuur was. Hij noemde Huang en Elon Musk twee van de grootste oprichters uit de geschiedenis.",
+   "published_at": "2026-12-01T21:00:11+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2127870399715131798"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2127915659761721800"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127912902711500843"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5888.jpg",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T00:08:57.459031+00:00"
   },
   {
    "id": "c5893",
@@ -17592,96 +17680,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-26T10:09:23.071815+00:00"
-  },
-  {
-   "id": "c1869",
-   "headline": "Schip met diesel gezonken voor de kust van Ibiza",
-   "rubriek": "Buitenland",
-   "lead": "Voor de kust van Ibiza is een schip met ongeveer 7.000 ton diesel aan boord gezonken. Een bemanningslid overleed, de overige 16 bemanningsleden overleefden de ramp. De autoriteiten waarschuwen voor het risico op olievervuiling.",
-   "body": "Het schip, de Med Emre, zonk in de vroege ochtend van donderdag. Een zeeman overleefde het niet. Dat melden de hulpdiensten van de Balearen.\n\nVolgens Pablo Gárriz, directeur-generaal Noodhulp en Binnenlandse Zaken van de Balearische regering, kwam de melding rond 01.20 uur binnen bij de havenmeester van Ibiza. Het schip had een lek gekregen en zonk uiteindelijk. De Spaanse kustwacht zette schepen en vliegtuigen in, met steun van meerdere schepen in de buurt.\n\nIn totaal werden 17 bemanningsleden gered. Zes van hen werden naar de luchthaven van Ibiza gebracht. Een zeventiende werd direct naar het ziekenhuis Can Misses gebracht. Daar overleed hij later, aldus Gárriz.\n\nDe zorg richt zich nu op de gevolgen voor het milieu, gezien de hoeveelheid brandstof aan boord. Daarom is het nationale plan tegen vervuiling op zee geactiveerd, op niveau 2. De Balearische regering schakelde het noodplan voor civiele bescherming (PLATERBAL) in op niveau 0.\n\n\"We houden de mogelijke gevolgen voor het milieu in de gaten\", zei Gárriz. De autoriteiten beoordelen of extra maatregelen nodig zijn. \"Nu wachten we op de beoordelingen die worden gemaakt en op de mogelijke ontwikkeling van deze situatie.\"",
-   "published_at": "2026-11-26T07:40:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2125857120620790256"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2125868708300046581"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1869.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/11/26/ship-transporting-7000-tonnes-of-diesel-sinks-off-ibiza-one-crewman-dead",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:05:14.995352+00:00"
-  },
-  {
-   "id": "c1827",
-   "headline": "EU-top bespreekt op 26 en 27 november begroting, Oekraïne-financiering en ECB-leiderschap",
-   "rubriek": "Buitenland",
-   "lead": "De EU-leiders zijn in Brussel begonnen aan een tweedaagse top over de meerjarenbegroting 2028-2034. Ook de financiering van Oekraïne voor 2027 en de opvolging van ECB-topvrouw Christine Lagarde staan op de agenda.",
-   "body": "Voorzitter António Costa van de Europese Raad wil de standpunten dichter bij elkaar brengen. Hij presenteerde afgelopen zaterdag zijn voorstel voor de begroting, waarin 44 miljard euro extra wordt bezuinigd ten opzichte van een eerder plan. Een akkoord wordt deze week niet verwacht. De leiders hopen het voor het einde van het jaar rond te krijgen, op de laatste top van 2026 die op 17 december begint.\n\nDe landen zijn het oneens over de omvang. Een noordelijk blok, met onder meer Duitsland en Nederland, wil een kleinere begroting voor prioriteiten als defensie en concurrentiekracht. Duitsland wil nog tientallen miljarden schrappen. Zuidelijke en oostelijke landen, waaronder Italië en Polen, willen meer uitgeven aan landbouw en armere regio's. Zelfs over de vraag hoeveel groter de begroting wordt, bestaat verschil van mening. Bondskanselier Merz zegt dat het voorstel 40 procent hoger ligt dan de begroting van 2020. Andere regeringen stellen dat daarbij de inflatie en de aflossing van de EU-coronaschuld, zo'n 10 procent van het totaal, buiten beeld blijven. Eurocommissaris Piotr Serafin noemt dat standpunt van Duitsland niet overtuigend.\n\nFrankrijk wil bovendien meer zekerheid voor boeren. Het voorstel bevat tot 297 miljard euro aan directe betalingen voor 2028 tot en met 2034. President Macron wil het deel dat daarvoor wordt vastgezet optrekken van 80 naar 90 procent, wat bij andere landen op weerstand stuit. Ook de vijf voorgestelde nieuwe EU-belastingen, die 60 miljard euro per jaar moeten opleveren, liggen gevoelig. Goedkeuring komt pas als de hele begroting rond is.\n\nDuitsland koppelt de begroting aan steun voor Oekraïne. Merz wil dat Hongarije, Slowakije, Tsjechië en Bulgarije meebetalen aan de rentekosten van een EU-lening van 45 miljard euro voor Kyiv. Duitsland betaalt ongeveer een kwart van de EU-begroting en dreigt zijn bijdrage te verlagen. Volgens diplomaten staan Hongarije en Bulgarije achter gesloten deuren open voor een bijdrage, terwijl de Slowaakse premier Fico terughoudender is. Tsjechië blijft sceptisch.\n\nPremier Rob Jetten steunt de Duitse lijn. Financiële steun aan Oekraïne is volgens hem iets 'waar geen enkel EU-land onderuit kan'. Europarlementariër Michał Szczerba zegt dat het geld voor Oekraïne veilig is. De Griekse premier Mitsotakis waarschuwde dat er geen sterk Europa kan zijn met een zwakke Europese begroting. De Hongaarse premier Péter Magyar noemde de gesprekken van donderdag en vrijdag eerder 'volkomen zinloos'.\n\nOver de opvolging van Lagarde bij de Europese Centrale Bank lijkt wel overeenstemming te bestaan. Frankrijk en Duitsland zijn het eens over de kandidaten, aldus een functionaris van het Élysée. Donderdag bespreken de leiders eerst tijdens de lunch de begroting en de Oekraïne-lening. Daarna volgen gesprekken in kleine groepen, en 's avonds komen ze weer bij elkaar.",
-   "published_at": "2026-11-26T07:00:00+00:00",
-   "sources": [
-    {
-     "name": "EU Council",
-     "url": "https://x.com/EUCouncil/status/2125847018568372396"
-    },
-    {
-     "name": "António Costa",
-     "url": "https://x.com/eucopresident/status/2125854867415830697"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2125858608696918142"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2125863515613229274"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c1827.jpg",
-    "credit": "POLITICO Europe",
-    "credit_url": "https://www.politico.eu/article/the-eus-showdown-over-next-big-budget-live-updates/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-26T09:05:41.247742+00:00"
-  },
-  {
-   "id": "c1838",
-   "headline": "Grote brand verwoest twee stallen in Fries dorp Twijzelerheide",
-   "rubriek": "Binnenland",
-   "lead": "In het Friese dorp Twijzelerheide heeft een grote brand twee stallen volledig verwoest. Van de brand zijn beelden verschenen.",
-   "body": "Twee stallen in Twijzelerheide zijn door een grote brand verwoest. Dat melden NU.nl en De Telegraaf. De Telegraaf spreekt van een enorme brand.\n\nBeide media publiceerden beelden van de brand. Over de oorzaak, de omvang van de schade en eventuele gewonden of getroffen dieren melden de berichten niets.",
-   "published_at": "2026-11-26T06:51:28+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2125844872846279105"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2125865456821019044"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/11696064/pexels-photo-11696064.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Przemysław Cyruliński",
-    "credit_url": "https://www.pexels.com/@przemyslaw-cyrulinski-207740890",
-    "pexels_id": 11696064
-   },
-   "video": null,
-   "written_at": "2026-11-26T08:46:06.195045+00:00"
   }
  ]
 }

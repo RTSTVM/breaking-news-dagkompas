@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T23:49:30.339083+00:00",
+ "generated": "2026-12-02T00:04:58.724796+00:00",
  "news": [
   {
    "id": "c5969",
@@ -71,6 +71,25 @@
    ]
   },
   {
+   "id": "c5929",
+   "headline_nl": "Versant-voorzitter David Novak stapt om gezondheidsredenen op uit bestuur",
+   "summary_nl": "David Novak verlaat de raad van bestuur van Versant om gezondheidsredenen. Gerald Hassell wordt de nieuwe voorzitter.",
+   "rubriek": "Economie",
+   "score": 4.35,
+   "verified_at": "2026-12-02T00:04:58.724796+00:00",
+   "posted_at": "2026-12-01T22:08:44+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127887651152019484"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127916108716069179"
+    }
+   ]
+  },
+  {
    "id": "c5931",
    "headline_nl": "Orange County stemt voor verwijdering van John Wayne uit naam luchthaven",
    "summary_nl": "De toezichthouders van Orange County stemmen ervoor om de naam van John Wayne van de luchthaven te halen. Het voorstel gaat verder in het proces.",
@@ -113,6 +132,48 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2127894690234056892"
+    }
+   ]
+  },
+  {
+   "id": "c5883",
+   "headline_nl": "Federal Reserve legt regel vast voor overboekingen via FedNow via tussenpartijen",
+   "summary_nl": "De Amerikaanse centrale bank heeft een regel vastgesteld waarmee banken en kredietunies via tussenpartijen geld kunnen overmaken via FedNow. De regel maakt directe overboekingen flexibeler.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-02T00:04:58.724796+00:00",
+   "posted_at": "2026-12-01T21:01:48+00:00",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://x.com/federalreserve/status/2127870806701302146"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127915770537513378"
+    }
+   ]
+  },
+  {
+   "id": "c5888",
+   "headline_nl": "Meerderheid tegen rol Trump bij terugkeer Jensen Huang als Nvidia-topman",
+   "summary_nl": "Een peiling van Blue Rose Research toont dat 53 procent van de ondervraagden tegen de rol van president Trump bij de terugkeer van Jensen Huang als Nvidia-topman is. Slechts 24 procent steunt die rol.",
+   "rubriek": "Tech",
+   "score": 3.55,
+   "verified_at": "2026-12-02T00:04:58.724796+00:00",
+   "posted_at": "2026-12-01T21:00:11+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2127870399715131798"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2127915659761721800"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2127912902711500843"
     }
    ]
   },
@@ -3303,75 +3364,6 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2127535191581495356"
-    }
-   ]
-  },
-  {
-   "id": "c4889",
-   "headline_nl": "Chipbedrijf past bestuur aan na schandaal rond CEO en vermeende Chinese spion",
-   "summary_nl": "Een chipbedrijf zou grote wijzigingen in de raad van bestuur willen doorvoeren. Dat gebeurt na een schandaal rond de CEO en Alice Huang, die ervan wordt beschuldigd een Chinese spion te zijn.",
-   "rubriek": "Tech",
-   "score": 5.15,
-   "verified_at": "2026-12-01T03:18:26.081813+00:00",
-   "posted_at": "2026-11-30T21:03:05+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2127508739175358961"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127598563974656273"
-    }
-   ]
-  },
-  {
-   "id": "c4865",
-   "headline_nl": "China reageert fel op VS-waarschuwing over zakelijk klimaat",
-   "summary_nl": "Peking verzet zich sterk tegen een Amerikaanse waarschuwing aan bedrijven over de risico's van zaken doen in China. China noemt de kritiek een smaadcampagne en een inmenging in zijn binnenlandse zaken.",
-   "rubriek": "Economie",
-   "score": 6.15,
-   "verified_at": "2026-11-30T23:12:52.403291+00:00",
-   "posted_at": "2026-11-30T20:30:14+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127500473880006948"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2127535247768080522"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127582755185738043"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127606142293479608"
-    }
-   ]
-  },
-  {
-   "id": "c4867",
-   "headline_nl": "Damien Bertrand wordt nieuwe topman van Louis Vuitton binnen LVMH",
-   "summary_nl": "LVMH heeft Damien Bertrand benoemd tot chief executive van Louis Vuitton. Het is onderdeel van een bredere reorganisatie bij het grootste merk van de groep, dat kampt met minder vraag uit China.",
-   "rubriek": "Economie",
-   "score": 4.7,
-   "verified_at": "2026-11-30T21:56:12.811236+00:00",
-   "posted_at": "2026-11-30T20:20:10+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127497941870956572"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127518156746854558"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127527866791301326"
     }
    ]
   }
