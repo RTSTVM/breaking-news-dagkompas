@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-02T08:16:43.002732+00:00",
+ "generated": "2026-12-02T08:32:16.023319+00:00",
  "news": [
+  {
+   "id": "c6203",
+   "headline_nl": "Bayern wint met 6-0 van Hertha; Urbig en Upamecano geblesseerd",
+   "summary_nl": "Bayern München won dinsdagavond met 6-0 van Hertha BSC. De zege ging gepaard met blessures bij Jonas Urbig en Dayot Upamecano, en boze reacties van de Bayern-leiding op Hertha-aanvaller Gustaf Nilsson.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-02T08:32:16.023319+00:00",
+   "posted_at": "2026-12-02T07:58:43+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128036122848612481"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128040220368970205"
+    }
+   ]
+  },
   {
    "id": "c6191",
    "headline_nl": "Thijs Kraaijeveld trapt af in Rotterdam; Aagaard en Malmberg pakken eerste gele trui",
@@ -40,6 +59,10 @@
     {
      "name": "Germany at NATO",
      "url": "https://x.com/GermanyNATO/status/2128037158871064714"
+    },
+    {
+     "name": "NATO Spokesperson",
+     "url": "https://x.com/NATOpress/status/2128039891804271009"
     }
    ]
   },
@@ -472,6 +495,25 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2128034955406057833"
+    }
+   ]
+  },
+  {
+   "id": "c5951",
+   "headline_nl": "Advocatenkantoor Weil Gotshal schrapt bijna 900 banen in New York",
+   "summary_nl": "Het 95 jaar oude Amerikaanse advocatenkantoor Weil Gotshal & Manges gaat bijna 900 medewerkers in New York ontslaan. Het kantoor sluit zijn activiteiten af.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-02T08:32:16.023319+00:00",
+   "posted_at": "2026-12-01T22:40:12+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127895569167274112"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128038208336228377"
     }
    ]
   },
@@ -3314,52 +3356,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2127639881119936611"
-    }
-   ]
-  },
-  {
-   "id": "c5108",
-   "headline_nl": "Anya Taylor-Joy over haar rol als Alia Atreides en loyaliteit aan Paul",
-   "summary_nl": "Actrice Anya Taylor-Joy vertelt hoe zij haar rol als Alia Atreides in Dune heeft leren begrijpen. Ze praat ook over haar band met haar broer Paul in het verhaal.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.2,
-   "verified_at": "2026-12-01T06:53:21.501664+00:00",
-   "posted_at": "2026-12-01T05:38:56+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127638558332895563"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2127651574965211466"
-    }
-   ]
-  },
-  {
-   "id": "c5086",
-   "headline_nl": "Huang ondervraagd door Congres: ontkent dat hij geheimen gaf aan Chinese spion",
-   "summary_nl": "Nvidia-topman Jensen Huang is twaalf uur lang besloten ondervraagd door het Amerikaanse Congres. Hij zei niet te geloven dat de Chinese vrouw met wie hij een relatie had een spion was, maar een parlementslid sprak van 'willful blindness'.",
-   "rubriek": "Tech",
-   "score": 5.4,
-   "verified_at": "2026-12-01T07:39:39.335379+00:00",
-   "posted_at": "2026-12-01T05:20:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127633829741441128"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127666513632989488"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2127706654103732635"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127721248960475605"
     }
    ]
   }
