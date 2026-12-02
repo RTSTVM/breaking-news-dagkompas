@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-02T04:56:26.904597+00:00",
+ "generated": "2026-12-02T05:11:45.050738+00:00",
  "news": [
+  {
+   "id": "c6060",
+   "headline_nl": "Ugandese muziekicoon Jose Chameleone (47) overleden, dagen voor groot concert",
+   "summary_nl": "De Ugandese artiest Jose Chameleone is op 47-jarige leeftijd overleden, enkele dagen voor een mijlpaalconcert. Daily Nation meldt het overlijden.",
+   "rubriek": "Cultuur en leven",
+   "score": 5.25,
+   "verified_at": "2026-12-02T05:11:45.050738+00:00",
+   "posted_at": "2026-12-02T03:03:00+00:00",
+   "sources": [
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2127961703489184002"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2127990823287410986"
+    }
+   ]
+  },
   {
    "id": "c6028",
    "headline_nl": "Warren Buffett overleden op 96-jarige leeftijd",
@@ -3361,25 +3380,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127771009012871301"
-    }
-   ]
-  },
-  {
-   "id": "c4987",
-   "headline_nl": "Groen licht in Australische Senaat voor vrijhandelsakkoord met EU",
-   "summary_nl": "De Groenen steunen het handelsakkoord van 10 miljard dollar, waardoor de Senaat het kan ratificeren. Europese tarieven op Australische zeevruchten, wijn en tarwe verdwijnen daarmee.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-01T06:22:29.911921+00:00",
-   "posted_at": "2026-12-01T00:45:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127564621024203047"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://x.com/SBSNews/status/2127643899975843874"
     }
    ]
   }
