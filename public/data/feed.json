@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T05:27:03.189538+00:00",
+ "generated": "2026-12-02T05:42:40.694443+00:00",
  "news": [
   {
    "id": "c6080",
@@ -21,6 +21,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2127995979014307879"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127999707586650574"
     }
    ]
   },
@@ -166,6 +170,25 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2127960962254672166"
+    }
+   ]
+  },
+  {
+   "id": "c5978",
+   "headline_nl": "Amazone kent slechtste novembermaand voor bosbranden in meer dan twintig jaar",
+   "summary_nl": "In Brazilië heeft het Amazonegebied de ergste novembermaand voor bosbranden meegemaakt sinds meer dan twee decennia. De sterke El Niño heeft het seizoensgebonden regenval uitgesteld en de temperaturen doen stijgen.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-02T05:42:40.694443+00:00",
+   "posted_at": "2026-12-01T23:25:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127906875924418782"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2127998315950211360"
     }
    ]
   },
@@ -633,6 +656,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127882219146617129"
+    }
+   ]
+  },
+  {
+   "id": "c5851",
+   "headline_nl": "Dieseldeal Trump en Poetin 'dead in the water' nu laatste tanker van koers verandert",
+   "summary_nl": "Volgens de Financial Times is de dieseldeal tussen Trump en Poetin 'dead in the water', nu de laatste tanker van koers verandert. Eerder verliet een tanker met Russische diesel het wachtgebied bij New York.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-02T05:42:40.694443+00:00",
+   "posted_at": "2026-12-01T20:05:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127856548810576319"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127997442280808923"
     }
    ]
   },
@@ -3338,44 +3380,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127659008819396753"
-    }
-   ]
-  },
-  {
-   "id": "c5007",
-   "headline_nl": "Tarantino: zijn volgende film wordt waarschijnlijk niet zijn laatste",
-   "summary_nl": "Regisseur Quentin Tarantino zegt dat hij waarschijnlijk nog meer films gaat maken. Hij noemt zichzelf officieel een maker van 'oudemannenfilms'.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.55,
-   "verified_at": "2026-12-01T04:34:53.328809+00:00",
-   "posted_at": "2026-12-01T01:10:44+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127571064326906073"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2127618059108278587"
-    }
-   ]
-  },
-  {
-   "id": "c4997",
-   "headline_nl": "Greens worden voor het eerst officiële oppositie in Australische deelstaat Victoria",
-   "summary_nl": "De Greens zijn in de deelstaat Victoria officieel oppositiepartij geworden, voor het eerst in de geschiedenis. Daarmee nemen zij de rol van hoofdoppositie over.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-01T05:20:33.504295+00:00",
-   "posted_at": "2026-12-01T01:00:12+00:00",
-   "sources": [
-    {
-     "name": "SBS News",
-     "url": "https://x.com/SBSNews/status/2127568413950095749"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127630336410505219"
     }
    ]
   }
