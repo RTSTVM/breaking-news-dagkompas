@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-02T06:43:54.432147+00:00",
+ "generated": "2026-12-02T06:59:18.946679+00:00",
  "news": [
+  {
+   "id": "c6143",
+   "headline_nl": "Papua-Nieuw-Guinea verwerpt onafhankelijkheid van Bougainville",
+   "summary_nl": "Het parlement van Papua-Nieuw-Guinea heeft een poging om de onafhankelijkheid van Bougainville te ratificeren verworpen. De onzekerheid over de toekomst van het eiland, rijk aan koper- en goudafzettingen, blijft daarmee voortduren.",
+   "rubriek": "Buitenland",
+   "score": 4.35,
+   "verified_at": "2026-12-02T06:59:18.946679+00:00",
+   "posted_at": "2026-12-02T06:34:54+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128015571799118287"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128015028569694306"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128015088032305403"
+    }
+   ]
+  },
   {
    "id": "c6133",
    "headline_nl": "Go Ahead Eagles door naar achtste finale KNVB-beker; Purmersteijn stunt",
@@ -170,6 +193,10 @@
     {
      "name": "Breaking Defense",
      "url": "https://x.com/BreakingDefense/status/2127917711543959906"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128016757348548852"
     }
    ]
   },
@@ -3349,33 +3376,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2127739566480122134"
-    }
-   ]
-  },
-  {
-   "id": "c5049",
-   "headline_nl": "Modi wint stemming over uitbreiding Indiaas parlement; oppositie spreekt van fraude",
-   "summary_nl": "Het Indiase parlement heeft ingestemd met wetsvoorstellen om het parlement uit te breiden. De oppositie klaagt over onregelmatigheden bij de stemming.",
-   "rubriek": "Buitenland",
-   "score": 4.95,
-   "verified_at": "2026-12-01T13:53:29.358498+00:00",
-   "posted_at": "2026-12-01T03:25:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127604883066872127"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127759405089206714"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127805642115096988"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127845241352867913"
     }
    ]
   }
