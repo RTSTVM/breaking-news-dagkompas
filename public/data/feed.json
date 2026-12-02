@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:22:46.407171+00:00",
+ "generated": "2026-12-02T02:38:04.743476+00:00",
  "news": [
   {
    "id": "c6028",
@@ -17,6 +17,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2127944440803406079"
+    }
+   ]
+  },
+  {
+   "id": "c6037",
+   "headline_nl": "Aziatische beurzen herstellen nu de vraag naar AI-chips terugkeert",
+   "summary_nl": "Aziatische aandelen stijgen weer nu de vraag naar AI-gerelateerde producten herleeft. Het bericht komt van de Financial Times.",
+   "rubriek": "Economie",
+   "score": 4.75,
+   "verified_at": "2026-12-02T02:38:04.743476+00:00",
+   "posted_at": "2026-12-02T01:40:08+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2127940849023479956"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2127950487844508079"
     }
    ]
   },
@@ -3357,25 +3376,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127573599506800942"
-    }
-   ]
-  },
-  {
-   "id": "c4930",
-   "headline_nl": "Nvidia-partners plannen grootschalige AI-infrastructuur in Israël",
-   "summary_nl": "Partners van chipbedrijf Nvidia willen in Israël een omvangrijke AI-infrastructuur uitrollen, zo meldt Haaretz. Het gaat om een grootschalige uitbreiding van rekencapaciteit in het land.",
-   "rubriek": "Tech",
-   "score": 4.95,
-   "verified_at": "2026-11-30T23:28:05.222575+00:00",
-   "posted_at": "2026-11-30T22:15:10+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2127526882417508583"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127538177594249290"
     }
    ]
   }
