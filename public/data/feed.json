@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-02T20:45:18.081473+00:00",
+ "generated": "2026-12-02T21:01:03.731368+00:00",
  "news": [
+  {
+   "id": "c6813",
+   "headline_nl": "Cyberaanval op Perplexity gebruikte open-source hacktool Cairn",
+   "summary_nl": "De cyberaanval op Perplexity is uitgevoerd met een open-source tool genaamd Cairn. Die lijkt sterk op het veelgebruikte hacktool Artex.",
+   "rubriek": "Tech",
+   "score": 4.2,
+   "verified_at": "2026-12-02T21:01:03.731368+00:00",
+   "posted_at": "2026-12-02T19:35:05+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2128211370181058749"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128227013802487992"
+    }
+   ]
+  },
   {
    "id": "c6817",
    "headline_nl": "Project Hail Mary uitgeroepen tot beste film van 2026 door National Board of Review",
@@ -155,6 +174,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128225098775584921"
+    }
+   ]
+  },
+  {
+   "id": "c6721",
+   "headline_nl": "Hooggerechtshof VS twijfelt aan verboden op aanvalswapens",
+   "summary_nl": "Het Amerikaanse Hooggerechtshof heeft tijdens een zitting twijfels geuit over staats- en lokale verboden op zogenoemde aanvalswapens. Een uitspraak zou de grondwettelijke wapenrechten aanzienlijk kunnen uitbreiden.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-02T21:01:03.731368+00:00",
+   "posted_at": "2026-12-02T17:40:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128182453495861328"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128226350959857924"
     }
    ]
   },
@@ -1050,8 +1088,8 @@
   },
   {
    "id": "c6396",
-   "headline_nl": "Manchester United kan vanavond naar laatste plaats in Premier League zakken",
-   "summary_nl": "Manchester United kan vanavond in de Premier League naar de laatste plaats zakken. Statistieken van dit seizoen zijn voor de club onheilspellend.",
+   "headline_nl": "Palace op 1-0 bij Chelsea; Man United kan laatste plaats in Premier League innemen",
+   "summary_nl": "Crystal Palace staat op 1-0 bij Chelsea, waardoor Manchester United momenteel laatste staat in de Premier League. De uitslag van deze wedstrijd bepaalt of United vanavond naar de laatste plaats zakt.",
    "rubriek": "Sport",
    "score": 3.85,
    "verified_at": "2026-12-02T18:25:09.743881+00:00",
@@ -1662,8 +1700,8 @@
   },
   {
    "id": "c6242",
-   "headline_nl": "Eisenkot-regering: Knesset-voorzitter tegen steun Arabische partijen",
-   "summary_nl": "Knesset-voorzitter Kahana is tegen een coalitie die steunt op de door Arabische partijen gedomineerde Joint List. Yashar meldt dat Knesset-leden die niet willen meewerken aan een regering van Eisenkot hun zetel zouden moeten opgeven.",
+   "headline_nl": "Eisenkot-regering: Arabische partijen stellen geen voorwaarden en zijn verdeeld over steun",
+   "summary_nl": "Arabische partijen stellen geen voorwaarden aan Eisenkot, maar zijn verdeeld over steun of onthouding bij de regeringsstemming. De Knesset-voorzitter is intussen tegen steun van de Arabische partijen.",
    "rubriek": "Buitenland",
    "score": 5.15,
    "verified_at": "2026-12-02T10:36:29.575924+00:00",
@@ -3258,52 +3296,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127812813384978464"
-    }
-   ]
-  },
-  {
-   "id": "c5701",
-   "headline_nl": "Oscarwinnares wil volgende M worden in James Bond-films",
-   "summary_nl": "Een Oscarwinnende actrice zou graag de rol van M in de Bond-films willen spelen. Ze zou na Judi Dench de tweede actrice in die rol zijn.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.0,
-   "verified_at": "2026-12-02T02:22:46.407171+00:00",
-   "posted_at": "2026-12-01T16:46:28+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127806547929796813"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127946853350302095"
-    }
-   ]
-  },
-  {
-   "id": "c5690",
-   "headline_nl": "Utrecht betaalt niet mee aan uitvaart van in vriezer gevonden Mohammed (19)",
-   "summary_nl": "De gemeente Utrecht hoeft niet mee te betalen aan de uitvaart van de 19-jarige Mohammed, die in een vriezer werd gevonden. De uitvaart wordt betaald met ingezameld geld.",
-   "rubriek": "Binnenland",
-   "score": 3.3,
-   "verified_at": "2026-12-01T17:20:24.534131+00:00",
-   "posted_at": "2026-12-01T16:31:00+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2127802656848560608"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127813246530854920"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127815363958079762"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2127822256781054285"
     }
    ]
   }

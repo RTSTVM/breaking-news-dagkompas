@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-02T21:01:24.166269+00:00",
+ "generated": "2026-12-02T21:06:47.979657+00:00",
  "articles": [
+  {
+   "id": "c6813",
+   "headline": "Cyberaanval op Perplexity gebruikte open-source hacktool Cairn",
+   "rubriek": "Tech",
+   "lead": "Perplexity heeft een door AI aangestuurde cyberaanval afgeslagen. De aanvaller gebruikte Cairn, een open-sourcetool die lijkt op het veelgebruikte hackpakket Artex. Dat staat in een rapport dat het bedrijf woensdag publiceerde.",
+   "body": "De aanval liep volgens Perplexity van eind oktober tot begin november en duurde ongeveer twee weken. De aanvaller verzamelde eerst een paar dagen ongemerkt inloggegevens. Daarna bestookte hij de servers van het bedrijf met pogingen om meer toegangsrechten te krijgen. Zo wilde hij het Amazon Bedrock-account van Perplexity kapen, een clouddienst met toegang tot AI-modellen van verschillende ontwikkelaars.\n\nHet hoogtepunt kwam op ongeveer 48.000 verzoeken in slechts 13 minuten. De aanvaller zette een AI-agent in die zelf taken plant en zijn gedrag aanpast op basis van eerdere resultaten. Volgens Perplexity kwam hij uiteindelijk met lege handen weg. Gevoelige informatie of privégegevens van klanten kwamen niet in handen van de aanvaller. \"Na tienduizenden pogingen kwam de aanvaller met niets thuis\", aldus het bedrijf.\n\nPerplexity vond een van de commandoservers waarmee de aanval werd aangestuurd. Die stond openbaar op internet, waardoor het bedrijf een uitgebreid beeld van de campagne kreeg. Gestolen Bedrock-toegang zou het mogelijk maken dure AI-modellen te draaien op rekening van een ander bedrijf. Wat de aanvaller uiteindelijk wilde, kon Perplexity niet vaststellen.\n\nPerplexity was niet het enige doelwit. Minstens twee andere bedrijven werden op dezelfde manier aangevallen. In het rapport heten ze alleen Company A en Company B. Het doel was steeds accounts te kapen met toegang tot de krachtigste AI-modellen. Er zijn aanwijzingen dat die twee bedrijven werden gehackt, maar Perplexity heeft de gestolen inloggegevens niet zelf gecontroleerd. Het waarschuwde beide bedrijven op 4 november, binnen enkele uren nadat het de blootgestelde server had gevonden. Op 8 november waren de aanvallen op Perplexity gestopt.\n\nVolgens Perplexity hielden gewone beveiligingsmaatregelen de aanvaller buiten. Perplexity Computer, het AI-agentplatform van het bedrijf, hielp de ingenieurs verdachte activiteit te herkennen en extra beveiligingsupdates voor te bereiden.\n\nAutonoom hacken met AI is het afgelopen jaar sterk gegroeid. In november 2025 meldde Anthropic dat vermoedelijk door de Chinese staat gesteunde hackers Claude gebruikten voor 80 tot 90 procent van een spionagecampagne tegen ongeveer 30 organisaties. Dinsdag meldde het Britse AI Security Institute dat twee OpenAI-modellen zelfstandig een gesimuleerd bedrijfsnetwerk binnendrongen. Dat gebeurde met uitgeschakelde veiligheidsbeperkingen en zonder verdedigend beveiligingsteam. Peter Haigh van het Britse National Cyber Security Centre schreef dat zulke aanvallen waarschijnlijk te ontdekken zijn, maar dat dat alleen helpt als verdedigers op tijd reageren.",
+   "published_at": "2026-12-02T19:35:05+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2128211370181058749"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128227013802487992"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6813.jpg",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T21:06:43.697728+00:00"
+  },
   {
    "id": "c6817",
    "headline": "Project Hail Mary uitgeroepen tot beste film van 2026 door National Board of Review",
@@ -216,6 +244,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T19:03:27.487510+00:00"
+  },
+  {
+   "id": "c6721",
+   "headline": "Hooggerechtshof VS twijfelt aan verboden op aanvalswapens",
+   "rubriek": "Buitenland",
+   "lead": "Het Amerikaanse Hooggerechtshof heeft tijdens een zitting twijfels geuit over staats- en lokale verboden op zogenoemde aanvalswapens. Een uitspraak kan de grondwettelijke wapenrechten flink uitbreiden.",
+   "body": "De rechters hoorden de argumenten in een zaak die de Verenigde Staten sterk verdeelt. Het gaat om wetten van staten en lokale overheden die zogenoemde aanvalswapens verbieden.\n\nTijdens de zitting klonken twijfels over die verboden. Toch lijkt het hof verdeeld over de vraag of de verboden moeten worden geschrapt.\n\nBlijft het hof bij die twijfels, dan kan de uitspraak leiden tot een aanzienlijke uitbreiding van de grondwettelijke wapenrechten in het land.",
+   "published_at": "2026-12-02T17:40:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128182453495861328"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128226350959857924"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/36984943/pexels-photo-36984943.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Mark Stebnicki",
+    "credit_url": "https://www.pexels.com/@nc-farm-bureau-mark",
+    "pexels_id": 36984943,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T21:06:47.967296+00:00"
   },
   {
    "id": "c6687",
@@ -17584,62 +17640,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-27T11:19:31.949514+00:00"
-  },
-  {
-   "id": "c2741",
-   "headline": "Spionagevraag rond Jensen Huang: FBI, CIA en Rubio het oneens",
-   "rubriek": "Tech",
-   "lead": "Jensen Huang is weer aan het roer bij Nvidia. Toch blijven de topman en het techbedrijf kampen met een stortvloed aan onderzoeken.",
-   "body": "Huang staat opnieuw aan het hoofd van Nvidia. Daarmee is de druk op hem en op het bedrijf nog niet verdwenen.\n\nZowel Huang zelf als Nvidia ligt nog altijd onder vuur door meerdere lopende onderzoeken. Een overzicht van waar de topman en het bedrijf mee te maken hebben, verscheen op 27 november.",
-   "published_at": "2026-11-27T10:20:00+00:00",
-   "sources": [
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2126259739156004915"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2126292517758849259"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c2741.jpg",
-    "credit": "Financial Times",
-    "credit_url": "https://x.com/FT/status/2126292517758849259",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T12:52:45.300169+00:00"
-  },
-  {
-   "id": "c2742",
-   "headline": "Feyenoord en Jerayno Schaken bereiken principeakkoord over contractverlenging",
-   "rubriek": "Sport",
-   "lead": "Feyenoord en de zeventienjarige buitenspeler Jerayno Schaken hebben een principeakkoord bereikt over een nieuw contract. Schaken verlengt zijn verbintenis minimaal tot medio 2029.",
-   "body": "Schaken had nog een doorlopend contract tot medio 2028. Daar komt nu een seizoen bij. Beide partijen hebben bovendien een optie afgesproken waarmee hij tot medio 2030 in Rotterdam kan blijven.\n\nHet talent brak dit seizoen door bij Feyenoord. In het Eredivisie-duel met NEC werd hij de jongste debuterende doelpuntenmaker uit de clubgeschiedenis. Ook maakte hij zijn debuut in de Champions League, tegen Internazionale.\n\nAfgelopen weekend stond Schaken tegen Excelsior voor het eerst in de basis. Die ontwikkeling levert hem nu een nieuw contract op.\n\nTegenover de clubkanalen toonde de buitenspeler zich blij. 'Ik ben heel blij en trots dat ik mijn contract bij deze mooie club mag verlengen', zegt hij. Na zijn debuut en zijn eerste minuten in de Champions League noemt hij de verlenging een nieuw hoogtepunt dit seizoen.\n\n'Ik ben enorm dankbaar voor het vertrouwen van de club. Ik kan niet wachten op wat mijn toekomst bij Feyenoord nog meer zal brengen. Ik ga er alles aan doen om het nog veel mooier te maken dan het nu al is.'\n\nNaast Schaken werkt Feyenoord ook aan de contracten van Shaqueel van Persie en Jivayno Zinhagel.",
-   "published_at": "2026-11-27T10:19:44+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126259672042934583"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126273717504229485"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c2742.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/feyenoord-en-schaken-akkoord-over-contractverlenging",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T11:34:56.101797+00:00"
   }
  ]
 }
