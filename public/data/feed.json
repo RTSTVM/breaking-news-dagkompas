@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T21:16:44.568672+00:00",
+ "generated": "2026-12-02T21:32:21.066552+00:00",
  "news": [
   {
    "id": "c6829",
@@ -44,6 +44,33 @@
    ]
   },
   {
+   "id": "c6828",
+   "headline_nl": "Hakimi wint CAF-prijs voor beste Afrikaanse speler van het jaar",
+   "summary_nl": "Achraf Hakimi is uitgeroepen tot beste Afrikaanse speler van het jaar bij de CAF Awards 2026. Ismael Saibari ging er met de prijs naast en Marokko en Bonou wonnen ook prijzen.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-02T21:32:21.066552+00:00",
+   "posted_at": "2026-12-02T19:45:47+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128215919373791492"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128214060932174281"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128224224816873639"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128235645361377334"
+    }
+   ]
+  },
+  {
    "id": "c6813",
    "headline_nl": "Cyberaanval op Perplexity gebruikte open-source hacktool Cairn",
    "summary_nl": "De cyberaanval op Perplexity is uitgevoerd met een open-source tool genaamd Cairn. Die lijkt sterk op het veelgebruikte hacktool Artex.",
@@ -59,6 +86,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2128227013802487992"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2128235058179801209"
     }
    ]
   },
@@ -1229,9 +1260,28 @@
    ]
   },
   {
+   "id": "c6359",
+   "headline_nl": "Bitcoin-ETF's kennen tiende dag op rij uitstroom van 314 miljoen dollar",
+   "summary_nl": "Amerikaanse Bitcoin-spot-ETF's verloren op 1 december per saldo 314 miljoen dollar, de tiende opeenvolgende dag met uitstroom. Ook Ethereum-ETF's kenden een twaalfde dag op rij met uitstroom.",
+   "rubriek": "Economie",
+   "score": 4.6,
+   "verified_at": "2026-12-02T21:32:21.066552+00:00",
+   "posted_at": "2026-12-02T11:12:39+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128084926616789068"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128237080434077879"
+    }
+   ]
+  },
+  {
    "id": "c6353",
-   "headline_nl": "Navo-landen verdeeld over Pools plan om Russische raketten boven Oekraïne neer te halen",
-   "summary_nl": "Navo-landen zijn het nog niet eens over het Poolse voorstel om Russische raketten neer te schieten voordat ze het Navo-luchtruim binnenkomen. Navo-secretaris-generaal Rutte zegt dat er nu geen consensus is.",
+   "headline_nl": "Rubio steunt Pools plan om Russische raketten boven Oekraïne neer te halen",
+   "summary_nl": "De Amerikaanse minister Rubio steunt een Pools plan om Russische raketten boven Oekraïne neer te schieten. Navo-landen blijven echter verdeeld over het voorstel.",
    "rubriek": "Buitenland",
    "score": 6.15,
    "verified_at": "2026-12-02T11:23:19.246853+00:00",
@@ -3258,52 +3308,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2127818409286979999"
-    }
-   ]
-  },
-  {
-   "id": "c5733",
-   "headline_nl": "Meta brengt AI-apparaat Muse Charm uit voor 299 dollar",
-   "summary_nl": "Meta begint vandaag met de verkoop van de Muse Charm, een AI-apparaat van 299 dollar dat via de Muse-app werkt. Mark Gurman testte het apparaat en ziet het als teken dat AI-apparaten de smartphone deels kunnen vervangen.",
-   "rubriek": "Tech",
-   "score": 4.6,
-   "verified_at": "2026-12-01T18:07:39.357091+00:00",
-   "posted_at": "2026-12-01T17:31:48+00:00",
-   "sources": [
-    {
-     "name": "Mark Gurman",
-     "url": "https://x.com/markgurman/status/2127817958038949948"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127822907569020934"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127828860540526865"
-    },
-    {
-     "name": "Mark Gurman",
-     "url": "https://x.com/markgurman/status/2127830854793875770"
-    }
-   ]
-  },
-  {
-   "id": "c5721",
-   "headline_nl": "Amerikaanse industrie groeit sneller dan verwacht; ISM-index 55,4",
-   "summary_nl": "De ISM-industrie-index voor november kwam uit op 55,4, boven de verwachting van 55. De prijzencomponent daalde, maar de fabrieksactiviteit blijft groeien.",
-   "rubriek": "Economie",
-   "score": 5.6,
-   "verified_at": "2026-12-01T18:23:28.700050+00:00",
-   "posted_at": "2026-12-01T17:15:19+00:00",
-   "sources": [
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2127813809293103228"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127826345602261034"
     }
    ]
   }
