@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:43:01.249189+00:00",
+ "generated": "2026-12-02T13:58:40.978000+00:00",
  "news": [
   {
    "id": "c6455",
@@ -48,6 +48,25 @@
    ]
   },
   {
+   "id": "c6441",
+   "headline_nl": "Punaises aangetroffen op populaire trainingsklim Coll de Rates",
+   "summary_nl": "Op de populaire trainingsklim Coll de Rates in Spanje zijn punaises gevonden. Wielrenners worden gewaarschuwd de klim te mijden.",
+   "rubriek": "Sport",
+   "score": 2.2,
+   "verified_at": "2026-12-02T13:58:40.978000+00:00",
+   "posted_at": "2026-12-02T12:53:39+00:00",
+   "sources": [
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2128110343872205094"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128122079299911844"
+    }
+   ]
+  },
+  {
    "id": "c6437",
    "headline_nl": "Overheid beschermt gevoelige gegevens van Nederlanders onvoldoende",
    "summary_nl": "Volgens De Telegraaf en NU.nl kunnen Nederlanders er niet op vertrouwen dat hun gegevens bij de overheid veilig zijn. Inkomens- en medicijngegevens kunnen op straat komen te liggen.",
@@ -63,6 +82,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128109833240871254"
+    }
+   ]
+  },
+  {
+   "id": "c6418",
+   "headline_nl": "Braziliaanse economie krimpt met 0,4 procent in derde kwartaal",
+   "summary_nl": "Het bbp daalde in het derde kwartaal met 0,4 procent ten opzichte van het tweede kwartaal, meldt statistiekbureau IBGE. Het is de eerste krimp in meer dan vijf jaar, door hoge rentes die huishoudens en bedrijven drukken.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-02T13:58:40.978000+00:00",
+   "posted_at": "2026-12-02T12:20:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128101920573186387"
+    },
+    {
+     "name": "The Brazilian Report",
+     "url": "https://x.com/BrazilianReport/status/2128121778132197798"
     }
    ]
   },
@@ -139,6 +177,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128116504067523048"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128120547297067275"
     }
    ]
   },
@@ -162,6 +204,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2128105184899334633"
+    }
+   ]
+  },
+  {
+   "id": "c6355",
+   "headline_nl": "Spaanse Vox in conflict met werkgeversorganisatie over migratieplannen",
+   "summary_nl": "De Spaanse partij Vox heeft een botsing met de belangrijkste zakenlobby van het land over haar plannen om migratie te verminderen. Bloomberg meldt de confrontatie.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-02T13:58:40.978000+00:00",
+   "posted_at": "2026-12-02T11:15:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128085555774730489"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128121439048073541"
     }
    ]
   },
@@ -478,6 +539,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128062087876272326"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128122071867654571"
     }
    ]
   },
@@ -502,8 +567,8 @@
   },
   {
    "id": "c6242",
-   "headline_nl": "Eisenkot zet belangrijke stap in vorming Israëlische regering; Arabische partijen stellen geen eisen",
-   "summary_nl": "Eisenkot maakt vorderingen met de vorming van een nieuwe Israëlische regering. Arabische partijen stellen geen voorwaarden aan hun steun, maar zijn verdeeld over steun of onthouding.",
+   "headline_nl": "Eisenkot-regering: Knesset-voorzitter tegen steun Arabische partijen",
+   "summary_nl": "Knesset-voorzitter Kahana is tegen een coalitie die steunt op de door Arabische partijen gedomineerde Joint List. Yashar meldt dat Knesset-leden die niet willen meewerken aan een regering van Eisenkot hun zetel zouden moeten opgeven.",
    "rubriek": "Buitenland",
    "score": 5.15,
    "verified_at": "2026-12-02T10:36:29.575924+00:00",
@@ -738,6 +803,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2128032205410599305"
+    }
+   ]
+  },
+  {
+   "id": "c6142",
+   "headline_nl": "Real Madrid-beroep tegen rode kaart Bellingham afgewezen; hij mist Real Sociedad",
+   "summary_nl": "Het beroep van Real Madrid tegen de rode kaart voor Jude Bellingham is afgewezen. Hij is niet beschikbaar voor het duel met Real Sociedad.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-02T13:58:40.978000+00:00",
+   "posted_at": "2026-12-02T06:12:23+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128009365722460356"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128122881288622505"
     }
    ]
   },
@@ -3248,102 +3332,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2127761564673491418"
-    }
-   ]
-  },
-  {
-   "id": "c5334",
-   "headline_nl": "Minister Heerma overweegt verplichte vrouw op kieslijsten",
-   "summary_nl": "Minister Heerma overweegt een verplichte vrouw op kieslijsten in te voeren. Volgens De Telegraaf zou het plan vooral de SGP treffen.",
-   "rubriek": "Binnenland",
-   "score": 4.9,
-   "verified_at": "2026-12-01T17:36:12.426970+00:00",
-   "posted_at": "2026-12-01T10:36:47+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127713512818348213"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2127814893105533405"
-    }
-   ]
-  },
-  {
-   "id": "c5303",
-   "headline_nl": "Gewonde verdachte van explosie in Osdorp ook gelinkt aan ontploffing in 2023",
-   "summary_nl": "Het DNA van de zwaargewonde verdachte is gekoppeld aan de eerdere explosie in Osdorp. Hij blijkt ook betrokken bij een ontploffing bij een woning in 2023.",
-   "rubriek": "Binnenland",
-   "score": 6.05,
-   "verified_at": "2026-12-01T11:48:31.419708+00:00",
-   "posted_at": "2026-12-01T10:11:07+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127707054114545953"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2127724561542320462"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127736313658974452"
-    }
-   ]
-  },
-  {
-   "id": "c5299",
-   "headline_nl": "Nvidia presenteert Nemotron 4 en datacenters voor de ruimte",
-   "summary_nl": "Nvidia heeft het nieuwe open AI-model Nemotron 4 gepresenteerd, met Jensen Huang weer aan het roer. Ook kondigt het bedrijf computers voor datacenters in de ruimte aan, die volgend jaar met SpaceX gelanceerd moeten worden.",
-   "rubriek": "Tech",
-   "score": 5.55,
-   "verified_at": "2026-12-01T10:29:45.288197+00:00",
-   "posted_at": "2026-12-01T10:05:01+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127707470999011678"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127706644377145641"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127705520576369110"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127764671801295171"
-    }
-   ]
-  },
-  {
-   "id": "c5296",
-   "headline_nl": "Ford stopt autoproductie in Keulen, minstens 2.300 banen verdwijnen",
-   "summary_nl": "Ford stopt in 2028 met de autoproductie in Keulen, waardoor minstens 2.300 banen verloren gaan. Het ontwikkelingscentrum, onderdelen- en servicecentrum blijven behouden.",
-   "rubriek": "Economie",
-   "score": 6.8,
-   "verified_at": "2026-12-01T10:29:45.288197+00:00",
-   "posted_at": "2026-12-01T10:04:59+00:00",
-   "sources": [
-    {
-     "name": "Finbarr Bermingham",
-     "url": "https://x.com/fbermingham/status/2127706907527839998"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127705511235555435"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127726931420254231"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127735871306613002"
     }
    ]
   }
