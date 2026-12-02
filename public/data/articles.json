@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-02T21:59:49.878585+00:00",
+ "generated": "2026-12-02T22:05:26.662361+00:00",
  "articles": [
+  {
+   "id": "c6883",
+   "headline": "Manchester City wint met 2-0 van Leeds United",
+   "rubriek": "Sport",
+   "lead": "Manchester City heeft in de Premier League met 2-0 gewonnen van Leeds United. Enzo Fernández en Erling Haaland scoorden in de eerste helft. Voor Haaland was het zijn 123ste competitiedoelpunt.",
+   "body": "City speelde een matige eerste helft tegen een goed spelend Leeds. Toch ging de thuisploeg met een 2-0 voorsprong de rust in.\n\nFernández opende de score na een fraaie actie van Jérémy Doku op de linkerflank. Daarna verdubbelde Haaland de voorsprong.\n\nVoor de Noor was het een bijzondere treffer. Met zijn 123ste doelpunt in de Premier League bereikte hij de gedeelde twintigste plaats op de eeuwige topscorerslijst van de Engelse competitie. Daar had hij 145 wedstrijden voor nodig. Raheem Sterling staat ook op 123 doelpunten, maar had er 393 wedstrijden voor nodig.\n\nDe zege was hard nodig voor City. De laatste competitiewinst dateerde van 17 oktober, toen de ploeg thuis met 3-2 won van Ipswich Town.",
+   "published_at": "2026-12-02T21:22:18+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128238353586000080"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128242310416671180"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6883.jpg",
+    "credit": "Fabrizio Romano",
+    "credit_url": "https://x.com/FabrizioRomano/status/2128238353586000080",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T22:05:10.187215+00:00"
+  },
   {
    "id": "c6875",
    "headline": "Dow stijgt, Nasdaq daalt door verkoop van AI-aandelen",
@@ -32,6 +60,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T21:53:46.723542+00:00"
+  },
+  {
+   "id": "c6877",
+   "headline": "Aandeel Salesforce keldert 10 procent na zwakke cijfers en omzetverwachting",
+   "rubriek": "Economie",
+   "lead": "Het aandeel Salesforce zakte woensdag na beurstijd ruim 10 procent. Het softwarebedrijf gaf een omzetverwachting voor het huidige kwartaal af die onder de schattingen van analisten ligt.",
+   "body": "Salesforce verwacht in het vierde fiscale kwartaal een omzet van 12,14 tot 12,29 miljard dollar. Dat komt neer op een groei van 8 tot 10 procent. Analisten rekenden op 12,34 miljard dollar, volgens een peiling van LSEG. Ook de winst per aandeel valt lager uit dan gehoopt: het bedrijf mikt op 3,39 tot 3,41 dollar, tegenover een verwachting van 3,55 dollar. Het management wijst op ongeveer 50 miljoen dollar negatief effect van wisselkoersen.\n\nHet bedrijf meldde over het kwartaal dat eindigde op 31 oktober een omzetgroei van 13 procent op jaarbasis. De nettowinst kwam uit op 2,03 miljard dollar, of 2,47 dollar per aandeel. Een jaar eerder was dat 2,09 miljard dollar, oftewel 2,19 dollar per aandeel.\n\nDe vrije kasstroom bleef achter bij de verwachting: 1,47 miljard dollar tegenover de 1,94 miljard dollar die analisten voorspelden. Voor het vierde kwartaal rekent Salesforce op 9 procent groei in de zogeheten current remaining performance obligation, de omzet die contractueel vaststaat maar nog niet is geboekt. Analisten gingen uit van ongeveer 11 procent.\n\nDe koersdaling voedt de zorg onder beleggers dat het softwarebedrijf met zijn producten voor kunstmatige intelligentie nog onvoldoende omzet draait. Het aandeel stond voor de publicatie al ongeveer 27 procent lager sinds het begin van het jaar. De S&P 500 won in die periode 8 procent.\n\nTegelijk kondigde Salesforce ChatGPTforce aan, een plugin waarmee ChatGPT verkoop- en marketinggegevens kan gebruiken. Gebruikers kunnen via de spraakmodus van ChatGPT klantafspraken plannen en hun verkooppijplijn bijwerken. Eerder maakte Salesforce al koppelingen bekend met Claude van Anthropic en Microsoft 365 Copilot. Desiree Motamedi, chief product marketing officer, zegt dat de rechten, werkprocessen en controles die bedrijven al hebben ingesteld gewoon blijven gelden. Daardoor kunnen bedrijven van een gesprek echt naar zaken doen.\n\nIn het kwartaal rondde Salesforce de overname van klantenservicestartup Fin, voorheen Intercom, af voor 3,6 miljard dollar. Het bedrijf maakte ook bekend marketingbedrijf Braze te willen kopen voor 5,66 miljard dollar. Cantor Fitzgerald adviseerde in een notitie het aandeel te kopen en noemde als vraag of Salesforce in de tweede helft van boekjaar 2027 kan versnellen. Het management lichtte de cijfers daarna toe in een telefonische vergadering met analisten.",
+   "published_at": "2026-12-02T21:09:44+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128235187393716604"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128242843072205011"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6877.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html?taid=6b1089172edcab00010d239b&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T22:05:22.187516+00:00"
   },
   {
    "id": "c6855",
@@ -238,6 +294,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T20:30:49.625370+00:00"
+  },
+  {
+   "id": "c6796",
+   "headline": "Eisenkot ontmoet opnieuw Netanyahu; premier wil volgens hem geen echte eenheid",
+   "rubriek": "Buitenland",
+   "lead": "Oppositieleider Gadi Eisenkot heeft opnieuw met premier Benjamin Netanyahu gesproken. Volgens Eisenkot wil de premier niet echt een eenheidsregering.",
+   "body": "Eisenkot maakte bekend dat hij de avond ervoor met Netanyahu heeft gesproken. Het was niet de eerste keer dat de twee elkaar troffen. Ook nu ging het gesprek over de vorming van een eenheidsregering.\n\nNa afloop sprak Eisenkot zich scherp uit over de premier. Volgens hem zoekt Netanyahu niet oprecht naar eenheid. Hij zei dat de premier eenheid in werkelijkheid niet wil.\n\nEisenkot noemde in zijn reactie geen concrete afspraken uit het gesprek.",
+   "published_at": "2026-12-02T19:26:26+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2128209192901317022"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2128244111211684227"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/6950215/pexels-photo-6950215.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Werner Pfennig",
+    "credit_url": "https://www.pexels.com/@werner-pfennig",
+    "pexels_id": 6950215,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T22:05:26.651147+00:00"
   },
   {
    "id": "c6798",
@@ -17558,98 +17642,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-27T19:35:11.978390+00:00"
-  },
-  {
-   "id": "c2838",
-   "headline": "Bruno Fernandes traint niet vanwege malaise; Man Utd speelt tegen Bees",
-   "rubriek": "Sport",
-   "lead": "Bruno Fernandes heeft vandaag niet getraind bij Manchester United. De middenvelder voelt zich niet fit en wordt ontzien met het oog op de wedstrijd tegen Brentford.",
-   "body": "Manchester United bevestigt dat Fernandes de training oversloeg. Hij is onwel en wordt beschermd voor het duel met Brentford, de Bees.\n\nMauricio Pochettino zegt later op de dag dat nog onduidelijk is of Fernandes morgen kan spelen. Volgens hem had de middenvelder een klein probleem.\n\nPochettino benadrukt dat er geen risico's worden genomen. Hij wacht af hoe Fernandes zich morgen voelt als hij wakker wordt.",
-   "published_at": "2026-11-27T12:09:01+00:00",
-   "sources": [
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2126287173141831951"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2126310599680307445"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2126309221264199783"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c2838.jpg",
-    "credit": "Fabrizio Romano",
-    "credit_url": "https://x.com/FabrizioRomano/status/2126310599680307445",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T13:55:15.206754+00:00"
-  },
-  {
-   "id": "c2824",
-   "headline": "Man (49) verdacht van dodelijke steekpartij botst met scooter op olifant en wordt opgepakt",
-   "rubriek": "Buitenland",
-   "lead": "Een man van 49 die wordt verdacht van een dodelijke steekpartij, is tijdens zijn vlucht in Sri Lanka met een scooter tegen een olifant gebotst. Hij is daarna opgepakt.",
-   "body": "De verdachte probeerde op een scooter te ontkomen. Volgens de berichten liep een olifant plotseling de weg op, waarna de man tegen het dier opbotste.\n\nDe politie kon hem na de botsing aanhouden. Hij ligt onder bewaking van de politie in het ziekenhuis, waar hij wordt behandeld. De autoriteiten melden dat het vermoedelijke wapen is gevonden.\n\nDe olifant kwam er volgens getuigen heelhuids van af. Het dier raakte niet gewond bij de aanrijding en verdween weer in de natuur.",
-   "published_at": "2026-11-27T12:01:45+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126285347411701818"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126384710238539862"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c2824.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/buitenland/6418048/vluchtende-moordverdachte-botst-op-olifant-in-sri-lanka-en-wordt-opgepakt.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T18:49:07.970866+00:00"
-  },
-  {
-   "id": "c2798",
-   "headline": "Chinese bedrijven gebruiken Nvidia Blackwell-chips in Shanghais datacenter",
-   "rubriek": "Tech",
-   "lead": "Twee Chinese bedrijven hebben Nvidia-chips van de Blackwell-generatie geïnstalleerd in een datacenter in Shanghai. Dat blijkt uit een onderzoek naar documenten bij Chinese toezichthouders. Voor export van deze chips naar China is een Amerikaanse vergunning nodig.",
-   "body": "Het gaat om het datacenter Yangtze River Delta Project, dat gelinkt is aan Alice Huang. Shanghai Shuoyao bood daar een GB300 NVL72-rack aan als onderpand voor een lening van 96 miljoen yuan (circa 14 miljoen dollar) bij Shanghai Innovation Bank. Zo'n rack bevat 72 Blackwell Ultra-chips.\n\nHet tweede bedrijf, Shanghai Kezhan, beschreef eind 2025 een GB200-server op dezelfde locatie. Het leende toen 90 miljoen yuan van een leasebedrijf van een Shanghaise overheidsinstantie. Kezhan is volgens het Chinese medium Caixin in handen van een Tokiose onderneming die onder controle staat van Alice Huang.\n\nHet serienummer van het rack leidde naar de Taiwanese fabrikant Gigabyte. Die wilde niet zeggen aan wie de hardware oorspronkelijk is verkocht. Nvidia reageerde niet op vragen.\n\nShanghai Shuoyao zegt een van de dienstverleners van Megaspeed te zijn. Het bedrijf noemt die relatie beperkt tot gewone commerciële samenwerking. Megaspeed, het Singaporese bedrijf dat Alice Huang oprichtte, ontkent wangedrag. Er is geen bewijs dat Megaspeed hardware naar de locatie heeft omgeleid. Het Amerikaanse ministerie van Handel zette Megaspeed deze week wel op zijn handelszwarte lijst.\n\nIntussen zei president Donald Trump tegen de New York Post open te staan voor een Amerikaans staatsbelang in Nvidia. Hij wees op Intel, dat vorig jaar 10 procent van het bedrijf aan Washington overdroeg. \"Ik heb erover nagedacht\", zei Trump. \"Ik dacht: misschien moet ik het doen, maar ik heb het nu niet ter sprake gebracht. Het is waarschijnlijk niet te laat.\"\n\nHet aandeel Nvidia stond vrijdag op 148,74 dollar, 0,4 procent lager op de dag. Dat is bijna 10 procent onder de slotkoers van maandag (165,05 dollar), toen de koers met meer dan 30 procent steeg door de terugkeer van topman Jensen Huang. Huang wordt op 1 december achter gesloten deuren gehoord door drie commissies van het Huis van Afgevaardigden. Op 3 december getuigt hij voor de bankencommissie van de Senaat.",
-   "published_at": "2026-11-27T11:50:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126282417560232189"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126288554254848454"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2126363107266085098"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Brett Sayles",
-    "credit_url": "https://www.pexels.com/@brett-sayles",
-    "pexels_id": 5480781,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T17:31:25.042609+00:00"
   }
  ]
 }
