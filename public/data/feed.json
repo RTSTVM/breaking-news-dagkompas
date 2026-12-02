@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T11:54:36.094651+00:00",
+ "generated": "2026-12-02T12:10:07.628720+00:00",
  "news": [
   {
    "id": "c6375",
@@ -55,6 +55,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128089867041251511"
+    }
+   ]
+  },
+  {
+   "id": "c6321",
+   "headline_nl": "FBI waarschuwt voor oplichters die zich voordoen als Europese durfkapitalisten",
+   "summary_nl": "De FBI waarschuwt voor criminelen die zich voordoen als Europese venture capitalists om slachtoffers geld afhandig te maken. Het gaat om gerichte oplichting van bedrijven en investeerders.",
+   "rubriek": "Tech",
+   "score": 4.2,
+   "verified_at": "2026-12-02T12:10:07.628720+00:00",
+   "posted_at": "2026-12-02T10:16:50+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2128070881083593034"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128096346305376609"
     }
    ]
   },
@@ -422,6 +441,33 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2128032205410599305"
+    }
+   ]
+  },
+  {
+   "id": "c6126",
+   "headline_nl": "Kenia start commerciële oliewinning in Turkana; Ruto geeft startschot voor export",
+   "summary_nl": "Commerciële oliewinning is begonnen op velden die Tullow ruim vijftien jaar geleden ontdekte. Ruto zegt dat 75 procent van de olie-inkomsten naar de nationale overheid gaat, 20 procent naar Turkana-county en 5 procent naar lokale gemeenschappen.",
+   "rubriek": "Buitenland",
+   "score": 3.75,
+   "verified_at": "2026-12-02T12:10:07.628720+00:00",
+   "posted_at": "2026-12-02T06:02:27+00:00",
+   "sources": [
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2128006862637588691"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2128069565301362991"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2128084925333291415"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2128083160999264718"
     }
    ]
   },
@@ -1211,6 +1257,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2127980625189556717"
+    },
+    {
+     "name": "Finbarr Bermingham",
+     "url": "https://x.com/fbermingham/status/2128095060323442851"
     }
    ]
   },
@@ -3342,44 +3392,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2127783954946183425"
-    }
-   ]
-  },
-  {
-   "id": "c5211",
-   "headline_nl": "Cosmos Hub weer live na voorzorgspatch; kwetsbaarheid niet misbruikt",
-   "summary_nl": "Validators hebben de patch toegepast en de blokproductie is hervat, met meer dan 90 procent van de stemkracht weer online. Cosmos Hub meldt dat gebruikersgeld veilig is.",
-   "rubriek": "Tech",
-   "score": 4.25,
-   "verified_at": "2026-12-01T14:57:08.575822+00:00",
-   "posted_at": "2026-12-01T08:15:07+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2127677863143100899"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127775979766497749"
-    }
-   ]
-  },
-  {
-   "id": "c5212",
-   "headline_nl": "Eneco laat doel om in 2035 klimaatneutraal te zijn los",
-   "summary_nl": "Energiebedrijf Eneco ziet af van het doel om in 2035 klimaatneutraal te zijn. Het bedrijf geeft daarmee een belangrijke klimaatambitie op.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-01T16:00:42.722943+00:00",
-   "posted_at": "2026-12-01T08:11:15+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127676888868950200"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127789610168107498"
     }
    ]
   }
