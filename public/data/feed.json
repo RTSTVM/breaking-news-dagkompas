@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T22:34:49.177757+00:00",
+ "generated": "2026-12-02T22:50:18.007219+00:00",
  "news": [
   {
    "id": "c6906",
@@ -323,6 +323,25 @@
     {
      "name": "BleepingComputer",
      "url": "https://x.com/BleepinComputer/status/2128235058179801209"
+    }
+   ]
+  },
+  {
+   "id": "c6818",
+   "headline_nl": "Acht Premier League-wedstrijden vanavond, met Van Dijk, De Ligte en Zirkzee",
+   "summary_nl": "Vanavond spelen acht Premier League-wedstrijden, waaronder Liverpool-Leeds met Van Dijk en Manchester United bij Newcastle met De Ligte en Zirkzee. Het liveblog volgt de wedstrijden.",
+   "rubriek": "Sport",
+   "score": 4.85,
+   "verified_at": "2026-12-02T22:50:18.007219+00:00",
+   "posted_at": "2026-12-02T19:30:33+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128210227736740136"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2128254673748738422"
     }
    ]
   },
@@ -828,13 +847,17 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128240567926587646"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128256306498732496"
     }
    ]
   },
   {
    "id": "c6594",
-   "headline_nl": "Barcelona leidt tegen Atlético Madrid; Yamal haakt af met spierblessure",
-   "summary_nl": "Barcelona staat voor in het duel met Atlético Madrid, waarin Raphinha scoorde. Lamine Yamal moest met een vermoedelijke spierblessure het veld verlaten na een doelpunt en een penalty die hij had afgedwongen.",
+   "headline_nl": "Barcelona wint met 2-1 van Atlético Madrid; Yamal valt uit met blessure",
+   "summary_nl": "Barcelona heeft thuis met 2-1 gewonnen van Atlético Madrid en de achtervolgers verder op afstand gezet. Lamine Yamal viel tijdens de wedstrijd uit met een vermoedelijke hamstringblessure.",
    "rubriek": "Sport",
    "score": 3.2,
    "verified_at": "2026-12-02T22:19:15.017545+00:00",
@@ -2581,8 +2604,8 @@
   },
   {
    "id": "c6080",
-   "headline_nl": "Nvidia-topman Huang geeft onder ede toe dat AI-chips naar China zijn omgeleid",
-   "summary_nl": "Huang heeft onder ede toegegeven dat Nvidia's gewilde AI-chips naar China zijn omgeleid, in strijd met Amerikaanse handelsbeperkingen. Hij keert daarmee eerdere ontkenningen om, terwijl de VS het toezicht op chipsmokkel verscherpen.",
+   "headline_nl": "Huang moet volgende week opnieuw voor Congres voor geheime hoorzitting",
+   "summary_nl": "Het House Intelligence Committee wil Nvidia-topman Jensen Huang volgende week terugzien voor een geheime hoorzitting. Democratisch leider Hakeem Jeffries zegt dat het Huis in de volgende zittingsperiode een openbare hoorzitting met Huang wil houden.",
    "rubriek": "Tech",
    "score": 5.9,
    "verified_at": "2026-12-02T05:27:03.189538+00:00",
@@ -3277,33 +3300,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2127888317714977020"
-    }
-   ]
-  },
-  {
-   "id": "c5864",
-   "headline_nl": "Yen zakt voorbij 160 per dollar; markt let op ingrijpen Japanse autoriteiten",
-   "summary_nl": "De yen is verder verzwakt tot voorbij de grens van 160 yen per dollar. Beleggers houden rekening met mogelijke stappen van de Japanse autoriteiten om de munt te steunen.",
-   "rubriek": "Economie",
-   "score": 6.45,
-   "verified_at": "2026-12-02T04:25:41.013927+00:00",
-   "posted_at": "2026-12-01T20:30:17+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127862873485402261"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127969794532012335"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2127979916515811733"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127987410663252125"
     }
    ]
   }
