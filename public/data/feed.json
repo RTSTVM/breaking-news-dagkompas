@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-02T00:04:58.724796+00:00",
+ "generated": "2026-12-02T00:20:13.365339+00:00",
  "news": [
+  {
+   "id": "c5988",
+   "headline_nl": "Senaatsdemocraten willen financiering van de oorlog tegen Iran blokkeren",
+   "summary_nl": "Een groep Democratische senatoren heeft wetgevingstekst opgesteld die geld voor de Amerikaans-Israëlische oorlog tegen Iran moet blokkeren. Of het voorstel een meerderheid haalt, is nog onduidelijk.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-02T00:20:13.365339+00:00",
+   "posted_at": "2026-12-01T23:45:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127911916659966394"
+    },
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/BreakingDefense/status/2127917711543959906"
+    }
+   ]
+  },
   {
    "id": "c5969",
    "headline_nl": "Warren Buffett overleden op 96-jarige leeftijd",
@@ -25,6 +44,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2127906604414582997"
+    }
+   ]
+  },
+  {
+   "id": "c5942",
+   "headline_nl": "Puck neemt nieuwsbrief 'Fresh Hell' van Tina Brown over",
+   "summary_nl": "Mediabedrijf Puck heeft de nieuwsbrief 'Fresh Hell' van Tina Brown gekocht. Het bericht verscheen in The Hollywood Reporter.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-02T00:20:13.365339+00:00",
+   "posted_at": "2026-12-01T22:16:33+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2127889618486153281"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2127918166156201996"
     }
    ]
   },
@@ -2661,8 +2699,8 @@
   },
   {
    "id": "c5084",
-   "headline_nl": "Israëlische autoriteiten beginnen herstel kerken en klooster na brandstichting op Westelijke Jordaanoever",
-   "summary_nl": "Medewerkers van de Civil Administration zijn begonnen met het verwijderen van graffiti en het herstellen van schade aan twee kerken en een klooster. De brandstichting werd gepleegd door Joodse extremisten.",
+   "headline_nl": "Israël geeft 1 miljoen shekel voor herstel kerk Taybeh na brandstichting",
+   "summary_nl": "Israël heeft 1 miljoen shekel toegezegd voor het herstel van de grieks-katholieke kerk in Taybeh, die door Joodse extremisten in brand is gestoken. Buitenlandminister Sa'ar zegt dat het niet bij veroordelingen blijft.",
    "rubriek": "Buitenland",
    "score": 5.6,
    "verified_at": "2026-12-01T06:07:01.661589+00:00",
@@ -3326,44 +3364,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127553271007158358"
-    }
-   ]
-  },
-  {
-   "id": "c4918",
-   "headline_nl": "Spaanse filmsector reageert op verkiezingszege van rechtse partijen",
-   "summary_nl": "De Spaanse filmindustrie reageert op de verkiezingszege van rechtse partijen. Zorgen en onzekerheid over het toekomstige cultuurbeleid spelen daarbij een rol.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.95,
-   "verified_at": "2026-12-01T02:17:19.454341+00:00",
-   "posted_at": "2026-11-30T21:38:42+00:00",
-   "sources": [
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2127517704966074620"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127583531526185096"
-    }
-   ]
-  },
-  {
-   "id": "c4917",
-   "headline_nl": "Charles Tremblay vertrekt bij TIFF: The Market na de eerste editie",
-   "summary_nl": "Charles Tremblay verlaat TIFF: The Market na de eerste editie van het evenement. Het gaat om nieuws uit de filmindustrie met beperkte maatschappelijke impact.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-11-30T23:12:52.403291+00:00",
-   "posted_at": "2026-11-30T21:37:46+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127517468910604793"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2127535191581495356"
     }
    ]
   }
