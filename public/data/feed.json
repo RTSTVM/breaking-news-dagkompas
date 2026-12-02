@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T03:24:06.575840+00:00",
+ "generated": "2026-12-02T03:39:37.104198+00:00",
  "news": [
   {
    "id": "c6028",
@@ -55,6 +55,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2127927519080743003"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2127967274069827803"
     }
    ]
   },
@@ -362,8 +366,8 @@
   },
   {
    "id": "c5931",
-   "headline_nl": "Orange County stemt voor verwijdering van John Wayne uit naam luchthaven",
-   "summary_nl": "De toezichthouders van Orange County stemmen ervoor om de naam van John Wayne van de luchthaven te halen. Het voorstel gaat verder in het proces.",
+   "headline_nl": "Luchthaven John Wayne in Californië krijgt nieuwe naam na ophef over omstreden uitspraken",
+   "summary_nl": "De luchthaven John Wayne in Orange County wordt hernoemd na ophef over de racistische, anti-LGBT- en anti-inheemse opvattingen van de overleden acteur. Het besluit is daarmee vastgesteld.",
    "rubriek": "Buitenland",
    "score": 3.6,
    "verified_at": "2026-12-01T22:32:01.873288+00:00",
@@ -1239,8 +1243,8 @@
   },
   {
    "id": "c5523",
-   "headline_nl": "Lockout in Amerikaanse honkbalcompetitie MLB verwacht na afloop cao",
-   "summary_nl": "De cao tussen MLB-clubs en spelers loopt laat op dinsdag af en een lockout wordt verwacht. Het conflict draait onder meer om de uitgaven van clubs zoals de Mets en Dodgers.",
+   "headline_nl": "Cao MLB verlopen zonder nieuw akkoord; lockout dreigt om salarisplafond",
+   "summary_nl": "De collectieve arbeidsovereenkomst van de Amerikaanse honkbalcompetitie MLB is verlopen zonder akkoord. Een geschil over het salarisplafond maakt een lockout van de spelers waarschijnlijk.",
    "rubriek": "Sport",
    "score": 4.25,
    "verified_at": "2026-12-01T23:18:32.254291+00:00",
@@ -1253,6 +1257,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2127900139888996775"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2127965231662203037"
     }
    ]
   },
