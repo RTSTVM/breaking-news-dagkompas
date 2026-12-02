@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-02T12:10:07.628720+00:00",
+ "generated": "2026-12-02T12:25:53.898690+00:00",
  "news": [
+  {
+   "id": "c6412",
+   "headline_nl": "Ongehoord Nederland benoemt oud-FVD-Statenlid tot interim-directeur",
+   "summary_nl": "Ongehoord Nederland heeft een oud-Statenlid van FVD benoemd tot interim-directeur. De omroep heeft dit bekendgemaakt.",
+   "rubriek": "Binnenland",
+   "score": 3.55,
+   "verified_at": "2026-12-02T12:25:53.898690+00:00",
+   "posted_at": "2026-12-02T12:01:42+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128097274257396162"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128099133902692646"
+    }
+   ]
+  },
   {
    "id": "c6375",
    "headline_nl": "Derde verdachte aangehouden voor spoorsabotage op Prinsjesdag",
@@ -181,6 +200,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2128093107396739460"
+    }
+   ]
+  },
+  {
+   "id": "c6262",
+   "headline_nl": "WK darts: achttien Nederlanders doen mee, dit is het volledige programma",
+   "summary_nl": "Achttien Nederlandse darters doen mee aan het WK darts. Het volledige speelschema is gepubliceerd.",
+   "rubriek": "Sport",
+   "score": 3.15,
+   "verified_at": "2026-12-02T12:25:53.898690+00:00",
+   "posted_at": "2026-12-02T09:21:17+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128056902747627893"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128102729989919214"
     }
    ]
   },
@@ -3346,52 +3384,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2127760893362446847"
-    }
-   ]
-  },
-  {
-   "id": "c5220",
-   "headline_nl": "Pandu Sjahrir stapt op als topbelegger van Indonesische fonds Danantara",
-   "summary_nl": "Pandu Sjahrir, chief investment officer van het Indonesische staatsfonds Danantara, heeft ontslag genomen. Dat meldt het fonds in een verklaring van dinsdag.",
-   "rubriek": "Economie",
-   "score": 6.2,
-   "verified_at": "2026-12-01T09:28:13.180878+00:00",
-   "posted_at": "2026-12-01T08:25:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127680356367147484"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2127692573758144907"
-    }
-   ]
-  },
-  {
-   "id": "c5215",
-   "headline_nl": "Oranje Leeuwinnen winnen ruim van Slovenië en zetten reuzenstap naar WK",
-   "summary_nl": "Het Nederlands vrouwenvoetbalelftal heeft Slovenië ruim verslagen in het WK-kwalificatieduel. Met de zege zet Oranje een grote stap richting het WK van volgend jaar.",
-   "rubriek": "Sport",
-   "score": 4.15,
-   "verified_at": "2026-12-01T11:48:31.419708+00:00",
-   "posted_at": "2026-12-01T08:15:45+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127678022816092622"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127726005569692083"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127776519485628569"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127783954946183425"
     }
    ]
   }
