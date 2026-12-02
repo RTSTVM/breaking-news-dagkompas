@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T19:27:45.704109+00:00",
+ "generated": "2026-12-02T19:42:46.180356+00:00",
  "news": [
   {
    "id": "c6727",
@@ -44,6 +44,25 @@
    ]
   },
   {
+   "id": "c6732",
+   "headline_nl": "Sanders wil AI uitroepen tot nationale noodsituatie in Senaat",
+   "summary_nl": "Senator Bernie Sanders wil vandaag in de Senaat AI tot nationale noodsituatie verklaren. Hij pleit voor een bevriezing van krachtige AI-systemen, een nieuw ministerie voor kunstmatige intelligentie en een onderzoek door het Congres.",
+   "rubriek": "Tech",
+   "score": 6.2,
+   "verified_at": "2026-12-02T19:42:46.180356+00:00",
+   "posted_at": "2026-12-02T18:00:00+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128187442498773287"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128207384111636782"
+    }
+   ]
+  },
+  {
    "id": "c6724",
    "headline_nl": "Twitch-topman Dan Clancy vertrekt bij livestreamplatform",
    "summary_nl": "Dan Clancy, CEO van Twitch, verlaat het livestreamplatform. Over zijn opvolger is nog niets bekend.",
@@ -63,6 +82,25 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2128197280020725897"
+    }
+   ]
+  },
+  {
+   "id": "c6687",
+   "headline_nl": "Russische drone stort neer bij Duitse ambassade in Kiev",
+   "summary_nl": "Naar verluidt is een Russische drone neergestort in de buurt van de Duitse ambassade in Kiev. Ooggetuigen melden dat er meerdere ruiten sneuvelden.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "verified_at": "2026-12-02T19:42:46.180356+00:00",
+   "posted_at": "2026-12-02T17:15:15+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128176180146974813"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128206612040990975"
     }
    ]
   },
@@ -422,6 +460,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128182798687019029"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2128208905268551728"
     }
    ]
   },
@@ -911,6 +953,10 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2128202834487189797"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128206564792107441"
     }
    ]
   },
@@ -3242,60 +3288,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2127856044458045608"
-    }
-   ]
-  },
-  {
-   "id": "c5605",
-   "headline_nl": "Schumer wint stemming en blijft leider Senaatsdemocraten",
-   "summary_nl": "Chuck Schumer heeft de interne stemming van de Senaatsdemocraten gewonnen en blijft zo de leider van de fractie. Dat melden bronnen aan Politico-verslaggever Manu Raju.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-01T16:16:22.076752+00:00",
-   "posted_at": "2026-12-01T15:35:25+00:00",
-   "sources": [
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2127789362440269835"
-    },
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2127788669516103863"
-    },
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2127791902132961579"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127793898882023816"
-    }
-   ]
-  },
-  {
-   "id": "c5615",
-   "headline_nl": "Manchester United neemt afscheid van directeur voetbalzaken Jason Wilcox",
-   "summary_nl": "Manchester United heeft bekendgemaakt dat Jason Wilcox per direct vertrekt als directeur voetbalzaken, in onderling overleg. Wilcox erkent dat de resultaten van dit seizoen teleurstellend zijn.",
-   "rubriek": "Sport",
-   "score": 5.25,
-   "verified_at": "2026-12-01T15:44:39.055047+00:00",
-   "posted_at": "2026-12-01T15:32:56+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127789068708671749"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127788890341716191"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2127788606001455260"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2127788041909498292"
     }
    ]
   }
