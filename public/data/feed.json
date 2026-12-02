@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T19:42:46.180356+00:00",
+ "generated": "2026-12-02T19:58:30.374324+00:00",
  "news": [
   {
    "id": "c6727",
@@ -125,8 +125,8 @@
   },
   {
    "id": "c6697",
-   "headline_nl": "Heerenveen loopt uit naar 2-0 tegen De Treffers in KNVB-beker",
-   "summary_nl": "Heerenveen staat in de bekerwedstrijd tegen De Treffers op 2-0 na een doelpunt van Trenskow uit de omschakeling. De amateurploeg kreeg eerder zelf nog een kans.",
+   "headline_nl": "Heerenveen wint van amateurs De Treffers in KNVB-beker",
+   "summary_nl": "SC Heerenveen gaf in het Abe Lenstra Stadion weinig weg tegen amateurclub De Treffers. Na een 2-0 voorsprong gaat de club door naar de volgende ronde van de beker.",
    "rubriek": "Sport",
    "score": 5.25,
    "verified_at": "2026-12-02T17:53:57.578834+00:00",
@@ -277,6 +277,25 @@
    ]
   },
   {
+   "id": "c6611",
+   "headline_nl": "Anthropic vindt snellere aanvallen op wiskunde achter post-quantum-encryptie",
+   "summary_nl": "Onderzoekers van Anthropic hebben snellere methoden gevonden om de wiskunde achter de encryptiemethoden ML-KEM en ML-DSA aan te vallen. De resultaten gelden vooral voor zeer grote sleutels, maar sommige cryptografen verwachten een bredere doorbraak.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-02T19:58:30.374324+00:00",
+   "posted_at": "2026-12-02T15:45:10+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2128153511409959066"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128209451635110209"
+    }
+   ]
+  },
+  {
    "id": "c6612",
    "headline_nl": "Ronaldo was nerveus toen zoon voor het eerst met eerste elftal trainde",
    "summary_nl": "Trainer Ange Postecoglou vertelt dat Cristiano Ronaldo emotioneel en nerveus was toen zijn zoon Cristiano Jr. met het eerste elftal trainde. Volgens Postecoglou waren die gevoelens volkomen normaal voor een vader.",
@@ -338,6 +357,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128200406098432248"
+    }
+   ]
+  },
+  {
+   "id": "c6591",
+   "headline_nl": "Duffy: FAA moet toezicht op contractors als L3Harris verbeteren na storing",
+   "summary_nl": "Minister Duffy zegt tegen senatoren dat de FAA beter toezicht moet houden op contractors zoals L3Harris. Vorige maand leidde een apparatuurstoring tot een landelijke vliegstop.",
+   "rubriek": "Buitenland",
+   "score": 4.0,
+   "verified_at": "2026-12-02T19:58:30.374324+00:00",
+   "posted_at": "2026-12-02T15:26:31+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128148817237443012"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128212647095001541"
     }
    ]
   },
@@ -1004,8 +1042,8 @@
   },
   {
    "id": "c6353",
-   "headline_nl": "Polen wil Russische raketten boven Oekraïne laten neerhalen; Litouwen steunt plan",
-   "summary_nl": "Polen wil Russische raketten boven Oekraïne laten neerschieten, en Litouwen steunt dat voorstel volledig. Binnen de Navo blijven de meningen verdeeld.",
+   "headline_nl": "Navo-landen verdeeld over Pools plan om Russische raketten boven Oekraïne neer te halen",
+   "summary_nl": "Navo-landen zijn het nog niet eens over het Poolse voorstel om Russische raketten neer te schieten voordat ze het Navo-luchtruim binnenkomen. Navo-secretaris-generaal Rutte zegt dat er nu geen consensus is.",
    "rubriek": "Buitenland",
    "score": 6.15,
    "verified_at": "2026-12-02T11:23:19.246853+00:00",
@@ -1088,8 +1126,8 @@
   },
   {
    "id": "c6341",
-   "headline_nl": "Russische aanvallen doden tien mensen in Oekraïne; zware aanval op Kyiv",
-   "summary_nl": "Binnen één dag doodden Russische aanvallen in Oekraïne tien mensen en raakten er 107 gewond. Volgens de luchtmacht vloog Rusland 77 drones over het land, waaronder een zware overdagaanval op Kyiv.",
+   "headline_nl": "Russische aanvallen op Kyiv en Kharkiv doden vijftien mensen; Duitse ambassade beschadigd",
+   "summary_nl": "Een golf van Russische drone- en raketaanvallen op Kyiv en Kharkiv heeft volgens POLITICO vijftien doden gemaakt. De Duitse ambassade in Kyiv is bij de aanvallen beschadigd.",
    "rubriek": "Buitenland",
    "score": 6.15,
    "verified_at": "2026-12-02T15:33:01.426802+00:00",
@@ -1649,6 +1687,10 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2128204675958911128"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128213227519594969"
     }
    ]
   },
@@ -3246,48 +3288,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2127800793239851027"
-    }
-   ]
-  },
-  {
-   "id": "c5622",
-   "headline_nl": "Feijóo wint Spaanse verkiezingen en wil een sterke regering vormen",
-   "summary_nl": "Conservatief leider Alberto Núñez Feijóo heeft de Spaanse algemene verkiezingen gewonnen. Hij zegt dat het land na jaren van parlementaire instabiliteit onder Pedro Sánchez een sterke regering nodig heeft.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-01T16:00:42.722943+00:00",
-   "posted_at": "2026-12-01T15:40:02+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127789967489335690"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127789831430234373"
-    }
-   ]
-  },
-  {
-   "id": "c5611",
-   "headline_nl": "Menno de Boer weg bij NPO na dickpic in groepsapp",
-   "summary_nl": "Menno de Boer, manager content nieuwe generaties bij de NPO, is vertrokken nadat hij een dickpic in een groepsapp stuurde. Het is niet duidelijk of het vertrek een ontslag was.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.6,
-   "verified_at": "2026-12-01T16:16:22.076752+00:00",
-   "posted_at": "2026-12-01T15:36:02+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2127788824436597027"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127795291986289076"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127856044458045608"
     }
    ]
   }

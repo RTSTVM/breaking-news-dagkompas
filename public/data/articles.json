@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T19:54:38.576797+00:00",
+ "generated": "2026-12-02T19:59:59.404115+00:00",
  "articles": [
   {
    "id": "c6727",
@@ -382,6 +382,34 @@
    "written_at": "2026-12-02T16:24:59.894885+00:00"
   },
   {
+   "id": "c6611",
+   "headline": "Anthropic vindt snellere aanvallen op wiskunde achter post-quantum-encryptie",
+   "rubriek": "Tech",
+   "lead": "Anthropic heeft snellere methoden gevonden om de wiskunde achter de encryptiestandaarden ML-KEM en ML-DSA aan te vallen. De resultaten gelden vooral voor zeer grote sleutels, maar zorgen in de sector voor onrust.",
+   "body": "Beide methoden zijn gebouwd op roostercryptografie, een vorm van beveiliging die als geavanceerd geldt. Eind november kwam aan het licht dat Anthropic theoretische zwakke plekken heeft gevonden. Die zouden misbruikt kunnen worden door een krachtige quantumcomputer. Zo'n computer bestaat nog niet, al werken sommige bedrijven er naar verluidt aan om de technologie binnen enkele jaren te leveren.\n\nSommige cryptografen denken nu dat een bredere doorbraak waarschijnlijker is geworden. Vooral cryptografen die met blockchains werken, maken zich zorgen over de theoretische dreiging voor roostercryptografie en voor al wijdverbreide technieken zoals RSA.\n\nAndere experts nuanceren dat. Zij stellen dat een algemene doorbraak geen risico is en dat de ontdekking bij het normale verloop van wetenschappelijke vooruitgang hoort. Yehuda Lindell, hoofd cryptografie bij Coinbase, schreef op X dat het resultaat de kijk op sommige soorten roostercryptografie verandert. Volgens hem is er wel een quantumcomputer nodig die er nu niet is, en is de aanval zelfs dan niet praktisch tegen de huidige standaarden. Hij waarschuwde ook tegen het verspreiden van geruchten.\n\nOnderzoekers van Cloudflare zeggen dat versleutelde data en internetverbindingen veilig blijven. Ze willen het internet wel snel upgraden naar de nieuwste beveiligingsstandaarden.\n\nRebecca Krauthamer, topvrouw van cryptografiebedrijf QuSecure, spreekt van een wake-upcall. Haar advies is om wendbaar te zijn: bedrijven moeten kunnen wisselen tussen verschillende digitale sloten, zonder dat de betalingsstromen die ze beschermen stilvallen. Dat heet cryptoagility. Het idee is niet nieuw, maar de recente wiskundige doorbraken maken het volgens haar urgenter.\n\nDe Amerikaanse Nationale Veiligheidsdienst NSA liet woensdag weten dat organisaties de overstap naar post-quantum-cryptografie voorrang moeten geven, voordat verouderde systemen misbruikt kunnen worden.\n\nOok beleggers kijken mee. Sylvia Jablonski van Defiance ETFs ziet kansen voor wie quantumbedrijven lang vasthoudt. De quantum-ETF van Defiance staat sinds half augustus ongeveer 20 procent lager, maar won de afgelopen vijf dagen zo'n 8 procent.",
+   "published_at": "2026-12-02T15:45:10+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2128153511409959066"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128209451635110209"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6611.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html?taid=6b107120c5a9b00001ad933f&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T19:59:54.363039+00:00"
+  },
+  {
    "id": "c6612",
    "headline": "Ronaldo was nerveus toen zoon voor het eerst met eerste elftal trainde",
    "rubriek": "Sport",
@@ -472,6 +500,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T18:58:07.901177+00:00"
+  },
+  {
+   "id": "c6591",
+   "headline": "Duffy: FAA moet toezicht op contractors als L3Harris verbeteren na storing",
+   "rubriek": "Buitenland",
+   "lead": "Minister van Transport Sean Duffy vindt dat de Amerikaanse luchtvaartautoriteit FAA beter toezicht moet houden op contractors zoals L3Harris. Dat zei hij tegen senatoren, na een storing die vorige maand tot een landelijke vliegstop leidde.",
+   "body": "Duffy sprak de senatoren toe tijdens een hoorzitting over het moderniseren van het Amerikaanse luchtverkeersleidingssysteem. Daarbij kwam de recente storing aan bod.\n\nVolgens de minister ging het om een apparatuurstoring. Die zorgde er vorige maand voor dat vluchten in het hele land aan de grond moesten blijven.\n\nDuffy wees daarbij naar de rol van externe bedrijven. De FAA moet volgens hem scherper controleren op contractors als L3Harris.",
+   "published_at": "2026-12-02T15:26:31+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128148817237443012"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128212647095001541"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/38023072/pexels-photo-38023072.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Magda Ehlers",
+    "credit_url": "https://www.pexels.com/@magda-ehlers-pexels",
+    "pexels_id": 38023072,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-02T19:59:59.394762+00:00"
   },
   {
    "id": "c6581",
@@ -17572,66 +17628,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-27T13:23:42.239537+00:00"
-  },
-  {
-   "id": "c2724",
-   "headline": "Edelmetalen stijgen nu AI-handel de risicobereidheid doet herleven",
-   "rubriek": "Economie",
-   "lead": "Goud en zilver zijn vrijdag fors gestegen. Zilver won in de vroege Amerikaanse handel 5,37 procent, goud 2,36 procent, nu beleggers door de AI-handel weer meer risico nemen en de dollar verzwakt.",
-   "body": "Zilver steeg naar 43,64 dollar per ounce, een plus van ongeveer 2,23 dollar. Dat is meer dan het dubbele van de procentuele winst van goud. Goud klom 84,10 dollar naar 3.649,60 dollar per ounce. Tijdens de sessie schommelde goud tussen 3.569,60 en 3.686,00 dollar, zilver tussen 41,63 en 44,69 dollar.\n\nGoud staat daarmee weer boven de 3.600 dollar. Eerder deze week zakte het metaal naar het laagste niveau sinds september 2025. Naast de zwakkere dollar zorgden hernieuwde fysieke vraag uit China en een beter sentiment op de aandelenmarkten voor steun. Bij zilver versnelden koopjesjagers en nieuwe speculatieve vraag het herstel.\n\nOok de rustige handel na de Amerikaanse Thanksgiving-feestdag op donderdag hielp. Daardoor nam de druk om posities te verkopen af. Die druk drukte het goud eerder tijdens de recente uitverkoop op de aandelenmarkten.\n\nDe Amerikaanse cijfers van woensdag wijzen intussen op een strak monetair beleid. De inflatie volgens de PCE-index lag in oktober op 3,8 procent op jaarbasis, de kerninflatie op 3,3 procent. De economische groei in het derde kwartaal is naar boven bijgesteld tot 4,3 procent op jaarbasis. Het aantal nieuwe werkloosheidsaanvragen daalde naar 189.000.\n\nBeleggers rekenen daarom vrijwel zeker op een nieuwe renteverhoging van de Federal Reserve. Volgens de laatste futuresprijzen is de kans op een verhoging van 0,25 procentpunt op de vergadering van 8 en 9 december ongeveer 96 procent. De Amerikaanse tienjaarsrente sloot woensdag rond 4,85 procent, de tweejaarsrente rond 4,63 procent.\n\nOok de spanningen rond de Straat van Hormuz spelen mee. Aanvallen op commerciële schepen en op Saoedische energie-installaties zorgen voor onzekerheid over de olie-export uit de Golf. De Amerikaanse marineblokkade van Iraanse havens houdt aan en de diplomatieke gesprekken liggen stil. De Brent-olieprijs herstelde richting het hoogste niveau van november.\n\nDe volgende maatstaf is het Amerikaanse banenrapport over november, dat op 4 december om 8.30 uur Amerikaanse oostkusttijd verschijnt.",
-   "published_at": "2026-11-27T09:53:44+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2126253128542556556"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2126328263760920930"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c2724.jpg",
-    "credit": "Kitco News",
-    "credit_url": "https://x.com/KitcoNewsNOW/status/2126328263760920930",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T15:13:04.122362+00:00"
-  },
-  {
-   "id": "c2717",
-   "headline": "Frankrijk steunt Nederland tegen Amerikaanse MATCH Act voor ASML",
-   "rubriek": "Economie",
-   "lead": "Frankrijk steunt Nederland in de zorgen over een voorgestelde Amerikaanse wet, de MATCH Act. Die zou Europese bedrijven dwingen exportbeperkingen op technologie naar China na te leven. Parijs overweegt tegenmaatregelen.",
-   "body": "Frankrijk schaart zich achter Nederland in de discussie over de MATCH Act. Het Amerikaanse wetsvoorstel zou Europese bedrijven verplichten zich te houden aan beperkingen op de export van technologie naar China. Parijs zegt ook te kijken naar mogelijke maatregelen als de wet wordt aangenomen.\n\nNederland reageert fel. Sjoerdsma zei in het Europees hart van de democratie: \"Let me be very clear here in the heart of democracy: the Netherlands will not be dictated to.\" Nederland laat zich dus niet de wet voorschrijven.\n\nTegelijk is de vraag wat Nederland daadwerkelijk kan doen als de MATCH Act doorgaat. Het land kan weigeren de eigen exportregels aan te passen. Chipmachinemaker ASML kan het daarmee niet beschermen tegen Amerikaanse beperkingen.\n\nIn Brussel klinkt ook de suggestie dat het anti-dwanginstrument van de Europese Unie hier van pas kan komen. Er zou bovendien een nieuw, extra middel in voorbereiding zijn om economische dwang aan te pakken.",
-   "published_at": "2026-11-27T09:50:59+00:00",
-   "sources": [
-    {
-     "name": "Finbarr Bermingham",
-     "url": "https://x.com/fbermingham/status/2126252441331282426"
-    },
-    {
-     "name": "Finbarr Bermingham",
-     "url": "https://x.com/fbermingham/status/2126252438118117505"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126403220159222166"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/39808538/pexels-photo-39808538.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Ivan Chumak",
-    "credit_url": "https://www.pexels.com/@iohichu",
-    "pexels_id": 39808538,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-27T20:05:51.476121+00:00"
   }
  ]
 }
