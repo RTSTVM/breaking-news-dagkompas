@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-03T16:49:59.366218+00:00",
+ "generated": "2026-12-03T16:55:51.645798+00:00",
  "articles": [
+  {
+   "id": "c7636",
+   "headline": "Toronto International Film Festival benoemt nieuwe directeur voor TIFF: The Market",
+   "rubriek": "Cultuur en leven",
+   "lead": "Het Toronto International Film Festival (TIFF) heeft Geoff Macnaughton benoemd tot uitvoerend directeur van TIFF: The Market. Hij volgt Charles Tremblay op, die drie dagen eerder vertrok.",
+   "body": "Macnaughton werkt al lang bij TIFF. Hij begon in 2010 als coördinator bij het industriebureau van het festival. Meest recent was hij vicepresident marktprogrammering en theatrale activiteiten. Hij blijft ook hoofdprogrammeur van de Primetime-sectie, die tv-series toont, en rapporteert aan TIFF-topman Cameron Bailey.\n\nTremblay maakte op 30 november bekend te vertrekken. Hij had de planning en uitvoering van de eerste editie van de markt geleid, die van 10 tot en met 16 september dit jaar plaatsvond.\n\nBailey ziet in de markt een kans om de banden tussen het jaarrond werk van TIFF, het festival en de wereldwijde filmindustrie te versterken. Hij wil de markt sterker verweven met de rest van TIFF, mede dankzij Macnaughtons twintig jaar ervaring en sterke netwerk.\n\nMacnaughton zegt dat hij wil voortbouwen op het werk van Tremblay en zijn team. Volgens hem is er ruimte om de markt verder te verbeteren en te laten groeien als ontmoetingsplek voor de Canadese en internationale filmindustrie. Hij wil luisteren naar partners en belanghebbenden en met hen werken aan wat daarna komt.\n\nDe eerste editie trok 7.010 afgevaardigden uit 92 landen. Er waren 238 exposanten, 1.473 kopers en 196 marktvertoningen. De markt wordt gefinancierd door de Canadese federale overheid. Het is bedoeld als formele handelsplaats voor kopers en verkopers, in plaats van de informele filmmarkt die Toronto al kende.",
+   "published_at": "2026-12-03T16:24:53+00:00",
+   "sources": [
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2128525890950746380"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128530313773199445"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7636.jpg",
+    "credit": "Screen International",
+    "credit_url": "https://www.screendaily.com/news/tiff-the-market-appoints-new-executive-director-in-refreshed-leadership-structure/5223060.article",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T16:55:11.957290+00:00"
+  },
   {
    "id": "c7620",
    "headline": "Lang verwachte Iron Man-game van EA verschijnt volgend jaar",
@@ -56,6 +84,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T16:28:14.863890+00:00"
+  },
+  {
+   "id": "c7618",
+   "headline": "BNB Chain presenteert post-quantum-beveiligingsroadmap BEP-713",
+   "rubriek": "Tech",
+   "lead": "BNB Chain heeft BEP-713 gepresenteerd, een routekaart om het netwerk beter te beveiligen tegen quantumcomputers. Een testnet staat gepland rond januari 2027. Een datum voor de mainnet is er nog niet.",
+   "body": "BEP-713 is de post-quantum-beveiligingsroadmap voor BSC. BNB Chain mikt op een testnet binnen vier tot acht weken, rond januari 2027. De mainnet krijgt nog geen vastgestelde datum.\n\nDe routekaart bestaat uit vier fases. Fase 0 voegt via BEP-736 een precompile voor het verifiëren van handtekeningen toe. Die ondersteunt eerst ERC-4337 smart accounts.\n\nFase 1 versterkt de communicatie binnen het netwerk en het vinden van andere nodes (peer discovery). Dat gaat via upgrades van de clients, zonder hard fork. In fase 2 komt optionele registratie van post-quantum-sleutels. Bestaande adressen blijven behouden, en de sleutels van nodes worden via een hard fork geüpgraded.\n\nFase 3 vervangt via een hard fork drie onderdelen: het samenvoegen van consensusstemmen, het opslagbewijs en de verificatie van cross-chain-berichten.\n\nBNB Chain stelt dat bestaande onchain-activa veilig blijven. Gebruikers en ontwikkelers hoeven hun geld niet te verplaatsen en niet over te stappen op een andere wallet. Aanbieders van wallets kunnen BEP-736 bekijken om te zien wat integratie van hen vraagt.\n\nOok Changpeng Zhao (CZ), oprichter van Binance, reageerde. Volgens hem is er geen reden tot paniek rond quantumcryptografie, maar wel reden om te handelen. Hij verwacht dat crypto sneller zal upgraden dan de traditionele financiële sector en daar sterker uit komt.",
+   "published_at": "2026-12-03T16:02:05+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128520153931587692"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128530976489779297"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7618.jpg",
+    "credit": "Wu Blockchain (Colin Wu)",
+    "credit_url": "https://x.com/WuBlockchain/status/2128520153931587692",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T16:55:19.906328+00:00"
   },
   {
    "id": "c7601",
@@ -184,6 +240,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T15:21:10.618225+00:00"
+  },
+  {
+   "id": "c7524",
+   "headline": "Franse staatsobligaties stijgen na sterke opmars van Lisnard in peilingen",
+   "rubriek": "Economie",
+   "lead": "Franse staatsobligaties zijn donderdag verder in waarde gestegen. Beleggers reageren op de snelle opmars van de liberaal-conservatieve David Lisnard in de peilingen voor de presidentsverkiezingen van 2027.",
+   "body": "De rente op de Franse tienjarige staatslening zakte donderdagochtend naar 4,578 procent. Woensdagmiddag was die al met 11 basispunten gedaald naar 4,59 procent. Later liep de rente weer iets op. Het renteverschil met Duitsland kromp kort tot 124,3 basispunten, het laagste niveau in twee maanden, en liep daarna weer op naar ongeveer 129. In oktober stond dat verschil op 178 basispunten, het hoogste niveau sinds eind 2011.\n\nLisnard is burgemeester van Cannes en leider van Nouvelle Énergie. Hij presenteert zich als ondernemersvriendelijk. In de peilingen van deze week ging hij voorbij aan Édouard Philippe, Bruno Retailleau en Gabriel Attal. Daarmee kan hij een gooi doen naar de plek van Marine Le Pen en Jean-Luc Mélenchon, die eerder als de meest kansrijke kandidaten golden. De eerste ronde is op 18 april 2027, een tweede ronde volgt op 2 mei als niemand de absolute meerderheid haalt.\n\nEen peiling van Ifop-Fiducial voor LCI, Le Figaro en Sud Radio zette Lisnard dinsdag op de tweede plaats achter Le Pen, met 22 procent van de stemmen in de eerste ronde. Dat geldt voor het scenario waarin hij de enige kandidaat van rechts en het centrum is. Staan Philippe, Retailleau en Attal ook op het stembiljet, dan komt hij met 15 procent als derde achter Mélenchon. In een tweede ronde zou Le Pen met 53 tegen 47 procent winnen van Lisnard.\n\nDe ING-rentestrategen Michiel Tukker en Benjamin Schroeder noemen Lisnards opmars en een betere marktstemming als oorzaken van de rentedaling. In het najaar drukten het grote Franse tekort, onzekerheid over de begroting voor 2027 en het vooruitzicht op een tweede ronde tussen Le Pen en Mélenchon op de Franse obligaties.\n\nLisnard wil de overheidsuitgaven en de bureaucratie terugdringen en de immigratieregels aanscherpen. Hij belooft in het eerste jaar 80 miljard euro te bezuinigen en aan het eind van zijn vijfjarige termijn minstens 200 miljard euro per jaar. Ook wil hij ongeveer 400.000 banen bij de overheid schrappen, de bedrijfsbelastingen en sociale premies verlagen, productiebelastingen en bedrijfssubsidies afschaffen en arbeids- en milieuregels herschrijven. Volgens hem remmen te hoge overheidsuitgaven, hoge belastingen en te veel regels de Franse economie af.\n\nING-econoom Charlotte de Montpellier zegt dat hij zich opstelt als bereid om de staat verder te verkleinen dan zijn concurrenten op rechts en in het midden. \"Een geloofwaardige combinatie van uitgavenbeheersing, lagere productiebelastingen, deregulering en hervormingen van de arbeidsmarkt kan de Franse overheidsfinanciën, het concurrentievermogen en het groeipotentieel op middellange termijn verbeteren\", aldus De Montpellier. Ze wijst er wel op dat het programma onduidelijk blijft over waar de besparingen vandaan komen, welke overheidsdiensten banen verliezen en wat de belastingverlagingen kosten.\n\nDe Montpellier schrijft dat Lisnard een serieuze factor in de campagne is geworden. Zijn positie hangt volgens haar sterk af van de vraag of rechts en het centrum zich uiteindelijk achter hem verenigen.",
+   "published_at": "2026-12-03T14:24:58+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128495713310962057"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128528478827950263"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7524.jpg",
+    "credit": "Euronews",
+    "credit_url": "https://www.euronews.com/2026/12/03/french-bonds-rally-as-pro-business-david-lisnard-gains-in-presidential-polls",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T16:55:41.454995+00:00"
   },
   {
    "id": "c7499",
@@ -324,6 +408,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T14:19:04.823346+00:00"
+  },
+  {
+   "id": "c7448",
+   "headline": "Musk wil SpaceX en Tesla vóór Kerst samenvoegen tot grootste fusie ooit",
+   "rubriek": "Tech",
+   "lead": "Tesla en SpaceX proberen voor Kerst overeenstemming te bereiken over een fusie. Het zou de grootste fusie ooit worden, melden ingewijden aan CNBC.",
+   "body": "Volgens mensen die dicht bij de zaak staan, werken beide bedrijven met hoge snelheid aan de voorwaarden van een megafusie. Er zou sprake zijn van \"heated negotiations\", hevige onderhandelingen. Het doel is een aankondiging voor de kerstdagen.\n\nElon Musk wil de twee bedrijven samenvoegen tot één onderneming. Beleggers aan de kant van SpaceX, het ruimtevaart- en satellietbedrijf, kunnen er volgens Bloomberg wel eens bekaaid vanaf komen.\n\nOver een combinatie speelt al het hele jaar marktspeculatie. In oktober zei Musk tijdens de bespreking van de SpaceX-cijfers dat beide bedrijven speciale commissies hebben ingesteld om formeel te onderhandelen. \"Do I think it would be a good idea? Yes\", zei hij tegen de aandeelhouders van SpaceX. Zelf zegt hij als \"conflicted party\" niet bij de gesprekken betrokken te zijn.\n\nMusk heeft 80 procent van de stemrechten bij SpaceX en bezit ongeveer 20 procent van de aandelen Tesla. SpaceX is op de beurs 1,9 biljoen dollar waard, Tesla 1,7 biljoen dollar. Voor goedkeuring van de fusie moet een meerderheid van de uitstaande aandelen voorstemmen. Een deal zou de zelfrijdende auto's en robotica van Tesla combineren met de raketlanceringen, telecommunicatie en kunstmatige intelligentie van SpaceX.\n\nEen deal moet nog een aantal hindernissen nemen. Er zijn zorgen van toezichthouders over nationale veiligheid. Tesla heeft een grote productiebasis in China, terwijl SpaceX een groot deel van de omzet haalt uit defensiecontracten met de Amerikaanse overheid. Beleggers letten vooral op de ruilverhouding van de aandelen.\n\nSpaceX ging in juni naar de beurs met een recordbeursgang, tot Anthropic vorige maand debuteerde. Vier maanden eerder fuseerde SpaceX al met xAI van Musk, in een deal die de combinatie op 1,25 biljoen dollar waardeerde. Tesla houdt donderdag in Austin, Texas, zijn jaarlijkse aandeelhoudersvergadering. Beleggers willen daar meer weten over een mogelijke fusie.",
+   "published_at": "2026-12-03T13:30:18+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128481958904635448"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128527385687474585"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7448.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html?taid=6b119939e32d33000113399c&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T16:55:51.633899+00:00"
   },
   {
    "id": "c7425",
@@ -17534,118 +17646,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-29T01:57:16.088458+00:00"
-  },
-  {
-   "id": "c3660",
-   "headline": "Saudi-Arabië treft communicatie-infrastructuur in al Bayda in Jemen",
-   "rubriek": "Buitenland",
-   "lead": "Saudi-Arabië heeft op 27 november naar verluidt communicatie-infrastructuur in het zuidoosten van de Jemenitische provincie al Bayda getroffen. Het Institute for the Study of War noemt een mogelijk doel: de Houthi's ontwrichten.",
-   "body": "Het Institute for the Study of War (ISW), een Amerikaanse denktank, meldt dat Saudi-Arabië op 27 november communicatie-infrastructuur in het zuidoosten van de provincie al Bayda heeft gebombardeerd. Het gaat om een melding op basis van berichtgeving. Het is dus niet bevestigd door de Saudische kant.\n\nVolgens het ISW was de aanval mogelijk bedoeld om de commandovoering van de Houthi's te verstoren. De denktank wijst erop dat de Houthi's naar verwachting nieuwe offensieve acties in het gebied voorbereiden. Door hun communicatie te raken, zou Saudi-Arabië die plannen kunnen dwarsbomen.\n\nOok De Telegraaf bericht over de aanval. De krant spreekt over het bombarderen van belangrijke infrastructuur van de Houthi-rebellen.",
-   "published_at": "2026-11-28T20:45:00+00:00",
-   "sources": [
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/TheStudyofWar/status/2126779414608294262"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126955006066634940"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3660.jpg",
-    "credit": "Institute for the Study of War",
-    "credit_url": "https://x.com/TheStudyofWar/status/2126779414608294262",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-29T08:34:11.657618+00:00"
-  },
-  {
-   "id": "c3635",
-   "headline": "Demi Vollering wint voor tweede keer Velo d'Or als beste wielrenster ter wereld",
-   "rubriek": "Sport",
-   "lead": "Demi Vollering (30) is voor de tweede keer verkozen tot beste wielrenster van het jaar. De Nederlandse kreeg de Velo d'Or uitgereikt in Monaco, drie jaar na haar eerste winst in 2023.",
-   "body": "Vollering nam de trofee in ontvangst in Monaco. Op de rode loper verscheen ze met haar vriend Jan de Voogd en hond Flo.\n\nHaar seizoen was bijzonder succesvol. Ze won voor de tweede keer de Tour de France, na 2023. Eind september werd ze voor het eerst wereldkampioene, een week later volgde de Europese titel. Verder won ze de Giro d'Italia, de Ronde van Vlaanderen, Luik-Bastenaken-Luik, Omloop Nieuwsblad en de Waalse Pijl.\n\nDe Velo d'Or voor vrouwen bestaat sinds 2022. Annemiek van Vleuten was de eerste winnares. Daarna volgden Vollering, de Belgische Lotte Kopecky, de Française Pauline Ferrand-Prévot en nu dus opnieuw Vollering.\n\nBij de mannen ging de prijs naar Tadej Pogacar. De 28-jarige Sloveen won afgelopen zomer voor de vijfde keer de Tour de France en staat daarmee naast Jacques Anquetil, Eddy Merckx, Bernard Hinault en Miguel Indurain als recordhouder. In de Vuelta kwam Pogacar hard ten val. Hij moest met meerdere breuken opgeven in de rode leiderstrui, waardoor zijn seizoen voorbij was en hij zijn wereldtitel niet kon verdedigen.\n\nToch boekte Pogacar in 2026 nog 22 overwinningen. Naast vijf etappes en het eindklassement in de Tour won hij drie ritten in de Vuelta, Milaan-San Remo, de Ronde van Vlaanderen, Luik-Bastenaken-Luik, Strade Bianche, de Ronde van Romandië en de Ronde van Zwitserland. Het is zijn derde Velo d'Or op rij; ook in 2021 werd hij verkozen. Bij de mannen wordt de prijs sinds 1992 uitgereikt. Nog nooit won een Nederlander. Tom Dumoulin (2017) en Mathieu van der Poel (2023) werden wel tweede.",
-   "published_at": "2026-11-28T19:12:03+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2126756023344222527"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2126762269136617657"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3635.jpg",
-    "credit": "AD Sportwereld",
-    "credit_url": "https://www.ad.nl/wielrennen/demi-vollering-wint-voor-de-tweede-keer-in-haar-carriere-de-velo-dor-en-schittert-met-hond-flo-op-rode-loper~a5ff3487/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-28T20:05:59.422014+00:00"
-  },
-  {
-   "id": "c3612",
-   "headline": "Megarazzia met ruim duizend agenten bij Dynamo Dresden; harde kern omsingeld",
-   "rubriek": "Sport",
-   "lead": "Ruim duizend agenten hebben na afloop van Dynamo Dresden tegen FC St. Pauli een grootschalige actie uitgevoerd in en rond het stadion. Het doelwit: de harde kern van de club, die in het K-vak staat.",
-   "body": "De politie hield een razzia bij de wedstrijd op het tweede niveau van Duitsland, die Dynamo Dresden met 2-1 won van FC St. Pauli. Er waren agenten uit Beieren en Berlijn naar Dresden gekomen. Bild spreekt van een megarazzia.\n\nAgenten hadden het gemunt op de fans die bekendstaan als Ultras Dynamo. Zij staan allemaal in het K-vak van het stadion. Daardoor kon de politie de groep bij de uitgang opvangen en omsingelen.\n\nUltras Dynamo zou een criminele bende zijn. Ongeveer 450 fans van Dynamo Dresden werden bij mobiele politieposten gecontroleerd. De politie stelde hun identiteit vast en ondervroeg hen.\n\nDe politie zocht 87 mensen die worden verdacht van strafbare feiten.\n\nVolgens Bild is het de eerste keer dat in het Duitse voetbal zo'n grote politieactie plaatsvindt. Extra agenten waren aanwezig om te voorkomen dat het buiten het stadion tot rellen kwam.",
-   "published_at": "2026-11-28T18:09:15+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2126740219882041762"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126746911390503134"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/31514424/pexels-photo-31514424.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Tomás Asurmendi",
-    "credit_url": "https://www.pexels.com/@tomas-asurmendi-774865545",
-    "pexels_id": 31514424,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-28T18:49:51.899170+00:00"
-  },
-  {
-   "id": "c3610",
-   "headline": "Zelensky tekent decreet dat berichtgeving over aanvallen op infrastructuur beperkt",
-   "rubriek": "Buitenland",
-   "lead": "President Zelensky heeft een decreet getekend dat media beperkt in hun berichtgeving over schade aan kritieke infrastructuur. Het gaat om maatregelen van de Oekraïense veiligheidsraad om energievoorzieningen in de winter te beschermen.",
-   "body": "Het decreet, op 28 november getekend, keurt winteraanbevelingen van de Nationale Veiligheids- en Defensieraad goed. Daarin staat de opdracht aan het kabinet om met spoed te verbieden dat media publiceren over de gevolgen van schade aan kritieke infrastructuur en over de termijnen voor herstel. Ook berichten over de voortgang van beschermende constructies bij brandstof-, energie- en nutsvoorzieningen vallen eronder. Dat geldt ook voor projecten uit de regionale en stedelijke weerbaarheidsplannen.\n\nDe veiligheidsraad zegt de besluiten te nemen omdat het volgens de raad zeer waarschijnlijk is dat Rusland massale luchtaanvallen op deze locaties blijft inzetten. Daarnaast moet de bescherming van deze objecten beter, om aan de dringende behoeften van de bevolking te voldoen.\n\nHet decreet bevat ook andere maatregelen. Het gaat om versterking van de genie en de luchtverdediging, het inzetten van systemen voor elektronische oorlogvoering, het bouwen van beschermende constructies bij kritieke objecten en het ontwikkelen van noodstroomsystemen.\n\nRusland valt dagelijks energiefaciliteiten in Oekraïne aan. Daardoor zitten duizenden burgers zonder stroom, water of verwarming terwijl de temperaturen dalen. Sinds september voerde Rusland volgens het Center for Economic Strategy meer dan duizend aanvallen uit op de Oekraïense energie-infrastructuur. Die troffen niet alleen centrales, maar ook hoogspanningsstations en transportleidingen.\n\nDoor de intensiteit van de aanvallen moest Oekraïne de energie-export stopzetten. De import loopt ondertussen op tot recordhoogte. Ook worden er twijfels geuit over de voorbereiding: de overheidsplannen voor noodsituaties bleken ontoereikend, waardoor steden onvoldoende klaar waren voor de winteraanvallen.",
-   "published_at": "2026-11-28T18:05:13+00:00",
-   "sources": [
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/ChristopherJM/status/2126739204830810256"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2126744269285405105"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3610.jpg",
-    "credit": "The Kyiv Independent",
-    "credit_url": "https://kyivindependent.com/zelensky-restricts-media-coverage-of-critical-infrastructure-targeted-by-russian-attacks/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-28T18:34:23.627577+00:00"
   }
  ]
 }
