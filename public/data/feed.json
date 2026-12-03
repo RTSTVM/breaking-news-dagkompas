@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T20:48:41.157787+00:00",
+ "generated": "2026-12-03T21:04:15.441007+00:00",
  "news": [
   {
    "id": "c7843",
@@ -48,6 +48,29 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2128582545386389529"
+    }
+   ]
+  },
+  {
+   "id": "c7813",
+   "headline_nl": "Binance: geen bewijs dat bitcoin-cryptografie is gekraakt; werkt aan quantumbeveiliging",
+   "summary_nl": "Binance zegt dat er geen openbaar bewijs is dat de cryptografie van bitcoin is gebroken. De beurs versnelt intussen de voorbereiding op post-quantumbeveiliging.",
+   "rubriek": "Tech",
+   "score": 4.35,
+   "verified_at": "2026-12-03T21:04:15.441007+00:00",
+   "posted_at": "2026-12-03T19:30:00+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128572478184108306"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2128592254298366266"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128591900957437953"
     }
    ]
   },
@@ -810,6 +833,25 @@
    ]
   },
   {
+   "id": "c7485",
+   "headline_nl": "Zcash presenteert quantumbestendige handtekeningen die op hardwarewallet 24 seconden kosten",
+   "summary_nl": "Zcash heeft Bonsai onthuld, een quantumbestendig handtekeningsysteem dat op een hardwarewallet in 24 seconden draait. Ontwikkelaars verwachten dat het binnen enkele weken op het netwerk kan verschijnen.",
+   "rubriek": "Tech",
+   "score": 3.35,
+   "verified_at": "2026-12-03T21:04:15.441007+00:00",
+   "posted_at": "2026-12-03T13:47:34+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128486301661794428"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128589527379833011"
+    }
+   ]
+  },
+  {
    "id": "c7468",
    "headline_nl": "Aantal nieuwe werkloosheidsaanvragen in VS daalt naar laagste stand in 58 jaar",
    "summary_nl": "In de vierde week van november dienden 181.000 mensen een nieuwe werkloosheidsuitkering aan in de VS, minder dan verwacht. Het is het laagste niveau in 58 jaar, terwijl het aantal doorlopende claims steeg.",
@@ -899,8 +941,8 @@
   },
   {
    "id": "c7425",
-   "headline_nl": "Minister Lutnick stemt in met openbare Senaatshearing over Nvidia op 17 december",
-   "summary_nl": "Handelsminister Lutnick gaat akkoord met een openbaar verhoor in de Senaatscommissie Banken over Nvidia, in plaats van een gesloten interview. Voorzitter Tim Scott noemt het openbare verhoor een overwinning.",
+   "headline_nl": "Senaatscommissie wil Lutnick dagvaarden als hij openbare hoorzitting over Nvidia afzegt",
+   "summary_nl": "De Senaatscommissie voor Banken heeft ingestemd met een dagvaarding voor handelsminister Lutnick als hij zijn belofte om later deze maand te getuigen intrekt. De openbare hoorzitting over Nvidia staat gepland op 17 december.",
    "rubriek": "Tech",
    "score": 5.75,
    "verified_at": "2026-12-03T15:35:33.195110+00:00",
@@ -917,6 +959,10 @@
     {
      "name": "Manu Raju",
      "url": "https://x.com/mkraju/status/2128524498064519347"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128590131196047610"
     }
    ]
   },
@@ -3378,52 +3424,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128206612040990975"
-    }
-   ]
-  },
-  {
-   "id": "c6688",
-   "headline_nl": "Yen zakt door 161 per dollar door sterke Amerikaanse economie",
-   "summary_nl": "De yen is verder gedaald tot onder 161 per dollar. Beleggers kopen dollars vanwege de sterke Amerikaanse economie.",
-   "rubriek": "Economie",
-   "score": 5.6,
-   "verified_at": "2026-12-03T01:08:36.263574+00:00",
-   "posted_at": "2026-12-02T17:14:02+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128175875199783245"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2128291379734257752"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128324629244547191"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128354827482615974"
-    }
-   ]
-  },
-  {
-   "id": "c6694",
-   "headline_nl": "Napoli en Fiorentina mogen geen uitsupporters meenemen na geweld op snelweg",
-   "summary_nl": "Napoli en Fiorentina krijgen een uitverbod voor fans na rellen op de snelweg met knuppels, vuurwerk en een brandende auto. De maatregel geldt voor de volgende uitwedstrijden.",
-   "rubriek": "Sport",
-   "score": 4.25,
-   "verified_at": "2026-12-02T17:22:39.392670+00:00",
-   "posted_at": "2026-12-02T17:06:38+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128176554391781746"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128174009216901136"
     }
    ]
   }

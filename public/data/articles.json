@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:02:07.073325+00:00",
+ "generated": "2026-12-03T21:07:37.337393+00:00",
  "articles": [
   {
    "id": "c7843",
@@ -68,6 +68,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T20:36:21.868530+00:00"
+  },
+  {
+   "id": "c7813",
+   "headline": "Binance: geen bewijs dat bitcoin-cryptografie is gekraakt; werkt aan quantumbeveiliging",
+   "rubriek": "Tech",
+   "lead": "Binance ziet geen openbaar bewijs dat de cryptografie van bitcoin is gebroken. De beurs versnelt wel de voorbereiding op beveiliging tegen quantumcomputers, en oprichter CZ roept op tot kalmte.",
+   "body": "Volgens Binance is er geen openbaar bewijs dat de cryptografie achter bitcoin is gekraakt. De beurs werkt naar eigen zeggen sneller aan een routekaart voor post-quantumbeveiliging. Oprichter CZ zegt dat er geen reden is voor paniek.\n\nCZ kondigt ook aan tijd vrij te maken om bitcoin en andere projecten te helpen. De nodige upgrades noemt hij een gedoe, letterlijk \"a pain in the neck\".\n\nDe onrust ontstond nadat Cloudflare-topman Matthew Prince woensdagavond waarschuwde voor bedreigingen voor de cryptografie waarop bitcoin draait. Bitcoin zakte daarna naar het laagste niveau in twee jaar, te midden van angst voor gevaren van AI en quantumtechnologie voor cryptografie.\n\nRafael Schultze-Kraft van analysebedrijf Glassnode vindt dat zowel sceptici als doemdenkers te snel conclusies trekken. \"We hebben inmiddels honderden, duizenden overlijdensberichten voor bitcoin gezien\", zegt hij.",
+   "published_at": "2026-12-03T19:30:00+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128572478184108306"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2128592254298366266"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128591900957437953"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7813.png",
+    "credit": "Decrypt",
+    "credit_url": "https://x.com/DecryptMedia/status/2128572478184108306",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T21:07:23.988456+00:00"
   },
   {
    "id": "c7798",
@@ -1064,6 +1096,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T14:34:35.653224+00:00"
+  },
+  {
+   "id": "c7485",
+   "headline": "Zcash presenteert quantumbestendige handtekeningen die op hardwarewallet 24 seconden kosten",
+   "rubriek": "Tech",
+   "lead": "Zcash presenteert Bonsai, een quantumbestendig handtekeningsysteem dat op een hardwarewallet in 24 seconden draait. Ontwikkelaars willen het binnen enkele weken op het netwerk uitrollen.",
+   "body": "Bonsai is bedoeld om het netwerk te beschermen tegen toekomstige quantumaanvallen. Met bestaande standaarden duurt het ondertekenen op een hardwarewallet bijna elf minuten. Bonsai brengt dat terug naar 24 seconden.\n\nHet voorstel komt van Zakura, een ontwikkelaar van fullnodesoftware voor Zcash. Het systeem bouwt voort op SPHINCS, een handtekeningstandaard die op hashfuncties draait. Volgens het team biedt Bonsai 160 bit aan beveiliging. Het voorstel richt zich op de transparante pool van het netwerk. \"Ons doel is dit binnen enkele weken naar Zcash te brengen\", schreef Zakura op X.\n\nDe planning lijkt concreter te worden. Zakura zegt dat tijdens een gesprek met ingenieurs en cryptografen uit het Zcash-ecosysteem brede overeenstemming bestond om in december een SPHINCS-schema als Bonsai uit te rollen. In oktober noemde het team nog januari als vroegste moment voor post-quantum handtekeningopcodes. Dat doel schuift nu naar voren. Ook stelde Zakura toen al post-quantum \"unlinkable swaps\" voor, waarvoor geen netwerkupgrade nodig is.\n\nDe koers van Zcash reageerde sterk. ZEC steeg donderdag ongeveer 17 procent tot circa 930 dollar, terwijl de rest van de cryptomarkt onderuitging. Bitcoin zakte meer dan 13 procent naar ongeveer 51.600 dollar, een laagste stand in jaren. De marktwaarde van Zcash kwam daarmee uit op ongeveer 15,9 miljard dollar, goed voor de tiende plek. Quantum Resistant Ledger, een token die om quantumbeveiliging draait, won meer dan 40 procent.\n\nDe uitverkoop volgde nadat acht grote techbedrijven, in lijn met richtlijnen van de Amerikaanse NSA, opriepen sneller over te stappen op post-quantum cryptografie. Ze wezen daarbij op vooruitgang door AI. Amerikaanse overheidsfunctionarissen benadrukten dat er geen directe, wijdverbreide bedreiging bestaat voor bestaande versleuteling.",
+   "published_at": "2026-12-03T13:47:34+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128486301661794428"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128589527379833011"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7485.jpg",
+    "credit": "CoinDesk",
+    "credit_url": "https://x.com/CoinDesk/status/2128486301661794428",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T21:07:37.326788+00:00"
   },
   {
    "id": "c7468",
@@ -17590,62 +17650,6 @@
    },
    "version": 2,
    "written_at": "2026-11-29T12:38:46.470226+00:00"
-  },
-  {
-   "id": "c3881",
-   "headline": "Rechter stemt in met week uitstel van hoorzittingen in strafzaak Netanyahu",
-   "rubriek": "Buitenland",
-   "lead": "De rechtbank heeft ingestemd met het verzoek van de aanklagers om de hoorzittingen in de strafzaak tegen premier Benjamin Netanyahu een week stil te leggen.",
-   "body": "De Israëlische aanklagers vroegen om een pauze van een week in het strafproces tegen Netanyahu. Dat meldde het Israëlische ministerie van Justitie.\n\nDe rechtbank is akkoord gegaan met dat verzoek. De hoorzittingen in de zaak liggen daarmee een week stil.",
-   "published_at": "2026-11-29T11:30:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127002162546839878"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2127021798508171273"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/5668481/pexels-photo-5668481.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Sora Shimazaki",
-    "credit_url": "https://www.pexels.com/@sora-shimazaki",
-    "pexels_id": 5668481,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-29T13:14:38.150823+00:00"
-  },
-  {
-   "id": "c3876",
-   "headline": "Koning Willem-Alexander steekt kerstboom aan bij Paleis Huis ten Bosch",
-   "rubriek": "Cultuur en leven",
-   "lead": "Koning Willem-Alexander heeft zondag de kerstboom bij Paleis Huis ten Bosch aangestoken. Het is een traditioneel moment in de aanloop naar de feestdagen.",
-   "body": "De koning ontstak de lichtjes van de kerstboom bij het paleis in Den Haag. Daarmee is de boom bij Huis ten Bosch officieel in kerstsfeer gebracht.\n\nVan het moment is beeldmateriaal gemaakt. Op video is te zien hoe de koning de kerstboom aanstak.",
-   "published_at": "2026-11-29T11:10:45+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126997286613852545"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127033967559811178"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3876.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/332744/video/zo-ontstak-koning-willem-alexander-de-kerstboom-bij-paleis-huis-ten-bosch.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-29T13:55:40.659790+00:00"
   }
  ]
 }
