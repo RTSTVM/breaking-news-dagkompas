@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:37:55.326864+00:00",
+ "generated": "2026-12-03T17:43:54.824533+00:00",
  "articles": [
   {
    "id": "c7702",
@@ -84,6 +84,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T17:32:04.550512+00:00"
+  },
+  {
+   "id": "c7640",
+   "headline": "Huang: Nvidia-donatie van 25 miljoen dollar was voor de 'Verenigde Staten-balzaal'",
+   "rubriek": "Tech",
+   "lead": "Nvidia-topman Jensen Huang zegt dat zijn bedrijf de 25 miljoen dollar niet doneerde voor de balzaal van president Trump, maar voor de 'United States ballroom'. Dat zei hij tijdens een verhoor in de Amerikaanse Senaat.",
+   "body": "Huang verdedigde de donatie van Nvidia aan de bouw van de omstreden balzaal bij het Witte Huis in een woordenwisseling met senator Raphael Warnock. Zijn nadruk op de 'United States ballroom' moet duidelijk maken dat het geld volgens hem niet voor Trump persoonlijk bedoeld was.\n\nDe balzaal was niet het hoofdonderwerp van de zitting. Huang werd door de bankencommissie van de Senaat vooral ondervraagd over de verkoop van AI-chips van Nvidia en over de nationale veiligheid. De ontvangst was kil. Commissievoorzitter Tim Scott, net als Trump een Republikein, onderbrak Huang meerdere keren tijdens zijn openingsverklaring.\n\nOok senatoren uit Trumps eigen partij reageerden scherp. De Republikein John Kennedy zei na afloop dat hij 'zeer verontrust' was. Volgens hem leek Huang een aantal grote waarschuwingssignalen te hebben gemist. Democraat Ruben Gallego waarschuwde Huang dat de Senaat zal proberen hem te vervolgen als blijkt dat zijn verklaring niet waarheidsgetrouw was.\n\nHet verhoor is een onderdeel van een bredere ronde. Het Huis van Afgevaardigden ondervroeg Huang eerder deze week bijna twaalf uur achter gesloten deuren. Een dag later volgde een urenlange ondervraging van Nvidia-juridisch directeur Tim Teter. Parlementsleden van beide partijen hebben aangegeven dat ze hun onderzoek naar het techbedrijf willen uitbreiden.\n\nOok minister van Handel Howard Lutnick komt aan bod. Zijn aanpak van de Amerikaanse exportregels maakt hem een centrale figuur in de kwestie. Hij is gepland om op 17 december voor dezelfde Senaatscommissie te verschijnen.",
+   "published_at": "2026-12-03T16:43:16+00:00",
+   "sources": [
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2128530518149050834"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128539846322868363"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7640.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html??__source%7Ctwitter%7Cmain%7Cverticalvideo=TW+vert",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T17:43:19.228721+00:00"
   },
   {
    "id": "c7634",
@@ -356,6 +384,66 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T15:21:10.618225+00:00"
+  },
+  {
+   "id": "c7542",
+   "headline": "Starknet-token STRK stijgt ruim 50 procent na komst Nikita Bier als adviseur",
+   "rubriek": "Economie",
+   "lead": "Nikita Bier, voormalig productchef van X, is adviseur geworden bij Starknet. Hij helpt gebruikers de overstap te maken naar post-quantumbeveiliging. De koers van de STRK-token schoot daarna met meer dan 57 procent omhoog.",
+   "body": "Bier maakte zijn komst zelf bekend. Hij noemt recente meldingen over mogelijke kwetsbaarheden in bestaande cryptografie een teken dat de overstap naar quantumbestendige cryptografie dringend is. Als adviseur wil hij de adoptie van quantumveilige manieren om waarde op te slaan versnellen.\n\nVolgens Bier werkt hij de afgelopen maanden al samen met Eli Ben-Sasson, medeoprichter van Starknet. Hij wijst erop dat het team sinds 2018 werkt aan cryptografische bewijzen die langdurige aanvallen moeten kunnen weerstaan.\n\nDe STRK-token reageerde fors. Intraday won de munt 57,30 procent en bereikte een piek van 0,04044 dollar. Of de stijging door het nieuws van Biers komst komt, is niet vastgesteld; het kan daarmee samenhangen. Binnen 24 uur schoot de koers al met zo'n 50 procent omhoog.\n\nBehalve de adviseursrol spelen ook andere ontwikkelingen mee. Starknet mikt op volledige post-quantumbeveiliging in 2027 en onderzoekt of het een onafhankelijke Layer 1-blockchain kan worden. Van de stemmers in het bestuur van het netwerk steunt 93 procent een overstap naar een eigen, onafhankelijke blockchain. Ook nieuwe privacytools lijken de opmars van de token te voeden.",
+   "published_at": "2026-12-03T14:47:04+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128501277403283687"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128542824803299467"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128542260325404866"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7542.jpg",
+    "credit": "CoinDesk",
+    "credit_url": "https://x.com/CoinDesk/status/2128501277403283687",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T17:43:27.447698+00:00"
+  },
+  {
+   "id": "c7546",
+   "headline": "Endrick zou AC Milan verkiezen boven Real Madrid bij januari-vertrek",
+   "rubriek": "Sport",
+   "lead": "Endrick ziet AC Milan als favoriete bestemming als hij Real Madrid in januari mag verlaten. De Braziliaanse aanvaller wil meer spelen, terwijl trainer Mourinho hem liever houdt.",
+   "body": "Endrick heeft volgens transferjournalist Fabrizio Romano gekozen voor AC Milan als hij in januari weg mag bij Real Madrid. Mourinho wil dat alle spelers blijven. Endrick houdt van Real en heeft een uitstekende band met de trainer, maar wil meer speeltijd.\n\nDie speeltijd is er dit seizoen nauwelijks. Endrick kwam in La Liga pas 104 minuten in actie. Hij moet Kylian Mbappé en Carlos Espí voor zich dulden in de pikorde van de Madrileense club.\n\nVolgens The Athletic heeft Endrick Mourinho al verteld dat hij in januari wil vertrekken. Dat zet Real voor een keuze. Vorig seizoen werd de aanvaller nog verhuurd aan Olympique Lyon, maar een nieuwe verhuurperiode ziet de club niet zitten. Een definitieve overstap is daarom niet ondenkbaar. Een bron van het Amerikaanse medium zegt dat Real dan meer wil ontvangen dan de zestig miljoen euro die de club in 2024 aan Palmeiras betaalde.\n\nAC Milan zou bereid zijn de deal rond te maken, ook als het een definitieve overgang wordt met een terugkoopclausule. Milan zou openstaan voor dezelfde constructie als bij Nico Paz, die van Real Madrid naar Como verhuisde en een terugkoopclausule in zijn contract heeft.\n\nMarca schrijft dat de Italianen Kaká hebben ingeschakeld om Endrick te overtuigen. De oud-speler van Milan en Real zou al met hem hebben gebeld om het sportieve project te presenteren en uit te leggen hoe het is om in Milaan te wonen.",
+   "published_at": "2026-12-03T14:44:26+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128500614589977064"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128539652705615973"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7546.jpg",
+    "credit": "Fabrizio Romano",
+    "credit_url": "https://x.com/FabrizioRomano/status/2128500614589977064",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T17:43:35.437113+00:00"
   },
   {
    "id": "c7524",
@@ -1464,6 +1552,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T12:30:19.794608+00:00"
+  },
+  {
+   "id": "c7212",
+   "headline": "Spaanse premier ontkent dat hij onderzoeken naar bondgenoten dwarsboomde",
+   "rubriek": "Buitenland",
+   "lead": "Spaans premier Pedro Sánchez ontkent dat hij gevoelige onderzoeken naar zijn entourage heeft gedwarsboomd. Volgens een nieuw politierapport zou hij een rol hebben gespeeld. Sánchez noemt dat rapport \"absoluut onjuist\".",
+   "body": "De Spaanse autoriteiten vroegen woensdag rechter Santiago Pedraz om onderzoek naar Sánchez, die nu demissionair premier is. Het gaat om een vermeend complot om onderzoeken naar mensen in zijn omgeving te saboteren. Het rapport van de Guardia Civil schrijft hem een \"significante en verantwoordelijke rol\" toe. Daarbij verwijst het naar zijn vermeende directe band met een verdacht netwerk waarin ook figuren uit zijn partij PSOE zouden zitten.\n\nVolgens het politierapport werd in het voorjaar van 2024 een organisatie opgezet om rechterlijke onderzoeken te ondermijnen. Rond die tijd begon een corruptieonderzoek naar Sánchez' vrouw, Begoña Gómez. De organisatie zou betalingen en gunsten hebben aangeboden aan de burgerwacht en aan openbare aanklagers. Zo wilde ze belastende informatie krijgen over de functionarissen die de onderzoeken leidden.\n\nHet rapport telt 156 pagina's en bevat telefoongesprekken van Sánchez. De speurders onderscheiden 22 \"reeksen van gebeurtenissen\", waaronder meerdere ontmoetingen. Volgens hen laten die de \"kennelijke rol\" van de premier zien. Oud-partijsecretaris Santos Cerdán, die in de zaak wordt onderzocht, zou de schakel zijn geweest tussen de betrokken groepen.\n\nIn de zaak speelt ook Leire Díez, een voormalige socialistische activiste. Zij zei in gesprekken dat ze handelde \"in opdracht van\" iemand die ze \"de ene\" en \"nummer één\" noemde. De onderzoekers concluderen dat dit alleen Sánchez kan zijn, omdat alleen hij Cerdán instructies kan geven. Díez zei in een opname van februari 2025: \"Gisteren heeft de 'ene' tegen 'S' gezegd dat hij mij moet laten weten dat ik enorm werk verzet en de moed niet mag verliezen.\"\n\nSánchez zegt niet op de hoogte te zijn geweest van het vermeende complot. Hij zegt de mensen die in het rapport worden genoemd nooit te hebben ontmoet.\n\nAls regeringsleider heeft Sánchez parlementaire immuniteit. Onderzoek naar hem is alleen mogelijk met toestemming van het Spaanse hooggerechtshof. Rechter Pedraz heeft het Openbaar Ministerie gevraagd of het van plan is die toestemming te vragen.\n\nDe zaak komt na een verkiezingsnederlaag. De PSOE verloor afgelopen zondag de verkiezingen, en maandag kondigde Sánchez aan als partijleider te vertrekken. Bij eerdere huiszoekingen in het onderzoek liep de Guardia Civil het hoofdkantoor van de PSOE in Madrid binnen. De agenten verlieten de woning van Cerdán met zes rugzakken, twee koffers en twee dozen.",
+   "published_at": "2026-12-03T08:11:19+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128401682136445077"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128543146720084318"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7212.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/buitenland/6418614/spaanse-premier-ontkent-dat-hij-onderzoeken-naar-bondgenoten-dwarsboomde.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T17:43:54.809623+00:00"
   },
   {
    "id": "c7200",
@@ -17522,126 +17638,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-29T06:47:05.906919+00:00"
-  },
-  {
-   "id": "c3705",
-   "headline": "SpaceX ontkent dat Iran Starlink gebruikte bij aanvallen op Amerikaanse troepen",
-   "rubriek": "Buitenland",
-   "lead": "SpaceX wijst een bericht van The Washington Post af dat Iran Starlink gebruikte bij aanvallen op Amerikaanse troepen. De krant meldde zaterdag dat Iran het satellietinternet van Elon Musk inzette in de oorlog met de VS.",
-   "body": "The Washington Post schreef op basis van eigen onderzoek dat Iran in de eerste weken van de oorlog met de Verenigde Staten Starlink gebruikte om Amerikaanse troepen aan te vallen. Het ging om aanvallen nadat de VS en Israël begonnen waren met aanvallen op Iran. De krant baseert zich op bronnen.\n\nVolgens twee mensen die bekend zijn met de interne gesprekken bij het bedrijf, was Musk woedend toen hij hoorde van twee ongeoorloofde vormen van gebruik van zijn satellietinternet. Zijn team concludeerde dat Iran Starlink inzette voor de militaire campagne tegen Amerikaanse troepen. Beide bronnen spraken anoniem, uit angst voor vergelding van Musk.\n\nHet tweede geval betrof het Amerikaanse leger zelf. Dat liet eenrichtingsdrones vliegen via Starshield, de militaire versie van Starlink. Daarbij gebruikte het een goedkoper abonnement dat alleen bedoeld was voor operaties op de grond, zo zei een van de bronnen.\n\nMusk zou extra boos zijn geweest omdat hij begin 2026 maatregelen had moeten nemen om te voorkomen dat Rusland Starlink gebruikte om doelen in Oekraïne aan te vallen. Bondgenoten van de VS, zoals Oekraïne en dissidenten in Iran, mogen Starlink en Starshield voor bepaalde militaire doeleinden gebruiken. Uit het onderzoek van de krant blijkt volgens de krant dat rivalen van de VS ook manieren hebben gevonden om de dienst te blijven gebruiken.\n\nSpaceX ontkent het verhaal. Het bedrijf wijst het bericht van The Washington Post van de hand dat Iran Starlink gebruikte voor aanvallen op de VS.",
-   "published_at": "2026-11-28T22:44:02+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2126818709155058174"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2127108606445121585"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3705.jpg",
-    "credit": "NRC",
-    "credit_url": "https://www.nrc.nl/nieuws/2026/11/28/iran-maakte-gebruik-van-starlink-om-amerikaanse-doelen-aan-te-vallen-a4942529?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261128",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-29T18:45:07.254645+00:00"
-  },
-  {
-   "id": "c3701",
-   "headline": "Bellingham krijgt rode kaart na schwalbe bij thuisnederlaag Real Madrid",
-   "rubriek": "Sport",
-   "lead": "Real Madrid heeft in eigen huis verloren van Alavés. Jude Bellingham werd in de slotfase van het veld gestuurd met een tweede gele kaart wegens een schwalbe, nadat Real eerst een strafschop had gekregen.",
-   "body": "Real stond in de slotfase met 1-2 achter toen het een strafschop kreeg na een vermeende overtreding op Bellingham. Scheidsrechter Cesar Soto Grado bekeek de beelden en draaide zijn beslissing terug. Bellingham kreeg alsnog zijn tweede gele kaart, omdat hij zich volgens de arbiter had laten vallen.\n\nDe thuisploeg had het overwicht en de meeste kansen, maar kwam halverwege de eerste helft op achterstand. Dean Huijsen speelde slecht terug, waarna Toni Martínez de 0-1 binnenschoot. Antonio Rüdiger kon al glijdend niet meer ingrijpen.\n\nNa rust maakte Ángel Pérez de 0-2. Ook toen zag de Real-verdediging er niet best uit, en doelman Thibaut Courtois greep niet kordaat in. Kylian Mbappé deed met een knal iets terug, maar een gelijkspel zat er mede door de rode kaart voor Bellingham niet meer in.\n\nVoor de ploeg van coach José Mourinho is het de eerste puntenverlies in eigen huis dit La Liga-seizoen. Eerder leed Real twee uitnederlagen. Atlético Madrid won zaterdag met 2-3 bij Elche en nam de tweede plek over van Real.\n\nMourinho was na afloop scherp over de scheidsrechter. Volgens hem stuurde dezelfde arbiter twee seizoenen geleden Mbappé van het veld, vorig jaar Vinícius en nu Bellingham. Hij voegde eraan toe: \"Laten we kijken of Courtois de volgende is.\"\n\nKoploper FC Barcelona speelt zondag uit tegen Deportivo de La Coruña. Bij winst vergroot Barça de voorsprong op Real tot zes punten.",
-   "published_at": "2026-11-28T22:01:24+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126798640815497273"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126804906384281921"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2126812236601807003"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3701.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/voetbal/6418148/bellingham-weggestuurd-na-schwalbe-bij-thuisnederlaag-real-madrid-in-la-liga.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-28T23:09:58.903817+00:00"
-  },
-  {
-   "id": "c3698",
-   "headline": "Tienduizenden betogers in Georgië op tweede jaardag van protesten tegen EU-besluit",
-   "rubriek": "Buitenland",
-   "lead": "Tienduizenden oppositiesupporters zijn zaterdag de straat op gegaan in de Georgische hoofdstad Tbilisi. Het was precies twee jaar geleden dat massale protesten begonnen tegen het besluit om de EU-toetreding stil te zetten.",
-   "body": "Betogers met EU- en Georgische vlaggen vulden het hoofdplein van Tbilisi. Pro-Europese activisten en vijf oppositiepartijen hadden opgeroepen tot de demonstratie. Die partijen worden door de regering juridisch bedreigd: de regerende partij Georgische Droom wil ze laten verbieden.\n\nHet land verkeert in politieke onrust sinds de omstreden parlementsverkiezingen van oktober 2024, waarin Georgische Droom haar macht versterkte. Een maand later kondigde premier Irakli Kobachidze aan dat de regering de toetredingsgesprekken met de EU minstens tot 2028 opschort. Daarop braken landelijke protesten uit, die met geweld van de politie werden beantwoord. Ondanks massa-arrestaties, hoge boetes en steeds strengere wetgeving gaan betogers in Tbilisi nog dagelijks de straat op. Ze eisen nieuwe verkiezingen en de vrijlating van gevangen demonstranten.\n\nMuzikant Natela Mujiri (48) zei op het plein dat de demonstranten moeten laten zien dat ze niet buigen voor druk. Ze willen blijven strijden voor de Europese toekomst van Georgië, zolang het nodig is. De 19-jarige student Giorgi Sartania verwijt de regering het land internationaal te isoleren.\n\nKobachidze zei vrijdag dat zijn regering vasthoudt aan het EU-lidmaatschap en klaarstaat om vandaag nog te beginnen met toetredingsgesprekken. Hij hoopt dat de EU dan ook haar koers wijzigt en terugkeert naar traditionele waarden. Georgische Droom beschuldigt Brussel er herhaaldelijk van liberaal beleid te promoten dat de traditionele gezinswaarden ondermijnt. Tijdens een top van Euronews op 3 november sloot Kobachidze uit dat de omstreden wetten over buitenlandse invloed en de registratie van ngo's worden ingetrokken. Volgens hem is dat een Brusselse inmenging in binnenlandse zaken.\n\nGeorgië kreeg in december 2023 de status van kandidaat-lidstaat. EU-uitbreidingscommissaris Marta Kos noemde het land in oktober een kandidaat 'alleen op papier'. Ook zei Brussel deze maand dat Georgië slechts in naam kandidaat is. Volgens peilingen steunt zo'n 80 procent van de bevolking het EU-lidmaatschap.\n\nAmnesty International meldt dat duizenden betogers de afgelopen twee jaar willekeurig zijn vastgehouden of beboet. Honderden zeggen te zijn gemarteld of slecht behandeld. Meer dan 150 mensen zitten volgens de organisatie vast na oneerlijke, politiek gemotiveerde processen. Eerder deze week zijn zeven gevangen betogers gratie verleend. Kobachidze zegt dat de autoriteiten bereid zijn mensen vrij te laten die berouw tonen en hun misdaden erkennen.\n\nVorige maand begon het Georgische Constitutionele Hof met de behandeling van de zaak waarin Georgische Droom vijf grote oppositiepartijen wil verbieden. De regeringspartij beschuldigt hen ervan de grondwettelijke orde te willen ondermijnen. Het Europees Parlement veroordeelde het voorgestelde verbod.",
-   "published_at": "2026-11-28T22:00:07+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126798318156075299"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2126930867259859454"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3698.jpg",
-    "credit": "AFP News Agency",
-    "credit_url": "https://x.com/AFP/status/2126798318156075299",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-29/item_5_132724.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-29/item_5_132724.jpg",
-    "duration_s": 32
-   },
-   "version": 2,
-   "written_at": "2026-11-29T07:17:41.594727+00:00"
-  },
-  {
-   "id": "c3693",
-   "headline": "Real Madrid verliest van Alavés (1-2) en eindigt reeks van tien zeges",
-   "rubriek": "Sport",
-   "lead": "Real Madrid heeft na tien zeges op rij verloren. Thuis was Alavés met 1-2 te sterk, mede door twee foute momenten van Dean Huijsen. Barcelona kan zondag uitlopen in de titelrace.",
-   "body": "De reeks van Real Madrid is voorbij. Een paar dagen na de 5-1 tegen PSV in de Champions League leed de ploeg van trainer Mourinho de eerste nederlaag van het seizoen in het Bernabéu. Thuis had Real dit seizoen nog niet verloren.\n\nMourinho voerde ten opzichte van het duel met PSV enkele wijzigingen door. Jude Bellingham stond dit keer wel in de basis. Denzel Dumfries zat ook in de competitie niet in de basiself: hij is zijn plek kwijt aan Federico Valverde.\n\nReal bepaalde het spel, maar Alavés kwam op voorsprong. Huijsen speelde een bal veel te kort terug. Toni Martínez onderschepte en passeerde Thibaut Courtois: 0-1. Later was Huijsen opnieuw niet alert. Ángel Pérez kon Courtois omspelen en maakte er 0-2 van.\n\nMourinho greep in. Yan Diomandé en Bernardo Silva kwamen eerder in het veld, na een uur volgde Carlos Espí. Een kwartier voor tijd maakte Mbappé de aansluitingstreffer. Daarna zette Real Alavés vast rond de eigen zestien.\n\nDe gelijkmaker bleef uit. Bellingham, die tegen PSV nog fenomenaal scoorde, kopte een grote kans naast. Espí kopte een voorzet van Diomandé op de paal. Vlak voor tijd ging Bellingham in het strafschopgebied naar de grond en leek Real een penalty te krijgen. De VAR greep in: Bellingham had gedoken en kreeg zijn tweede gele kaart. Hij is daardoor geschorst voor het duel met Real Sociedad komende woensdag.\n\nReal bleef in de slotfase aandringen, maar kwam niet voorbij de defensie van Alavés. Barcelona speelt zondag tegen Deportivo A Coruña en kan met een zege uitlopen in de titelrace.",
-   "published_at": "2026-11-28T21:55:19+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126797626398130207"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2126797108875501811"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3693.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/real-madrid-struikelt-over-alaves-en-ziet-imposante-reeks-ten-einde-komen",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-28T22:08:41.202947+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:25:54.377544+00:00",
+ "generated": "2026-12-03T17:41:51.335137+00:00",
  "news": [
   {
    "id": "c7702",
@@ -55,6 +55,33 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128536634811375731"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128542871556932011"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128541429873926275"
+    }
+   ]
+  },
+  {
+   "id": "c7640",
+   "headline_nl": "Huang: Nvidia-donatie van 25 miljoen dollar was voor de 'Verenigde Staten-balzaal'",
+   "summary_nl": "Nvidia-topman Jensen Huang stelt dat zijn bedrijf de 25 miljoen dollar niet aan de balzaal van president Trump schonk, maar aan de 'United States ballroom'. Het bedrag is omstreden vanwege de politieke context.",
+   "rubriek": "Tech",
+   "score": 4.35,
+   "verified_at": "2026-12-03T17:41:51.335137+00:00",
+   "posted_at": "2026-12-03T16:43:16+00:00",
+   "sources": [
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2128530518149050834"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128539846322868363"
     }
    ]
   },
@@ -250,6 +277,48 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128503231990886730"
+    }
+   ]
+  },
+  {
+   "id": "c7542",
+   "headline_nl": "Starknet-token STRK stijgt ruim 50 procent na komst Nikita Bier als adviseur",
+   "summary_nl": "Oud-X-producthoofd Nikita Bier is als adviseur toegetreden tot Starknet om gebruikers voor te bereiden op post-quantumbeveiliging. De STRK-koers steeg daarop intraday met meer dan 57 procent.",
+   "rubriek": "Economie",
+   "score": 3.6,
+   "verified_at": "2026-12-03T17:41:51.335137+00:00",
+   "posted_at": "2026-12-03T14:47:04+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128501277403283687"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128542824803299467"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128542260325404866"
+    }
+   ]
+  },
+  {
+   "id": "c7546",
+   "headline_nl": "Endrick zou AC Milan verkiezen boven Real Madrid bij januari-vertrek",
+   "summary_nl": "Volgens transferjournalist Fabrizio Romano heeft Endrick AC Milan als favoriete bestemming als hij in januari mag vertrekken bij Real Madrid. Milan zou bereid zijn een deal te sluiten.",
+   "rubriek": "Sport",
+   "score": 2.55,
+   "verified_at": "2026-12-03T17:41:51.335137+00:00",
+   "posted_at": "2026-12-03T14:44:26+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128500614589977064"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128539652705615973"
     }
    ]
   },
@@ -452,6 +521,14 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2128519645527191819"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2128540038342566095"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2128542280747569522"
     }
    ]
   },
@@ -1096,6 +1173,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128462031820833040"
+    }
+   ]
+  },
+  {
+   "id": "c7212",
+   "headline_nl": "Spaanse premier ontkent dat hij onderzoeken naar bondgenoten dwarsboomde",
+   "summary_nl": "Spaanse premier Pedro Sánchez wijst beschuldigingen af dat hij onderzoeken naar zijn politieke bondgenoten zou hebben gedwarsboomd. Het debat over de kwestie loopt in Madrid verder op.",
+   "rubriek": "Buitenland",
+   "score": 4.9,
+   "verified_at": "2026-12-03T17:41:51.335137+00:00",
+   "posted_at": "2026-12-03T08:11:19+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128401682136445077"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128543146720084318"
     }
    ]
   },
@@ -3288,90 +3384,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128140542500618411"
-    }
-   ]
-  },
-  {
-   "id": "c6529",
-   "headline_nl": "Britse Equity-leden stemmen massaal voor nieuwe Pact-cao voor film en tv",
-   "summary_nl": "De leden van de Britse acteursvakbond Equity hebben met grote meerderheid ingestemd met de nieuwe Pact-overeenkomsten voor film- en tv-productie. De afspraken gelden voor acteurs in de Britse film- en tvsector.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-02T15:48:39.812109+00:00",
-   "posted_at": "2026-12-02T14:28:49+00:00",
-   "sources": [
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2128134297320145245"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128148736299909230"
-    }
-   ]
-  },
-  {
-   "id": "c6511",
-   "headline_nl": "Foto van koning Willem-Alexander en Michael Jackson teruggetrokken van veiling",
-   "summary_nl": "Een foto van koning Willem-Alexander en Michael Jackson is van de veiling gehaald. Er worden in het bericht geen verdere redenen genoemd.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.0,
-   "verified_at": "2026-12-02T14:45:45.631739+00:00",
-   "posted_at": "2026-12-02T14:16:09+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128131108424315034"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128133807383458278"
-    }
-   ]
-  },
-  {
-   "id": "c6499",
-   "headline_nl": "Bennett en Smotrich ontkennen dat ze elkaar ontmoetten na Bennetts deal met Eisenkot",
-   "summary_nl": "De Israëlische politici Naftali Bennett en Bezalel Smotrich ontkennen een bericht dat zij na Bennetts akkoord met Eisenkot bij elkaar kwamen. Het bericht komt van de Israëlische krant Haaretz.",
-   "rubriek": "Buitenland",
-   "score": 5.85,
-   "verified_at": "2026-12-02T17:53:57.578834+00:00",
-   "posted_at": "2026-12-02T14:15:09+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2128130857693036972"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/BarakRavid/status/2128181395839201633"
-    }
-   ]
-  },
-  {
-   "id": "c6510",
-   "headline_nl": "Tokio noemt Chinese beschuldigingen over Japanse provocaties onaanvaardbaar",
-   "summary_nl": "Japan wijst de claim van het Chinese leger over provocerende acts door Japan af en noemt die onacceptabel. China houdt ondertussen gevechtsgereedheidspatrouilles boven de Oost-Chinese Zee.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-02T15:48:39.812109+00:00",
-   "posted_at": "2026-12-02T14:05:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128128332583575679"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2128151191531946307"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2128303807654424960"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2128348057993679158"
     }
    ]
   }
