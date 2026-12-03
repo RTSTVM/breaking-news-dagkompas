@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T03:26:36.611885+00:00",
+ "generated": "2026-12-03T03:41:55.185792+00:00",
  "news": [
   {
    "id": "c7020",
@@ -36,6 +36,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128320279084421200"
+    }
+   ]
+  },
+  {
+   "id": "c6969",
+   "headline_nl": "BlackRock nadert deal met Willis Towers Watson over overname Britse pensioenfondsen",
+   "summary_nl": "BlackRock is volgens ingewijden dicht bij een akkoord met Willis Towers Watson over een voertuig dat Britse pensioenregelingen moet overnemen. Het gaat om een grote beheerdersmarkt.",
+   "rubriek": "Economie",
+   "score": 4.7,
+   "verified_at": "2026-12-03T03:41:55.185792+00:00",
+   "posted_at": "2026-12-03T00:10:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128280597105725620"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128328728958627985"
     }
    ]
   },
@@ -204,6 +223,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128242310416671180"
+    }
+   ]
+  },
+  {
+   "id": "c6874",
+   "headline_nl": "Californië start rechtszaak tegen voorspellingsplatform Kalshi om sportweddenschappen",
+   "summary_nl": "Californië beschuldigt Kalshi van het illegaal aanbieden van een sportweddenschapplatform. Ten minste een dozijn andere staten hebben al eerder actie ondernomen tegen het bedrijf.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-03T03:41:55.185792+00:00",
+   "posted_at": "2026-12-02T21:15:12+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128236565923074230"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2128330190682013952"
     }
    ]
   },
@@ -633,6 +671,29 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2128215070526095742"
+    }
+   ]
+  },
+  {
+   "id": "c6801",
+   "headline_nl": "ApeCoin-bridge getroffen door exploit; ApeChain gepauzeerd, 130 miljoen APE bevroren",
+   "summary_nl": "Na een exploit van ongeveer 10 miljoen dollar is ApeChain gepauzeerd en zijn ongeveer 130 miljoen APE op het netwerk bevroren. De aanvaller verkoopt de gebridgede tokens nog op Ethereum, terwijl het team met Caldera werkt aan een oplossing.",
+   "rubriek": "Economie",
+   "score": 4.65,
+   "verified_at": "2026-12-03T03:41:55.185792+00:00",
+   "posted_at": "2026-12-02T19:12:29+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128205682172391917"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128330494924542423"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128330431368208670"
     }
    ]
   },
@@ -3235,71 +3296,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2127906604414582997"
-    }
-   ]
-  },
-  {
-   "id": "c5963",
-   "headline_nl": "RKC Waalwijk ontslaat trainer Sander Duits",
-   "summary_nl": "RKC Waalwijk heeft trainer Sander Duits ontslagen. Volgens Voetbal International snapt men bij de club weinig van de timing van het besluit.",
-   "rubriek": "Sport",
-   "score": 3.8,
-   "verified_at": "2026-12-02T07:30:06.187019+00:00",
-   "posted_at": "2026-12-01T22:47:16+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127897344960336347"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128023225506435148"
-    }
-   ]
-  },
-  {
-   "id": "c5964",
-   "headline_nl": "Karst de Leeuw valt in en houdt Willem II in bekerduel overeind",
-   "summary_nl": "Vierde doelman Karst de Leeuw kwam bij Willem II in en voorkwam volgens Voetbal International een snelle bekeruitschakeling. Het geplaagde Willem II kreeg zo weer een opsteker.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-02T06:13:26.320981+00:00",
-   "posted_at": "2026-12-01T22:42:44+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127896205787377762"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128009169324122274"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2128034955406057833"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2128079884480139363"
-    }
-   ]
-  },
-  {
-   "id": "c5951",
-   "headline_nl": "Advocatenkantoor Weil Gotshal schrapt bijna 900 banen in New York",
-   "summary_nl": "Het 95 jaar oude Amerikaanse advocatenkantoor Weil Gotshal & Manges gaat bijna 900 medewerkers in New York ontslaan. Het kantoor sluit zijn activiteiten af.",
-   "rubriek": "Economie",
-   "score": 5.2,
-   "verified_at": "2026-12-02T08:32:16.023319+00:00",
-   "posted_at": "2026-12-01T22:40:12+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127895569167274112"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2128038208336228377"
     }
    ]
   }
