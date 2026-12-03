@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:04:09.156464+00:00",
+ "generated": "2026-12-03T08:19:44.365690+00:00",
  "news": [
   {
    "id": "c7187",
@@ -224,6 +224,25 @@
    ]
   },
   {
+   "id": "c6988",
+   "headline_nl": "Actrice Elle Fanning en Gus Wenner verloofd",
+   "summary_nl": "Actrice Elle Fanning en Gus Wenner hebben hun verloving bekendgemaakt. Het nieuws verscheen in The Hollywood Reporter.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-03T08:19:44.365690+00:00",
+   "posted_at": "2026-12-03T01:18:50+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128297878624022942"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128399023459495998"
+    }
+   ]
+  },
+  {
    "id": "c6969",
    "headline_nl": "BlackRock nadert deal met Willis Towers Watson over overname Britse pensioenfondsen",
    "summary_nl": "BlackRock is volgens ingewijden dicht bij een akkoord met Willis Towers Watson over een voertuig dat Britse pensioenregelingen moet overnemen. Het gaat om een grote beheerdersmarkt.",
@@ -293,6 +312,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128361295187485068"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128400406740926834"
     }
    ]
   },
@@ -335,6 +358,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2128391157805900054"
+    }
+   ]
+  },
+  {
+   "id": "c6924",
+   "headline_nl": "NAVO-landen verdeeld over sterkere reactie op Rusland",
+   "summary_nl": "NAVO-bondgenoten moeten het eens worden over een steviger antwoord op Rusland, zo meldt POLITICO. Frontlinielanden dringen aan op actie, terwijl anderen waarschuwen dat meer optreden het risico op escalatie vergroot.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-03T08:19:44.365690+00:00",
+   "posted_at": "2026-12-02T22:48:32+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2128260051701797354"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128396528179892510"
     }
    ]
   },
@@ -3302,52 +3344,6 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/NationAfrica/status/2128146204488020366"
-    }
-   ]
-  },
-  {
-   "id": "c6046",
-   "headline_nl": "Libanese militair omgekomen bij protest Hezbollah-aanhangers in Beiroet",
-   "summary_nl": "Een Libanese militair is omgekomen tijdens protesten van Hezbollah-aanhangers in Beiroet. De betogers verzetten zich tegen het besluit van de regering om een zaak over de explosieven van de groep door te verwijzen naar de Judicial Council.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-02T07:30:06.187019+00:00",
-   "posted_at": "2026-12-02T02:30:00+00:00",
-   "sources": [
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/TheStudyofWar/status/2127953400122003888"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128022635703337122"
-    }
-   ]
-  },
-  {
-   "id": "c6034",
-   "headline_nl": "Senaat keurt verruimde Epstein-wet unaniem goed; wet gaat naar Trump",
-   "summary_nl": "De Amerikaanse Senaat heeft unaniem een verruimde Epstein Transparency Act aangenomen en naar president Trump gestuurd. Eerder had het Huis van Afgevaardigden al ingestemd met meer vrijgave van Epstein-dossiers.",
-   "rubriek": "Buitenland",
-   "score": 7.2,
-   "verified_at": "2026-12-02T07:45:29.037315+00:00",
-   "posted_at": "2026-12-02T01:55:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127944624475885666"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128026129239851041"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128044363821256727"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128060378055852268"
     }
    ]
   }
