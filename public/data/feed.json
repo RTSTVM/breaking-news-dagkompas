@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T19:31:24.695313+00:00",
+ "generated": "2026-12-03T19:46:57.502998+00:00",
  "news": [
   {
    "id": "c7795",
@@ -109,6 +109,29 @@
    ]
   },
   {
+   "id": "c7720",
+   "headline_nl": "Roseanne Barr-documentaire belandt bij Netflix",
+   "summary_nl": "Een documentaire over Roseanne Barr is bij Netflix terechtgekomen. Het project past in de popcultuurstrategie van EverWonder.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-03T19:46:57.502998+00:00",
+   "posted_at": "2026-12-03T17:29:14+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128542084621812185"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128559222547943893"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2128574978430017585"
+    }
+   ]
+  },
+  {
    "id": "c7711",
    "headline_nl": "Belg overlijdt bij duikoefening Defensie op Curaçao",
    "summary_nl": "Een Belgische man is overleden tijdens een duikoefening van Nederlandse Defensie op Curaçao. Het incident wordt onderzocht.",
@@ -124,6 +147,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128565212810768851"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128575947070972344"
     }
    ]
   },
@@ -193,6 +220,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2128539468231782433"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128572351323488542"
     }
    ]
   },
@@ -728,6 +759,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128527385687474585"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128573463627526316"
     }
    ]
   },
@@ -3373,25 +3408,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128172470112780779"
-    }
-   ]
-  },
-  {
-   "id": "c6629",
-   "headline_nl": "RoddelPraat-medewerker die doodverklaard werd, opgepakt voor kindermisbruik",
-   "summary_nl": "Een medewerker van RoddelPraat die eerder doodverklaard werd, is opgepakt op verdenking van kindermisbruik. Het bericht is van NU.nl.",
-   "rubriek": "Binnenland",
-   "score": 4.55,
-   "verified_at": "2026-12-02T17:53:57.578834+00:00",
-   "posted_at": "2026-12-02T16:01:43+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128157673958871340"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128182563365634183"
     }
    ]
   }
