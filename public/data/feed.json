@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-03T23:08:18.382075+00:00",
+ "generated": "2026-12-03T23:23:40.614442+00:00",
  "news": [
+  {
+   "id": "c7923",
+   "headline_nl": "Troy Aikman verlaat ESPN na NFL-seizoen; Monday Night Football zoekt nieuwe analist",
+   "summary_nl": "Analist Troy Aikman stopt na het NFL-seizoen bij ESPN, vlak voor hun eerste gezamenlijke Super Bowl-uitzending met Joe Buck. Monday Night Football zoekt daardoor een nieuwe hoofdanalist.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-03T23:23:40.614442+00:00",
+   "posted_at": "2026-12-03T22:36:54+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2128619514174517631"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128628010047922405"
+    }
+   ]
+  },
   {
    "id": "c7899",
    "headline_nl": "Tottenham en Fulham spelen in Premier League gelijk: 1-1",
@@ -924,6 +943,25 @@
    ]
   },
   {
+   "id": "c7569",
+   "headline_nl": "Nasdaq en NYSE Arca starten zondag met overnight-handel",
+   "summary_nl": "Amerikaanse aandelen zijn vanaf zondag 21.00 uur ET te verhandelen tot vrijdag 20.00 uur ET, met een uur pauze van maandag tot donderdag. De nieuwe schema's gelden voor de beurzen Nasdaq en NYSE Arca.",
+   "rubriek": "Economie",
+   "score": 4.3,
+   "verified_at": "2026-12-03T23:23:40.614442+00:00",
+   "posted_at": "2026-12-03T15:15:00+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128508304452468856"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128626113840570517"
+    }
+   ]
+  },
+  {
    "id": "c7561",
    "headline_nl": "The Morning Show seizoen 5: releasedatum en eerste beelden bekend",
    "summary_nl": "Apple TV heeft de releasedatum van het vijfde en laatste seizoen van The Morning Show bekendgemaakt. Ook zijn eerste beelden van Reese Witherspoon en Jennifer Aniston verschenen.",
@@ -997,6 +1035,10 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2128542260325404866"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128625327135916442"
     }
    ]
   },
@@ -1538,8 +1580,8 @@
   },
   {
    "id": "c7354",
-   "headline_nl": "Venezolaanse minister: 'laat hem maar komen' terwijl González terugkeer plant",
-   "summary_nl": "Een Venezolaanse minister reageert ontspannen op de geplande terugkeer van oppositieleider González naar het land. González wil binnenkort terugkeren, en de regering zegt daar geen bezwaar tegen te hebben.",
+   "headline_nl": "Oppositieleider González keert donderdag terug naar Caracas",
+   "summary_nl": "Venezolaanse oppositieleider Edmundo González zegt op donderdag terug te keren naar Caracas, meer dan twee jaar nadat hij in Spanje asiel zocht. Een Venezolaanse minister reageerde met 'laat hem maar komen'.",
    "rubriek": "Buitenland",
    "score": 4.8,
    "verified_at": "2026-12-03T22:21:53.788680+00:00",
@@ -1552,6 +1594,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2128610029347516614"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128629148050477296"
     }
    ]
   },
@@ -3354,60 +3400,6 @@
     {
      "name": "Manu Raju",
      "url": "https://x.com/mkraju/status/2128301126088900795"
-    }
-   ]
-  },
-  {
-   "id": "c6828",
-   "headline_nl": "Hakimi wint CAF-prijs voor beste Afrikaanse speler van het jaar",
-   "summary_nl": "Achraf Hakimi is uitgeroepen tot beste Afrikaanse speler van het jaar bij de CAF Awards 2026. Ismael Saibari ging er met de prijs naast en Marokko en Bonou wonnen ook prijzen.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-02T21:32:21.066552+00:00",
-   "posted_at": "2026-12-02T19:45:47+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2128215919373791492"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2128214060932174281"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2128224224816873639"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128235645361377334"
-    }
-   ]
-  },
-  {
-   "id": "c6827",
-   "headline_nl": "Liverpool wint met 2-1 van Sunderland; Pro Ref erkent fout bij Liverpool-doelpunt",
-   "summary_nl": "Liverpool won met 2-1 van Sunderland op Anfield, met een doelpunt van Wirtz. Pro Ref heeft erkend dat er een fout is gemaakt bij het doelpunt van Liverpool.",
-   "rubriek": "Sport",
-   "score": 5.05,
-   "verified_at": "2026-12-02T21:47:48.252589+00:00",
-   "posted_at": "2026-12-02T19:44:00+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128213613747810487"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2128239773785448497"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128417444708409444"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2128567863162073160"
     }
    ]
   }
