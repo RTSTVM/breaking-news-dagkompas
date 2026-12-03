@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T22:06:26.522570+00:00",
+ "generated": "2026-12-03T22:21:53.788680+00:00",
  "news": [
   {
    "id": "c7899",
@@ -36,6 +36,10 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2128606124421394751"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128610126022275513"
     }
    ]
   },
@@ -55,6 +59,44 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2128606478713938179"
+    }
+   ]
+  },
+  {
+   "id": "c7880",
+   "headline_nl": "KNVB reageert geschrokken op online uitlatingen van Oranje-vrouwen",
+   "summary_nl": "De KNVB heeft donderdag gereageerd op online uitlatingen van enkele spelers van het Nederlands vrouwenelftal. Er is nog geen officieel besluit over consequenties bekend.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-03T22:21:53.788680+00:00",
+   "posted_at": "2026-12-03T21:07:28+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128597007770222988"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128609455633830032"
+    }
+   ]
+  },
+  {
+   "id": "c7861",
+   "headline_nl": "Canada schrapt kortetermijndoelen voor emissiereductie in klimaatplan",
+   "summary_nl": "De regering van premier Carney laat in het nieuwe klimaatplan tussentijdse emissiedoelen vallen. Het accent ligt nu op klimaatneutraliteit in 2050.",
+   "rubriek": "Buitenland",
+   "score": 4.3,
+   "verified_at": "2026-12-03T22:21:53.788680+00:00",
+   "posted_at": "2026-12-03T21:05:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128596420479324230"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2128611401887281508"
     }
    ]
   },
@@ -354,6 +396,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2128594363257434318"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128610986009760115"
     }
    ]
   },
@@ -496,6 +542,25 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/NationAfrica/status/2128561321126105237"
+    }
+   ]
+  },
+  {
+   "id": "c7706",
+   "headline_nl": "Jeffries en Trump spraken vanochtend telefonisch met elkaar",
+   "summary_nl": "De Democratische Kamerleider Hakeem Jeffries en president Donald Trump hebben vanochtend met elkaar gesproken, meldt Punchbowl News. De inhoud van het gesprek is nog niet bekend.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-03T22:21:53.788680+00:00",
+   "posted_at": "2026-12-03T17:13:58+00:00",
+   "sources": [
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2128538243075584031"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128611525338284239"
     }
    ]
   },
@@ -1441,6 +1506,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128453310894035333"
+    }
+   ]
+  },
+  {
+   "id": "c7354",
+   "headline_nl": "Venezolaanse minister: 'laat hem maar komen' terwijl González terugkeer plant",
+   "summary_nl": "Een Venezolaanse minister reageert ontspannen op de geplande terugkeer van oppositieleider González naar het land. González wil binnenkort terugkeren, en de regering zegt daar geen bezwaar tegen te hebben.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-03T22:21:53.788680+00:00",
+   "posted_at": "2026-12-03T11:30:10+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128451726097215721"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2128610029347516614"
     }
    ]
   },
@@ -2569,8 +2653,8 @@
   },
   {
    "id": "c6980",
-   "headline_nl": "Crypto-sector vreest AI na doorbraak in cryptografie bij Anthropic",
-   "summary_nl": "Na een cryptografische doorbraak van Anthropic zijn prominente figuren uit de crypto- en cyberveiligheidswereld bang dat AI de digitale valutasector op termijn kan bedreigen. Het Wall Street Journal meldt dit.",
+   "headline_nl": "Crypto-sector onrustig na Anthropic-onderzoek; RSA-encryptie vooralsnog niet gekraakt",
+   "summary_nl": "Onderzoek van Anthropic zette de crypto-sector in beweging omdat wiskundige problemen achter moderne encryptie mogelijk kraakbaar zouden zijn. Een rapport meldt dat OpenAI en Anthropic RSA-versleuteling vooralsnog niet hebben gebroken.",
    "rubriek": "Tech",
    "score": 4.15,
    "verified_at": "2026-12-03T11:26:13.395186+00:00",
@@ -3316,90 +3400,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128250399941402690"
-    }
-   ]
-  },
-  {
-   "id": "c6813",
-   "headline_nl": "Cyberaanval op Perplexity gebruikte open-source hacktool Cairn",
-   "summary_nl": "De cyberaanval op Perplexity is uitgevoerd met een open-source tool genaamd Cairn. Die lijkt sterk op het veelgebruikte hacktool Artex.",
-   "rubriek": "Tech",
-   "score": 4.2,
-   "verified_at": "2026-12-02T21:01:03.731368+00:00",
-   "posted_at": "2026-12-02T19:35:05+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2128211370181058749"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2128227013802487992"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2128235058179801209"
-    }
-   ]
-  },
-  {
-   "id": "c6818",
-   "headline_nl": "Acht Premier League-wedstrijden vanavond, met Van Dijk, De Ligte en Zirkzee",
-   "summary_nl": "Vanavond spelen acht Premier League-wedstrijden, waaronder Liverpool-Leeds met Van Dijk en Manchester United bij Newcastle met De Ligte en Zirkzee. Het liveblog volgt de wedstrijden.",
-   "rubriek": "Sport",
-   "score": 4.85,
-   "verified_at": "2026-12-02T22:50:18.007219+00:00",
-   "posted_at": "2026-12-02T19:30:33+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2128210227736740136"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2128254673748738422"
-    }
-   ]
-  },
-  {
-   "id": "c6817",
-   "headline_nl": "Project Hail Mary uitgeroepen tot beste film van 2026 door National Board of Review",
-   "summary_nl": "De National Board of Review heeft Project Hail Mary gekozen als beste film van 2026. De film wordt ook onderscheiden voor regie en scenario.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-02T20:29:49.653359+00:00",
-   "posted_at": "2026-12-02T19:30:15+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2128210363812651045"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128210154202317197"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2128219426344608202"
-    }
-   ]
-  },
-  {
-   "id": "c6796",
-   "headline_nl": "Eisenkot ontmoet opnieuw Netanyahu; premier wil volgens hem geen echte eenheid",
-   "summary_nl": "Oppositieleider Eisenkot heeft opnieuw met Netanyahu gesproken over een eenheidsregering. Eisenkot stelt dat de premier niet echt eenheid wil.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-02T22:03:28.062194+00:00",
-   "posted_at": "2026-12-02T19:26:26+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2128209192901317022"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2128244111211684227"
     }
    ]
   }
