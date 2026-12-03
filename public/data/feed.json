@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:19:44.365690+00:00",
+ "generated": "2026-12-03T08:35:17.370348+00:00",
  "news": [
   {
    "id": "c7187",
@@ -105,6 +105,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2128364398192271730"
+    }
+   ]
+  },
+  {
+   "id": "c7072",
+   "headline_nl": "Kabinet wil stijging van verkeersslachtoffers doorbreken",
+   "summary_nl": "Het aantal verkeersslachtoffers neemt elk jaar toe, en het kabinet wil die trend keren. Het plan moet de groei van verkeersdoden en -gewonden afremmen.",
+   "rubriek": "Binnenland",
+   "score": 3.5,
+   "verified_at": "2026-12-03T08:35:17.370348+00:00",
+   "posted_at": "2026-12-03T04:58:17+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2128353105121341523"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128401685924004074"
     }
    ]
   },
@@ -442,6 +461,33 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128251803011883230"
+    }
+   ]
+  },
+  {
+   "id": "c6900",
+   "headline_nl": "Acteur Chi McBride overleden op 65-jarige leeftijd",
+   "summary_nl": "Acteur Chi McBride, bekend van Hawaii Five-0 en Boston Public, is op 65-jarige leeftijd overleden. Deadline meldt het overlijden.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.75,
+   "verified_at": "2026-12-03T08:35:17.370348+00:00",
+   "posted_at": "2026-12-02T21:43:18+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128243635527536718"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128248422897750229"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128255604838072705"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128272733775749444"
     }
    ]
   },
@@ -3290,60 +3336,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128032825085444305"
-    }
-   ]
-  },
-  {
-   "id": "c6080",
-   "headline_nl": "Huang ontkent dat Megaspeed chips naar China omleidde, vóór openbare hoorzitting",
-   "summary_nl": "Nvidia-topman Jensen Huang zegt niet te hebben geloofd dat Megaspeed chips naar China doorsluisde. Hij moet volgende week opnieuw voor het Congres verschijnen.",
-   "rubriek": "Tech",
-   "score": 5.9,
-   "verified_at": "2026-12-02T05:27:03.189538+00:00",
-   "posted_at": "2026-12-02T04:15:12+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127979873910009939"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127989921818235244"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127995979014307879"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127999707586650574"
-    }
-   ]
-  },
-  {
-   "id": "c6060",
-   "headline_nl": "Ugandese muziekicoon Jose Chameleone (47) overleden, dagen voor groot concert",
-   "summary_nl": "De Ugandese artiest Jose Chameleone is op 47-jarige leeftijd overleden, enkele dagen voor een mijlpaalconcert. Daily Nation meldt het overlijden.",
-   "rubriek": "Cultuur en leven",
-   "score": 5.25,
-   "verified_at": "2026-12-02T05:11:45.050738+00:00",
-   "posted_at": "2026-12-02T03:03:00+00:00",
-   "sources": [
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2127961703489184002"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127990823287410986"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2128090957417742629"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2128146204488020366"
     }
    ]
   }
