@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T12:28:26.788386+00:00",
+ "generated": "2026-12-03T12:44:09.522201+00:00",
  "news": [
   {
    "id": "c7352",
@@ -499,6 +499,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128381832164966875"
+    }
+   ]
+  },
+  {
+   "id": "c7117",
+   "headline_nl": "Tweede Kamer vraagt Washington ASML-export naar China toe te staan",
+   "summary_nl": "De Tweede Kamer heeft een brief naar Washington gestuurd met het verzoek ASML te laten exporteren naar China. Het gaat om de export van chipapparatuur die voor Nederland economisch belangrijk is.",
+   "rubriek": "Tech",
+   "score": 5.5,
+   "verified_at": "2026-12-03T12:44:09.522201+00:00",
+   "posted_at": "2026-12-03T05:58:47+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2128368330025435152"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128466817307869385"
     }
    ]
   },
@@ -3325,33 +3344,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2128165915863007523"
-    }
-   ]
-  },
-  {
-   "id": "c6267",
-   "headline_nl": "Russische aanvallen doden 33 mensen in Oekraïne en verwonden 124 in één dag",
-   "summary_nl": "Volgens de Oekraïense luchtmacht vielen Russische troepen in de nacht van 3 december 88 drones aan. Na een zware dagaanval op Kyiv meldt de autoriteiten in het hele land 33 doden en 124 gewonden.",
-   "rubriek": "Buitenland",
-   "score": 7.05,
-   "verified_at": "2026-12-02T15:17:06.465192+00:00",
-   "posted_at": "2026-12-02T09:35:11+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128060400348299575"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128064941420650596"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128064881291354425"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128079109242691642"
     }
    ]
   }
