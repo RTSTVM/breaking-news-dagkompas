@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:55:45.759130+00:00",
+ "generated": "2026-12-03T03:11:18.769248+00:00",
  "news": [
   {
    "id": "c7020",
@@ -17,6 +17,25 @@
     {
      "name": "Kitco News",
      "url": "https://x.com/KitcoNewsNOW/status/2128319363057058289"
+    }
+   ]
+  },
+  {
+   "id": "c6999",
+   "headline_nl": "AI zorgt volgens WEF voor miljoenen nieuwe banen, maar ook voor verlies",
+   "summary_nl": "Het World Economic Forum verwacht dat AI de komende vijf jaar miljoenen banen oplevert. Veel werknemers wier baan verdwijnt, zullen volgens het WEF echter moeilijk een nieuwe baan vinden.",
+   "rubriek": "Economie",
+   "score": 3.85,
+   "verified_at": "2026-12-03T03:11:18.769248+00:00",
+   "posted_at": "2026-12-03T01:50:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128305759549092122"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128320279084421200"
     }
    ]
   },
@@ -3277,25 +3296,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2128038208336228377"
-    }
-   ]
-  },
-  {
-   "id": "c5956",
-   "headline_nl": "OpenAI wil beperken hoeveel slimmer AI de mens kan worden",
-   "summary_nl": "OpenAI onderzoekt manieren om te beperken hoe ver AI-systemen de menselijke intelligentie kunnen overtreffen. Het gaat om voorstellen om de ontwikkeling van zeer geavanceerde AI te beteugelen.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-02T02:07:02.268585+00:00",
-   "posted_at": "2026-12-01T22:37:15+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127894825143824519"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127942628020736305"
     }
    ]
   }
