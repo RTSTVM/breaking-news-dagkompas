@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T15:31:19.820981+00:00",
+ "generated": "2026-12-03T15:37:20.685518+00:00",
  "articles": [
   {
    "id": "c7552",
@@ -150,6 +150,34 @@
    "written_at": "2026-12-03T14:19:04.823346+00:00"
   },
   {
+   "id": "c7425",
+   "headline": "Minister Lutnick stemt in met openbare Senaatshearing over Nvidia op 17 december",
+   "rubriek": "Tech",
+   "lead": "Handelsminister Howard Lutnick stemt in met een openbaar verhoor in de Senaatscommissie Banken over Nvidia. Dat gebeurt op 17 december. Eerder was daar een gesloten interview voor gepland.",
+   "body": "Het optreden van Lutnick op 17 december was aanvankelijk opgezet als een gesloten gesprek onder ede. Nu wordt het een openbare hoorzitting. Lutnick reageerde met de woorden: \"Ik heb niets te verbergen. Tot de 17e!\"\n\nCommissievoorzitter Tim Scott noemt het openbare karakter van het verhoor een overwinning.\n\nThom Tillis vroeg Scott ondertussen om Lutnick te dagvaarden, \"nu hij toch in een LFG-stemming is\".",
+   "published_at": "2026-12-03T12:45:00+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128470556198740441"
+    },
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2128510299670262194"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7425.png",
+    "credit": "Decrypt",
+    "credit_url": "https://x.com/DecryptMedia/status/2128470556198740441",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T15:36:34.914241+00:00"
+  },
+  {
    "id": "c7417",
    "headline": "Paard 'Mister Mmmmm' viral na 'beste commentaar in de sportgeschiedenis'",
    "rubriek": "Cultuur en leven",
@@ -232,6 +260,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T13:48:01.505473+00:00"
+  },
+  {
+   "id": "c7391",
+   "headline": "EU-landen akkoord over migratiepool 2027; Nederland betaalt maximaal 31 miljoen",
+   "rubriek": "Buitenland",
+   "lead": "De EU-landen hebben donderdag in Brussel een akkoord bereikt over de solidariteitspool voor migratie in 2027. Nederland koopt zijn bijdrage af met maximaal 31,2 miljoen euro.",
+   "body": "De solidariteitspool is onderdeel van het Migratiepact, dat sinds afgelopen zomer geldt. EU-landen waar relatief veel asielzoekers aankomen, krijgen daarmee hulp van andere lidstaten. Die hulp bestaat uit het overnemen van asielzoekers, financiële bijdragen of operationele steun.\n\nVoor volgend jaar is afgesproken dat 30.000 asielzoekers vanuit landen met een hoge migratiedruk naar andere EU-landen gaan. Landen kunnen ook betalen: in totaal gaat het dan om ongeveer 600 miljoen euro aan financiële steun.\n\nCyprus, Griekenland, Italië en Spanje krijgen bovengemiddeld veel asielaanvragen. Zij kunnen een beroep doen op de solidariteitsafspraken. Oostenrijk, Bulgarije, Kroatië, Tsjechië, Estland en Polen kampen ook met een hogere migratiedruk. Zij hoeven daarom niet bij te dragen aan de pool.\n\nNederland moet wel bijdragen. Het kiest voor een financiële bijdrage van maximaal 31,2 miljoen euro. Asielminister Bart van den Brink liet eerder al weten dat Nederland geen extra asielzoekers uit andere landen overneemt.\n\nOp de Europese top draaide het ook om de werking van de pool. Nederland ligt hierover in de clinch met Italië. Dat land neemt nog niet de afgesproken asielzoekers terug die zich eerst in Italië meldden en daarna naar Nederland reisden. Van den Brink dreigde daarom eerder de bijdrage aan Italië stop te zetten.\n\nDe druk op Italië moet blijven, zei de minister donderdag. Hij is tevreden met het besluit van de Europese Commissie dat solidariteit pas aan de orde kan zijn als verantwoordelijkheid ook ten volle wordt genomen. Volgens Van den Brink is Italië inmiddels begonnen met het overnemen van asielzoekers uit Nederland. Het gaat volgens hem om kleine aantallen, concrete cijfers noemt hij niet.",
+   "published_at": "2026-12-03T12:19:01+00:00",
+   "sources": [
+    {
+     "name": "EU Council",
+     "url": "https://x.com/EUCouncil/status/2128464018776244447"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128507459647975612"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7391.jpg",
+    "credit": "EU Council",
+    "credit_url": "https://x.com/EUCouncil/status/2128464018776244447",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T15:36:48.037336+00:00"
   },
   {
    "id": "c7352",
@@ -376,6 +432,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T13:01:09.312392+00:00"
+  },
+  {
+   "id": "c7331",
+   "headline": "Nieuwe Amerikaanse exportregels stoppen leveringen van Nvidia-chips",
+   "rubriek": "Tech",
+   "lead": "De nieuwste Amerikaanse exportregels leggen leveringen van Nvidia-chips en -servers stil. De extra controles moeten voorkomen dat geavanceerde chips alsnog in China terechtkomen. De toeleveringsketen kampte al met financiële druk.",
+   "body": "Servermakers in Taiwan, zoals Compal en AsusTek, krijgen strengere nalevingscontroles voor ze geavanceerde Nvidia-producten mogen verschepen. De verstoring is groter dan verwacht. Zendingen komen onder het gewicht van de checks vrijwel tot stilstand.\n\nDe regels van het Amerikaanse ministerie van Handel gingen op 19 november in. Ze beperken de mogelijkheid voor Chinese bedrijven om op afstand rekenkracht van Nvidia te gebruiken. Handelsvertegenwoordiger Jamieson Greer zei op 25 november dat ze bedoeld zijn om \"achterdeurtjes\" te dichten. Zuidoost-Azië is een belangrijke markt voor Chinese bedrijven die via datacenters in het buitenland rekenkracht huren. Techgiganten als ByteDance, Alibaba en Tencent zouden zo via landen als Thailand, Maleisië en Japan toegang hebben gehad.\n\nNvidia past zijn aanpak aan. Volgens ingewijden controleert het bedrijf scherper wie bij cloudaanbieders toegang tot zijn chips huurt. Kopers zouden te horen hebben gekregen dat ze Chinese huurders moeten uitsluiten. Nvidia zou geen chips verkopen aan klanten die meer dan de helft van hun gpu's aan Chinese bedrijven verhuren. Gpu's die bedoeld waren voor datacenters met Chinese huurders, zijn volgens bronnen weer op de markt gebracht. Sinds de aankondiging van de regel zouden deals met duizenden B300-gpu's rondgaan, een van de meest geavanceerde chips van Nvidia. Cloudaanbieders zoeken nieuwe huurders voor capaciteit in Zuidoost-Azië die eerder naar Chinese afnemers ging.\n\nAnalist Ed Mills van Raymond James noemt de nieuwe klantcontroles en due-diligence-eisen mogelijk de meest ontwrichtende ontwikkeling voor de techsector op korte termijn. Vertragingen door de naleving vormen volgens hem een groter direct risico dan regelrechte afwijzingen van exportvergunningen. Bob O'Donnell van Technalysis Research noemt de extra maatregelen \"cruciale stappen\" om het vertrouwen van investeerders, overheid en publiek terug te winnen.\n\nDonderdag moet Nvidia-topman Jensen Huang verschijnen voor een openbare hoorzitting van de Senaatscommissie voor bankzaken. In zijn schriftelijke verklaring zegt hij te geloven dat Nvidia geen beperkte chips heeft verkocht aan klanten waarvan het dacht dat ze chips naar China doorsluisden of zouden doorsluisen. Huang pleitte eerder voor toegang tot China, omdat beperkingen voor Amerikaanse leveranciers Chinese chipmakers de overhand op hun thuismarkt zouden kunnen geven.\n\nOok de wetgeving schuift op. De Remote Access Security Act, die toegang van China tot AI-chips op afstand verder wil beperken, kreeg in januari een meerderheid in het Huis van Afgevaardigden. De Senaat heeft het voorstel nog niet aangenomen.",
+   "published_at": "2026-12-03T11:00:09+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128444168724746498"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128507621250310176"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7331.png",
+    "credit": "Nikkei Asia",
+    "credit_url": "https://x.com/NikkeiAsia/status/2128444168724746498",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T15:37:07.971856+00:00"
   },
   {
    "id": "c7338",
@@ -1058,6 +1142,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T09:07:21.176307+00:00"
+  },
+  {
+   "id": "c7137",
+   "headline": "Mona Keijzer begint eigen partij en wil meedoen aan Statenverkiezingen",
+   "rubriek": "Binnenland",
+   "lead": "Mona Keijzer begint een eigen partij. Maandag maakt ze in Amersfoort bekend hoe die heet en wie zich erbij aansluit. Volgens Haagse bronnen wil ze in negen of tien provincies meedoen aan de Statenverkiezingen.",
+   "body": "Keijzer wilde verder geen vragen beantwoorden over haar stap. Ook over de naam van de partij zweeg ze. Maandag moet duidelijk worden hoe de partij gaat heten, wie erbij horen en hoe de deelname aan de Provinciale Statenverkiezingen eruitziet.\n\nEind augustus maakte Keijzer bekend dat ze een nieuwe beweging wilde oprichten: Project 2029. Een eigen partij vond ze toen nog te vroeg. Die stap zet ze nu alsnog. Ze zit op dit moment als zelfstandig Kamerlid in de Tweede Kamer.\n\nDe afgelopen tijd zocht Keijzer leden en donateurs. Daarvoor bezocht ze onder meer een congres van NSC, de partij van oud-politicus Pieter Omtzigt. Vooral veel oud-BBB'ers lijken zich bij haar te hebben aangesloten. Oud-minister Gouke Moes en oud-staatssecretaris Gijs Tuinman voegden zich eerder al bij haar.\n\nBegin dit jaar zat Keijzer nog bij de BBB. Ze stapte uit die partij toen ze zich gepasseerd voelde als mogelijke partijleider. Ze sprak van een \"grote vertrouwensbreuk\".\n\nKeijzer was eerder lid van het CDA. Van oktober 2017 tot september 2021 was ze namens die partij staatssecretaris van Economische Zaken en Klimaat in het kabinet-Rutte III. Ze werd uit het kabinet gezet nadat ze zich had gekeerd tegen het coronabeleid. Twee jaar later sloot ze zich aan bij de BBB en werd ze minister van Volkshuisvesting en Ruimtelijke Ordening in het kabinet-Schoof.",
+   "published_at": "2026-12-03T06:36:20+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128484768379478507"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128509719924916691"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7137.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/politiek/6418364/mona-keijzer-begint-eigen-partij-en-koerst-af-op-provinciale-statenverkiezingen.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T15:37:20.676742+00:00"
   },
   {
    "id": "c7141",
@@ -17550,130 +17662,6 @@
    },
    "version": 2,
    "written_at": "2026-11-28T15:59:57.670038+00:00"
-  },
-  {
-   "id": "c3525",
-   "headline": "Eredivisie-liveblog: kelderkraker op Woudestein, daarna PSV tegen Go Ahead Eagles",
-   "rubriek": "Sport",
-   "lead": "PSV begint zaterdag tegen Go Ahead Eagles met drie nieuwe namen in de basis ten opzichte van het Champions League-duel met Real Madrid van midweeks. Trainer Bosz gooit zijn elftal niet helemaal om.",
-   "body": "Ricardo Pepi krijgt weer een plek in de basis. Hij begint in de punt van de aanval. Dat gaat ten koste van Guus Til, die de afgelopen periode afwisselend met Sven Mijnans in de spits speelde.\n\nMijnans staat nu achter Pepi op het middenveld, samen met Kodai Sano en Paul Wanner. Wanner begon ook in het Bernabéu al aan de wedstrijd, als vervanger van Mauro Júnior. Op de flanken spelen Ruben van Bommel en Esmir Bajraktarevic. Ivan Perisic ontbreekt.\n\nIn de verdediging bemoeien vleugelverdedigers Sergiño Dest en Filip Kostic zich weer veel met het aanvalsspel. Lutsharel Geertruida en Yarek Gasiorowski staan daar tussenin. Gasiorowski vervangt Armando Obispo. Matej Kovár staat in het doel.\n\nPSV speelde in de eerste helft in Madrid nog aardig mee, maar verloor van de Europese grootmacht. Dat is waarschijnlijk een reden dat Bosz maar beperkt wisselt.\n\nEerder op de dag staat in de Eredivisie een kelderkraker op Woudestein op het programma. De opstelling van PSV: Kovár; Dest, Geertruida, Gasiorowski, Kostic; Sano, Wanner, Mijnans; Bajraktarevic, Pepi, Van Bommel.",
-   "published_at": "2026-11-28T15:11:28+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126695478343430459"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126717605373231442"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3525.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/voetbal/6418115/eredivisie-excelsior-en-telstar-zoeken-goals-psv-zonder-perisic-tegen-go-ahead.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-28T17:01:30.412668+00:00"
-  },
-  {
-   "id": "c3502",
-   "headline": "Myanmarees militair luchtaanval op bruiloftslocatie doodt ongeveer twintig mensen",
-   "rubriek": "Buitenland",
-   "lead": "Bij een luchtaanval van het Myanmarese leger op een bruiloftslocatie in het noordoosten van het land zijn zaterdag ongeveer twintig mensen omgekomen, zeggen getuigen. Onder de doden zijn kinderen.",
-   "body": "De bom viel in het district Moe Bye, een conflictgebied aan de grens van de staten Shan en Karenni. Daar verblijven veel ontheemden. Het leger controleert de stad Moe Bye, maar buiten de stad opereren oppositiestrijders. Op de locatie werd een huwelijk voorbereid van twee ontheemden.\n\nEen getuige hoorde eerst een vliegtuig overvliegen, daarna sloeg de bom in. Hij rende naar de plek en telde 17 lichamen en veel gewonden. \"Ik was in shock en wist niet wie ik eerst moest helpen\", zegt hij. Ook zijn nicht wordt vermist. Op video's die hij aanleverde, is te zien hoe bebloede slachtoffers worden weggedragen. Die beelden zijn niet onafhankelijk te controleren. Volgens hem waren de meeste gewonden vrouwen en kinderen.\n\nDe leider van de hulporganisatie Nway Oo Yaung Chi Foundation, die ontheemden in kampen helpt, komt uit op 21 doden, onder wie vijf kinderen, en meer dan veertig gewonden. Na de komst van de hulpverleners viel volgens hem nog een tweede bom.\n\nZaterdag werd ook een markt in Mrauk-U in de westelijke staat Rakhine getroffen door een luchtaanval. Daarbij kwamen volgens getuigen negen mensen om. Hla Maung Oo van een lokale uitvaartorganisatie bevestigt dat aantal. De 62-jarige Hla Than Aung trok zijn 17-jarige dochter uit het puin, maar zij overleed voordat hij haar naar het ziekenhuis kon brengen. Het leger was niet bereikbaar voor commentaar op de aanvallen.\n\nDaarmee komt het aantal doden door bombardementen in drie dagen op ongeveer zestig. Donderdag kwamen volgens de Nationale Eenheidsregering (NUG), een zelfverklaarde regering in ballingschap, 29 mensen om in de regio Magway in het midden van het land. Het gaat om twintig burgers, onder wie vrouwen en kinderen, en negen leden van de pro-democratische People's Defence Forces. Een pro-militair Telegramkanaal meldde dat de aanval volgde op een tip dat strijders een ceremonie hielden na een training. Een leraar vertelde dat de bom viel op de plek waar ouders zich hadden verzameld om hun kinderen op te halen.\n\nDe aanvallen komen een week nadat het Internationaal Gerechtshof op 19 november oordeelde dat Myanmar genocide pleegde op de overwegend islamitische Rohingya tijdens het geweld in 2017 in Rakhine. Legerleider Min Aung Hlaing, die in 2021 de macht greep en dit jaar tot burgerpresident werd benoemd, zei volgens staatsmedia dat zijn regering \"ongepaste\" onderdelen van het vonnis niet zal naleven. Sinds de coup zijn volgens monitoringgroep ACLED in de burgeroorlog meer dan 100.000 doden gevallen, aan alle kanten samen.",
-   "published_at": "2026-11-28T14:11:27+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2126680371630592055"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2126699516858445977"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3502.jpg",
-    "credit": "AFP News Agency",
-    "credit_url": "https://x.com/AFP/status/2126680371630592055",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-28/item_5_154817.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-28/item_5_154817.jpg",
-    "duration_s": 32
-   },
-   "version": 2,
-   "written_at": "2026-11-28T15:44:34.625457+00:00"
-  },
-  {
-   "id": "c3495",
-   "headline": "Zirkzee weer in basis bij Man United; Mbeumo en Cunha op de bank",
-   "rubriek": "Sport",
-   "lead": "Joshua Zirkzee begint zaterdag opnieuw in de basis bij Manchester United. In het thuisduel met Brentford laat manager Mauricio Pochettino Bryan Mbeumo en Matheus Cunha op de bank beginnen.",
-   "body": "Pochettino houdt vast aan de Nederlandse spits. Naast Mbeumo en Cunha beginnen ook Matthijs de Ligt en Noussair Mazraoui als wisselspeler. Zirkzee speelt zijn twaalfde wedstrijd van het seizoen.\n\nVoor Pochettino is het de derde wedstrijd langs de lijn als manager van United. Na de uitduels met Liverpool in de Premier League en Sporting Portugal in de Champions League is het de eerste keer op Old Trafford. Net als in Lissabon geeft hij Zirkzee een basisplaats. Tegen Sporting stond de achtvoudig international voor het eerst in de basis. Hij maakte genoeg indruk om die plek te behouden.\n\nBij Brentford keert Sepp van den Berg terug in het hart van de defensie. De verdediger zat eerder deze maand voor het eerst bij de selectie van het Nederlands elftal. Hij wacht nog op zijn debuut.\n\nUnited heeft een overwinning nodig om de degradatiezone op doelsaldo te verlaten. De wedstrijd begon om 16.00 uur.\n\nTijdens het duel kwam United al dicht bij een doelpunt. Maguire trof de lat. Daarna gaf Dalot een voorzet op Fernandes, die zijn kopbal naast zag gaan.",
-   "published_at": "2026-11-28T14:08:32+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126679638801862789"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2126695341718216893"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2126694678170918936"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2126693453635416468"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3495.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/pochettino-houdt-vast-aan-zirkzee-en-passeert-mbeumo-en-cunha",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-28T15:29:01.928442+00:00"
-  },
-  {
-   "id": "c3489",
-   "headline": "Geweld in Tirana bij protest tegen premier Rama; betogers eisen aftreden",
-   "rubriek": "Buitenland",
-   "lead": "In de Albanese hoofdstad Tirana zijn zaterdag betogers en politie slaags geraakt. Duizenden mensen eisten bij een anti-regeringsprotest het aftreden van premier Edi Rama.",
-   "body": "Mensen uit het hele land reisden naar Tirana voor de manifestatie. Op het centrale Skanderbegplein scandeerden betogers 'Aftreden!'. Het protest viel samen met de 114e verjaardag van de Albanese onafhankelijkheid, een nationale feestdag.\n\nDe rellen braken uit toen demonstranten stenen gooiden en met stokken straatcamera's en ramen van overheidsgebouwen probeerden te vernielen. De politie zette traangas en waterkanonnen in om hen terug te dringen. Agenten hielden op de hoofdwegen ook voertuigcontroles. Volgens het ministerie van Volksgezondheid raakten acht mensen gewond, onder wie een agent en twee journalisten.\n\nDe betogers noemen hun ongenoegen breed. 'We hebben genoeg. Het leven is erg moeilijk geworden. We willen een verandering van het hele systeem', zei student Juna Vasili. Gepensioneerde Suzana Gjeta liep mee uit steun voor jongeren en voor mensen als zijzelf, die van 120 euro per maand moeten rondkomen. Ze hoopt dat het systeem verdwijnt, dat Rama vertrekt en dat de corruptie ophoudt.\n\nOok Albanezen uit het buitenland kwamen naar de hoofdstad. De 33-jarige Arian Lleshi, die in het Verenigd Koninkrijk woont, reisde speciaal voor het protest. Volgens hem voelen veel Albanezen zich als burgers zonder staat. De partijen die sinds de val van het communisme in de jaren negentig zijn ontstaan, vertegenwoordigen volgens hem niemand meer. Hij vindt dat zij plaats moeten maken voor een nieuwe generatie.\n\nHet protest hoort bij een reeks acties tegen de regering die eind mei begon. De aanleiding was verzet tegen een groot luxetoerismeproject aan de zuidkust van Albanië, gekoppeld aan een investeringsbedrijf dat is opgericht door Jared Kushner, schoonzoon van de Amerikaanse president Donald Trump. De beweging kreeg de naam Flamingo en kreeg in september steun van studentenprotesten.\n\nVeel van de protesten liepen uit op geweld. Toch vroegen de meeste demonstranten vooral om beter onderwijs en een hogere levensstandaard, de laatste tijd ook om het vertrek van Rama. Eind oktober voerde de regering boetes in tot 500.000 lek, ongeveer 5.573 euro, voor geweld, plundering of het verbergen van de eigen identiteit tijdens protesten.",
-   "published_at": "2026-11-28T14:05:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126678778977857939"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2126681631134249291"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3489.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-28T14:42:47.445004+00:00"
   }
  ]
 }
