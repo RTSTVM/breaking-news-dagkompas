@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-03T15:04:25.232098+00:00",
+ "generated": "2026-12-03T15:19:58.908434+00:00",
  "news": [
+  {
+   "id": "c7552",
+   "headline_nl": "Nvidia-topman Huang verhoord in openbare Senaatshearing over exportcontroles",
+   "summary_nl": "Nvidia-topman Jensen Huang wordt vandaag openlijk ondervraagd door de Senaatscommissie voor Banken over de exportcontroles op geavanceerde AI-technologie. Het verhoor volgt op een eerdere besloten ondervraging door het Huis van Afgevaardigden.",
+   "rubriek": "Tech",
+   "score": 6.2,
+   "verified_at": "2026-12-03T15:19:58.908434+00:00",
+   "posted_at": "2026-12-03T14:54:50+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128505860305363116"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128505045347909810"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128503303575163350"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128503231990886730"
+    }
+   ]
+  },
   {
    "id": "c7499",
    "headline_nl": "Hevige regen en wind overstromen meer dan 20.000 tenten in Gaza",
@@ -369,8 +396,8 @@
   },
   {
    "id": "c7294",
-   "headline_nl": "Bitcoin onder 53.000 dollar door quantumzorgen; 1,4 miljard dollar aan posities weg",
-   "summary_nl": "De bitcoinkoers is onder de 53.000 dollar gezakt door angst dat quantumcomputers cryptografie kunnen breken. Volgens CoinDesk zijn daarbij voor 1,4 miljard dollar aan gehefboomde posities gesloten.",
+   "headline_nl": "Bitcoin zakt onder 53.000 dollar naar laagste stand in ruim twee jaar",
+   "summary_nl": "De bitcoinkoers is naar het laagste niveau in ruim twee jaar gedaald na waarschuwingen over quantum- en AI-dreigingen voor encryptie. Beleggers hebben daardoor circa 1,4 miljard dollar aan posities verloren.",
    "rubriek": "Economie",
    "score": 5.2,
    "verified_at": "2026-12-03T10:39:33.122658+00:00",
@@ -603,8 +630,8 @@
   },
   {
    "id": "c7221",
-   "headline_nl": "Hack maakt cadeaukaarten van VVV, Bol en Hema niet bruikbaar",
-   "summary_nl": "Door een hack kunnen cadeaukaarten van VVV, Bol en Hema momenteel niet worden verzilverd. Het is nog niet duidelijk hoeveel klanten getroffen zijn.",
+   "headline_nl": "Hack maakt cadeaukaarten van VVV, Bol en Hema niet bruikbaar; tegoeden veilig",
+   "summary_nl": "Een hack maakt cadeaukaarten van VVV, Bol en Hema tijdelijk niet bruikbaar. Intersolve meldt dat de tegoeden zelf veilig zijn.",
    "rubriek": "Tech",
    "score": 6.45,
    "verified_at": "2026-12-03T09:37:16.665218+00:00",
@@ -621,6 +648,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2128431340504686800"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128504900841611386"
     }
    ]
   },
@@ -3341,25 +3372,6 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2128111894518956445"
-    }
-   ]
-  },
-  {
-   "id": "c6339",
-   "headline_nl": "Macron: Europa loopt achter op AI en moet meer investeren",
-   "summary_nl": "Frankrijks president Macron zegt in een interview met POLITICO dat Europa op het gebied van AI achterloopt. Hij pleit voor meer publieke en private investeringen.",
-   "rubriek": "Tech",
-   "score": 4.3,
-   "verified_at": "2026-12-02T17:06:58.045307+00:00",
-   "posted_at": "2026-12-02T10:54:04+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2128080250814828776"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128168700713009423"
     }
    ]
   }
