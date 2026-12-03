@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:35:17.370348+00:00",
+ "generated": "2026-12-03T08:50:46.118586+00:00",
  "news": [
   {
    "id": "c7187",
@@ -90,6 +90,25 @@
    ]
   },
   {
+   "id": "c7106",
+   "headline_nl": "Walmart benoemt Rohit Bhagat tot topman van Indiase webwinkel Flipkart",
+   "summary_nl": "Walmart heeft Rohit Bhagat aangesteld als CEO van Flipkart, om meer controle te krijgen over de verliesgevende Indiase e-commerceonderneming. Het is een poging om de koers van het bedrijf bij te sturen.",
+   "rubriek": "Economie",
+   "score": 3.8,
+   "verified_at": "2026-12-03T08:50:46.118586+00:00",
+   "posted_at": "2026-12-03T05:45:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128364901693342137"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128406217202520152"
+    }
+   ]
+  },
+  {
    "id": "c7082",
    "headline_nl": "BHP en Lundin Mining geven groen licht voor kopermijn in Argentinië",
    "summary_nl": "BHP Group en Lundin Mining hebben besloten hun gezamenlijke onderneming te laten bouwen aan een koper-goudmijn van 8,7 miljard dollar in Argentinië. Het project is een grote investering in de mijnbouwsector.",
@@ -105,6 +124,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2128364398192271730"
+    }
+   ]
+  },
+  {
+   "id": "c7086",
+   "headline_nl": "Joop Zoetemelk viert tachtigste verjaardag in theater",
+   "summary_nl": "Wielrenner Joop Zoetemelk heeft zijn tachtigste verjaardag gevierd in een theater. Hij werd daar door het publiek in het zonnetje gezet.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-03T08:50:46.118586+00:00",
+   "posted_at": "2026-12-03T05:11:28+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128356422551220724"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2128405622647312863"
     }
    ]
   },
@@ -669,8 +707,8 @@
   },
   {
    "id": "c6855",
-   "headline_nl": "NSA dringt aan op snellere upgrade van encryptie door AI-risico's",
-   "summary_nl": "De Amerikaanse inlichtingendienst NSA roept organisaties op hun encryptie sneller te moderniseren. Volgens de NSA maakt AI-ontdekking van kwetsbaarheden de beveiligingsrisico's groter.",
+   "headline_nl": "NSA dringt aan op snellere encryptie-upgrade; grote techbedrijven steunen oproep",
+   "summary_nl": "De NSA dringt aan op een snellere upgrade van encryptie vanwege de AI-risico's. Grote techbedrijven, waaronder Anthropic en Apple, steunen de oproep van de Amerikaanse regering om de werking van encryptie grondig te herzien.",
    "rubriek": "Tech",
    "score": 4.95,
    "verified_at": "2026-12-02T21:47:48.252589+00:00",
@@ -3290,52 +3328,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128019961025024333"
-    }
-   ]
-  },
-  {
-   "id": "c6132",
-   "headline_nl": "Uitkleed-apps vanaf vandaag verboden in EU, maar handhaving blijft onzeker",
-   "summary_nl": "Vanaf vandaag is het in de EU verboden om apps te gebruiken waarmee mensen worden uitgekleed. Experts waarschuwen dat het verbod weinig waard is zonder goede handhaving.",
-   "rubriek": "Tech",
-   "score": 5.8,
-   "verified_at": "2026-12-02T15:33:01.426802+00:00",
-   "posted_at": "2026-12-02T05:57:46+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2128005684495065169"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2128143896966295638"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128195147603042477"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128199452103987237"
-    }
-   ]
-  },
-  {
-   "id": "c6122",
-   "headline_nl": "Christa Pike mag ziekenboeg verlaten en weer contact met medegevangenen hebben",
-   "summary_nl": "De in de VS veroordeelde Christa Pike mag de ziekenboeg verlaten en weer omgaan met andere gevangenen. Het besluit volgt op eerdere beperkingen rond haar detentie.",
-   "rubriek": "Buitenland",
-   "score": 3.2,
-   "verified_at": "2026-12-02T08:01:00.102406+00:00",
-   "posted_at": "2026-12-02T05:41:32+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128001600866185659"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128032825085444305"
     }
    ]
   }
