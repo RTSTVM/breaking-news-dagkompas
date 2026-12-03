@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-03T16:22:35.413962+00:00",
+ "generated": "2026-12-03T16:38:26.299603+00:00",
  "news": [
+  {
+   "id": "c7620",
+   "headline_nl": "Lang verwachte Iron Man-game van EA verschijnt volgend jaar",
+   "summary_nl": "Electronic Arts heeft bevestigd dat de lang uitgestelde Iron Man-videogame volgend jaar verschijnt. Het spel was al geruime tijd in ontwikkeling.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.55,
+   "verified_at": "2026-12-03T16:38:26.299603+00:00",
+   "posted_at": "2026-12-03T16:05:50+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128521096941212129"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2128526271793840384"
+    }
+   ]
+  },
   {
    "id": "c7609",
    "headline_nl": "Victoria's Secret stopt met Adore Me na vier jaar",
@@ -87,8 +106,8 @@
   },
   {
    "id": "c7552",
-   "headline_nl": "Huang verhoord in Senaat; Tillis wil ook handelsminister Lutnick laten dagvaarden",
-   "summary_nl": "Nvidia-topman Jensen Huang wordt openbaar verhoord over exportcontroles en de zaak rond een verdachte Chinese spion. Senator Tillis vraagt de voorzitter om ook handelsminister Lutnick te dagvaarden.",
+   "headline_nl": "Huang erkent in Senaat dat Nvidia-chips illegaal in China terechtkwamen",
+   "summary_nl": "Nvidia-topman Jensen Huang heeft in de Senaat erkend dat Nvidia-chips via een systeembouwer naar China zijn gesmokkeld. Senator Tillis wil ook handelsminister Lutnick laten dagvaarden.",
    "rubriek": "Tech",
    "score": 6.2,
    "verified_at": "2026-12-03T15:19:58.908434+00:00",
@@ -170,6 +189,25 @@
    ]
   },
   {
+   "id": "c7468",
+   "headline_nl": "Aantal nieuwe werkloosheidsaanvragen in VS daalt naar laagste stand in 58 jaar",
+   "summary_nl": "In de vierde week van november dienden 181.000 mensen een nieuwe werkloosheidsuitkering aan in de VS, minder dan verwacht. Het is het laagste niveau in 58 jaar, terwijl het aantal doorlopende claims steeg.",
+   "rubriek": "Economie",
+   "score": 4.95,
+   "verified_at": "2026-12-03T16:38:26.299603+00:00",
+   "posted_at": "2026-12-03T13:43:49+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128485357931143459"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128523441280004325"
+    }
+   ]
+  },
+  {
    "id": "c7470",
    "headline_nl": "Lamine Yamal fit tot januari door spierblessure, seizoen voor hem voorbij",
    "summary_nl": "Barcelona-speler Lamine Yamal is volgens Fabrizio Romano door een spierblessure tot januari uitgeschakeld. Hij zou in 2026 niet meer in actie komen en pas in 2027 terugkeren.",
@@ -208,6 +246,10 @@
     {
      "name": "Kaitlan Collins",
      "url": "https://x.com/kaitlancollins/status/2128510299670262194"
+    },
+    {
+     "name": "Manu Raju",
+     "url": "https://x.com/mkraju/status/2128524498064519347"
     }
    ]
   },
@@ -372,6 +414,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128475211641110795"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128525952204320773"
     }
    ]
   },
@@ -3322,48 +3368,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128127876121719092"
-    }
-   ]
-  },
-  {
-   "id": "c6429",
-   "headline_nl": "Christopher Vivell verlengt contract als recruitmentdirecteur bij Manchester United",
-   "summary_nl": "Christopher Vivell heeft zijn contract als directeur recruitment bij Manchester United verlengd. Zijn functie verandert niet en het staat los van het vertrek van Jason Wilcox.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-02T14:30:03.383129+00:00",
-   "posted_at": "2026-12-02T12:26:23+00:00",
-   "sources": [
-    {
-     "name": "David Ornstein",
-     "url": "https://x.com/David_Ornstein/status/2128103482905477338"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2128129647074279602"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128133516957192301"
-    }
-   ]
-  },
-  {
-   "id": "c6418",
-   "headline_nl": "Braziliaanse economie krimpt met 0,4 procent in derde kwartaal",
-   "summary_nl": "Het bbp daalde in het derde kwartaal met 0,4 procent ten opzichte van het tweede kwartaal, meldt statistiekbureau IBGE. Het is de eerste krimp in meer dan vijf jaar, door hoge rentes die huishoudens en bedrijven drukken.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-02T13:58:40.978000+00:00",
-   "posted_at": "2026-12-02T12:20:10+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128101920573186387"
-    },
-    {
-     "name": "The Brazilian Report",
-     "url": "https://x.com/BrazilianReport/status/2128121778132197798"
     }
    ]
   }
