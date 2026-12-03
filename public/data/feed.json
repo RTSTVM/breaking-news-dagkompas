@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-03T20:33:12.738029+00:00",
+ "generated": "2026-12-03T20:48:41.157787+00:00",
  "news": [
+  {
+   "id": "c7843",
+   "headline_nl": "Trump tekent wet die vergunningen voor energieprojecten versnelt",
+   "summary_nl": "President Trump heeft een wet ondertekend die de vergunningsprocedures voor energieprojecten versnelt en milieubeoordelingen stroomlijnt. Volgens voorstanders maakt de wet de weg vrij voor nieuwe fossiele en hernieuwbare projecten.",
+   "rubriek": "Economie",
+   "score": 5.9,
+   "verified_at": "2026-12-03T20:48:41.157787+00:00",
+   "posted_at": "2026-12-03T20:20:26+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128587112257560978"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128586868107485255"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2128585168961073198"
+    }
+   ]
+  },
   {
    "id": "c7826",
    "headline_nl": "AFI kiest beste films en tv van 2026: Dune: Part Three en Cupertino in de top",
@@ -67,6 +90,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2128582875197174071"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128585758177144987"
     }
    ]
   },
@@ -595,6 +622,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2128521055707038007"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128588143096144194"
     }
    ]
   },
@@ -3393,33 +3424,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128174009216901136"
-    }
-   ]
-  },
-  {
-   "id": "c6697",
-   "headline_nl": "Heerenveen wint van amateurs De Treffers in KNVB-beker",
-   "summary_nl": "SC Heerenveen gaf in het Abe Lenstra Stadion weinig weg tegen amateurclub De Treffers. Na een 2-0 voorsprong gaat de club door naar de volgende ronde van de beker.",
-   "rubriek": "Sport",
-   "score": 5.25,
-   "verified_at": "2026-12-02T17:53:57.578834+00:00",
-   "posted_at": "2026-12-02T17:06:21+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128173941478895751"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128182969210638358"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128188902167200241"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128194254157566206"
     }
    ]
   }
