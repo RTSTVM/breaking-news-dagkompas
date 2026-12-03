@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:48:46.248667+00:00",
+ "generated": "2026-12-03T15:04:25.232098+00:00",
  "news": [
   {
    "id": "c7499",
@@ -97,6 +97,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128473648637858241"
+    }
+   ]
+  },
+  {
+   "id": "c7398",
+   "headline_nl": "El Niño officieel zwaarste ooit en duurt nog maanden",
+   "summary_nl": "De klimaatwaarnemers hebben officieel vastgesteld dat El Niño het zwaarste ooit is. Het verschijnsel zal volgens de verwachting nog maanden aanhouden.",
+   "rubriek": "Buitenland",
+   "score": 4.9,
+   "verified_at": "2026-12-03T15:04:25.232098+00:00",
+   "posted_at": "2026-12-03T12:21:22+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128464611334615297"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2128499537467633865"
     }
    ]
   },
@@ -410,6 +429,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128497512373686583"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128499058776170941"
     }
    ]
   },
@@ -3337,33 +3360,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128168700713009423"
-    }
-   ]
-  },
-  {
-   "id": "c6341",
-   "headline_nl": "Russische aanvallen in Oekraïne doden zeventien mensen; Duitse ambassade beschadigd",
-   "summary_nl": "Het dodental van de Russische aanvallen op Oekraïne is opgelopen tot zeventien, meldt de South China Morning Post. Bij de aanvallen is ook de Duitse ambassade in Kyiv geraakt.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-02T15:33:01.426802+00:00",
-   "posted_at": "2026-12-02T10:49:17+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128079049641677261"
-    },
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/ChristopherJM/status/2128147743751422077"
-    },
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/ChristopherJM/status/2128148906379002258"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2128166076798120204"
     }
    ]
   }
