@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-03T10:23:51.214365+00:00",
+ "generated": "2026-12-03T10:39:33.122658+00:00",
  "news": [
+  {
+   "id": "c7294",
+   "headline_nl": "Bitcoin zakt naar laagste stand sinds augustus 2024 na zorgen over quantumbestendige encryptie",
+   "summary_nl": "Bitcoin is gedaald tot circa 52.033 dollar, het laagste niveau sinds augustus 2024, en ether staat op een dieptepunt sinds april 2025. De daling volgt op uitspraken over de impact van AI op toekomstige cryptografie en zorgen over de beveiliging van digitale activa.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-03T10:39:33.122658+00:00",
+   "posted_at": "2026-12-03T10:13:30+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128432429811609682"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128437184009003254"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128436544880943511"
+    }
+   ]
+  },
   {
    "id": "c7281",
    "headline_nl": "Max Verstappen en Kelly Piquet verwachten tweede kind",
@@ -580,6 +603,10 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2128391157805900054"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128436617610162421"
     }
    ]
   },
@@ -3329,25 +3356,6 @@
     {
      "name": "NATO Spokesperson",
      "url": "https://x.com/NATOpress/status/2128039891804271009"
-    }
-   ]
-  },
-  {
-   "id": "c6162",
-   "headline_nl": "Verenigd Koninkrijk legt sancties op aan Russische ruimtevaartbedrijven",
-   "summary_nl": "Het Verenigd Koninkrijk heeft nieuwe sancties opgelegd die zich richten op Russische partijen in de ruimtevaart. Het doel is Moskou's antwoord op Starlink te dwarsbomen, een satellietsysteem voor militair gebruik.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-02T11:07:43.290405+00:00",
-   "posted_at": "2026-12-02T07:08:21+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128023450291671411"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2128079546398150723"
     }
    ]
   }
