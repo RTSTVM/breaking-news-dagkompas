@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:44:39.732150+00:00",
+ "generated": "2026-12-03T19:00:20.305761+00:00",
  "news": [
   {
    "id": "c7738",
@@ -63,6 +63,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2128538751525921277"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128562891964232013"
     }
    ]
   },
@@ -86,6 +90,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2128557621762232564"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2128561321126105237"
     }
    ]
   },
@@ -1621,6 +1629,29 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128381832164966875"
+    }
+   ]
+  },
+  {
+   "id": "c7114",
+   "headline_nl": "China wil regels tegen emotionele binding van mensen met robots",
+   "summary_nl": "Chinese autoriteiten werken volgens de Financial Times aan regels om te voorkomen dat mensen emotioneel afhankelijk worden van hun robots. De maatregelen moeten gebruikers beschermen tegen te sterke binding met AI-begeleiders.",
+   "rubriek": "Tech",
+   "score": 3.55,
+   "verified_at": "2026-12-03T19:00:20.305761+00:00",
+   "posted_at": "2026-12-03T06:06:03+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128370159085551907"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128399361331638456"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2128563854997143778"
     }
    ]
   },
@@ -3373,25 +3404,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2128247652298960996"
-    }
-   ]
-  },
-  {
-   "id": "c6581",
-   "headline_nl": "EU wil miljarden investeren in uitbreiding van het stroomnet",
-   "summary_nl": "De Europese Unie wil miljarden euro's steken in de uitbreiding van het stroomnet om verspilling tegen te gaan. Het plan moet de netcongestie in Europa verminderen.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-02T18:09:30.073238+00:00",
-   "posted_at": "2026-12-02T15:16:45+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128146357676360028"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128185962647724458"
     }
    ]
   }
