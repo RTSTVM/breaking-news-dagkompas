@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-03T11:26:13.395186+00:00",
+ "generated": "2026-12-03T11:41:43.104090+00:00",
  "news": [
+  {
+   "id": "c7352",
+   "headline_nl": "Britse overheid verbiedt losgeldbetalingen door publieke sector en kritieke infrastructuur",
+   "summary_nl": "De Britse regering verbiedt overheidsinstanties en andere kritieke infrastructuur om losgeld te betalen na ransomware-aanvallen. Met de maatregel wil Londen het voor criminelen minder aantrekkelijk maken om cyberaanvallen uit te voeren.",
+   "rubriek": "Tech",
+   "score": 5.95,
+   "verified_at": "2026-12-03T11:41:43.104090+00:00",
+   "posted_at": "2026-12-03T11:33:33+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2128452740334444707"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2128452574189621510"
+    }
+   ]
+  },
+  {
+   "id": "c7360",
+   "headline_nl": "Tientallen (oud-)voetballers vragen FIFA om inspraak in beslissingen",
+   "summary_nl": "Tientallen huidige en voormalige voetballers, onder wie Lineker en Drogba, hebben in een brief aan de FIFA gevraagd om inspraak. Het gaat om de wens van spelers om mee te praten over beslissingen binnen de wereldvoetbalbond.",
+   "rubriek": "Sport",
+   "score": 4.2,
+   "verified_at": "2026-12-03T11:41:43.104090+00:00",
+   "posted_at": "2026-12-03T11:31:34+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128452078238331134"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128453310894035333"
+    }
+   ]
+  },
   {
    "id": "c7338",
    "headline_nl": "Svitolina zorgt voor ophef met reactie op insinuatie over Sabalenka",
@@ -97,6 +135,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128437838471467375"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128452075595911431"
     }
    ]
   },
@@ -193,6 +235,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128423718426743235"
+    },
+    {
+     "name": "Erik van Haren",
+     "url": "https://x.com/ErikvHaren/status/2128452857288708381"
     }
    ]
   },
@@ -434,6 +480,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2128409285784633588"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2128451688352621016"
     }
    ]
   },
@@ -3298,60 +3348,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128156294724931599"
-    }
-   ]
-  },
-  {
-   "id": "c6255",
-   "headline_nl": "Israël ontruimt acht illegale buitenposten op Westelijke Jordaanoever",
-   "summary_nl": "Israëlische veiligheidsdiensten hebben tot nu toe acht illegale buitenposten ontruimd tijdens de operatie 'Milestone', die vannacht begon. De operatie wordt geleid door een gezamenlijke eenheid van politie, Shin Bet en leger tegen joods terrorisme en kolonistengeweld.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-02T09:49:54.494184+00:00",
-   "posted_at": "2026-12-02T09:15:09+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2128055359013023945"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128059138823368753"
-    },
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2128134878122107318"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2128174915207786508"
-    }
-   ]
-  },
-  {
-   "id": "c6242",
-   "headline_nl": "Eisenkot-regering: Arabische partijen stellen geen voorwaarden en zijn verdeeld over steun",
-   "summary_nl": "Arabische partijen stellen geen voorwaarden aan Eisenkot, maar zijn verdeeld over steun of onthouding bij de regeringsstemming. De Knesset-voorzitter is intussen tegen steun van de Arabische partijen.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-02T10:36:29.575924+00:00",
-   "posted_at": "2026-12-02T09:05:19+00:00",
-   "sources": [
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2128052882050027751"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2128071518542553295"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2128076050227728697"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128081875256168911"
     }
    ]
   }
