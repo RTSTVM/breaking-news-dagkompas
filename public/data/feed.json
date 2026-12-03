@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:29:02.817073+00:00",
+ "generated": "2026-12-03T18:44:39.732150+00:00",
  "news": [
   {
    "id": "c7738",
@@ -25,6 +25,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2128552148367736860"
+    }
+   ]
+  },
+  {
+   "id": "c7714",
+   "headline_nl": "Rechter zet streep door afschaffing IND-dwangsom voor late asielbeslissingen",
+   "summary_nl": "Een rechter heeft de afschaffing van de IND-dwangsom voor late asielbeslissingen tegengehouden. Eerder werd gewaarschuwd dat die afschaffing in strijd zou zijn met Europese regels.",
+   "rubriek": "Binnenland",
+   "score": 5.55,
+   "verified_at": "2026-12-03T18:44:39.732150+00:00",
+   "posted_at": "2026-12-03T17:33:26+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128543144547389698"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128556658586534008"
     }
    ]
   },
@@ -63,6 +82,10 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/NationAfrica/status/2128544463782056249"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2128557621762232564"
     }
    ]
   },
@@ -315,6 +338,25 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2128544259745759318"
+    }
+   ]
+  },
+  {
+   "id": "c7595",
+   "headline_nl": "Kettingbotsing met ruim 50 voertuigen bij Verona; twaalf gewonden",
+   "summary_nl": "Op de SS434 bij Verona is een grote kettingbotsing gebeurd met ruim vijftig voertuigen, waarbij twaalf mensen gewond raakten. Dichte mist en gladde wegen worden als oorzaak gezien.",
+   "rubriek": "Buitenland",
+   "score": 5.25,
+   "verified_at": "2026-12-03T18:44:39.732150+00:00",
+   "posted_at": "2026-12-03T15:47:59+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128516607060168839"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128556446761578845"
     }
    ]
   },
@@ -663,6 +705,33 @@
     {
      "name": "Eleanor Terrett",
      "url": "https://x.com/EleanorTerrett/status/2128542280747569522"
+    }
+   ]
+  },
+  {
+   "id": "c7416",
+   "headline_nl": "Crypto-bedrijven bereiden zich voor op post-quantum-tijdperk",
+   "summary_nl": "Topmannen van OKX en Binance roepen de cryptosector op nu al maatregelen te nemen tegen quantumcomputers. Volgens hen vormt de quantumdreiging voor netwerken als Bitcoin en Ethereum nog geen directe bedreiging.",
+   "rubriek": "Tech",
+   "score": 4.8,
+   "verified_at": "2026-12-03T18:44:39.732150+00:00",
+   "posted_at": "2026-12-03T12:32:54+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128467552867414276"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128467512560140566"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128520251935748368"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128556151058870611"
     }
    ]
   },
@@ -3323,75 +3392,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128185962647724458"
-    }
-   ]
-  },
-  {
-   "id": "c6564",
-   "headline_nl": "Verstappen rijdt eind januari 2027 de 24 Uur van Daytona",
-   "summary_nl": "Max Verstappen heeft bevestigd dat hij eind januari 2027 meedoet aan de 24 Uur van Daytona. Hij rijdt in de GTD Pro-klasse in een Mercedes-AMG GT3 met Dani Juncadella en Jules Gounon als teamgenoten.",
-   "rubriek": "Sport",
-   "score": 4.55,
-   "verified_at": "2026-12-02T15:33:01.426802+00:00",
-   "posted_at": "2026-12-02T15:04:48+00:00",
-   "sources": [
-    {
-     "name": "Erik van Haren",
-     "url": "https://x.com/ErikvHaren/status/2128143349123060137"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128146359643492841"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2128145539568906433"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2128150798479548852"
-    }
-   ]
-  },
-  {
-   "id": "c6561",
-   "headline_nl": "Alpaca krijgt FINRA-goedkeuring voor bewaren en clearen van tokenized aandelen",
-   "summary_nl": "Brokerbedrijf Alpaca heeft toestemming van de Amerikaanse toezichthouder FINRA gekregen om tokenized aandelen rechtstreeks te bewaren en te clearen. Het bedrijf houdt al de onderliggende aandelen achter meer dan 90 procent van de Amerikaanse tokenized aandelen.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-02T15:48:39.812109+00:00",
-   "posted_at": "2026-12-02T15:02:50+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2128142855172690036"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2128151243491319844"
-    }
-   ]
-  },
-  {
-   "id": "c6558",
-   "headline_nl": "Ford roept 704.000 SUV's terug na koolmonoxidelekken en twee doden",
-   "summary_nl": "Ford roept in de VS 704.000 SUV's terug vanwege lekkende koolmonoxide die al tot twee doden leidde. Het gaat om voertuigen die op de Amerikaanse markt zijn verkocht.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-02T16:04:26.285996+00:00",
-   "posted_at": "2026-12-02T15:02:35+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128142793629450698"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128153507240763897"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2128242440834269538"
     }
    ]
   }
