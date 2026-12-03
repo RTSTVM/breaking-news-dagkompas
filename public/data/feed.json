@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-03T07:48:29.534366+00:00",
+ "generated": "2026-12-03T08:04:09.156464+00:00",
  "news": [
+  {
+   "id": "c7187",
+   "headline_nl": "Lavreysen domineert Sprint Cup in Rotterdam; Deens duo ontkomt aan hachelijk moment",
+   "summary_nl": "Harrie Lavreysen heeft de macht gegrepen in de Sprint Cup in Rotterdam. Het Deense duo Aagard en Malmberg overleefde een gevaarlijk moment tijdens de koers.",
+   "rubriek": "Sport",
+   "score": 3.55,
+   "verified_at": "2026-12-03T08:04:09.156464+00:00",
+   "posted_at": "2026-12-03T07:38:04+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128396057335775304"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128393313438827007"
+    }
+   ]
+  },
+  {
+   "id": "c7141",
+   "headline_nl": "Safran koopt nachtzichtbrillenmaker Theon International voor 4 miljard dollar",
+   "summary_nl": "Het Franse Safran neemt de nachtzichtbrillenmaker Theon International over voor circa 3,7 miljard euro. De deal past in een Europese trend van defensiebedrijven die via overnames groeien.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-12-03T08:04:09.156464+00:00",
+   "posted_at": "2026-12-03T06:35:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128377475977642493"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128393950394245320"
+    }
+   ]
+  },
   {
    "id": "c7119",
    "headline_nl": "Seedorf en Memphis houden Corinthians veilig; Ziyech en Botafogo degraderen",
@@ -2196,6 +2234,10 @@
     {
      "name": "Wu Blockchain (Colin Wu)",
      "url": "https://x.com/WuBlockchain/status/2128363709257187349"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128395097150570630"
     }
    ]
   },
@@ -3306,44 +3348,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128060378055852268"
-    }
-   ]
-  },
-  {
-   "id": "c6028",
-   "headline_nl": "Warren Buffett overleden op 96-jarige leeftijd",
-   "summary_nl": "Investeringslegende Warren Buffett, die van het failliete textielbedrijf Berkshire Hathaway een van de grootste beleggingsconglomeraten maakte, is overleden. Zakenleiders wereldwijd reageren met lof voor zijn inzicht en integriteit.",
-   "rubriek": "Economie",
-   "score": 6.85,
-   "verified_at": "2026-12-02T02:07:02.268585+00:00",
-   "posted_at": "2026-12-02T01:40:45+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127941005966004577"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2127944440803406079"
-    }
-   ]
-  },
-  {
-   "id": "c6037",
-   "headline_nl": "Aziatische beurzen herstellen nu de vraag naar AI-chips terugkeert",
-   "summary_nl": "Aziatische aandelen stijgen weer nu de vraag naar AI-gerelateerde producten herleeft. Het bericht komt van de Financial Times.",
-   "rubriek": "Economie",
-   "score": 4.75,
-   "verified_at": "2026-12-02T02:38:04.743476+00:00",
-   "posted_at": "2026-12-02T01:40:08+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2127940849023479956"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2127950487844508079"
     }
    ]
   }
