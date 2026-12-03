@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:41:51.335137+00:00",
+ "generated": "2026-12-03T17:57:51.393648+00:00",
  "news": [
   {
    "id": "c7702",
@@ -17,6 +17,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2128538751525921277"
+    }
+   ]
+  },
+  {
+   "id": "c7691",
+   "headline_nl": "Ethiopisch parlement kiest voor presidentieel systeem met termijnbeperking",
+   "summary_nl": "Het Ethiopische parlement heeft een grondwetswijziging goedgekeurd die het parlementaire systeem vervangt door een presidentieel stelsel. Het staatshoofd krijgt maximaal twee termijnen.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-03T17:57:51.393648+00:00",
+   "posted_at": "2026-12-03T17:15:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128538548831650242"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2128544463782056249"
     }
    ]
   },
@@ -63,6 +82,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128541429873926275"
+    }
+   ]
+  },
+  {
+   "id": "c7668",
+   "headline_nl": "Trump steunt Pentagon-chef Hegseth en ontkent rapport over andere kandidaten",
+   "summary_nl": "President Trump heeft zijn Pentagon-chef Pete Hegseth gesteund. Hij ontkende een bericht dat hij naar andere kandidaten voor de functie zou kijken.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-03T17:57:51.393648+00:00",
+   "posted_at": "2026-12-03T16:50:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128532256884953302"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2128546065284559162"
     }
    ]
   },
@@ -227,6 +265,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2128521118906761584"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128544259745759318"
     }
    ]
   },
@@ -338,6 +380,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128528478827950263"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128544577145471151"
     }
    ]
   },
@@ -846,6 +892,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128452075595911431"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128544636922671543"
     }
    ]
   },
@@ -3334,56 +3384,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128159799061733883"
-    }
-   ]
-  },
-  {
-   "id": "c6552",
-   "headline_nl": "Stand van zaken in het Congres over de federale filmsubsidie",
-   "summary_nl": "Een overzicht laat zien hoe het er in het Amerikaanse Congres voor staat met de federale filmincentive. Die regeling moet productie in de VS stimuleren.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.15,
-   "verified_at": "2026-12-02T21:16:44.568672+00:00",
-   "posted_at": "2026-12-02T14:38:24+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128136706146849207"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128185042010554510"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2128204146570609024"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128202434673873368"
-    }
-   ]
-  },
-  {
-   "id": "c6525",
-   "headline_nl": "Jetten omhelst Franse president Macron op AI-top in Parijs",
-   "summary_nl": "Premier Jetten is op de AI-top in Parijs hartelijk ontvangen door de Franse president Macron. De top gaat over de ontwikkeling van kunstmatige intelligentie in Europa.",
-   "rubriek": "Buitenland",
-   "score": 4.35,
-   "verified_at": "2026-12-02T15:17:06.465192+00:00",
-   "posted_at": "2026-12-02T14:31:29+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128134965137178826"
-    },
-    {
-     "name": "Rob Jetten (minister-president)",
-     "url": "https://x.com/MinPres/status/2128136924854444138"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128140542500618411"
     }
    ]
   }
