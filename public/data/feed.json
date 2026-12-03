@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-03T19:46:57.502998+00:00",
+ "generated": "2026-12-03T20:02:29.645562+00:00",
  "news": [
+  {
+   "id": "c7798",
+   "headline_nl": "Trump gaat wet voor snellere vergunningen energieprojecten tekenen",
+   "summary_nl": "President Trump zet zijn handtekening onder een wet die vergunningsprocedures voor energieprojecten versnelt en milieubeoordelingen stroomlijnt. De wet moet vooral de bouw van energie-infrastructuur sneller mogelijk maken.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-03T20:02:29.645562+00:00",
+   "posted_at": "2026-12-03T19:16:52+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128569175006212591"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128572817796898942"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2128579601190555800"
+    }
+   ]
+  },
   {
    "id": "c7795",
    "headline_nl": "Syrische marinechef gedood bij Saudische oefening, zegt Syrië",
@@ -40,6 +63,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2128564970698813639"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128577280477642987"
     }
    ]
   },
@@ -656,6 +683,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128492356328472620"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2128580179752575271"
     }
    ]
   },
@@ -763,6 +794,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128573463627526316"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128576801954034102"
     }
    ]
   },
@@ -1572,6 +1607,25 @@
    ]
   },
   {
+   "id": "c7208",
+   "headline_nl": "Onlusten in Papoea doden minstens 38 mensen volgens Amnesty International",
+   "summary_nl": "Onlusten rond de onafhankelijkheidsambities van Papoea hebben deze week volgens Amnesty International minstens 38 mensen gedood. De nationale mensenrechtencommissie roept op tot terughoudendheid, terwijl bedrijven verstoord raken en Pertamina personeel weghaalt.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-03T20:02:29.645562+00:00",
+   "posted_at": "2026-12-03T08:22:58+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128404612822516115"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2128580051159388370"
+    }
+   ]
+  },
+  {
    "id": "c7211",
    "headline_nl": "Voortvluchtige Youssef Masoudi gearresteerd; broer Samir nog gezocht",
    "summary_nl": "De Federale Politie heeft de voortvluchtige Youssef Masoudi opgepakt. Zijn broer Samir Masoudi wordt nog actief gezocht.",
@@ -2150,6 +2204,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128409219829264786"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128580102665498756"
     }
    ]
   },
@@ -3362,52 +3420,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2128224124543848575"
-    }
-   ]
-  },
-  {
-   "id": "c6655",
-   "headline_nl": "Nominaties voor de Spirit Awards 2027 bekendgemaakt",
-   "summary_nl": "De nominaties voor de Spirit Awards zijn bekendgemaakt, met films als Club Kid, The Invite, Josephine en Queen At Sea in de race voor de beste film. De prijzen worden later uitgereikt.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.2,
-   "verified_at": "2026-12-02T16:51:31.998415+00:00",
-   "posted_at": "2026-12-02T16:15:32+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2128162148035747901"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128161151796265242"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2128166649882882346"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128171440172077159"
-    }
-   ]
-  },
-  {
-   "id": "c6616",
-   "headline_nl": "Zelensky bezoekt commandoposten op het front bij Zaporizhzhia",
-   "summary_nl": "Oekraïense president Zelensky heeft commandoposten aan het Zaporizhzhia-front bezocht en meldt er gevechtswinst. Het bezoek komt op een moment dat Rusland de druk op dit front opvoert.",
-   "rubriek": "Buitenland",
-   "score": 4.8,
-   "verified_at": "2026-12-02T17:06:58.045307+00:00",
-   "posted_at": "2026-12-02T16:07:30+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128159130468647138"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128172470112780779"
     }
    ]
   }
