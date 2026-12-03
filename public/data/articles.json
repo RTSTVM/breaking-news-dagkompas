@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:32:37.897391+00:00",
+ "generated": "2026-12-03T17:37:55.326864+00:00",
  "articles": [
   {
    "id": "c7702",
@@ -84,6 +84,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T17:32:04.550512+00:00"
+  },
+  {
+   "id": "c7634",
+   "headline": "YouTube TV verhoogt prijs van basisabonnement",
+   "rubriek": "Tech",
+   "lead": "YouTube TV maakt het basisabonnement duurder. De prijs gaat van 82,99 naar 89,99 dollar per maand. Het bedrijf wijst op gestegen kosten voor content.",
+   "body": "Het basispakket van de streamingdienst van Google stijgt met 7 dollar per maand. Het pakket bevat meer dan 100 zenders met nieuws, entertainment en sport. Abonnees krijgen donderdag bericht over de verhoging.\n\nVolgens een woordvoerder van YouTube moet de hogere prijs de stijgende kosten van content opvangen. Ook wil het bedrijf blijven investeren in betrouwbaarheid en nieuwe functies. Het afgelopen jaar voegde YouTube TV functies toe waar veel om was gevraagd, zoals een eigen multiview. Ook kwam er meer sport bij, met NBCSN en ESPN Unlimited.\n\nDe andere abonnementen blijven vooralsnog even duur. Het gaat om pakketten per genre, zoals Entertainment vanaf 54,99 dollar en Sports + News vanaf 71,99 dollar. Abonnees kunnen volgens YouTube op elk moment overstappen naar een goedkoper pakket dat beter bij hun kijkgedrag past.\n\nHet is de derde verhoging sinds maart 2023. Toen kostte het basispakket nog 64,99 dollar. YouTube TV groeide uit tot de grootste internettelevisiedienst van de Verenigde Staten, met meer dan 10 miljoen abonnees. De dienst startte in 2017. Die omvang gebruikte het bedrijf in onderhandelingen met zenders: in 2025 verdwenen zenders van TelevisaUnivision en Disney lange tijd van het platform. NBCUniversal en Fox bereikten op het laatste moment alsnog een akkoord.\n\nDe concurrentie is duurder. Het basispakket van Hulu + Live TV kost 98,99 dollar en dat van DirecTV begint bij 94,99 dollar. Grootste tv-aanbieder van het land blijft Charter Communications, met 13,8 miljoen videoklanten.",
+   "published_at": "2026-12-03T16:30:02+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128527187427078281"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128538088016318598"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2128536078844137678"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7634.jpg",
+    "credit": "The Hollywood Reporter",
+    "credit_url": "https://www.hollywoodreporter.com/business/business-news/youtube-tv-hikes-price-of-base-plan-1236767793/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T17:37:55.316185+00:00"
   },
   {
    "id": "c7636",
@@ -17610,34 +17642,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-28T22:08:41.202947+00:00"
-  },
-  {
-   "id": "c3675",
-   "headline": "Trump: SEC wil gebruik van term 'super intelligence' verplicht maken",
-   "rubriek": "Tech",
-   "lead": "President Donald Trump zegt dat de Amerikaanse beurswaakhond SEC overweegt om het gebruik van de term 'super intelligence' verplicht te stellen. Daarmee zet hij zijn pogingen voort om kunstmatige intelligentie een nieuwe naam te geven.",
-   "body": "Volgens Trump is de Securities and Exchange Commission van plan om bedrijven te verplichten de term 'super intelligence' te gebruiken. De president wil zo de benaming van AI-technologie veranderen. Het is niet de eerste keer dat hij zich hiervoor inzet: hij zet zijn eerdere pogingen om AI te herdopen opnieuw voort.\n\nDe Telegraaf vat zijn plan samen als een wens om de term AI te schrappen. Bedrijven zouden in plaats daarvan 'super intelligence' moeten zeggen.",
-   "published_at": "2026-11-28T21:25:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2126789511577231488"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126966448245309697"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Tara Winstead",
-    "credit_url": "https://www.pexels.com/@tara-winstead",
-    "pexels_id": 8386440,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-29T09:19:48.850093+00:00"
   }
  ]
 }
