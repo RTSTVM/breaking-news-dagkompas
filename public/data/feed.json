@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-03T06:46:46.227762+00:00",
+ "generated": "2026-12-03T07:01:46.730535+00:00",
  "news": [
+  {
+   "id": "c7119",
+   "headline_nl": "Seedorf en Memphis houden Corinthians veilig; Ziyech en Botafogo degraderen",
+   "summary_nl": "Corinthians van Seedorf en Memphis Depay is veilig in de Braziliaanse competitie, terwijl Botafogo met Ziyech degradeert. Het gaat om de afsluiting van het seizoen in de Braziliaanse hoogste klasse.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-03T07:01:46.730535+00:00",
+   "posted_at": "2026-12-03T06:11:04+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128371419700433136"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128374728012206117"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128377771143700568"
+    }
+   ]
+  },
   {
    "id": "c7082",
    "headline_nl": "BHP en Lundin Mining geven groen licht voor kopermijn in Argentinië",
@@ -465,6 +488,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2128252179773341721"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128379147483271432"
     }
    ]
   },
@@ -3313,25 +3340,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128016757348548852"
-    }
-   ]
-  },
-  {
-   "id": "c5985",
-   "headline_nl": "Poolse straaljagers onderscheppen Russisch verkenningsvliegtuig boven de Oostzee",
-   "summary_nl": "Twee Poolse jachtvliegtuigen onderschepten een Russische Il-20 ongeveer 50 kilometer ten noorden van Ustka. Het Russische toestel keerde terug zonder het Poolse luchtruim te schenden.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-02T07:45:29.037315+00:00",
-   "posted_at": "2026-12-01T23:42:55+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2127911351146209632"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128029459152355817"
     }
    ]
   }
