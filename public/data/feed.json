@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:45:44.626193+00:00",
+ "generated": "2026-12-03T14:01:15.006635+00:00",
  "news": [
   {
    "id": "c7417",
@@ -262,8 +262,8 @@
   },
   {
    "id": "c7294",
-   "headline_nl": "Bitcoin zakt naar laagste stand sinds augustus 2024 na zorgen over quantumbestendige encryptie",
-   "summary_nl": "Bitcoin is gedaald tot circa 52.033 dollar, het laagste niveau sinds augustus 2024, en ether staat op een dieptepunt sinds april 2025. De daling volgt op uitspraken over de impact van AI op toekomstige cryptografie en zorgen over de beveiliging van digitale activa.",
+   "headline_nl": "Bitcoin keldert 13% na oproep tot snellere encryptie-upgrade door inlichtingendiensten",
+   "summary_nl": "Bitcoin is op donderdag met 13 procent gedaald nadat inlichtingendiensten en techbedrijven om een upgrade van de beveiligingsinfrastructuur vroegen. Ook Ether, XRP en Solana verloren fors, en obligaties profiteerden van de vlucht naar veilige beleggingen.",
    "rubriek": "Economie",
    "score": 5.2,
    "verified_at": "2026-12-03T10:39:33.122658+00:00",
@@ -529,6 +529,29 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128429068487933972"
+    }
+   ]
+  },
+  {
+   "id": "c7186",
+   "headline_nl": "Nvidia-topjurist spreekt verklaringen van Huang tegen, zeggen Amerikaanse wetgevers",
+   "summary_nl": "Volgens Amerikaanse wetgevers heeft de hoogste jurist van Nvidia eerdere uitspraken van CEO Jensen Huang tegengesproken. Huang werd intussen als een held ontvangen op een bedrijfsevenement in Washington.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-03T14:01:15.006635+00:00",
+   "posted_at": "2026-12-03T07:40:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128393838553137200"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128447275059859841"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2128482711257968706"
     }
    ]
   },
@@ -3329,29 +3352,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2128096346305376609"
-    }
-   ]
-  },
-  {
-   "id": "c6323",
-   "headline_nl": "Berlinale opent editie 2027 met AI-rechtbankthriller 'Zoma' met Leonie Benesch",
-   "summary_nl": "Het Filmfestival van Berlijn opent zijn editie van 2027 met 'Zoma', een rechtbankdrama over een AI-app die als eigen getuige wil optreden. Hoofdrolspeelster is Leonie Benesch.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-02T10:36:29.575924+00:00",
-   "posted_at": "2026-12-02T10:15:15+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2128070483900031362"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2128072003697402184"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128070737122746480"
     }
    ]
   }
