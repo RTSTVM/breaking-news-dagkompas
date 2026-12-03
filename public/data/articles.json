@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:27:11.527695+00:00",
+ "generated": "2026-12-03T13:32:39.358295+00:00",
  "articles": [
   {
    "id": "c7417",
@@ -56,6 +56,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T11:47:36.711217+00:00"
+  },
+  {
+   "id": "c7359",
+   "headline": "Hershey koopt proteïnereepmaker Built voor 2,8 miljard dollar",
+   "rubriek": "Economie",
+   "lead": "Snoepgigant Hershey neemt proteïnereepmaker Built over voor 2,8 miljard dollar in contanten. Het bedrijf speelt in op de groeiende vraag naar eiwitrijke en functionele snacks.",
+   "body": "Hershey maakte donderdag bekend dat het Built koopt, het merk achter de gelijknamige proteïnerepen. De overname gaat helemaal in contanten. Volgens de verwachting is de deal in het eerste kwartaal van 2027 rond.\n\nBuilt hoort straks bij de reepmerken van Hershey, waar al One Brands en Fulfil toe behoren. Ook de drankenmerk Spylt, een kant-en-klaar drankje, zit bij Built Brands.\n\nBuilt begon in 2018 in een kleine garage in Utah. Inmiddels liggen de repen online en in winkels als Costco en CVS. Medeoprichter en topman Nick Greer kocht een paar jaar na de start zijn zakenpartner uit.\n\nVoedingsbedrijven schudden hun portefeuilles al langer op en doen overnames, omdat consumenten steeds vaker gezondere producten zoeken. Proteïnerepen zijn daarbij een geliefd doelwit. Zowel voedselbedrijven als investeringsmaatschappijen sluiten deals, mede door de sterke vraag van gebruikers van afslankmedicijnen en andere gezondheidsbewuste consumenten.\n\nVorig jaar nam Hershey al popcornmaker LesserEvil over voor ongeveer 750 miljoen dollar. In oktober meldde het bedrijf over het derde kwartaal een stijging van de netto-omzet. Tegelijk waarschuwde Hershey dat hoge inflatie en hoge rentes de uitgaven aan snoep rond Halloween konden drukken.",
+   "published_at": "2026-12-03T11:32:10+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2128452226960003150"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128475211641110795"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7359.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/03/hershey-to-buy-protein-bar-maker-built-for-2point8-billion.html?taid=6b1168a2fd215700010015db&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T13:32:24.659650+00:00"
   },
   {
    "id": "c7360",
@@ -348,6 +376,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T10:44:57.681679+00:00"
+  },
+  {
+   "id": "c7295",
+   "headline": "Solana wil in maart 2027 quantumbestendige beveiliging invoeren",
+   "rubriek": "Tech",
+   "lead": "Solana wil op 31 maart 2027 quantumbestendige bescherming van tegoeden invoeren op de eigen blockchain. De upgrade van de beveiliging voor validators moet eind 2027 volgen.",
+   "body": "De Solana Foundation heeft een routekaart gepresenteerd voor beveiliging tegen quantumcomputers. Gebruikers kunnen vooraf back-upsleutels registreren die beschermd zijn met quantumbestendige handtekeningen. Dat moet gebeuren voordat de huidige cryptografie kan worden gekraakt.\n\nHet plan werkt met meerdere quantumbestendige handtekeningmethoden. Is een van die methoden gekraakt, dan kan het netwerk overstappen op een andere. Gebruikers kunnen hun herstelsleutels dus alvast laten vastleggen.\n\nVoor de beveiliging van de validators geldt een latere deadline. De upgrade van het consensusmechanisme staat gepland voor eind 2027. Ontwikkelaar Anza werkt aan Quantumglow. Dat systeem moet de huidige handtekeningen op basis van elliptische krommen in de consensus vervangen door alternatieven op basis van hashfuncties.\n\nSolana meldt dat quantumbestendige handtekeningen in een test in oktober 18.500 transacties per seconde haalden. Volgens het platform zijn bestaande tegoeden nog veilig tegen bekende aanvallen. Gebruikers hoeven daarom nu niets te doen.",
+   "published_at": "2026-12-03T10:11:20+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128431886640816484"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128477138798129364"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/30547566/pexels-photo-30547566.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Pachon in Motion",
+    "credit_url": "https://www.pexels.com/@pachon-in-motion-426015731",
+    "pexels_id": 30547566,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T13:32:39.345119+00:00"
   },
   {
    "id": "c7297",
@@ -17622,66 +17678,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-28T17:01:38.621914+00:00"
-  },
-  {
-   "id": "c3432",
-   "headline": "Ajax traint voor Klassieker tegen Feyenoord voor volle 'rode' tribunes",
-   "rubriek": "Sport",
-   "lead": "Ajax heeft een dag voor de Klassieker tegen Feyenoord zijn laatste training afgewerkt. Op de tribunes zaten volop supporters, die het stadion rood kleurden.",
-   "body": "De selectie van Ajax trainde ter voorbereiding op de topper tegen Feyenoord. Het was de laatste training voor de wedstrijd. De tribunes waren afgeladen met 'rode' toeschouwers.\n\nVan de training zijn beelden gemaakt. Daarop is te zien hoe Ajax zich een dag voor De Klassieker voorbereidt.",
-   "published_at": "2026-11-28T12:11:09+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126650097039442125"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2126652756664676842"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3432.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/voetbal/6418099/ajax-traint-dag-voor-klassieker-voor-afgeladen-rode-tribunes.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-28T12:39:57.736146+00:00"
-  },
-  {
-   "id": "c3425",
-   "headline": "A12 bij Den Haag weer open na blokkade door klimaatactivisten",
-   "rubriek": "Binnenland",
-   "lead": "De A12 bij Den Haag is weer vrijgegeven na een blokkade door klimaatactivisten van Extinction Rebellion. Het verkeer richting Voorburg stond eerder volledig stil.",
-   "body": "Klimaatactivisten blokkeerden zaterdag de A12 bij Den Haag. De weg richting Voorburg was afgesloten, waardoor het verkeer niet verder kon.\n\nDe politie begon rond 12.00 uur met het wegslepen van demonstranten. Rond 13.20 uur meldde de gemeente Den Haag dat de weg weer was vrijgegeven.\n\nVolgens een verslaggever van persbureau ANP gebruikten sommige demonstranten auto's om de weg te versperren. De politie heeft die auto's verwijderd. De bestuurder van een van de voertuigen is aangehouden en zijn rijbewijs wordt ingevorderd.\n\nOnder de demonstranten zat ook een hoogleraar experimentele natuurkunde van de Universiteit Leiden. Hij droeg een toga.",
-   "published_at": "2026-11-28T11:48:38+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126644431277219940"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2126658945800437977"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3425.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/binnenland/6418103/a12-bij-den-haag-weer-vrijgegeven-na-blokkade-door-extinction-rebellion.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-28/item_3_131702.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-28/item_3_131702.jpg",
-    "duration_s": 32
-   },
-   "version": 2,
-   "written_at": "2026-11-28T12:55:24.840327+00:00"
   }
  ]
 }

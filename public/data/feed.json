@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:15:07.193620+00:00",
+ "generated": "2026-12-03T13:30:07.695232+00:00",
  "news": [
   {
    "id": "c7417",
@@ -36,6 +36,25 @@
     {
      "name": "BleepingComputer",
      "url": "https://x.com/BleepinComputer/status/2128452574189621510"
+    }
+   ]
+  },
+  {
+   "id": "c7359",
+   "headline_nl": "Hershey koopt proteïnereepmaker Built voor 2,8 miljard dollar",
+   "summary_nl": "Snoepfabrikant Hershey neemt eiwitreepjesmerk Built over voor 2,8 miljard dollar in contanten. Hershey speelt daarmee in op de grote vraag naar eiwitrijke producten in de Verenigde Staten.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-03T13:30:07.695232+00:00",
+   "posted_at": "2026-12-03T11:32:10+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2128452226960003150"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128475211641110795"
     }
    ]
   },
@@ -246,6 +265,25 @@
    ]
   },
   {
+   "id": "c7295",
+   "headline_nl": "Solana wil in maart 2027 quantumbestendige beveiliging invoeren",
+   "summary_nl": "Het blockchainplatform Solana streeft ernaar om in maart 2027 quantumbestendige beveiliging te introduceren. Validators volgen eind 2027.",
+   "rubriek": "Tech",
+   "score": 3.35,
+   "verified_at": "2026-12-03T13:30:07.695232+00:00",
+   "posted_at": "2026-12-03T10:11:20+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128431886640816484"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128477138798129364"
+    }
+   ]
+  },
+  {
    "id": "c7297",
    "headline_nl": "Aandelenfutures gemengd in afwachting van verhoor Nvidia-topman Huang",
    "summary_nl": "Beleggers houden de futures op Amerikaanse aandelen in de gaten voor het verhoor van Nvidia-topman Huang. De markt reageert voorzichtig op het nieuws.",
@@ -270,8 +308,8 @@
   },
   {
    "id": "c7268",
-   "headline_nl": "EU-landen komen overeen visumregels voor Russische toeristen en sporters aan te scherpen",
-   "summary_nl": "De Europese Unie heeft afgesproken het aantal visa voor Russische toeristen, atleten en sportteams te beperken. De maatregel is een reactie op de escalerende Russische aanvallen op Oekraïne en hybride activiteiten in de EU.",
+   "headline_nl": "EU-landen komen met acht stappen om Schengen-visa voor Russen in te perken",
+   "summary_nl": "EU-landen hebben acht maatregelen afgesproken om visa voor Russen binnen het Schengengebied verder te beperken. Irish minister Jim O'Callaghan zegt dat de EU meer moet en kan doen in het vijfde jaar van het conflict.",
    "rubriek": "Buitenland",
    "score": 5.15,
    "verified_at": "2026-12-03T12:12:50.259959+00:00",
@@ -288,6 +326,10 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2128458429874266553"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2128475762088960506"
     }
    ]
   },
@@ -3302,52 +3344,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128110404647715152"
-    }
-   ]
-  },
-  {
-   "id": "c6293",
-   "headline_nl": "Rubio waarschuwt dat oorlog in Oekraïne kan uitwaaieren naar andere landen",
-   "summary_nl": "Amerikaans minister Rubio waarschuwt dat de oorlog in Oekraïne dreigt te 'metastaseren' naar andere landen. Hij sprak hierover tijdens zijn recente uitlatingen over het conflict.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-02T10:36:29.575924+00:00",
-   "posted_at": "2026-12-02T10:06:17+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2128068226672218594"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128070462072557941"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128077369818988591"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128136776418247055"
-    }
-   ]
-  },
-  {
-   "id": "c6300",
-   "headline_nl": "Binance stuurt juridische waarschuwingen via Bitcoin-blockchain naar hackers",
-   "summary_nl": "Binance heeft via de Bitcoin-blockchain juridische kennisgevingen gestuurd naar meer dan 23.000 adressen, gekoppeld aan de hack van 6,3 miljard dollar. Ontvangers hebben veertien dagen om te reageren of een beëdigde verklaring in te dienen.",
-   "rubriek": "Tech",
-   "score": 4.9,
-   "verified_at": "2026-12-02T17:53:57.578834+00:00",
-   "posted_at": "2026-12-02T10:03:29+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2128067520397517229"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2128181716766409074"
     }
    ]
   }
