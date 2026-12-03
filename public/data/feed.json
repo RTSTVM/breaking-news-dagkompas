@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-03T10:39:33.122658+00:00",
+ "generated": "2026-12-03T10:55:03.389669+00:00",
  "news": [
+  {
+   "id": "c7310",
+   "headline_nl": "Maureen Koster en Diane van Es maken marathondebuut in Rotterdam",
+   "summary_nl": "De Nederlandse toplopers Maureen Koster en Diane van Es debuteren op de marathon in Rotterdam. Het is hun eerste keer op de volledige afstand.",
+   "rubriek": "Sport",
+   "score": 3.15,
+   "verified_at": "2026-12-03T10:55:03.389669+00:00",
+   "posted_at": "2026-12-03T10:31:40+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128437002505011491"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128437838471467375"
+    }
+   ]
+  },
   {
    "id": "c7294",
    "headline_nl": "Bitcoin zakt naar laagste stand sinds augustus 2024 na zorgen over quantumbestendige encryptie",
@@ -151,6 +170,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128393313438827007"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2128441363448680940"
     }
    ]
   },
@@ -484,6 +507,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128409219829264786"
+    }
+   ]
+  },
+  {
+   "id": "c6978",
+   "headline_nl": "Kremlin accepteert risico voor diplomatieke missies bij aanvallen op Oekraïne",
+   "summary_nl": "Volgens het Institute for the Study of War heeft het Kremlin publiekelijk geaccepteerd dat de langeafstandsaanvallen op Oekraïne diplomatieke missies in gevaar brengen. Analisten zien dit als een poging buitenlandse diplomaten te bewegen hun aanwezigheid in Oekraïne te verminderen of te stoppen.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-03T10:55:03.389669+00:00",
+   "posted_at": "2026-12-03T00:57:12+00:00",
+   "sources": [
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/TheStudyofWar/status/2128292433221898661"
+    },
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/TheStudyofWar/status/2128313843147313586"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128438457689084405"
     }
    ]
   },
@@ -1275,8 +1321,8 @@
   },
   {
    "id": "c6801",
-   "headline_nl": "ApeCoin-bridge getroffen door exploit; ApeChain gepauzeerd, 130 miljoen APE bevroren",
-   "summary_nl": "Na een exploit van ongeveer 10 miljoen dollar is ApeChain gepauzeerd en zijn ongeveer 130 miljoen APE op het netwerk bevroren. De aanvaller verkoopt de gebridgede tokens nog op Ethereum, terwijl het team met Caldera werkt aan een oplossing.",
+   "headline_nl": "ApeCoin-bridge gehackt; Yuga Labs dekt gestolen APE uit eigen schatkist",
+   "summary_nl": "Yuga Labs wil 138 miljoen gehackte APE met de eigen schatkist compenseren, en 130 miljoen bevroren APE worden uit de markt gehaald. ApeChain blijft gepauzeerd totdat de problemen zijn opgelost.",
    "rubriek": "Economie",
    "score": 4.65,
    "verified_at": "2026-12-03T03:41:55.185792+00:00",
@@ -1293,6 +1339,10 @@
     {
      "name": "Wu Blockchain (Colin Wu)",
      "url": "https://x.com/WuBlockchain/status/2128330431368208670"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128439262479634870"
     }
    ]
   },
@@ -3302,60 +3352,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128035638872064411"
-    }
-   ]
-  },
-  {
-   "id": "c6187",
-   "headline_nl": "Europa put gasvoorraden sneller aan dan in tien jaar",
-   "summary_nl": "Europa gebruikt volgens Bloomberg zijn aardgasvoorraden in het huidige tempo het snelst in een decennium. Dit vergroot de zorgen over de gasvoorziening in de winter.",
-   "rubriek": "Economie",
-   "score": 4.9,
-   "verified_at": "2026-12-02T11:23:19.246853+00:00",
-   "posted_at": "2026-12-02T07:45:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128032708802511019"
-    },
-    {
-     "name": "Stephen Stapczynski",
-     "url": "https://x.com/SStapczynski/status/2128045679688007785"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128084605450227926"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128167360200614006"
-    }
-   ]
-  },
-  {
-   "id": "c6172",
-   "headline_nl": "Rutte: Navo en EU blijven Oekraïne steunen als oorlog niet snel eindigt",
-   "summary_nl": "Navo-chef Rutte zegt dat de Navo en de EU Oekraïne met geld en materieel kunnen blijven steunen als het conflict niet snel eindigt. Hij sprak de pers toe tijdens de bijeenkomst van Navo-buitenlandministers in Brussel.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-02T08:01:00.102406+00:00",
-   "posted_at": "2026-12-02T07:25:30+00:00",
-   "sources": [
-    {
-     "name": "NATO Spokesperson",
-     "url": "https://x.com/NATOpress/status/2128027765739823132"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128032534629917018"
-    },
-    {
-     "name": "Germany at NATO",
-     "url": "https://x.com/GermanyNATO/status/2128037158871064714"
-    },
-    {
-     "name": "NATO Spokesperson",
-     "url": "https://x.com/NATOpress/status/2128039891804271009"
     }
    ]
   }
