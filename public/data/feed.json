@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-03T10:08:14.892756+00:00",
+ "generated": "2026-12-03T10:23:51.214365+00:00",
  "news": [
+  {
+   "id": "c7281",
+   "headline_nl": "Max Verstappen en Kelly Piquet verwachten tweede kind",
+   "summary_nl": "Formule 1-coureur Max Verstappen en zijn partner Kelly Piquet verwachten hun tweede kind. Het paar heeft het nieuws zelf bekendgemaakt.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-03T10:23:51.214365+00:00",
+   "posted_at": "2026-12-03T09:48:14+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128426073431957812"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128430658657685669"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128429465659191472"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128430276141289846"
+    }
+   ]
+  },
   {
    "id": "c7257",
    "headline_nl": "Verstappen en race-engineer Lambiase werken in Abu Dhabi voor het laatst samen",
@@ -40,6 +67,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128420530634010897"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128431340504686800"
     }
    ]
   },
@@ -3317,25 +3348,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2128079546398150723"
-    }
-   ]
-  },
-  {
-   "id": "c6155",
-   "headline_nl": "Argenx boekt positief resultaat in late studie naar zeldzame auto-immuunziekte",
-   "summary_nl": "Het Belgische biotechbedrijf Argenx meldt positieve resultaten uit een late fase-studie van een geneesmiddel tegen een zeldzame auto-immuunziekte. Dat kan de weg vrijmaken voor goedkeuring van een tweede medicijn uit de pijplijn.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-02T09:03:19.052775+00:00",
-   "posted_at": "2026-12-02T07:00:13+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128021401856520691"
-    },
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2128048562252492832"
     }
    ]
   }
