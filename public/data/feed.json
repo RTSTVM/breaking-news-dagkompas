@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T22:21:53.788680+00:00",
+ "generated": "2026-12-03T22:37:32.914006+00:00",
  "news": [
   {
    "id": "c7899",
@@ -189,6 +189,25 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2128585168961073198"
+    }
+   ]
+  },
+  {
+   "id": "c7847",
+   "headline_nl": "Pistorius laat op korte termijn extra raketten naar Oekraïne sturen",
+   "summary_nl": "De Duitse minister van Defensie Boris Pistorius heeft opdracht gegeven om snel extra raketten uit Duitse militaire voorraden naar Oekraïne te sturen. Aanleiding zijn de hevigere Russische aanvallen, waaronder een drone-inslag bij de Duitse ambassade in Kyiv.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-03T22:37:32.914006+00:00",
+   "posted_at": "2026-12-03T20:19:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128584840974848038"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2128615470828081485"
     }
    ]
   },
@@ -3381,25 +3400,6 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2128567863162073160"
-    }
-   ]
-  },
-  {
-   "id": "c6812",
-   "headline_nl": "Bedrijf voor openbare veiligheid schrapt opnieuw een groot deel van personeel",
-   "summary_nl": "Het bedrijf, dat al in oktober personeel moest laten gaan, snijdt opnieuw een groot deel van zijn personeelsbestand weg. Over het aantal banen dat verdwijnt is nog weinig bekendgemaakt.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-02T22:34:49.177757+00:00",
-   "posted_at": "2026-12-02T19:43:05+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2128213382360707432"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128250399941402690"
     }
    ]
   }
