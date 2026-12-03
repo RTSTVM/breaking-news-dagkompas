@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T09:52:50.963705+00:00",
+ "generated": "2026-12-03T10:08:14.892756+00:00",
  "news": [
   {
    "id": "c7257",
@@ -59,6 +59,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2128408676130033912"
+    }
+   ]
+  },
+  {
+   "id": "c7184",
+   "headline_nl": "Iran dreigt regionale energie-infrastructuur te treffen; confrontatie met VS escaleert",
+   "summary_nl": "De Iraanse legerleider dreigt olieterminals en andere energie-installaties in de regio aan te vallen als Iraanse faciliteiten worden geraakt. De gevechten met Amerikaanse troepen in de regio zijn sterk opgelopen.",
+   "rubriek": "Buitenland",
+   "score": 7.35,
+   "verified_at": "2026-12-03T10:08:14.892756+00:00",
+   "posted_at": "2026-12-03T07:48:28+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2128395931062243348"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128429068487933972"
     }
    ]
   },
@@ -439,8 +458,8 @@
   },
   {
    "id": "c6967",
-   "headline_nl": "Zes partijgenoten van Bennett onderhandelen zelfstandig over regering-Eisenkot",
-   "summary_nl": "De zes overige leden van Bennetts partij gaan los van hem onderhandelen met Yashar over een regering onder leiding van Gadi Eisenkot. Het is een grote breuk binnen de partij nadat Bennett had aangekondigd de regering niet te steunen.",
+   "headline_nl": "Alle partijen van Bennett breken met oud-premier; regering-Eisenkot in onderhandeling",
+   "summary_nl": "Alle Knesset-leden van Bennetts partij hebben de banden met de oud-premier verbroken. De onderhandelingen over een regering onder leiding van Eisenkot gaan intussen door.",
    "rubriek": "Buitenland",
    "score": 6.2,
    "verified_at": "2026-12-03T00:53:14.646194+00:00",
@@ -3317,33 +3336,6 @@
     {
      "name": "STAT",
      "url": "https://x.com/statnews/status/2128048562252492832"
-    }
-   ]
-  },
-  {
-   "id": "c6143",
-   "headline_nl": "Papua-Nieuw-Guinea verwerpt onafhankelijkheid van Bougainville",
-   "summary_nl": "Het parlement van Papua-Nieuw-Guinea heeft een poging om de onafhankelijkheid van Bougainville te ratificeren verworpen. De onzekerheid over de toekomst van het eiland, rijk aan koper- en goudafzettingen, blijft daarmee voortduren.",
-   "rubriek": "Buitenland",
-   "score": 4.35,
-   "verified_at": "2026-12-02T06:59:18.946679+00:00",
-   "posted_at": "2026-12-02T06:34:54+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128015571799118287"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128015028569694306"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128015088032305403"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128032205410599305"
     }
    ]
   }
