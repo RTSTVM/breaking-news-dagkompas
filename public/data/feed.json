@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-03T12:44:09.522201+00:00",
+ "generated": "2026-12-03T12:59:40.531848+00:00",
  "news": [
+  {
+   "id": "c7417",
+   "headline_nl": "Paard 'Mister Mmmmm' viral na 'beste commentaar in de sportgeschiedenis'",
+   "summary_nl": "Een video van een paard met de naam 'Mister Mmmmm' gaat viraal na een commentaar dat wordt geprezen als het beste uit de sportgeschiedenis. Het verhaal blijft vooral licht entertainment.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-03T12:59:40.531848+00:00",
+   "posted_at": "2026-12-03T12:37:30+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128468670904983950"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128473648637858241"
+    }
+   ]
+  },
   {
    "id": "c7352",
    "headline_nl": "Britse overheid verbiedt losgeldbetalingen door publieke sector en kritieke infrastructuur",
@@ -55,6 +74,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2128464457168752686"
+    }
+   ]
+  },
+  {
+   "id": "c7347",
+   "headline_nl": "Amazon koopt extra raketlanceringen bij Blue Origin van Jeff Bezos",
+   "summary_nl": "Amazon neemt extra raketlanceringen af bij het ruimtevaartbedrijf Blue Origin. De deal past bij Amazons ambities voor satellietnetwerken.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-03T12:59:40.531848+00:00",
+   "posted_at": "2026-12-03T11:21:22+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128449508325404863"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128473106234687519"
     }
    ]
   },
@@ -204,6 +242,29 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2128441441013600400"
+    }
+   ]
+  },
+  {
+   "id": "c7297",
+   "headline_nl": "Aandelenfutures gemengd in afwachting van verhoor Nvidia-topman Huang",
+   "summary_nl": "Beleggers houden de futures op Amerikaanse aandelen in de gaten voor het verhoor van Nvidia-topman Huang. De markt reageert voorzichtig op het nieuws.",
+   "rubriek": "Economie",
+   "score": 3.6,
+   "verified_at": "2026-12-03T12:59:40.531848+00:00",
+   "posted_at": "2026-12-03T10:02:04+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2128429552019832869"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128473109363573239"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128471491146584408"
     }
    ]
   },
@@ -3287,63 +3348,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2128181716766409074"
-    }
-   ]
-  },
-  {
-   "id": "c6305",
-   "headline_nl": "Les Arcs kiest twaalf projecten voor Work in Progress-selectie 2026",
-   "summary_nl": "Het Industry Village van filmfestival Les Arcs heeft twaalf films geselecteerd voor de Work in Progress-strand. De selectie wordt volgende week bekendgemaakt op het festival.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.2,
-   "verified_at": "2026-12-02T10:20:48.059359+00:00",
-   "posted_at": "2026-12-02T10:00:23+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128066789192216703"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2128066742748360712"
-    }
-   ]
-  },
-  {
-   "id": "c6285",
-   "headline_nl": "Leerling van school gestuurd na wangedrag moeder, ook in hoger beroep terecht",
-   "summary_nl": "Een school heeft een leerling weggestuurd vanwege het wangedrag van de moeder. De zaak is ook in hoger beroep behandeld.",
-   "rubriek": "Binnenland",
-   "score": 2.8,
-   "verified_at": "2026-12-02T21:47:48.252589+00:00",
-   "posted_at": "2026-12-02T09:48:18+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2128063700968046827"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2128238534024708522"
-    }
-   ]
-  },
-  {
-   "id": "c6274",
-   "headline_nl": "Britse tv-zender stelt documentaire over Huw Edwards uit na kritiek",
-   "summary_nl": "Een Britse tv-zender heeft de uitzending van een documentaire over zedenmisdadiger Huw Edwards uitgesteld na kritiek. Edwards werd eerder veroordeeld voor zedenmisdrijven.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-02T16:51:31.998415+00:00",
-   "posted_at": "2026-12-02T09:41:21+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128061949980049745"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128165915863007523"
     }
    ]
   }

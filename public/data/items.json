@@ -92,6 +92,62 @@
      "posted_at": "2026-12-03T12:20:46+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c6688",
+   "headline_nl": "Yen zakt door 161 per dollar door sterke Amerikaanse economie",
+   "summary_nl": "De yen is verder gedaald tot onder 161 per dollar. Beleggers kopen dollars vanwege de sterke Amerikaanse economie.",
+   "rubriek": "Economie",
+   "score": 5.6,
+   "chosen_at": "2026-12-03T12:59:40.531848+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128175875199783245",
+     "posted_at": "2026-12-02T17:14:02+00:00"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2128291379734257752",
+     "posted_at": "2026-12-03T00:53:01+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128324629244547191",
+     "posted_at": "2026-12-03T03:05:08+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128354827482615974",
+     "posted_at": "2026-12-03T05:05:08+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c7141",
+   "headline_nl": "Safran koopt nachtzichtbrillenmaker Theon International voor 4 miljard dollar",
+   "summary_nl": "Het Franse Safran neemt de nachtzichtbrillenmaker Theon International over voor circa 3,7 miljard euro. De deal past in een Europese trend van defensiebedrijven die via overnames groeien.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "chosen_at": "2026-12-03T12:59:40.531848+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128377475977642493",
+     "posted_at": "2026-12-03T06:35:08+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128393950394245320",
+     "posted_at": "2026-12-03T07:40:36+00:00"
+    }
+   ]
   }
  ]
 }
