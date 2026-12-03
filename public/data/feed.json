@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T04:58:33.132683+00:00",
+ "generated": "2026-12-03T05:13:49.634458+00:00",
  "news": [
   {
    "id": "c7020",
@@ -120,6 +120,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128286878772117979"
+    }
+   ]
+  },
+  {
+   "id": "c6955",
+   "headline_nl": "Executie Fort Hood-schutter mag doorgaan, gepland voor zaterdag",
+   "summary_nl": "Een rechter heeft het Amerikaanse leger toestemming gegeven om de Fort Hood-schutter te executeren, en de executie staat gepland voor zaterdag. Het gaat om een executie per vuurpeloton.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-03T05:13:49.634458+00:00",
+   "posted_at": "2026-12-02T23:46:41+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128274686119219554"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2128353282531996095"
     }
    ]
   },
@@ -500,8 +519,8 @@
   },
   {
    "id": "c6820",
-   "headline_nl": "Trump wil Jensen Huang terug bij Nvidia; Johnson verdedigt die steun",
-   "summary_nl": "Huis-voorzitter Mike Johnson verdedigt de wens van Trump dat Nvidia-topman Jensen Huang terugkeert bij het bedrijf. Johnson stelt dat Huang onmisbaar is voor de techsector en dat zijn aanwezigheid belangrijk is voor de nationale veiligheid.",
+   "headline_nl": "Nvidia-jurist had bezwaren tegen terugkeer Huang als topman",
+   "summary_nl": "Nvidia-general counsel Tim Teter zou bezwaren hebben gehad tegen de terugkeer van Jensen Huang als topman, meldt een Democratische wetgever die bij de briefing aanwezig was. Trump steunt Huangs terugkeer en Johnson verdedigt die steun.",
    "rubriek": "Tech",
    "score": 5.2,
    "verified_at": "2026-12-02T21:16:44.568672+00:00",
@@ -947,6 +966,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128324629244547191"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128354827482615974"
     }
    ]
   },
@@ -3281,25 +3304,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2127998315950211360"
-    }
-   ]
-  },
-  {
-   "id": "c5968",
-   "headline_nl": "Vance wil Republikeinen laten inspelen op zorg en ongelijkheid na nederlaag",
-   "summary_nl": "Vicepresident JD Vance dringt er bij Republikeinen op aan om zich na de tussentijdse verkiezingsnederlaag te richten op onderwerpen als zorg en vermogensongelijkheid. Hij wil zo het vertrouwen van Amerikanen terugwinnen die het vertrouwen in Washington zijn verloren.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-02T03:08:49.044233+00:00",
-   "posted_at": "2026-12-01T23:10:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127903106918654222"
-    },
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2127960556799664586"
     }
    ]
   }
