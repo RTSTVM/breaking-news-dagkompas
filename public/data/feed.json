@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-03T05:44:48.435365+00:00",
+ "generated": "2026-12-03T06:00:18.694111+00:00",
  "news": [
+  {
+   "id": "c7082",
+   "headline_nl": "BHP en Lundin Mining geven groen licht voor kopermijn in Argentinië",
+   "summary_nl": "BHP Group en Lundin Mining hebben besloten hun gezamenlijke onderneming te laten bouwen aan een koper-goudmijn van 8,7 miljard dollar in Argentinië. Het project is een grote investering in de mijnbouwsector.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-03T06:00:18.694111+00:00",
+   "posted_at": "2026-12-03T05:15:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128357342324367402"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128364398192271730"
+    }
+   ]
+  },
   {
    "id": "c7056",
    "headline_nl": "Hyundai opent nieuwe elektrische autofabriek van 2 miljard dollar in Zuid-Korea",
@@ -120,6 +139,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2128328728958627985"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128367593480180135"
     }
    ]
   },
@@ -3293,25 +3316,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128029459152355817"
-    }
-   ]
-  },
-  {
-   "id": "c5983",
-   "headline_nl": "Anthropic brengt eigen Claude-app uit voor Apple Watch",
-   "summary_nl": "Gebruikers kunnen met de nieuwe Claude-app op de Apple Watch via gesproken opdrachten met de chatbot praten. De app is volgens TechCrunch sinds kort beschikbaar.",
-   "rubriek": "Tech",
-   "score": 3.6,
-   "verified_at": "2026-12-02T03:24:06.575840+00:00",
-   "posted_at": "2026-12-01T23:29:05+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2127907868976308517"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127960962254672166"
     }
    ]
   }
