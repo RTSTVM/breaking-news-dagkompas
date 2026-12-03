@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T00:07:30.251360+00:00",
+ "generated": "2026-12-03T00:22:48.566147+00:00",
  "news": [
   {
    "id": "c6932",
@@ -82,6 +82,25 @@
     {
      "name": "STAT",
      "url": "https://x.com/statnews/status/2128251763991957561"
+    }
+   ]
+  },
+  {
+   "id": "c6891",
+   "headline_nl": "Snowflake stijgt 10 procent na beter derdekwartaal en sterke prognose",
+   "summary_nl": "Het aandeel van Snowflake steeg na de publicatie van de cijfers over het derde kwartaal met ruim tien procent. Het bedrijf verwachtte meer omzet dan analisten hadden voorspeld.",
+   "rubriek": "Economie",
+   "score": 4.35,
+   "verified_at": "2026-12-03T00:22:48.566147+00:00",
+   "posted_at": "2026-12-02T21:39:42+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128242732476875120"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128279332673945775"
     }
    ]
   },
@@ -3277,29 +3296,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2127933988459425798"
-    }
-   ]
-  },
-  {
-   "id": "c5930",
-   "headline_nl": "Netflix neemt true-crimethriller 'Evil Genius' met Courtney Cox over",
-   "summary_nl": "Netflix heeft de true-crimethriller 'Evil Genius' met Courtney Cox binnengehaald na de première op TIFF. Het is een nieuwe streamingdeal.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.0,
-   "verified_at": "2026-12-02T03:24:06.575840+00:00",
-   "posted_at": "2026-12-01T22:00:03+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127885465365910014"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127888350304690568"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2127963117359710432"
     }
    ]
   }
