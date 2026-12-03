@@ -1,4 +1,28 @@
 {
  "date": "2026-12-03",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c6924",
+   "headline_nl": "NAVO-landen verdeeld over sterkere reactie op Rusland",
+   "summary_nl": "NAVO-bondgenoten moeten het eens worden over een steviger antwoord op Rusland, zo meldt POLITICO. Frontlinielanden dringen aan op actie, terwijl anderen waarschuwen dat meer optreden het risico op escalatie vergroot.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "chosen_at": "2026-12-03T09:06:07.240007+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2128260051701797354",
+     "posted_at": "2026-12-02T22:48:32+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128396528179892510",
+     "posted_at": "2026-12-03T07:50:50+00:00"
+    }
+   ]
+  }
+ ]
 }
