@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-03T02:40:20.987139+00:00",
+ "generated": "2026-12-03T02:55:45.759130+00:00",
  "news": [
+  {
+   "id": "c7020",
+   "headline_nl": "Goud en zilver stijgen na zwakkere Amerikaanse banencijfers",
+   "summary_nl": "Goud en zilver zijn in de Verenigde Staten hoger geprijsd, ondanks stijgende rentes. Zwakkere arbeidscijfers verminderen de zorgen over verdere renteverhogingen door de Fed.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-03T02:55:45.759130+00:00",
+   "posted_at": "2026-12-03T02:30:18+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128315863480602630"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2128319363057058289"
+    }
+   ]
+  },
   {
    "id": "c6967",
    "headline_nl": "Bennett sluit deelname aan minderheidsregering Eisenkot uit",
@@ -3277,25 +3296,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2127942628020736305"
-    }
-   ]
-  },
-  {
-   "id": "c5955",
-   "headline_nl": "SEC legt Morgan Stanley-entiteiten boete op voor meldfouten swaphandel",
-   "summary_nl": "De Amerikaanse toezichthouder SEC heeft een schikking getroffen met drie Morgan Stanley-entiteiten wegens overtredingen van de rapportageregels voor swaptransacties. Het gaat om tekortkomingen bij het melden van transacties.",
-   "rubriek": "Economie",
-   "score": 4.6,
-   "verified_at": "2026-12-02T02:22:46.407171+00:00",
-   "posted_at": "2026-12-01T22:28:19+00:00",
-   "sources": [
-    {
-     "name": "U.S. Securities and Exchange Commission",
-     "url": "https://x.com/SECGov/status/2127892578137764159"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127945961964032295"
     }
    ]
   }
