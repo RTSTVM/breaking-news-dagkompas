@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-03T05:13:49.634458+00:00",
+ "generated": "2026-12-03T05:29:18.414016+00:00",
  "news": [
+  {
+   "id": "c7056",
+   "headline_nl": "Hyundai opent nieuwe elektrische autofabriek van 2 miljard dollar in Zuid-Korea",
+   "summary_nl": "Hyundai Motor heeft zijn eerste nieuwe fabriek in Zuid-Korea in dertig jaar geopend, een elektrische-autofabriek van 2 miljard dollar. Het bedrijf zet daarmee in op batterijauto's ondanks onzekere wereldwijde vraag en Chinese concurrentie.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-03T05:29:18.414016+00:00",
+   "posted_at": "2026-12-03T04:15:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128342249800896673"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128357056084082890"
+    }
+   ]
+  },
   {
    "id": "c7020",
    "headline_nl": "Goud en zilver stijgen na zwakkere Amerikaanse banencijfers",
@@ -3285,25 +3304,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2127960962254672166"
-    }
-   ]
-  },
-  {
-   "id": "c5978",
-   "headline_nl": "Amazone kent slechtste novembermaand voor bosbranden in meer dan twintig jaar",
-   "summary_nl": "In Brazilië heeft het Amazonegebied de ergste novembermaand voor bosbranden meegemaakt sinds meer dan twee decennia. De sterke El Niño heeft het seizoensgebonden regenval uitgesteld en de temperaturen doen stijgen.",
-   "rubriek": "Buitenland",
-   "score": 4.8,
-   "verified_at": "2026-12-02T05:42:40.694443+00:00",
-   "posted_at": "2026-12-01T23:25:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127906875924418782"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127998315950211360"
     }
    ]
   }
