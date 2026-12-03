@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T07:28:40.165633+00:00",
+ "generated": "2026-12-03T07:33:48.580306+00:00",
  "articles": [
   {
    "id": "c7119",
@@ -32,6 +32,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T07:03:19.345836+00:00"
+  },
+  {
+   "id": "c7110",
+   "headline": "Toto Wolff ziet in Abu Dhabi-test hoop voor concurrenten van dominante Mercedes",
+   "rubriek": "Sport",
+   "lead": "Mercedes oogt in Abu Dhabi opnieuw sterk, maar teambaas Toto Wolff geeft de concurrentie hoop. Hij spreekt van een 'interessante test'.",
+   "body": "Mercedes liet zich tijdens de test in Abu Dhabi weer van de sterke kant zien. Dat roept de vraag op of het team ook komend seizoen de dienst gaat uitmaken.\n\nToto Wolff nuanceert dat beeld. De teambaas van Mercedes noemt de test 'interessant' en geeft daarmee de rivalen hoop op een minder dominant Mercedes.",
+   "published_at": "2026-12-03T05:46:12+00:00",
+   "sources": [
+    {
+     "name": "Erik van Haren",
+     "url": "https://x.com/ErikvHaren/status/2128365162470211908"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128367276462150114"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128384730370277709"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/34722753/pexels-photo-34722753.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Jonathan Borba",
+    "credit_url": "https://www.pexels.com/@jonathanborba",
+    "pexels_id": 34722753,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-03T07:33:48.570559+00:00"
   },
   {
    "id": "c7082",
@@ -17618,42 +17650,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-27T20:21:27.680111+00:00"
-  },
-  {
-   "id": "c3153",
-   "headline": "Netcompany INEOS scheidt van Harold Tejada na afwijkingen in bloedpaspoort",
-   "rubriek": "Sport",
-   "lead": "Netcompany INEOS zet een streep door de komst van Harold Tejada. De wielerploeg zegt het contract van de Colombiaan op na afwijkingen in zijn bloedpaspoort. Tejada is voorlopig geschorst.",
-   "body": "Netcompany INEOS en Tejada hebben in overleg besloten het contract voor 2027 te beëindigen. Dat meldt de Britse ploeg op social media. De renner zou zich op 21 januari bij het team voegen.\n\nOok zijn huidige werkgever XDS Astana schorst hem, zo staat op de website van de Kazachse ploeg. Tejada stond nog onder contract bij die formatie.\n\nHet ITA, het internationale testagentschap, deed onderzoek naar zijn bloedpaspoort. Volgens het agentschap zijn de afwijkingen \"zeer waarschijnlijk veroorzaakt door het toedienen van verboden middelen of een verboden methode\". Dat staat op de website van het ITA. Het onderzoek loopt nog, de schorsing is voorlopig.\n\nTejada reageerde zelf op Instagram. Hij zegt vanaf de eerste dag zorgvuldig en verantwoordelijk te hebben gehandeld en alle gevraagde informatie op tijd te hebben aangeleverd. Dat blijft hij naar eigen zeggen doen, met respect voor de antidopingautoriteiten en de wielerinstanties.\n\nHet seizoen 2026 was voor Tejada sterk. Hij won een rit in Parijs-Nice, werd tweede in een etappe van de Tour de France en eindigde als tiende in het klassement van de Vuelta a España.\n\nNetcompany INEOS moet nu bepalen of het een vervanger voor Tejada haalt voor het seizoen 2027.",
-   "published_at": "2026-11-27T19:31:52+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2126398620794753233"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2126572297838366991"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2126580317070741712"
-    },
-    {
-     "name": "Daniel Benson",
-     "url": "https://x.com/dnlbenson/status/2126582075654304175"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3153.jpg",
-    "credit": "WielerFlits",
-    "credit_url": "https://www.wielerflits.nl/nieuws/netcompany-ineos-verscheurt-contract-harold-tejada-vanwege-afwijking-in-bloedpaspoort/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-28T07:49:19.355993+00:00"
   }
  ]
 }

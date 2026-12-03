@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T07:17:23.579102+00:00",
+ "generated": "2026-12-03T07:33:01.182994+00:00",
  "news": [
   {
    "id": "c7119",
@@ -25,6 +25,29 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128381832164966875"
+    }
+   ]
+  },
+  {
+   "id": "c7110",
+   "headline_nl": "Toto Wolff ziet in Abu Dhabi-test hoop voor concurrenten van dominante Mercedes",
+   "summary_nl": "Mercedes-teambaas Toto Wolff spreekt van een interessante test in Abu Dhabi, wat concurrenten hoop geeft op een minder dominant seizoen. Erik van Haren en Telesport melden het nieuws.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-03T07:33:01.182994+00:00",
+   "posted_at": "2026-12-03T05:46:12+00:00",
+   "sources": [
+    {
+     "name": "Erik van Haren",
+     "url": "https://x.com/ErikvHaren/status/2128365162470211908"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128367276462150114"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128384730370277709"
     }
    ]
   },
@@ -205,6 +228,10 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2128368436216807755"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2128387547197804729"
     }
    ]
   },
@@ -3321,29 +3348,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2127917692632060119"
-    }
-   ]
-  },
-  {
-   "id": "c5988",
-   "headline_nl": "Senaatsdemocraten willen financiering van de oorlog tegen Iran blokkeren",
-   "summary_nl": "Een groep Democratische senatoren heeft wetgevingstekst opgesteld die geld voor de Amerikaans-Israëlische oorlog tegen Iran moet blokkeren. Of het voorstel een meerderheid haalt, is nog onduidelijk.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-02T00:20:13.365339+00:00",
-   "posted_at": "2026-12-01T23:45:10+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127911916659966394"
-    },
-    {
-     "name": "Breaking Defense",
-     "url": "https://x.com/BreakingDefense/status/2127917711543959906"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128016757348548852"
     }
    ]
   }
