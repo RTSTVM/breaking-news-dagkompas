@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:57:51.393648+00:00",
+ "generated": "2026-12-03T18:13:20.337057+00:00",
  "news": [
   {
    "id": "c7702",
@@ -208,6 +208,25 @@
    ]
   },
   {
+   "id": "c7624",
+   "headline_nl": "Jared Kushner start rechtszaak tegen uitgeverij Simon & Schuster en auteur Matthew Cole",
+   "summary_nl": "Jared Kushner heeft een smaadzaak aangespannen tegen uitgeverij Simon & Schuster en auteur Matthew Cole. De zaak draait om het boek van Cole.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-03T18:13:20.337057+00:00",
+   "posted_at": "2026-12-03T16:04:21+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2128520724076007822"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128550703622676811"
+    }
+   ]
+  },
+  {
    "id": "c7618",
    "headline_nl": "BNB Chain presenteert post-quantum-beveiligingsroadmap BEP-713",
    "summary_nl": "BNB Chain heeft BEP-713 aangekondigd, een routekaart om het netwerk post-quantum-bestendig te maken. Een testnet is gepland rond januari 2027, zonder vastgestelde datum voor de mainnet.",
@@ -365,6 +384,25 @@
    ]
   },
   {
+   "id": "c7548",
+   "headline_nl": "Flydubai hervat vluchten naar Tel Aviv na goedkeuring Israëlische autoriteiten",
+   "summary_nl": "Flydubai vliegt weer tussen Dubai en Tel Aviv, na veiligheidsgoedkeuring van de Israëlische autoriteiten. De route was opgeschort na een aanval op een piloot in september.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-03T18:13:20.337057+00:00",
+   "posted_at": "2026-12-03T14:43:15+00:00",
+   "sources": [
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2128500317457182893"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/AirNavRadar/status/2128548611655110700"
+    }
+   ]
+  },
+  {
    "id": "c7524",
    "headline_nl": "Franse staatsobligaties stijgen na sterke opmars van Lisnard in peilingen",
    "summary_nl": "Franse staatsobligaties stijgen in koers nu de peilingen een sterke groei voor Lisnard laten zien. Beleggers reageren daarmee op de politieke ontwikkelingen in Frankrijk.",
@@ -384,6 +422,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128544577145471151"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128549157870731269"
     }
    ]
   },
@@ -506,6 +548,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128527385687474585"
+    }
+   ]
+  },
+  {
+   "id": "c7432",
+   "headline_nl": "Duitse regering vraagt bijna 7 miljard euro voor wapens tegen vijandelijke satellieten",
+   "summary_nl": "De Duitse regering vraagt het parlement om goedkeuring voor bijna 7 miljard euro. Het geld is bedoeld om ruimte- en grondgebaseerde wapens aan te schaffen om vijandelijke satellieten uit te schakelen of te vernietigen.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-03T18:13:20.337057+00:00",
+   "posted_at": "2026-12-03T13:05:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128475624473764303"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128549663238422665"
     }
    ]
   },
@@ -3319,71 +3380,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2128289400505151634"
-    }
-   ]
-  },
-  {
-   "id": "c6532",
-   "headline_nl": "122 lichamen in Kaapstad gevonden; mogelijk uitvaartfraude",
-   "summary_nl": "De politie in Kaapstad onderzoekt 122 lichamen die verspreid over de stad zijn gevonden. Er wordt gekeken naar mogelijke uitvaartfraude.",
-   "rubriek": "Buitenland",
-   "score": 6.05,
-   "verified_at": "2026-12-02T17:53:57.578834+00:00",
-   "posted_at": "2026-12-02T14:49:17+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2128139446667153797"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128182798687019029"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2128208905268551728"
-    }
-   ]
-  },
-  {
-   "id": "c6542",
-   "headline_nl": "Giovanni Leoni keert terug bij Liverpool U21 na blessure",
-   "summary_nl": "Italiaanse centrale verdediger Giovanni Leoni speelde 45 minuten in het beloftenteam van Liverpool tegen Paris FC. Het is zijn comeback na een blessure.",
-   "rubriek": "Sport",
-   "score": 2.55,
-   "verified_at": "2026-12-02T15:01:19.222492+00:00",
-   "posted_at": "2026-12-02T14:48:08+00:00",
-   "sources": [
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2128139617282998773"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2128139155456528648"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128144913921437970"
-    }
-   ]
-  },
-  {
-   "id": "c6543",
-   "headline_nl": "ChatGPT-app krijgt nieuw tabblad voor dots in vernieuwd ontwerp",
-   "summary_nl": "OpenAI past het ontwerp van de ChatGPT-app voor mobiele telefoons aan en voegt een nieuw tabblad met dots toe. Het gaat om een kleine productwijziging.",
-   "rubriek": "Tech",
-   "score": 2.15,
-   "verified_at": "2026-12-02T16:20:00.561365+00:00",
-   "posted_at": "2026-12-02T14:39:03+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2128136872375255173"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128159799061733883"
     }
    ]
   }
