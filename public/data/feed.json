@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-03T00:38:01.081902+00:00",
+ "generated": "2026-12-03T00:53:14.646194+00:00",
  "news": [
+  {
+   "id": "c6967",
+   "headline_nl": "Bennett sluit deelname aan minderheidsregering Eisenkot uit",
+   "summary_nl": "Ex-premier Naftali Bennett wil niet toetreden tot een minderheidsregering van Gadi Eisenkot die steun krijgt van de grootste Arabische partij. Daarmee komt de regering verder onder druk te staan.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-03T00:53:14.646194+00:00",
+   "posted_at": "2026-12-03T00:03:08+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128278827402997853"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128286878772117979"
+    }
+   ]
+  },
   {
    "id": "c6932",
    "headline_nl": "Pochettino betreurt clubbesluit over Jason en wil in januari versterken",
@@ -1127,6 +1146,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2128150964158836992"
+    }
+   ]
+  },
+  {
+   "id": "c6562",
+   "headline_nl": "Zware regen beschadigt meer dan 20.000 tenten in Gaza",
+   "summary_nl": "Volgens autoriteiten in Gaza zijn door zware regen meer dan 20.000 tenten beschadigd. Eerder werden ook ziekenhuizen en tenten overstroomd.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-03T00:53:14.646194+00:00",
+   "posted_at": "2026-12-02T14:56:30+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128141263861915847"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2128289400505151634"
     }
    ]
   },
@@ -3250,56 +3288,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128054854316638240"
-    }
-   ]
-  },
-  {
-   "id": "c5936",
-   "headline_nl": "Lutnick weigert te verschijnen voor Senaatscommissie; senator dreigt met dagvaarding",
-   "summary_nl": "Handelsminister Howard Lutnick weigert te verschijnen bij een geplande hoorzitting van de Senaatscommissie voor Banken. Een belangrijke senator zegt dat hij mogelijk gedagvaard wordt.",
-   "rubriek": "Tech",
-   "score": 6.2,
-   "verified_at": "2026-12-01T23:03:09.108388+00:00",
-   "posted_at": "2026-12-01T22:12:34+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127888615682285981"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127898076324995142"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2127928297824628756"
-    },
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2127930144350245201"
-    }
-   ]
-  },
-  {
-   "id": "c5929",
-   "headline_nl": "Versant-voorzitter David Novak stapt om gezondheidsredenen op uit bestuur",
-   "summary_nl": "David Novak verlaat de raad van bestuur van Versant om gezondheidsredenen. Gerald Hassell wordt de nieuwe voorzitter.",
-   "rubriek": "Economie",
-   "score": 4.35,
-   "verified_at": "2026-12-02T00:04:58.724796+00:00",
-   "posted_at": "2026-12-01T22:08:44+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127887651152019484"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2127916108716069179"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2127933988459425798"
     }
    ]
   }
