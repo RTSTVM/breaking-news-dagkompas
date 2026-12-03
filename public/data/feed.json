@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-03T21:35:23.994031+00:00",
+ "generated": "2026-12-03T21:50:52.898106+00:00",
  "news": [
+  {
+   "id": "c7852",
+   "headline_nl": "A20 bij Prins Alexander: ingesloten verkeer wordt weggeleid, rijstrook snel vrij",
+   "summary_nl": "Rijkswaterstaat leidt het ingesloten verkeer op de A20 weg voor Prins Alexander. Naar verwachting wordt snel ten minste één rijstrook vrijgegeven, waarna de omleiding wordt ingetrokken.",
+   "rubriek": "Binnenland",
+   "score": 4.9,
+   "verified_at": "2026-12-03T21:50:52.898106+00:00",
+   "posted_at": "2026-12-03T20:44:05+00:00",
+   "sources": [
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2128591124021342578"
+    },
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2128596633562837366"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2128603405329613183"
+    }
+   ]
+  },
   {
    "id": "c7854",
    "headline_nl": "Trump: Fed-voorzitter Warsh belde over sterke economie en mogelijke rentestijging",
@@ -17,6 +40,33 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128598269672513661"
+    }
+   ]
+  },
+  {
+   "id": "c7838",
+   "headline_nl": "Kremlin verspreidt vermeende telefoonopname tussen Franse en Britse leider",
+   "summary_nl": "Russische functionarissen en pro-Kremlin-media verspreiden een verzonnen telefoongesprek tussen de Franse en Britse leiders over verlenging van de oorlog in Oekraïne. Downing Street en het Élysée noemen de opname nep, terwijl Moskou de Franse en Britse ambassadeurs heeft ontboden.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "verified_at": "2026-12-03T21:50:52.898106+00:00",
+   "posted_at": "2026-12-03T20:21:16+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2128585390001094978"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2128585386851184644"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2128585384057806979"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2128585381406789811"
     }
    ]
   },
@@ -3358,60 +3408,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2128439262479634870"
-    }
-   ]
-  },
-  {
-   "id": "c6800",
-   "headline_nl": "Warren en Wyden vragen of Nvidia boekhouding aanpaste bij verdachte chipverkopen",
-   "summary_nl": "De senatoren Warren en Wyden willen weten of Nvidia zijn boekhoudpraktijken heeft veranderd om verdachte verkopen van chips te verhullen. Het onderzoek naar de chipverkopen loopt al langer.",
-   "rubriek": "Tech",
-   "score": 5.55,
-   "verified_at": "2026-12-02T23:52:10.414582+00:00",
-   "posted_at": "2026-12-02T19:12:23+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128205656947638583"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128273051057856764"
-    },
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2128299061253898645"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128307013184631090"
-    }
-   ]
-  },
-  {
-   "id": "c6749",
-   "headline_nl": "Rusland roept ambassadeurs Libië en Albanië op over vermeende Oekraïense aanval op schepen",
-   "summary_nl": "Rusland beschuldigt Oekraïne ervan op 22 november schepen in de Middellandse Zee bij Libië te hebben aangevallen vanuit Albanese havens. Het Russische ministerie van Buitenlandse Zaken heeft de ambassadeurs van Libië en Albanië hierover ontboden.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-03T01:08:36.263574+00:00",
-   "posted_at": "2026-12-02T18:19:18+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2128192297816744088"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2128198920006238609"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128292558547956061"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128292535714152660"
     }
    ]
   }
