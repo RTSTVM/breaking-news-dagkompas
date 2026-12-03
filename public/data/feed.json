@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T11:41:43.104090+00:00",
+ "generated": "2026-12-03T11:57:20.927791+00:00",
  "news": [
   {
    "id": "c7352",
@@ -507,6 +507,29 @@
    ]
   },
   {
+   "id": "c7060",
+   "headline_nl": "Noorwegen zet voorzitter Nobelcomité aan de kant in zeldzame stap",
+   "summary_nl": "De Noorse regering heeft de voorzitter van het Nobelcomité voor de Vredesprijs op ongebruikelijke wijze ontslagen, meldt de BBC. De reden en de gevolgen voor het comité zijn nog niet volledig duidelijk.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-03T11:57:20.927791+00:00",
+   "posted_at": "2026-12-03T04:21:07+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2128343751097545104"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128455491273572744"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128454550134632727"
+    }
+   ]
+  },
+  {
    "id": "c7056",
    "headline_nl": "Hyundai opent nieuwe elektrische autofabriek van 2 miljard dollar in Zuid-Korea",
    "summary_nl": "Hyundai Motor heeft zijn eerste nieuwe fabriek in Zuid-Korea in dertig jaar geopend, een elektrische-autofabriek van 2 miljard dollar. Het bedrijf zet daarmee in op batterijauto's ondanks onzekere wereldwijde vraag en Chinese concurrentie.",
@@ -761,8 +784,8 @@
   },
   {
    "id": "c6955",
-   "headline_nl": "Executie Fort Hood-schutter mag doorgaan, gepland voor zaterdag",
-   "summary_nl": "Een rechter heeft het Amerikaanse leger toestemming gegeven om de Fort Hood-schutter te executeren, en de executie staat gepland voor zaterdag. Het gaat om een executie per vuurpeloton.",
+   "headline_nl": "Executie Fort Hood-schutter Nidal Hasan uitgesteld naar zaterdag; advocaten gaan in beroep",
+   "summary_nl": "De Amerikaanse autoriteiten hebben de geplande executie van Nidal Hasan, veroordeeld schutter van de militaire basis Fort Hood, uitgesteld tot zaterdag. Zijn advocaten zeggen dat zij naar het Hooggerechtshof stappen.",
    "rubriek": "Buitenland",
    "score": 4.2,
    "verified_at": "2026-12-03T05:13:49.634458+00:00",
@@ -3321,33 +3344,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128175667367842283"
-    }
-   ]
-  },
-  {
-   "id": "c6264",
-   "headline_nl": "Hack reserveringssystemen restaurants treft door heel Nederland ook Librije",
-   "summary_nl": "Gehackte reserveringssystemen van restaurants in heel Nederland, waaronder die van Librije, sturen klanten valse aanbetalingsverzoeken. Klanten worden gewaarschuwd geen betaling te doen zonder controle.",
-   "rubriek": "Tech",
-   "score": 5.8,
-   "verified_at": "2026-12-02T09:49:54.494184+00:00",
-   "posted_at": "2026-12-02T09:16:18+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128055647442817026"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128062087876272326"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128122071867654571"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128156294724931599"
     }
    ]
   }
