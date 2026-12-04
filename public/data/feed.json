@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T13:32:03.577970+00:00",
+ "generated": "2026-12-04T13:47:45.513149+00:00",
  "news": [
+  {
+   "id": "c8442",
+   "headline_nl": "Bitcoin-ontwikkelaars beloven quantumvoorstellen eind januari",
+   "summary_nl": "Bitcoin Core-ontwikkelaars beloven eind januari voorstellen te presenteren om bitcoin beter te beschermen tegen quantumcomputers. Mijnpool F2Pool zegt open te staan voor een goed onderbouwd post-quantumvoorstel na uitgebreide review.",
+   "rubriek": "Tech",
+   "score": 4.3,
+   "verified_at": "2026-12-04T13:47:45.513149+00:00",
+   "posted_at": "2026-12-04T13:19:03+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128841784554139720"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128841512968503464"
+    }
+   ]
+  },
   {
    "id": "c8423",
    "headline_nl": "Man uit Arkel krijgt twaalf jaar cel voor leidersrol bij IS in Syrië",
@@ -120,6 +139,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128816883834970455"
+    }
+   ]
+  },
+  {
+   "id": "c8311",
+   "headline_nl": "Nieuwe portretfoto's van koning Willem-Alexander, koningin Máxima en prinsessen verschenen",
+   "summary_nl": "Er zijn nieuwe portretfoto's gepubliceerd van koning Willem-Alexander, koningin Máxima en de prinsessen. De foto's zijn te zien in een fotoreeks van NU.nl.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-04T13:47:45.513149+00:00",
+   "posted_at": "2026-12-04T10:36:31+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128800609671192636"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128839555587448884"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128844797909541207"
     }
    ]
   },
@@ -1214,8 +1256,8 @@
   },
   {
    "id": "c7889",
-   "headline_nl": "Amerikaans banenrapport vrijdag: wat de markt verwacht",
-   "summary_nl": "Het grote werkgelegenheidsrapport van november wordt vrijdag in de VS gepubliceerd. Beleggers kijken naar het verwachte effect op de Amerikaanse economie en de rentekoers van de Fed.",
+   "headline_nl": "Amerikaanse werkgelegenheid daalt in november met 6.000 banen; werkloosheid 4,0 procent",
+   "summary_nl": "Het Amerikaanse arbeidsbureau BLS meldt dat het aantal banen in november met 6.000 is gedaald, een vrijwel onveranderde uitkomst. De werkloosheid blijft op 4,0 procent.",
    "rubriek": "Economie",
    "score": 4.15,
    "verified_at": "2026-12-04T03:44:46.949060+00:00",
@@ -1232,6 +1274,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128692047167054067"
+    },
+    {
+     "name": "BLS (Bureau of Labor Statistics)",
+     "url": "https://x.com/BLS_gov/status/2128844604212449700"
     }
    ]
   },
@@ -3278,52 +3324,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128491980862755226"
-    }
-   ]
-  },
-  {
-   "id": "c7268",
-   "headline_nl": "EU-landen komen met acht stappen om Schengen-visa voor Russen in te perken",
-   "summary_nl": "EU-landen hebben acht maatregelen afgesproken om visa voor Russen binnen het Schengengebied verder te beperken. Irish minister Jim O'Callaghan zegt dat de EU meer moet en kan doen in het vijfde jaar van het conflict.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-03T12:12:50.259959+00:00",
-   "posted_at": "2026-12-03T09:55:47+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128427972151447568"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128450414660235749"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2128458429874266553"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128475762088960506"
-    }
-   ]
-  },
-  {
-   "id": "c7278",
-   "headline_nl": "FC Twente: Ruud Nijstad maanden uitgeschakeld door blessure",
-   "summary_nl": "Toptalent Ruud Nijstad van FC Twente blijft maanden aan de kant na een knieblessure, zo meldt AD Sportwereld. De club had eerder al gevreesd voor een ernstige blessure.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-03T21:35:23.994031+00:00",
-   "posted_at": "2026-12-03T09:49:56+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128426499690659924"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2128597535438577742"
     }
    ]
   }

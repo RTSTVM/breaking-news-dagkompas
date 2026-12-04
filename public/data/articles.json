@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-04T13:44:48.043243+00:00",
+ "generated": "2026-12-04T13:50:19.586633+00:00",
  "articles": [
+  {
+   "id": "c8442",
+   "headline": "Bitcoin-ontwikkelaars beloven quantumvoorstellen eind januari",
+   "rubriek": "Tech",
+   "lead": "Negen ontwikkelaars van Bitcoin Core willen uiterlijk eind januari 2027 voorstellen presenteren om bitcoin beter te beschermen tegen quantumcomputers. Mijnpool F2Pool zegt open te staan voor een goed onderbouwd post-quantumvoorstel.",
+   "body": "De negen ontwikkelaars publiceerden een verklaring waarmee ze het post-quantumplan voor bitcoin formeel op gang brengen. Het gaat om Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille en Tim Ruffing. Ze tekenen als individu en niet namens een project. Post-quantumhandtekeningen krijgen voor hen de hoogste prioriteit.\n\nEind januari 2027 willen ze voorstellen klaar hebben voor een post-quantumhandtekeningschema, de inbouw daarvan in Bitcoin Script en minstens één nieuw outputtype. Ze benadrukken dat invoering afhangt van de gebruikers van bitcoin, net als bij elk ander voorstel.\n\nDe ontwikkelaars schrijven dat ze geen concrete aanvallen kennen en geen niet-openbare informatie hebben. Wel vinden ze dat nu het moment is om te handelen.\n\nDe verklaring kwam op een dag met zware koersverliezen. Bitcoin zakte voor de opening van de Amerikaanse beurzen onder de 51.000 dollar en raakte ongeveer 50.910 dollar, het laagste punt sinds augustus 2024. Op één dag verloor de koers zo'n 15 procent. Er verdampten meer dan 1,4 miljard dollar aan posities met geleend geld.\n\nOok buiten de ontwikkelaarswereld speelt het onderwerp. Volgens ingewijden is versleuteling met RSA-2048 niet gekraakt. Ollie Whitehouse, technisch directeur van het Britse National Cyber Security Centre, zei dat de bevindingen andere algoritmes raken die nu in gebruik zijn. Hij sprak van geen directe dreiging, maar ook van een nieuwe en geldige ontdekking. Bitcoin gebruikt geen RSA maar elliptische krommen voor zijn handtekeningen. Niemand heeft openbaar uit een bitcoin-publieke sleutel een privésleutel afgeleid.\n\nCoinbase-topman Brian Armstrong riep donderdag een bedrijfsbrede 'Code Red' uit en maakte post-quantumwerk de topprioriteit. Teams mogen daarvoor collega's tijdelijk inschakelen. Volgens Armstrong is er geen directe dreiging en zijn Coinbase en cryptovaluta veilig. Coinbase beheert ongeveer 12 procent van alle bitcoin en had eind september 377 miljard dollar aan activa op het platform.\n\nMijnpool F2Pool, die de afgelopen maand ongeveer 17 procent van de bitcoinblokken minede, wil een goed onderbouwd en aantoonbaar veilig post-quantumvoorstel steunen. Medeoprichter Wang Chun zegt dat de pool daarvoor wil signaleren, maar pas na uitgebreide beoordeling door experts en de gemeenschap.\n\nMichael Saylor, uitvoerend voorzitter van Strategy, ziet op dit moment geen geloofwaardige quantum- of cryptografische dreiging voor bitcoin. Hij waarschuwt dat haastige updates van software of protocol nieuwe kwetsbaarheden kunnen veroorzaken.\n\nElon Musk kreeg op de aandeelhoudersvergadering van Tesla de vraag of hij de dip zou kopen. Beleggingsadvies wilde hij niet geven, maar hij zei wel te denken dat de toekomst van bitcoin op lange termijn goed is. Hij noemde bitcoin een uitstekend ontwerp met sterk ingebouwde schaarste.",
+   "published_at": "2026-12-04T13:19:03+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128841784554139720"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128841512968503464"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8442.jpg",
+    "credit": "Wu Blockchain (Colin Wu)",
+    "credit_url": "https://x.com/WuBlockchain/status/2128841784554139720",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-04T13:50:11.569411+00:00"
+  },
   {
    "id": "c8423",
    "headline": "Man uit Arkel krijgt twaalf jaar cel voor leidersrol bij IS in Syrië",
@@ -25,7 +53,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_5_134636.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_5_134636.jpg",
+    "duration_s": 22
+   },
    "version": 2,
    "written_at": "2026-12-04T13:34:30.448640+00:00"
   },
@@ -168,6 +200,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-04T11:29:40.809358+00:00"
+  },
+  {
+   "id": "c8311",
+   "headline": "Nieuwe portretfoto's van koning Willem-Alexander, koningin Máxima en prinsessen verschenen",
+   "rubriek": "Cultuur en leven",
+   "lead": "Er zijn nieuwe portretfoto's van koning Willem-Alexander, koningin Máxima en de prinsessen verschenen. Prinses Beatrix staat niet op de foto's.",
+   "body": "Het Koninklijk Huis heeft nieuwe portretfoto's gepubliceerd van het koningspaar en de prinsessen. De beelden verschenen op vrijdag 4 december.\n\nOok is er een video te zien over de totstandkoming van de portretten. Daarin wordt getoond hoe de nieuwe foto's van de koninklijke familie werden gemaakt.\n\nOp de foto's staan het koningspaar en de prinsessen. Prinses Beatrix ontbreekt in de reeks.",
+   "published_at": "2026-12-04T10:36:31+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128800609671192636"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128839555587448884"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128844797909541207"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8311.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/koningshuis/6418758/nieuwe-portretfotos-van-willem-alexander-maxima-en-prinsessen.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-04T13:50:16.824133+00:00"
   },
   {
    "id": "c8298",
@@ -17498,62 +17562,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T08:56:12.680370+00:00"
-  },
-  {
-   "id": "c4310",
-   "headline": "Wout van Aert gaat dit seizoen negen keer veldrijden, met apotheose op BK en WK",
-   "rubriek": "Sport",
-   "lead": "Wout van Aert rijdt dit winterseizoen negen veldritten. Hij begint op 19 december in Antwerpen en sluit af met het Belgisch kampioenschap in Bilzen en het WK in Oostende.",
-   "body": "Van Aert maakte maandag zijn crossprogramma bekend. Eerst gaat hij nog op stage met Visma | Lease a Bike. Daarna start hij op 19 december in Antwerpen. Een dag later rijdt hij in Koksijde, waarna hij het tempo even laat zakken.\n\nTijdens de kerstperiode staan de crossen van Gavere, Diegem, Baal en Zonhoven op zijn lijst. De hoofddoelen zijn het Belgisch kampioenschap in Bilzen en het WK in Oostende op 31 januari. Op het BK start Van Aert voor het eerst sinds 2022.\n\nOpvallend is dat Antwerpen, Koksijde, Gavere, Zonhoven en de generale repetitie in Hamme allemaal manches van de Wereldbeker zijn. Die keuze maakt Van Aert niet zomaar. In die wedstrijden kan hij zijn startpositie voor het WK verbeteren.\n\nVorig jaar werd Van Aert tweede op het WK. In 2024 sloeg hij het toernooi over, omdat hij zich meer op de weg wilde richten. Eerder dit jaar was hij ook van plan het WK te rijden, maar een enkelbreuk gooide roet in het eten.\n\nVan Aert kijkt uit naar het WK in eigen land. \"Uiteraard moet ik daarvoor eerst nog geselecteerd worden, maar de kans om in eigen land en voor eigen publiek te strijden voor de regenboogtrui zou bijzonder zijn. Het veldrijden leeft hier enorm en dat voel je iedere wedstrijd opnieuw.\"\n\nMathieu van der Poel, de achtvoudig wereldkampioen en eeuwige rivaal van Van Aert, wordt in januari voor het eerst vader. Dat speelt een grote rol bij zijn keuzes. Bondscoach Gerben de Knegt liet eerder weten dat alleen het WK rijden voor Van der Poel geen optie is. Vorig jaar maakte hij halverwege december zijn rentree in het veld.",
-   "published_at": "2026-11-30T08:25:51+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2127318176123773322"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127322047109853362"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4310.jpg",
-    "credit": "WielerFlits",
-    "credit_url": "https://www.wielerflits.nl/nieuws/wout-van-aert-gaat-negen-keer-crossen-apotheose-op-bk-en-wk/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-30T09:06:33.838407+00:00"
-  },
-  {
-   "id": "c4295",
-   "headline": "Amazon presenteert AI-tekstverwerker en spreadsheetapps om Microsoft uit te dagen",
-   "rubriek": "Tech",
-   "lead": "Amazon daagt Microsoft uit met nieuwe AI-apps voor tekstverwerking, spreadsheets en presentaties. De cloudtak AWS presenteerde Quick Docs, Quick Sheets en Quick Slides tijdens de conferentie re:Invent in Las Vegas.",
-   "body": "De apps nemen het op tegen Word, Excel en PowerPoint van Microsoft. AWS is al jaren marktleider in de cloud en houdt Microsofts Azure op afstand. Azure groeide inmiddels naar een omzet van ongeveer 72 procent van die van AWS. Amazons eigen medewerkers werkten tot nu toe met Microsofts Office-programma's.\n\nDe aankondiging komt enkele weken na een langdurige storing bij Microsofts mailprogramma Outlook. Topman Satya Nadella bood daarvoor zijn excuses aan. Die storing riep vragen op over de afhankelijkheid van de communicatiemiddelen van één bedrijf.\n\nVolgens Swami Sivasubramanian, vicepresident agentic AI bij AWS, begon Amazon aan Quick Docs omdat Word niet het juiste gereedschap was voor samenwerking met AI-agents. Een interne versie kreeg binnen enkele weken veel gebruikers, zegt hij. De motor van Quick Sheets bouwde een handvol Amazon-medewerkers met hulp van AI-agents. Het spreadsheetprogramma draait meer dan 500 functies. Bestanden blijven bovendien bijgewerkt, bijvoorbeeld bij nieuwe records in AWS-databases, zonder handmatig werk.\n\nDe apps komen online beschikbaar. Voor HP-apparaten volgen native versies. Amazon werkt met HP samen om lichtere taken lokaal op AI-pc's uit te voeren en complexe verzoeken naar de cloud te sturen. Dat moet de kosten drukken.\n\nBedrijven kunnen de apps zonder extra kosten uitrollen. Medewerkers hebben wel een AWS Quick-abonnement nodig. De Quick-assistent is niet verplicht om met de programma's te werken. Gebruikers kunnen bestanden van Word, Excel en PowerPoint importeren en in Microsoft-formaten exporteren.\n\nQuick Docs verschijnt in december als preview en wordt later breder beschikbaar. De previews van Quick Sheets en Quick Slides starten in januari 2027. Amazon is nog niet helemaal van Microsoft af, aldus Sivasubramanian: het bedrijf gebruikt nog steeds Outlook en andere programma's van Microsoft.",
-   "published_at": "2026-11-30T08:13:03+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127314954747265186"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127324285886722445"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4295.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html?taid=6b0d300f4e25260001719504&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-30T09:06:43.284026+00:00"
   }
  ]
 }
