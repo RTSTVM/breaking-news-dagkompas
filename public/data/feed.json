@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T01:42:12.479398+00:00",
+ "generated": "2026-12-04T01:57:13.090603+00:00",
  "news": [
   {
    "id": "c7999",
@@ -557,6 +557,25 @@
    ]
   },
   {
+   "id": "c7732",
+   "headline_nl": "Japan belooft daadkrachtig optreden tegen overmatige yen-koersschommelingen",
+   "summary_nl": "Japanse minister van Financiën Katayama zegt na overleg met de Amerikaanse minister Bessent dat Japan beslist zal ingrijpen tegen extreme valutabewegingen. Het gesprek volgde op een nieuwe daling van de yen.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-04T01:57:13.090603+00:00",
+   "posted_at": "2026-12-03T18:00:14+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128549886358335972"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2128662489902829950"
+    }
+   ]
+  },
+  {
    "id": "c7738",
    "headline_nl": "CBS verlengt 'NCIS: New York' en 'Cupertino' voor tweede seizoen",
    "summary_nl": "CBS heeft de nieuwe dramaseries NCIS: New York en Cupertino vroegtijdig verlengd voor een tweede seizoen. Beide series startten in het najaar van 2026.",
@@ -668,6 +687,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2128562891964232013"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2128664471258448038"
     }
    ]
   },
@@ -1105,8 +1128,8 @@
   },
   {
    "id": "c7552",
-   "headline_nl": "Huang hard aangepakt in Senaat; senatoren noemen hem leugenaar en zien smokkel van chips",
-   "summary_nl": "Republikeinse en Democratische senatoren hebben Nvidia-topman Huang in een verhoor van ruim drie uur hard aangepakt en hem naiëviteit over Chinese veiligheidsrisico's verweten. Huang zei dat Nvidia-chips worden gesmokkeld, en een Democratische senator overweegt strafrechtelijke vervolging.",
+   "headline_nl": "Huang erkent voor het eerst publiekelijk dat Nvidia-chips illegaal naar China zijn gesmokkeld",
+   "summary_nl": "Nvidia-topman Jensen Huang heeft voor het eerst publiekelijk toegegeven dat chips van het bedrijf naar China zijn gesmokkeld. Het is een kernpunt in de zorgen in Washington over Chinese toegang tot geavanceerde AI-technologie.",
    "rubriek": "Tech",
    "score": 6.2,
    "verified_at": "2026-12-03T15:19:58.908434+00:00",
@@ -1921,8 +1944,8 @@
   },
   {
    "id": "c7294",
-   "headline_nl": "Bitcoin zakt onder 52.000 dollar naar laagste stand in ruim twee jaar",
-   "summary_nl": "De bitcoinkoers is verder gedaald en onder 52.000 dollar gezakt, het laagste niveau in ruim twee jaar. Beleggers reageren met grote voorzichtigheid.",
+   "headline_nl": "Bitcoin onder 52.000 dollar; grootste dagelijkse daling in vier jaar, laagste stand in ruim twee jaar",
+   "summary_nl": "Bitcoin is naar het laagste niveau in ruim twee jaar gezakt en kent de scherpste dagelijkse koersdaling in vier jaar. De koers heeft een historisch belangrijk steunniveau doorbroken.",
    "rubriek": "Economie",
    "score": 5.2,
    "verified_at": "2026-12-03T10:39:33.122658+00:00",
@@ -3373,33 +3396,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2128379147483271432"
-    }
-   ]
-  },
-  {
-   "id": "c6858",
-   "headline_nl": "Apple-winkels kampen met tekort aan reserveonderdelen voor iPhone Duo",
-   "summary_nl": "Apple-winkels hebben tekorten aan vervangende schermen en andere onderdelen voor de iPhone Duo, waardoor klanten op wachtlijsten staan. Apple laat winkels inmiddels weer beschadigde toestellen ruilen voor vervangende exemplaren.",
-   "rubriek": "Tech",
-   "score": 4.35,
-   "verified_at": "2026-12-02T23:05:52.468940+00:00",
-   "posted_at": "2026-12-02T20:38:25+00:00",
-   "sources": [
-    {
-     "name": "Mark Gurman",
-     "url": "https://x.com/markgurman/status/2128227534122680589"
-    },
-    {
-     "name": "Mark Gurman",
-     "url": "https://x.com/markgurman/status/2128227310264308075"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128256679011602472"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2128260187819560972"
     }
    ]
   }
