@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:03:39.327040+00:00",
+ "generated": "2026-12-04T14:19:24.955111+00:00",
  "news": [
   {
    "id": "c8462",
@@ -55,6 +55,37 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128839552596930839"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128851865005666343"
+    }
+   ]
+  },
+  {
+   "id": "c8428",
+   "headline_nl": "Norris snelste in tweede vrije training Abu Dhabi; Verstappen tweede",
+   "summary_nl": "Lando Norris was de snelste in de tweede vrije training in Abu Dhabi. Max Verstappen was de enige die in de buurt van zijn tijd kwam, op anderhalve tiende.",
+   "rubriek": "Sport",
+   "score": 5.0,
+   "verified_at": "2026-12-04T14:19:24.955111+00:00",
+   "posted_at": "2026-12-04T13:02:31+00:00",
+   "sources": [
+    {
+     "name": "Formula 1",
+     "url": "https://x.com/F1/status/2128838902899409273"
+    },
+    {
+     "name": "Formula 1",
+     "url": "https://x.com/F1/status/2128838405551247832"
+    },
+    {
+     "name": "Formula 1",
+     "url": "https://x.com/F1/status/2128837353879859267"
+    },
+    {
+     "name": "Formula 1",
+     "url": "https://x.com/F1/status/2128844586764181609"
     }
    ]
   },
@@ -369,8 +400,8 @@
   },
   {
    "id": "c8216",
-   "headline_nl": "Explosie in Russische kernwapenfabriek Sarov doodt vijf medewerkers",
-   "summary_nl": "Een 'spontane detonatie van een poederlading' heeft in het Russische kerncentrum in Sarov vijf medewerkers van een experimentele afdeling gedood. Het Russische Federale Kerncentrum meldt dat er geen stralingsgevaar is.",
+   "headline_nl": "Explosie in Russische kernwapenfabriek Sarov doodt vijf medewerkers; oorzaak spontane ontploffing",
+   "summary_nl": "Bij een explosie in de Russische kernwapenfabriek Sarov zijn vijf medewerkers omgekomen. Het Russische Federale Kerncentrum meldt dat de oorzaak een spontane ontbranding van een drijflading was in een productiefaciliteit voor conventionele munitie.",
    "rubriek": "Buitenland",
    "score": 6.2,
    "verified_at": "2026-12-04T09:08:22.343839+00:00",
@@ -3281,33 +3312,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128535125373632573"
-    }
-   ]
-  },
-  {
-   "id": "c7294",
-   "headline_nl": "Bitcoin zakt bijna tot 50.000 dollar na grootste capitulatie ooit",
-   "summary_nl": "Bitcoin zakte op vrijdag tot 50.001 dollar op Coinbase, 19 procent lager dan een week eerder. De Fear & Greed-index viel naar het laagste niveau sinds 23 februari.",
-   "rubriek": "Economie",
-   "score": 5.2,
-   "verified_at": "2026-12-03T10:39:33.122658+00:00",
-   "posted_at": "2026-12-03T10:13:30+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2128432429811609682"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128437184009003254"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2128436544880943511"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2128441441013600400"
     }
    ]
   }
