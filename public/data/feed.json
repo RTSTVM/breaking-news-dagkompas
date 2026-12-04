@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T12:30:46.174539+00:00",
+ "generated": "2026-12-04T12:46:13.514640+00:00",
  "news": [
+  {
+   "id": "c8390",
+   "headline_nl": "Flick: blessure Lamine Yamal is niet ernstig, maar herstel moet goed verlopen",
+   "summary_nl": "Barcelona-trainer Hansi Flick zegt dat Lamine Yamal een blessure heeft die niet ernstig is, maar dat de tests meer lieten zien. De club wil voorkomen dat de speler twee of drie maanden uitvalt.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-12-04T12:46:13.514640+00:00",
+   "posted_at": "2026-12-04T12:18:31+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128826281265406392"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128831539551023331"
+    }
+   ]
+  },
   {
    "id": "c8355",
    "headline_nl": "FC Twente uit fel ongenoegen over deel van eigen achterban",
@@ -213,8 +232,8 @@
   },
   {
    "id": "c8216",
-   "headline_nl": "Brand in kernwapenfabriek Sarov doodt vijf medewerkers; geen stralingsgevaar",
-   "summary_nl": "Bij een brand in de Russische kernwapenfabriek in Sarov zijn vijf medewerkers omgekomen. Volgens officials is er geen stralingsdreiging.",
+   "headline_nl": "Explosie in Russische kernwapenfabriek Sarov doodt vijf medewerkers",
+   "summary_nl": "Een 'spontane detonatie van een poederlading' heeft in het Russische kerncentrum in Sarov vijf medewerkers van een experimentele afdeling gedood. Het Russische Federale Kerncentrum meldt dat er geen stralingsgevaar is.",
    "rubriek": "Buitenland",
    "score": 6.2,
    "verified_at": "2026-12-04T09:08:22.343839+00:00",
@@ -677,6 +696,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128827941656121508"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128828854298906939"
     }
    ]
   },
@@ -3301,33 +3324,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2128552051072180443"
-    }
-   ]
-  },
-  {
-   "id": "c7249",
-   "headline_nl": "Eisenkot redt coalitiepoging met steun van wetgevers uit bondgenootpartij",
-   "summary_nl": "Gadi Eisenkot heeft zijn poging om een regering te vormen gered door wetgevers van een bondgenoot te winnen die de onderhandelingen had willen torpederen. Eerder stopten rabbijnen de gesprekken met Verenigd Thorajudaïsme.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-03T12:12:50.259959+00:00",
-   "posted_at": "2026-12-03T09:15:09+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2128417748443082842"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2128459324200513776"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2128519670755934323"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/BarakRavid/status/2128534591627821065"
     }
    ]
   }
