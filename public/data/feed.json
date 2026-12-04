@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:54:15.135510+00:00",
+ "generated": "2026-12-04T16:09:44.533415+00:00",
  "news": [
   {
    "id": "c8530",
@@ -243,6 +243,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2128847867704221915"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128881087971545286"
     }
    ]
   },
@@ -262,6 +266,25 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128834655524717027"
+    }
+   ]
+  },
+  {
+   "id": "c8407",
+   "headline_nl": "Céline Dion staat in juli 2027 twee keer op Londens muziekfestival",
+   "summary_nl": "Zangeres Céline Dion staat in juli 2027 twee keer geprogrammeerd op een muziekfestival in Londen. Het is de eerste bevestiging van haar optredens op dat festival.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-04T16:09:44.533415+00:00",
+   "posted_at": "2026-12-04T12:51:29+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128834575761641696"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2128879507037725044"
     }
    ]
   },
@@ -441,6 +464,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128867293199225063"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128879032699662753"
     }
    ]
   },
@@ -903,6 +930,33 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2128771350953144786"
+    }
+   ]
+  },
+  {
+   "id": "c8148",
+   "headline_nl": "Softbank-aandelen dalen na bericht dat OpenAI omzetdoelen mist",
+   "summary_nl": "De aandelen van Softbank keerden om na een bericht van Bloomberg dat OpenAI moeite heeft de omzet te laten groeien en achterloopt op interne doelen. De winst van die dag ging daardoor deels verloren.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-04T16:09:44.533415+00:00",
+   "posted_at": "2026-12-04T06:30:16+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128738641740542208"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128792712673477046"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128867003746189545"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128878023445246311"
     }
    ]
   },
@@ -3246,56 +3300,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128566553339740437"
-    }
-   ]
-  },
-  {
-   "id": "c7388",
-   "headline_nl": "Rusland dreigt met tegenmaatregelen als VS Russische staatsjournalist niet vrijlaat",
-   "summary_nl": "De Russische staatsjournalist die door de Amerikaanse immigratiedienst is vastgehouden, staat centraal in het conflict. Moskou dreigt met tegenmaatregelen tegen de VS als hij niet onmiddellijk wordt vrijgelaten.",
-   "rubriek": "Buitenland",
-   "score": 4.8,
-   "verified_at": "2026-12-03T19:31:24.695313+00:00",
-   "posted_at": "2026-12-03T12:10:55+00:00",
-   "sources": [
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2128461978687472039"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2128468606526574952"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2128568099402031557"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128619069393777030"
-    }
-   ]
-  },
-  {
-   "id": "c7384",
-   "headline_nl": "New York steekt 3 miljoen dollar in fonds voor onafhankelijke filmmakers",
-   "summary_nl": "De stad New York stelt een fonds van 3 miljoen dollar beschikbaar voor onafhankelijke filmmakers. Het moet de filmsector in de stad een impuls geven.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-03T16:22:35.413962+00:00",
-   "posted_at": "2026-12-03T12:00:02+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128459239530328466"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128490715390890164"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2128521176633024881"
     }
    ]
   }
