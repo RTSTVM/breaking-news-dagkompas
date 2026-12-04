@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:21:40.893581+00:00",
+ "generated": "2026-12-04T08:37:13.113284+00:00",
  "news": [
   {
    "id": "c8180",
@@ -59,6 +59,25 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128751582774747260"
+    }
+   ]
+  },
+  {
+   "id": "c8108",
+   "headline_nl": "Meerdere personen vervolgd voor terroristisch misdrijf zonder radicalisering",
+   "summary_nl": "Het Openbaar Ministerie heeft meerdere personen vervolgd voor een terroristisch misdrijf, terwijl bij hen geen sprake is van radicalisering. De zaak roept vragen op over de toepassing van terrorismewetgeving.",
+   "rubriek": "Binnenland",
+   "score": 5.15,
+   "verified_at": "2026-12-04T08:37:13.113284+00:00",
+   "posted_at": "2026-12-04T05:11:21+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128718780461113775"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2128765083513958435"
     }
    ]
   },
@@ -166,6 +185,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128693340417728729"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128765188190925066"
     }
    ]
   },
@@ -606,6 +629,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2128611401887281508"
+    }
+   ]
+  },
+  {
+   "id": "c7860",
+   "headline_nl": "Renesas koopt gesloten Sharp-lcdfabriek voor chips voor AI-servers",
+   "summary_nl": "Het Japanse chipbedrijf Renesas wil een gesloten lcd-fabriek van Sharp overnemen om er chips voor AI-servers te maken. Het bericht van Nikkei Asia meldt dat de overname op stapel staat.",
+   "rubriek": "Tech",
+   "score": 4.3,
+   "verified_at": "2026-12-04T08:37:13.113284+00:00",
+   "posted_at": "2026-12-03T21:00:40+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128595294245781565"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2128764008241181092"
     }
    ]
   },
@@ -3334,56 +3376,6 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2128376117002379311"
-    }
-   ]
-  },
-  {
-   "id": "c6999",
-   "headline_nl": "AI zorgt volgens WEF voor miljoenen nieuwe banen, maar ook voor verlies",
-   "summary_nl": "Het World Economic Forum verwacht dat AI de komende vijf jaar miljoenen banen oplevert. Veel werknemers wier baan verdwijnt, zullen volgens het WEF echter moeilijk een nieuwe baan vinden.",
-   "rubriek": "Economie",
-   "score": 3.85,
-   "verified_at": "2026-12-03T03:11:18.769248+00:00",
-   "posted_at": "2026-12-03T01:50:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128305759549092122"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128320279084421200"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128373878128861382"
-    }
-   ]
-  },
-  {
-   "id": "c6988",
-   "headline_nl": "Actrice Elle Fanning en Gus Wenner verloofd",
-   "summary_nl": "Actrice Elle Fanning en Gus Wenner hebben hun verloving bekendgemaakt. Het nieuws verscheen in The Hollywood Reporter.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-03T08:19:44.365690+00:00",
-   "posted_at": "2026-12-03T01:18:50+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2128297878624022942"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128399023459495998"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128409219829264786"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2128580102665498756"
     }
    ]
   }
