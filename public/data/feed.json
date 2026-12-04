@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T12:46:13.514640+00:00",
+ "generated": "2026-12-04T13:01:36.402697+00:00",
  "news": [
+  {
+   "id": "c8406",
+   "headline_nl": "Steenbergen pakt zilver en Nederland drie medailles op WK kortebaan zwemmen",
+   "summary_nl": "Marrit Steenbergen won zilver op het WK kortebaan zwemmen, kort na haar huldiging voor brons. Met Caspar Corbeau levert Nederland in anderhalf uur drie medailles op.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-04T13:01:36.402697+00:00",
+   "posted_at": "2026-12-04T12:51:30+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128834580203319803"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128834655524717027"
+    }
+   ]
+  },
   {
    "id": "c8390",
    "headline_nl": "Flick: blessure Lamine Yamal is niet ernstig, maar herstel moet goed verlopen",
@@ -1826,6 +1845,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128704039357739197"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2128832986946716099"
     }
    ]
   },
@@ -3305,25 +3328,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2128430276141289846"
-    }
-   ]
-  },
-  {
-   "id": "c7265",
-   "headline_nl": "300 bitcoin uit 2009 na bijna 17 jaar voor het eerst verplaatst",
-   "summary_nl": "On-chain monitoring laat zien dat 300 bitcoin, gemined tussen december 2009 en januari 2010, voor het eerst in bijna 17 jaar zijn verplaatst. Analisten koppelen dit mogelijk aan zorgen over kwantumrisico's.",
-   "rubriek": "Tech",
-   "score": 3.6,
-   "verified_at": "2026-12-03T18:29:02.817073+00:00",
-   "posted_at": "2026-12-03T09:33:37+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2128422392485826690"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2128552051072180443"
     }
    ]
   }
