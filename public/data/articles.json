@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:46:37.812430+00:00",
+ "generated": "2026-12-04T05:51:54.495224+00:00",
  "articles": [
   {
    "id": "c8093",
@@ -56,6 +56,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-04T04:03:59.305843+00:00"
+  },
+  {
+   "id": "c8027",
+   "headline": "Russische drone raakt nationale opera in Kyiv; 80-jarige contrabassist overleden",
+   "rubriek": "Buitenland",
+   "lead": "Een Russische aanvalsdrone heeft de nationale opera in Kyiv getroffen. De klap blies de ramen van het gebouw eruit. De 80-jarige contrabassist Oleksandr Melnyk kwam om het leven.",
+   "body": "De drone sloeg in op het parkeerterrein buiten het operagebouw. Rijen auto's vatten vlam en de ramen van het 125 jaar oude gebouw spatten uiteen. Melnyk zat op dat moment in zijn auto. Hij werkte 46 jaar bij de opera. Hij was een van de tien mensen die woensdag in Kyiv omkwamen bij Russische luchtaanvallen. Moskou heeft niet op de aanval gereageerd. Rusland ontkent geregeld dat het burgers als doelwit neemt.\n\nPrimaballerina Anastasiia Shevchenko (33) stond in de coulissen om te repeteren voor een kerstvoorstelling. Die is gebaseerd op het Oekraïense lied 'Carol of the Bells'. \"Voordat het doek kon opgaan, hoorden we een enorme explosie\", zegt ze. \"Het was een schok. Een schok.\"\n\nDe dansers renden naar de schuilkelder van de opera. Onderweg kwamen ze in de nauwe gangen mensen tegen die gewond waren geraakt. \"We zagen heel zware rook, versplinterd glas en mensen met verwondingen aan hun lichaam en gezicht\", vertelt Shevchenko. In de schuilkelder hoorde ze auto's ontploffen door de hitte.\n\nHet ballet zou repeteren voor 'Shchedryk: One Song, Millions of Lives'. Het nieuwe stuk is geïnspireerd op de Oekraïense componist Mykola Leontovych, die begin twintigste eeuw de melodie van 'Carol of the Bells' schreef. De opera heeft beloofd op tijd te heropenen voor de première op kerstavond.\n\nShevchenko kwam naar het gebouw om te helpen met opruimen. Ze stond naast de zwartgeblakerde autowrakken. De aanval heeft volgens haar het veilige gevoel in het gebouw weggenomen. \"Dit theater is mijn tweede thuis. Doordat ik hier zoveel tijd doorbreng, is dit echt verwoestend\", zegt ze.\n\nKyiv wordt bijna dagelijks aangevallen. Toch is het volgens Shevchenko \"juist nu belangrijk\" om door te werken. \"Onze cultuur doet ertoe en we kunnen niet stoppen. Mijn werk helpt mij te genezen. Ik hoop dat de bezoekers dezelfde gevoelens ervaren, maar ook wat verlichting vinden.\"",
+   "published_at": "2026-12-04T02:41:28+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2128681059776626989"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2128723227669397649"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8027.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/AFP/status/2128681059776626989",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-04T05:51:54.483557+00:00"
   },
   {
    "id": "c8015",
@@ -17572,34 +17600,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-29T21:04:55.238825+00:00"
-  },
-  {
-   "id": "c4025",
-   "headline": "VS beperkt toegang Chinese AI-ontwikkelaars tot Nvidia-chips in het buitenland",
-   "rubriek": "Tech",
-   "lead": "De Amerikaanse overheid sluit een achterdeur voor Chinese AI-bedrijven: ze mogen Nvidia-chips in datacenters buiten China niet meer gebruiken. Ook OpenAI en Anthropic maken het hun lastiger om modellen met hun uitvoer te trainen.",
-   "body": "Het Bureau of Industry and Security (BIS) van het Amerikaanse ministerie van Handel voerde deze maand een nieuwe regel in. Die moet voorkomen dat Chinese bedrijven toegang krijgen tot Nvidia-chips in datacenters buiten China. Washington wil zo een achterdeur dichtgooien: Chinese bedrijven kregen via die route toegang tot geavanceerde AI-chips die niet naar China mogen worden verscheept.\n\nVolgens Nick Patience van Futurum Group raakt deze ronde harder dan eerdere maatregelen. De regel richt zich op de belangrijkste omweg van Chinese AI-labs: het huren van Nvidia-capaciteit in datacenters buiten China, vooral in Zuidoost-Azië. Aanbieders van rekenkracht, de zogeheten neoclouds, mogen volgens CNBC geen Nvidia-chips meer kopen als een deel van de capaciteit aan Chinese bedrijven wordt verhuurd. De Financial Times meldde dat Nvidia leveranciers heeft opgedragen geen servers meer te sturen naar vier Zuidoost-Aziatische landen.\n\nDe gevolgen zijn al zichtbaar. Volgens Reuters, dat zich beroept op ingewijden, loopt het Chinese Z.AI achter op schema met zijn volgende vlaggenschipmodel. Moonshot verwacht dat zijn ontwikkelcycli langer worden. De allerbeste Nvidia-chips mogen al niet naar China. Chinese bedrijven draaiden daarom op een mix van datacenters in het buitenland, oudere Nvidia-chips en processors van Huawei.\n\nOok OpenAI en Anthropic pakken Chinese bedrijven aan. Ze gaan harder in tegen distillatie, waarbij een AI-model wordt getraind op de antwoorden van een geavanceerder model. Samen kunnen de chipbeperkingen en die maatregelen de ontwikkeling van Chinese topmodellen afremmen.\n\nPatience verwacht dat vooral de grootste trainingsruns worden geraakt, zoals het geplande model van Z.ai met 3 biljoen parameters. Kleinere, efficiënte open-weightmodellen, waarin Chinese labs juist sterk zijn, lijden volgens hem op korte termijn veel minder. Die kunnen waarschijnlijk met de capaciteit in eigen land worden getraind. Werken de anti-distillatiemaatregelen, dan missen die kleine modellen wel de grote modellen om van te leren. Hun kwaliteitswinst kan dan in 2027 vertragen, zegt hij. Hij verwacht dat de kloof tussen de beste Amerikaanse en Chinese modellen groeit tot Huawei en andere Chinese chipmakers genoeg volume leveren.\n\nNeil Shah van Counterpoint Research zegt dat het draaien van modellen geen probleem wordt, maar het trainen van de volgende generatie wel. Voor multimodale, agentische en video- of fysieke AI-modellen zijn tienduizenden strak gekoppelde topchips met geavanceerd HBM-geheugen nodig. Op oudere chips lopen de kosten volgens hem uit de pas. Chinese modellen blijven volgens Shah concurrerend in tekst, programmeren en zakelijke taken. Kleinere startups als Moonshot en Z.AI voelen de maatregelen als eerste, terwijl Alibaba, Tencent en ByteDance beter zijn beschermd door voorraden en eigen chips.\n\nHuawei bouwt zijn Ascend-reeks voor AI-training uit als Nvidia-alternatief. Z.AI trainde al modellen op Huawei-chips, en DeepSeek en Alibaba zouden bestellingen willen plaatsen. Alibaba heeft daarnaast een eigen chip voor inference, het draaien van AI-modellen.",
-   "published_at": "2026-11-29T17:30:02+00:00",
-   "sources": [
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2127092734460563836"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127179069594673644"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4025.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html?taid=6b0cb181ea3e5e0001e1fbc5&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-29T23:39:42.473965+00:00"
   }
  ]
 }
