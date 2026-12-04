@@ -23,6 +23,29 @@
      "posted_at": "2026-12-04T08:06:19+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c8027",
+   "headline_nl": "Russische drone raakt nationale opera in Kyiv; 80-jarige contrabassist overleden",
+   "summary_nl": "Bij een Russische dronenaanval op de nationale opera in Kyiv zijn de ramen van het gebouw eruit geblazen. De 80-jarige contrabassist Oleksandr Melnyk, die er 46 jaar werkte, kwam om het leven.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "chosen_at": "2026-12-04T09:08:22.343839+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2128681059776626989",
+     "posted_at": "2026-12-04T02:41:28+00:00"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2128723227669397649",
+     "posted_at": "2026-12-04T05:29:01+00:00"
+    }
+   ]
   }
  ]
 }

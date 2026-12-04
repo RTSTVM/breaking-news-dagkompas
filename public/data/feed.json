@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-04T08:52:47.682559+00:00",
+ "generated": "2026-12-04T09:08:22.343839+00:00",
  "news": [
+  {
+   "id": "c8216",
+   "headline_nl": "Brand in kernwapenfabriek Sarov doodt vijf medewerkers; geen stralingsgevaar",
+   "summary_nl": "Bij een brand in de Russische kernwapenfabriek in Sarov zijn vijf medewerkers omgekomen. Volgens officials is er geen stralingsdreiging.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-04T09:08:22.343839+00:00",
+   "posted_at": "2026-12-04T08:30:49+00:00",
+   "sources": [
+    {
+     "name": "Yaroslav Trofimov",
+     "url": "https://x.com/yarotrof/status/2128768975513268288"
+    },
+    {
+     "name": "Yaroslav Trofimov",
+     "url": "https://x.com/yarotrof/status/2128773392421806359"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2128774505635942704"
+    }
+   ]
+  },
   {
    "id": "c8214",
    "headline_nl": "Huishoudens op warmtenet betalen volgend jaar honderden euro's meer",
@@ -17,6 +40,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128768062354518507"
+    }
+   ]
+  },
+  {
+   "id": "c8171",
+   "headline_nl": "Kioxia kondigt aandeleninkoop van tot 13,6 miljard dollar aan",
+   "summary_nl": "Het Japanse chipbedrijf Kioxia heeft een aandeleninkoopprogramma van maximaal 13,6 miljard dollar aangekondigd. Het is een signaal aan beleggers dat het bedrijf zijn aandeelhouders wil belonen.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-04T09:08:22.343839+00:00",
+   "posted_at": "2026-12-04T07:19:32+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128751036764492216"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128775093526450341"
     }
    ]
   },
@@ -2583,8 +2625,8 @@
   },
   {
    "id": "c7294",
-   "headline_nl": "Bitcoin onder 52.000 dollar; grootste dagelijkse daling in vier jaar, laagste stand in ruim twee jaar",
-   "summary_nl": "Bitcoin is naar het laagste niveau in ruim twee jaar gezakt en kent de scherpste dagelijkse koersdaling in vier jaar. De koers heeft een historisch belangrijk steunniveau doorbroken.",
+   "headline_nl": "Bitcoin zakt naar net boven 50.000 dollar; zorgen over beveiliging van munt",
+   "summary_nl": "De bitcoinkoers is verder gedaald tot net boven 50.000 dollar, de laagste stand in ruim twee jaar. Er zijn grote zorgen over de beveiliging van de digitale munt.",
    "rubriek": "Economie",
    "score": 5.2,
    "verified_at": "2026-12-03T10:39:33.122658+00:00",
@@ -3310,52 +3352,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128401685924004074"
-    }
-   ]
-  },
-  {
-   "id": "c7060",
-   "headline_nl": "Trump: ontslag Nobelcomité-voorzitter bewijst dat Nobelprijs gepolitiseerd is",
-   "summary_nl": "De voorzitter van het Nobelcomité is in Noorwegen aan de kant gezet. Trump zegt dat dit bewijst dat de prestigieuze prijs gepolitiseerd is.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-03T11:57:20.927791+00:00",
-   "posted_at": "2026-12-03T04:21:07+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2128343751097545104"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128455491273572744"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128454550134632727"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128462540011110665"
-    }
-   ]
-  },
-  {
-   "id": "c7056",
-   "headline_nl": "Hyundai opent nieuwe elektrische autofabriek van 2 miljard dollar in Zuid-Korea",
-   "summary_nl": "Hyundai Motor heeft zijn eerste nieuwe fabriek in Zuid-Korea in dertig jaar geopend, een elektrische-autofabriek van 2 miljard dollar. Het bedrijf zet daarmee in op batterijauto's ondanks onzekere wereldwijde vraag en Chinese concurrentie.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-03T05:29:18.414016+00:00",
-   "posted_at": "2026-12-03T04:15:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128342249800896673"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128357056084082890"
     }
    ]
   }
