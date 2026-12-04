@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T11:12:37.050793+00:00",
+ "generated": "2026-12-04T11:28:19.251447+00:00",
  "news": [
+  {
+   "id": "c8314",
+   "headline_nl": "Wielrenner Aurélien Paret-Peintre heeft lymfeklierkanker",
+   "summary_nl": "Wielrenner Aurélien Paret-Peintre lijdt aan lymfeklierkanker. Hij wil zo snel mogelijk terugkeren in het peloton.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-04T11:28:19.251447+00:00",
+   "posted_at": "2026-12-04T10:42:14+00:00",
+   "sources": [
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2128802050657919076"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128810591276155126"
+    }
+   ]
+  },
   {
    "id": "c8280",
    "headline_nl": "Krokodil valt toerist aan in Mexicaanse zee; man ontsnapt",
@@ -36,6 +55,25 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2128792789076844671"
+    }
+   ]
+  },
+  {
+   "id": "c8264",
+   "headline_nl": "Meta dreigt forse EU-boete om advertenties met oplichting op Facebook en Instagram",
+   "summary_nl": "De Europese Unie zou Meta een zware boete gaan opleggen vanwege oplichtingsadvertenties op Facebook en Instagram. Het bedrijf is volgens de berichtgeving onvoldoende opgetreden tegen frauduleuze advertenties.",
+   "rubriek": "Tech",
+   "score": 5.5,
+   "verified_at": "2026-12-04T11:28:19.251447+00:00",
+   "posted_at": "2026-12-04T09:45:14+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2128787706264047755"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128809075571921380"
     }
    ]
   },
@@ -170,6 +208,25 @@
    ]
   },
   {
+   "id": "c8204",
+   "headline_nl": "Trump-regering bezorgd over Britse plan om Netflix-abonnees BBC te laten betalen",
+   "summary_nl": "De Amerikaanse regering uit zorgen over een Brits plan dat Netflix-abonnees zou verplichten de BBC te financieren. Deadline meldt dit op basis van eigen berichtgeving.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-04T11:28:19.251447+00:00",
+   "posted_at": "2026-12-04T08:09:03+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128763498608087230"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2128810800659738828"
+    }
+   ]
+  },
+  {
    "id": "c8201",
    "headline_nl": "Hyperliquid stapt over op post-quantumcryptografie; voorstel in Q1 2027",
    "summary_nl": "Het blockchainplatform Hyperliquid kondigt aan dat het zijn encryptie als topprioriteit naar post-quantumcryptografie omzet. Een technisch voorstel wordt in het eerste kwartaal van 2027 verwacht, gevolgd door testnet- en mainnetreleases.",
@@ -204,6 +261,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128793977411207344"
+    }
+   ]
+  },
+  {
+   "id": "c8183",
+   "headline_nl": "GTA VI toont Taiwanese vlag; Chinese gamers en staatsmedia eisen correctie",
+   "summary_nl": "In de nieuwe game Grand Theft Auto VI is de vlag van Taiwan afgebeeld, wat in China tot verontwaardiging leidt. Chinese staatsmedia roepen de ontwikkelaar op de vermeende fout te herstellen.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-04T11:28:19.251447+00:00",
+   "posted_at": "2026-12-04T07:25:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128752444611981644"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128810439161090147"
     }
    ]
   },
@@ -1107,8 +1183,8 @@
   },
   {
    "id": "c7838",
-   "headline_nl": "Kremlin verspreidt vermeende telefoonopname tussen Franse en Britse leider",
-   "summary_nl": "Russische functionarissen en pro-Kremlin-media verspreiden een verzonnen telefoongesprek tussen de Franse en Britse leiders over verlenging van de oorlog in Oekraïne. Downing Street en het Élysée noemen de opname nep, terwijl Moskou de Franse en Britse ambassadeurs heeft ontboden.",
+   "headline_nl": "Rusland woedend om Macron-Burnham-opname van een gesprek dat nooit plaatsvond",
+   "summary_nl": "Het Kremlin verspreidt een vermeende telefoonopname tussen de Franse en Britse leider. Volgens Russische reacties is het gesprek nooit gevoerd, wat de kwestie verder aanwakkert.",
    "rubriek": "Buitenland",
    "score": 6.4,
    "verified_at": "2026-12-03T21:50:52.898106+00:00",
@@ -3260,86 +3336,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128751492542669227"
-    }
-   ]
-  },
-  {
-   "id": "c7211",
-   "headline_nl": "Voortvluchtige Youssef Masoudi gearresteerd; broer Samir nog gezocht",
-   "summary_nl": "De Federale Politie heeft de voortvluchtige Youssef Masoudi opgepakt. Zijn broer Samir Masoudi wordt nog actief gezocht.",
-   "rubriek": "Binnenland",
-   "score": 5.15,
-   "verified_at": "2026-12-03T12:28:26.788386+00:00",
-   "posted_at": "2026-12-03T08:15:47+00:00",
-   "sources": [
-    {
-     "name": "Federale Politie",
-     "url": "https://x.com/federalepolitie/status/2128402805220364653"
-    },
-    {
-     "name": "Federale Politie",
-     "url": "https://x.com/federalepolitie/status/2128428532124533090"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128462031820833040"
-    }
-   ]
-  },
-  {
-   "id": "c7212",
-   "headline_nl": "Spaanse premier ontkent dat hij onderzoeken naar bondgenoten dwarsboomde",
-   "summary_nl": "Spaanse premier Pedro Sánchez wijst beschuldigingen af dat hij onderzoeken naar zijn politieke bondgenoten zou hebben gedwarsboomd. Het debat over de kwestie loopt in Madrid verder op.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-03T17:41:51.335137+00:00",
-   "posted_at": "2026-12-03T08:11:19+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128401682136445077"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128543146720084318"
-    }
-   ]
-  },
-  {
-   "id": "c7200",
-   "headline_nl": "UNESCO erkent taekwondo van Noord-Korea als immaterieel erfgoed",
-   "summary_nl": "Een UNESCO-comité heeft het verzoek van Noord-Korea goedgekeurd om taekwondo op de lijst van immaterieel cultureel erfgoed te zetten. Zuid-Korea kreeg geen gezamenlijke erkenning.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.0,
-   "verified_at": "2026-12-03T09:06:07.240007+00:00",
-   "posted_at": "2026-12-03T07:56:27+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2128397941778035033"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2128408676130033912"
-    }
-   ]
-  },
-  {
-   "id": "c7184",
-   "headline_nl": "Iran dreigt regionale energie-infrastructuur te treffen; confrontatie met VS escaleert",
-   "summary_nl": "De Iraanse legerleider dreigt olieterminals en andere energie-installaties in de regio aan te vallen als Iraanse faciliteiten worden geraakt. De gevechten met Amerikaanse troepen in de regio zijn sterk opgelopen.",
-   "rubriek": "Buitenland",
-   "score": 7.35,
-   "verified_at": "2026-12-03T10:08:14.892756+00:00",
-   "posted_at": "2026-12-03T07:48:28+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2128395931062243348"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128429068487933972"
     }
    ]
   }
