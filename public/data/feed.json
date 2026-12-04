@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:58:39.879344+00:00",
+ "generated": "2026-12-04T03:13:57.625980+00:00",
  "news": [
   {
    "id": "c8016",
@@ -44,6 +44,29 @@
     {
      "name": "Kitco News",
      "url": "https://x.com/KitcoNewsNOW/status/2128667435943280924"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2128684472782454984"
+    }
+   ]
+  },
+  {
+   "id": "c7989",
+   "headline_nl": "DoorDash: AI-tools gebruikt om adressen en contactgegevens van gebruikers op te vragen",
+   "summary_nl": "DoorDash meldt dat onbevoegden met AI-hulpmiddelen toegang kregen tot fysieke adressen en contactgegevens van gebruikers in de VS, Canada, Australië en Nieuw-Zeeland. Het bedrijf koppelt het incident aan een AI-gestuurde cyberaanval.",
+   "rubriek": "Tech",
+   "score": 5.45,
+   "verified_at": "2026-12-04T03:13:57.625980+00:00",
+   "posted_at": "2026-12-04T01:09:06+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2128657815736570324"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128685811486904516"
     }
    ]
   },
@@ -3373,25 +3396,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128266044481450359"
-    }
-   ]
-  },
-  {
-   "id": "c6877",
-   "headline_nl": "Aandeel Salesforce keldert 10 procent na zwakke cijfers en omzetverwachting",
-   "summary_nl": "Het aandeel van Salesforce daalde ruim 10 procent na teleurstellende kwartaalcijfers en een zwakke omzetverwachting. Beleggers reageerden direct negatief.",
-   "rubriek": "Economie",
-   "score": 4.85,
-   "verified_at": "2026-12-02T22:03:28.062194+00:00",
-   "posted_at": "2026-12-02T21:09:44+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128235187393716604"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128242843072205011"
     }
    ]
   }
