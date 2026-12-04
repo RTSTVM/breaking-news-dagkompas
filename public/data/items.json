@@ -1,4 +1,28 @@
 {
  "date": "2026-12-04",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c7975",
+   "headline_nl": "Democraten boeken historische overwinning in Huis van Afgevaardigden",
+   "summary_nl": "De Democraten hebben de meerderheid in het Huis van Afgevaardigden veroverd, ondanks een recordinvestering van Trump in de midterms. De partij won 260 zetels tegen 173 voor de Republikeinen.",
+   "rubriek": "Buitenland",
+   "score": 8.15,
+   "chosen_at": "2026-12-04T08:21:40.893581+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Manu Raju",
+     "url": "https://x.com/mkraju/status/2128650048170860912",
+     "posted_at": "2026-12-04T00:38:14+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128762811907989578",
+     "posted_at": "2026-12-04T08:06:19+00:00"
+    }
+   ]
+  }
+ ]
 }
