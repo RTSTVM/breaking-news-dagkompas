@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:25:55.573327+00:00",
+ "generated": "2026-12-04T10:41:35.051383+00:00",
  "news": [
   {
    "id": "c8280",
@@ -41,8 +41,8 @@
   },
   {
    "id": "c8252",
-   "headline_nl": "Verstappen, Antonelli en Norris snelst in eerste training Abu Dhabi",
-   "summary_nl": "In de eerste vrije training voor de Abu Dhabi GP stonden Verstappen, Antonelli en Norris bovenaan na twintig minuten. Het laatste GP-weekend van het seizoen is begonnen.",
+   "headline_nl": "Verstappen snelst in eerste training Abu Dhabi; Leclerc en Hamilton binnen drie tienden",
+   "summary_nl": "Max Verstappen zette de snelste tijd neer in de eerste vrije training in Abu Dhabi, op medium banden. Charles Leclerc en Lewis Hamilton lagen binnen drie tienden van zijn tijd.",
    "rubriek": "Sport",
    "score": 5.25,
    "verified_at": "2026-12-04T09:39:11.866309+00:00",
@@ -128,6 +128,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128768062354518507"
+    }
+   ]
+  },
+  {
+   "id": "c8201",
+   "headline_nl": "Hyperliquid stapt over op post-quantumcryptografie; voorstel in Q1 2027",
+   "summary_nl": "Het blockchainplatform Hyperliquid kondigt aan dat het zijn encryptie als topprioriteit naar post-quantumcryptografie omzet. Een technisch voorstel wordt in het eerste kwartaal van 2027 verwacht, gevolgd door testnet- en mainnetreleases.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-04T10:41:35.051383+00:00",
+   "posted_at": "2026-12-04T08:03:04+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128761992806801750"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128797204831715710"
     }
    ]
   },
@@ -2455,6 +2474,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2128624293093548488"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128797362760065081"
     }
    ]
   },
@@ -3329,29 +3352,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2128415551416422850"
-    }
-   ]
-  },
-  {
-   "id": "c7137",
-   "headline_nl": "Samenwerking Mona Keijzer en Groep Markuszower mislukt",
-   "summary_nl": "De samenwerking tussen Mona Keijzer en Groep Markuszower is mislukt. Keijzer start haar eigen partij en wil meedoen aan de Statenverkiezingen.",
-   "rubriek": "Binnenland",
-   "score": 5.75,
-   "verified_at": "2026-12-03T15:35:33.195110+00:00",
-   "posted_at": "2026-12-03T06:36:20+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128484768379478507"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128509719924916691"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2128520349986038266"
     }
    ]
   }

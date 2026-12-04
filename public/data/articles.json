@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:37:32.254392+00:00",
+ "generated": "2026-12-04T10:42:47.947685+00:00",
  "articles": [
   {
    "id": "c8280",
@@ -172,6 +172,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-04T08:57:28.277608+00:00"
+  },
+  {
+   "id": "c8201",
+   "headline": "Hyperliquid stapt over op post-quantumcryptografie; voorstel in Q1 2027",
+   "rubriek": "Tech",
+   "lead": "Hyperliquid maakt de overstap naar post-quantumcryptografie een topprioriteit. Een technisch voorstel volgt in het eerste kwartaal van 2027, daarna komen er releases voor het testnet en het mainnet.",
+   "body": "Het blockchainplatform wil zijn beveiliging aanpassen aan de komst van quantumcomputers. Hyperliquid gebruikt nu voor handtekeningen van zowel gebruikers als validators het algoritme secp256k1 ECDSA. De consensuslaag, HyperBFT, werkt niet met BLS of andere technieken om handtekeningen samen te voegen.\n\nZodra de tests zijn afgerond, wil Hyperliquid overstappen op post-quantumhandtekeningen. Het platform mikt daarbij op compatibiliteit met de post-quantumstandaarden die Ethereum en het bredere EVM-ecosysteem aannemen.\n\nHyperliquid zegt dat de architectuur de overgang eenvoudiger maakt dan bij de meeste andere platforms.\n\nGebruikers hoeven volgens Hyperliquid niets te doen. Het platform stelt dat de activa op zijn L1 vandaag veilig zijn tegen bekende aanvallen.\n\nHet technische voorstel staat gepland voor het eerste kwartaal van 2027. Daarna volgen eerst het testnet en vervolgens het mainnet.",
+   "published_at": "2026-12-04T08:03:04+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128761992806801750"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2128797204831715710"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8201.png",
+    "credit": "Wu Blockchain (Colin Wu)",
+    "credit_url": "https://x.com/WuBlockchain/status/2128761992806801750",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-04T10:42:44.917211+00:00"
   },
   {
    "id": "c8195",
@@ -17532,34 +17560,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T11:22:31.548638+00:00"
-  },
-  {
-   "id": "c4180",
-   "headline": "Prabowo: ex-politiechef wilde hem vermoorden in verraadcomplot",
-   "rubriek": "Buitenland",
-   "lead": "De Indonesische president Prabowo Subianto beschuldigt zijn voormalige landelijke politiechef ervan dat die hem wilde doden. Volgens Prabowo gebeurde dat binnen een complot van verraad.",
-   "body": "Prabowo zegt dat de oud-politiechef het op zijn leven had voorzien. Het is een zware beschuldiging van een zittend staatshoofd aan het adres van de man die eerder aan het hoofd van de nationale politie stond.\n\nMet zijn uitspraak laat Prabowo een schandaal verder oplopen. Daarin spelen beschuldigingen van verraad en illegale surveillance op het hoogste niveau van het Zuidoost-Aziatische land.",
-   "published_at": "2026-11-30T03:58:27+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2127250884245561348"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127268919505260985"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/18558610/pexels-photo-18558610.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Stephen Leonardi",
-    "credit_url": "https://www.pexels.com/@stephen-leonardi-587681991",
-    "pexels_id": 18558610,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-30T05:31:50.672158+00:00"
   }
  ]
 }
