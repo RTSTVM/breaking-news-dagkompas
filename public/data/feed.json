@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T03:13:57.625980+00:00",
+ "generated": "2026-12-04T03:29:21.751866+00:00",
  "news": [
   {
    "id": "c8016",
@@ -1089,6 +1089,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128520052752241055"
+    }
+   ]
+  },
+  {
+   "id": "c7594",
+   "headline_nl": "Japan gaat Cool Japan Fund sluiten na zware verliezen, eerder dan gepland",
+   "summary_nl": "Japan schrapt het verliesgevende Cool Japan Fund eerder dan oorspronkelijk gepland. Een eerder panel had al geadviseerd het fonds te sluiten na zware verliezen.",
+   "rubriek": "Economie",
+   "score": 4.95,
+   "verified_at": "2026-12-04T03:29:21.751866+00:00",
+   "posted_at": "2026-12-03T15:52:26+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128517724124991897"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2128689776526340355"
     }
    ]
   },
@@ -3369,33 +3388,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2128481884657086812"
-    }
-   ]
-  },
-  {
-   "id": "c6875",
-   "headline_nl": "Dow stijgt, Nasdaq daalt door verkoop van AI-aandelen",
-   "summary_nl": "De Dow Jones steeg woensdag, terwijl de Nasdaq daalde door aanhoudende verkopen in aandelen die aan de AI-handel gekoppeld zijn. Het beeld komt van de Amerikaanse beursslot.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-12-02T21:47:48.252589+00:00",
-   "posted_at": "2026-12-02T21:13:42+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128236313161957376"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128236189366751234"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2128241497300472194"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128266044481450359"
     }
    ]
   }
