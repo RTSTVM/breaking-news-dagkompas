@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T03:44:46.949060+00:00",
+ "generated": "2026-12-04T04:00:18.988085+00:00",
  "news": [
+  {
+   "id": "c8044",
+   "headline_nl": "Sara Duterte vecht voor haar politieke toekomst in de Filipijnen",
+   "summary_nl": "Filipijnse vicepresident Sara Duterte, die dit jaar als kandidaat voor het presidentschap gold, probeert haar politieke toekomst te redden. Bloomberg meldt dat zij daarvoor in het nauw zit.",
+   "rubriek": "Buitenland",
+   "score": 3.75,
+   "verified_at": "2026-12-04T04:00:18.988085+00:00",
+   "posted_at": "2026-12-04T03:15:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128689541699539338"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128697268177867161"
+    }
+   ]
+  },
   {
    "id": "c8015",
    "headline_nl": "Anthropic komt via snelle toelatingsregel in Nasdaq-100",
@@ -90,6 +109,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128685811486904516"
+    }
+   ]
+  },
+  {
+   "id": "c7986",
+   "headline_nl": "Zuid-Koreaanse Kospi bereikt bullmarkt met winst van meer dan 20 procent",
+   "summary_nl": "De Zuid-Koreaanse beursindex Kospi is in een bullmarkt beland, met winsten van meer dan 20 procent sinds het novemberdal. Het is een teken van sterk herstel op de Aziatische aandelenmarkt.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-04T04:00:18.988085+00:00",
+   "posted_at": "2026-12-04T01:00:56+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128655761353957777"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128697089764753495"
     }
    ]
   },
@@ -3350,48 +3388,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128284364219760967"
-    }
-   ]
-  },
-  {
-   "id": "c6891",
-   "headline_nl": "Snowflake stijgt 10 procent na beter derdekwartaal en sterke prognose",
-   "summary_nl": "Het aandeel van Snowflake steeg na de publicatie van de cijfers over het derde kwartaal met ruim tien procent. Het bedrijf verwachtte meer omzet dan analisten hadden voorspeld.",
-   "rubriek": "Economie",
-   "score": 4.35,
-   "verified_at": "2026-12-03T00:22:48.566147+00:00",
-   "posted_at": "2026-12-02T21:39:42+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128242732476875120"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128279332673945775"
-    }
-   ]
-  },
-  {
-   "id": "c6886",
-   "headline_nl": "Trump belde Schumer gisteravond, meldt kantoor van Schumer",
-   "summary_nl": "Volgens het kantoor van Senaatsleider Schumer belde president Trump hem de avond ervoor. Over de inhoud van het gesprek is verder weinig bekend.",
-   "rubriek": "Buitenland",
-   "score": 5.85,
-   "verified_at": "2026-12-02T22:03:28.062194+00:00",
-   "posted_at": "2026-12-02T21:38:19+00:00",
-   "sources": [
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2128244339436556315"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2128242382437036093"
-    },
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2128246036431032796"
     }
    ]
   }
