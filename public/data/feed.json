@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T11:43:55.317511+00:00",
+ "generated": "2026-12-04T11:59:29.888590+00:00",
  "news": [
+  {
+   "id": "c8324",
+   "headline_nl": "Democraten: Trump-decreet over federale contractanten belemmert getuigen in Congres-onderzoeken",
+   "summary_nl": "Twee vooraanstaande Democratische Kamerleden beschuldigen de regering-Trump ervan getuigen illegaal te intimideren. Een executive order verbiedt federale contractanten om mee te werken aan onderzoeken van het Congres.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-04T11:59:29.888590+00:00",
+   "posted_at": "2026-12-04T10:55:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128805295040196652"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2128818933327085608"
+    }
+   ]
+  },
   {
    "id": "c8314",
    "headline_nl": "Wielrenner Aurélien Paret-Peintre heeft lymfeklierkanker",
@@ -21,6 +40,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128815820612465108"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128816883834970455"
     }
    ]
   },
@@ -3317,33 +3340,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128504900841611386"
-    }
-   ]
-  },
-  {
-   "id": "c7208",
-   "headline_nl": "Onlusten in Papoea doden 62 mensen bij gewelddadige onafhankelijkheidsprotesten",
-   "summary_nl": "Bij gewelddadige onafhankelijkheidsprotesten in het Indonesische Papoea zijn volgens NU.nl inmiddels 62 mensen gedood, eerder meldde Amnesty International minstens 38 doden. De onrust is nog gaande.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-03T20:02:29.645562+00:00",
-   "posted_at": "2026-12-03T08:22:58+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128404612822516115"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2128580051159388370"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128744897662300438"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128751492542669227"
     }
    ]
   }
