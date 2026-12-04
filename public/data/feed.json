@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-04T14:19:24.955111+00:00",
+ "generated": "2026-12-04T14:35:30.916905+00:00",
  "news": [
+  {
+   "id": "c8495",
+   "headline_nl": "Pochettino: Man United moet tegen Coventry de punten pakken",
+   "summary_nl": "Trainer Pochettino van Manchester United zegt dat elke wedstrijd cruciaal is, zeker tegen Coventry, waar United op de 19e plaats staat. Hij benadrukt rust en het pakken van drie punten.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-04T14:35:30.916905+00:00",
+   "posted_at": "2026-12-04T14:11:01+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2128856313664860415"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128855365756281145"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128854593664667967"
+    }
+   ]
+  },
   {
    "id": "c8462",
    "headline_nl": "NK wielrennen 2027 krijgt parcours over route van de Elfstedentocht",
@@ -17,6 +40,10 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/WielerFlits/status/2128847504691364272"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128857096393240846"
     }
    ]
   },
@@ -162,6 +189,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2128831539551023331"
+    }
+   ]
+  },
+  {
+   "id": "c8373",
+   "headline_nl": "OESO: wereldeconomie groeit sneller dan verwacht, maar kan schokken minder opvangen",
+   "summary_nl": "De OESO verwacht dat de wereldeconomie sneller groeit dan eerder voorzien. Het vermogen om schokken op te vangen neemt volgens de organisatie af, mede door risico's rond de AI-boom.",
+   "rubriek": "Economie",
+   "score": 5.9,
+   "verified_at": "2026-12-04T14:35:30.916905+00:00",
+   "posted_at": "2026-12-04T12:10:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128824174206501216"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128855429446766935"
     }
    ]
   },
@@ -3258,60 +3304,6 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2128443989565096350"
-    }
-   ]
-  },
-  {
-   "id": "c7310",
-   "headline_nl": "Maureen Koster en Diane van Es maken marathondebuut in Rotterdam",
-   "summary_nl": "De Nederlandse toplopers Maureen Koster en Diane van Es debuteren op de marathon in Rotterdam. Het is hun eerste keer op de volledige afstand.",
-   "rubriek": "Sport",
-   "score": 3.15,
-   "verified_at": "2026-12-03T10:55:03.389669+00:00",
-   "posted_at": "2026-12-03T10:31:40+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2128437002505011491"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2128437838471467375"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128452075595911431"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2128544636922671543"
-    }
-   ]
-  },
-  {
-   "id": "c7293",
-   "headline_nl": "Stroomprijs vanmiddag hoogste ooit gemeten; piekuren extra duur",
-   "summary_nl": "De stroomprijs bereikt vanmiddag een recordhoogte. Consumenten die hun verbruik kunnen verschuiven, wordt gevraagd dit tijdens de piekuren niet te doen.",
-   "rubriek": "Binnenland",
-   "score": 7.05,
-   "verified_at": "2026-12-03T11:26:13.395186+00:00",
-   "posted_at": "2026-12-03T10:15:00+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128432809542901937"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2128446587961565448"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128478420342337857"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128535125373632573"
     }
    ]
   }
