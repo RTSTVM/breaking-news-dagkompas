@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T09:23:50.642404+00:00",
+ "generated": "2026-12-04T09:39:11.866309+00:00",
  "news": [
+  {
+   "id": "c8252",
+   "headline_nl": "Laatste GP-weekend van het seizoen in Abu Dhabi van start met eerste training",
+   "summary_nl": "De coureurs zijn in Abu Dhabi begonnen aan het laatste Grand Prix-weekend van het Formule 1-seizoen. De eerste vrije training staat gepland.",
+   "rubriek": "Sport",
+   "score": 5.25,
+   "verified_at": "2026-12-04T09:39:11.866309+00:00",
+   "posted_at": "2026-12-04T09:16:10+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128780389732770143"
+    },
+    {
+     "name": "Formula 1",
+     "url": "https://x.com/F1/status/2128783209693667633"
+    }
+   ]
+  },
   {
    "id": "c8216",
    "headline_nl": "Brand in kernwapenfabriek Sarov doodt vijf medewerkers; geen stralingsgevaar",
@@ -106,8 +125,8 @@
   },
   {
    "id": "c8169",
-   "headline_nl": "Verstappen ontbrak bij F1-diner door persoonlijke omstandigheden",
-   "summary_nl": "Max Verstappen was niet aanwezig bij het traditionele diner van Formule 1-coureurs vanwege persoonlijke omstandigheden. Hij zal dit weekend met een sticker op zijn helm stilstaan bij die situatie.",
+   "headline_nl": "Verstappen ontbrak bij F1-diner door overlijden van zijn oom",
+   "summary_nl": "Max Verstappen was niet aanwezig bij het traditionele coureursdiner vanwege het overlijden van zijn oom. Het diner vond plaats voor het laatste Grand Prix-weekend van het seizoen in Abu Dhabi.",
    "rubriek": "Sport",
    "score": 3.15,
    "verified_at": "2026-12-04T07:35:20.352199+00:00",
@@ -124,6 +143,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128751582774747260"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128781622229062028"
     }
    ]
   },
@@ -3329,33 +3352,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2128364398192271730"
-    }
-   ]
-  },
-  {
-   "id": "c7086",
-   "headline_nl": "Joop Zoetemelk viert tachtigste verjaardag in theater",
-   "summary_nl": "Wielrenner Joop Zoetemelk heeft zijn tachtigste verjaardag gevierd in een theater. Hij werd daar door het publiek in het zonnetje gezet.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-03T08:50:46.118586+00:00",
-   "posted_at": "2026-12-03T05:11:28+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128356422551220724"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2128405622647312863"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2128409285784633588"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2128451688352621016"
     }
    ]
   }
