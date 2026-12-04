@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-04T03:29:21.751866+00:00",
+ "generated": "2026-12-04T03:44:46.949060+00:00",
  "news": [
+  {
+   "id": "c8015",
+   "headline_nl": "Anthropic komt via snelle toelatingsregel in Nasdaq-100",
+   "summary_nl": "Anthropic wordt toegevoegd aan de Nasdaq-100-index, twee weken na zijn recordbeursgang. De opname verloopt via de snelle toelatingsregels voor nieuw genoteerde bedrijven.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-04T03:44:46.949060+00:00",
+   "posted_at": "2026-12-04T01:43:47+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128666800611070183"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128666543282119106"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128693340417728729"
+    }
+   ]
+  },
   {
    "id": "c8016",
    "headline_nl": "Vlucht VTM288 van Laredo naar Niagara Falls wijkt uit naar Nashville na noodcode",
@@ -178,6 +201,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128637689595367822"
+    }
+   ]
+  },
+  {
+   "id": "c7889",
+   "headline_nl": "Amerikaans banenrapport vrijdag: wat de markt verwacht",
+   "summary_nl": "Het grote werkgelegenheidsrapport van november wordt vrijdag in de VS gepubliceerd. Beleggers kijken naar het verwachte effect op de Amerikaanse economie en de rentekoers van de Fed.",
+   "rubriek": "Economie",
+   "score": 4.15,
+   "verified_at": "2026-12-04T03:44:46.949060+00:00",
+   "posted_at": "2026-12-03T21:31:58+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128603171576537389"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128627902455431612"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128692047167054067"
     }
    ]
   },
@@ -3346,48 +3392,6 @@
     {
      "name": "Manu Raju",
      "url": "https://x.com/mkraju/status/2128246036431032796"
-    }
-   ]
-  },
-  {
-   "id": "c6883",
-   "headline_nl": "Manchester City wint met 2-0 van Leeds United",
-   "summary_nl": "Manchester City heeft de Premier League-wedstrijd tegen Leeds United met 2-0 gewonnen. Er is geen Nederlandse of Belgische betrokkenheid bij de wedstrijd.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-02T22:03:28.062194+00:00",
-   "posted_at": "2026-12-02T21:22:18+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2128238353586000080"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128242310416671180"
-    }
-   ]
-  },
-  {
-   "id": "c6874",
-   "headline_nl": "Californië start rechtszaak tegen voorspellingsplatform Kalshi om sportweddenschappen",
-   "summary_nl": "Californië beschuldigt Kalshi van het illegaal aanbieden van een sportweddenschapplatform. Ten minste een dozijn andere staten hebben al eerder actie ondernomen tegen het bedrijf.",
-   "rubriek": "Economie",
-   "score": 5.2,
-   "verified_at": "2026-12-03T03:41:55.185792+00:00",
-   "posted_at": "2026-12-02T21:15:12+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128236565923074230"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2128330190682013952"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2128481884657086812"
     }
    ]
   }
