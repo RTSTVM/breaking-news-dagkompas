@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-04T14:51:20.245391+00:00",
+ "generated": "2026-12-04T15:07:15.193316+00:00",
  "news": [
+  {
+   "id": "c8530",
+   "headline_nl": "Pochettino: Man United moet vertrouwen herstellen en degradatiegevaar onder ogen zien",
+   "summary_nl": "Trainer Mauricio Pochettino zegt dat de spelers mentaal niet op hun best zijn en dat het vertrouwen moet terugkomen. Hij erkent ook de realiteit van de degradatiezorgen bij Manchester United.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-04T15:07:15.193316+00:00",
+   "posted_at": "2026-12-04T14:43:19+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128865277932699883"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128863339539234865"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2128862720371941694"
+    }
+   ]
+  },
   {
    "id": "c8516",
    "headline_nl": "Pochettino: Man United moet geluk verdienen na nederlagen tegen Brentford en Newcastle",
@@ -17,6 +40,25 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2128859385640153543"
+    }
+   ]
+  },
+  {
+   "id": "c8505",
+   "headline_nl": "Trump: Huang zag 'niets crimineels' in verhoor, Congres moet hoorzittingen afronden",
+   "summary_nl": "Trump zegt dat hij 'niets crimineels' zag in de getuigenis van Nvidia-topman Jensen Huang voor het Congres. Hij wil dat het Congres de hoorzittingen snel afrondt.",
+   "rubriek": "Tech",
+   "score": 6.2,
+   "verified_at": "2026-12-04T15:07:15.193316+00:00",
+   "posted_at": "2026-12-04T14:22:03+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128857369887023113"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2128861720361734329"
     }
    ]
   },
@@ -3254,56 +3296,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128444543204786594"
-    }
-   ]
-  },
-  {
-   "id": "c7315",
-   "headline_nl": "Indiaas parlement keurt wetten goed voor sterke uitbreiding",
-   "summary_nl": "Indiase wetgevers hebben wetsvoorstellen van premier Modi goedgekeurd die het parlement fors moeten uitbreiden. Het gaat om een ingrijpende wijziging van de democratische structuur.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-03T11:10:35.540833+00:00",
-   "posted_at": "2026-12-03T10:45:39+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2128440521790001591"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128443062498058445"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128441388169572384"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2128489479153283277"
-    }
-   ]
-  },
-  {
-   "id": "c7318",
-   "headline_nl": "Nederlander Max T. (20) in Japan opgepakt en uitgeleverd aan VS om online kindermisbruik",
-   "summary_nl": "De Nederlander Max T. (20) is in Japan opgepakt en uitgeleverd aan de Verenigde Staten. Hij wordt verdacht van online kindermisbruik.",
-   "rubriek": "Binnenland",
-   "score": 5.8,
-   "verified_at": "2026-12-03T11:26:13.395186+00:00",
-   "posted_at": "2026-12-03T10:40:20+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2128439181995086017"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128448278710616319"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2128488713357291949"
     }
    ]
   }
