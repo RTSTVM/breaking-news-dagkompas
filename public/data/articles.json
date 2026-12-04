@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:02:03.211964+00:00",
+ "generated": "2026-12-04T06:07:15.351600+00:00",
  "articles": [
   {
    "id": "c8093",
@@ -264,6 +264,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-04T04:04:14.389575+00:00"
+  },
+  {
+   "id": "c7952",
+   "headline": "Datajournalist Mona Chalabi gaat werken bij het stadhuis van New York",
+   "rubriek": "Buitenland",
+   "lead": "Datajournalist en kunstenaar Mona Chalabi gaat werken op het stadhuis van New York. Ze komt te werken bij het kantoor van de loco-burgemeester voor Economische Rechtvaardigheid.",
+   "body": "Chalabi maakte de stap bekend in een verklaring die het stadhuis woensdag verspreidde. Ze zegt dat ze de stad leerde kennen door naar mensen te luisteren, spreadsheets te lezen, openbare diensten te gebruiken en \"wat vreemde kunst\" te maken.\n\nNu gaat ze dat doen vanachter \"een klein bureau in het stadhuis\", met toegang tot informatie die volgens haar onduidelijk, verouderd of gewoon verwarrend kan zijn, maar wel waardevol is voor het publiek. \"Als we deze geweldige stad betaalbaarder, veiliger en leefbaarder willen maken, hebben we openbare informatie nodig om daarvoor te pleiten\", aldus Chalabi.\n\nChalabi ontwierp eerder een muurschildering voor de Oculus bij het World Trade Center. Haar werk verscheen in onder meer The New Yorker, The New York Times en The Guardian, en was te zien in het Brooklyn Museum en het Cooper Hewitt Museum. Volgens het stadhuis is ze ook docent grafisch ontwerp aan Al-Quds Bard College in Oost-Jeruzalem.\n\nDe Israëlische krant Haaretz meldt dat burgemeester Zohran Mamdani haar heeft binnengehaald voor een residentie op het stadhuis. Dezelfde krant wijst erop dat Chalabi het zionisme eerder racistisch noemde.",
+   "published_at": "2026-12-04T00:00:22+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2128640518624096681"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2128727287902114127"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7952.jpg",
+    "credit": "The Times of Israel",
+    "credit_url": "https://x.com/TimesofIsrael/status/2128640518624096681",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-04T06:07:15.341849+00:00"
   },
   {
    "id": "c7958",
@@ -17572,34 +17600,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-29T18:29:23.573251+00:00"
-  },
-  {
-   "id": "c4029",
-   "headline": "Van Gerwen leidt 6-4 tegen Doets in halve finale PC Finals",
-   "rubriek": "Sport",
-   "lead": "Michael van Gerwen staat in de halve finale van de Players Championship Finals met 6-4 voor op Kevin Doets. Doets houdt zich staande en blijft in de buurt van zijn landgenoot.",
-   "body": "Michael van Gerwen en Kevin Doets staan tegenover elkaar in de halve finale van de Players Championship Finals. Het is een Nederlands duel om een plek in de finale.\n\nVan Gerwen heeft de leiding met 6-4. Doets laat zich daarmee niet afschudden en blijft in de wedstrijd.\n\nBeide darters maakten eerder in het toernooi opnieuw indruk en bereikten zo de laatste vier.",
-   "published_at": "2026-11-29T17:46:25+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2127096861244715229"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2127142863234318654"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/131017/pexels-photo-131017.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Stephen Niemeier",
-    "credit_url": "https://www.pexels.com/@stephendn",
-    "pexels_id": 131017,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-29T21:04:55.238825+00:00"
   }
  ]
 }

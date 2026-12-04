@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:48:02.809198+00:00",
+ "generated": "2026-12-04T06:03:23.483518+00:00",
  "news": [
   {
    "id": "c8093",
@@ -17,6 +17,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2128711497115136112"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128729944444309566"
     }
    ]
   },
@@ -193,6 +197,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128697089764753495"
+    }
+   ]
+  },
+  {
+   "id": "c7952",
+   "headline_nl": "Datajournalist Mona Chalabi gaat werken bij het stadhuis van New York",
+   "summary_nl": "Mona Chalabi, bekend om haar datajournalistiek, krijgt een functie binnen het stadhuis van New York. Ze zegt daar informatie voor het publiek toegankelijker te willen maken.",
+   "rubriek": "Buitenland",
+   "score": 2.95,
+   "verified_at": "2026-12-04T06:03:23.483518+00:00",
+   "posted_at": "2026-12-04T00:00:22+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2128640518624096681"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2128727287902114127"
     }
    ]
   },
@@ -794,6 +817,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2128718131619066359"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128727295384822005"
     }
    ]
   },
@@ -3361,25 +3388,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2128418462435573940"
-    }
-   ]
-  },
-  {
-   "id": "c6918",
-   "headline_nl": "Luke Shaw: Man United moet samen vechten tegen degradatiezorgen",
-   "summary_nl": "Verdediger Luke Shaw zegt dat Manchester United niet op de tweede-laatste plek mag staan en dat de ploeg het zelf moet oplossen. Hij wijst buiten-het-veld-afleiding van de hand als excuus.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-03T16:22:35.413962+00:00",
-   "posted_at": "2026-12-02T22:38:22+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2128403363079540991"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2128520707546165571"
     }
    ]
   }
