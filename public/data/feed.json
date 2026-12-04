@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T04:46:22.244606+00:00",
+ "generated": "2026-12-04T05:01:49.278214+00:00",
  "news": [
+  {
+   "id": "c8093",
+   "headline_nl": "Centrale bank van India verhoogt rente met half procentpunt",
+   "summary_nl": "De Indiase centrale bank verhoogt de rente met 50 basispunten, meer dan verwacht, vanwege de oplopende inflatie. Het is een krachtige reactie op de stijgende prijzen in het land.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-04T05:01:49.278214+00:00",
+   "posted_at": "2026-12-04T04:42:02+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128711400499380585"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128711497115136112"
+    }
+   ]
+  },
   {
    "id": "c8044",
    "headline_nl": "Sara Duterte vecht voor haar politieke toekomst in de Filipijnen",
@@ -90,6 +109,33 @@
     {
      "name": "Kitco News",
      "url": "https://x.com/KitcoNewsNOW/status/2128684472782454984"
+    }
+   ]
+  },
+  {
+   "id": "c8001",
+   "headline_nl": "MS NOW en vakbond WGAE bereiken principeakkoord voor contract van vier jaar",
+   "summary_nl": "MS NOW en de vakbond WGAE hebben een principeakkoord bereikt over een nieuw contract voor vier jaar. Daarmee is de dreiging van een staking van vrijdag van de baan.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.85,
+   "verified_at": "2026-12-04T05:01:49.278214+00:00",
+   "posted_at": "2026-12-04T01:18:09+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128660095097843991"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128669719775322319"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2128708049611501772"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2128714259148292176"
     }
    ]
   },
@@ -3338,56 +3384,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2128267917955592657"
-    }
-   ]
-  },
-  {
-   "id": "c6906",
-   "headline_nl": "Brentford en Arsenal spelen gelijk 1-1",
-   "summary_nl": "Brentford en Arsenal eindigden in de Premier League in een 1-1 gelijkspel. Het duel was een van de wedstrijden van de avond in Engeland.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-02T22:34:49.177757+00:00",
-   "posted_at": "2026-12-02T22:08:59+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2128250101231399383"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128251803011883230"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128417372826636535"
-    }
-   ]
-  },
-  {
-   "id": "c6900",
-   "headline_nl": "Acteur Chi McBride overleden op 65-jarige leeftijd",
-   "summary_nl": "Acteur Chi McBride, bekend van Hawaii Five-0 en Boston Public, is op 65-jarige leeftijd overleden. Deadline meldt het overlijden.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.75,
-   "verified_at": "2026-12-03T08:35:17.370348+00:00",
-   "posted_at": "2026-12-02T21:43:18+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128243635527536718"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128248422897750229"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128255604838072705"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2128272733775749444"
     }
    ]
   }
