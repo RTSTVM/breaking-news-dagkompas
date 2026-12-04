@@ -1,10 +1,29 @@
 {
- "generated": "2026-12-04T09:54:38.726717+00:00",
+ "generated": "2026-12-04T10:10:18.959623+00:00",
  "news": [
   {
+   "id": "c8280",
+   "headline_nl": "Krokodil valt toerist aan in Mexicaanse zee; man ontsnapt",
+   "summary_nl": "Een krokodil heeft een toerist aangevallen en geprobeerd hem onder water te trekken. De man wist te ontsnappen, zo melden meerdere media op basis van video's.",
+   "rubriek": "Buitenland",
+   "score": 3.0,
+   "verified_at": "2026-12-04T10:10:18.959623+00:00",
+   "posted_at": "2026-12-04T09:46:40+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128790358502907955"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128788066890289631"
+    }
+   ]
+  },
+  {
    "id": "c8252",
-   "headline_nl": "Laatste GP-weekend van het seizoen in Abu Dhabi van start met eerste training",
-   "summary_nl": "De coureurs zijn in Abu Dhabi begonnen aan het laatste Grand Prix-weekend van het Formule 1-seizoen. De eerste vrije training staat gepland.",
+   "headline_nl": "Verstappen, Antonelli en Norris snelst in eerste training Abu Dhabi",
+   "summary_nl": "In de eerste vrije training voor de Abu Dhabi GP stonden Verstappen, Antonelli en Norris bovenaan na twintig minuten. Het laatste GP-weekend van het seizoen is begonnen.",
    "rubriek": "Sport",
    "score": 5.25,
    "verified_at": "2026-12-04T09:39:11.866309+00:00",
@@ -2736,8 +2755,8 @@
   },
   {
    "id": "c7294",
-   "headline_nl": "Bitcoin zakt naar net boven 50.000 dollar; zorgen over beveiliging van munt",
-   "summary_nl": "De bitcoinkoers is verder gedaald tot net boven 50.000 dollar, de laagste stand in ruim twee jaar. Er zijn grote zorgen over de beveiliging van de digitale munt.",
+   "headline_nl": "Cryptomarkt onder 2 biljoen dollar; bitcoin onder realised price met recordverliezen",
+   "summary_nl": "De totale waarde van de cryptomarkt is voor het eerst in twee jaar onder 2 biljoen dollar gezakt. Bitcoin daalde op 3 december tot rond 50.800 dollar, met gerealiseerde verliezen van meer dan 8 miljard dollar.",
    "rubriek": "Economie",
    "score": 5.2,
    "verified_at": "2026-12-03T10:39:33.122658+00:00",
@@ -3337,25 +3356,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2128563854997143778"
-    }
-   ]
-  },
-  {
-   "id": "c7117",
-   "headline_nl": "Tweede Kamer vraagt Washington ASML-export naar China toe te staan",
-   "summary_nl": "De Tweede Kamer heeft een brief naar Washington gestuurd met het verzoek ASML te laten exporteren naar China. Het gaat om de export van chipapparatuur die voor Nederland economisch belangrijk is.",
-   "rubriek": "Tech",
-   "score": 5.5,
-   "verified_at": "2026-12-03T12:44:09.522201+00:00",
-   "posted_at": "2026-12-03T05:58:47+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2128368330025435152"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128466817307869385"
     }
    ]
   }
