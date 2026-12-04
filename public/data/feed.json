@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-04T07:20:19.822031+00:00",
+ "generated": "2026-12-04T07:35:20.352199+00:00",
  "news": [
+  {
+   "id": "c8180",
+   "headline_nl": "Programma World Cup schaatsen in Heerenveen bekend",
+   "summary_nl": "Het programma voor de World Cup schaatsen in Heerenveen is gepubliceerd. Het toernooi trekt internationale topschaatsers naar Friesland.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-04T07:35:20.352199+00:00",
+   "posted_at": "2026-12-04T07:05:44+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128747564367310943"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128748167705346233"
+    }
+   ]
+  },
+  {
+   "id": "c8169",
+   "headline_nl": "Verstappen ontbrak bij F1-diner door persoonlijke omstandigheden",
+   "summary_nl": "Max Verstappen was niet aanwezig bij het traditionele diner van Formule 1-coureurs vanwege persoonlijke omstandigheden. Hij zal dit weekend met een sticker op zijn helm stilstaan bij die situatie.",
+   "rubriek": "Sport",
+   "score": 3.15,
+   "verified_at": "2026-12-04T07:35:20.352199+00:00",
+   "posted_at": "2026-12-04T06:48:27+00:00",
+   "sources": [
+    {
+     "name": "Erik van Haren",
+     "url": "https://x.com/ErikvHaren/status/2128743216233283873"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128750465546428548"
+    }
+   ]
+  },
   {
    "id": "c8093",
    "headline_nl": "Centrale bank van India verhoogt rente met half procentpunt",
@@ -3362,52 +3400,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128391706085126386"
-    }
-   ]
-  },
-  {
-   "id": "c6945",
-   "headline_nl": "Negen Israëlische extremisten krijgen contactverbod na geweld op Westelijke Jordaanoever",
-   "summary_nl": "Negen verdachte extremistische Israëliërs hebben contactverboden gekregen die hen de toegang tot bepaalde delen of het hele Westelijke Jordaanoever ontzeggen. Autoriteiten zeggen dat er vergelijkbare maatregelen komen voor meer verdachten.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-03T11:10:35.540833+00:00",
-   "posted_at": "2026-12-02T23:15:11+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2128266758389690698"
-    },
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2128443447715459336"
-    }
-   ]
-  },
-  {
-   "id": "c6927",
-   "headline_nl": "Japanse Rapidus stelt massaproductie van geavanceerde AI-chips uit",
-   "summary_nl": "Het Japanse chipbedrijf Rapidus stelt de massaproductie van hoogwaardige AI-chips uit, meldt Nikkei Asia. Daarmee loopt de ambitie om in de chipmarkt door te breken vertraging op.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-03T07:48:29.534366+00:00",
-   "posted_at": "2026-12-02T22:51:25+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128260779438739468"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128280818866893191"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2128391157805900054"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128436617610162421"
     }
    ]
   }
