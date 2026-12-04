@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:04:41.714397+00:00",
+ "generated": "2026-12-04T08:10:11.593156+00:00",
  "articles": [
   {
    "id": "c8169",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-04T07:44:12.688994+00:00"
+  },
+  {
+   "id": "c8096",
+   "headline": "India breidt parlement sterk uit voor eerste keer in ruim 50 jaar",
+   "rubriek": "Buitenland",
+   "lead": "India krijgt een veel groter parlement. Het land hervormt de Kamer voor het eerst in ruim vijftig jaar en reserveert een derde van de zetels voor vrouwen.",
+   "body": "Het Indiase parlement heeft deze week een pakket wetten goedgekeurd om de nationale en regionale volksvertegenwoordigingen uit te breiden. Een derde van de zetels is daarbij gereserveerd voor vrouwen. Het pakket maakt de weg vrij voor de grootste verkiezingshervorming in tientallen jaren in 's werelds meest bevolkte land.\n\nPremier Narendra Modi noemt de uitbreiding een overwinning voor vrouwen. Het is voor het eerst in meer dan vijftig jaar dat India de Kamer zo ingrijpend aanpakt.\n\nOp 3 december vierden aanhangers van Modi's regerende Bharatiya Janata Party in New Delhi de goedkeuring van de wetgeving. Modi begroette hen daar.",
+   "published_at": "2026-12-04T04:54:36+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128714565718253875"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128756690195492876"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8096.jpg",
+    "credit": "Financial Times",
+    "credit_url": "https://x.com/FT/status/2128714565718253875",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-04T08:09:59.775097+00:00"
   },
   {
    "id": "c8093",
@@ -786,6 +814,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T22:41:49.011755+00:00"
+  },
+  {
+   "id": "c7849",
+   "headline": "Acronis verhelpt actief misbruikt lek in Backup; CISA zet het op misbruiklijst",
+   "rubriek": "Tech",
+   "lead": "Acronis heeft hotfixes uitgebracht voor een actief misbruikt lek in de Backup-extensie voor cPanel, WHM en Plesk. De Amerikaanse cyberdienst CISA zette de kwetsbaarheid op de lijst met bekende misbruikte lekken.",
+   "body": "De kwetsbaarheid heeft het kenmerk CVE-2026-87887 en is als ernstig beoordeeld. Het gaat om onjuiste autorisatie. Daardoor kunnen aanvallers op afstand zonder bijzondere rechten bij gevoelige informatie komen.\n\nDe Acronis Backup-plugin koppelt de hostingpanelen cPanel, WebHost Manager (WHM) en Plesk aan Acronis Cyber Protect Cloud. Beheerders gebruiken hem om websites, databases, mailboxen en hostingaccounts te herstellen na een calamiteit.\n\nIn een waarschuwing van donderdag meldt Acronis dat het misbruik is waargenomen. Het gaat om beperkte, gerichte aanvallen op installaties van de plugin voor cPanel en WHM. Acronis schrijft dat de kwetsbaarheid in het wild wordt uitgebuit.\n\nGebruikers van de Plesk-extensie moeten zo snel mogelijk updaten naar build 1.8.12-659. Voor cPanel en WHM is een hotfix beschikbaar voor Acronis Backup 1.9.3. Wie versie 1.9.4 draait, krijgt het advies terug te gaan naar de vorige versie en daarna te upgraden naar Acronis Backup 1.9.3.1031.\n\nAcronis raadt klanten ook aan te controleren op tekenen van een mogelijke inbraak. Let op onverwachte wijzigingen in beschermingsplannen en op onbekende pre- en postcommando's in de back-upopties.\n\nCISA nam de kwetsbaarheid op in de Known Exploited Vulnerabilities Catalog. Federale Amerikaanse overheidsinstanties moeten hun systemen binnen twee weken beveiligen, zoals Binding Operational Directive 26-04 voorschrijft. Die richtlijn geldt alleen voor die instanties, maar CISA roept alle beveiligingsteams op de kwetsbaarheid te patchen, ook in het bedrijfsleven. Volgens de dienst is dit type lek een veelgebruikte aanvalsroute voor kwaadwillenden en vormt het grote risico's voor de federale overheid.\n\nIn september verhielp Acronis al een ander actief misbruikt lek in Acronis Backup, met kenmerk CVE-2026-87886. Ook dat werd volgens het bedrijf in beperkte, gerichte aanvallen misbruikt.",
+   "published_at": "2026-12-03T20:19:06+00:00",
+   "sources": [
+    {
+     "name": "CISA Cyber",
+     "url": "https://x.com/CISACyber/status/2128584833853001767"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2128755559528644671"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7849.jpg",
+    "credit": "CISA Cyber",
+    "credit_url": "https://x.com/CISACyber/status/2128584833853001767",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-04T08:10:11.583704+00:00"
   },
   {
    "id": "c7819",
@@ -17532,74 +17588,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-29T22:37:46.559813+00:00"
-  },
-  {
-   "id": "c4055",
-   "headline": "Frankrijk wint Nations Championship-finale van Zuid-Afrika in de laatste seconden",
-   "rubriek": "Sport",
-   "lead": "Frankrijk heeft de eerste finale van het Nations Championship gewonnen. In Twickenham werd het 40-34 tegen Zuid-Afrika, na een try van Theo Attissogbe in de slotfase van een bizarre tweede helft.",
-   "body": "Frankrijk leek na rust op rozen te zitten. Het stond met 20-3 voor. Attissogbe scoorde na 26 minuten door een slecht gemikte lange pass van Mane Libbok te onderscheppen. Emilien Gailleton volgde met een try uit een perfecte cross-kick van Mathieu Jalibert. Thomas Ramos hield het bord draaiende. De teruggekeerde back schoot al zijn acht trappen raak.\n\nZuid-Afrika speelde een groot deel van de eerste helft met veertien man. Kurt-Lee Arendse kreeg eerst geel voor een illegale tackle op Louis Bielle-Biarrey, maar na bekijken van de beelden werd dat een rode kaart van twintig minuten. Bielle-Biarrey moest van het veld en Gailleton kwam voor hem in het veld.\n\nNa rust sloegen de wereldkampioenen terug. Sacha Feinberg-Mngomezulu zette de eerste try neer in de 44e minuut. Daarna scoorden Damian de Allende en Ethan Hooker kort na elkaar, en Eben Etzebeth zorgde rond het uur voor de vierde. Feinberg-Mngomezulu zette alle vier de conversies raak. Zuid-Afrika kwam zo op 31-23 voor, na een ronde van vier tries in een kwartier. Frankrijk verloor daarbij kapitein Antoine Dupont tijdelijk door een gele kaart.\n\nDe Fransen kwamen terug. Een strafschop van Ramos en een try van Charles Ollivon zeven minuten voor tijd brachten hen op 33-31. Twee minuten voor tijd gaf een strafschop van Libbok Zuid-Afrika weer een punt voorsprong. Maar er was nog tijd over. Dupont, inmiddels terug na zijn gele kaart, brak door, en Attissogbe maakte zijn tweede try van de middag.\n\nVoor Zuid-Afrika is het de derde nederlaag op rij. Dat gebeurde voor het laatst in 2021. Eerder verloor het in de poulefase nipt van Frankrijk (21-19) en Ierland (20-17). Coach Rassie Erasmus was er niet bij in Twickenham. Hij zit een schorsing van zes wedstrijden uit, omdat hij had gesuggereerd dat de arbitrage bij de nederlaag in het Stade de France neerkwam op \"match-fixing\".\n\nFrankrijk onderstreepte met de zege zijn status als serieuze kandidaat voor het WK van volgend jaar in Australië.",
-   "published_at": "2026-11-29T18:57:32+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2127114757807444086"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2127123033198338472"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127149398329118751"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4055.jpg",
-    "credit": "BBC Sport",
-    "credit_url": "https://x.com/BBCSport/status/2127114757807444086",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-29T21:36:39.021356+00:00"
-  },
-  {
-   "id": "c4053",
-   "headline": "Maresca boos over uitgebleven penalty; Premier League bevestigt geen ingreep van VAR",
-   "rubriek": "Sport",
-   "lead": "Manchester City-trainer Enzo Maresca vindt dat zijn ploeg in de extra tijd tegen Arsenal een strafschop had moeten krijgen. De Premier League legt uit waarom scheidsrechter en VAR een overtreding zagen noch zagen.",
-   "body": "Bij een 2-2 stand in het Emirates Stadium kreeg Viktor Gyökeres de bal tegen zijn hand bij een kopbal van Josko Gvardiol. Er kwam geen strafschop. Maresca reageerde fel: \"Ik wil er niet eens op ingaan. Het is een duidelijke penalty, heel makkelijk te zien.\"\n\nDe Premier League maakte de redenering van de arbitrage bekend. Scheidsrechter John Brooks zei dat de bal misschien een hand raakt, maar dat hij niet denkt dat dit opzet was. VAR Darren England wees op de positie van de arm: \"Het is de linkerhand, linkerhand, ingetrokken.\"\n\nMaresca kreeg van de scheidsrechter te horen dat de armen en handen van Gyökeres in een natuurlijke positie stonden. Bij ViaPlay reageerde hij sarcastisch: \"Een natuurlijke positie voor een keeper misschien.\"\n\nDe strafschop was niet het enige moment waarop City de arbitrage liever anders had gezien. Bij het tweede doelpunt van Arsenal werd Gianluigi Donnarumma door Gabriel Magalhães met de elleboog tegen het achterhoofd geraakt, maar er kwam geen vrije trap. Ook kwamen Jurriën Timber en Bruno Guimarães weg zonder rode kaart na duels met Jérémy Doku, waarin aan de haren van de Belg leek te worden getrokken.\n\nBij Sky Sports zei Maresca dat het lastig is om het over de scheidsrechter te hebben. Volgens hem is het voor City het beste om het als pech te zien en vooruit te kijken. Over het moment met Donnarumma zei hij dat een keeper het beter kan doen, maar dat het volgens hem een elleboogstoot was.\n\nDe opvolger van Pep Guardiola verwacht dat er excuses van de Premier League komen. Die kreeg City eerder dit seizoen ook na de uitwedstrijd tegen Manchester United. \"We moeten wachten op excuses\", zei hij. Dat City bewust wordt benadeeld, gelooft Maresca niet.",
-   "published_at": "2026-11-29T18:54:25+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127115373694644638"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127115052696195224"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2127113973770178587"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127135741767766109"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4053.jpg",
-    "credit": "Fabrizio Romano",
-    "credit_url": "https://x.com/FabrizioRomano/status/2127115373694644638",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-29T20:34:02.671701+00:00"
   }
  ]
 }

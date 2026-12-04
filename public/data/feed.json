@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:50:50.825567+00:00",
+ "generated": "2026-12-04T08:06:12.737194+00:00",
  "news": [
   {
    "id": "c8180",
@@ -40,6 +40,25 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128751582774747260"
+    }
+   ]
+  },
+  {
+   "id": "c8096",
+   "headline_nl": "India breidt parlement sterk uit voor eerste keer in ruim 50 jaar",
+   "summary_nl": "India hervormt de Kamer voor het eerst in meer dan vijftig jaar en wordt aanzienlijk groter. Premier Modi noemt de uitbreiding een overwinning voor vrouwen.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-04T08:06:12.737194+00:00",
+   "posted_at": "2026-12-04T04:54:36+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2128714565718253875"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2128756690195492876"
     }
    ]
   },
@@ -630,6 +649,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2128615470828081485"
+    }
+   ]
+  },
+  {
+   "id": "c7849",
+   "headline_nl": "Acronis verhelpt actief misbruikt lek in Backup; CISA zet het op misbruiklijst",
+   "summary_nl": "Acronis heeft hotfixes uitgebracht voor een actief misbruikte kwetsbaarheid in de Acronis Backup-extensie voor cPanel, WHM en Plesk. CISA heeft het lek toegevoegd aan de lijst met actief misbruikte kwetsbaarheden.",
+   "rubriek": "Tech",
+   "score": 4.8,
+   "verified_at": "2026-12-04T08:06:12.737194+00:00",
+   "posted_at": "2026-12-03T20:19:06+00:00",
+   "sources": [
+    {
+     "name": "CISA Cyber",
+     "url": "https://x.com/CISACyber/status/2128584833853001767"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2128755559528644671"
     }
    ]
   },
@@ -3370,52 +3408,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2128387547197804729"
-    }
-   ]
-  },
-  {
-   "id": "c6955",
-   "headline_nl": "Executie Fort Hood-schutter Nidal Hasan uitgesteld naar zaterdag; advocaten gaan in beroep",
-   "summary_nl": "De Amerikaanse autoriteiten hebben de geplande executie van Nidal Hasan, veroordeeld schutter van de militaire basis Fort Hood, uitgesteld tot zaterdag. Zijn advocaten zeggen dat zij naar het Hooggerechtshof stappen.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-03T05:13:49.634458+00:00",
-   "posted_at": "2026-12-02T23:46:41+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128274686119219554"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2128353282531996095"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128361295187485068"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2128400406740926834"
-    }
-   ]
-  },
-  {
-   "id": "c6956",
-   "headline_nl": "Harry en Meghan krijgen geen recht op privébeveiliging van Britse politie",
-   "summary_nl": "Prins Harry en Meghan komen volgens de Britse autoriteiten niet in aanmerking voor privébeveiliging door de politie. Het besluit maakt opnieuw deel uit van hun langlopende discussie met de Britse overheid.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-03T07:48:29.534366+00:00",
-   "posted_at": "2026-12-02T23:43:30+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128273886059921449"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128391706085126386"
     }
    ]
   }
