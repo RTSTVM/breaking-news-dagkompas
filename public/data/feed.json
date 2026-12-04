@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:38:29.165619+00:00",
+ "generated": "2026-12-04T15:54:15.135510+00:00",
  "news": [
   {
    "id": "c8530",
@@ -170,6 +170,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2128841512968503464"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2128874467321676060"
     }
    ]
   },
@@ -353,6 +357,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2128868053845000558"
+    }
+   ]
+  },
+  {
+   "id": "c8322",
+   "headline_nl": "Leiders Argentinië en Brazilië ontmoeten elkaar op Mercosur-top in Uruguay",
+   "summary_nl": "De presidenten van Argentinië en Brazilië, die al langer met elkaar in conflict zijn, zullen elkaar treffen op de Mercosur-top in Uruguay. Het is een belangrijk moment voor de regionale samenwerking in Zuid-Amerika.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-04T15:54:15.135510+00:00",
+   "posted_at": "2026-12-04T11:05:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128807810657870270"
+    },
+    {
+     "name": "The Brazilian Report",
+     "url": "https://x.com/BrazilianReport/status/2128875822014439838"
     }
    ]
   },
@@ -1063,6 +1086,25 @@
    ]
   },
   {
+   "id": "c8067",
+   "headline_nl": "Musks politieke donaties bij midterms bijna een half miljard dollar",
+   "summary_nl": "Elon Musk heeft bij de Amerikaanse tussentijdse verkiezingen bijna een half miljard dollar aan politieke donaties gedaan. In de laatste dagen voor de stemming gaf hij nog eens 41 miljoen dollar aan Republikeinse kandidaten.",
+   "rubriek": "Buitenland",
+   "score": 3.9,
+   "verified_at": "2026-12-04T15:54:15.135510+00:00",
+   "posted_at": "2026-12-04T04:00:12+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128700874067206282"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2128876906879635670"
+    }
+   ]
+  },
+  {
    "id": "c8057",
    "headline_nl": "Congres dichter bij strengere exportregels voor Nvidia-chips en ASML naar China",
    "summary_nl": "Het Amerikaanse Congres komt dichter bij strengere beperkingen op de verkoop van Nvidia-AI-chips en ASML-apparatuur aan China. De maatregelen zijn opgenomen in het defensiepakket na goedkeuring door Senaatscommissievoorzitter Tim Scott.",
@@ -1730,8 +1772,8 @@
   },
   {
    "id": "c7838",
-   "headline_nl": "Rusland woedend om Macron-Burnham-opname van een gesprek dat nooit plaatsvond",
-   "summary_nl": "Het Kremlin verspreidt een vermeende telefoonopname tussen de Franse en Britse leider. Volgens Russische reacties is het gesprek nooit gevoerd, wat de kwestie verder aanwakkert.",
+   "headline_nl": "Diplomatieke rel Rusland, Frankrijk en VK om vermeend vervalst telefoongesprek verdiept",
+   "summary_nl": "De diplomatieke ruzie tussen Rusland, Frankrijk en het Verenigd Koninkrijk is verder opgelopen. Moskou houdt vol dat het transcript van een vermeend gesprek tussen de Franse en Britse leiders echt is, terwijl beide landen het als vervalst afdoen.",
    "rubriek": "Buitenland",
    "score": 6.4,
    "verified_at": "2026-12-03T21:50:52.898106+00:00",
@@ -3254,48 +3296,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2128521176633024881"
-    }
-   ]
-  },
-  {
-   "id": "c7352",
-   "headline_nl": "Britse overheid verbiedt losgeldbetalingen door publieke sector en kritieke infrastructuur",
-   "summary_nl": "De Britse regering verbiedt overheidsinstanties en andere kritieke infrastructuur om losgeld te betalen na ransomware-aanvallen. Met de maatregel wil Londen het voor criminelen minder aantrekkelijk maken om cyberaanvallen uit te voeren.",
-   "rubriek": "Tech",
-   "score": 5.95,
-   "verified_at": "2026-12-03T11:41:43.104090+00:00",
-   "posted_at": "2026-12-03T11:33:33+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2128452740334444707"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2128452574189621510"
-    }
-   ]
-  },
-  {
-   "id": "c7359",
-   "headline_nl": "Hershey koopt proteïnereepmaker Built voor 2,8 miljard dollar",
-   "summary_nl": "Snoepfabrikant Hershey neemt eiwitreepjesmerk Built over voor 2,8 miljard dollar in contanten. Hershey speelt daarmee in op de grote vraag naar eiwitrijke producten in de Verenigde Staten.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-03T13:30:07.695232+00:00",
-   "posted_at": "2026-12-03T11:32:10+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2128452226960003150"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128475211641110795"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128525952204320773"
     }
    ]
   }
