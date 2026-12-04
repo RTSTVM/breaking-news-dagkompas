@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T13:47:45.513149+00:00",
+ "generated": "2026-12-04T14:03:39.327040+00:00",
  "news": [
+  {
+   "id": "c8462",
+   "headline_nl": "NK wielrennen 2027 krijgt parcours over route van de Elfstedentocht",
+   "summary_nl": "Het Nederlands kampioenschap op de weg in 2027 krijgt een parcours over de route van de Elfstedentocht. De wedstrijd wordt een eerbetoon aan de iconische tocht.",
+   "rubriek": "Sport",
+   "score": 2.9,
+   "verified_at": "2026-12-04T14:03:39.327040+00:00",
+   "posted_at": "2026-12-04T13:42:51+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2128847675177017494"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2128847504691364272"
+    }
+   ]
+  },
   {
    "id": "c8442",
    "headline_nl": "Bitcoin-ontwikkelaars beloven quantumvoorstellen eind januari",
@@ -40,6 +59,25 @@
    ]
   },
   {
+   "id": "c8409",
+   "headline_nl": "Loting Copa del Rey levert affiches op voor twee stuntclubs",
+   "summary_nl": "De loting voor de zestiende finale van de Copa del Rey heeft affiches opgeleverd voor twee stuntclubs. Er zijn geen Nederlandse clubs bij betrokken.",
+   "rubriek": "Sport",
+   "score": 2.6,
+   "verified_at": "2026-12-04T14:03:39.327040+00:00",
+   "posted_at": "2026-12-04T12:57:22+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128836058926252458"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2128847867704221915"
+    }
+   ]
+  },
+  {
    "id": "c8406",
    "headline_nl": "Steenbergen pakt zilver en Nederland drie medailles op WK kortebaan zwemmen",
    "summary_nl": "Marrit Steenbergen won zilver op het WK kortebaan zwemmen, kort na haar huldiging voor brons. Met Caspar Corbeau levert Nederland in anderhalf uur drie medailles op.",
@@ -55,6 +93,25 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2128834655524717027"
+    }
+   ]
+  },
+  {
+   "id": "c8388",
+   "headline_nl": "Minimumleeftijd voor fatbikes wordt veertien jaar",
+   "summary_nl": "Voor het rijden op een fatbike geldt straks een minimumleeftijd van veertien jaar. Het besluit betreft regels voor deze fietsen in Nederland.",
+   "rubriek": "Binnenland",
+   "score": 4.55,
+   "verified_at": "2026-12-04T14:03:39.327040+00:00",
+   "posted_at": "2026-12-04T12:26:38+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128828321433518322"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128845062142296362"
     }
    ]
   },
@@ -1256,8 +1313,8 @@
   },
   {
    "id": "c7889",
-   "headline_nl": "Amerikaanse werkgelegenheid daalt in november met 6.000 banen; werkloosheid 4,0 procent",
-   "summary_nl": "Het Amerikaanse arbeidsbureau BLS meldt dat het aantal banen in november met 6.000 is gedaald, een vrijwel onveranderde uitkomst. De werkloosheid blijft op 4,0 procent.",
+   "headline_nl": "Amerikaanse economie verliest onverwacht 6.000 banen; werkloosheid 4,0 procent",
+   "summary_nl": "In november daalde het aantal banen in de VS onverwacht met 6.000, terwijl de werkloosheid zakte naar 4,0 procent. Het banencijfer van september en oktober samen is bovendien 78.000 lager bijgesteld.",
    "rubriek": "Economie",
    "score": 4.15,
    "verified_at": "2026-12-04T03:44:46.949060+00:00",
@@ -3251,79 +3308,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2128441441013600400"
-    }
-   ]
-  },
-  {
-   "id": "c7295",
-   "headline_nl": "Solana wil in maart 2027 quantumbestendige beveiliging invoeren",
-   "summary_nl": "Het blockchainplatform Solana streeft ernaar om in maart 2027 quantumbestendige beveiliging te introduceren. Validators volgen eind 2027.",
-   "rubriek": "Tech",
-   "score": 3.35,
-   "verified_at": "2026-12-03T13:30:07.695232+00:00",
-   "posted_at": "2026-12-03T10:11:20+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2128431886640816484"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2128477138798129364"
-    }
-   ]
-  },
-  {
-   "id": "c7299",
-   "headline_nl": "Pro Ref erkent fout van VAR bij handsbeoordeling in Arsenal-City",
-   "summary_nl": "De scheidsrechtersorganisatie Pro Ref geeft toe dat de VAR een veldcontrole had moeten adviseren bij een mogelijke strafschop in de blessuretijd. Manchester City wacht nog op excuses.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-03T14:48:46.248667+00:00",
-   "posted_at": "2026-12-03T10:10:12+00:00",
-   "sources": [
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2128431602015281645"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128497512373686583"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2128499058776170941"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128536338236330011"
-    }
-   ]
-  },
-  {
-   "id": "c7297",
-   "headline_nl": "Aandelenfutures gemengd in afwachting van verhoor Nvidia-topman Huang",
-   "summary_nl": "Beleggers houden de futures op Amerikaanse aandelen in de gaten voor het verhoor van Nvidia-topman Huang. De markt reageert voorzichtig op het nieuws.",
-   "rubriek": "Economie",
-   "score": 3.6,
-   "verified_at": "2026-12-03T12:59:40.531848+00:00",
-   "posted_at": "2026-12-03T10:02:04+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2128429552019832869"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2128473109363573239"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128471491146584408"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128491980862755226"
     }
    ]
   }
