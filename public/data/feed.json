@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T12:15:00.465111+00:00",
+ "generated": "2026-12-04T12:30:46.174539+00:00",
  "news": [
+  {
+   "id": "c8355",
+   "headline_nl": "FC Twente uit fel ongenoegen over deel van eigen achterban",
+   "summary_nl": "De club heeft in een statement haar onvrede geuit over een deel van de eigen supporters. Het bericht geeft weinig details over de aanleiding.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-04T12:30:46.174539+00:00",
+   "posted_at": "2026-12-04T11:35:53+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2128815552823279671"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128827735057354801"
+    }
+   ]
+  },
   {
    "id": "c8324",
    "headline_nl": "Democraten: Trump-decreet over federale contractanten belemmert getuigen in Congres-onderzoeken",
@@ -63,6 +82,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2128823173630058772"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2128825739449434519"
     }
    ]
   },
@@ -631,6 +654,29 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2128775940666687733"
+    }
+   ]
+  },
+  {
+   "id": "c8053",
+   "headline_nl": "Bitcoin-bedrijf Metaplanet kan 15 procent van zijn bitcoin verkopen",
+   "summary_nl": "Metaplanet, het op één na grootste beursgenoteerde bitcoin-bedrijf ter wereld, heeft zijn kapitaalbeleid aangepast. Het kan ongeveer 15 procent van zijn bitcoinbezit verkopen, met de opbrengst voor liquiditeit, aandeleninkoop of preferente aandelen.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-04T12:30:46.174539+00:00",
+   "posted_at": "2026-12-04T03:25:28+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128692138091372621"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2128692134018777197"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128827941656121508"
     }
    ]
   },
@@ -3282,56 +3328,6 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/BarakRavid/status/2128534591627821065"
-    }
-   ]
-  },
-  {
-   "id": "c7257",
-   "headline_nl": "Verstappen en race-engineer Lambiase werken in Abu Dhabi voor het laatst samen",
-   "summary_nl": "Max Verstappen en zijn race-engineer Gianpiero Lambiase rijden zondag in Abu Dhabi hun laatste race samen. Daarmee komt een einde aan een bijzondere samenwerking in de Formule 1.",
-   "rubriek": "Sport",
-   "score": 5.15,
-   "verified_at": "2026-12-03T09:52:50.963705+00:00",
-   "posted_at": "2026-12-03T09:14:25+00:00",
-   "sources": [
-    {
-     "name": "Erik van Haren",
-     "url": "https://x.com/ErikvHaren/status/2128417563826692383"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2128418742518391222"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128423718426743235"
-    },
-    {
-     "name": "Erik van Haren",
-     "url": "https://x.com/ErikvHaren/status/2128452857288708381"
-    }
-   ]
-  },
-  {
-   "id": "c7256",
-   "headline_nl": "UBS-onderzoek: miljardairs willen meer inzetten op moonshots en aandelen",
-   "summary_nl": "Een nieuw onderzoek van UBS laat zien dat miljardairs van plan zijn meer geld te steken in risicovolle moonshots en aandelen. Het gaat om een peiling onder vermogende beleggers.",
-   "rubriek": "Economie",
-   "score": 3.2,
-   "verified_at": "2026-12-03T12:28:26.788386+00:00",
-   "posted_at": "2026-12-03T09:12:26+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128417063324586237"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128461785766199567"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2128529704118350044"
     }
    ]
   }
