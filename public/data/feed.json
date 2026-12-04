@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T01:57:13.090603+00:00",
+ "generated": "2026-12-04T02:12:36.192946+00:00",
  "news": [
+  {
+   "id": "c8016",
+   "headline_nl": "Vlucht VTM288 van Laredo naar Niagara Falls meldt noodcode 7700 boven Mississippi",
+   "summary_nl": "Een MD-83 op vlucht VTM288 van Laredo naar Niagara Falls meldt een noodsituatie en is boven Mississippi op 21.000 voet. De reden van de noodsituatie is nog onbekend.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-04T02:12:36.192946+00:00",
+   "posted_at": "2026-12-04T01:43:24+00:00",
+   "sources": [
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/AirNavRadar/status/2128667977142698486"
+    },
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2128666446494663098"
+    }
+   ]
+  },
   {
    "id": "c7999",
    "headline_nl": "Goud en zilver stijgen door onrust op cryptomarkt; zilver boven 45 dollar",
@@ -17,6 +36,10 @@
     {
      "name": "Kitco News",
      "url": "https://x.com/KitcoNewsNOW/status/2128661518548189281"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2128667435943280924"
     }
    ]
   },
@@ -974,6 +997,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2128598427009491134"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2128668101591888289"
     }
    ]
   },
@@ -3369,33 +3396,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2128250167971504177"
-    }
-   ]
-  },
-  {
-   "id": "c6855",
-   "headline_nl": "NSA dringt aan op snellere encryptie-upgrade; grote techbedrijven steunen oproep",
-   "summary_nl": "De NSA dringt aan op een snellere upgrade van encryptie vanwege de AI-risico's. Grote techbedrijven, waaronder Anthropic en Apple, steunen de oproep van de Amerikaanse regering om de werking van encryptie grondig te herzien.",
-   "rubriek": "Tech",
-   "score": 4.95,
-   "verified_at": "2026-12-02T21:47:48.252589+00:00",
-   "posted_at": "2026-12-02T20:41:46+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128228149909471483"
-    },
-    {
-     "name": "Breaking Defense",
-     "url": "https://x.com/BreakingDefense/status/2128241809256063212"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2128252179773341721"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2128379147483271432"
     }
    ]
   }
