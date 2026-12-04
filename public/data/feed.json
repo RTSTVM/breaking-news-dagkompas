@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:59:29.888590+00:00",
+ "generated": "2026-12-04T12:15:00.465111+00:00",
  "news": [
   {
    "id": "c8324",
@@ -44,6 +44,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2128816883834970455"
+    }
+   ]
+  },
+  {
+   "id": "c8298",
+   "headline_nl": "KLM schrapt bijna 50 verre vluchten in kerstvakantie door tekort aan toestellen",
+   "summary_nl": "KLM heeft bijna vijftig langeafstandsvluchten in de kerstvakantie geschrapt vanwege een tekort aan vliegtuigen. Reizigers worden getroffen door de annuleringen.",
+   "rubriek": "Economie",
+   "score": 6.05,
+   "verified_at": "2026-12-04T12:15:00.465111+00:00",
+   "posted_at": "2026-12-04T10:20:09+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128796491451949431"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128823173630058772"
     }
    ]
   },
@@ -193,6 +212,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2128776475864117497"
+    }
+   ]
+  },
+  {
+   "id": "c8222",
+   "headline_nl": "Interesse in hernieuwbare energie groeit, ondanks beperkte klimaatafspraken",
+   "summary_nl": "De belangstelling voor hernieuwbare energie neemt sterk toe, ook na een VN-klimaattop die geen akkoord over minder fossiel gebruik opleverde. Experts wijzen op goedkope zonne-energie en zorgen over geïmporteerde brandstoffen.",
+   "rubriek": "Economie",
+   "score": 2.9,
+   "verified_at": "2026-12-04T12:15:00.465111+00:00",
+   "posted_at": "2026-12-04T08:25:40+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2128767679494574545"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2128824342595137852"
     }
    ]
   },
@@ -3030,8 +3068,8 @@
   },
   {
    "id": "c7294",
-   "headline_nl": "Cryptomarkt onder 2 biljoen dollar; bitcoin onder realised price met recordverliezen",
-   "summary_nl": "De totale waarde van de cryptomarkt is voor het eerst in twee jaar onder 2 biljoen dollar gezakt. Bitcoin daalde op 3 december tot rond 50.800 dollar, met gerealiseerde verliezen van meer dan 8 miljard dollar.",
+   "headline_nl": "Bitcoin zakt bijna tot 50.000 dollar na grootste capitulatie ooit",
+   "summary_nl": "Bitcoin zakte op vrijdag tot 50.001 dollar op Coinbase, 19 procent lager dan een week eerder. De Fear & Greed-index viel naar het laagste niveau sinds 23 februari.",
    "rubriek": "Economie",
    "score": 5.2,
    "verified_at": "2026-12-03T10:39:33.122658+00:00",
@@ -3294,52 +3332,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2128529704118350044"
-    }
-   ]
-  },
-  {
-   "id": "c7228",
-   "headline_nl": "Botswana onderzoekt sterfte van meer dan veertig olifanten na pompstoring",
-   "summary_nl": "In Botswana worden de doden van meer dan veertig olifanten onderzocht. Volgens de berichten zou een defecte waterpomp de dieren van drinkwater hebben afgesneden.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-03T14:33:02.867392+00:00",
-   "posted_at": "2026-12-03T08:41:56+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2128409388201267471"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128492352134086743"
-    }
-   ]
-  },
-  {
-   "id": "c7221",
-   "headline_nl": "Hack maakt cadeaukaarten van VVV, Bol en Hema niet bruikbaar; tegoeden veilig",
-   "summary_nl": "Een hack maakt cadeaukaarten van VVV, Bol en Hema tijdelijk niet bruikbaar. Intersolve meldt dat de tegoeden zelf veilig zijn.",
-   "rubriek": "Tech",
-   "score": 6.45,
-   "verified_at": "2026-12-03T09:37:16.665218+00:00",
-   "posted_at": "2026-12-03T08:29:50+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2128406341236502801"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128420530634010897"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2128431340504686800"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128504900841611386"
     }
    ]
   }

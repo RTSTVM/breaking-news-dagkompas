@@ -46,6 +46,29 @@
      "posted_at": "2026-12-04T05:29:01+00:00"
     }
    ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c8298",
+   "headline_nl": "KLM schrapt bijna 50 verre vluchten in kerstvakantie door tekort aan toestellen",
+   "summary_nl": "KLM heeft bijna vijftig langeafstandsvluchten in de kerstvakantie geschrapt vanwege een tekort aan vliegtuigen. Reizigers worden getroffen door de annuleringen.",
+   "rubriek": "Economie",
+   "score": 6.05,
+   "chosen_at": "2026-12-04T12:15:00.465111+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128796491451949431",
+     "posted_at": "2026-12-04T10:20:09+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2128823173630058772",
+     "posted_at": "2026-12-04T12:06:10+00:00"
+    }
+   ]
   }
  ]
 }
