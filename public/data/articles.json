@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:11:11.632590+00:00",
+ "generated": "2026-12-04T10:16:25.568160+00:00",
  "articles": [
   {
    "id": "c8280",
@@ -368,6 +368,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-04T08:09:59.775097+00:00"
+  },
+  {
+   "id": "c8092",
+   "headline": "Bewusteloze motorrijder in Vietnam net voor trein van spoor gehaald",
+   "rubriek": "Buitenland",
+   "lead": "In Vietnam is een bewusteloze motorrijder op het nippertje van het spoor gehaald, enkele seconden voordat er een trein langskwam. De man kwam er met lichte verwondingen vanaf.",
+   "body": "Op beeld is te zien hoe de man bewusteloos op de rails ligt. Net voordat de trein aankomt, wordt hij van het spoor getrokken. Het ging om een kwestie van seconden.\n\nDe motorrijder liep lichte verwondingen op. De treinbemanning verleende eerste hulp.",
+   "published_at": "2026-12-04T04:47:39+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2128712817477922860"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2128787518950613309"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/26744447/pexels-photo-26744447.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Rama Febryan",
+    "credit_url": "https://www.pexels.com/@rama-febryan-1351711115",
+    "pexels_id": 26744447,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-04T10:16:25.559436+00:00"
   },
   {
    "id": "c8093",
@@ -17536,38 +17564,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T04:00:03.989764+00:00"
-  },
-  {
-   "id": "c4141",
-   "headline": "Bank of Japan overweegt renteverhoging bij elke vergadering, ook de volgende",
-   "rubriek": "Economie",
-   "lead": "Gouverneur Kazuo Ueda van de Bank of Japan heeft aangekondigd dat de centrale bank bij elke rentevergadering een renteverhoging overweegt. Dat geldt ook voor de eerstvolgende, op 17 en 18 december.",
-   "body": "Ueda zei dat maandag tijdens een toespraak in Nagoya. De bank beslist volgens hem bij elke vergadering opnieuw over de rente. Waar dat op uitkomt, hangt af van de ontwikkelingen in de economie en de prijzen.\n\nDe gouverneur zei ook dat de Bank of Japan haar beleidsrente blijft verhogen zolang de economische en prijsomstandigheden daar aanleiding toe geven. De financiële condities noemde hij nog altijd gunstig, in het Engels 'accommodative'. Dat betekent dat het geldbeleid de economie nog ondersteunt.\n\nDe markt rekent op een renteverhoging tijdens de komende vergadering in december.",
-   "published_at": "2026-11-30T01:50:00+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2127218555938885714"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127222362802200884"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4141.jpg",
-    "credit": "Kyodo News",
-    "credit_url": "https://english.kyodonews.net/articles/-/92961",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_1_021951.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_1_021951.jpg",
-    "duration_s": 30
-   },
-   "version": 2,
-   "written_at": "2026-11-30T02:12:41.324722+00:00"
   }
  ]
 }
