@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T00:08:39.260525+00:00",
+ "generated": "2026-12-04T00:14:01.256839+00:00",
  "articles": [
   {
    "id": "c7923",
@@ -424,6 +424,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T21:07:23.988456+00:00"
+  },
+  {
+   "id": "c7797",
+   "headline": "AI-bedrijf Baseten haalt 3 miljard dollar op tegen dubbele waardering",
+   "rubriek": "Tech",
+   "lead": "Het AI-bedrijf Baseten heeft 3 miljard dollar opgehaald in een Series G-ronde. De waardering komt uit op 30 miljard dollar, ruim het dubbele van zes maanden geleden.",
+   "body": "De nieuwe financieringsronde wordt geleid door Sands Capital en Altimeter Capital. Het geld komt slechts een half jaar na de vorige grote ronde. In juni haalde Baseten 1,5 miljard dollar op, verdeeld over twee tranches met waarderingen van 11 en 13 miljard dollar.\n\nOok die ronde stond onder leiding van Altimeter Capital. Conviction, Spark Capital, Sands Capital en Wellington Management deden toen eveneens mee.\n\nBaseten legt de grote belangstelling van beleggers uit met de groei van de omzet. Het bedrijf zegt dat de jaarlijkse omzetverwachting, gebaseerd op de huidige inkomsten, is verdrievoudigd. Baseten zit bovendien in een populaire markt: AI-inference, oftewel alle infrastructuur die nodig is om AI doorlopend te laten draaien.\n\nHet bedrijf biedt tools waarmee klanten beheren hoe ze meerdere AI-modellen inzetten, zowel frontiermodellen als open-weightmodellen. Daaronder vallen een AI-gateway, vangrails en afgeschermde testomgevingen voor AI-agents. Baseten is ook actief geworden in AI-training met een product dat Loops heet. Daarmee kunnen bedrijven open-weightmodellen verder trainen en herhaaldelijk verbeteren met hun eigen data.\n\nAls vooraanstaande klanten noemt Baseten Canva, Cognition, Coinbase, Datadog en HubSpot.\n\nAan de ronde doen nog meer investeerders mee, onder wie Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons en 01A.",
+   "published_at": "2026-12-03T19:20:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2128570004882780616"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2128638689240653960"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7797.jpg",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-04T00:14:01.245515+00:00"
   },
   {
    "id": "c7798",
@@ -17610,34 +17638,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-29T16:13:58.737505+00:00"
-  },
-  {
-   "id": "c3957",
-   "headline": "Geen Nederlander op wereldbekerpodium veldrijden voor het eerst sinds 2019",
-   "rubriek": "Sport",
-   "lead": "Bij de vrouwen stond zondag voor het eerst sinds 2019 geen Nederlandse op het podium van een wereldbekerwedstrijd veldrijden. In het Tsjechische Tábor won de Italiaanse Sara Casasola.",
-   "body": "Casasola won in de sneeuw op haar 27e verjaardag. Ze finishte na vijf ronden tien seconden voor de Luxemburgse Marie Schreiber. De Britse Zoe Bäckstedt werd derde.\n\nDe Nederlandse vrouwen misten het podium op een haar na niet. Inge van der Heijden werd vierde. Daarachter volgden wereldkampioene Lucinda Brand, Manon Bakker en Ceylin del Carmen Alvarado op de plaatsen vijf tot en met zeven. Shirin van Anrooij eindigde als tiende. Met vijf vrouwen in de top tien was Nederland dus nog volop vertegenwoordigd.\n\nDe laatste keer dat er geen Nederlandse op het wereldbekerpodium stond, was in 2019 in het Amerikaanse Waterloo. Toen won de Tsjechische Katerina Nash, voor de Zwitserse Jolanda Neff en de Britse Evie Richards. Bakker was destijds met een achtste plaats de beste Nederlandse. Sindsdien stond er in elke wereldbekercross minstens één Nederlandse vrouw op het podium.\n\nOok bij de mannen was er zondag geen Nederlander bij de eerste drie. De Belg Thibau Nys won in Tábor en boekte zijn zesde zege op rij. Joris Nieuwenhuis was als negende de beste Nederlander. Tibor Del Grosso had een offday in de sneeuw: hij kwam ten val en eindigde als vijftiende.",
-   "published_at": "2026-11-29T15:01:44+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127055414361477435"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2127078910160781536"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c3957.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/wielrennen/6418185/voor-het-eerst-sinds-2019-geen-nederlandse-veldrijdster-op-wereldbekerpodium.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-29T16:56:48.772950+00:00"
   }
  ]
 }
