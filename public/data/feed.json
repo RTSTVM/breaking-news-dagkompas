@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-04T02:12:36.192946+00:00",
+ "generated": "2026-12-04T02:27:58.289157+00:00",
  "news": [
   {
    "id": "c8016",
-   "headline_nl": "Vlucht VTM288 van Laredo naar Niagara Falls meldt noodcode 7700 boven Mississippi",
-   "summary_nl": "Een MD-83 op vlucht VTM288 van Laredo naar Niagara Falls meldt een noodsituatie en is boven Mississippi op 21.000 voet. De reden van de noodsituatie is nog onbekend.",
+   "headline_nl": "Vlucht VTM288 van Laredo naar Niagara Falls wijkt uit naar Nashville na noodcode",
+   "summary_nl": "Het toestel dat noodcode 7700 meldde boven de Mississippi, wijkt uit naar Nashville en heeft daar een noodsituatie gemeld. De oorzaak is nog niet bekend.",
    "rubriek": "Buitenland",
    "score": 6.15,
    "verified_at": "2026-12-04T02:12:36.192946+00:00",
@@ -17,6 +17,10 @@
     {
      "name": "Flightradar24",
      "url": "https://x.com/flightradar24/status/2128666446494663098"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/AirNavRadar/status/2128672164647772641"
     }
    ]
   },
@@ -373,6 +377,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2128582545386389529"
+    }
+   ]
+  },
+  {
+   "id": "c7805",
+   "headline_nl": "Russische drones treffen regio Kyiv drie dagen achter elkaar; zes doden, meer dan 50 gewond",
+   "summary_nl": "Russische drones hebben de regio rond Kyiv drie dagen achter elkaar aangevallen. Volgens Oekraïense autoriteiten vielen daarbij zes doden en meer dan vijftig gewonden.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-04T02:27:58.289157+00:00",
+   "posted_at": "2026-12-03T19:39:35+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2128574891045613727"
+    },
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/TheStudyofWar/status/2128670078891675840"
     }
    ]
   },
@@ -3369,33 +3392,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2128242843072205011"
-    }
-   ]
-  },
-  {
-   "id": "c6859",
-   "headline_nl": "Newcastle wint met 2-1 van Manchester United; Barnes scoort, Shaw maakt eer",
-   "summary_nl": "Newcastle United heeft Manchester United met 2-1 verslagen in de Premier League. Harvey Barnes scoorde voor de thuisploeg en Luke Shaw bracht in de 87e minuut de eindstand op 2-1.",
-   "rubriek": "Sport",
-   "score": 4.8,
-   "verified_at": "2026-12-02T22:19:15.017545+00:00",
-   "posted_at": "2026-12-02T20:45:26+00:00",
-   "sources": [
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2128229072421675419"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2128233305808265375"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2128231761830453358"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2128250167971504177"
     }
    ]
   }
