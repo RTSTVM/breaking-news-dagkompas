@@ -1,4 +1,702 @@
 {
- "generated": "2026-12-07T08:58:04.574624+00:00",
- "news": []
+ "generated": "2026-12-07T09:13:05.169922+00:00",
+ "news": [
+  {
+   "id": "c8820",
+   "headline_nl": "Premier League publiceert dossier van 958 pagina's over Manchester City",
+   "summary_nl": "De Premier League heeft een dossier van 958 pagina's over vermeende financiële doping door Manchester City openbaar gemaakt. Het gaat om beschuldigingen over financiën van de club.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T07:12:16+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129837995536564396"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2129836371602780606"
+    }
+   ]
+  },
+  {
+   "id": "c8636",
+   "headline_nl": "Transnet herstart activiteiten in haven Durban na cyberaanval",
+   "summary_nl": "Transnet Port Terminals start de activiteiten in Durban weer op, nadat het force majeure had afgekondigd door de cyberaanval op de operationele systemen. De aanval trof containerterminals in vijf Zuid-Afrikaanse havens.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T07:10:09+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2129858397839270244"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129835841774133524"
+    }
+   ]
+  },
+  {
+   "id": "c8733",
+   "headline_nl": "KNMI geeft code geel voor plaatselijk dichte mist in het noorden",
+   "summary_nl": "In de noordelijke helft van Nederland komt deze ochtend plaatselijk dichte mist voor. Het KNMI heeft daarvoor code geel afgegeven en weggebruikers worden gewaarschuwd hun snelheid aan te passen.",
+   "rubriek": "Binnenland",
+   "score": 6.5,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T05:26:35+00:00",
+   "sources": [
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2129813672398651529"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2129810441136447843"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129809776875811016"
+    }
+   ]
+  },
+  {
+   "id": "c8740",
+   "headline_nl": "FT-peiling: meeste economen verwachten Fed-renteverhoging van kwart procentpunt",
+   "summary_nl": "Een nieuwe FT-peiling onder economen toont dat de meerderheid de Amerikaanse centrale bank een renteverhoging van een kwart procentpunt verwacht. Meer dan 40 procent wil een verhoging van een half procentpunt, al deze week.",
+   "rubriek": "Economie",
+   "score": 5.4,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T05:26:32+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129863504941203573"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129809766717211041"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2129835225144230353"
+    }
+   ]
+  },
+  {
+   "id": "c8759",
+   "headline_nl": "Aanvallen op tankers in het Midden-Oosten bedreigen olie-export uit de Golf",
+   "summary_nl": "Een reeks aanvallen op tankers in het Midden-Oosten dreigt de olie-export uit de Perzische Golf te verstoren. De aanvallen vonden plaats in een belangrijke overslagregio.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T05:10:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129805641694716176"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2129831789015318578"
+    }
+   ]
+  },
+  {
+   "id": "c8642",
+   "headline_nl": "Doodstal bij verkeersongeluk met gospelband in Tanzania stijgt naar negen",
+   "summary_nl": "Bij een verkeersongeluk in Tanzania kwamen eerder al meerdere leden van een gospelband om het leven. Een gewonde die op de intensive care lag, is nu ook overleden, waardoor het dodental op negen komt.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T05:01:53+00:00",
+   "sources": [
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2129849864141836667"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2129803560158192018"
+    }
+   ]
+  },
+  {
+   "id": "c8602",
+   "headline_nl": "Indonesië evacueert honderden Papoea's na rellen met 64 doden",
+   "summary_nl": "Indonesië haalt honderden mensen weg uit steden in Papoea nadat rellen 64 levens hebben gekost. De onrust ontstond na een dodelijke aanval op studenten uit Papoea in Kendari, versterkt door nepnieuws.",
+   "rubriek": "Buitenland",
+   "score": 6.75,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T04:32:16+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2129844661984317554"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2129796107685564680"
+    }
+   ]
+  },
+  {
+   "id": "c8643",
+   "headline_nl": "Chinese COMAC sluit binnenlandse deals voor 210 C919-toestellen op luchtvaartbeurs",
+   "summary_nl": "Het Chinese vliegtuigbedrijf COMAC heeft op een luchtvaartbeurs contracten gesloten voor 210 C919-straalvliegtuigen met binnenlandse klanten. Het toestel moet de concurrentie van Airbus en Boeing in China uitdagen.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T04:28:51+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2129849324058132888"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2129800094136619491"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2129797218047848555"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2129795246527783122"
+    }
+   ]
+  },
+  {
+   "id": "c8651",
+   "headline_nl": "Brand op Maasvlakte door lek in waterstofleiding; hele terrein dicht",
+   "summary_nl": "De grote brand op de Maasvlakte is veroorzaakt door een lek in een waterstofleiding, meldt NRC. Het gebied is afgesloten en bedrijven in de Rotterdamse haven ondervinden grote hinder.",
+   "rubriek": "Binnenland",
+   "score": 6.05,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T04:12:06+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129843126244163843"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129828781254742154"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2129815387974021208"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129791034875933023"
+    }
+   ]
+  },
+  {
+   "id": "c8663",
+   "headline_nl": "Pakistan beschuldigt Indiase inlichtingendienst van dodelijke aanval op kopermijn",
+   "summary_nl": "De Pakistaanse regering wijt een dodelijke aanval op een kopermijn aan de Indiase geheime dienst. Het bericht bevat verder weinig details.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T04:05:09+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2129826702226292850"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129811932420940212"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129789282470486163"
+    }
+   ]
+  },
+  {
+   "id": "c8671",
+   "headline_nl": "Zoektocht naar vermist vliegtuig MH370 in diepzee hervat",
+   "summary_nl": "De diepzeezoektocht naar de vermiste Malaysia Airlines-vlucht MH370 is hervat. Het toestel verdween in 2014 met honderden mensen aan boord.",
+   "rubriek": "Buitenland",
+   "score": 4.15,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T03:35:10+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2129817631301763234"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2129852070559653912"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129781737227960734"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129844971863708124"
+    }
+   ]
+  },
+  {
+   "id": "c8617",
+   "headline_nl": "Piloot vermist na crash in Everglades na vliegtuigje boven Havana met propagandafolders",
+   "summary_nl": "Een piloot die propagandafolders boven de Cubaanse hoofdstad Havana had gedropt, is vermist na een crash in de Florida Everglades. De Cubaanse strijdkrachten bevestigden de vlucht.",
+   "rubriek": "Buitenland",
+   "score": 4.45,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T03:24:27+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2129779043104891173"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2129850263351529625"
+    }
+   ]
+  },
+  {
+   "id": "c8745",
+   "headline_nl": "Bitcoin herstelt boven 46.000 dollar nu AI-labs zorgen over encryptie temperen",
+   "summary_nl": "Bitcoin is weer boven 46.000 dollar gekomen na een zwakke periode die het laagste niveau in bijna drie jaar opleverde. Analisten verwachten een korte herstelrally, al blijft de handel wisselvallig.",
+   "rubriek": "Economie",
+   "score": 3.2,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T02:34:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129814451406737888"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129788048543989862"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129766352189555005"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2129839712252649634"
+    }
+   ]
+  },
+  {
+   "id": "c8649",
+   "headline_nl": "Le Pen spreekt na ontmoeting met Meloni in Rome over Europese 'herlevingsbeweging'",
+   "summary_nl": "Marine Le Pen heeft in Rome gesproken na een ontmoeting met de Italiaanse premier Giorgia Meloni. Ze zei dat ze wil bijdragen aan een nationale en Europese herlevingsbeweging.",
+   "rubriek": "Buitenland",
+   "score": 4.15,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T02:17:30+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2129843920272003454"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129762194082402394"
+    }
+   ]
+  },
+  {
+   "id": "c8641",
+   "headline_nl": "Cyberaanvallen verlammen bedrijven in Azië, batterijmaker stopt fabrieken wereldwijd",
+   "summary_nl": "Bedrijven in heel Azië worden door cyberaanvallen gehinderd, waaronder een Zuid-Koreaanse batterijmaker die de productie wereldwijd stillegt. Een Japans softwarebedrijf trok zijn beursgang in na een aanval.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T01:40:11+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2129850664033603860"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2129831211228909881"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129859748543508729"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129752802041688408"
+    }
+   ]
+  },
+  {
+   "id": "c8765",
+   "headline_nl": "WHI Holdings stelt grootste Japanse beursgang van het jaar uit na datalek",
+   "summary_nl": "WHI Holdings heeft de beursgang uitgesteld die het grootste Japanse IPO van het jaar had moeten worden. Een datalek zette het plan van 652 miljoen dollar, gesteund door Bain Capital en GIC, uit het spoor.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T01:09:36+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129798094044680639"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129745103610581385"
+    }
+   ]
+  },
+  {
+   "id": "c8653",
+   "headline_nl": "Thaise premier debatteert over motie van wantrouwen rond corruptie en economie",
+   "summary_nl": "Het Thaise parlement debatteert over een motie van wantrouwen tegen premier. De oppositie verwijt de regering corruptie en een zwakke economie.",
+   "rubriek": "Buitenland",
+   "score": 5.05,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T00:20:10+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2129837280135200999"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129732663942480318"
+    }
+   ]
+  },
+  {
+   "id": "c8618",
+   "headline_nl": "Hezbollah-aanhangers blokkeren weg naar Beiroet na harde aanpak regering",
+   "summary_nl": "Aanhangers van Hezbollah hebben de belangrijkste weg naar de luchthaven van Beiroet geblokkeerd uit protest tegen het optreden van de regering. President Aoun vroeg hen de escalatie te vermijden, en analisten vrezen opnieuw een burgeroorlog in Libanon.",
+   "rubriek": "Buitenland",
+   "score": 5.4,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-07T00:15:12+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2129776708580483463"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2129731416443261228"
+    }
+   ]
+  },
+  {
+   "id": "c8838",
+   "headline_nl": "Red Bull-teambaas wil problemen van Verstappen en Hadjar serieus laten onderzoeken",
+   "summary_nl": "Teambaas Laurent Mekies van Red Bull vindt dat er serieus gekeken moet worden naar de problemen van Max Verstappen en Isack Hadjar. De uitspraak volgt op een lastig seizoen voor het team.",
+   "rubriek": "Sport",
+   "score": 4.55,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T23:47:29+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129725883573231818"
+    },
+    {
+     "name": "Erik van Haren",
+     "url": "https://x.com/ErikvHaren/status/2129825753512759341"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2129724438903951479"
+    }
+   ]
+  },
+  {
+   "id": "c8678",
+   "headline_nl": "Nasdaq en NYSE Arca gaan vanavond over op 23/5-handel",
+   "summary_nl": "Vanavond om 21.00 uur Amerikaanse tijd starten Nasdaq en NYSE Arca met handel van zondag 21.00 tot vrijdag 20.00 uur, met elke nacht een uur pauze. Het is een belangrijke stap richting langere handelstijden voor Amerikaanse aandelen.",
+   "rubriek": "Economie",
+   "score": 4.15,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T23:30:17+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2129810896562110863"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2129791038684287422"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129833334754754981"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129781250277744747"
+    }
+   ]
+  },
+  {
+   "id": "c8821",
+   "headline_nl": "Ajax rekent vrij gemakkelijk af met FC Utrecht in de Eredivisie",
+   "summary_nl": "Ajax won in de Eredivisie van angstgegner FC Utrecht en speelde daarbij vrij gemakkelijk. Het duel stond eerder in het teken van de broers Amrabat, die tegenover elkaar stonden.",
+   "rubriek": "Sport",
+   "score": 3.3,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T23:00:33+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129818628597952562"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129712630440898672"
+    }
+   ]
+  },
+  {
+   "id": "c8846",
+   "headline_nl": "Willem II verslaat Feyenoord en pakt eerste zege van het seizoen",
+   "summary_nl": "Willem II heeft Feyenoord verslagen en daarmee de eerste overwinning van het seizoen behaald. Tonny Vilhena werd na de wedstrijd uitgeroepen tot Speler van de Week.",
+   "rubriek": "Sport",
+   "score": 3.15,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T22:59:50+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129863621853540393"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129712449716990056"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2129857904153071962"
+    }
+   ]
+  },
+  {
+   "id": "c8628",
+   "headline_nl": "Adama Barrow wint presidentsverkiezingen in Gambia voor derde termijn",
+   "summary_nl": "De zittende president Adama Barrow heeft de verkiezingen in Gambia gewonnen en gaat voor een derde termijn. Kiezers kozen voor een bekende kandidaat om werkloosheid en de hoge levensduurte aan te pakken.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T22:45:03+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2129708726206464310"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2129818203480363169"
+    }
+   ]
+  },
+  {
+   "id": "c8803",
+   "headline_nl": "Verstappen sluit seizoen af met emotionele slotrace en krijgt lof uit buitenland",
+   "summary_nl": "Max Verstappen reed een emotionele slotrace van het seizoen en wilde die strijd even staken, volgens meldingen. In het buitenland krijgt hij veel lof en wordt hij een van de besten ooit genoemd.",
+   "rubriek": "Sport",
+   "score": 4.55,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T22:31:00+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129857469513965688"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129808519943610811"
+    },
+    {
+     "name": "Formula 1",
+     "url": "https://x.com/F1/status/2129705191356190966"
+    }
+   ]
+  },
+  {
+   "id": "c8872",
+   "headline_nl": "'I See Buildings Fall Like Lightning' wint vijf prijzen bij British Independent Film Awards",
+   "summary_nl": "De film won onder meer de prijs voor beste Britse onafhankelijke film en de prijs voor beste regie voor Clio Barnard. Ook de prijs voor beste ensemble ging naar een andere productie.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.75,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T22:19:58+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2129707531996201434"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2129722701111783721"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2129709719048569030"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2129707870992359739"
+    }
+   ]
+  },
+  {
+   "id": "c8873",
+   "headline_nl": "Superman-acteur Corenswet onzeker over toekomst na vertrek James Gunn bij DC Studios",
+   "summary_nl": "David Corenswet zegt dat hij de rol blijft spelen zolang hij gewenst is, nu DC Studios van leiding verandert. Hij zegt zelf het laatst te horen wat er speelt.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T22:15:33+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2129701303832211751"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2129743125035749377"
+    }
+   ]
+  },
+  {
+   "id": "c8819",
+   "headline_nl": "Atlético Madrid en Real Betis eindigen in spektakelstuk van 5-6",
+   "summary_nl": "Atlético Madrid en Real Betis speelden een wedstrijd met elf doelpunten, die eindigde in 5-6. De wedstrijd wordt door de media een wedstrijd voor de legende genoemd.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T22:04:48+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129842223898354130"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129849198711320702"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129699376323076311"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2129698597977419777"
+    }
+   ]
+  },
+  {
+   "id": "c8631",
+   "headline_nl": "Arsenal speelt gelijk tegen Tottenham, vierde gelijkspel op rij in Premier League",
+   "summary_nl": "Arsenal heeft in de North London Derby een nederlaag voorkomen met een doelpunt van Gabriel Magalhães. Het is het vierde gelijkspel op rij, wat de titelverdediging in de Premier League verder onder druk zet.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T22:00:08+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2129697425279340607"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2129839073149735402"
+    }
+   ]
+  },
+  {
+   "id": "c8771",
+   "headline_nl": "VS schakelt tanker uit die Iraanse blokkade probeert te breken; Hormuz-gesprekken stokken",
+   "summary_nl": "De Verenigde Staten zeggen een tanker te hebben uitgeschakeld die probeerde de Iraanse blokkade te doorbreken. Tegelijk liggen de gesprekken over de Straat van Hormuz stil.",
+   "rubriek": "Buitenland",
+   "score": 6.75,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T21:28:48+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129770375651189097"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129833698665074727"
+    },
+    {
+     "name": "TankerTrackers.com",
+     "url": "https://x.com/TankerTrackers/status/2129689537538556335"
+    }
+   ]
+  },
+  {
+   "id": "c8595",
+   "headline_nl": "Eisenkot presenteert nieuwe Israëlische regering, beëdiging nog niet rond",
+   "summary_nl": "Gadi Eisenkot heeft president Herzog laten weten dat hij een regeringscoalitie heeft gevormd, enkele uren voor zijn mandaat afliep. Partijen als Bennetts Mensen en Verenigde Torah Judaïsme sluiten zich volgens berichten aan, maar de beëdiging moet nog plaatsvinden.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T21:15:12+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2129859750871306538"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2129852201954664558"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2129849375962579324"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2129849117329531041"
+    }
+   ]
+  },
+  {
+   "id": "c8633",
+   "headline_nl": "Neergestorte Amerikaanse F-16 bij Iran blijkt vriendelijk vuur, geen Iraanse aanval",
+   "summary_nl": "Het Amerikaanse leger zegt dat de F-16 die op 4 december bij Iran neerstortte het slachtoffer was van een incident met vriendelijk vuur. De piloot werd na een noodsprong gered.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-07T09:13:05.169922+00:00",
+   "posted_at": "2026-12-06T21:15:05+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2129689540478595472"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2129817295731994895"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129694156352081964"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129693208716210507"
+    }
+   ]
+  }
+ ]
 }
