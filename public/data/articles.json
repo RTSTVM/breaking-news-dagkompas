@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:21:54.596843+00:00",
+ "generated": "2026-12-07T22:27:26.350619+00:00",
  "articles": [
   {
    "id": "c9479",
@@ -144,6 +144,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-07T21:29:25.012221+00:00"
+  },
+  {
+   "id": "c9439",
+   "headline": "Suno heeft geen bezwaar tegen YouTube-demonetisering van AI-muziek",
+   "rubriek": "Tech",
+   "lead": "AI-muziekplatform Suno steunt het besluit van YouTube om volledig door AI gemaakte nummers uit te sluiten van uitbetalingen via abonnementen. Volgens topman Mikey Shulman moet geld verdienen draaien om het belonen van menselijke creativiteit.",
+   "body": "Shulman liet dat maandag weten in een blogbericht. Hij vindt het belangrijk dat monetisatie draait om \"human artistry and creativity\". Suno is het bekendste AI-muziekplatform en heeft er mede voor gezorgd dat er zoveel AI-nummers op muziekplatforms staan.\n\nYouTube kondigde de maatregelen eerder aan. Naast het uitsluiten van volledig AI-gemaakte muziek van abonnementsuitbetalingen komt er een tool die ook stemmen herkent. Artikelen die zich aanmelden voor het programma kunnen nummers opsporen waarin AI met hun stem \"zingt\" en verzoeken indienen om die te laten verwijderen. Het platform heeft al technologie om video's te vinden waarin AI iemands uiterlijk nabootst.\n\nSuno publiceerde bij het blogbericht ook vier principes over AI, menselijke creativiteit en monetisatie. Volgens Shulman moet elk onderdeel van het muziekecosysteem mensen voorop zetten en hun creativiteit belonen. Nummers met weinig menselijke inbreng, bijvoorbeeld wanneer één simpele prompt een heel nummer oplevert, moeten volgens hem op streamingdiensten als AI worden aangeduid. Artiesten moeten zelf kunnen bepalen of en hoeveel ze over hun creatieve proces vertellen.\n\nSuno introduceert zelf ook twee functies. De eerste, \"Suno liner notes\", toont hoeveel menselijke inbreng en inspanning in een nummer zit. De tweede is een label dat een nummer als door mensen gemaakt aanmerkt, mits er een minimale controleerbare hoeveelheid menselijke creativiteit in zit.\n\nMichael Nash van Universal Music Group noemt het besluit van YouTube een belangrijke stap. Hij zegt dat artiesten die lijn van elk platform mogen verwachten. Suno ligt zelf onder vuur van Universal en Sony, die het bedrijf voor de rechter hebben gesleept wegens grootschalige schending van auteursrechten bij het trainen van de modellen. Warner Music Group schikte vorig jaar en werkt samen met Suno, net als BMG en Believe.\n\nTidal ging vorige maand verder en verbant volledig AI-gemaakte nummers helemaal van het platform. Spotify en Apple Music laten zulke muziek nog toe, maar gebruiken AI-labels. Spotify zei dit jaar bovendien AI-nummers niet aan te bevelen in algoritmes en redactionele afspeellijsten.",
+   "published_at": "2026-12-07T20:19:12+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130034410674442432"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130061686665318832"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9439.jpg",
+    "credit": "The Hollywood Reporter",
+    "credit_url": "https://www.hollywoodreporter.com/music/music-industry-news/suno-endorses-youtube-decision-to-demonetize-ai-music-1236770914/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T22:27:10.476284+00:00"
   },
   {
    "id": "c9422",
@@ -1172,6 +1200,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-07T15:29:58.818983+00:00"
+  },
+  {
+   "id": "c9143",
+   "headline": "Aanvaller misbruikte Nvidia-stuurprogramma bij inbraak in Koreaans AI-datacenter",
+   "rubriek": "Tech",
+   "lead": "Hackers braken in bij NHN Cloud via kwetsbaarheden in Nvidia-stuurprogramma's voor videokaarten. Het Koreaanse cloudbedrijf bevestigt dat er malware is geïnstalleerd en een hypervisor is gecompromitteerd. Een lek van persoonsgegevens is nog niet bevestigd.",
+   "body": "De aanvaller maakte misbruik van zwakke plekken in Nvidia GPU-stuurprogramma's en drong zo binnen in containers in de regio Gwangju. Dat meldt NHN Cloud zelf in een openbare mededeling. Het gaat volgens het bedrijf om een inbraak door een externe partij, met installatie van malware.\n\nDe eerste poging tot binnendringen werd op 29 november geregistreerd. Het precieze moment van de inbraak onderzoekt het bedrijf nog. NHN Cloud is een grote cloudaanbieder in Zuid-Korea met meer dan 7.200 klanten in binnen- en buitenland, onder wie de Bank of Korea, Coupang, HYBE en meerdere overheidsorganisaties.\n\nNHN Cloud zag sporen van externe communicatie met een aantal klantomgevingen op de gecompromitteerde hypervisor. Dat het om weggesluisde persoonsgegevens gaat, heeft het bedrijf tot nu toe niet vastgesteld. Getroffen klanten krijgen een aparte melding over een mogelijk datalek.\n\nHet bedrijf blokkeerde de IP-adressen van de aanvaller, schakelde de API van het gehackte beheerprogramma uit, isoleerde de gebruikte nodes en trok rechten in waarvan het vermoedt dat ze zijn buitgemaakt. De inbraak is gemeld bij het Koreaanse beveiligingsagentschap KISA. Klanten kunnen controleren of hun systemen contact hadden met de IP-adressen 84.32.70[.]155 en 66.165.226[.]43 om de gevolgen voor hun eigen omgeving in te schatten.\n\nNa extra noodwerkzaamheden om de infrastructuur te stabiliseren is de API-toegang in alle cloudregio's hersteld, om 09.00 uur lokale tijd. Op 4 december meldde NHN Cloud al een DDoS-aanval op de regio Pyeongchon, die tot haperende toegang tot de cloudconsole en API's leidde.\n\nOp 30 september maakte Nvidia vijf ernstige kwetsbaarheden bekend in zijn GPU-stuurprogramma's voor Linux en Windows. Bij de meeste kan misbruik leiden tot het uitvoeren van code en het verkrijgen van hogere rechten. Welke kwetsbaarheden de aanvaller bij NHN Cloud precies gebruikte, is nog niet openbaar.",
+   "published_at": "2026-12-07T14:00:04+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2129938997715841163"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2130063700983738392"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9143.jpg",
+    "credit": "Decrypt",
+    "credit_url": "https://x.com/DecryptMedia/status/2129938997715841163",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T22:27:26.338563+00:00"
   },
   {
    "id": "c9101",
@@ -17646,62 +17702,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T16:22:59.954870+00:00"
-  },
-  {
-   "id": "c5390",
-   "headline": "Frenkie de Jong mist door nieuwe blessure rest van kalenderjaar bij Barcelona",
-   "rubriek": "Sport",
-   "lead": "Frenkie de Jong is opnieuw geblesseerd en staat de rest van het kalenderjaar aan de kant bij FC Barcelona. De club bevestigt een kuitblessure aan zijn linkerbeen.",
-   "body": "De middenvelder ging zondag in de competitiewedstrijd tegen Deportivo na 65 minuten naar de kant. Barcelona won met 1-5. Na afloop zei trainer Hansi Flick al te vrezen dat hij De Jong voorlopig zou moeten missen. Maandag volgden medische tests, dinsdag bevestigde de club de kuitblessure.\n\nHoelang De Jong precies uitvalt, maakt Barcelona niet bekend. De club laat de hersteltijd afhangen van de vooruitgang van de blessure. Spaanse en Catalaanse media melden dat de 29-jarige Nederlander ongeveer een maand moet rusten en pas in 2027 terugkeert.\n\nDaardoor mist De Jong de La Liga-topper tegen Atlético Madrid van woensdag en de Champions League-wedstrijd tegen Manchester City van volgende week.\n\nHet is een nieuwe tegenslag in een seizoen vol blessures. De Jong miste de eerste maanden door een knieblessure die hij afgelopen zomer opliep op het WK in de Verenigde Staten, Canada en Mexico. Hij werd na zijn terugkeer als noodoplossing in de defensie gebruikt, maar stond tegen Deportivo weer op het middenveld. In de eerste seizoenshelft kwam hij tot zeven wedstrijden voor Barcelona, goed voor 382 minuten.\n\nOok bij Oranje bleef zijn inbreng beperkt. Vorige maand liet hij de Nations League-wedstrijd tegen Duitsland schieten vanwege lichte klachten. Tegen Griekenland in Amsterdam speelde hij alleen de eerste helft.\n\nInterlands hoeft De Jong door deze blessure niet te missen. De ploeg van bondscoach Xavi Hernández speelt pas eind maart weer, dan volgt een tweeluik met Portugal in de kwartfinales van de Nations League.",
-   "published_at": "2026-12-01T11:46:21+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127731023525949732"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2127733636476842036"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5390.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/voetbal/6418370/frenkie-de-jong-mist-door-nieuwe-blessure-rest-van-kalenderjaar-bij-barcelona.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T12:25:54.015432+00:00"
-  },
-  {
-   "id": "c5392",
-   "headline": "Rusland begroot voor 2027 hoogste defensiebudget sinds begin van de oorlog",
-   "rubriek": "Buitenland",
-   "lead": "Rusland trekt in 2027 een recordbedrag uit voor defensie: 17 biljoen roebel, het hoogste bedrag sinds het begin van de oorlog in Oekraïne. President Poetin tekende de begroting voor 2027 tot en met 2029.",
-   "body": "De militaire uitgaven bedragen volgend jaar 17 biljoen roebel, omgerekend 189 miljard euro. Dat is 35 procent van alle uitgaven. In 2028 en 2029 gaat er telkens meer dan 16 biljoen roebel naar \"nationale defensie\". Volgend jaar liggen de militaire uitgaven ruim vijf keer hoger dan vóór de invasie in 2021.\n\nVoor de komende drie jaar samen gaat het om 50 biljoen roebel, ruim 550 miljard euro. Rekent men ook de uitgaven voor interne veiligheid, politie en inlichtingendiensten mee, dan is dat 44 procent van de federale uitgaven. In de begroting van 2025 stond nog ruim 13 biljoen roebel voor defensie, in die van 2026 ruim 12 biljoen. Volgens mediaberichten kunnen de werkelijke militaire uitgaven in 2026 40 procent hoger uitvallen dan geraamd.\n\nRusland moet daarvoor bezuinigen. De financiering voor sociale ondersteuning, zorg en huisvesting daalt. Het geld voor kankerzorg gaat van bijna 45 miljard roebel naar nog geen 4 miljard roebel. Ziekenhuizen en klinieken krijgen 30 procent minder voor bouw en renovatie dan eerder gepland. Regio's mogen volgens mediaberichten geld dat bedoeld was voor het moderniseren van voorzieningen en infrastructuur nu inzetten voor de oorlog.\n\nOndanks diverse belastingverhogingen verwacht de regering een jaarlijks tekort van meer dan 5 biljoen roebel, zo'n 55 miljard euro. Dat is 2,2 procent van het bbp. De extra belastingen gelden onder meer voor passief inkomen zoals rente op spaargeld en dividend, voor aankopen bij buitenlandse webwinkels en voor de overwinsten van bedrijven, vooral in de grondstoffensector. Internationale sancties op Russische brandstof en Oekraïense aanvallen op de Russische olieraffinage zetten de energie-inkomsten onder druk. Die inkomsten zijn een belangrijke geldbron voor de oorlog.\n\nVolgens The Washington Post toont de begroting dat Poetin niet van plan is de oorlog op korte termijn te beëindigen. De krant Novaya Gazeta Europe schat de onherstelbare economische schade van bijna vijf jaar oorlog voor Rusland op 19 biljoen roebel, ongeveer 209 miljard euro.",
-   "published_at": "2026-12-01T11:46:21+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127731019390373958"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127813974171246874"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5392.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/spanningen-oekraine/6418397/rusland-bezuinigt-op-sociale-zekerheid-zorg-en-huisvesting-om-oorlog-te-betalen.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T17:26:00.384247+00:00"
   }
  ]
 }

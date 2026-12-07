@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:10:44.887341+00:00",
+ "generated": "2026-12-07T22:26:18.671200+00:00",
  "news": [
   {
    "id": "c9479",
@@ -40,6 +40,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130058398993662307"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130064471670620604"
     }
    ]
   },
@@ -97,6 +101,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130045120661668331"
+    }
+   ]
+  },
+  {
+   "id": "c9439",
+   "headline_nl": "Suno heeft geen bezwaar tegen YouTube-demonetisering van AI-muziek",
+   "summary_nl": "AI-muziekgenerator Suno accepteert dat YouTube AI-nummers niet meer laat verdienen. Het bedrijf zet daarmee geen stap om dat beleid aan te vechten.",
+   "rubriek": "Tech",
+   "score": 2.95,
+   "verified_at": "2026-12-07T22:26:18.671200+00:00",
+   "posted_at": "2026-12-07T20:19:12+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130034410674442432"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130061686665318832"
     }
    ]
   },
@@ -862,6 +885,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129953219744837916"
+    }
+   ]
+  },
+  {
+   "id": "c9143",
+   "headline_nl": "Aanvaller misbruikte Nvidia-stuurprogramma bij inbraak in Koreaans AI-datacenter",
+   "summary_nl": "NHN Cloud meldt dat een aanvaller een kwetsbaarheid in een Nvidia GPU-stuurprogramma gebruikte om in het nationale Koreaanse AI-datacenter in te breken. Er is volgens het bedrijf nog geen bevestigd lek van persoonsgegevens.",
+   "rubriek": "Tech",
+   "score": 4.8,
+   "verified_at": "2026-12-07T22:26:18.671200+00:00",
+   "posted_at": "2026-12-07T14:00:04+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2129938997715841163"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2130063700983738392"
     }
    ]
   },
@@ -3346,56 +3388,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2129707870992359739"
-    }
-   ]
-  },
-  {
-   "id": "c8873",
-   "headline_nl": "Superman-acteur Corenswet onzeker over toekomst na vertrek James Gunn bij DC Studios",
-   "summary_nl": "David Corenswet zegt dat hij de rol blijft spelen zolang hij gewenst is, nu DC Studios van leiding verandert. Hij zegt zelf het laatst te horen wat er speelt.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.95,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-06T22:15:33+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2129701303832211751"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2129743125035749377"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130014556554494009"
-    }
-   ]
-  },
-  {
-   "id": "c8819",
-   "headline_nl": "Atlético Madrid en Real Betis eindigen in spektakelstuk van 5-6",
-   "summary_nl": "Atlético Madrid en Real Betis speelden een wedstrijd met elf doelpunten, die eindigde in 5-6. De wedstrijd wordt door de media een wedstrijd voor de legende genoemd.",
-   "rubriek": "Sport",
-   "score": 3.35,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-06T22:04:48+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129842223898354130"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129849198711320702"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129699376323076311"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2129698597977419777"
     }
    ]
   }
