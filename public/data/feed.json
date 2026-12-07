@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:07:43.842026+00:00",
+ "generated": "2026-12-07T15:23:56.832922+00:00",
  "news": [
   {
    "id": "c9169",
@@ -17,6 +17,25 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2129950331756745048"
+    }
+   ]
+  },
+  {
+   "id": "c9156",
+   "headline_nl": "Filmstudio A24 haalt 400 miljoen dollar op en krijgt waardering van 5 miljard",
+   "summary_nl": "Filmstudio A24 heeft 400 miljoen dollar aan investering veiliggesteld, waarmee de waardering op 5 miljard dollar komt. TheWrap meldt het.",
+   "rubriek": "Economie",
+   "score": 3.7,
+   "verified_at": "2026-12-07T15:23:56.832922+00:00",
+   "posted_at": "2026-12-07T14:22:29+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2129944641374208396"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2129954059851608505"
     }
    ]
   },
@@ -67,6 +86,33 @@
    ]
   },
   {
+   "id": "c9142",
+   "headline_nl": "Auto rijdt door winkel in tankstation langs A32; twee zwaargewonden",
+   "summary_nl": "Een auto is dwars door een winkel in een tankstation langs de A32 gereden. Twee mensen raakten zwaargewond.",
+   "rubriek": "Binnenland",
+   "score": 4.75,
+   "verified_at": "2026-12-07T15:23:56.832922+00:00",
+   "posted_at": "2026-12-07T14:01:42+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129939409797554674"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2129955214002356444"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129953222299209798"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129953219744837916"
+    }
+   ]
+  },
+  {
    "id": "c9101",
    "headline_nl": "Anis Hadj Moussa mist laatste training Feyenoord voor duel met Viking",
    "summary_nl": "Anis Hadj Moussa heeft de laatste training van Feyenoord gemist voor het Europese duel met Viking. Meer details over zijn afwezigheid zijn nog niet bekend.",
@@ -82,6 +128,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2129940195705229672"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2129953693332336917"
     }
    ]
   },
@@ -549,6 +599,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2129904489133920662"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2129953825972744563"
     }
    ]
   },
@@ -805,6 +859,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2129871967071211792"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2129954091732476295"
     }
    ]
   },
