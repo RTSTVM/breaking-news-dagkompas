@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:50:05.847752+00:00",
+ "generated": "2026-12-07T20:05:43.871514+00:00",
  "news": [
   {
    "id": "c9377",
@@ -197,6 +197,25 @@
    ]
   },
   {
+   "id": "c9281",
+   "headline_nl": "Eli Lilly zet maandelijks obesitasmedicijn door naar pivotale studies",
+   "summary_nl": "Eli Lilly gaat met een obesitasmedicijn dat maandelijks wordt toegediend naar pivotale studies. Het bedrijf richt zich op behandelingen met langer werkende effecten.",
+   "rubriek": "Tech",
+   "score": 4.3,
+   "verified_at": "2026-12-07T20:05:43.871514+00:00",
+   "posted_at": "2026-12-07T17:03:34+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129985180395815391"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2130026939771506980"
+    }
+   ]
+  },
+  {
    "id": "c9286",
    "headline_nl": "Bohemian Rhapsody nummer 1 in Top 2000; Dolly Parton in top tien na overlijden",
    "summary_nl": "De Top 2000 is onthuld met Bohemian Rhapsody op nummer 1. Dolly Parton komt na haar overlijden voor het eerst in de top tien terecht.",
@@ -300,6 +319,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2129973163891302683"
+    }
+   ]
+  },
+  {
+   "id": "c9223",
+   "headline_nl": "BIS waarschuwt voor hoge schuldlasten door AI-bedrijven en overheden",
+   "summary_nl": "Een grote groep economieën krijgt volgens de Bank for International Settlements de hoogste schuldkosten in decennia. AI-bedrijven concurreren met overheden om financiering.",
+   "rubriek": "Economie",
+   "score": 3.9,
+   "verified_at": "2026-12-07T20:05:43.871514+00:00",
+   "posted_at": "2026-12-07T15:45:13+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129965462070927594"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130024858759094399"
     }
    ]
   },
@@ -748,6 +786,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2129916343239520724"
+    }
+   ]
+  },
+  {
+   "id": "c9052",
+   "headline_nl": "Zes tieners opgepakt voor vermeende ontvoeringsplannen rond Mbappé",
+   "summary_nl": "Een Franse bende zou van plan zijn geweest Kylian Mbappé bij zijn huis te ontvoeren. Zes tieners zijn opgepakt.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-07T20:05:43.871514+00:00",
+   "posted_at": "2026-12-07T12:11:01+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129911556301279488"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130024906704252974"
     }
    ]
   },
@@ -1881,6 +1938,25 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2129908794914197947"
+    }
+   ]
+  },
+  {
+   "id": "c8854",
+   "headline_nl": "Eredivisie-speelronde overschaduwd door vuurwerkstakingen en afgelasting",
+   "summary_nl": "De vijftiende speelronde in de Eredivisie werd bewogen door meerdere vuurwerkstakingen. De wedstrijd ADO Den Haag - Excelsior werd afgelast, terwijl acht andere duels wel werden gespeeld.",
+   "rubriek": "Sport",
+   "score": 3.55,
+   "verified_at": "2026-12-07T20:05:43.871514+00:00",
+   "posted_at": "2026-12-07T06:47:33+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129830151341183019"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130023929246859272"
     }
    ]
   },
