@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-07T12:46:50.608997+00:00",
+ "generated": "2026-12-07T13:01:51.203193+00:00",
  "news": [
+  {
+   "id": "c9050",
+   "headline_nl": "Brand bij waterstofleiding hindert werk in Rotterdamse haven",
+   "summary_nl": "Bij een waterstofleiding in de Rotterdamse haven is brand uitgebroken. Het brandt er de werkzaamheden in het havengebied.",
+   "rubriek": "Binnenland",
+   "score": 6.1,
+   "verified_at": "2026-12-07T13:01:51.203193+00:00",
+   "posted_at": "2026-12-07T12:11:32+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129911686505070904"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129918636814938348"
+    }
+   ]
+  },
+  {
+   "id": "c9051",
+   "headline_nl": "Yolanthe Cabau vertelt in Netflix-serie over haar kinderwens",
+   "summary_nl": "Voetbalinternational Yolanthe Cabau praat in een Netflix-serie over haar wens om kinderen te krijgen.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-07T13:01:51.203193+00:00",
+   "posted_at": "2026-12-07T12:11:32+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129911684223377539"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129916343239520724"
+    }
+   ]
+  },
   {
    "id": "c9041",
    "headline_nl": "Marcel Hirscher maakt na twee jaar zijn rentree voor Nederland",
@@ -75,6 +113,25 @@
    ]
   },
   {
+   "id": "c9027",
+   "headline_nl": "Minister Sjoerdsma reist met spoed naar VS voor gesprekken over sancties ASML",
+   "summary_nl": "Minister Sjoerdsma gaat met spoed naar de Verenigde Staten om te spreken over sancties die de chipmachinefabrikant ASML raken. De gesprekken zijn nog gaande.",
+   "rubriek": "Economie",
+   "score": 7.05,
+   "verified_at": "2026-12-07T13:01:51.203193+00:00",
+   "posted_at": "2026-12-07T11:51:12+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129906570775462399"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129920495633956982"
+    }
+   ]
+  },
+  {
    "id": "c9024",
    "headline_nl": "Accenture ontslaat topman Amerika John Walsh vanwege relatie met medewerker",
    "summary_nl": "Het consultancybedrijf Accenture heeft John Walsh, de topman van de activiteiten in Amerika, ontslagen vanwege een relatie met een medewerker. Walsh was een van de langstzittende senior leiders van het bedrijf.",
@@ -113,6 +170,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2129903791407313083"
+    }
+   ]
+  },
+  {
+   "id": "c9010",
+   "headline_nl": "Een van de laatste Navajo Code Talkers uit de Tweede Wereldoorlog overleden",
+   "summary_nl": "Een van de laatste overlevende Navajo Code Talkers, die in de Tweede Wereldoorlog geheime berichten in hun taal versleutelden, is overleden. Hun werk speelde een belangrijke rol in de Amerikaanse oorlogsvoering in de Pacific.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-07T13:01:51.203193+00:00",
+   "posted_at": "2026-12-07T11:19:37+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2129898621466231149"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129920500117778939"
     }
    ]
   },
@@ -610,8 +686,8 @@
   },
   {
    "id": "c8820",
-   "headline_nl": "Premier League publiceert dossier van 958 pagina's over Manchester City",
-   "summary_nl": "De Premier League heeft een dossier van 958 pagina's over vermeende financiële doping door Manchester City openbaar gemaakt. Het gaat om beschuldigingen over financiën van de club.",
+   "headline_nl": "Toezichthouder start formele beoordeling van betrokkenen bij Manchester City-vonnis",
+   "summary_nl": "De Independent Football Regulator is begonnen met formele beoordelingen van personen die genoemd worden in het vonnis over Manchester City. Dit volgt op het 958 pagina's tellende dossier dat de Premier League publiceerde.",
    "rubriek": "Sport",
    "score": 4.0,
    "verified_at": "2026-12-07T09:13:05.169922+00:00",
@@ -907,6 +983,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2129796107685564680"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2129915898139955513"
     }
    ]
   },
@@ -1118,6 +1198,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2129869525206134976"
+    }
+   ]
+  },
+  {
+   "id": "c8781",
+   "headline_nl": "Taiex keldert nadat Nvidia zendingen naar Taiwan opnieuw beoordeelt op naleving VS-wet",
+   "summary_nl": "De Taiwanese beursindex Taiex daalde maandag scherp nadat Nvidia aankondigde sommige productzendingen naar Taiwan opnieuw te beoordelen op naleving van Amerikaanse wetgeving. Beleggers reageren nerveus op mogelijke gevolgen voor de chipleveringsketen.",
+   "rubriek": "Economie",
+   "score": 5.4,
+   "verified_at": "2026-12-07T13:01:51.203193+00:00",
+   "posted_at": "2026-12-07T01:45:13+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129754067517735174"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2129916338022044080"
     }
    ]
   },

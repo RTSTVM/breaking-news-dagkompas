@@ -56,6 +56,123 @@
      "posted_at": "2026-12-07T12:00:20+00:00"
     }
    ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c8942",
+   "headline_nl": "Zhang Guoqing volgt afgezette Shanghaise partijchef op",
+   "summary_nl": "Vice-premier Zhang Guoqing wordt benoemd als opvolger van de uit zijn functie gezette partijchef van Shanghai. Het is de zoveelste afzetting in de Chinese partijtop.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "chosen_at": "2026-12-07T13:01:51.203193+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2129881823282925902",
+     "posted_at": "2026-12-07T10:12:52+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2129893515601592400",
+     "posted_at": "2026-12-07T10:59:20+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129892461908570325",
+     "posted_at": "2026-12-07T10:55:09+00:00"
+    }
+   ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c8983",
+   "headline_nl": "FCA en Bank of England presenteren stappenplan voor tokenisatie van kapitaalmarkten",
+   "summary_nl": "De Britse toezichthouder FCA en de Bank of England hebben samen een stappenplan gepubliceerd om kapitaalmarkten te digitaliseren via tokenisatie. Een permanent regime voor getokeniseerde effecten is gepland tegen medio 2028.",
+   "rubriek": "Economie",
+   "score": 5.95,
+   "chosen_at": "2026-12-07T13:01:51.203193+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129887431750975853",
+     "posted_at": "2026-12-07T10:35:09+00:00"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2129890992157241698",
+     "posted_at": "2026-12-07T10:49:18+00:00"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2129901239592710424",
+     "posted_at": "2026-12-07T11:30:01+00:00"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2129904257289646335",
+     "posted_at": "2026-12-07T11:42:01+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129911340718321857",
+     "posted_at": "2026-12-07T12:10:10+00:00"
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c9024",
+   "headline_nl": "Accenture ontslaat topman Amerika John Walsh vanwege relatie met medewerker",
+   "summary_nl": "Het consultancybedrijf Accenture heeft John Walsh, de topman van de activiteiten in Amerika, ontslagen vanwege een relatie met een medewerker. Walsh was een van de langstzittende senior leiders van het bedrijf.",
+   "rubriek": "Economie",
+   "score": 5.6,
+   "chosen_at": "2026-12-07T13:01:51.203193+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129906518212444220",
+     "posted_at": "2026-12-07T11:51:00+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129904467021549987",
+     "posted_at": "2026-12-07T11:42:51+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129911001738801363",
+     "posted_at": "2026-12-07T12:08:49+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c8934",
+   "headline_nl": "Eurozone-economie groeit in derde kwartaal met 0,4 procent",
+   "summary_nl": "De economie van de eurozone is in het derde kwartaal van 2026 met 0,4 procent gegroeid ten opzichte van het voorgaande kwartaal. Op jaarbasis bedraagt de groei 1,3 procent, aldus Eurostat.",
+   "rubriek": "Economie",
+   "score": 5.95,
+   "chosen_at": "2026-12-07T13:01:51.203193+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Eurostat",
+     "url": "https://x.com/EU_Eurostat/status/2129878594864505072",
+     "posted_at": "2026-12-07T10:00:02+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129913872815387097",
+     "posted_at": "2026-12-07T12:20:13+00:00"
+    }
+   ]
   }
  ]
 }
