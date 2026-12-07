@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-07T15:39:47.292379+00:00",
+ "generated": "2026-12-07T15:54:47.895792+00:00",
  "news": [
+  {
+   "id": "c9184",
+   "headline_nl": "OM gelooft verhaal dat 'Bolle Jos' belde met verdachte na geweld in Overasselt",
+   "summary_nl": "Het Openbaar Ministerie acht het verhaal geloofwaardig dat 'Bolle Jos' contact had met een verdachte na het geweld in Overasselt. Het gaat om een zaak die de politie al langer onderzoekt.",
+   "rubriek": "Binnenland",
+   "score": 4.2,
+   "verified_at": "2026-12-07T15:54:47.895792+00:00",
+   "posted_at": "2026-12-07T14:56:34+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129953217572172008"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2129963222740414588"
+    }
+   ]
+  },
   {
    "id": "c9169",
    "headline_nl": "Naar verluidt 274 miljoen e-mailadressen gelekt bij DoorDash",
@@ -87,8 +106,8 @@
   },
   {
    "id": "c9142",
-   "headline_nl": "Auto rijdt door winkel in tankstation langs A32; twee zwaargewonden",
-   "summary_nl": "Een auto is dwars door een winkel in een tankstation langs de A32 gereden. Twee mensen raakten zwaargewond.",
+   "headline_nl": "Auto rijdt door tankstation langs A32; twee mensen omgekomen",
+   "summary_nl": "Een auto is dwars door de winkel van een tankstation langs de A32 gereden. Twee mensen zijn om het leven gekomen.",
    "rubriek": "Binnenland",
    "score": 4.75,
    "verified_at": "2026-12-07T15:23:56.832922+00:00",
@@ -275,8 +294,8 @@
   },
   {
    "id": "c9050",
-   "headline_nl": "Brand bij waterstofleiding hindert werk in Rotterdamse haven",
-   "summary_nl": "Bij een waterstofleiding in de Rotterdamse haven is brand uitgebroken. Het brandt er de werkzaamheden in het havengebied.",
+   "headline_nl": "Minister: brand bij waterstofleiding in Rotterdamse haven toont kwetsbaarheid",
+   "summary_nl": "Minister Karremans zegt dat de brand bij een waterstofleiding in de Rotterdamse haven laat zien hoe kwetsbaar het systeem is. De brand hindert nog steeds werkzaamheden in de haven.",
    "rubriek": "Binnenland",
    "score": 6.1,
    "verified_at": "2026-12-07T13:01:51.203193+00:00",
@@ -293,6 +312,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129938121340956857"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129956388969357385"
     }
    ]
   },
@@ -331,6 +354,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129911681572651488"
+    }
+   ]
+  },
+  {
+   "id": "c9038",
+   "headline_nl": "Netanyahu zet alle middelen in om Eisenkot te dwarsbomen",
+   "summary_nl": "Premier Netanyahu zou alles uit de kast halen om oppositieleider Eisenkot tegen te werken, ook door 7 oktober en Hamas te gebruiken. Het zou Netanyahu schaden in de publieke opinie.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-07T15:54:47.895792+00:00",
+   "posted_at": "2026-12-07T12:01:44+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129909221302980794"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2129957907210944719"
     }
    ]
   },
@@ -473,6 +515,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2129903791407313083"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2129958904423465191"
     }
    ]
   },
@@ -515,6 +561,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2129941527548023213"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2129963907817033820"
     }
    ]
   },
@@ -534,6 +584,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2129893721697067383"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2129963791634817131"
     }
    ]
   },
@@ -585,8 +639,8 @@
   },
   {
    "id": "c8979",
-   "headline_nl": "Bolloré gaat in Parijs voor de rechter over omkopingsbeschuldigingen Togo",
-   "summary_nl": "Miljardair Vincent Bolloré moet maandag in Parijs terechtstaan voor vermeende omkoping in verband met een havencontract in Togo. Hij ontkent de beschuldigingen.",
+   "headline_nl": "Bolloré in Parijs geslagen in rechtbank tijdens zaak over Togo-omkoping",
+   "summary_nl": "De Franse miljardair Vincent Bolloré is binnen het gerechtsgebouw in Parijs geslagen. Hij moet zich verantwoorden voor omkopingsbeschuldigingen rond Togo.",
    "rubriek": "Buitenland",
    "score": 3.55,
    "verified_at": "2026-12-07T12:00:14.270001+00:00",
@@ -603,6 +657,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2129953825972744563"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2129959741375832422"
     }
    ]
   },
@@ -676,6 +734,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2129932453762711618"
+    }
+   ]
+  },
+  {
+   "id": "c8984",
+   "headline_nl": "Vrouw aangehouden na dodelijke woningbrand in Vught",
+   "summary_nl": "Na de woningbrand in Vught waarbij een man om het leven kwam, is een vrouw aangehouden. Zij was eerder gewond geraakt.",
+   "rubriek": "Binnenland",
+   "score": 5.25,
+   "verified_at": "2026-12-07T15:54:47.895792+00:00",
+   "posted_at": "2026-12-07T10:29:45+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2129886069730791432"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129959126025326722"
     }
    ]
   },
@@ -985,6 +1062,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129931832103690558"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129962753548751302"
     }
    ]
   },
@@ -1345,6 +1426,25 @@
    ]
   },
   {
+   "id": "c8611",
+   "headline_nl": "EU wil CO2-normen voor auto's verzwakken na Frans-Duitse druk",
+   "summary_nl": "Na aandringen van Frankrijk en Duitsland wil de EU de CO2-regels voor auto's versoepelen. Over het precieze voorstel wordt nog onderhandeld tussen de lidstaten.",
+   "rubriek": "Economie",
+   "score": 4.75,
+   "verified_at": "2026-12-07T15:54:47.895792+00:00",
+   "posted_at": "2026-12-07T05:49:11+00:00",
+   "sources": [
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2129815463597064241"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2129958534758519067"
+    }
+   ]
+  },
+  {
    "id": "c8733",
    "headline_nl": "KNMI geeft code geel voor plaatselijk dichte mist in het noorden",
    "summary_nl": "In de noordelijke helft van Nederland komt deze ochtend plaatselijk dichte mist voor. Het KNMI heeft daarvoor code geel afgegeven en weggebruikers worden gewaarschuwd hun snelheid aan te passen.",
@@ -1387,6 +1487,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2129835225144230353"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129956641038598526"
     }
    ]
   },
