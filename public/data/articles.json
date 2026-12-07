@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-07T18:32:40.707681+00:00",
+ "generated": "2026-12-07T18:37:50.632103+00:00",
  "articles": [
+  {
+   "id": "c9324",
+   "headline": "Vrouw (76) overleden bij zware chaletbrand vlak over de Belgische grens",
+   "rubriek": "Binnenland",
+   "lead": "Een Nederlandse vrouw van 76 is overleden na een zware brand in een chalet vlak over de Belgische grens. Twee andere slachtoffers liggen nog in het ziekenhuis.",
+   "body": "De vrouw was vrijdagmiddag samen met een 79-jarige man uit Haarlem op bezoek bij de bewoner van het chalet toen de brand uitbrak. Brandweerkorpsen uit verschillende Belgische plaatsen en uit het Nederlandse Budel, net over de grens, schoten te hulp.\n\nDe drie slachtoffers werden met brandwonden naar brandwondencentra gebracht. De 76-jarige vrouw overleed zaterdagavond aan haar verwondingen.\n\nDe man uit Haarlem ligt nog in een coma. De 70-jarige bewoonster is inmiddels uit haar coma ontwaakt.\n\nDe brand is vermoedelijk veroorzaakt door een gaslek. De exacte oorzaak wordt nog onderzocht.",
+   "published_at": "2026-12-07T17:49:03+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129996626160673202"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130005992767184975"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9324.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/buitenland/6419080/nederlandse-vrouw-76-omgekomen-bij-brand-in-belgisch-chalet.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T18:37:50.624871+00:00"
+  },
   {
    "id": "c9316",
    "headline": "Internationaal Strafhof stelt onderhandelingskader op over Amerikaanse sancties",
@@ -17668,34 +17696,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T11:54:45.860855+00:00"
-  },
-  {
-   "id": "c5211",
-   "headline": "Cosmos Hub weer live na voorzorgspatch; kwetsbaarheid niet misbruikt",
-   "rubriek": "Tech",
-   "lead": "Cosmos Hub produceert weer blokken na een noodstop. Validators pasten een voorzorgspatch toe voor een kwetsbaarheid die niet is misbruikt. Het netwerk meldt dat het geld van gebruikers veilig is.",
-   "body": "Validators legden de blokproductie op 30 november rond 22:51 UTC stil. Ze wilden een beveiligingslek dichten voordat iemand er misbruik van kon maken. Daarvoor kwam noodupdate v29.2.0 uit.\n\nDe herstart stond gepland voor 1 december om 11:00 UTC. De blokproductie kon pas hervat worden zodra validators met samen minstens 67 procent van de stemkracht de patch hadden toegepast.\n\nDat is gelukt. Validators hebben de update doorgevoerd en het netwerk draait weer. Inmiddels is meer dan 90 procent van de stemkracht online, en dat percentage loopt nog op. Cosmos Hub benadrukt dat alle gebruikersfondsen veilig zijn.\n\nTijdens de stop schortte beurs Gemini de stortingen en opnames van ATOM op, de munt van Cosmos Hub.\n\nHet is de tweede keer in minder dan drie maanden dat Cosmos Hub vanwege een beveiligingskwestie stilvalt. In september werd Neutron getroffen door een exploit.",
-   "published_at": "2026-12-01T08:15:07+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2127677863143100899"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127775979766497749"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5211.jpg",
-    "credit": "Wu Blockchain (Colin Wu)",
-    "credit_url": "https://x.com/WuBlockchain/status/2127677863143100899",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T14:58:52.989023+00:00"
   }
  ]
 }
