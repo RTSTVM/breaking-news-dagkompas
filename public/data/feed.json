@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:42:50.500022+00:00",
+ "generated": "2026-12-07T16:58:29.299751+00:00",
  "news": [
   {
    "id": "c9251",
@@ -277,6 +277,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2129953693332336917"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129979368554238218"
     }
    ]
   },
@@ -1173,6 +1177,25 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/WielerFlits/status/2129898349213974545"
+    }
+   ]
+  },
+  {
+   "id": "c8909",
+   "headline_nl": "Bitcoin herstelt na dramatische week, vrees voor nieuwe koersdalingen blijft",
+   "summary_nl": "De bitcoinkoers krabbelt op na een dramatische week. Beleggers blijven echter bang voor nieuwe koersdalingen.",
+   "rubriek": "Economie",
+   "score": 3.8,
+   "verified_at": "2026-12-07T16:58:29.299751+00:00",
+   "posted_at": "2026-12-07T09:08:35+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129865644803854398"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2129981072133808410"
     }
    ]
   },
