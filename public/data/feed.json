@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:39:55.036099+00:00",
+ "generated": "2026-12-07T21:55:19.803947+00:00",
  "news": [
   {
    "id": "c9479",
@@ -21,6 +21,44 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2130051971138687338"
+    }
+   ]
+  },
+  {
+   "id": "c9475",
+   "headline_nl": "Sarandos: AI maakte 'The Further Mis-Adventures of Cliff Booth' mogelijk en goedkoper",
+   "summary_nl": "Netflix-topman Ted Sarandos zegt dat het gebruik van AI door David Fincher bij 'The Further Mis-Adventures of Cliff Booth' de film mogelijk en goedkoper heeft gemaakt. Het is een uitspraak in een interview over AI in Hollywood.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.15,
+   "verified_at": "2026-12-07T21:55:19.803947+00:00",
+   "posted_at": "2026-12-07T21:03:58+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130045676881100842"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130054411850318180"
+    }
+   ]
+  },
+  {
+   "id": "c9463",
+   "headline_nl": "Trump dreigt Oekraïne-steun te stoppen en troepen terug te trekken bij shutdown",
+   "summary_nl": "Trump zegt dat de VS de hulp aan Oekraïne kunnen stopzetten en troepen uit het buitenland kunnen terugtrekken als de overheid sluit. Het Congres moet vóór 11 december nieuwe financiering goedkeuren om een gedeeltelijke shutdown vanaf 12 december te voorkomen.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "verified_at": "2026-12-07T21:55:19.803947+00:00",
+   "posted_at": "2026-12-07T21:03:45+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2130045621394620597"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130054813702341075"
     }
    ]
   },
@@ -1495,6 +1533,25 @@
    ]
   },
   {
+   "id": "c8967",
+   "headline_nl": "NASA onthult maandag eerste beelden van Nancy Grace Roman-telescoop",
+   "summary_nl": "NASA publiceert op maandag de eerste beelden van de Nancy Grace Roman-telescoop. De telescoop biedt een breed beeldveld op het heelal.",
+   "rubriek": "Tech",
+   "score": 3.15,
+   "verified_at": "2026-12-07T21:55:19.803947+00:00",
+   "posted_at": "2026-12-07T10:19:59+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2129883612673699963"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130053822777045374"
+    }
+   ]
+  },
+  {
    "id": "c8949",
    "headline_nl": "China verkoopt dit jaar voor het eerst meer machines aan Duitsland dan het koopt",
    "summary_nl": "Volgens Bloomberg verkoopt China in 2026 meer machines aan Duitsland dan het ervan koopt. Dat is een symbolische kentering in de Duitse industrie.",
@@ -2200,8 +2257,8 @@
   },
   {
    "id": "c8660",
-   "headline_nl": "VS: geen bewijs dat Nvidia-topman Jensen Huang strafbare feiten pleegde",
-   "summary_nl": "Volgens Amerikaanse autoriteiten is er geen bewijs dat Nvidia-topman Jensen Huang strafbare feiten heeft gepleegd. Het bericht geeft verder weinig details over het onderzoek.",
+   "headline_nl": "Vance: Nvidia-topman Huang was niet het doelwit van federaal onderzoek",
+   "summary_nl": "Vice-president JD Vance verdedigde zijn rol bij de terugkeer van Jensen Huang bij Nvidia in het licht van nationaleveiligheidszorgen. Volgens Vance was Huang niet het doelwit van een federaal onderzoek.",
    "rubriek": "Tech",
    "score": 3.55,
    "verified_at": "2026-12-07T12:15:45.324007+00:00",
@@ -2218,6 +2275,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130040443576500472"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130053525442896119"
     }
    ]
   },
@@ -3323,83 +3384,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2129839073149735402"
-    }
-   ]
-  },
-  {
-   "id": "c8771",
-   "headline_nl": "VS schakelt tanker uit die Iraanse blokkade probeert te breken; Hormuz-gesprekken stokken",
-   "summary_nl": "De Verenigde Staten zeggen een tanker te hebben uitgeschakeld die probeerde de Iraanse blokkade te doorbreken. Tegelijk liggen de gesprekken over de Straat van Hormuz stil.",
-   "rubriek": "Buitenland",
-   "score": 6.75,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-06T21:28:48+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129770375651189097"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129833698665074727"
-    },
-    {
-     "name": "TankerTrackers.com",
-     "url": "https://x.com/TankerTrackers/status/2129689537538556335"
-    }
-   ]
-  },
-  {
-   "id": "c8879",
-   "headline_nl": "BIFA's in Londen: Queen At Sea en Everybody To Kenmure Street winnen prijzen",
-   "summary_nl": "Tijdens de British Independent Film Awards in Londen worden de winnaars bekendgemaakt, waaronder Queen At Sea voor beste scenario en Everybody To Kenmure Street voor beste documentaire. Bill Nighy ontvangt de Richard Harris Award.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.0,
-   "verified_at": "2026-12-07T10:11:15.004224+00:00",
-   "posted_at": "2026-12-06T21:20:20+00:00",
-   "sources": [
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2129700482553680345"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2129698935967023556"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2129697825281986786"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2129696825120530521"
-    }
-   ]
-  },
-  {
-   "id": "c8595",
-   "headline_nl": "Eisenkot meldt nieuwe regering aan Knesset; beëdiging binnen een week verwacht",
-   "summary_nl": "Eisenkot heeft de voorzitter van de Knesset formeel laten weten dat hij een regering heeft gevormd. De beëdiging wordt binnen een week verwacht, al twijfelen sommige bronnen aan de datum.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-06T21:15:12+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2129859750871306538"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2129852201954664558"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2129849375962579324"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2129849117329531041"
     }
    ]
   }
