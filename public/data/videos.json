@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-07T11:55:33.462774+00:00",
+ "generated": "2026-12-07T12:28:52.882818+00:00",
  "videos": [
+  {
+   "date": "2026-12-07",
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c9035",
+   "headline_nl": "Tesla en SpaceX stoppen onderhandelingen over fusie",
+   "rubriek": "Economie",
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_2_122847.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_2_122847.jpg",
+   "produced_at": "2026-12-07T12:28:52.882755+00:00"
+  },
   {
    "date": "2026-12-07",
    "position": 1,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_2_062316.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_2_062316.jpg",
    "produced_at": "2026-11-25T06:23:22.464173+00:00"
-  },
-  {
-   "date": "2026-11-25",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c775",
-   "headline_nl": "Salomonseilanden beëindigen veiligheidspact met China en tekenen verdrag met Australië",
-   "rubriek": "Buitenland",
-   "duration_s": 31,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_1_061448.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_1_061448.jpg",
-   "produced_at": "2026-11-25T06:14:53.746162+00:00"
   }
  ],
  "show": {
