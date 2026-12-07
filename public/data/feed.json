@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-07T20:21:27.115935+00:00",
+ "generated": "2026-12-07T20:37:18.214418+00:00",
  "news": [
+  {
+   "id": "c9404",
+   "headline_nl": "Clevelandse werpers Clase en Ortiz schuldig bevonden in wedschandaal",
+   "summary_nl": "Een jury in New York heeft de honkbalwerpers Emmanuel Clase en Luis Ortiz schuldig bevonden aan een complot om worpen te manipuleren voor een gokschema. Het gaat om een Amerikaanse sportzaak zonder Nederlandse of Belgische betrokkenheid.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-07T20:37:18.214418+00:00",
+   "posted_at": "2026-12-07T19:45:12+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130025856730878092"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130035070698233941"
+    }
+   ]
+  },
   {
    "id": "c9377",
    "headline_nl": "CBS bestelt spinoffs 'Edgewater Medical' en 'Strike Force' voor 2027-28",
@@ -292,6 +311,10 @@
     {
      "name": "U.S. Securities and Exchange Commission",
      "url": "https://x.com/SECGov/status/2130001013943722143"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130034656363876480"
     }
    ]
   },
@@ -319,6 +342,29 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2129969938622447819"
+    }
+   ]
+  },
+  {
+   "id": "c9233",
+   "headline_nl": "HBO's Harry Potter-serie kost naar verluidt 170 miljoen dollar voor seizoen één",
+   "summary_nl": "Productiegegevens wijzen op een budget van meer dan 170 miljoen dollar voor het eerste seizoen. HBO heeft dit bedrag niet bevestigd of ontkend.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-07T20:37:18.214418+00:00",
+   "posted_at": "2026-12-07T16:00:38+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2129969433758068871"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2129969340820910206"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130034982567510528"
     }
    ]
   },
@@ -1513,6 +1559,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2129879368713261543"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130032144709738994"
     }
    ]
   },
@@ -1754,6 +1804,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2129995656232054952"
+    }
+   ]
+  },
+  {
+   "id": "c8848",
+   "headline_nl": "Microsoft deelt maatregelen tegen kritieke Exchange-zero-day",
+   "summary_nl": "Microsoft heeft mitigaties gedeeld voor een kritieke zero-day kwetsbaarheid in Exchange Server. De lek wordt misbruikt in cross-site scripting-aanvallen op Outlook Web Access-gebruikers.",
+   "rubriek": "Tech",
+   "score": 6.05,
+   "verified_at": "2026-12-07T20:37:18.214418+00:00",
+   "posted_at": "2026-12-07T08:30:56+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2129856171808862432"
+    },
+    {
+     "name": "CISA Cyber",
+     "url": "https://x.com/CISACyber/status/2130034871196152068"
     }
    ]
   },
