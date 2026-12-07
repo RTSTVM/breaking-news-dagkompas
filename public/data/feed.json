@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T13:33:47.755547+00:00",
+ "generated": "2026-12-07T13:49:30.974660+00:00",
  "news": [
   {
    "id": "c9086",
@@ -422,6 +422,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129905313327243614"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2129932453762711618"
     }
    ]
   },
@@ -666,6 +670,25 @@
    ]
   },
   {
+   "id": "c8907",
+   "headline_nl": "Vestas-aandelen kelderen na gebroken turbineblad op nieuw offshore windpark",
+   "summary_nl": "Aandelen van Vestas zijn het sterkst gedaald sinds maart nadat een turbineblad brak bij een recent opgeleverd offshore windpark.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-07T13:49:30.974660+00:00",
+   "posted_at": "2026-12-07T09:00:17+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129863555633533209"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129931832103690558"
+    }
+   ]
+  },
+  {
    "id": "c8801",
    "headline_nl": "Acrobate valt meters naar beneden tijdens Sinterklaascircus",
    "summary_nl": "Tijdens een act van een Sinterklaascircus stortte een acrobate meters naar beneden. Het publiek schrok, maar er is in de berichten geen nieuws over ernstige verwondingen.",
@@ -681,6 +704,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129880164850913494"
+    }
+   ]
+  },
+  {
+   "id": "c8802",
+   "headline_nl": "Europese gasprijzen dalen door hogere aanvoer uit de VS",
+   "summary_nl": "De Europese gasprijzen zijn gedaald door hogere Amerikaanse leveringen. Het marktbeeld blijft relatief rustig.",
+   "rubriek": "Economie",
+   "score": 2.55,
+   "verified_at": "2026-12-07T13:49:30.974660+00:00",
+   "posted_at": "2026-12-07T08:46:36+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2129860113351540785"
+    },
+    {
+     "name": "Javier Blas",
+     "url": "https://x.com/JavierBlas/status/2129932895817261336"
     }
    ]
   },
@@ -1217,6 +1259,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2129874241818341638"
+    },
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/TheStudyofWar/status/2129932373512868307"
     }
    ]
   },
@@ -1305,6 +1351,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2129869525206134976"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2129931472391782821"
     }
    ]
   },
@@ -1329,8 +1379,8 @@
   },
   {
    "id": "c8641",
-   "headline_nl": "Cyberaanvallen verlammen bedrijven in Azië, batterijmaker stopt fabrieken wereldwijd",
-   "summary_nl": "Bedrijven in heel Azië worden door cyberaanvallen gehinderd, waaronder een Zuid-Koreaanse batterijmaker die de productie wereldwijd stillegt. Een Japans softwarebedrijf trok zijn beursgang in na een aanval.",
+   "headline_nl": "LG Energy Solution herstart zeven van de 15 fabrieken na cyberaanval",
+   "summary_nl": "Zeven van de vijftien fabrieken van LG Energy Solution zijn weer opgestart na systeemcontroles. De overige fabrieken volgen gefaseerd na veiligheidscontroles.",
    "rubriek": "Tech",
    "score": 5.55,
    "verified_at": "2026-12-07T09:13:05.169922+00:00",
