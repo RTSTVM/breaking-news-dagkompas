@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T10:11:15.004224+00:00",
+ "generated": "2026-12-07T10:26:56.030767+00:00",
  "news": [
   {
    "id": "c8935",
@@ -40,6 +40,25 @@
    ]
   },
   {
+   "id": "c8917",
+   "headline_nl": "EU herziet fusiebeleid en wil grote overnames vaker goedkeuren",
+   "summary_nl": "De Europese Unie past haar fusiecontrole aan zodat grote deals die eerder misschien waren geblokkeerd, makkelijker kunnen worden goedgekeurd. Het beleid moet Europese bedrijven sterker maken tegenover Amerikaanse en Chinese concurrenten.",
+   "rubriek": "Economie",
+   "score": 4.9,
+   "verified_at": "2026-12-07T10:26:56.030767+00:00",
+   "posted_at": "2026-12-07T09:30:12+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129871085688529197"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129879368713261543"
+    }
+   ]
+  },
+  {
    "id": "c8920",
    "headline_nl": "Excelsior-stadion twee dagen dicht na norovirus onder spelers",
    "summary_nl": "Spelers van Excelsior kampen met een norovirus, waardoor het stadion uit voorzorg twee dagen gesloten blijft. Het gaat om een besmettelijke maagdarmvirus.",
@@ -74,6 +93,44 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2129867274441969844"
+    }
+   ]
+  },
+  {
+   "id": "c8801",
+   "headline_nl": "Acrobate valt meters naar beneden tijdens Sinterklaascircus",
+   "summary_nl": "Tijdens een act van een Sinterklaascircus stortte een acrobate meters naar beneden. Het publiek schrok, maar er is in de berichten geen nieuws over ernstige verwondingen.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.0,
+   "verified_at": "2026-12-07T10:26:56.030767+00:00",
+   "posted_at": "2026-12-07T08:59:34+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129863375999955349"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129880164850913494"
+    }
+   ]
+  },
+  {
+   "id": "c8812",
+   "headline_nl": "Onderzoek naar vermeend seksueel misbruik door Katy Perry gesloten",
+   "summary_nl": "Een onderzoek naar vermeend seksueel misbruik door Katy Perry is gesloten. De zangeres noemt de beschuldigingen gevaarlijke, roekeloze leugens.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.35,
+   "verified_at": "2026-12-07T10:26:56.030767+00:00",
+   "posted_at": "2026-12-07T07:55:36+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129847276466061423"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129882763239027171"
     }
    ]
   },
@@ -331,8 +388,8 @@
   },
   {
    "id": "c8651",
-   "headline_nl": "Brand op Maasvlakte door lek in waterstofleiding; hele terrein dicht",
-   "summary_nl": "De grote brand op de Maasvlakte is veroorzaakt door een lek in een waterstofleiding, meldt NRC. Het gebied is afgesloten en bedrijven in de Rotterdamse haven ondervinden grote hinder.",
+   "headline_nl": "Brand Maasvlakte na beschadigde waterstofleiding door graafwerk; terrein dicht",
+   "summary_nl": "Gasunie meldt dat de waterstofleiding op de Maasvlakte is beschadigd door graafwerkzaamheden, waarna brand ontstond. Het hele terrein is afgesloten.",
    "rubriek": "Binnenland",
    "score": 6.05,
    "verified_at": "2026-12-07T09:13:05.169922+00:00",
