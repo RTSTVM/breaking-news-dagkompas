@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:27:03.177028+00:00",
+ "generated": "2026-12-07T16:42:50.500022+00:00",
  "news": [
   {
    "id": "c9251",
@@ -158,6 +158,29 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2129954059851608505"
+    }
+   ]
+  },
+  {
+   "id": "c9141",
+   "headline_nl": "DTCC en Broadridge plannen on-chain stemmen voor getokeniseerde aandelen in 2027",
+   "summary_nl": "DTCC en Broadridge willen in de eerste helft van 2027 on-chain volmachtstemmen lanceren voor getokeniseerde aandelen. De dienst moet nog regelgevende goedkeuring krijgen.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-07T16:42:50.500022+00:00",
+   "posted_at": "2026-12-07T14:09:33+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2129941388163002436"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2129951313353986267"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2129977039696335054"
     }
    ]
   },
@@ -397,8 +420,8 @@
   },
   {
    "id": "c9050",
-   "headline_nl": "Minister: brand bij waterstofleiding in Rotterdamse haven toont kwetsbaarheid",
-   "summary_nl": "Minister Karremans zegt dat de brand bij een waterstofleiding in de Rotterdamse haven laat zien hoe kwetsbaar het systeem is. De brand hindert nog steeds werkzaamheden in de haven.",
+   "headline_nl": "Waterstof ontvlamde bij aanleg waterleiding in Rotterdamse haven",
+   "summary_nl": "Bij werkzaamheden voor een waterleiding in de Rotterdamse haven ontvlamde waterstof. Minister: de brand toont de kwetsbaarheid van de waterstofinfrastructuur.",
    "rubriek": "Binnenland",
    "score": 6.1,
    "verified_at": "2026-12-07T13:01:51.203193+00:00",
@@ -1043,6 +1066,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2129954091732476295"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2129977317719941371"
     }
    ]
   },
@@ -1089,6 +1116,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2129910132234424800"
+    }
+   ]
+  },
+  {
+   "id": "c8905",
+   "headline_nl": "Lloyds lanceert digitale portemonnee voor zakelijke klanten met tokenised deposits",
+   "summary_nl": "Lloyds introduceert een digitale portemonnee waarmee zakelijke en institutionele klanten geld op hun rekening kunnen omzetten in getokeniseerde deposito's.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-07T16:42:50.500022+00:00",
+   "posted_at": "2026-12-07T09:25:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129869815921746416"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2129976732396478731"
     }
    ]
   },
@@ -1521,6 +1567,33 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129973342484435158"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2129975439934566637"
+    }
+   ]
+  },
+  {
+   "id": "c8674",
+   "headline_nl": "Zelensky op bezoek in VK; Burnham belooft nieuwe raketten voor Oekraïne",
+   "summary_nl": "Tijdens het bezoek van Zelensky aan het Verenigd Koninkrijk waarschuwt hij voor Russische vijandigheid. Premier Burnham belooft nieuwe raketten voor Oekraïne.",
+   "rubriek": "Buitenland",
+   "score": 4.4,
+   "verified_at": "2026-12-07T16:42:50.500022+00:00",
+   "posted_at": "2026-12-07T05:53:30+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2129816551289168250"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2129976170225533411"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129973913207632300"
     }
    ]
   },
@@ -1764,8 +1837,8 @@
   },
   {
    "id": "c8651",
-   "headline_nl": "Brand Maasvlakte onder controle; grootste gevaar is geweken",
-   "summary_nl": "De brand op de Maasvlakte is onder controle en het grootste gevaar is geweken. Het terrein en het treinverkeer zijn weer vrijgegeven.",
+   "headline_nl": "Brand Maasvlakte onder controle; N15 weer open voor verkeer",
+   "summary_nl": "De brand op de Maasvlakte is onder controle en het grootste gevaar is geweken. De N15, inclusief af- en toeritten, is weer vrijgegeven en het advies om de reis naar de Maasvlakte uit te stellen vervalt.",
    "rubriek": "Binnenland",
    "score": 6.05,
    "verified_at": "2026-12-07T09:13:05.169922+00:00",
