@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-07T13:17:38.526359+00:00",
+ "generated": "2026-12-07T13:33:47.755547+00:00",
  "news": [
+  {
+   "id": "c9086",
+   "headline_nl": "Cambuur neemt geen supporters mee naar uitduel bij Ajax",
+   "summary_nl": "De clubleiding van SC Cambuur heeft besloten om bij de volgende uitwedstrijd geen supporters mee te nemen. Het gaat om het duel met Ajax.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-07T13:33:47.755547+00:00",
+   "posted_at": "2026-12-07T12:56:03+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129922887763234865"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129926748808663245"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2129927123792232959"
+    }
+   ]
+  },
   {
    "id": "c9055",
    "headline_nl": "Mees Röttgering wint eerste Challenger-titel",
@@ -880,6 +903,25 @@
    ]
   },
   {
+   "id": "c8735",
+   "headline_nl": "Chinese leiders houden economisch beleid aan tot volgend jaar",
+   "summary_nl": "De top van de Chinese overheid houdt het belangrijkste economische beleid tot volgend jaar gelijk. Booming export maakt terughoudendheid mogelijk, ondanks een zwakke binnenlandse vraag.",
+   "rubriek": "Economie",
+   "score": 4.5,
+   "verified_at": "2026-12-07T13:33:47.755547+00:00",
+   "posted_at": "2026-12-07T06:25:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129824516037652969"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129928054797447517"
+    }
+   ]
+  },
+  {
    "id": "c8654",
    "headline_nl": "Prinses Amalia viert maandag haar 23e verjaardag",
    "summary_nl": "Prinses Amalia wordt maandag 23 jaar. Het bericht bevat verder geen details over vieringen.",
@@ -1052,6 +1094,33 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2129795246527783122"
+    }
+   ]
+  },
+  {
+   "id": "c8615",
+   "headline_nl": "Mercedes-akkoord schort 35-urenweek op als blauwdruk voor Duitse industrie",
+   "summary_nl": "Mercedes heeft met de vakbond afspraken gemaakt om de 35-urenweek tijdelijk op te schorten. Het Financial Times-bericht ziet dit als voorbeeld voor andere Duitse bedrijven.",
+   "rubriek": "Economie",
+   "score": 4.15,
+   "verified_at": "2026-12-07T13:33:47.755547+00:00",
+   "posted_at": "2026-12-07T04:14:42+00:00",
+   "sources": [
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2129791687408898280"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129847078247346604"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129871298197082481"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129926918426288187"
     }
    ]
   },
