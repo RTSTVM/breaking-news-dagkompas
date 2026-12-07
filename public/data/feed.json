@@ -1,6 +1,71 @@
 {
- "generated": "2026-12-07T14:52:43.244757+00:00",
+ "generated": "2026-12-07T15:07:43.842026+00:00",
  "news": [
+  {
+   "id": "c9169",
+   "headline_nl": "Naar verluidt 274 miljoen e-mailadressen gelekt bij DoorDash",
+   "summary_nl": "Volgens een hack zouden 274 miljoen e-mailadressen van DoorDash zijn buitgemaakt. Have I Been Pwned heeft een kopie van de gestolen data ontvangen, met onder meer namen, adressen en telefoonnummers.",
+   "rubriek": "Tech",
+   "score": 5.2,
+   "verified_at": "2026-12-07T15:07:43.842026+00:00",
+   "posted_at": "2026-12-07T14:45:06+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2129952061525495994"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2129950331756745048"
+    }
+   ]
+  },
+  {
+   "id": "c9135",
+   "headline_nl": "Engeland mogelijk gastland Nations League-finale 2027 met Old Trafford",
+   "summary_nl": "Engeland wordt gastland van de Nations League-finales van 2027 als het zich plaatst uit de kwartfinales. Old Trafford en Hill Dickinson Stadium zijn aangewezen als stadions.",
+   "rubriek": "Sport",
+   "score": 2.55,
+   "verified_at": "2026-12-07T15:07:43.842026+00:00",
+   "posted_at": "2026-12-07T14:07:51+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2129940956271284471"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129948758850871624"
+    }
+   ]
+  },
+  {
+   "id": "c9132",
+   "headline_nl": "Matheus Cunha reageert op druk bij Manchester United en duel met Leipzig",
+   "summary_nl": "Aanvaller Matheus Cunha zegt dat hij de druk bij Manchester United goed aankan en dankbaar is voor zijn oude club Atlético. Hij reageert ook op protesten die zaterdag rond de club plaatsvonden.",
+   "rubriek": "Sport",
+   "score": 2.55,
+   "verified_at": "2026-12-07T15:07:43.842026+00:00",
+   "posted_at": "2026-12-07T14:05:32+00:00",
+   "sources": [
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2129941425332826211"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2129940979608416317"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2129940375569863049"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2129948741394190421"
+    }
+   ]
+  },
   {
    "id": "c9101",
    "headline_nl": "Anis Hadj Moussa mist laatste training Feyenoord voor duel met Viking",
@@ -561,6 +626,29 @@
    ]
   },
   {
+   "id": "c8949",
+   "headline_nl": "China verkoopt dit jaar voor het eerst meer machines aan Duitsland dan het koopt",
+   "summary_nl": "Volgens Bloomberg verkoopt China in 2026 meer machines aan Duitsland dan het ervan koopt. Dat is een symbolische kentering in de Duitse industrie.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-07T15:07:43.842026+00:00",
+   "posted_at": "2026-12-07T10:15:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129882401484546558"
+    },
+    {
+     "name": "Finbarr Bermingham",
+     "url": "https://x.com/fbermingham/status/2129949858886975671"
+    },
+    {
+     "name": "Finbarr Bermingham",
+     "url": "https://x.com/fbermingham/status/2129949854046789786"
+    }
+   ]
+  },
+  {
    "id": "c8942",
    "headline_nl": "Zhang Guoqing volgt afgezette Shanghaise partijchef op",
    "summary_nl": "Vice-premier Zhang Guoqing wordt benoemd als opvolger van de uit zijn functie gezette partijchef van Shanghai. Het is de zoveelste afzetting in de Chinese partijtop.",
@@ -923,6 +1011,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2129905055780200518"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2129950384588242947"
     }
    ]
   },
@@ -1384,8 +1476,8 @@
   },
   {
    "id": "c8651",
-   "headline_nl": "Brand Maasvlakte onder controle; terrein en treinverkeer weer vrij",
-   "summary_nl": "De brand op de Maasvlakte is stabiel en het terrein is weer open. Ook het treinverkeer naar de Maasvlakte is na de waterstofbrand vrijgegeven.",
+   "headline_nl": "Brand Maasvlakte onder controle; grootste gevaar is geweken",
+   "summary_nl": "De brand op de Maasvlakte is onder controle en het grootste gevaar is geweken. Het terrein en het treinverkeer zijn weer vrijgegeven.",
    "rubriek": "Binnenland",
    "score": 6.05,
    "verified_at": "2026-12-07T09:13:05.169922+00:00",
@@ -1912,8 +2004,8 @@
   },
   {
    "id": "c8803",
-   "headline_nl": "Verstappen sluit seizoen af met emotionele slotrace en krijgt lof uit buitenland",
-   "summary_nl": "Max Verstappen reed een emotionele slotrace van het seizoen en wilde die strijd even staken, volgens meldingen. In het buitenland krijgt hij veel lof en wordt hij een van de besten ooit genoemd.",
+   "headline_nl": "Antonelli wordt jongste F1-wereldkampioen; Verstappen stelt wisseling van de wacht uit",
+   "summary_nl": "Kimi Antonelli is de jongste Formule 1-wereldkampioen ooit geworden. Max Verstappen sloot het seizoen af met een emotionele slotrace en kreeg lof uit het buitenland.",
    "rubriek": "Sport",
    "score": 4.55,
    "verified_at": "2026-12-07T09:13:05.169922+00:00",

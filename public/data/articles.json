@@ -1,6 +1,98 @@
 {
- "generated": "2026-12-07T15:08:19.058903+00:00",
+ "generated": "2026-12-07T15:14:05.026430+00:00",
  "articles": [
+  {
+   "id": "c9169",
+   "headline": "Naar verluidt 274 miljoen e-mailadressen gelekt bij DoorDash",
+   "rubriek": "Tech",
+   "lead": "Bij een hack van bezorgplatform DoorDash zijn naar verluidt 274 miljoen unieke e-mailadressen buitgemaakt. Datalekmelder Have I Been Pwned kreeg een kopie van de gestolen gegevens en bevestigt dat die echt zijn.",
+   "body": "Have I Been Pwned (HIBP), de dienst van beveiligingsonderzoeker Troy Hunt, ontving een kopie van de data. Die bevat namen, e-mailadressen, telefoonnummers en bezorgadressen, inclusief de plek waar bestellingen worden afgeleverd. HIBP telt 273,9 miljoen unieke e-mailadressen. Volgens de dienst is de data niet hergebruikt uit oudere lekken. Daarbij gaat het om gevoelige gegevens, want ze laten zien waar mensen wonen of werken.\n\nDoorDash maakte op 3 december bekend dat aanvallers met AI-tools een kwetsbaarheid in de systemen hadden misbruikt en toegang kregen. Welke kwetsbaarheid het was, zegt het bedrijf niet. Het sloot de ongeautoriseerde toegang af en herstelde de getroffen systemen. Wachtwoorden, betaalkaartgegevens, volledige bankrekeninggegevens en identiteitsnummers van bezorgers zijn volgens het bedrijf niet buitgemaakt.\n\nDe aanvaller controleerde de systemen op 22 oktober en 25 november op zwakke plekken. Wanneer de hacker precies binnenkwam, is niet duidelijk. DoorDash zegt geen informatie te hebben over de identiteit of het motief van de hackers.\n\nOp 4 december eiste een nieuwe ransomwaregroep, The Cabal, de aanval op. De groep plaatste een steekproef van 6,9 miljoen rijen op haar afpersingssite. Ze beweert meer dan 300 miljoen consumentenrecords te hebben, met onder meer namen, adressen, e-mailadressen en telefoonnummers. The Cabal heeft volgens eigen zeggen drie grote organisaties in de Verenigde Staten, Japan en Canada aangevallen. In een manifest omschrijft de groep zich als een geheime organisatie die al eeuwen toezicht houdt en zich nu keert tegen partijen die privégegevens verhandelden en lieten uitlekken. De groep zegt niet te onderhandelen.\n\nVolgens HIBP stond 56 procent van de adressen al in de database door eerdere datalekken. Dat laat ongeveer 120,5 miljoen nieuw blootgelegde adressen over. DoorDash heeft zelf geen aantal getroffen gebruikers genoemd. Het bedrijf heeft naar eigen zeggen alle getroffen gebruikers ingelicht, maar er zijn geen meldingen dat gebruikers zo'n bericht kregen. Het platform heeft ongeveer 56 miljoen klanten, vooral in de Verenigde Staten.\n\nDoorDash zegt zelf AI te gebruiken om kwetsbaarheden te vinden en te verhelpen. Het bedrijf wil dat werk uitbreiden met lessen uit dit incident. Het is niet de eerste hack bij DoorDash: in 2019 maakte het bedrijf bekend dat hackers bijna een jaar eerder 4,9 miljoen records van klanten, medewerkers en handelaren hadden buitgemaakt.",
+   "published_at": "2026-12-07T14:45:06+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2129952061525495994"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2129950331756745048"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9169.jpg",
+    "credit": "BleepingComputer",
+    "credit_url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T15:13:38.159333+00:00"
+  },
+  {
+   "id": "c9135",
+   "headline": "Engeland mogelijk gastland Nations League-finale 2027 met Old Trafford",
+   "rubriek": "Sport",
+   "lead": "Engeland organiseert de Final Four van de Nations League in juni 2027, maar alleen als het de kwartfinale tegen Noorwegen overleeft. Een uitvoerend comité van de UEFA wees het land aan als gastland.",
+   "body": "Het comité kwam een dag na de loting voor de EK-kwalificatie bijeen in Belfast. De kwartfinales worden eind maart 2027 gespeeld. Wint Engeland van Noorwegen, dan vinden de halve finales in juni plaats in Old Trafford van Manchester United en in het Hill Dickinson Stadium van Everton.\n\nVerliest de ploeg van bondscoach Thomas Tüchel de kwartfinale, dan verschuift het gastlandschap. De winnaar van het tweeluik tussen Spanje en Frankrijk mag het toernooi dan organiseren.\n\nKomt Spanje door, dan worden de halve finales gespeeld in het Bernabéu van Real Madrid en in het Estadio Nuevo José Zorrilla van Real Valladolid. Bij een Franse plaatsing zijn het Groupama Stadium van Olympique Lyon en het Stade Geoffrey-Guichard van AS Saint-Étienne de speelsteden.\n\nDe UEFA maakt bekend dat de aanwijzingen onder voorbehoud zijn van de levering van alle administratieve documenten, overeenkomsten en garanties. Nederland komt niet in aanmerking om de halve finales te organiseren.\n\nOranje overleefde in de groepsfase een poule met Duitsland, Servië en Griekenland. In het voorjaar van 2027 wacht ook voor Nederland de kwartfinale.",
+   "published_at": "2026-12-07T14:07:51+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2129940956271284471"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129948758850871624"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9135.jpg",
+    "credit": "BBC Sport",
+    "credit_url": "https://x.com/BBCSport/status/2129940956271284471",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T15:13:46.488872+00:00"
+  },
+  {
+   "id": "c9132",
+   "headline": "Matheus Cunha reageert op druk bij Manchester United en duel met Leipzig",
+   "rubriek": "Sport",
+   "lead": "Matheus Cunha zegt de druk bij Manchester United makkelijk aan te kunnen. De aanvaller sprak ook over zijn plek op de bank, de protesten van zaterdag en het duel met RB Leipzig.",
+   "body": "Over de druk bij United is Cunha stellig. \"Daarmee omgaan is zo makkelijk\", zegt hij. Wie ervan droomt om deel van deze club uit te maken en dat dan ook is, kan volgens hem niet aan druk denken.\n\nOok zijn rol als wisselspeler maakt hem niet uit. \"We moeten elke dag beter worden\", zegt de Braziliaan. \"Wie bij een club als Manchester United speelt, moet zich bewijzen. Daar voel ik me helemaal goed bij.\" Hij voegt eraan toe dat zijn hele leven zo is geweest: telkens moet hij zich opnieuw bewijzen.\n\nCunha ging ook in op de protesten van afgelopen zaterdag. Als Braziliaan en Zuid-Amerikaan vindt hij zulke acties \"vrij gewoon\". Hij zegt zich dicht bij de supporters te voelen en hun frustraties te begrijpen. \"Ik ben een heel emotionele jongen\", zegt hij. Hij wil zijn emoties elke keer op het veld tonen. Het vuur dat hij in zich draagt, kan volgens hem van twee kanten komen.\n\nUnited speelt tegen RB Leipzig, een oude club van Cunha. Eerder speelde hij al tegen Atlético, ook een voormalige werkgever. \"Ik heb er zoveel mooie momenten beleefd\", zegt hij over zijn oude clubs. \"Daar ben ik ze enorm dankbaar voor.\"",
+   "published_at": "2026-12-07T14:05:32+00:00",
+   "sources": [
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2129941425332826211"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2129940979608416317"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2129940375569863049"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2129948741394190421"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9132.jpg",
+    "credit": "Fabrizio Romano",
+    "credit_url": "https://x.com/FabrizioRomano/status/2129948741394190421",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T15:13:57.229140+00:00"
+  },
   {
    "id": "c9101",
    "headline": "Anis Hadj Moussa mist laatste training Feyenoord voor duel met Viking",
@@ -756,6 +848,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-07T12:04:01.325330+00:00"
+  },
+  {
+   "id": "c8949",
+   "headline": "China verkoopt dit jaar voor het eerst meer machines aan Duitsland dan het koopt",
+   "rubriek": "Economie",
+   "lead": "China verkoopt dit jaar voor het eerst meer machines aan Duitsland dan het er zelf koopt. Dat is een symbolische omslag in een sector die al lang de basis vormt van de grootste economie van Europa.",
+   "body": "De machinebouw geldt van oudsher als een van de steunpilaren van de Duitse economie. Nu draait de handelsstroom met China om: Duitsland importeert in 2026 naar verwachting meer machines uit China dan het er exporteert.\n\nDe cijfers liggen opvallend dicht bij elkaar. De Duitse machine-export naar China daalt met 12 procent. De import van Chinese machines in Duitsland stijgt met 12,4 procent.\n\nOok de VDMA, de branchevereniging van Duitse machinebouwers, ziet de omslag aankomen. Volgens de organisatie wordt dit jaar waarschijnlijk het eerste jaar waarin er meer machines van China naar Duitsland gaan dan andersom.",
+   "published_at": "2026-12-07T10:15:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129882401484546558"
+    },
+    {
+     "name": "Finbarr Bermingham",
+     "url": "https://x.com/fbermingham/status/2129949858886975671"
+    },
+    {
+     "name": "Finbarr Bermingham",
+     "url": "https://x.com/fbermingham/status/2129949854046789786"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8949.jpg",
+    "credit": "Finbarr Bermingham",
+    "credit_url": "https://x.com/fbermingham/status/2129949858886975671",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T15:14:05.015962+00:00"
   },
   {
    "id": "c8942",
@@ -17580,122 +17704,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T11:18:10.904038+00:00"
-  },
-  {
-   "id": "c5067",
-   "headline": "Netanyahu roept op tot betoging in Knesset tegen regering met Eisenkot",
-   "rubriek": "Buitenland",
-   "lead": "Netanyahu heeft zijn aanhangers opgeroepen om naar een manifestatie bij de Knesset te komen. Hij keert zich tegen een regering onder leiding van Gadi Eisenkot, die volgens hem steunt op Arabische partijen.",
-   "body": "De zittende premier wil met de bijeenkomst bij het Israëlische parlement protest aanbetalen tegen het kabinet dat Eisenkot probeert te vormen. Netanyahu noemt dat een regering die leunt op Arabische partijen.\n\nEisenkot hoopt de volgende regering van Israël binnen enkele dagen rond te krijgen. Hij zegt dat hij een vriendelijk telefoongesprek heeft gehad met de Amerikaanse president Donald Trump.",
-   "published_at": "2026-12-01T04:15:11+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2127617480336056574"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127682204297748603"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5067.jpg",
-    "credit": "AFP News Agency",
-    "credit_url": "https://x.com/AFP/status/2127682204297748603",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T08:47:15.952659+00:00"
-  },
-  {
-   "id": "c5056",
-   "headline": "Canada haalt overheidsdienst offline na cyberinbreuk met AI-hulpmiddelen",
-   "rubriek": "Tech",
-   "lead": "Canada heeft een webdienst van de overheid offline gehaald na een cyberinbreuk. Volgens de Canadese autoriteiten is de aanval uitgevoerd met hulp van AI-hulpmiddelen. Ze waarschuwen dat andere diensten kunnen volgen.",
-   "body": "De Canadese overheid zegt het doelwit te zijn van een cyberaanval waarbij kunstmatige intelligentie is ingezet. Om de inbreuk aan te pakken is een overheidswebdienst uit de lucht gehaald. Of en welke andere diensten dat lot treft, is nog niet duidelijk, maar de autoriteiten sluiten dat niet uit.\n\nHet kantoor van de Chief Information Officer van de Canadese overheid maakte de aanval bekend in een verklaring. Daarin staat dat de overheid de afgelopen weken ongeautoriseerde activiteit heeft opgemerkt binnen haar netwerken. Die lijkt het werk van kwaadwillende cybercriminelen die gebruikmaken van hulpmiddelen met AI.\n\nDe melding kwam op 1 december naar buiten. Canada spreekt zelf van een inbreuk die met AI-ondersteuning is uitgevoerd.",
-   "published_at": "2026-12-01T03:40:11+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127608672301830332"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2127611043014717922"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/5935787/pexels-photo-5935787.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Sora Shimazaki",
-    "credit_url": "https://www.pexels.com/@sora-shimazaki",
-    "pexels_id": 5935787,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T04:08:57.566901+00:00"
-  },
-  {
-   "id": "c5049",
-   "headline": "Wetsvoorstellen om Indiaas parlement te vergroten halen eerste hindernis",
-   "rubriek": "Buitenland",
-   "lead": "Het Lagerhuis van India heeft wetsvoorstellen aangenomen om het parlement fors uit te breiden en de kiesdistricten opnieuw in te delen. Premier Modi haalde de vereiste tweederdemeerderheid, ondanks fel verzet van de oppositie.",
-   "body": "Tijdens een speciale zitting op maandag stemden 363 parlementsleden voor en 166 tegen. Er lagen drie wetsvoorstellen. Ze verhogen het aantal zetels in het Lagerhuis, de Lok Sabha, met 50 procent: van 543 naar maximaal 850. Ook moet het plan om een derde van de zetels voor vrouwen te reserveren sneller worden uitgevoerd.\n\nVoor de regering was het de tweede poging. Een eerdere versie sneuvelde in april. De regeringscoalitie van Modi, de National Democratic Alliance, haalde de meerderheid niet op eigen kracht en had steun nodig van andere partijen, onder wie oppositiepartijen. Daarbij hielp een aanpassing: elke deelstaat en elk door de centrale overheid bestuurd gebied krijgt 50 procent meer zetels, en die verdeling blijft voor 25 jaar grofweg gelijk. Zuidelijke deelstaten vreesden eerder invloed te verliezen, omdat zij hun bevolkingsgroei beter hadden beteugeld dan het noorden. Zo schoof de Tamilse partij DMK, in april nog fel tegen, naar de kant van de regering.\n\nDe grootste zorg van de oppositie is nu de herindeling van de kiesdistricten. Oppositiepartij Congres beschuldigt Modi's BJP van gerrymandering: het bewust aanpassen van kiesgrenzen om er zelf van te profiteren. De regering ontkent dat. Binnenlandminister Amit Shah zei in het debat dat er \"zero government influence on delimitation\" komt. Critici vragen zich ook af waarom de herindeling is gekoppeld aan het quotum voor vrouwen, dat het parlement al in 2023 goedkeurde.\n\nDe herindeling is in handen van een afbakeningscommissie. Die wordt voorgezeten door een zittende of gepensioneerde rechter van het Hooggerechtshof, samen met de hoofdverkiezingscommissaris of een door hem aangewezen commissaris en de verkiezingscommissaris van de betrokken deelstaat. Hoofdverkiezingscommissaris Gyanesh Kumar staat al maanden onder politieke druk vanwege een grootscheepse herziening van de kiezerslijsten, waardoor miljoenen Indiërs hun stemrecht verloren. De oppositie beschuldigt hem van manipulatie ten gunste van de BJP. Kumar en de commissie wijzen dat af en zeggen dat alleen dubbele en onterechte inschrijvingen worden geschrapt.\n\nDe stemming ging gepaard met ophef. Oppositieleider Rahul Gandhi zei dat een gewond Congreslid uit de deelstaat Maharashtra, Prashant Yadaorao Padole, bewust werd tegengehouden om naar Delhi te reizen en tegen te stemmen. Shah ontkende dat en wees erop dat meerdere oppositieleden eerder in de week al in Delhi waren aangekomen. Het vliegtuig van Padole kreeg pas toestemming om op te stijgen toen de stemming al bezig was.\n\nDe wetsvoorstellen gaan nu naar het Hogerhuis van het parlement voor debat en goedkeuring.",
-   "published_at": "2026-12-01T03:25:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127604883066872127"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2127759405089206714"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5049.jpg",
-    "credit": "BBC News (World)",
-    "credit_url": "https://www.bbc.com/news/articles/cmd91k1k1x98o?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_campaign_type=owned&at_link_id=929BAA28-ED8C-11F1-80A4-F6492FDE1D6F&at_medium=social&at_link_type=web_link&at_ptr_name=twitter&at_link_origin=BBCWorld&at_bbc_team=editorial&at_campaign=Social_Flow&at_format=link",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T13:59:41.961254+00:00"
-  },
-  {
-   "id": "c5035",
-   "headline": "VS voert opnieuw aanval uit op vermeende drugsboot in Caribisch gebied: zes doden",
-   "rubriek": "Buitenland",
-   "lead": "Het Amerikaanse leger heeft maandag in het Caribisch gebied opnieuw een boot aangevallen die van drugssmokkel zou worden verdacht. Zes opvarenden kwamen om het leven. Bewijs voor de beschuldiging is niet geleverd.",
-   "body": "Het Amerikaanse leger maakte de aanval bekend op X. Volgens die verklaring ging het om een dodelijke, kinetische aanval op een snelle boot op bekende smokkelroutes. De opvarenden zouden betrokken zijn geweest bij drugshandel. Het leger zou inlichtingen hebben dat de boot actief meedeed aan die handel. Bewijs daarvoor is niet getoond.\n\nHet leger deelde ook een video. Daarop is te zien hoe een projectiel een boot raakt, waarna die explodeert. Een preciezere locatie dan het Caribisch gebied heeft het leger niet genoemd.\n\nDe Verenigde Staten vallen al ruim een jaar vermeende drugsboten aan in het Caribisch gebied en de Stille Oceaan. De operatie begon in september 2025. Het is onderdeel van een hernieuwde War on Drugs onder president Donald Trump. De regering stelt dat het land in oorlog is met drugskartels die drugs vanuit Midden- en Zuid-Amerika naar de VS vervoeren. Zij beroept zich daarbij op zelfverdediging.\n\nBij de aanvallen zijn al zeker 246 mensen omgekomen. Het Amerikaanse leger zelf sprak over 227 doden in het eerste jaar van de operatie. Volgens de VS gaat het steeds om drugssmokkelaars, maar dat is nog nooit met verifieerbaar bewijs aangetoond.\n\nCritici betwisten de onderbouwing van het leger. Zij stellen dat bij veel aanvallen bewijs voor drugshandel ontbreekt en dat zulke aanvallen neerkomen op buitengerechtelijke executies buiten Amerikaans grondgebied. In september concludeerden VN-experts dat de aanvallen mogelijk buitengerechtelijke executies en misdaden tegen de menselijkheid zijn.",
-   "published_at": "2026-12-01T02:33:12+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2127591818514591948"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127629116396429536"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5035.jpg",
-    "credit": "NRC",
-    "credit_url": "https://www.nrc.nl/nieuws/2026/12/01/opnieuw-amerikaanse-aanval-op-drugsboot-in-caribisch-gebied-zes-doden-a4942673?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261201",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_2_093336.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_2_093336.jpg",
-    "duration_s": 33
-   },
-   "version": 2,
-   "written_at": "2026-12-01T05:25:51.465825+00:00"
   }
  ]
 }
