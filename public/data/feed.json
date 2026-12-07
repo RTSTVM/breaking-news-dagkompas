@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-07T09:13:05.169922+00:00",
+ "generated": "2026-12-07T09:39:23.427081+00:00",
  "news": [
+  {
+   "id": "c8908",
+   "headline_nl": "Nick Kyrgios ontkent beschuldigingen over dronken tirade richting collega",
+   "summary_nl": "Tennisser Nick Kyrgios ontkent beweringen dat hij dronken een reeks beledigingen uitte richting een vrouwelijke collega op een liefdadigheidsevenement.",
+   "rubriek": "Sport",
+   "score": 3.55,
+   "verified_at": "2026-12-07T09:39:23.427081+00:00",
+   "posted_at": "2026-12-07T09:15:03+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129869473691644133"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2129867274441969844"
+    }
+   ]
+  },
   {
    "id": "c8820",
    "headline_nl": "Premier League publiceert dossier van 958 pagina's over Manchester City",
@@ -36,6 +55,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2129835841774133524"
+    }
+   ]
+  },
+  {
+   "id": "c8752",
+   "headline_nl": "Accountant waarschuwt voor onzekere toekomst van Indiase luchtvaartmaatschappij SpiceJet",
+   "summary_nl": "De accountant van SpiceJet waarschuwt dat het onzeker is of de budgetmaatschappij kan blijven voortbestaan. Het kan niet verifiëren of de financiering voor het herstelplan daadwerkelijk rond komt.",
+   "rubriek": "Economie",
+   "score": 3.2,
+   "verified_at": "2026-12-07T09:39:23.427081+00:00",
+   "posted_at": "2026-12-07T06:50:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129830808672162087"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2129868013931319601"
     }
    ]
   },
@@ -308,6 +346,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2129762194082402394"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2129869525206134976"
     }
    ]
   },
@@ -415,6 +457,25 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2129724438903951479"
+    }
+   ]
+  },
+  {
+   "id": "c8788",
+   "headline_nl": "VS weigert Japanse wens om meer Patriot-raketten binnenlands te bouwen",
+   "summary_nl": "De Verenigde Staten hebben verzoeken van Japan afgewezen om meer Patriot-raketten op eigen bodem te produceren. Dat meldt Bloomberg op basis van ingewijden.",
+   "rubriek": "Buitenland",
+   "score": 4.15,
+   "verified_at": "2026-12-07T09:39:23.427081+00:00",
+   "posted_at": "2026-12-06T23:45:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129723861423833316"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2129773444577567026"
     }
    ]
   },
