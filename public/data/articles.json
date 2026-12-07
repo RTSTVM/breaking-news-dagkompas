@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:14:53.451971+00:00",
+ "generated": "2026-12-07T17:20:32.324913+00:00",
  "articles": [
   {
    "id": "c9251",
@@ -94,6 +94,34 @@
    "written_at": "2026-12-07T16:32:55.799370+00:00"
   },
   {
+   "id": "c9179",
+   "headline": "AI op school mag leerlingen helpen, maar niet hun denkwerk overnemen",
+   "rubriek": "Binnenland",
+   "lead": "Er komt geen verbod op AI in het onderwijs, wel afspraken en beperkingen. Staatssecretaris Judith Tielen wil dat AI leerlingen helpt bij het leren, maar het denkwerk nooit overneemt.",
+   "body": "Staatssecretaris Tielen (Onderwijs, VVD) maakte maandag bekend dat ze begin volgend jaar met de PO-Raad en de VO-raad in gesprek gaat over landelijke afspraken voor AI op basisscholen en middelbare scholen. Per leeftijdscategorie wordt gekeken in hoeverre AI-gebruik verantwoord is. Leraren krijgen bijscholing om de snelle ontwikkelingen bij te houden.\n\nEen verbod op generatieve AI zoals chatbots voor basisschoolleerlingen komt er niet. Eind oktober nam een meerderheid van de Tweede Kamer nog een motie van onder meer Volt en CDA aan die daartoe opriep. Tielen zei meteen dat ze dat niet wilde. Veel leraren worstelen met AI in de klas, bijvoorbeeld als leerlingen het gebruiken voor essays of huiswerk. Een docent sprak van \"het Wilde Westen\".\n\nIn een brief aan de Kamer ziet Tielen kansen. Digitalisering kan volgens haar zorgen voor meer maatwerk en toegankelijker onderwijs. Leraren kunnen AI gebruiken bij lesvoorbereiding en nakijkwerk, wat de werkdruk kan verlagen. Ze noemt ook risico's: oppervlakkig leren, onbetrouwbare toetsing, misinformatie, privacyproblemen en afhankelijkheid van Big Tech. Ze maakt zich zorgen over de gevolgen voor basisvaardigheden als lezen, schrijven en kritisch denken.\n\nTielen maakt onderscheid tussen educatieve AI, zoals oefenprogramma's voor taal en rekenen, en algemene generatieve AI zoals ChatGPT en Copilot. Haar uitgangspunt: AI mag alleen als het helpt bij het leren. De betrokken partijen spraken af dat AI nooit het denkwerk en leren van leerlingen mag overnemen. Leerlingen moeten AI kunnen gebruiken in een veilige omgeving die past bij hun leeftijd.\n\nTijdens een werkbezoek aan het Cals College in Nieuwegein presenteerde Tielen met de PO-Raad, VO-raad, Kennisnet en SIVON een Regieplan digitalisering en AI in het funderend onderwijs. De organisaties willen meer regie nemen over de technologie op scholen, van digitale leermiddelen tot clouddiensten en educatieve AI. Scholen zijn nu afhankelijk van een klein aantal techbedrijven en missen tijd en kennis om het aanbod te beoordelen. Door gezamenlijk contracten te sluiten moeten alle scholen veilige technologie gebruiken. Scholen krijgen daardoor minder keuzevrijheid, erkennen de partijen.\n\nOp het Cals College vertelden leraren dat verslagen vaker in de klas worden gemaakt, zodat leerlingen er thuis geen AI voor gebruiken. Verbieden heeft volgens de schoolleiding weinig zin, omdat leerlingen er later mee moeten werken. De school test een pilot waarbij AI inschat welke teksten een leerling leuk vindt om te lezen.\n\nHet kabinet werkt ook aan een publieke AI-voorziening met gewaarborgde privacy. Daarvoor is volgend jaar 10,7 miljoen euro beschikbaar, daarna structureel 7,4 miljoen euro per jaar. Het kabinet wil de Inspectie van het Onderwijs op termijn laten controleren of scholen een digitaal veilige omgeving hebben.",
+   "published_at": "2026-12-07T15:03:08+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129954870434128255"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129982072798265365"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9179.jpg",
+    "credit": "NRC",
+    "credit_url": "https://www.nrc.nl/nieuws/2026/12/07/geen-verbod-van-ai-op-school-wel-beperkingen-het-mag-helpen-bij-het-leren-maar-niet-het-denkwerk-van-leerlingen-overnemen-a4943229?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261207",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T17:20:09.715231+00:00"
+  },
+  {
    "id": "c9184",
    "headline": "OM gelooft verhaal dat 'Bolle Jos' belde met verdachte na geweld in Overasselt",
    "rubriek": "Binnenland",
@@ -148,6 +176,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-07T15:13:38.159333+00:00"
+  },
+  {
+   "id": "c9166",
+   "headline": "ICE vraagt goedkeuring om USDC als onderpand bij cryptofutures te accepteren",
+   "rubriek": "Economie",
+   "lead": "ICE Futures U.S. wil dat futuresmakelaars de stablecoin USDC van klanten mogen accepteren als onderpand bij bepaalde cryptofutures. Daarvoor diende het bedrijf een aanvraag in bij toezichthouder CFTC.",
+   "body": "ICE Futures U.S., onderdeel van beursexploitant ICE, heeft de aanvraag ingediend bij de Amerikaanse toezichthouder CFTC. Het gaat om klanten die handelen in bepaalde cryptofutures. Zij zouden hun onderpand, de zogeheten collateral, in USDC kunnen aanbieden.\n\nUSDC is de stablecoin van Circle. ICE is ook eigenaar van de New York Stock Exchange.\n\nDe CFTC ontving het voorstel zondag. De toezichthouder heeft het op de lijst gezet voor een beoordeling van tien dagen.",
+   "published_at": "2026-12-07T14:43:33+00:00",
+   "sources": [
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2129949943494553714"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2129985390748533196"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9166.jpg",
+    "credit": "Eleanor Terrett",
+    "credit_url": "https://x.com/EleanorTerrett/status/2129949943494553714",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T17:20:16.777562+00:00"
   },
   {
    "id": "c9171",
@@ -1056,6 +1112,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-07T12:03:50.383734+00:00"
+  },
+  {
+   "id": "c8980",
+   "headline": "Nvidia stelt kwartaalcijfers uit; aandeel daalt in voorbeurs",
+   "rubriek": "Tech",
+   "lead": "Nvidia stelt de indiening van het kwartaalrapport uit. Het bedrijf vond ernstige zwakke plekken in de interne controle op de financiële verslaggeving. Het aandeel zakte maandag verder, na een daling van bijna 8 procent op vrijdag.",
+   "body": "In de voorbeurshandel op maandag verloor het aandeel 3,5 procent. Later op de dag daalde de koers zelfs met maximaal 7 procent, voordat die iets herstelde. Vrijdag was het aandeel al bijna 8 procent gedaald, uit verwachting dat het rapport zou uitblijven.\n\nIn een melding aan de Amerikaanse beurswaakhond SEC schreef Nvidia laat op vrijdag dat het kwartaalrapport (het 10-Q-formulier) niet kon worden ingediend. De reden: \"material weaknesses\", ofwel wezenlijke zwakke plekken, in de interne controle op de financiële verslaggeving. Die hangen volgens het bedrijf samen met de affaires van topman Jensen Huang en andere schendingen van het beleid.\n\nNvidia stelt dat het bedrijf geen effectieve controleomgeving had ingericht, omdat het hoger management niet de juiste toon zette. Huang meldde zijn relaties niet, terwijl de gedragscode van het bedrijf dat vereist. Daardoor kon de Disclosure Committee niet op tijd beoordelen of zulke relaties elders openbaar moesten worden gemaakt. Huang bevestigde vorige week zelf onder vragen van Amerikaanse Congrescommissies dat hij affaires had.\n\nNvidia onderzoekt ook een voormalig vicepresident, Ajay K. Puri, vanwege een relatie met een voormalige verkoopleider van Super Micro Computer. Verder beoordeelt het bedrijf opnieuw bepaalde zendingen van gecontroleerde producten naar Taiwan, om te zien of die voldoen aan Amerikaanse wet- en regelgeving. Ook de eigen openbaarmakingen worden opnieuw bekeken, naar aanleiding van Huangs getuigenis.\n\nHuang werd vorige week urenlang ondervraagd door Congrescommissies, onder meer over wat hij wist van Nvidia-chips die naar China werden gesmokkeld. Donderdag keert hij terug naar Capitol Hill voor een besloten hoorzitting met de House Intelligence Committee.",
+   "published_at": "2026-12-07T10:45:46+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129890103514288569"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2129981824550023465"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8980.jpg",
+    "credit": "BBC News (World)",
+    "credit_url": "https://www.bbc.com/news/articles/cmvg2ljp9lrdo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_type=web_link&at_bbc_team=editorial&at_ptr_name=twitter&at_campaign=Social_Flow&at_link_id=42C30FE2-F25E-11F1-AA05-94B05E045266&at_format=link&at_campaign_type=owned&at_link_origin=BBCWorld&at_medium=social",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T17:20:32.314542+00:00"
   },
   {
    "id": "c8978",
@@ -17612,98 +17696,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T11:33:56.899446+00:00"
-  },
-  {
-   "id": "c5157",
-   "headline": "Bruggen in Kyiv worden dicht bij dreigende Russische raketaanval",
-   "rubriek": "Buitenland",
-   "lead": "Kyiv heeft dinsdagochtend een zeldzame grootschalige aanval met raketten en drones te verduren gekregen. Tijdens de spits sloot de politie alle bruggen in de hoofdstad af, nadat burgemeester Klitsjko die als hoofddoelwit had aangewezen.",
-   "body": "Volgens burgemeester Vitali Klitsjko had het Oekraïense leger informatie dat Russische bommenwerpers vanaf 8.00 uur Kyivse tijd in de lucht waren. De bruggen in de hoofdstad zijn volgens hem het belangrijkste doelwit van een mogelijke aanval. Bij een rood luchtalarm zou de politie ze voor het verkeer afsluiten.\n\nPresident Zelensky waarschuwde op Telegram voor een aanstaande raketaanval en zei dat het verkeer in Kyiv al werd beperkt. Hij riep inwoners op mee te werken met de politie. Net na 9.00 uur ging het rode alarm af, kort daarna maakte de politie bekend dat de bruggen dicht waren. De Oekraïense luchtmacht waarschuwde later voor aanvliegende kruis- en ballistische raketten.\n\nRond 11.20 uur klonken drie zware explosies in de stad. Een woongebouw in het district Obolonskyi raakte beschadigd. Klitsjko gaf geen informatie over slachtoffers. Volgens de stadsautoriteiten zijn in de hoofdstad tot nu toe negen gewonden bekend.\n\nAl voor 7.00 uur was de stad die ochtend geraakt door een nachtelijke dronenaanval. In het district Sviatoshynskyi brak een grote brand uit in een gebouw zonder woonfunctie, volgens het militaire stadsbestuur een opslagloods. In Podilskyi sneuvelden ruiten van een medische instelling, waar volgens Klitsjko meerdere mensen gewond raakten. Hoeveel, is niet gemeld. Ook in het district Pecherskyi ontstond brand door neergestorte dronedelen. Later raakten brokstukken een woongebouw dat nog in aanbouw was.\n\nRusland richtte zich in eerdere jaren vooral op energievoorzieningen, maar legt de laatste weken de focus op bruggen in Kyiv. Aanvallen op de hoofdstad komen steeds vaker overdag voor, al blijven grootschalige bombardementen op klaarlichte dag zeldzaam.\n\nVeel inwoners zochten onderdak in metrostations. De 23-jarige Anastasiia, die werkt voor de communicatieafdeling van het ministerie van Volksgezondheid, ging daar naartoe om door te kunnen werken. 'Ik blijf hier om veilig te zijn, maar ook om bereikbaar te blijven', zei ze. Ze is blij dat er een warme plek is waar ze mensen kan blijven informeren over gezondheid en veiligheid.\n\nDe aanval kwam enkele uren na een overleg in Kyiv tussen Zelensky en de Amerikaanse generaal Alexus Grynkewich, de bevelhebber van de NAVO in Europa, over veiligheidsgaranties voor Oekraïne.",
-   "published_at": "2026-12-01T07:08:09+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2127661029014253995"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2127661008541909266"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2127666496792899804"
-    },
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/ChristopherJM/status/2127697668134637756"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5157.jpg",
-    "credit": "The Kyiv Independent",
-    "credit_url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T09:49:29.880042+00:00"
-  },
-  {
-   "id": "c5165",
-   "headline": "General Catalyst investeert 500 miljoen dollar in Aries Global",
-   "rubriek": "Economie",
-   "lead": "Investeerder General Catalyst steekt 500 miljoen dollar in Aries Global, een Brits bedrijf dat gevestigde softwarebedrijven overneemt en met AI verbetert. Met het geld wil Aries veel grotere overnames doen.",
-   "body": "Het geld komt uit het Customer Value Fund van General Catalyst en is zogeheten niet-verwaterende groeifinanciering. Bestaande aandeelhouders van Aries hoeven dus geen aandelen in te leveren. Het fonds financiert normaal gesproken de verkoop- en marketingkosten van een bedrijf en krijgt daarvoor een deel van de inkomsten uit nieuwe klanten. Bij Aries past het fonds hetzelfde model toe op overnames. Het krijgt een deel van de inkomsten van de overgenomen bedrijven.\n\nAries is twee jaar geleden opgericht door Michael Mitterlehner, voorheen partner bij investeerder L Catterton, en Thibaut Ceyrolle, voorheen manager bij Snowflake en partner bij durfkapitaalbedrijf Atomico. Het bedrijf koopt zakelijke softwarebedrijven die vooral klanten hebben in de publieke sector, de financiële sector en de zorg. Anders dan veel private-equityfondsen wil Aries de overgenomen bedrijven onbeperkt houden.\n\nTot nu toe nam Aries meer dan tien bedrijven over, waaronder het Franse IS Decisions, dat al 26 jaar beveiligings- en toegangsbeheersoftware maakt. Die bedrijven hadden een jaarlijks terugkerende omzet van 15 tot 20 miljoen dollar. Dat gaat veranderen. \"We beginnen aanzienlijk groter te mikken\", zegt Mitterlehner. Aries praat nu over de overname van een bedrijf met 250 miljoen dollar aan jaarlijks terugkerende omzet.\n\nMitterlehner vergelijkt de aanpak met die van het Italiaanse Bending Spoons, dat in juli naar de beurs ging en onder meer AOL, Airtable, Eventbrite en Miro overnam. Volgens hem is er een belangrijk verschil. Bending Spoons en vergelijkbare investeerders verbeteren de winstgevendheid vaak door te snijden in de kosten. Aries stuurt juist op omzetgroei. Het bedrijf plaatst eigen ingenieurs bij de overgenomen bedrijven om AI in hun producten te verwerken. \"Onze verbeterde kasstroom komt uit versnelde groei in plaats van uit kostenbesparing\", zegt Mitterlehner.\n\nDe strategie, die bekendstaat als AI-rollup, vindt ook elders navolging. Beacon Software haalde in juni 225 miljoen dollar op in een Series C-ronde van General Catalyst en HarbourVest.",
-   "published_at": "2026-12-01T07:05:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127660248680866120"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2127674833164976487"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5165.jpg",
-    "credit": "TechCrunch",
-    "credit_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/?utm_medium=organic_social&utm_source=TWITTER",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T08:11:09.464009+00:00"
-  },
-  {
-   "id": "c5153",
-   "headline": "Xerox vervangt QR-codes op printers in VK na pornodomein",
-   "rubriek": "Tech",
-   "lead": "Xerox vervangt in het Verenigd Koninkrijk servicelabels op printers. De QR-codes erop leidden naar een pornosite, nadat een oud domein van overgenomen bedrijf Arena Group was verlopen.",
-   "body": "De QR-codes staan op servicelabels van bepaalde Xerox-printers in het Verenigd Koninkrijk. Klanten kunnen ermee snel ondersteuning vinden of een serviceticket aanmaken. De codes verwijzen naar het domein arenagroupservice.net, dat van Arena Group was. Xerox nam dat bedrijf in 2020 over.\n\nHet domein verliep dit jaar en werd in oktober door een nieuwe eigenaar geregistreerd. Wie de QR-code nu scant, komt op een Chineestalige pornosite terecht. Die eigenaar blijft anoniem, want de registratiegegevens zijn afgeschermd door een privacydienst. Het domein verwees eerder door naar de officiële website van Arena Group.\n\nVolgens een lezer die zich meldde bij BleepingComputer hoorde zijn organisatie van een Xerox-monteur dat de QR-codes waren aangetast. De organisatie beheert naar eigen zeggen een paar honderd Xerox-printers. Ze kreeg het advies de labels te verwijderen. De lezer stelt dat het probleem het hele land kan treffen, ook printers op scholen. Dat is niet onafhankelijk bevestigd. Wel zag BleepingComputer zelf dat het oude domein, dat in meerdere verouderde pdf-handleidingen staat, nu pornografische inhoud toont.\n\nXerox bevestigt het probleem. Het bedrijf zegt dat het oude domein is verlopen en niet meer bij Xerox hoort. Het zou niet gaan om een hack van systemen of accounts van Xerox. Klanten krijgen het advies de QR-code op de oude labels niet te gebruiken. Xerox is een programma gestart om de labels te vervangen.\n\nOrganisaties met printers die eerder door Arena werden onderhouden, kunnen hun labels controleren. Tot er nieuwe labels zijn, kunnen klanten terecht via de gebruikelijke servicekanalen van Xerox.",
-   "published_at": "2026-12-01T07:00:14+00:00",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2127659015870001660"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2127822879823650950"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5153.jpg",
-    "credit": "BleepingComputer",
-    "credit_url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T18:13:35.128100+00:00"
   }
  ]
 }

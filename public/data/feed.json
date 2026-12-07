@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:58:29.299751+00:00",
+ "generated": "2026-12-07T17:14:02.197570+00:00",
  "news": [
   {
    "id": "c9251",
@@ -67,6 +67,25 @@
    ]
   },
   {
+   "id": "c9179",
+   "headline_nl": "AI op school mag leerlingen helpen, maar niet hun denkwerk overnemen",
+   "summary_nl": "Er komt geen verbod op AI in het onderwijs, wel beperkingen. Het gebruik mag leerlingen helpen bij het leren, maar het mag het denkwerk niet overnemen.",
+   "rubriek": "Binnenland",
+   "score": 4.55,
+   "verified_at": "2026-12-07T17:14:02.197570+00:00",
+   "posted_at": "2026-12-07T15:03:08+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129954870434128255"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129982072798265365"
+    }
+   ]
+  },
+  {
    "id": "c9184",
    "headline_nl": "OM gelooft verhaal dat 'Bolle Jos' belde met verdachte na geweld in Overasselt",
    "summary_nl": "Het Openbaar Ministerie acht het verhaal geloofwaardig dat 'Bolle Jos' contact had met een verdachte na het geweld in Overasselt. Het gaat om een zaak die de politie al langer onderzoekt.",
@@ -105,6 +124,25 @@
    ]
   },
   {
+   "id": "c9166",
+   "headline_nl": "ICE vraagt goedkeuring om USDC als onderpand bij cryptofutures te accepteren",
+   "summary_nl": "ICE Futures U.S. heeft bij de CFTC aangevraagd dat futuresmakelaars USDC van klanten mogen accepteren als onderpand voor bepaalde cryptofutures. De CFTC beoordeelt het voorstel de komende tien dagen.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-07T17:14:02.197570+00:00",
+   "posted_at": "2026-12-07T14:43:33+00:00",
+   "sources": [
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2129949943494553714"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2129985390748533196"
+    }
+   ]
+  },
+  {
    "id": "c9171",
    "headline_nl": "Pochettino uit felle kritiek op Premier League om speelschema",
    "summary_nl": "Pochettino is ontevreden over het Premier League-schema, waardoor zijn spelers te weinig tijd krijgen om zich voor te bereiden. Hij noemt een nieuwe blessure een zeer droevig nieuws.",
@@ -120,6 +158,10 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2129973388089360401"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129983284587250036"
     }
    ]
   },
@@ -791,6 +833,25 @@
     {
      "name": "FT Europe",
      "url": "https://x.com/ftbrussels/status/2129959741375832422"
+    }
+   ]
+  },
+  {
+   "id": "c8980",
+   "headline_nl": "Nvidia stelt kwartaalcijfers uit; aandeel daalt in voorbeurs",
+   "summary_nl": "Nvidia heeft de publicatie van de kwartaalcijfers uitgesteld, waarna het aandeel in de voorbeurs met 3,5 procent daalde. Het uitstel komt in een periode van onrust rond het bedrijf.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "verified_at": "2026-12-07T17:14:02.197570+00:00",
+   "posted_at": "2026-12-07T10:45:46+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129890103514288569"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2129981824550023465"
     }
    ]
   },
