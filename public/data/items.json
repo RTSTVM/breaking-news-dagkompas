@@ -1,4 +1,28 @@
 {
  "date": "2026-12-07",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c8894",
+   "headline_nl": "Klacht: Microsoft verwerkt data Palestijnen in Nederlands datacenter voor surveillance",
+   "summary_nl": "Volgens een klacht bij de Autoriteit Persoonsgegevens verwerkt Microsoft persoonsgegevens van Palestijnen in een datacenter in Nederland voor Israëlische overheidssurveillance in de bezette Westelijke Jordaanoever. De klacht wordt binnenkort ingediend.",
+   "rubriek": "Tech",
+   "score": 6.15,
+   "chosen_at": "2026-12-07T11:44:41.174748+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2129864858006884809",
+     "posted_at": "2026-12-07T09:05:27+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129900510689792278",
+     "posted_at": "2026-12-07T11:27:08+00:00"
+    }
+   ]
+  }
+ ]
 }
