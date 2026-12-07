@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-07T20:37:18.214418+00:00",
+ "generated": "2026-12-07T20:53:01.014410+00:00",
  "news": [
+  {
+   "id": "c9422",
+   "headline_nl": "Gewapende bende probeert drugsbaas te bevrijden uit kliniek in Bolivia",
+   "summary_nl": "In Bolivia heeft een gewapende groep geprobeerd een drugsbaas uit een kliniek te bevrijden. Beelden van de poging zijn verspreid door NU.nl.",
+   "rubriek": "Buitenland",
+   "score": 4.25,
+   "verified_at": "2026-12-07T20:53:01.014410+00:00",
+   "posted_at": "2026-12-07T20:06:31+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130031219177873689"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130037242089402787"
+    }
+   ]
+  },
   {
    "id": "c9404",
    "headline_nl": "Clevelandse werpers Clase en Ortiz schuldig bevonden in wedschandaal",
@@ -17,6 +36,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2130035070698233941"
+    }
+   ]
+  },
+  {
+   "id": "c9396",
+   "headline_nl": "Nestlé onderzoekt datalek; hackers eisen 80 miljoen dollar in bitcoin of Monero",
+   "summary_nl": "Nestlé onderzoekt een inbraak in zijn systemen waarbij hackers losgeld eisen van 80 miljoen dollar. Het bedrijf heeft de zaak nog niet publiekelijk bevestigd of toegelicht.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-07T20:53:01.014410+00:00",
+   "posted_at": "2026-12-07T19:35:02+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130023297978941542"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130037198372176117"
     }
    ]
   },
@@ -86,6 +124,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130020846957981987"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130037741882679695"
     }
    ]
   },
@@ -441,6 +483,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2129963222740414588"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130037516883362186"
     }
    ]
   },
@@ -460,6 +506,10 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2129950331756745048"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130035646286692384"
     }
    ]
   },
@@ -1513,6 +1563,29 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2129883622693904518"
+    }
+   ]
+  },
+  {
+   "id": "c8916",
+   "headline_nl": "Vrouw na wisseltruc uit Belgische cel op Europese Most Wanted-lijst",
+   "summary_nl": "De vrouw die met een wisseltruc uit een Belgische cel ontsnapte, staat nu op de Europese Most Wanted-lijst. Politie zoekt naar haar en verspreidt foto's.",
+   "rubriek": "Binnenland",
+   "score": 4.8,
+   "verified_at": "2026-12-07T20:53:01.014410+00:00",
+   "posted_at": "2026-12-07T09:34:55+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2129872272202875232"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130027175772594438"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130037519374839871"
     }
    ]
   },
@@ -2606,6 +2679,25 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2129931472391782821"
+    }
+   ]
+  },
+  {
+   "id": "c8836",
+   "headline_nl": "Binance verplaatst 248.600 bitcoin naar nieuwe adressen als voorzorg tegen kwantumaanvallen",
+   "summary_nl": "Binance heeft bitcoin ter waarde van ongeveer 11,7 miljard dollar verplaatst naar nieuwe wallets. Het beursbedrijf doet dit als voorzorg, omdat blootgestelde publieke sleutels in de toekomst door kwantumcomputers zouden kunnen worden aangevallen.",
+   "rubriek": "Economie",
+   "score": 3.6,
+   "verified_at": "2026-12-07T20:53:01.014410+00:00",
+   "posted_at": "2026-12-07T02:09:45+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2129923002829549587"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130038403164958787"
     }
    ]
   },
