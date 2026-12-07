@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-07T11:44:41.174748+00:00",
+ "generated": "2026-12-07T12:00:14.270001+00:00",
  "news": [
+  {
+   "id": "c9011",
+   "headline_nl": "Nieuw obesitasmedicijn van Eli Lilly verslaat Zepbound in directe studie",
+   "summary_nl": "Het volgende generatie obesitasmedicijn van Eli Lilly is het eerste dat Zepbound overtreft in gewichtsverlies, in een directe late-stage studie. Het resultaat kan de markt voor afslankmedicijnen verder veranderen.",
+   "rubriek": "Tech",
+   "score": 5.3,
+   "verified_at": "2026-12-07T12:00:14.270001+00:00",
+   "posted_at": "2026-12-07T11:33:17+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129902060430594191"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129903791407313083"
+    }
+   ]
+  },
   {
    "id": "c8999",
    "headline_nl": "Bezos-consortium goedgekeurd om bijna 40 procent van Liverpool over te nemen",
@@ -78,6 +97,29 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2129894385777099163"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2129905567863029960"
+    }
+   ]
+  },
+  {
+   "id": "c8979",
+   "headline_nl": "Bolloré gaat in Parijs voor de rechter over omkopingsbeschuldigingen Togo",
+   "summary_nl": "Miljardair Vincent Bolloré moet maandag in Parijs terechtstaan voor vermeende omkoping in verband met een havencontract in Togo. Hij ontkent de beschuldigingen.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-07T12:00:14.270001+00:00",
+   "posted_at": "2026-12-07T10:50:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129891206293229781"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2129904489133920662"
     }
    ]
   },
@@ -124,6 +166,29 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2129901239592710424"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2129904257289646335"
+    }
+   ]
+  },
+  {
+   "id": "c8992",
+   "headline_nl": "Seriemoordenaar Francis Heaulme (67) overleden in gevangenschap",
+   "summary_nl": "De Franse seriemoordenaar Francis Heaulme is op 67-jarige leeftijd overleden terwijl hij gevangen zat. Heaulme werd berucht om meerdere moorden in Frankrijk.",
+   "rubriek": "Buitenland",
+   "score": 4.7,
+   "verified_at": "2026-12-07T12:00:14.270001+00:00",
+   "posted_at": "2026-12-07T10:31:34+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129886528960602504"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129905313327243614"
     }
    ]
   },
@@ -280,6 +345,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129870141211001240"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129906492841046192"
     }
    ]
   },
@@ -356,6 +425,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129880164850913494"
+    }
+   ]
+  },
+  {
+   "id": "c8596",
+   "headline_nl": "AfD-leider Siegmund zegt over meerderheid te beschikken om alleen Saksen-Anhalt te regeren",
+   "summary_nl": "Ulrich Siegmund van de AfD stelt dat hij de stemmen heeft om zonder coalitiepartner een meerderheid te vormen in Saksen-Anhalt. Dit zou de eerste far-right deelstaatleider sinds het nazitijdperk zijn.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-07T12:00:14.270001+00:00",
+   "posted_at": "2026-12-07T08:33:53+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2129856911826628775"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129905055780200518"
     }
    ]
   },
@@ -467,6 +555,25 @@
     {
      "name": "OnsOranje (KNVB)",
      "url": "https://x.com/OnsOranje/status/2129894049821942199"
+    }
+   ]
+  },
+  {
+   "id": "c8658",
+   "headline_nl": "Voor het eerst meer dan 30 procent vrouwelijke hoogleraren in Nederland",
+   "summary_nl": "Het aandeel vrouwelijke hoogleraren in Nederland is voor het eerst boven de 30 procent uitgekomen. Dat blijkt uit cijfers die NRC publiceert.",
+   "rubriek": "Binnenland",
+   "score": 3.9,
+   "verified_at": "2026-12-07T12:00:14.270001+00:00",
+   "posted_at": "2026-12-07T07:00:09+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129833325271405006"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129905316003205206"
     }
    ]
   },
