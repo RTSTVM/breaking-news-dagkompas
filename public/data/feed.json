@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-07T14:05:19.097265+00:00",
+ "generated": "2026-12-07T14:20:52.744114+00:00",
  "news": [
+  {
+   "id": "c9101",
+   "headline_nl": "Anis Hadj Moussa mist laatste training Feyenoord voor duel met Viking",
+   "summary_nl": "Anis Hadj Moussa heeft de laatste training van Feyenoord gemist voor het Europese duel met Viking. Meer details over zijn afwezigheid zijn nog niet bekend.",
+   "rubriek": "Sport",
+   "score": 3.8,
+   "verified_at": "2026-12-07T14:20:52.744114+00:00",
+   "posted_at": "2026-12-07T13:12:36+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2129927055244427592"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129940195705229672"
+    }
+   ]
+  },
+  {
+   "id": "c9088",
+   "headline_nl": "New York Times koopt filmplatform Letterboxd voor 330 miljoen dollar",
+   "summary_nl": "De New York Times neemt het filmplatform Letterboxd over voor 330 miljoen dollar. The Hollywood Reporter meldt de overname.",
+   "rubriek": "Tech",
+   "score": 4.3,
+   "verified_at": "2026-12-07T14:20:52.744114+00:00",
+   "posted_at": "2026-12-07T13:06:45+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2129925582700044291"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2129934451413004694"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2129942541722431819"
+    }
+   ]
+  },
   {
    "id": "c9082",
    "headline_nl": "Strategy koopt 500 bitcoin voor 24,1 miljoen dollar; totaal aantal stijgt naar 853.000 BTC",
@@ -171,8 +213,8 @@
   },
   {
    "id": "c9035",
-   "headline_nl": "Tesla en SpaceX stoppen onderhandelingen over fusie",
-   "summary_nl": "Tesla en SpaceX hebben de gesprekken over een mogelijke fusie beëindigd omdat ze het niet eens werden over voorwaarden, waaronder de waardering. Het aandeel SpaceX steeg voorbeurs, terwijl Tesla daalde.",
+   "headline_nl": "Tesla en SpaceX stoppen fusiegesprekken en ontbinden speciale commissie",
+   "summary_nl": "Tesla en SpaceX hebben de onderhandelingen over een fusie stopgezet. Tesla ontbindt daarnaast de speciale commissie die de fusie moest begeleiden.",
    "rubriek": "Economie",
    "score": 6.8,
    "verified_at": "2026-12-07T12:15:45.324007+00:00",
@@ -342,6 +384,10 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2129900760359907385"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2129941527548023213"
     }
    ]
   },
@@ -522,6 +568,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2129892461908570325"
+    }
+   ]
+  },
+  {
+   "id": "c8958",
+   "headline_nl": "Eerste trailer van Spider-Man: Beyond the Spider-Verse verschenen",
+   "summary_nl": "De eerste trailer van Spider-Man: Beyond the Spider-Verse is online gezet. De film is het slotdeel van de Spider-Verse-reeks.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-07T14:20:52.744114+00:00",
+   "posted_at": "2026-12-07T10:11:23+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2129881450744795508"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2129942980090085377"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2129942428052550133"
     }
    ]
   },
@@ -861,6 +930,29 @@
    ]
   },
   {
+   "id": "c8871",
+   "headline_nl": "Skydance en Mediawan gaan samen tv-drama's produceren in zeven markten",
+   "summary_nl": "Skydance en het Franse Mediawan werken samen aan de productie van televisiedrama's in zeven landen. Het is een zakelijke samenwerking binnen de mediasector.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.55,
+   "verified_at": "2026-12-07T14:20:52.744114+00:00",
+   "posted_at": "2026-12-07T07:48:24+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2129855378213208484"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2129845466972193106"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2129942670495867024"
+    }
+   ]
+  },
+  {
    "id": "c8820",
    "headline_nl": "Toezichthouder start formele beoordeling van betrokkenen bij Manchester City-vonnis",
    "summary_nl": "De Independent Football Regulator is begonnen met formele beoordelingen van personen die genoemd worden in het vonnis over Manchester City. Dit volgt op het 958 pagina's tellende dossier dat de Premier League publiceerde.",
@@ -1056,6 +1148,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129872579930263879"
+    },
+    {
+     "name": "Rob Jetten (minister-president)",
+     "url": "https://x.com/MinPres/status/2129942594368966995"
     }
    ]
   },
@@ -1121,6 +1217,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2129831789015318578"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129940281235566840"
     }
    ]
   },
@@ -1432,6 +1532,29 @@
    ]
   },
   {
+   "id": "c8621",
+   "headline_nl": "Europese landen stellen kader op voor vredesonderhandelingen met Rusland",
+   "summary_nl": "Volgens Politico hebben Europese bondgenoten van Oekraïne een kader afgesproken voor vredesgesprekken met Rusland. Dat omvat het geleidelijk opheffen van sancties als Moskou zich aan een vredesakkoord houdt.",
+   "rubriek": "Buitenland",
+   "score": 6.35,
+   "verified_at": "2026-12-07T14:20:52.744114+00:00",
+   "posted_at": "2026-12-07T01:55:13+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2129932469637935410"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2129942457831846301"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2129941618149244981"
+    }
+   ]
+  },
+  {
    "id": "c8781",
    "headline_nl": "Taiex keldert nadat Nvidia zendingen naar Taiwan opnieuw beoordeelt op naleving VS-wet",
    "summary_nl": "De Taiwanese beursindex Taiex daalde maandag scherp nadat Nvidia aankondigde sommige productzendingen naar Taiwan opnieuw te beoordelen op naleving van Amerikaanse wetgeving. Beleggers reageren nerveus op mogelijke gevolgen voor de chipleveringsketen.",
@@ -1531,6 +1654,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2129731416443261228"
+    }
+   ]
+  },
+  {
+   "id": "c8786",
+   "headline_nl": "Crisis bij Nvidia verdiept zich na terugkeer van topman Jensen Huang",
+   "summary_nl": "Nvidia-topman Jensen Huang probeerde twee weken geleden de crisis rond zijn bedrijf in te dammen, maar de situatie is volgens Bloomberg juist verergerd. Het bedrijf staat onder druk van meerdere kanten.",
+   "rubriek": "Tech",
+   "score": 4.75,
+   "verified_at": "2026-12-07T14:20:52.744114+00:00",
+   "posted_at": "2026-12-07T00:05:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129728887064064189"
+    },
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2129939082310504676"
     }
    ]
   },
