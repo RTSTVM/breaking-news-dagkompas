@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:34:28.324723+00:00",
+ "generated": "2026-12-07T19:50:05.847752+00:00",
  "news": [
   {
    "id": "c9377",
@@ -21,6 +21,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130016433535140192"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130020677134827792"
     }
    ]
   },
@@ -40,6 +44,29 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2130014287389208604"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130022090229026992"
+    }
+   ]
+  },
+  {
+   "id": "c9378",
+   "headline_nl": "Dave Franco en Alison Brie herenigd in horrorfilm Resolution",
+   "summary_nl": "Dave Franco en Alison Brie spelen samen mee in de nieuwe horrorfilm Resolution van Blumhouse Atomic en Universal. Ook Jessica Rothe maakt deel uit van de cast.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-07T19:50:05.847752+00:00",
+   "posted_at": "2026-12-07T18:56:33+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130013611657445403"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130020846957981987"
     }
    ]
   },
@@ -832,6 +859,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129924344365142469"
+    }
+   ]
+  },
+  {
+   "id": "c9019",
+   "headline_nl": "Amerikaans Huis stemt deze week over omstreden wet voor college-sport en NIL",
+   "summary_nl": "In het Amerikaanse Huis van Afgevaardigden wordt deze week gestemd over een wet die regels moet stellen aan NIL-deals in college-sport. Democraten zijn tegen, en er is onzekerheid of het Huis de Senaatsversie ongewijzigd aanneemt.",
+   "rubriek": "Buitenland",
+   "score": 4.6,
+   "verified_at": "2026-12-07T19:50:05.847752+00:00",
+   "posted_at": "2026-12-07T11:52:14+00:00",
+   "sources": [
+    {
+     "name": "Manu Raju",
+     "url": "https://x.com/mkraju/status/2129906828624458033"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2130021003740721317"
     }
    ]
   },
@@ -1931,6 +1977,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2129973913207632300"
+    },
+    {
+     "name": "MercoPress",
+     "url": "https://x.com/MercoPressNews/status/2130022722873000217"
     }
    ]
   },
