@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-07T21:24:11.589103+00:00",
+ "generated": "2026-12-07T21:39:55.036099+00:00",
  "news": [
+  {
+   "id": "c9479",
+   "headline_nl": "Amerikaanse beurzen lager, techsector trekt markt naar beneden",
+   "summary_nl": "De Amerikaanse aandelenmarkten sloten lager op maandag, aangevoerd door de technologiesector. Tesla en Nvidia verloren fors, terwijl beleggers op de techaandelen de winst namen.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-07T21:39:55.036099+00:00",
+   "posted_at": "2026-12-07T21:23:24+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130050695663624434"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130050566579425692"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2130051971138687338"
+    }
+   ]
+  },
   {
    "id": "c9459",
    "headline_nl": "Almere City, De Graafschap en Vitesse teleurstellend in de Keuken Kampioen Divisie",
@@ -349,6 +372,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130000199703564750"
+    }
+   ]
+  },
+  {
+   "id": "c9277",
+   "headline_nl": "Meta-AI-assistent nu live in de Europese Unie",
+   "summary_nl": "Meta's AI-assistent is in de EU beschikbaar, bijna drie maanden nadat hij in de VS is gelanceerd. Het is de eerste uitrol in Europa.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-07T21:39:55.036099+00:00",
+   "posted_at": "2026-12-07T16:52:54+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2129982496322281833"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130049753710793078"
     }
    ]
   },
@@ -2345,6 +2387,29 @@
    ]
   },
   {
+   "id": "c8832",
+   "headline_nl": "Voorstel voor ledenplicht zet toekomst PVV op het spel",
+   "summary_nl": "Een voorstel voor een ledenplicht bij politieke partijen zet de toekomst van de PVV op het spel. De Tweede Kamer moet nog bepalen wat ze ervan vindt.",
+   "rubriek": "Binnenland",
+   "score": 5.15,
+   "verified_at": "2026-12-07T21:39:55.036099+00:00",
+   "posted_at": "2026-12-07T05:46:22+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129814754239680623"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130039989345935860"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130051207813091395"
+    }
+   ]
+  },
+  {
    "id": "c8733",
    "headline_nl": "KNMI geeft code geel voor plaatselijk dichte mist in het noorden",
    "summary_nl": "In de noordelijke helft van Nederland komt deze ochtend plaatselijk dichte mist voor. Het KNMI heeft daarvoor code geel afgegeven en weggebruikers worden gewaarschuwd hun snelheid aan te passen.",
@@ -3335,33 +3400,6 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2129849117329531041"
-    }
-   ]
-  },
-  {
-   "id": "c8633",
-   "headline_nl": "Neergestorte Amerikaanse F-16 bij Iran blijkt vriendelijk vuur, geen Iraanse aanval",
-   "summary_nl": "Het Amerikaanse leger zegt dat de F-16 die op 4 december bij Iran neerstortte het slachtoffer was van een incident met vriendelijk vuur. De piloot werd na een noodsprong gered.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-06T21:15:05+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2129689540478595472"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2129817295731994895"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129694156352081964"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129693208716210507"
     }
    ]
   }
