@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-07T13:10:57.193037+00:00",
+ "generated": "2026-12-07T13:17:06.948937+00:00",
  "videos": [
+  {
+   "date": "2026-12-07",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c8934",
+   "headline_nl": "Eurozone-economie groeit in derde kwartaal met 0,4 procent",
+   "rubriek": "Economie",
+   "duration_s": 32,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_6_131701.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_6_131701.jpg",
+   "produced_at": "2026-12-07T13:17:06.948722+00:00"
+  },
+  {
+   "date": "2026-12-07",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c9024",
+   "headline_nl": "Accenture ontslaat topman Amerika John Walsh vanwege relatie met medewerker",
+   "rubriek": "Economie",
+   "duration_s": 24,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_5_131331.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_5_131331.jpg",
+   "produced_at": "2026-12-07T13:13:38.198451+00:00"
+  },
   {
    "date": "2026-12-07",
    "position": 4,
@@ -696,30 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_6_063750.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_6_063750.jpg",
    "produced_at": "2026-11-25T06:37:55.787167+00:00"
-  },
-  {
-   "date": "2026-11-25",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c599",
-   "headline_nl": "Huawei schuldig aan 10 van 12 aanklachten in VS, vrijgesproken van racketeering",
-   "rubriek": "Tech",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_5_063531.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_5_063531.jpg",
-   "produced_at": "2026-11-25T06:35:37.442506+00:00"
-  },
-  {
-   "date": "2026-11-25",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c653",
-   "headline_nl": "Jensen Huang excuseert zich bij Nvidia-medewerkers en zegt in therapie te zijn",
-   "rubriek": "Economie",
-   "duration_s": 36,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_4_062920.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_4_062920.jpg",
-   "produced_at": "2026-11-25T06:29:26.517204+00:00"
   }
  ],
  "show": {

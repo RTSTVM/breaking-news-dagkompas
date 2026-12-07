@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T13:12:20.964832+00:00",
+ "generated": "2026-12-07T13:17:25.803418+00:00",
  "articles": [
   {
    "id": "c9050",
@@ -217,7 +217,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_5_131331.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_5_131331.jpg",
+    "duration_s": 24
+   },
    "version": 2,
    "written_at": "2026-12-07T12:20:04.294312+00:00"
   },
@@ -601,7 +605,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_6_131701.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_6_131701.jpg",
+    "duration_s": 32
+   },
    "version": 2,
    "written_at": "2026-12-07T12:35:52.299707+00:00"
   },
