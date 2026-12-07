@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T20:05:43.871514+00:00",
+ "generated": "2026-12-07T20:21:27.115935+00:00",
  "news": [
   {
    "id": "c9377",
@@ -67,6 +67,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130020846957981987"
+    }
+   ]
+  },
+  {
+   "id": "c9371",
+   "headline_nl": "Mexico verhoogt minimumloon met 10,5 procent in 2027",
+   "summary_nl": "Het minimumloon in Mexico gaat in 2027 met 10,5 procent omhoog en komt voor het eerst boven de 10.000 pesos per maand. De maatregel kan het werk van de centrale bank om de inflatie te temperen bemoeilijken.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-07T20:21:27.115935+00:00",
+   "posted_at": "2026-12-07T18:50:10+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130012006736396779"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130029300048957628"
     }
    ]
   },
@@ -2308,8 +2327,8 @@
   },
   {
    "id": "c8651",
-   "headline_nl": "Brand Maasvlakte onder controle; N15 weer open voor verkeer",
-   "summary_nl": "De brand op de Maasvlakte is onder controle en het grootste gevaar is geweken. De N15, inclusief af- en toeritten, is weer vrijgegeven en het advies om de reis naar de Maasvlakte uit te stellen vervalt.",
+   "headline_nl": "Brand Maasvlakte onder controle; Shell stopt met affakkelen, hulpdiensten vertrekken",
+   "summary_nl": "De brand op de Maasvlakte is onder controle en de N15 is weer open voor verkeer. Shell stopt met affakkelen en de hulpdiensten vertrekken van het terrein.",
    "rubriek": "Binnenland",
    "score": 6.05,
    "verified_at": "2026-12-07T09:13:05.169922+00:00",
@@ -2824,6 +2843,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2129857904153071962"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130028562187186687"
     }
    ]
   },
