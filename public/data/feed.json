@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:20:52.744114+00:00",
+ "generated": "2026-12-07T14:36:53.489200+00:00",
  "news": [
   {
    "id": "c9101",
@@ -40,6 +40,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2129942541722431819"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129946331904881049"
     }
    ]
   },
@@ -59,6 +63,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2129937225332785597"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2129946599505944577"
     }
    ]
   },
@@ -286,8 +294,8 @@
   },
   {
    "id": "c9027",
-   "headline_nl": "Minister Sjoerdsma reist met spoed naar VS voor gesprekken over sancties ASML",
-   "summary_nl": "Minister Sjoerdsma gaat met spoed naar de Verenigde Staten om te spreken over sancties die de chipmachinefabrikant ASML raken. De gesprekken zijn nog gaande.",
+   "headline_nl": "Sjoerdsma reist met spoed naar VS over ASML-sancties en slaat staatsbezoek Qatar over",
+   "summary_nl": "Minister Sjoerdsma reist naar Washington om te lobbyen tegen een wet die de ASML-verkoop aan China verder beperkt. Daarom neemt hij niet deel aan het staatsbezoek aan Qatar.",
    "rubriek": "Economie",
    "score": 7.05,
    "verified_at": "2026-12-07T13:01:51.203193+00:00",
@@ -304,6 +312,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2129936001808101712"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129946596355797111"
     }
    ]
   },
@@ -850,6 +862,33 @@
    ]
   },
   {
+   "id": "c8701",
+   "headline_nl": "Amodei: AI-sector moet niet eenzijdig pauzeren zonder wereldwijde verificatie",
+   "summary_nl": "Anthropic-topman Dario Amodei stelt dat de AI-industrie, inclusief zijn bedrijf, niet eenzijdig de ontwikkeling mag stilzetten. Een pauze is volgens hem alleen zinvol bij een verifieerbare wereldwijde vertraging die ook China omvat.",
+   "rubriek": "Tech",
+   "score": 3.5,
+   "verified_at": "2026-12-07T14:36:53.489200+00:00",
+   "posted_at": "2026-12-07T08:50:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129861005769384146"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129895875031802287"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129902528565334385"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129946888069652743"
+    }
+   ]
+  },
+  {
    "id": "c8802",
    "headline_nl": "Europese gasprijzen dalen door hogere aanvoer uit de VS",
    "summary_nl": "De Europese gasprijzen zijn gedaald door hogere Amerikaanse leveringen. Het marktbeeld blijft relatief rustig.",
@@ -1240,6 +1279,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2129803560158192018"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2129944015546233304"
     }
    ]
   },
@@ -1501,6 +1544,25 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2129839712252649634"
+    }
+   ]
+  },
+  {
+   "id": "c8775",
+   "headline_nl": "Standard Chartered herstelt mobiel bankieren na storing van ruim 24 uur",
+   "summary_nl": "Standard Chartered heeft de mobiele bankdiensten hersteld na een storing die in sommige belangrijke markten meer dan 24 uur duurde. Klanten hadden in die periode beperkt toegang tot hun rekeningen.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-07T14:36:53.489200+00:00",
+   "posted_at": "2026-12-07T02:25:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129764116805939446"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2129946534771134886"
     }
    ]
   },
