@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-07T12:00:14.270001+00:00",
+ "generated": "2026-12-07T12:15:45.324007+00:00",
  "news": [
+  {
+   "id": "c9035",
+   "headline_nl": "Tesla en SpaceX stoppen onderhandelingen over fusie",
+   "summary_nl": "Tesla en SpaceX hebben de gesprekken over een mogelijke fusie beëindigd omdat ze het niet eens werden over voorwaarden, waaronder de waardering. Het aandeel SpaceX steeg voorbeurs, terwijl Tesla daalde.",
+   "rubriek": "Economie",
+   "score": 6.8,
+   "verified_at": "2026-12-07T12:15:45.324007+00:00",
+   "posted_at": "2026-12-07T12:00:20+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129911229359575494"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129910828828598324"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129909351192130016"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129908868096377122"
+    }
+   ]
+  },
+  {
+   "id": "c9024",
+   "headline_nl": "Accenture ontslaat topman Amerika John Walsh vanwege relatie met medewerker",
+   "summary_nl": "Het consultancybedrijf Accenture heeft John Walsh, de topman van de activiteiten in Amerika, ontslagen vanwege een relatie met een medewerker. Walsh was een van de langstzittende senior leiders van het bedrijf.",
+   "rubriek": "Economie",
+   "score": 5.6,
+   "verified_at": "2026-12-07T12:15:45.324007+00:00",
+   "posted_at": "2026-12-07T11:42:51+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129906518212444220"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129904467021549987"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129911001738801363"
+    }
+   ]
+  },
   {
    "id": "c9011",
    "headline_nl": "Nieuw obesitasmedicijn van Eli Lilly verslaat Zepbound in directe studie",
@@ -349,6 +399,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2129906492841046192"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2129910132234424800"
     }
    ]
   },
@@ -597,6 +651,25 @@
     {
      "name": "Flightradar24",
      "url": "https://x.com/flightradar24/status/2129889805303730652"
+    }
+   ]
+  },
+  {
+   "id": "c8660",
+   "headline_nl": "VS: geen bewijs dat Nvidia-topman Jensen Huang strafbare feiten pleegde",
+   "summary_nl": "Volgens Amerikaanse autoriteiten is er geen bewijs dat Nvidia-topman Jensen Huang strafbare feiten heeft gepleegd. Het bericht geeft verder weinig details over het onderzoek.",
+   "rubriek": "Tech",
+   "score": 3.55,
+   "verified_at": "2026-12-07T12:15:45.324007+00:00",
+   "posted_at": "2026-12-07T06:48:08+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2129830299060089243"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2129908794914197947"
     }
    ]
   },

@@ -23,6 +23,39 @@
      "posted_at": "2026-12-07T11:27:08+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c9035",
+   "headline_nl": "Tesla en SpaceX stoppen onderhandelingen over fusie",
+   "summary_nl": "Tesla en SpaceX hebben de gesprekken over een mogelijke fusie beëindigd omdat ze het niet eens werden over voorwaarden, waaronder de waardering. Het aandeel SpaceX steeg voorbeurs, terwijl Tesla daalde.",
+   "rubriek": "Economie",
+   "score": 6.8,
+   "chosen_at": "2026-12-07T12:15:45.324007+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2129911229359575494",
+     "posted_at": "2026-12-07T12:09:43+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2129910828828598324",
+     "posted_at": "2026-12-07T12:08:08+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129909351192130016",
+     "posted_at": "2026-12-07T12:02:15+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2129908868096377122",
+     "posted_at": "2026-12-07T12:00:20+00:00"
+    }
+   ]
   }
  ]
 }
