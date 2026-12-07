@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-07T19:19:27.709819+00:00",
+ "generated": "2026-12-07T19:34:28.324723+00:00",
  "news": [
+  {
+   "id": "c9377",
+   "headline_nl": "CBS bestelt spinoffs 'Edgewater Medical' en 'Strike Force' voor 2027-28",
+   "summary_nl": "Zender CBS heeft de spinoff Edgewater Medical van Sheriff Country en de serie Strike Force besteld voor het seizoen 2027-28. Beide series worden uitgezonden in de Amerikaanse televisiesamenstelling.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-07T19:34:28.324723+00:00",
+   "posted_at": "2026-12-07T19:00:04+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130014496425153001"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130015124383826055"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130016433535140192"
+    }
+   ]
+  },
   {
    "id": "c9372",
    "headline_nl": "Chelsea en Manchester United spelen in FA Cup-derde ronde",
@@ -17,6 +40,48 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2130014287389208604"
+    }
+   ]
+  },
+  {
+   "id": "c9355",
+   "headline_nl": "Rutte: Rusland weigert over vrede te praten; ruim 700.000 Russische doden",
+   "summary_nl": "NAVO-chef Rutte zegt dat Poetin niet bereid is over vrede te praten, en noemt dit 'een grote test'. Volgens Rutte zijn inmiddels ruim 700.000 Russen omgekomen in de oorlog tegen Oekraïne, het hoogste aantal dat een publieke functionaris tot nu toe noemde.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "verified_at": "2026-12-07T19:34:28.324723+00:00",
+   "posted_at": "2026-12-07T18:42:25+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130010055332278767"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130018293180227928"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130017441430307222"
+    }
+   ]
+  },
+  {
+   "id": "c9338",
+   "headline_nl": "Binance-oprichter CZ koopt al weken bijna dagelijks bitcoin",
+   "summary_nl": "Changpeng Zhao zegt de afgelopen maand bijna elke dag bitcoin te hebben gekocht en zijn stablecoins te hebben opgebruikt. Hij benadrukt dat hij niet verkoopt en geen hefboom gebruikt.",
+   "rubriek": "Economie",
+   "score": 3.35,
+   "verified_at": "2026-12-07T19:34:28.324723+00:00",
+   "posted_at": "2026-12-07T18:01:08+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2129999666792091919"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2130018723608314324"
     }
    ]
   },
@@ -2458,8 +2523,8 @@
   },
   {
    "id": "c8786",
-   "headline_nl": "Crisis bij Nvidia verdiept zich na terugkeer van topman Jensen Huang",
-   "summary_nl": "Nvidia-topman Jensen Huang probeerde twee weken geleden de crisis rond zijn bedrijf in te dammen, maar de situatie is volgens Bloomberg juist verergerd. Het bedrijf staat onder druk van meerdere kanten.",
+   "headline_nl": "Nvidia-aandeel keldert na geheime China-deal en aanklacht tegen bestuur",
+   "summary_nl": "Het Nvidia-aandeel daalde sterk nadat een geheime China-deal aan het licht kwam. Tegelijk is het bestuur aangeklaagd vanwege de terugkeer van topman Jensen Huang.",
    "rubriek": "Tech",
    "score": 4.75,
    "verified_at": "2026-12-07T14:20:52.744114+00:00",
@@ -2476,6 +2541,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130009234460803221"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130016374290317547"
     }
    ]
   },
