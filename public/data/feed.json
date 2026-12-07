@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:12:32.127017+00:00",
+ "generated": "2026-12-07T23:27:51.548159+00:00",
  "news": [
   {
    "id": "c9479",
@@ -21,6 +21,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2130051971138687338"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130077936065634663"
     }
    ]
   },
@@ -105,6 +109,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130045120661668331"
+    }
+   ]
+  },
+  {
+   "id": "c9446",
+   "headline_nl": "Atletiekloopster Frehiwot Gesese (20) vermoord door haar man",
+   "summary_nl": "De Ethiopische loopster Frehiwot Gesese (20) is volgens berichtgeving door haar eigen man vermoord. De atletiekwereld reageert geschokt op de dood van dit talent.",
+   "rubriek": "Sport",
+   "score": 4.55,
+   "verified_at": "2026-12-07T23:27:51.548159+00:00",
+   "posted_at": "2026-12-07T20:41:42+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2130040075727548914"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130077511832727980"
     }
    ]
   },
@@ -308,6 +331,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130067713531715978"
+    }
+   ]
+  },
+  {
+   "id": "c9337",
+   "headline_nl": "Frankrijk kondigt nieuwe onderwijsinvesteringen aan na gewelddadige protesten",
+   "summary_nl": "De Franse regering maakt extra geld vrij voor onderwijs na gewelddadige protesten. Het kabinet hoopt zo de onrust te temperen.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-07T23:27:51.548159+00:00",
+   "posted_at": "2026-12-07T18:11:03+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130002159475286381"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130077434665894200"
     }
    ]
   },
@@ -2158,8 +2200,8 @@
   },
   {
    "id": "c8600",
-   "headline_nl": "Parlementscommissie beveelt Hernández de Cos aan als nieuwe ECB-president",
-   "summary_nl": "De commissie Economische en Monetaire Zaken van het Europees Parlement heeft Pablo Hernández de Cos aanbevolen als nieuwe ECB-president. Laurence Boone en Markus K. Brunnermeier worden aanbevolen als leden van het directorium, en een plenaire stemming in het Parlement moet nog volgen.",
+   "headline_nl": "Europees Parlement steunt Hernández de Cos ruimschoots als nieuwe ECB-president",
+   "summary_nl": "Europarlementariërs geven Hernández de Cos ruime steun voor het ECB-presidentschap, nadat een parlementscommissie hem eerder al aanbeveelde. De formele benoeming volgt later en is nog niet afgerond.",
    "rubriek": "Economie",
    "score": 5.1,
    "verified_at": "2026-12-07T11:27:37.300534+00:00",
@@ -3346,60 +3388,6 @@
     {
      "name": "Formula 1",
      "url": "https://x.com/F1/status/2129897206467395647"
-    }
-   ]
-  },
-  {
-   "id": "c8622",
-   "headline_nl": "Amerikaanse overheid wil toezicht op AI-cryptografie; NSA overweegt clearances",
-   "summary_nl": "De Amerikaanse overheid wil toezicht houden op cryptografisch werk van AI-bedrijven, wat Altman een 'enorm nationaal veiligheidsvraagstuk' noemt. De NSA overweegt daarnaast veiligheidsmachtigingen voor onderzoekers op dit gebied.",
-   "rubriek": "Tech",
-   "score": 4.15,
-   "verified_at": "2026-12-07T11:27:37.300534+00:00",
-   "posted_at": "2026-12-06T22:20:10+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2129753236047319373"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2129893699001937964"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2129889908387168603"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2129888964618141948"
-    }
-   ]
-  },
-  {
-   "id": "c8872",
-   "headline_nl": "'I See Buildings Fall Like Lightning' wint vijf prijzen bij British Independent Film Awards",
-   "summary_nl": "De film won onder meer de prijs voor beste Britse onafhankelijke film en de prijs voor beste regie voor Clio Barnard. Ook de prijs voor beste ensemble ging naar een andere productie.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.75,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-06T22:19:58+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2129707531996201434"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2129722701111783721"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2129709719048569030"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2129707870992359739"
     }
    ]
   }
