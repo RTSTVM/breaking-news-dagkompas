@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-07T13:17:25.803418+00:00",
+ "generated": "2026-12-07T13:22:50.237580+00:00",
  "articles": [
+  {
+   "id": "c9055",
+   "headline": "Mees Röttgering wint eerste Challenger-titel",
+   "rubriek": "Sport",
+   "lead": "Tennistalent Mees Röttgering (19) heeft zijn eerste Challenger-titel gewonnen. De Nederlander voegt zich daarmee bij een groep spelers met opvallende namen.",
+   "body": "Mees Röttgering is 19 jaar en heeft zijn eerste titel op Challenger-niveau binnengehaald. Voor het jonge talent is het een mijlpaal in zijn nog prille loopbaan.\n\nMet de zege schaart hij zich tussen bijzondere namen: spelers die eveneens een Challenger-titel op hun naam hebben staan.",
+   "published_at": "2026-12-07T12:24:37+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2129914979419582586"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129922790262190242"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8224688/pexels-photo-8224688.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "RDNE Stock project",
+    "credit_url": "https://www.pexels.com/@rdne",
+    "pexels_id": 8224688,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T13:22:35.057677+00:00"
+  },
   {
    "id": "c9050",
    "headline": "Brand bij waterstofleiding hindert werk in Rotterdamse haven",
@@ -160,6 +188,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-07T12:35:42.393667+00:00"
+  },
+  {
+   "id": "c9032",
+   "headline": "Duitse 'White Tiger' veroordeeld tot ruim negen jaar cel voor online roofzuchtig gedrag",
+   "rubriek": "Buitenland",
+   "lead": "Een 22-jarige Duits-Iraanse man die online opereerde als 'White Tiger', is in Hamburg veroordeeld tot negenenhalf jaar cel. Hij maakte tientallen kwetsbare kinderen en tieners het slachtoffer.",
+   "body": "De rechtbank veroordeelde hem onder meer voor één geval van moord en vijf pogingen tot moord, waarbij hij optrad als 'indirecte dader'. De aanklacht telde 204 feiten. Die hadden betrekking op meer dan dertig minderjarigen, die volgens de autoriteiten uit Duitsland, Engeland, Canada en de Verenigde Staten kwamen. De misdaden vonden plaats tussen januari 2021 en september 2023.\n\nDe man was minderjarig toen het begon en werd daarom berecht door een jeugdrechtbank. Vanaf zijn zestiende benaderde hij onder het pseudoniem 'White Tiger' kwetsbare kinderen via chats en games. Hij richtte zich op chatrooms waar jongeren praten over psychische problemen en persoonlijke nood.\n\nDe rechter stelt in een verklaring dat de man het vertrouwen van deze minderjarigen won door hen stap voor stap te manipuleren en uiteindelijk controle over hen uit te oefenen. Volgens het openbaar ministerie maakte hij de kinderen emotioneel afhankelijk en misbruikte hij die band.\n\nDe Duitser studeerde medicijnen aan een privé-instelling. In juni 2025 werd hij gearresteerd in zijn ouderlijk huis. Sindsdien zat hij vast. Volgens de autoriteiten maakt hij deel uit van het internationale netwerk 764. De Amerikaanse FBI omschrijft die groep als een internationale organisatie die kinderen uitbuit en als een netwerk van nihilistische gewelddadige extremisten.\n\nZijn advocaat noemde de beschuldigingen ongegrond en verzonnen. De rechtbank heeft niet openbaar gemaakt wat de verdachte tijdens het proces verklaarde.\n\nDe moeder van de man zei maandagochtend tegen de Noord-Duitse omroep NDR dat ze liever had gezien dat zij en haar man waren gestraft. Ze noemde haar zoon een goede jongen die in coronatijd in contact kwam met een slechte groep op internet. In de echte wereld zou hij nooit iets hebben misdaan.",
+   "published_at": "2026-12-07T11:55:40+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2129907692944646219"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129924344365142469"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9032.jpg",
+    "credit": "BBC News (World)",
+    "credit_url": "https://www.bbc.com/news/articles/cjx2rvdd3w3yo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_id=1618C122-F235-11F1-B7D0-851BFD13E582&at_bbc_team=editorial&at_ptr_name=twitter&at_link_type=web_link&at_link_origin=BBCWorld&at_campaign=Social_Flow&at_medium=social&at_format=link&at_campaign_type=owned",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-07T13:22:50.226459+00:00"
   },
   {
    "id": "c9027",
@@ -17604,62 +17660,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-11-30T22:43:33.401253+00:00"
-  },
-  {
-   "id": "c4927",
-   "headline": "Nvidia eist lijst met eindklanten van neoclouds als voorwaarde voor GPU-levering",
-   "rubriek": "Tech",
-   "lead": "Nvidia levert GPU's alleen nog aan neocloud-bedrijven die een lijst met hun eindklanten aanleveren. Ook geldt sinds de zomer een richtlijn dat Chinese AI-bedrijven maximaal 51 procent van de klanten mogen zijn.",
-   "body": "Topmensen van neocloud-bedrijven zeggen dat zo'n klantenlijst inmiddels een vereiste is om chips van Nvidia te krijgen. De juridische afdeling van de chipgigant voerde deze zomer bovendien een richtlijn in. Daarin staat dat AI-bedrijven uit China niet meer dan 51 procent van de klantenbasis van een neocloud mogen uitmaken.\n\nOok op andere vlakken scherpt Nvidia zijn exportbeleid aan. Het bedrijf maakte maandag een herziening van de regels bekend. Een onderdeel daarvan: sommige cloudklanten in het buitenland moeten bijhouden waar de krachtige AI-chips zich bevinden. Topman Jensen Huang zegt in een verklaring dat Nvidia zijn compliance-programma's en waarborgen uitbreidt. Daarbij werkt het bedrijf samen met het Congres en de regering om Amerikaanse technologie te beschermen.\n\nDe aanscherping komt vlak voor optredens van Huang in Washington. Dinsdag wordt hij achter gesloten deuren gehoord door Amerikaanse volksvertegenwoordigers. Donderdag legt hij een verklaring af tijdens een openbare hoorzitting van de bankencommissie van de Senaat.\n\nDe Huis-commissie voor inlichtingendiensten doet niet meer mee aan het gesloten gesprek van dinsdag. Het gesprek wordt nu gevoerd door vier Kamerleden: de voorsitters en de belangrijkste Democraten van de commissie Buitenlandse Zaken en van de speciale China-commissie. Democraten bekritiseren dat. Zij vinden dat Republikeinen Huang, een bondgenoot van president Trump, willen sparen.\n\nKern van de zaak zijn aantijgingen dat geavanceerde Nvidia-chips via Megaspeed, een bedrijf uit Singapore, in China terecht zijn gekomen. Kamerleden willen weten hoe Nvidia de exportwetten voor halfgeleiders naleefde. Republikeinen in het Congres dringen aan op onderzoeken, een zeldzame uitdaging voor Trump. Die houdt vol dat Huang geen gevaar voor de veiligheid vormt. Zondag zei hij tegen verslaggevers: \"we want to protect our geniuses\".",
-   "published_at": "2026-11-30T22:00:12+00:00",
-   "sources": [
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2127523113122287998"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127643768597950717"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4927.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T06:28:34.917350+00:00"
-  },
-  {
-   "id": "c4928",
-   "headline": "Netflix krijgt speciale anime-hub op startschermen wereldwijd",
-   "rubriek": "Cultuur en leven",
-   "lead": "Netflix rolt een eigen anime-hub uit op de startschermen van abonnees over de hele wereld. 'Home of Anime' brengt de anime-catalogus direct onder de aandacht, samen met twee nieuwe maandelijkse ranglijsten.",
-   "body": "De hub verschijnt op dinsdag stapsgewijs bij gebruikers wereldwijd. Wie Netflix opent op tv of telefoon, ziet daardoor meteen het anime-aanbod. Netflix koppelt persoonlijke aanbevelingen aan collecties die per markt verschillen. Een rij met de titel 'Watch in Your Language' wijst kijkers op titels die in hun eigen taal zijn nagesynchroniseerd. Andere collecties belichten anime op basis van videogames en Studio Ghibli-films zoals Princess Mononoke.\n\nNetflix wil volgens Eugenie Yeo, senior director of product merchandising in Azië en de Stille Oceaan, 'een wereldwijde bestemming creëren voor toegewijde kijkers en nieuwsgierige beginners'. Nieuwe en geliefde titels komen daar samen op één plek.\n\nDe cijfers van het bedrijf laten zien waarom. Bijna de helft van alle abonnees keek de afgelopen twaalf maanden anime. 'Anime' hoorde in die periode bij de vijf meest gebruikte zoektermen op de dienst. Het anime-kijken op Netflix is sinds 2019 verdrievoudigd. Japanse programma's kwamen in 2025 samen op 12 miljard kijkuren, 36 procent meer dan in 2023. Alleen Koreaanse content scoort hoger binnen het niet-Engelstalige aanbod. Van de 150 Japanse titels die tot en met september de wekelijkse wereldwijde top 10 van niet-Engelstalige titels haalden, was 60 procent anime.\n\nNetflix zet sterk in op vertaling en nasynchronisatie en maakt titels beschikbaar in maximaal 34 talen. Bij vier van de best bekeken series, Sakamoto Days seizoen 1, Steel Ball Run, Dan Da Dan seizoen 2 en Record of Ragnarok seizoen 3, kwam meer dan 80 procent van de kijkuren voor rekening van ondertitelde en nagesynchroniseerde versies.\n\nDe Japanse animatiebranche verdient inmiddels meer in het buitenland dan thuis. Volgens de Association of Japanese Animations haalde de sector in 2025 zo'n 16 miljard dollar buiten Japan op, tegenover circa 12 miljard dollar in Japan zelf. De totale omzet groeide vorig jaar met 15,8 procent tot een record van 4,5 biljoen yen, omgerekend ongeveer 28,5 miljard dollar. Daarin zitten onder meer bioscoopkaartjes, streaming, tv-rechten, merchandise en live-evenementen.\n\nDe eerste maandelijkse ranglijsten staan in de nieuwsruimte van Netflix. Cyberpunk: Edgerunners 2 voerde in oktober de serielijst aan na de première op 20 oktober, terwijl het origineel uit 2022 op plek 8 stond. The Apothecary Diaries had twee seizoenen in de top 10. Bij de films stond Infinity Castle bovenaan. Vier Ghibli-films, Spirited Away, My Neighbor Totoro, Howl's Moving Castle en Ponyo, haalden de wereldwijde lijst, al zijn ze op Netflix niet te zien in Japan en de Verenigde Staten.",
-   "published_at": "2026-11-30T22:00:02+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2127523071691305036"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127526893247225941"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c4928.jpg",
-    "credit": "The Hollywood Reporter",
-    "credit_url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-anime-hub-worldwide-home-screens-1236764697/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-11-30T22:27:55.637647+00:00"
   }
  ]
 }
