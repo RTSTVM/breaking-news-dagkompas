@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:56:58.554787+00:00",
+ "generated": "2026-12-08T15:12:36.045277+00:00",
  "news": [
   {
    "id": "c10074",
@@ -614,6 +614,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2130248773863444914"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2130317248094957641"
     }
    ]
   },
@@ -675,6 +679,29 @@
    ]
   },
   {
+   "id": "c9820",
+   "headline_nl": "Franse presidentskandidaat David Lisnard staat voor beslissende week",
+   "summary_nl": "De opkomende kandidaat David Lisnard moet deze week laten zien of hij meer is dan een kortstondige sensatie in de Franse campagne. POLITICO beschrijft het als een cruciale week voor hem.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-08T15:12:36.045277+00:00",
+   "posted_at": "2026-12-08T08:43:13+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130221649685319997"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130309032166453439"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130317736894964131"
+    }
+   ]
+  },
+  {
    "id": "c9804",
    "headline_nl": "Azure en AWS vallen tegen wil en dank onder strenge EU-regels voor Big Tech",
    "summary_nl": "Microsoft Azure en Amazon Web Services worden onder de Digital Markets Act van de EU gebracht, tegen hun wil in. Dat betekent dat zij net als grote platforms strengere verplichtingen krijgen.",
@@ -722,8 +749,8 @@
   },
   {
    "id": "c9775",
-   "headline_nl": "Kenyaans Hooggerechtshof vernietigt medische samenwerking met de VS",
-   "summary_nl": "Het Hooggerechtshof in Kenia heeft het miljoenen dollars grote medische samenwerkingskader met de Verenigde Staten nietig verklaard. Volgens het hof is het in strijd met de Grondwet, het raamwerk was vorig jaar december in Washington ondertekend.",
+   "headline_nl": "Kenia gaat in beroep tegen rechterlijk verbod op medische samenwerking met VS",
+   "summary_nl": "Kenia's minister van Volksgezondheid laat weten dat de regering in beroep gaat tegen de uitspraak van het Hooggerechtshof. Hiv-, tbc- en malariabehandelingen blijven volgens hem gewoon doorgaan.",
    "rubriek": "Buitenland",
    "score": 4.55,
    "verified_at": "2026-12-08T09:29:38.562483+00:00",
@@ -740,6 +767,10 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/NationAfrica/status/2130282495757484353"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2130317733724070165"
     }
    ]
   },
@@ -1001,8 +1032,8 @@
   },
   {
    "id": "c9663",
-   "headline_nl": "Macron kondigt acht nieuwe kerncentrales aan op vier locaties",
-   "summary_nl": "Macron heeft plannen gepresenteerd voor een nieuwe fase van kernenergie met acht nieuwe reactoren op vier locaties. Het definitieve investeringsbesluit wordt verwacht in 2030.",
+   "headline_nl": "Macron wil tot twintig nieuwe kerncentrales bouwen, waarvan zes al goedgekeurd",
+   "summary_nl": "De Franse president Macron kondigt een ambitieus kernenergieplan aan met de bouw van tot twintig reactoren van de nieuwe generatie. Zes daarvan zijn al goedgekeurd.",
    "rubriek": "Buitenland",
    "score": 5.55,
    "verified_at": "2026-12-08T13:07:10.141493+00:00",
@@ -1015,6 +1046,10 @@
     {
      "name": "Javier Blas",
      "url": "https://x.com/JavierBlas/status/2130283549131780150"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130315129837523359"
     }
    ]
   },
@@ -3357,29 +3392,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2129904257289646335"
-    }
-   ]
-  },
-  {
-   "id": "c8992",
-   "headline_nl": "Seriemoordenaar Francis Heaulme (67) overleden in gevangenschap",
-   "summary_nl": "De Franse seriemoordenaar Francis Heaulme is op 67-jarige leeftijd overleden terwijl hij gevangen zat. Heaulme werd berucht om meerdere moorden in Frankrijk.",
-   "rubriek": "Buitenland",
-   "score": 4.7,
-   "verified_at": "2026-12-07T12:00:14.270001+00:00",
-   "posted_at": "2026-12-07T10:31:34+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129886528960602504"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129905313327243614"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2129932453762711618"
     }
    ]
   }
