@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T08:42:48.954973+00:00",
+ "generated": "2026-12-08T08:58:15.536380+00:00",
  "news": [
+  {
+   "id": "c9777",
+   "headline_nl": "EU presenteert nieuw plan om geoeconomische positie te versterken",
+   "summary_nl": "De Europese Unie werkt aan een nieuw plan om haar geoeconomische gewicht te vergroten, een gebied waarop het volgens commentatoren altijd achterbleef. Het plan moet dat veranderen.",
+   "rubriek": "Economie",
+   "score": 3.9,
+   "verified_at": "2026-12-08T08:58:15.536380+00:00",
+   "posted_at": "2026-12-08T07:40:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130205758272741824"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130222103085363242"
+    }
+   ]
+  },
   {
    "id": "c9747",
    "headline_nl": "Amerikaanse staatsrente nauwelijks bewogen; markt let op mogelijke Fed-verhoging",
@@ -36,6 +55,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130204722531381602"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130220533258011056"
     }
    ]
   },
@@ -55,6 +78,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2130197517094486481"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2130220564249796717"
     }
    ]
   },
@@ -3377,25 +3404,6 @@
     {
      "name": "Rob Jetten (minister-president)",
      "url": "https://x.com/MinPres/status/2129942594368966995"
-    }
-   ]
-  },
-  {
-   "id": "c8611",
-   "headline_nl": "EU wil CO2-normen voor auto's verzwakken na Frans-Duitse druk",
-   "summary_nl": "Na aandringen van Frankrijk en Duitsland wil de EU de CO2-regels voor auto's versoepelen. Over het precieze voorstel wordt nog onderhandeld tussen de lidstaten.",
-   "rubriek": "Economie",
-   "score": 4.75,
-   "verified_at": "2026-12-07T15:54:47.895792+00:00",
-   "posted_at": "2026-12-07T05:49:11+00:00",
-   "sources": [
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2129815463597064241"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2129958534758519067"
     }
    ]
   }
