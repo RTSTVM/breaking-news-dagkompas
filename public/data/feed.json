@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T07:56:06.299819+00:00",
+ "generated": "2026-12-08T08:11:40.177569+00:00",
  "news": [
   {
    "id": "c9747",
@@ -120,6 +120,29 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130185143910273297"
+    }
+   ]
+  },
+  {
+   "id": "c9660",
+   "headline_nl": "LNG-tanker aangevallen in Hormuz; Vance zegt VS niet uit op grote gevechten met Iran",
+   "summary_nl": "Een Qatarese LNG-tanker is in de Straat van Hormuz aangevallen. Vance laat weten dat de VS niet van plan zijn grote gevechtsoperaties tegen Iran uit te voeren.",
+   "rubriek": "Buitenland",
+   "score": 7.75,
+   "verified_at": "2026-12-08T08:11:40.177569+00:00",
+   "posted_at": "2026-12-08T04:45:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130161745805152714"
+    },
+    {
+     "name": "Stephen Stapczynski",
+     "url": "https://x.com/SStapczynski/status/2130187010858254688"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130210566933188702"
     }
    ]
   },
@@ -867,6 +890,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2130195578533576768"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130209482005516780"
     }
    ]
   },
@@ -1411,8 +1438,8 @@
   },
   {
    "id": "c9184",
-   "headline_nl": "OM gelooft verhaal dat 'Bolle Jos' belde met verdachte na geweld in Overasselt",
-   "summary_nl": "Het Openbaar Ministerie acht het verhaal geloofwaardig dat 'Bolle Jos' contact had met een verdachte na het geweld in Overasselt. Het gaat om een zaak die de politie al langer onderzoekt.",
+   "headline_nl": "Rechtszaak Overasselt gestart in Arnhem; eerste elf verdachten voor de rechter",
+   "summary_nl": "De rechtszaak over het geweld in Overasselt is begonnen in Arnhem. De eerste elf verdachten staan terecht.",
    "rubriek": "Binnenland",
    "score": 4.2,
    "verified_at": "2026-12-07T15:54:47.895792+00:00",
@@ -3345,29 +3372,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2129958534758519067"
-    }
-   ]
-  },
-  {
-   "id": "c8832",
-   "headline_nl": "Voorstel voor ledenplicht zet toekomst PVV op het spel",
-   "summary_nl": "Een voorstel voor een ledenplicht bij politieke partijen zet de toekomst van de PVV op het spel. De Tweede Kamer moet nog bepalen wat ze ervan vindt.",
-   "rubriek": "Binnenland",
-   "score": 5.15,
-   "verified_at": "2026-12-07T21:39:55.036099+00:00",
-   "posted_at": "2026-12-07T05:46:22+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129814754239680623"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130039989345935860"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130051207813091395"
     }
    ]
   }
