@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-07T13:21:30.606331+00:00",
+ "generated": "2026-12-08T13:04:52.171230+00:00",
  "videos": [
+  {
+   "date": "2026-12-08",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c9709",
+   "headline_nl": "EU legt woensdag pakket met handelsmaatregelen tegen China voor, inclusief 'kill switch'",
+   "rubriek": "Economie",
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_1_130445.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_1_130445.jpg",
+   "produced_at": "2026-12-08T13:04:52.171095+00:00"
+  },
   {
    "date": "2026-12-07",
    "position": 6,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_1_051414.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_1_051414.jpg",
    "produced_at": "2026-11-26T05:14:21.358157+00:00"
-  },
-  {
-   "date": "2026-11-25",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c374",
-   "headline_nl": "Frans Weekers toch kandidaat lijsttrekker Eerste Kamer, ondanks poging VVD-partijtop",
-   "rubriek": "Binnenland",
-   "duration_s": 32,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_6_063750.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-25/item_6_063750.jpg",
-   "produced_at": "2026-11-25T06:37:55.787167+00:00"
   }
  ],
  "show": {
