@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-08T03:03:00.070483+00:00",
+ "generated": "2026-12-08T03:18:17.018654+00:00",
  "news": [
+  {
+   "id": "c9623",
+   "headline_nl": "Australië vervolgt man om vermeende spionage voor China",
+   "summary_nl": "Australische autoriteiten hebben een burger aangeklaagd en opgepakt die er van verdacht wordt informatie te hebben verzameld voor de Chinese inlichtingendienst MSS. Het gaat om buitenlandse inmenging.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-08T03:18:17.018654+00:00",
+   "posted_at": "2026-12-08T03:05:10+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130137185865138226"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130136576222953816"
+    }
+   ]
+  },
+  {
+   "id": "c9610",
+   "headline_nl": "Chinese invoer in november groeit het snelst in ruim vijf jaar",
+   "summary_nl": "De Chinese import is in november sneller gegroeid dan in ruim vijf jaar en overtreft de export voor de tweede maand op rij. Het cijfer geeft inzicht in de vraag binnen de Chinese economie.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-08T03:18:17.018654+00:00",
+   "posted_at": "2026-12-08T02:55:33+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130134154268266572"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130134566883017128"
+    }
+   ]
+  },
   {
    "id": "c9595",
    "headline_nl": "Goud houdt stand terwijl beleggers renteverhogingen van de Fed inschatten",
@@ -40,6 +78,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130132851060257086"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2130135144392737266"
     }
    ]
   },
@@ -3358,52 +3400,6 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2129941618149244981"
-    }
-   ]
-  },
-  {
-   "id": "c8781",
-   "headline_nl": "Taiex keldert nadat Nvidia zendingen naar Taiwan opnieuw beoordeelt op naleving VS-wet",
-   "summary_nl": "De Taiwanese beursindex Taiex daalde maandag scherp nadat Nvidia aankondigde sommige productzendingen naar Taiwan opnieuw te beoordelen op naleving van Amerikaanse wetgeving. Beleggers reageren nerveus op mogelijke gevolgen voor de chipleveringsketen.",
-   "rubriek": "Economie",
-   "score": 5.4,
-   "verified_at": "2026-12-07T13:01:51.203193+00:00",
-   "posted_at": "2026-12-07T01:45:13+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129754067517735174"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2129916338022044080"
-    }
-   ]
-  },
-  {
-   "id": "c8641",
-   "headline_nl": "LG Energy Solution herstart zeven van de 15 fabrieken na cyberaanval",
-   "summary_nl": "Zeven van de vijftien fabrieken van LG Energy Solution zijn weer opgestart na systeemcontroles. De overige fabrieken volgen gefaseerd na veiligheidscontroles.",
-   "rubriek": "Tech",
-   "score": 5.55,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T01:40:11+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2129850664033603860"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2129831211228909881"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129859748543508729"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129752802041688408"
     }
    ]
   }
