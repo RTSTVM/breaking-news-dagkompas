@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T07:24:53.241519+00:00",
+ "generated": "2026-12-08T07:40:28.455913+00:00",
  "news": [
+  {
+   "id": "c9747",
+   "headline_nl": "Amerikaanse staatsrente nauwelijks bewogen; markt let op mogelijke Fed-verhoging",
+   "summary_nl": "De Amerikaanse staatsrentes bewogen nauwelijks, terwijl beleggers de koers van de Federal Reserve afwegen. Ze houden rekening met een renteverhoging die verder reikt dan verwacht.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-08T07:40:28.455913+00:00",
+   "posted_at": "2026-12-08T07:11:26+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2130198553133752702"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130201141090607200"
+    }
+   ]
+  },
   {
    "id": "c9703",
    "headline_nl": "Woolworths sluit online winkelen tijdelijk na tweede cyberaanval in een week",
@@ -44,6 +63,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2130194417864568835"
+    }
+   ]
+  },
+  {
+   "id": "c9670",
+   "headline_nl": "PLA-luchtmacht toont hoogwaardige kunstvluchten op luchtvaartshow Zhuhai",
+   "summary_nl": "De Chinese luchtmacht heeft op de luchtvaartshow in Zhuhai precisievluchten laten zien. Het ging om een demonstratie van kunstvliegen op hoog niveau.",
+   "rubriek": "Buitenland",
+   "score": 3.35,
+   "verified_at": "2026-12-08T07:40:28.455913+00:00",
+   "posted_at": "2026-12-08T05:10:07+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130168020299612643"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2130202776731005424"
     }
    ]
   },
@@ -3334,60 +3372,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2129809776875811016"
-    }
-   ]
-  },
-  {
-   "id": "c8740",
-   "headline_nl": "FT-peiling: meeste economen verwachten Fed-renteverhoging van kwart procentpunt",
-   "summary_nl": "Een nieuwe FT-peiling onder economen toont dat de meerderheid de Amerikaanse centrale bank een renteverhoging van een kwart procentpunt verwacht. Meer dan 40 procent wil een verhoging van een half procentpunt, al deze week.",
-   "rubriek": "Economie",
-   "score": 5.4,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T05:26:32+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129863504941203573"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129809766717211041"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2129835225144230353"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129956641038598526"
-    }
-   ]
-  },
-  {
-   "id": "c8759",
-   "headline_nl": "Iran meldt drie extra ontplofte tankers door zeemijnen in Hormuz",
-   "summary_nl": "Iran meldt dat opnieuw drie olietankers zijn ontploft door zeemijnen in de Straat van Hormuz. De aanvallen op de scheepvaart bedreigen de olie-export uit de Golf.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T05:10:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129805641694716176"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2129831789015318578"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129940281235566840"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130008555587584025"
     }
    ]
   }
