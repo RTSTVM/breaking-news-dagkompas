@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-08T03:33:43.503194+00:00",
+ "generated": "2026-12-08T03:49:10.904202+00:00",
  "news": [
+  {
+   "id": "c9633",
+   "headline_nl": "Australische centrale bank houdt rente ongewijzigd op 18-jaarshoogte",
+   "summary_nl": "De Reserve Bank of Australia laat het kasrentetarief in december ongewijzigd en pauzeert daarmee na eerdere verhogingen. De Australische economie groeit langzamer.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-08T03:49:10.904202+00:00",
+   "posted_at": "2026-12-08T03:39:47+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130145965734518967"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://x.com/SBSNews/status/2130145288165654881"
+    }
+   ]
+  },
+  {
+   "id": "c9632",
+   "headline_nl": "Mariah Carey, John Legend en Lainey Wilson treden op bij Super Bowl LXI",
+   "summary_nl": "Mariah Carey, John Legend en Lainey Wilson zijn aangekondigd als artiesten bij de pregame-ceremonie van de Super Bowl LXI in 2027. De show is gepland voorafgaand aan de wedstrijd.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-08T03:49:10.904202+00:00",
+   "posted_at": "2026-12-08T03:27:43+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130142252819472787"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130145828530532385"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130144376894677462"
+    }
+   ]
+  },
   {
    "id": "c9623",
    "headline_nl": "Australië vervolgt man om vermeende spionage voor China",
@@ -59,6 +101,25 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2130126652877275425"
+    }
+   ]
+  },
+  {
+   "id": "c9588",
+   "headline_nl": "Gezondheidsgroep hanteert nieuwe norm voor sterfgevallen door mazelen",
+   "summary_nl": "Een internationale gezondheidsgroep heeft een nieuwe standaard vastgesteld voor wat als sterfgeval door mazelen geldt. Dat moet beter inzicht geven in de werkelijke impact van de ziekte.",
+   "rubriek": "Buitenland",
+   "score": 4.15,
+   "verified_at": "2026-12-08T03:49:10.904202+00:00",
+   "posted_at": "2026-12-08T01:23:58+00:00",
+   "sources": [
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2130111106974728643"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130145385939120500"
     }
    ]
   },
@@ -136,6 +197,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130095927373312264"
+    }
+   ]
+  },
+  {
+   "id": "c9522",
+   "headline_nl": "Patiënt in Australië test negatief op ebola",
+   "summary_nl": "Gezondheidsautoriteiten van New South Wales melden dat een patiënt in een biocontainment-centrum negatief is getest op ebola. Het ging om een man die uit het ebola-epicentrum was teruggekeerd.",
+   "rubriek": "Buitenland",
+   "score": 5.05,
+   "verified_at": "2026-12-08T03:49:10.904202+00:00",
+   "posted_at": "2026-12-07T22:47:19+00:00",
+   "sources": [
+    {
+     "name": "SBS News",
+     "url": "https://x.com/SBSNews/status/2130071687399932140"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130144121654296860"
     }
    ]
   },
@@ -1997,6 +2077,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130059860515451338"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130142717707776250"
     }
    ]
   },
@@ -3312,98 +3396,6 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2129839712252649634"
-    }
-   ]
-  },
-  {
-   "id": "c8775",
-   "headline_nl": "Standard Chartered herstelt mobiel bankieren na storing van ruim 24 uur",
-   "summary_nl": "Standard Chartered heeft de mobiele bankdiensten hersteld na een storing die in sommige belangrijke markten meer dan 24 uur duurde. Klanten hadden in die periode beperkt toegang tot hun rekeningen.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-12-07T14:36:53.489200+00:00",
-   "posted_at": "2026-12-07T02:25:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129764116805939446"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2129946534771134886"
-    }
-   ]
-  },
-  {
-   "id": "c8649",
-   "headline_nl": "Le Pen spreekt na ontmoeting met Meloni in Rome over Europese 'herlevingsbeweging'",
-   "summary_nl": "Marine Le Pen heeft in Rome gesproken na een ontmoeting met de Italiaanse premier Giorgia Meloni. Ze zei dat ze wil bijdragen aan een nationale en Europese herlevingsbeweging.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T02:17:30+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2129843920272003454"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129762194082402394"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2129869525206134976"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2129931472391782821"
-    }
-   ]
-  },
-  {
-   "id": "c8836",
-   "headline_nl": "Binance verplaatst 248.600 bitcoin naar nieuwe adressen als voorzorg tegen kwantumaanvallen",
-   "summary_nl": "Binance heeft bitcoin ter waarde van ongeveer 11,7 miljard dollar verplaatst naar nieuwe wallets. Het beursbedrijf doet dit als voorzorg, omdat blootgestelde publieke sleutels in de toekomst door kwantumcomputers zouden kunnen worden aangevallen.",
-   "rubriek": "Economie",
-   "score": 3.6,
-   "verified_at": "2026-12-07T20:53:01.014410+00:00",
-   "posted_at": "2026-12-07T02:09:45+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2129923002829549587"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130038403164958787"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130125024480678396"
-    }
-   ]
-  },
-  {
-   "id": "c8621",
-   "headline_nl": "Europese landen stellen kader op voor vredesonderhandelingen met Rusland",
-   "summary_nl": "Volgens Politico hebben Europese bondgenoten van Oekraïne een kader afgesproken voor vredesgesprekken met Rusland. Dat omvat het geleidelijk opheffen van sancties als Moskou zich aan een vredesakkoord houdt.",
-   "rubriek": "Buitenland",
-   "score": 6.35,
-   "verified_at": "2026-12-07T14:20:52.744114+00:00",
-   "posted_at": "2026-12-07T01:55:13+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2129932469637935410"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2129942457831846301"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2129941618149244981"
     }
    ]
   }
