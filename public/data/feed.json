@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T19:24:02.844486+00:00",
+ "generated": "2026-12-08T19:39:39.473256+00:00",
  "news": [
+  {
+   "id": "c10371",
+   "headline_nl": "AZ Onder-19 uitgeschakeld in UEFA Youth League",
+   "summary_nl": "De beloftenploeg van AZ is uitgeschakeld in de UEFA Youth League. Het toernooi bereikte daarmee zijn einde voor de Alkmaarse jeugd.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-08T19:39:39.473256+00:00",
+   "posted_at": "2026-12-08T19:10:50+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130379595283320867"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130384267800941013"
+    }
+   ]
+  },
   {
    "id": "c10375",
    "headline_nl": "Oranje-handbalsters zeker van hoofdronde EK na nederlaag Oostenrijk",
@@ -3389,25 +3408,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129953219744837916"
-    }
-   ]
-  },
-  {
-   "id": "c9143",
-   "headline_nl": "Aanvaller misbruikte Nvidia-stuurprogramma bij inbraak in Koreaans AI-datacenter",
-   "summary_nl": "NHN Cloud meldt dat een aanvaller een kwetsbaarheid in een Nvidia GPU-stuurprogramma gebruikte om in het nationale Koreaanse AI-datacenter in te breken. Er is volgens het bedrijf nog geen bevestigd lek van persoonsgegevens.",
-   "rubriek": "Tech",
-   "score": 4.8,
-   "verified_at": "2026-12-07T22:26:18.671200+00:00",
-   "posted_at": "2026-12-07T14:00:04+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2129938997715841163"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2130063700983738392"
     }
    ]
   }
