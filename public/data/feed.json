@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T02:16:37.117389+00:00",
+ "generated": "2026-12-08T02:32:10.996962+00:00",
  "news": [
+  {
+   "id": "c9564",
+   "headline_nl": "Japanse economie krimpt sterker: derde kwartaal herzien naar 0,8 procent",
+   "summary_nl": "Japan heeft het bbp over het derde kwartaal naar beneden bijgesteld. Op jaarbasis krimpt de economie nu met 0,8 procent.",
+   "rubriek": "Economie",
+   "score": 5.3,
+   "verified_at": "2026-12-08T02:32:10.996962+00:00",
+   "posted_at": "2026-12-08T00:30:51+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130097740872908971"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2130125540598091847"
+    }
+   ]
+  },
   {
    "id": "c9542",
    "headline_nl": "VK voert socialemediaverbod voor kinderen onder 16 in vanaf mei 2027",
@@ -94,6 +113,33 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130077936065634663"
+    }
+   ]
+  },
+  {
+   "id": "c9477",
+   "headline_nl": "Nvidia-jurist: 'Ik weet niet wat Jensen dacht' over meenemen apparaten naar China",
+   "summary_nl": "Het transcript van de verklaring van Nvidia-jurist Tim Teter tegen twee Huis-commissies is vrijgegeven. Teter zei in zijn verklaring van 2 december dat hij niet weet wat CEO Jensen Huang dacht toen hij zijn persoonlijke apparaten naar China meenam.",
+   "rubriek": "Tech",
+   "score": 5.9,
+   "verified_at": "2026-12-08T02:32:10.996962+00:00",
+   "posted_at": "2026-12-07T21:20:46+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130051084206952473"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130050894997659961"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130049904156262853"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130125566468587695"
     }
    ]
   },
@@ -893,6 +939,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130047562434408728"
+    }
+   ]
+  },
+  {
+   "id": "c9185",
+   "headline_nl": "Nederland steunt Oekraïne met 380 miljoen dollar militaire hulp via NAVO-lijst",
+   "summary_nl": "Nederland draagt 380 miljoen dollar bij aan militaire steun voor Oekraïne via de NAVO-prioriteitenlijst, waarmee Amerikaanse wapenaankopen voor Kyiv worden gefinancierd.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-08T02:32:10.996962+00:00",
+   "posted_at": "2026-12-07T14:56:09+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2129953113880609034"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2130124025489670513"
     }
    ]
   },
@@ -3216,6 +3281,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2130038403164958787"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130125024480678396"
     }
    ]
   },
@@ -3323,75 +3392,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2129732663942480318"
-    }
-   ]
-  },
-  {
-   "id": "c8618",
-   "headline_nl": "Hezbollah-aanhangers blokkeren weg naar Beiroet na harde aanpak regering",
-   "summary_nl": "Aanhangers van Hezbollah hebben de belangrijkste weg naar de luchthaven van Beiroet geblokkeerd uit protest tegen het optreden van de regering. President Aoun vroeg hen de escalatie te vermijden, en analisten vrezen opnieuw een burgeroorlog in Libanon.",
-   "rubriek": "Buitenland",
-   "score": 5.4,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T00:15:12+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2129776708580483463"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2129731416443261228"
-    }
-   ]
-  },
-  {
-   "id": "c8786",
-   "headline_nl": "Nvidia-aandeel keldert na geheime China-deal en aanklacht tegen bestuur",
-   "summary_nl": "Het Nvidia-aandeel daalde sterk nadat een geheime China-deal aan het licht kwam. Tegelijk is het bestuur aangeklaagd vanwege de terugkeer van topman Jensen Huang.",
-   "rubriek": "Tech",
-   "score": 4.75,
-   "verified_at": "2026-12-07T14:20:52.744114+00:00",
-   "posted_at": "2026-12-07T00:05:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129728887064064189"
-    },
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2129939082310504676"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130009234460803221"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130016374290317547"
-    }
-   ]
-  },
-  {
-   "id": "c8876",
-   "headline_nl": "'Possible Love' van Lee Chang-dong wint beste film bij Amerikaanse LAFCA-prijzen",
-   "summary_nl": "De Koreaanse film is door de Los Angeles Film Critics Association uitgeroepen tot beste film. De prijsuitreiking is gepland op 9 januari 2027.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-07T12:31:16.956127+00:00",
-   "posted_at": "2026-12-06T23:57:11+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2129726880802848930"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2129912965113532417"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2129999499019882499"
     }
    ]
   }
