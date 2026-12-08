@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:44:26.300146+00:00",
+ "generated": "2026-12-08T00:59:56.904574+00:00",
  "news": [
   {
    "id": "c9533",
@@ -140,6 +140,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130045120661668331"
+    }
+   ]
+  },
+  {
+   "id": "c9451",
+   "headline_nl": "Schumer schetst prioriteiten voor 2027: lonen, zorg en brandstofprijzen",
+   "summary_nl": "Senaatsleider Schumer heeft in de Senaat zijn prioriteiten voor 2027 uiteengezet. Hij noemt onder meer een hoger minimumloon, lagere brandstofprijzen en het terugdraaien van tarieven.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-08T00:59:56.904574+00:00",
+   "posted_at": "2026-12-07T20:52:46+00:00",
+   "sources": [
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2130042857272537597"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130101352529309766"
     }
    ]
   },
@@ -3369,25 +3388,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2129781250277744747"
-    }
-   ]
-  },
-  {
-   "id": "c8821",
-   "headline_nl": "Ajax rekent vrij gemakkelijk af met FC Utrecht in de Eredivisie",
-   "summary_nl": "Ajax won in de Eredivisie van angstgegner FC Utrecht en speelde daarbij vrij gemakkelijk. Het duel stond eerder in het teken van de broers Amrabat, die tegenover elkaar stonden.",
-   "rubriek": "Sport",
-   "score": 3.3,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-06T23:00:33+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129818628597952562"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129712630440898672"
     }
    ]
   }
