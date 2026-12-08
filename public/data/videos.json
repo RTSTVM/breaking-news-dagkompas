@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-08T13:04:52.171230+00:00",
+ "generated": "2026-12-08T13:17:33.286952+00:00",
  "videos": [
+  {
+   "date": "2026-12-08",
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c9542",
+   "headline_nl": "VK: leeftijdscontrole via paspoort of creditcard bij socialemediaverbod onder 16",
+   "rubriek": "Buitenland",
+   "duration_s": 38,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_2_131726.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_2_131726.jpg",
+   "produced_at": "2026-12-08T13:17:33.286816+00:00"
+  },
   {
    "date": "2026-12-08",
    "position": 1,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_2_091702.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_2_091702.jpg",
    "produced_at": "2026-11-26T09:17:08.020749+00:00"
-  },
-  {
-   "date": "2026-11-26",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c1732",
-   "headline_nl": "Trump en Rutte roepen Rusland op oorlog in Oekraïne niet uit te breiden",
-   "rubriek": "Buitenland",
-   "duration_s": 33,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_1_051414.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_1_051414.jpg",
-   "produced_at": "2026-11-26T05:14:21.358157+00:00"
   }
  ],
  "show": {
