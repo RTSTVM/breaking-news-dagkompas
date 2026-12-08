@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T12:01:28.341246+00:00",
+ "generated": "2026-12-08T12:06:46.106762+00:00",
  "articles": [
   {
    "id": "c9937",
@@ -84,6 +84,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-08T11:20:02.473570+00:00"
+  },
+  {
+   "id": "c9914",
+   "headline": "Bitcoin keldert meer dan 20 procent in een week en noteert 62 procent onder top",
+   "rubriek": "Economie",
+   "lead": "De bitcoinkkoers is in een week met meer dan 20 procent gezakt. De cryptomunt handelt rond 47.500 dollar en staat daarmee 62 procent onder het recordniveau.",
+   "body": "Ether liet in dezelfde week een vergelijkbare klap zien. De koers daalde met ongeveer 15 procent en staat nu nabij 1.440 dollar. Dat is grofweg 71 procent onder het recordniveau van augustus 2025.\n\nBitcoin zit inmiddels in een daling die veertien maanden duurt. Dat is een record. Beleggers die op de top instapten, moeten daardoor mogelijk nog langer wachten voordat ze hun verlies terugzien.\n\nTegelijk bleef er geld naar beursgenoteerde bitcoinfondsen stromen. Spot-bitcoin-ETF's haalden op 7 december 214 miljoen dollar op. De cumulatieve netto-instroom in die fondsen komt daarmee op 50,1 miljard dollar.",
+   "published_at": "2026-12-08T10:37:36+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130250432983506988"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130266159958110303"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9914.png",
+    "credit": "Decrypt",
+    "credit_url": "https://decrypt.co/price/bitcoin?refresh=20261208",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-08T12:06:46.097415+00:00"
   },
   {
    "id": "c9890",
@@ -17604,34 +17632,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T22:04:18.595250+00:00"
-  },
-  {
-   "id": "c5836",
-   "headline": "Senaatscommissie keurt kandidaten voor SEC-commissarissen unaniem goed",
-   "rubriek": "Economie",
-   "lead": "De Amerikaanse Senaatscommissie voor bankwezen heeft de benoemingen van Kristin Johnson en Steven Levine tot commissaris van de beurstoezichthouder SEC unaniem goedgekeurd. De stemming eindigde in 24-0.",
-   "body": "Johnson is de kandidaat van de Democraten, Levine die van de Republikeinen. De commissie stuurde beide voordrachten met een unanieme stemming door naar de volledige Senaat. Die buigt zich er nu over.\n\nDe goedkeuring vergroot de kans dat de SEC weer een tweepartijencommissie wordt, met commissarissen van beide grote partijen.",
-   "published_at": "2026-12-01T19:28:54+00:00",
-   "sources": [
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2127847425624690959"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2127889273584005298"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/39241861/pexels-photo-39241861.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Guohua Song",
-    "credit_url": "https://www.pexels.com/@railgunbreaker",
-    "pexels_id": 39241861,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T22:35:25.866738+00:00"
   }
  ]
 }

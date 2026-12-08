@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:49:16.415103+00:00",
+ "generated": "2026-12-08T12:04:48.061100+00:00",
  "news": [
   {
    "id": "c9937",
@@ -55,6 +55,25 @@
     {
      "name": "Maximiliano Herrera (Extreme Temperatures)",
      "url": "https://x.com/extremetemps/status/2130253914222321801"
+    }
+   ]
+  },
+  {
+   "id": "c9914",
+   "headline_nl": "Bitcoin keldert meer dan 20 procent in een week en noteert 62 procent onder top",
+   "summary_nl": "De bitcoinkoers zakte in een week met meer dan 20 procent en handelt rond de 47.500 dollar. Ether verloor in dezelfde week ruim 15 procent en noteert nabij 1.440 dollar.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-12-08T12:04:48.061100+00:00",
+   "posted_at": "2026-12-08T10:37:36+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130250432983506988"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130266159958110303"
     }
    ]
   },
@@ -966,6 +985,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130218436563210684"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130267675586687167"
     }
    ]
   },
@@ -3341,25 +3364,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129946888069652743"
-    }
-   ]
-  },
-  {
-   "id": "c8802",
-   "headline_nl": "Europese gasprijzen dalen door hogere aanvoer uit de VS",
-   "summary_nl": "De Europese gasprijzen zijn gedaald door hogere Amerikaanse leveringen. Het marktbeeld blijft relatief rustig.",
-   "rubriek": "Economie",
-   "score": 2.55,
-   "verified_at": "2026-12-07T13:49:30.974660+00:00",
-   "posted_at": "2026-12-07T08:46:36+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2129860113351540785"
-    },
-    {
-     "name": "Javier Blas",
-     "url": "https://x.com/JavierBlas/status/2129932895817261336"
     }
    ]
   }
