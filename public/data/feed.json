@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T15:43:54.960979+00:00",
+ "generated": "2026-12-08T15:59:24.186537+00:00",
  "news": [
+  {
+   "id": "c10121",
+   "headline_nl": "Managers van Megaspeed hadden contact met Chinese inlichtingendienst",
+   "summary_nl": "Meerdere leidinggevenden van het bedrijf Megaspeed onderhielden volgens Amerikaanse functionarissen contact met China's belangrijkste spionagedienst. Het gaat om een breder patroon dan alleen Alice Huang.",
+   "rubriek": "Tech",
+   "score": 6.8,
+   "verified_at": "2026-12-08T15:59:24.186537+00:00",
+   "posted_at": "2026-12-08T15:01:33+00:00",
+   "sources": [
+    {
+     "name": "Maggie Haberman",
+     "url": "https://x.com/maggieNYT/status/2130316862097674658"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2130328826802528467"
+    }
+   ]
+  },
   {
    "id": "c10127",
    "headline_nl": "Kabinet maakt afspraken met PRO en Volt over steun voor klimaatbegroting",
@@ -17,6 +36,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130325380183609678"
+    }
+   ]
+  },
+  {
+   "id": "c10082",
+   "headline_nl": "Oekraïne krijgt financiering voor schuilplaatsen en luchtverdediging tijdens bezoek Finland",
+   "summary_nl": "Tijdens Zelensky's bezoek aan Finland is steun toegezegd voor schuilplaatsen en luchtverdediging. Zelensky wil de inhoud van het pakket niet openbaar maken om Rusland niet te helpen.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-08T15:59:24.186537+00:00",
+   "posted_at": "2026-12-08T14:06:48+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2130303081036349816"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130329433957634370"
     }
    ]
   },
@@ -86,6 +124,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130313460239995290"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130330320641699998"
     }
    ]
   },
@@ -110,8 +152,8 @@
   },
   {
    "id": "c10046",
-   "headline_nl": "Gewonde bij waterstoflekkage in Rotterdamse haven; lekkage lijkt gestopt",
-   "summary_nl": "Bij een waterstoflekkage in het havengebied van Rotterdam is iemand gewond geraakt. De veiligheidsregio meldt dat de lekkage waarschijnlijk al gestopt is.",
+   "headline_nl": "Opnieuw waterstoflek in Rotterdamse haven; lekkages volgens bedrijf 'puur toeval'",
+   "summary_nl": "In de Rotterdamse haven is opnieuw waterstof gelekt, na eerdere lekkages. Volgens de betrokken partij waren de lekkages puur toeval.",
    "rubriek": "Binnenland",
    "score": 6.1,
    "verified_at": "2026-12-08T14:09:27.266177+00:00",
@@ -335,6 +377,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130272501393490336"
+    },
+    {
+     "name": "Federal Reserve",
+     "url": "https://x.com/federalreserve/status/2130327929234075958"
     }
    ]
   },
@@ -637,6 +683,10 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2130317248094957641"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130327333873586454"
     }
    ]
   },
@@ -3338,56 +3388,6 @@
     {
      "name": "FT Europe",
      "url": "https://x.com/ftbrussels/status/2129959741375832422"
-    }
-   ]
-  },
-  {
-   "id": "c8980",
-   "headline_nl": "Nvidia stelt kwartaalcijfers uit; aandeel daalt in voorbeurs",
-   "summary_nl": "Nvidia heeft de publicatie van de kwartaalcijfers uitgesteld, waarna het aandeel in de voorbeurs met 3,5 procent daalde. Het uitstel komt in een periode van onrust rond het bedrijf.",
-   "rubriek": "Tech",
-   "score": 5.8,
-   "verified_at": "2026-12-07T17:14:02.197570+00:00",
-   "posted_at": "2026-12-07T10:45:46+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129890103514288569"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2129981824550023465"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130044563112800605"
-    }
-   ]
-  },
-  {
-   "id": "c8978",
-   "headline_nl": "Amazon steunt Blue Origin bij waardering van 140 miljard dollar",
-   "summary_nl": "Blue Origin van Jeff Bezos heeft in een Series A-ronde meer dan 10 miljard dollar opgehaald. Investeerders zijn onder meer Amazon, Nvidia en OpenAI.",
-   "rubriek": "Tech",
-   "score": 4.9,
-   "verified_at": "2026-12-07T11:27:37.300534+00:00",
-   "posted_at": "2026-12-07T10:35:13+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129893750767833353"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129891791440601280"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129887449362895358"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2130009218686074989"
     }
    ]
   }
