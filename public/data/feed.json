@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T10:16:40.073282+00:00",
+ "generated": "2026-12-08T10:32:15.198738+00:00",
  "news": [
+  {
+   "id": "c9890",
+   "headline_nl": "Verdacht pakketje bij Tweede Kamer blijkt relatiegeschenk",
+   "summary_nl": "Een verdacht pakketje bij een gebouw van de Tweede Kamer bleek een relatiegeschenk te zijn. Er was daarmee geen veiligheidsdreiging.",
+   "rubriek": "Binnenland",
+   "score": 5.5,
+   "verified_at": "2026-12-08T10:32:15.198738+00:00",
+   "posted_at": "2026-12-08T10:11:16+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130243806956011829"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130245092136845472"
+    }
+   ]
+  },
   {
    "id": "c9893",
    "headline_nl": "Declan Rice tekent nieuw contract bij Arsenal tot de zomer van 2031",
@@ -21,6 +40,10 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2130241545919947132"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2130248415858819501"
     }
    ]
   },
@@ -78,6 +101,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130240827800572208"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130245168326475942"
     }
    ]
   },
@@ -3349,33 +3376,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2129835841774133524"
-    }
-   ]
-  },
-  {
-   "id": "c8853",
-   "headline_nl": "Nederland–Portugal in Nations League-kwartfinale: heenduel De Kuip op 27 maart",
-   "summary_nl": "De KNVB heeft de locaties van de Nations League-kwartfinale tegen Portugal bekendgemaakt. Het heenduel wordt op 27 maart in De Kuip gespeeld, de terugwedstrijd in het Estádio do Dragão in Porto.",
-   "rubriek": "Sport",
-   "score": 3.5,
-   "verified_at": "2026-12-07T11:27:37.300534+00:00",
-   "posted_at": "2026-12-07T07:05:39+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129834706967621636"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129882491901153766"
-    },
-    {
-     "name": "OnsOranje (KNVB)",
-     "url": "https://x.com/OnsOranje/status/2129895657196720596"
-    },
-    {
-     "name": "OnsOranje (KNVB)",
-     "url": "https://x.com/OnsOranje/status/2129894049821942199"
     }
    ]
   }
