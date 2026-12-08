@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:04:59.272719+00:00",
+ "generated": "2026-12-08T18:20:24.585878+00:00",
  "news": [
   {
    "id": "c10265",
@@ -113,6 +113,25 @@
    ]
   },
   {
+   "id": "c10199",
+   "headline_nl": "Franse regering krijgt moties van wantrouwen na begroting zonder parlementsstemming",
+   "summary_nl": "De Franse regering heeft via een grondwettelijke achterdeur de begroting voor 2027 aangenomen zonder stemming in het parlement. Hierdoor komen er moties van wantrouwen tegen de regering.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-08T18:20:24.585878+00:00",
+   "posted_at": "2026-12-08T16:16:06+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130335621965070633"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130361887409709093"
+    }
+   ]
+  },
+  {
    "id": "c10200",
    "headline_nl": "Estland: NAVO-landen houden Russische luchtaanvallen maar een week vol",
    "summary_nl": "Estland waarschuwt dat NAVO-landen Russische luchtaanvallen slechts ongeveer een week kunnen weerstaan. De waarschuwing benadrukt de zwakke plekken in de luchtverdediging van het bondgenootschap.",
@@ -220,6 +239,10 @@
     {
      "name": "Eleanor Terrett",
      "url": "https://x.com/EleanorTerrett/status/2130334340953387080"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2130363419702227284"
     }
    ]
   },
@@ -695,6 +718,10 @@
     {
      "name": "Federal Reserve",
      "url": "https://x.com/federalreserve/status/2130327929234075958"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130364285775659012"
     }
    ]
   },
@@ -2333,8 +2360,8 @@
   },
   {
    "id": "c9411",
-   "headline_nl": "Feyenoord speelt live in Champions League tegen Viking FK in Noorwegen",
-   "summary_nl": "Feyenoord speelt nu het Champions League-duel met Viking FK in Noorwegen, met Schaken (17) in de ploeg. De wedstrijd is nog gaande en de eindstand is nog niet bekend.",
+   "headline_nl": "Feyenoord brengt stand terug naar 2-1 bij Viking FK na 0-2-achterstand",
+   "summary_nl": "Feyenoord kwam in Noorwegen vroeg met 0-2 achter in de Champions League tegen Viking FK. Givairo Read verkleinde de achterstand tot 2-1.",
    "rubriek": "Sport",
    "score": 4.2,
    "verified_at": "2026-12-08T07:09:24.721462+00:00",
@@ -3377,25 +3404,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2129956388969357385"
-    }
-   ]
-  },
-  {
-   "id": "c9051",
-   "headline_nl": "Yolanthe Cabau vertelt in Netflix-serie over haar kinderwens",
-   "summary_nl": "Voetbalinternational Yolanthe Cabau praat in een Netflix-serie over haar wens om kinderen te krijgen.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.0,
-   "verified_at": "2026-12-07T13:01:51.203193+00:00",
-   "posted_at": "2026-12-07T12:11:32+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129911684223377539"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129916343239520724"
     }
    ]
   }
