@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:25:40.039048+00:00",
+ "generated": "2026-12-08T14:41:17.434241+00:00",
  "news": [
   {
    "id": "c10074",
@@ -21,6 +21,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130304674230157703"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130307922219397217"
     }
    ]
   },
@@ -40,6 +44,25 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2130300278414934157"
+    }
+   ]
+  },
+  {
+   "id": "c10068",
+   "headline_nl": "VS maken alternatieve beleggingen in pensioenplannen juridisch makkelijker",
+   "summary_nl": "Het Amerikaanse ministerie van Arbeid heeft een regel uitgegeven om het juridische risico voor werkgevers bij alternatieve beleggingen in 401(k)-plannen te verkleinen. De regel moet het opnemen van zulke beleggingen eenvoudiger maken.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-08T14:41:17.434241+00:00",
+   "posted_at": "2026-12-08T13:50:59+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130299102030110995"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130308416690143377"
     }
    ]
   },
@@ -82,6 +105,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2130305315941871709"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130309913456803931"
     }
    ]
   },
@@ -1241,6 +1268,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2130126652877275425"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2130306138281300329"
     }
    ]
   },
@@ -3341,25 +3372,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2129932453762711618"
-    }
-   ]
-  },
-  {
-   "id": "c8984",
-   "headline_nl": "Vrouw aangehouden na dodelijke woningbrand in Vught",
-   "summary_nl": "Na de woningbrand in Vught waarbij een man om het leven kwam, is een vrouw aangehouden. Zij was eerder gewond geraakt.",
-   "rubriek": "Binnenland",
-   "score": 5.25,
-   "verified_at": "2026-12-07T15:54:47.895792+00:00",
-   "posted_at": "2026-12-07T10:29:45+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2129886069730791432"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129959126025326722"
     }
    ]
   }
