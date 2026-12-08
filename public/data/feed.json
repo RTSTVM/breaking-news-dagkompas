@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:44:17.485650+00:00",
+ "generated": "2026-12-08T21:59:45.731949+00:00",
  "news": [
   {
    "id": "c10464",
@@ -36,6 +36,25 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2130407990981226780"
+    }
+   ]
+  },
+  {
+   "id": "c10446",
+   "headline_nl": "Lululemon stopt met schoenen en zet nieuwe koers onder CEO Heidi O'Neill",
+   "summary_nl": "Het yogakledingmerk Lululemon trekt zich terug uit de schoenenmarkt. Het is de eerste grote strategische koerswijziging van nieuwe CEO Heidi O'Neill.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-08T21:59:45.731949+00:00",
+   "posted_at": "2026-12-08T20:55:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130405819694940256"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130417570817692055"
     }
    ]
   },
@@ -687,6 +706,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2130334830193737926"
+    }
+   ]
+  },
+  {
+   "id": "c10128",
+   "headline_nl": "Kalshi en Wall Street bouwen sportindexen om risico's af te dekken",
+   "summary_nl": "Het voorspellingsplatform Kalshi en Wall Street-partijen ontwikkelen indexen op basis van sportuitkomsten. Zij stellen dat die risicobeheer mogelijk maken.",
+   "rubriek": "Economie",
+   "score": 2.95,
+   "verified_at": "2026-12-08T21:59:45.731949+00:00",
+   "posted_at": "2026-12-08T14:55:16+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130315277199872027"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130414618069897575"
     }
    ]
   },
@@ -1381,6 +1419,25 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2130346679740063935"
+    }
+   ]
+  },
+  {
+   "id": "c9892",
+   "headline_nl": "Anthropic en OpenAI vinden fout in zwakkere versie van elliptische-curvecryptografie",
+   "summary_nl": "Volgens een rapport hebben onderzoekers van Anthropic en OpenAI een fout gevonden in een zwakkere variant van elliptische-curvecryptografie. De impact op bestaande systemen is nog onduidelijk.",
+   "rubriek": "Tech",
+   "score": 4.2,
+   "verified_at": "2026-12-08T21:59:45.731949+00:00",
+   "posted_at": "2026-12-08T10:14:15+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130244557614772350"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2130415897118433741"
     }
    ]
   },
@@ -3347,67 +3404,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2129969938622447819"
-    }
-   ]
-  },
-  {
-   "id": "c9233",
-   "headline_nl": "HBO's Harry Potter-serie kost naar verluidt 170 miljoen dollar voor seizoen één",
-   "summary_nl": "Productiegegevens wijzen op een budget van meer dan 170 miljoen dollar voor het eerste seizoen. HBO heeft dit bedrag niet bevestigd of ontkend.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-07T20:37:18.214418+00:00",
-   "posted_at": "2026-12-07T16:00:38+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2129969433758068871"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2129969340820910206"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130034982567510528"
-    }
-   ]
-  },
-  {
-   "id": "c9235",
-   "headline_nl": "Netflix toont eerste beelden van animatiefilm 'Eddie and the Beanstalk'",
-   "summary_nl": "Netflix heeft de eerste beelden vrijgegeven van de animatiefilm 'Eddie and the Beanstalk' van Rich Moore. De film is een productie van Skydance Animation.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-07T16:27:03.177028+00:00",
-   "posted_at": "2026-12-07T16:00:38+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2129969340963500490"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2129973163891302683"
-    }
-   ]
-  },
-  {
-   "id": "c9229",
-   "headline_nl": "OpenAI: Tumbler Ridge-dader gebruikte mogelijk ook Grok en andere chatbots",
-   "summary_nl": "OpenAI zegt dat de tiener die wordt verdacht van de dodelijke schietpartij op een school in Canada mogelijk ook andere AI-chatbots, waaronder Grok, heeft gebruikt voor de aanslag. Bij de aanslag kwamen vijf leerlingen en een leraar om; OpenAI vraagt de rechter de rechtszaken te seponeren.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-08T02:16:37.117389+00:00",
-   "posted_at": "2026-12-07T15:49:05+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2129966436374176231"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130121476166594593"
     }
    ]
   }
