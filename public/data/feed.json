@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:11:07.335869+00:00",
+ "generated": "2026-12-08T20:26:53.274686+00:00",
  "news": [
   {
    "id": "c10414",
@@ -21,6 +21,10 @@
     {
      "name": "Chris Medland",
      "url": "https://x.com/ChrisMedlandF1/status/2130392825892327678"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2130398115970576565"
     }
    ]
   },
@@ -40,6 +44,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130392070275674598"
+    }
+   ]
+  },
+  {
+   "id": "c10387",
+   "headline_nl": "Ronaldo troost Rakan na gemiste kans: 'Alles goed, blij met de overwinning'",
+   "summary_nl": "Cristiano Ronaldo reageerde na afloop van een wedstrijd rustig op een teleurgestelde Rakan. Hij benadrukte dat het team de overwinning had behaald.",
+   "rubriek": "Sport",
+   "score": 2.6,
+   "verified_at": "2026-12-08T20:26:53.274686+00:00",
+   "posted_at": "2026-12-08T19:31:57+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130384907860054483"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130394966950068492"
     }
    ]
   },
@@ -3317,8 +3340,8 @@
   },
   {
    "id": "c9184",
-   "headline_nl": "Rechtszaak Overasselt van start in Arnhem; OM heeft nog maanden nodig",
-   "summary_nl": "De rechtszaak rond Overasselt is in Arnhem begonnen met 34 verdachten. Tijdens de start werd ook het huis van Jan G. doorzocht, en het OM heeft nog maanden nodig voor het onderzoek.",
+   "headline_nl": "Advocaten zetten vraagtekens bij bewijs in zaak-Overasselt in Arnhem",
+   "summary_nl": "Op de eerste procesdag in Arnhem schieten advocaten gaten in het bewijs in de zaak-Overasselt. Het OM heeft nog maanden nodig om de zaak af te ronden.",
    "rubriek": "Binnenland",
    "score": 4.2,
    "verified_at": "2026-12-07T15:54:47.895792+00:00",
@@ -3381,25 +3404,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130035646286692384"
-    }
-   ]
-  },
-  {
-   "id": "c9166",
-   "headline_nl": "ICE vraagt goedkeuring om USDC als onderpand bij cryptofutures te accepteren",
-   "summary_nl": "ICE Futures U.S. heeft bij de CFTC aangevraagd dat futuresmakelaars USDC van klanten mogen accepteren als onderpand voor bepaalde cryptofutures. De CFTC beoordeelt het voorstel de komende tien dagen.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-07T17:14:02.197570+00:00",
-   "posted_at": "2026-12-07T14:43:33+00:00",
-   "sources": [
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2129949943494553714"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2129985390748533196"
     }
    ]
   }
