@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T20:58:17.780662+00:00",
+ "generated": "2026-12-08T21:13:51.479180+00:00",
  "news": [
+  {
+   "id": "c10457",
+   "headline_nl": "Jake Paul voorspelt zege van Joshua op Fury in Battle of Britain",
+   "summary_nl": "Bokser Jake Paul verwacht dat Anthony Joshua Tyson Fury zal verslaan en zelfs zijn kaak zal breken. Het gevecht vindt plaats in Cardiff.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-08T21:13:51.479180+00:00",
+   "posted_at": "2026-12-08T21:03:40+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130408196254953740"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2130407990981226780"
+    }
+   ]
+  },
   {
    "id": "c10434",
    "headline_nl": "Man United leidt bij Aston Villa 1-0 na treffer van Mount",
@@ -3393,25 +3412,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2130042668960936130"
-    }
-   ]
-  },
-  {
-   "id": "c9179",
-   "headline_nl": "AI op school mag leerlingen helpen, maar niet hun denkwerk overnemen",
-   "summary_nl": "Er komt geen verbod op AI in het onderwijs, wel beperkingen. Het gebruik mag leerlingen helpen bij het leren, maar het mag het denkwerk niet overnemen.",
-   "rubriek": "Binnenland",
-   "score": 4.55,
-   "verified_at": "2026-12-07T17:14:02.197570+00:00",
-   "posted_at": "2026-12-07T15:03:08+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2129954870434128255"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129982072798265365"
     }
    ]
   }
