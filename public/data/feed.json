@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-08T16:15:03.300248+00:00",
+ "generated": "2026-12-08T16:30:03.975450+00:00",
  "news": [
+  {
+   "id": "c10165",
+   "headline_nl": "SEC stelt nieuwe regels voor tokenized effecten en crypto-activa voor",
+   "summary_nl": "De Amerikaanse toezichthouder SEC heeft voorstellen gedaan om de financiële waarborgregels voor broker-dealers uit te breiden naar getokeniseerde effecten. Er komt ook een aparte regel voor crypto-activa die geen effect zijn.",
+   "rubriek": "Economie",
+   "score": 5.7,
+   "verified_at": "2026-12-08T16:30:03.975450+00:00",
+   "posted_at": "2026-12-08T15:50:03+00:00",
+   "sources": [
+    {
+     "name": "U.S. Securities and Exchange Commission",
+     "url": "https://x.com/SECGov/status/2130329071024316737"
+    },
+    {
+     "name": "U.S. Securities and Exchange Commission",
+     "url": "https://x.com/SECGov/status/2130329067228672489"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2130334340953387080"
+    }
+   ]
+  },
   {
    "id": "c10121",
    "headline_nl": "Managers van Megaspeed hadden contact met Chinese inlichtingendienst",
@@ -36,6 +59,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130325380183609678"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130334830193737926"
     }
    ]
   },
@@ -725,6 +752,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130262749724697053"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130334677814645232"
     }
    ]
   },
@@ -3361,33 +3392,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2129905567863029960"
-    }
-   ]
-  },
-  {
-   "id": "c8979",
-   "headline_nl": "Bolloré in Parijs geslagen in rechtbank tijdens zaak over Togo-omkoping",
-   "summary_nl": "De Franse miljardair Vincent Bolloré is binnen het gerechtsgebouw in Parijs geslagen. Hij moet zich verantwoorden voor omkopingsbeschuldigingen rond Togo.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-07T12:00:14.270001+00:00",
-   "posted_at": "2026-12-07T10:50:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129891206293229781"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2129904489133920662"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2129953825972744563"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2129959741375832422"
     }
    ]
   }
