@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T03:49:10.904202+00:00",
+ "generated": "2026-12-08T04:04:31.316158+00:00",
  "news": [
   {
    "id": "c9633",
@@ -63,6 +63,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130140791343321364"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130149962121986200"
     }
    ]
   },
@@ -147,6 +151,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2130135144392737266"
+    }
+   ]
+  },
+  {
+   "id": "c9543",
+   "headline_nl": "Lichamen buitenlanders gedood bij aanval op mijnkamp Pakistan naar Karachi gevlogen",
+   "summary_nl": "De stoffelijke overschotten van buitenlanders die omkwamen bij een aanval op een mijnkamp in Pakistan zijn naar Karachi overgebracht. Het verloop van de aanval en het aantal slachtoffers worden niet in het bericht genoemd.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-08T04:04:31.316158+00:00",
+   "posted_at": "2026-12-07T23:51:12+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130087762510397470"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://x.com/SBSNews/status/2130150393136955398"
     }
    ]
   },
@@ -3369,33 +3392,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2129877366264541529"
-    }
-   ]
-  },
-  {
-   "id": "c8745",
-   "headline_nl": "Bitcoin herstelt boven 46.000 dollar nu AI-labs zorgen over encryptie temperen",
-   "summary_nl": "Bitcoin is weer boven 46.000 dollar gekomen na een zwakke periode die het laagste niveau in bijna drie jaar opleverde. Analisten verwachten een korte herstelrally, al blijft de handel wisselvallig.",
-   "rubriek": "Economie",
-   "score": 3.2,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T02:34:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129814451406737888"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129788048543989862"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129766352189555005"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2129839712252649634"
     }
    ]
   }
