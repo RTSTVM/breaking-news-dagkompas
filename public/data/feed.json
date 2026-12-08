@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T05:36:17.524355+00:00",
+ "generated": "2026-12-08T05:51:40.545404+00:00",
  "news": [
   {
    "id": "c9633",
@@ -17,6 +17,10 @@
     {
      "name": "SBS News",
      "url": "https://x.com/SBSNews/status/2130145288165654881"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130174321800642929"
     }
    ]
   },
@@ -178,6 +182,25 @@
    ]
   },
   {
+   "id": "c9549",
+   "headline_nl": "Meerdere woningen ontruimd door brand in Rotterdam; vuur breidt zich uit",
+   "summary_nl": "In Rotterdam zijn meerdere woningen ontruimd vanwege een brand die zich uitbreidt. Hulpdiensten zijn ter plaatse.",
+   "rubriek": "Binnenland",
+   "score": 6.0,
+   "verified_at": "2026-12-08T05:51:40.545404+00:00",
+   "posted_at": "2026-12-08T00:01:37+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130090382562087315"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130172642997018689"
+    }
+   ]
+  },
+  {
    "id": "c9543",
    "headline_nl": "Lichamen buitenlanders gedood bij aanval op mijnkamp Pakistan naar Karachi gevlogen",
    "summary_nl": "De stoffelijke overschotten van buitenlanders die omkwamen bij een aanval op een mijnkamp in Pakistan zijn naar Karachi overgebracht. Het verloop van de aanval en het aantal slachtoffers worden niet in het bericht genoemd.",
@@ -224,6 +247,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130118551344226594"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130174749934555478"
     }
    ]
   },
@@ -3381,29 +3408,6 @@
     {
      "name": "Institute for the Study of War",
      "url": "https://x.com/TheStudyofWar/status/2129932373512868307"
-    }
-   ]
-  },
-  {
-   "id": "c8617",
-   "headline_nl": "Piloot na noodlanding in Everglades meldt zich online: 'alive and well'",
-   "summary_nl": "De piloot van het vliegtuigje dat folders boven Havana gooide, was na een noodlanding in de Everglades spoorloos. Hij heeft online laten weten dat hij 'alive and well' is.",
-   "rubriek": "Buitenland",
-   "score": 4.45,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T03:24:27+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2129779043104891173"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129850263351529625"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130014511398584493"
     }
    ]
   }
