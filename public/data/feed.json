@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T12:20:16.024212+00:00",
+ "generated": "2026-12-08T12:36:02.433911+00:00",
  "news": [
+  {
+   "id": "c9977",
+   "headline_nl": "Microsoft-president: AI 'glijdt buiten onze controle' en pleit voor veiligheidsregels",
+   "summary_nl": "De president van Microsoft stelt dat AI buiten de controle van mensen dreigt te raken. Hij roept op tot wetgeving voor de veiligheid van AI.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-08T12:36:02.433911+00:00",
+   "posted_at": "2026-12-08T12:07:27+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130273046363574714"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130275014649741822"
+    }
+   ]
+  },
   {
    "id": "c9971",
    "headline_nl": "Fed verwacht woensdag renteverhoging; markt let op signalen voor januari",
@@ -21,6 +40,25 @@
    ]
   },
   {
+   "id": "c9978",
+   "headline_nl": "Bosz over uitsupporters: 'Maar dan moeten ze zich wel gedragen'",
+   "summary_nl": "Trainer Bosz hecht waarde aan uitsupporters, maar stelt dat zij zich wel correct moeten gedragen. Hij reageert in een videointerview bij NU.nl.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-08T12:36:02.433911+00:00",
+   "posted_at": "2026-12-08T12:01:56+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130271657231110511"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130273942275506236"
+    }
+   ]
+  },
+  {
    "id": "c9937",
    "headline_nl": "Trafigura keert 8 miljard dollar uit aan handelaren na recordwinst",
    "summary_nl": "Grondstoffenhandelaar Trafigura geeft 8 miljard dollar aan handelaren nu de winsten een record hebben bereikt. Het bedrijf profiteert van de sterke handelsresultaten.",
@@ -36,6 +74,25 @@
     {
      "name": "Javier Blas",
      "url": "https://x.com/JavierBlas/status/2130261960042107076"
+    }
+   ]
+  },
+  {
+   "id": "c9943",
+   "headline_nl": "Matthijs de Ligt kijkt pijnvrij terug op zware periode met slepende rugblessure",
+   "summary_nl": "Matthijs de Ligt heeft meer dan dertig wedstrijden gemist door een slepende rugblessure. De verdediger van Manchester United kan inmiddels weer pijnvrij spelen.",
+   "rubriek": "Sport",
+   "score": 2.55,
+   "verified_at": "2026-12-08T12:36:02.433911+00:00",
+   "posted_at": "2026-12-08T11:16:29+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130260219892478027"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130273991659069868"
     }
    ]
   },
@@ -3295,71 +3352,6 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/WielerFlits/status/2129898349213974545"
-    }
-   ]
-  },
-  {
-   "id": "c8909",
-   "headline_nl": "Bitcoin herstelt na dramatische week, vrees voor nieuwe koersdalingen blijft",
-   "summary_nl": "De bitcoinkoers krabbelt op na een dramatische week. Beleggers blijven echter bang voor nieuwe koersdalingen.",
-   "rubriek": "Economie",
-   "score": 3.8,
-   "verified_at": "2026-12-07T16:58:29.299751+00:00",
-   "posted_at": "2026-12-07T09:08:35+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129865644803854398"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2129981072133808410"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2129994169296814245"
-    }
-   ]
-  },
-  {
-   "id": "c8894",
-   "headline_nl": "Klacht: Microsoft verwerkt data Palestijnen in Nederlands datacenter voor surveillance",
-   "summary_nl": "Volgens een klacht bij de Autoriteit Persoonsgegevens verwerkt Microsoft persoonsgegevens van Palestijnen in een datacenter in Nederland voor Israëlische overheidssurveillance in de bezette Westelijke Jordaanoever. De klacht wordt binnenkort ingediend.",
-   "rubriek": "Tech",
-   "score": 6.15,
-   "verified_at": "2026-12-07T11:44:41.174748+00:00",
-   "posted_at": "2026-12-07T09:05:27+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2129864858006884809"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2129900510689792278"
-    }
-   ]
-  },
-  {
-   "id": "c8907",
-   "headline_nl": "Vestas-aandelen kelderen na gebroken turbineblad op nieuw offshore windpark",
-   "summary_nl": "Aandelen van Vestas zijn het sterkst gedaald sinds maart nadat een turbineblad brak bij een recent opgeleverd offshore windpark.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-12-07T13:49:30.974660+00:00",
-   "posted_at": "2026-12-07T09:00:17+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129863555633533209"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129931832103690558"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129962753548751302"
     }
    ]
   }
