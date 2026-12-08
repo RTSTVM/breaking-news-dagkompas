@@ -1,6 +1,63 @@
 {
- "generated": "2026-12-08T13:53:53.954626+00:00",
+ "generated": "2026-12-08T14:09:27.266177+00:00",
  "news": [
+  {
+   "id": "c10072",
+   "headline_nl": "Mbappé en Konaté in selectie Real Madrid voor duel met Arsenal",
+   "summary_nl": "Kylian Mbappé en Ibrahima Konaté zijn opgenomen in de selectie van Real Madrid voor het Champions League-duel met Arsenal. Mbappé was tot het laatste moment onzeker over zijn deelname.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-08T14:09:27.266177+00:00",
+   "posted_at": "2026-12-08T13:55:40+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130301857277051218"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130300278414934157"
+    }
+   ]
+  },
+  {
+   "id": "c10053",
+   "headline_nl": "Tether investeert strategisch in Ethena Labs om DeFi-liquiditeit te vergroten",
+   "summary_nl": "Tether kondigt een strategische investering aan in Ethena Labs. Ethena gaat USDT en USAT inzetten in meer DeFi-toepassingen en blockchainnetwerken.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-08T14:09:27.266177+00:00",
+   "posted_at": "2026-12-08T13:44:14+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2130297404780138694"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130301386583638224"
+    }
+   ]
+  },
+  {
+   "id": "c10046",
+   "headline_nl": "Gewonde bij nieuwe waterstoflekkage in havengebied Rotterdam",
+   "summary_nl": "Bij een nieuwe waterstoflekkage in het Rotterdamse havengebied is een persoon gewond geraakt. Het incident volgt op de eerdere waterstofbrand bij de Maasvlakte.",
+   "rubriek": "Binnenland",
+   "score": 6.1,
+   "verified_at": "2026-12-08T14:09:27.266177+00:00",
+   "posted_at": "2026-12-08T13:43:40+00:00",
+   "sources": [
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2130297259854348348"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130299132933804384"
+    }
+   ]
+  },
   {
    "id": "c10058",
    "headline_nl": "Alisson wil blijven bij Liverpool, maar toekomst is nog onzeker",
@@ -44,6 +101,52 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130292570227945858"
+    }
+   ]
+  },
+  {
+   "id": "c10033",
+   "headline_nl": "Netflix koopt memoir 'Daddy Issues' van Sofia Franklyn voor zevencijferig bedrag",
+   "summary_nl": "Netflix heeft het boek 'Daddy Issues' van Sofia Franklyn gekocht voor een bedrag in de zeven cijfers, meldt Deadline. Het wordt het eerste project van het nieuwe filmlabel van De Luca en Abdy.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.0,
+   "verified_at": "2026-12-08T14:09:27.266177+00:00",
+   "posted_at": "2026-12-08T13:00:11+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130287206359023675"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130286316101538195"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130293241077432532"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130299023206875263"
+    }
+   ]
+  },
+  {
+   "id": "c10002",
+   "headline_nl": "Vastgelopen Europese bizons in Polen uit de modder gehaald",
+   "summary_nl": "Met touwen, een lier en een telescopisch laadvoertuig is de kudde uit de modder getrokken. De dieren liepen daarna zelfstandig weg.",
+   "rubriek": "Buitenland",
+   "score": 2.6,
+   "verified_at": "2026-12-08T14:09:27.266177+00:00",
+   "posted_at": "2026-12-08T12:26:32+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130277850880045266"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130298077898555579"
     }
    ]
   },
@@ -216,6 +319,10 @@
     {
      "name": "Javier Blas",
      "url": "https://x.com/JavierBlas/status/2130261960042107076"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130297609566744825"
     }
    ]
   },
@@ -380,6 +487,10 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2130286321360891911"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130300022856053084"
     }
    ]
   },
@@ -3245,125 +3356,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130142717707776250"
-    }
-   ]
-  },
-  {
-   "id": "c8949",
-   "headline_nl": "China verkoopt dit jaar voor het eerst meer machines aan Duitsland dan het koopt",
-   "summary_nl": "Volgens Bloomberg verkoopt China in 2026 meer machines aan Duitsland dan het ervan koopt. Dat is een symbolische kentering in de Duitse industrie.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-07T15:07:43.842026+00:00",
-   "posted_at": "2026-12-07T10:15:10+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129882401484546558"
-    },
-    {
-     "name": "Finbarr Bermingham",
-     "url": "https://x.com/fbermingham/status/2129949858886975671"
-    },
-    {
-     "name": "Finbarr Bermingham",
-     "url": "https://x.com/fbermingham/status/2129949854046789786"
-    }
-   ]
-  },
-  {
-   "id": "c8942",
-   "headline_nl": "Zhang Guoqing volgt afgezette Shanghaise partijchef op",
-   "summary_nl": "Vice-premier Zhang Guoqing wordt benoemd als opvolger van de uit zijn functie gezette partijchef van Shanghai. Het is de zoveelste afzetting in de Chinese partijtop.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-07T11:27:37.300534+00:00",
-   "posted_at": "2026-12-07T10:12:52+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129881823282925902"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2129893515601592400"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129892461908570325"
-    }
-   ]
-  },
-  {
-   "id": "c8958",
-   "headline_nl": "Eerste trailer van Spider-Man: Beyond the Spider-Verse verschenen",
-   "summary_nl": "De eerste trailer van Spider-Man: Beyond the Spider-Verse is online gezet. De film is het slotdeel van de Spider-Verse-reeks.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-07T14:20:52.744114+00:00",
-   "posted_at": "2026-12-07T10:11:23+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2129881450744795508"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2129942980090085377"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2129942428052550133"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130105114388033923"
-    }
-   ]
-  },
-  {
-   "id": "c8948",
-   "headline_nl": "China toont nieuwe helikoptertechnologie op luchtvaartbeurs in Zhuhai",
-   "summary_nl": "Op de luchtvaartbeurs in Zhuhai presenteert China nieuwe ontwikkelingen op het gebied van helikoptertechnologie. Het gaat om een vakbeurs met beperkte internationale impact.",
-   "rubriek": "Tech",
-   "score": 2.95,
-   "verified_at": "2026-12-07T11:27:37.300534+00:00",
-   "posted_at": "2026-12-07T10:03:13+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129879395640787301"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129890090402869577"
-    }
-   ]
-  },
-  {
-   "id": "c8955",
-   "headline_nl": "Ontsnapte moordpsychiater (44) gezocht via internationale zoekactie",
-   "summary_nl": "De ex-psychiater die voor moord is veroordeeld, ontsnapte uit de cel door kleren te ruilen met zijn 15-jarige dochter. Er loopt nu een internationale zoekactie naar hem.",
-   "rubriek": "Binnenland",
-   "score": 4.8,
-   "verified_at": "2026-12-07T17:29:58.665173+00:00",
-   "posted_at": "2026-12-07T10:02:48+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129879288702751016"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2129986915310915891"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130048244130451589"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130226756703678722"
     }
    ]
   }
