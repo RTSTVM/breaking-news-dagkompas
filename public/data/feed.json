@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:33:40.756653+00:00",
+ "generated": "2026-12-08T17:49:32.388299+00:00",
  "news": [
   {
    "id": "c10265",
@@ -136,6 +136,25 @@
    ]
   },
   {
+   "id": "c10178",
+   "headline_nl": "Bessent: Iran zit in een depressie terwijl VS economische druk opvoeren",
+   "summary_nl": "Amerikaans minister van Financiën Scott Bessent zegt dat Iran in een depressie zit, terwijl de Verenigde Staten de economische druk op het land verder opvoeren. Het land kampt volgens hem met een ernstige economische krimp.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-08T17:49:32.388299+00:00",
+   "posted_at": "2026-12-08T16:12:19+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130334669207933310"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130354559356641656"
+    }
+   ]
+  },
+  {
    "id": "c10192",
    "headline_nl": "Comicschrijver Frank Miller overleden op 69-jarige leeftijd",
    "summary_nl": "Frank Miller, de stripmaker achter Batman: The Dark Knight Returns, Sin City en 300, is op 69-jarige leeftijd overleden. Zijn werk heeft de comic- en filmwereld sterk beïnvloed.",
@@ -205,6 +224,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2130345188895908129"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130354265071706121"
     }
    ]
   },
@@ -266,6 +289,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2130334830193737926"
+    }
+   ]
+  },
+  {
+   "id": "c10107",
+   "headline_nl": "JA21 en SGP krijgen kritiek op wetsvoorstel tegen versterkte gebedsoproepen",
+   "summary_nl": "Een wetsvoorstel van JA21 en SGP om versterkte gebedsoproepen te verbieden wordt door critici als discriminatoir bestempeld. Het voorstel staat op de politieke agenda.",
+   "rubriek": "Binnenland",
+   "score": 4.95,
+   "verified_at": "2026-12-08T17:49:32.388299+00:00",
+   "posted_at": "2026-12-08T14:22:19+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130306986428285282"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2130355809288949952"
     }
    ]
   },
@@ -3350,44 +3392,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2130024906704252974"
-    }
-   ]
-  },
-  {
-   "id": "c9041",
-   "headline_nl": "Marcel Hirscher maakt na twee jaar zijn rentree voor Nederland",
-   "summary_nl": "Tweevoudig olympisch kampioen Marcel Hirscher keert na twee jaar terug in de sport voor Nederland. Het gaat om een opvallende comeback.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-07T12:31:16.956127+00:00",
-   "posted_at": "2026-12-07T12:09:04+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2129911066922471636"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129911681572651488"
-    }
-   ]
-  },
-  {
-   "id": "c9038",
-   "headline_nl": "Netanyahu zet alle middelen in om Eisenkot te dwarsbomen",
-   "summary_nl": "Premier Netanyahu zou alles uit de kast halen om oppositieleider Eisenkot tegen te werken, ook door 7 oktober en Hamas te gebruiken. Het zou Netanyahu schaden in de publieke opinie.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-07T15:54:47.895792+00:00",
-   "posted_at": "2026-12-07T12:01:44+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129909221302980794"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2129957907210944719"
     }
    ]
   }
