@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T18:51:58.906474+00:00",
+ "generated": "2026-12-08T19:08:02.364277+00:00",
  "news": [
+  {
+   "id": "c10347",
+   "headline_nl": "Damsteker Roman D. heeft volgens onderzoekers PTSS en is mogelijk verminderd toerekeningsvatbaar",
+   "summary_nl": "Onderzoekers hebben bij de Oekraïense verdachte Roman D. posttraumatische stressstoornis vastgesteld. Hij is mogelijk verminderd toerekeningsvatbaar.",
+   "rubriek": "Binnenland",
+   "score": 4.55,
+   "verified_at": "2026-12-08T19:08:02.364277+00:00",
+   "posted_at": "2026-12-08T18:46:31+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130373831554646241"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130373473255952500"
+    }
+   ]
+  },
   {
    "id": "c10323",
    "headline_nl": "Anthropic beperkt gebruik van Claude voor het kraken van cryptografie",
@@ -55,6 +74,14 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130371403707023539"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130375568919240708"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130373921849454875"
     }
    ]
   },
@@ -365,6 +392,10 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2130328826802528467"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130373128874262842"
     }
    ]
   },
@@ -499,6 +530,14 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2130300278414934157"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130373266397356232"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130373209253945811"
     }
    ]
   },
@@ -1124,6 +1163,25 @@
    ]
   },
   {
+   "id": "c9867",
+   "headline_nl": "Kamer debatteert over ingrijpen in politieke partijen: ledenplicht en partijverbod",
+   "summary_nl": "De Tweede Kamer bespreekt voorstellen die partijen dwingen leden te eisen op straffe van uitsluiting van verkiezingen en vrouwen op kandidatenlijsten te plaatsen. Ook een mogelijk partijverbod staat op de agenda, en niet iedereen is daar enthousiast over.",
+   "rubriek": "Binnenland",
+   "score": 5.15,
+   "verified_at": "2026-12-08T19:08:02.364277+00:00",
+   "posted_at": "2026-12-08T09:45:31+00:00",
+   "sources": [
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2130237329139011789"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130374324586504576"
+    }
+   ]
+  },
+  {
    "id": "c9861",
    "headline_nl": "New York Times klaagt AI-bedrijf van Elon Musk aan om auteursrecht",
    "summary_nl": "De New York Times heeft het AI-bedrijf van Elon Musk aangeklaagd wegens inbreuk op auteursrecht. De krant stelt dat haar artikelen zonder toestemming zijn gebruikt.",
@@ -1216,6 +1274,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2130334677814645232"
+    }
+   ]
+  },
+  {
+   "id": "c9822",
+   "headline_nl": "Gevangene Jessica Lancini (44) ontsnapt uit cel en wordt door federale politie gezocht",
+   "summary_nl": "Jessica Lancini, die een straf van 30 jaar uitzit voor moord op haar ex-man, is ontsnapt door kleren te ruilen met haar 15-jarige dochter. Zij staat nu op de Belgische lijst van meest gezochten.",
+   "rubriek": "Binnenland",
+   "score": 3.55,
+   "verified_at": "2026-12-08T19:08:02.364277+00:00",
+   "posted_at": "2026-12-08T08:49:40+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130223273103478976"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130322691555000449"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130377372381716987"
     }
    ]
   },
@@ -3331,79 +3412,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2129979368554238218"
-    }
-   ]
-  },
-  {
-   "id": "c9088",
-   "headline_nl": "New York Times koopt filmplatform Letterboxd voor 330 miljoen dollar",
-   "summary_nl": "De New York Times neemt het filmplatform Letterboxd over voor 330 miljoen dollar. The Hollywood Reporter meldt de overname.",
-   "rubriek": "Tech",
-   "score": 4.3,
-   "verified_at": "2026-12-07T14:20:52.744114+00:00",
-   "posted_at": "2026-12-07T13:06:45+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2129925582700044291"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2129934451413004694"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2129942541722431819"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129946331904881049"
-    }
-   ]
-  },
-  {
-   "id": "c9082",
-   "headline_nl": "Strategy koopt 500 bitcoin voor 24,1 miljoen dollar; totaal aantal stijgt naar 853.000 BTC",
-   "summary_nl": "Strategy heeft 500 bitcoin gekocht voor gemiddeld 48.270 dollar per stuk. Het bedrijf gebruikte daarnaast 292,7 miljoen dollar uit aandelenverkopen om converteerbare aandelen (STRC) in te kopen.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-07T14:05:19.097265+00:00",
-   "posted_at": "2026-12-07T13:06:34+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2129925537116111159"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2129937225332785597"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2129946599505944577"
-    }
-   ]
-  },
-  {
-   "id": "c9086",
-   "headline_nl": "Cambuur neemt geen supporters mee naar uitduel bij Ajax",
-   "summary_nl": "De clubleiding van SC Cambuur heeft besloten om bij de volgende uitwedstrijd geen supporters mee te nemen. Het gaat om het duel met Ajax.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-12-07T13:33:47.755547+00:00",
-   "posted_at": "2026-12-07T12:56:03+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129922887763234865"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129926748808663245"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2129927123792232959"
     }
    ]
   }
