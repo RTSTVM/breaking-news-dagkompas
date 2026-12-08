@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:29:01.423603+00:00",
+ "generated": "2026-12-08T00:44:26.300146+00:00",
  "news": [
   {
    "id": "c9533",
@@ -21,6 +21,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130087500760731854"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130095927373312264"
     }
    ]
   },
@@ -159,6 +163,25 @@
    ]
   },
   {
+   "id": "c9448",
+   "headline_nl": "Netflix-topman Sarandos: Narnia en Charlie zijn belangrijk experiment voor bioscoop",
+   "summary_nl": "Netflix-topman Ted Sarandos blikt vooruit op het theatrale jaar van Netflix. Hij noemt de films Narnia en Charlie een belangrijk experiment.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-08T00:44:26.300146+00:00",
+   "posted_at": "2026-12-07T20:30:46+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130037321651327464"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130095057336189141"
+    }
+   ]
+  },
+  {
    "id": "c9436",
    "headline_nl": "Trump reikt Kennedy Center Honors-medailles uit",
    "summary_nl": "President Trump was aanwezig bij een ceremonie waarin medailles van de Kennedy Center Honors werden uitgereikt. CNBC deelde beelden van het evenement.",
@@ -174,6 +197,10 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2130086253584343053"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130097576611373264"
     }
    ]
   },
@@ -3361,33 +3388,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2129712630440898672"
-    }
-   ]
-  },
-  {
-   "id": "c8846",
-   "headline_nl": "Willem II verslaat Feyenoord en pakt eerste zege van het seizoen",
-   "summary_nl": "Willem II heeft Feyenoord verslagen en daarmee de eerste overwinning van het seizoen behaald. Tonny Vilhena werd na de wedstrijd uitgeroepen tot Speler van de Week.",
-   "rubriek": "Sport",
-   "score": 3.15,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-06T22:59:50+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129863621853540393"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129712449716990056"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2129857904153071962"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130028562187186687"
     }
    ]
   }
