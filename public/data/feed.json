@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T09:13:55.182783+00:00",
+ "generated": "2026-12-08T09:29:38.562483+00:00",
  "news": [
   {
    "id": "c9823",
@@ -17,6 +17,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130227493642629397"
+    }
+   ]
+  },
+  {
+   "id": "c9775",
+   "headline_nl": "Kenyaans Hooggerechtshof vernietigt medische samenwerking met de VS",
+   "summary_nl": "Het Hooggerechtshof in Kenia heeft het miljoenen dollars grote medische samenwerkingskader met de Verenigde Staten nietig verklaard. Volgens het hof is het in strijd met de Grondwet, het raamwerk was vorig jaar december in Washington ondertekend.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-08T09:29:38.562483+00:00",
+   "posted_at": "2026-12-08T07:45:34+00:00",
+   "sources": [
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2130207142162690264"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130231982097412606"
     }
    ]
   },
@@ -827,8 +846,8 @@
   },
   {
    "id": "c9446",
-   "headline_nl": "Atletiekloopster Frehiwot Gesese (20) vermoord door haar man",
-   "summary_nl": "De Ethiopische loopster Frehiwot Gesese (20) is volgens berichtgeving door haar eigen man vermoord. De atletiekwereld reageert geschokt op de dood van dit talent.",
+   "headline_nl": "Atletiekloopster Frehiwot Gesese (20) dood; man vermoedelijk dader ook dood gevonden",
+   "summary_nl": "Ethiopische atletiekloopster Frehiwot Gesese is dood aangetroffen in haar huis in Addis Abeba. Haar man, die als belangrijkste verdachte geldt, is later ook dood gevonden naast een briefje waarin hij verantwoordelijkheid zou erkennen.",
    "rubriek": "Sport",
    "score": 4.55,
    "verified_at": "2026-12-07T23:27:51.548159+00:00",
@@ -845,6 +864,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2130131308739203155"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2130228977058910602"
     }
    ]
   },
@@ -1531,8 +1554,8 @@
   },
   {
    "id": "c9184",
-   "headline_nl": "Rechtszaak Overasselt gestart in Arnhem; eerste elf verdachten voor de rechter",
-   "summary_nl": "De rechtszaak over het geweld in Overasselt is begonnen in Arnhem. De eerste elf verdachten staan terecht.",
+   "headline_nl": "Rechtszaak Overasselt van start in Arnhem; 34 verdachten komen voor de rechter",
+   "summary_nl": "De rechtszaak rond Overasselt is begonnen in Arnhem. Volgens NU.nl verschijnen 34 verdachten voor de rechter, eerder werd gemeld dat het om de eerste elf ging.",
    "rubriek": "Binnenland",
    "score": 4.2,
    "verified_at": "2026-12-07T15:54:47.895792+00:00",
@@ -3373,29 +3396,6 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2129975439934566637"
-    }
-   ]
-  },
-  {
-   "id": "c8743",
-   "headline_nl": "TikTok-schikking van 300 miljoen dollar moet gigantische boog in Washington betalen",
-   "summary_nl": "Volgens berichten wil Trump de TikTok-schikking van 300 miljoen dollar gebruiken voor een gigantische boog in Washington. Eerder werd gemeld dat het geld voor een verbouwing van het Witte Huis zou worden gebruikt.",
-   "rubriek": "Tech",
-   "score": 3.55,
-   "verified_at": "2026-12-08T01:15:12.954040+00:00",
-   "posted_at": "2026-12-07T05:55:05+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2129986053809537355"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130105216733176168"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130187019439452173"
     }
    ]
   }
