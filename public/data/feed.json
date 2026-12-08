@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-08T02:01:27.085923+00:00",
+ "generated": "2026-12-08T02:16:37.117389+00:00",
  "news": [
   {
    "id": "c9542",
-   "headline_nl": "Verenigd Koninkrijk publiceert regels voor socialemediaverbod voor kinderen onder 16",
-   "summary_nl": "De Britse regering publiceert vandaag de regelgeving die een socialemediaverbod voor jongeren onder de 16 jaar invoert. De nieuwe beperkingen moeten uiterlijk 26 mei van kracht zijn.",
+   "headline_nl": "VK voert socialemediaverbod voor kinderen onder 16 in vanaf mei 2027",
+   "summary_nl": "Het Verenigd Koninkrijk heeft de regels voor het verbod gepubliceerd; het geldt onder meer voor YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord en Pinterest. De ingangsdatum is mei 2027.",
    "rubriek": "Buitenland",
    "score": 5.55,
    "verified_at": "2026-12-08T01:30:42.560133+00:00",
@@ -17,6 +17,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130108902658207966"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130118551344226594"
     }
    ]
   },
@@ -782,6 +786,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2129973163891302683"
+    }
+   ]
+  },
+  {
+   "id": "c9229",
+   "headline_nl": "OpenAI: Tumbler Ridge-dader gebruikte mogelijk ook Grok en andere chatbots",
+   "summary_nl": "OpenAI zegt dat de tiener die wordt verdacht van de dodelijke schietpartij op een school in Canada mogelijk ook andere AI-chatbots, waaronder Grok, heeft gebruikt voor de aanslag. Bij de aanslag kwamen vijf leerlingen en een leraar om; OpenAI vraagt de rechter de rechtszaken te seponeren.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-08T02:16:37.117389+00:00",
+   "posted_at": "2026-12-07T15:49:05+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2129966436374176231"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130121476166594593"
     }
    ]
   },
@@ -2027,6 +2050,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130037519374839871"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://x.com/SBSNews/status/2130120200490033552"
     }
    ]
   },
@@ -3365,29 +3392,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2129999499019882499"
-    }
-   ]
-  },
-  {
-   "id": "c8838",
-   "headline_nl": "Red Bull-teambaas wil problemen van Verstappen en Hadjar serieus laten onderzoeken",
-   "summary_nl": "Teambaas Laurent Mekies van Red Bull vindt dat er serieus gekeken moet worden naar de problemen van Max Verstappen en Isack Hadjar. De uitspraak volgt op een lastig seizoen voor het team.",
-   "rubriek": "Sport",
-   "score": 4.55,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-06T23:47:29+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129725883573231818"
-    },
-    {
-     "name": "Erik van Haren",
-     "url": "https://x.com/ErikvHaren/status/2129825753512759341"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2129724438903951479"
     }
    ]
   }
