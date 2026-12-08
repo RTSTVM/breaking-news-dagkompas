@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T12:04:48.061100+00:00",
+ "generated": "2026-12-08T12:20:16.024212+00:00",
  "news": [
+  {
+   "id": "c9971",
+   "headline_nl": "Fed verwacht woensdag renteverhoging; markt let op signalen voor januari",
+   "summary_nl": "De Amerikaanse centrale bank zal naar verwachting woensdag de rente verhogen. Beleggers letten op de renteprojecties en op aanwijzingen over een mogelijke verhoging in januari.",
+   "rubriek": "Economie",
+   "score": 6.4,
+   "verified_at": "2026-12-08T12:20:16.024212+00:00",
+   "posted_at": "2026-12-08T12:05:17+00:00",
+   "sources": [
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/NickTimiraos/status/2130272807917347021"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130272501393490336"
+    }
+   ]
+  },
   {
    "id": "c9937",
    "headline_nl": "Trafigura keert 8 miljard dollar uit aan handelaren na recordwinst",
@@ -22,8 +41,8 @@
   },
   {
    "id": "c9919",
-   "headline_nl": "OM verdenkt 22-jarige man van verkrachting en doding van vrouw uit Venlo",
-   "summary_nl": "Het Openbaar Ministerie heeft een 22-jarige man aangemerkt als verdachte van de verkrachting en doding van een vrouw uit Venlo. Het verdere verloop van het onderzoek is nog niet bekend.",
+   "headline_nl": "22-jarige Garsel D. verdacht van verkrachting en doding van Khadija (40); daad gefilmd",
+   "summary_nl": "De 22-jarige Garsel D. wordt verdacht van de verkrachting en doding van Khadija (40) uit Venlo. Volgens De Telegraaf filmde hij de daad.",
    "rubriek": "Binnenland",
    "score": 5.45,
    "verified_at": "2026-12-08T11:49:16.415103+00:00",
@@ -36,6 +55,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130262753977708669"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130271488552976498"
     }
    ]
   },
@@ -120,6 +143,25 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2130248415858819501"
+    }
+   ]
+  },
+  {
+   "id": "c9874",
+   "headline_nl": "EU wil transactieverbod voor cryptobeurs KuCoin in nieuw Rusland-sanctiepakket",
+   "summary_nl": "De Europese Commissie stelt in een 22e sanctiepakket tegen Rusland een transactieverbod voor cryptobeurs KuCoin voor, samen met zestien andere banken, betaalbedrijven en cryptobedrijven. EU-ambassadeurs debatteren nog over de definitieve tekst.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-08T12:20:16.024212+00:00",
+   "posted_at": "2026-12-08T09:50:23+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2130267011989307788"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130272670365151246"
     }
    ]
   },
@@ -848,8 +890,8 @@
   },
   {
    "id": "c9542",
-   "headline_nl": "VK voert socialemediaverbod voor kinderen onder 16 in vanaf mei 2027",
-   "summary_nl": "Het Verenigd Koninkrijk heeft de regels voor het verbod gepubliceerd; het geldt onder meer voor YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord en Pinterest. De ingangsdatum is mei 2027.",
+   "headline_nl": "VK: leeftijdscontrole via paspoort of creditcard bij socialemediaverbod onder 16",
+   "summary_nl": "Wie in Groot-Brittannië een socialemediaaccount opent, moet zijn leeftijd verifiëren met een paspoort of creditcardgegevens. Zo wil de overheid het verbod voor kinderen onder 16 jaar handhaven, vanaf mei 2027.",
    "rubriek": "Buitenland",
    "score": 5.55,
    "verified_at": "2026-12-08T01:30:42.560133+00:00",
@@ -3318,52 +3360,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2129962753548751302"
-    }
-   ]
-  },
-  {
-   "id": "c8801",
-   "headline_nl": "Acrobate valt meters naar beneden tijdens Sinterklaascircus",
-   "summary_nl": "Tijdens een act van een Sinterklaascircus stortte een acrobate meters naar beneden. Het publiek schrok, maar er is in de berichten geen nieuws over ernstige verwondingen.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.0,
-   "verified_at": "2026-12-07T10:26:56.030767+00:00",
-   "posted_at": "2026-12-07T08:59:34+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129863375999955349"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129880164850913494"
-    }
-   ]
-  },
-  {
-   "id": "c8701",
-   "headline_nl": "Amodei: AI-sector moet niet eenzijdig pauzeren zonder wereldwijde verificatie",
-   "summary_nl": "Anthropic-topman Dario Amodei stelt dat de AI-industrie, inclusief zijn bedrijf, niet eenzijdig de ontwikkeling mag stilzetten. Een pauze is volgens hem alleen zinvol bij een verifieerbare wereldwijde vertraging die ook China omvat.",
-   "rubriek": "Tech",
-   "score": 3.5,
-   "verified_at": "2026-12-07T14:36:53.489200+00:00",
-   "posted_at": "2026-12-07T08:50:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129861005769384146"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129895875031802287"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129902528565334385"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129946888069652743"
     }
    ]
   }
