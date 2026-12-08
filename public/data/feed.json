@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-08T17:01:53.252036+00:00",
+ "generated": "2026-12-08T17:17:49.983300+00:00",
  "news": [
+  {
+   "id": "c10226",
+   "headline_nl": "Drie verdachten aangeklaagd om Nvidia-servers illegaal naar China te leiden",
+   "summary_nl": "Het Amerikaanse ministerie van Justitie heeft drie verdachten aangeklaagd, onder wie het hoofd van een bedrijf dat Chinese raket- en radaronderdelen ontwikkelt. Zij zouden servers met Nvidia-technologie naar China hebben omgeleid.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "verified_at": "2026-12-08T17:17:49.983300+00:00",
+   "posted_at": "2026-12-08T16:36:07+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130342234121961614"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130340658397233193"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130345334417014821"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2130347446727266574"
+    }
+   ]
+  },
+  {
+   "id": "c10212",
+   "headline_nl": "Vader van Kevin De Bruyne reageert op situatie rond zijn zoon",
+   "summary_nl": "De vader van Kevin De Bruyne heeft zich uitgesproken over de situatie rond zijn zoon. Het gaat om de discussie over een mogelijke overstap.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-08T17:17:49.983300+00:00",
+   "posted_at": "2026-12-08T16:22:45+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130337296184480251"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130347080073740299"
+    }
+   ]
+  },
   {
    "id": "c10215",
    "headline_nl": "HBO deelt volledige trailer van Harry Potter-serie uit",
@@ -29,6 +75,25 @@
    ]
   },
   {
+   "id": "c10210",
+   "headline_nl": "P!nk vraagt na twintig jaar huwelijk scheiding aan van Carey Hart",
+   "summary_nl": "Zangeres P!nk heeft na twintig jaar huwelijk de scheiding aangevraagd bij Carey Hart. Het bericht verscheen op NU.nl.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.0,
+   "verified_at": "2026-12-08T17:17:49.983300+00:00",
+   "posted_at": "2026-12-08T16:16:15+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130335658795270518"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130347798256287995"
+    }
+   ]
+  },
+  {
    "id": "c10192",
    "headline_nl": "Comicschrijver Frank Miller overleden op 69-jarige leeftijd",
    "summary_nl": "Frank Miller, de stripmaker achter Batman: The Dark Knight Returns, Sin City en 300, is op 69-jarige leeftijd overleden. Zijn werk heeft de comic- en filmwereld sterk beïnvloed.",
@@ -44,6 +109,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130339059700728023"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130346413225832690"
     }
    ]
   },
@@ -86,6 +155,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130341968492286044"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130345188895908129"
     }
    ]
   },
@@ -569,6 +642,29 @@
    ]
   },
   {
+   "id": "c9930",
+   "headline_nl": "Audi botst met vakbonden over plan om 12.500 banen te schrappen",
+   "summary_nl": "Audi komt in conflict met werknemers over een plan om 12.500 banen te schrappen. De vakbonden en het personeel verzetten zich tegen de maatregelen.",
+   "rubriek": "Economie",
+   "score": 5.9,
+   "verified_at": "2026-12-08T17:17:49.983300+00:00",
+   "posted_at": "2026-12-08T11:16:43+00:00",
+   "sources": [
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2130260277505486994"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130270515495362756"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130345776375087439"
+    }
+   ]
+  },
+  {
    "id": "c9943",
    "headline_nl": "Matthijs de Ligt kijkt pijnvrij terug op zware periode met slepende rugblessure",
    "summary_nl": "Matthijs de Ligt heeft meer dan dertig wedstrijden gemist door een slepende rugblessure. De verdediger van Manchester United kan inmiddels weer pijnvrij spelen.",
@@ -668,6 +764,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2130336223847711218"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130346679740063935"
     }
    ]
   },
@@ -3296,98 +3396,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129924344365142469"
-    }
-   ]
-  },
-  {
-   "id": "c9019",
-   "headline_nl": "Amerikaans Huis stemt deze week over omstreden wet voor college-sport en NIL",
-   "summary_nl": "In het Amerikaanse Huis van Afgevaardigden wordt deze week gestemd over een wet die regels moet stellen aan NIL-deals in college-sport. Democraten zijn tegen, en er is onzekerheid of het Huis de Senaatsversie ongewijzigd aanneemt.",
-   "rubriek": "Buitenland",
-   "score": 4.6,
-   "verified_at": "2026-12-07T19:50:05.847752+00:00",
-   "posted_at": "2026-12-07T11:52:14+00:00",
-   "sources": [
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2129906828624458033"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130021003740721317"
-    }
-   ]
-  },
-  {
-   "id": "c9027",
-   "headline_nl": "Sjoerdsma reist met spoed naar VS over ASML-sancties en slaat staatsbezoek Qatar over",
-   "summary_nl": "Minister Sjoerdsma reist naar Washington om te lobbyen tegen een wet die de ASML-verkoop aan China verder beperkt. Daarom neemt hij niet deel aan het staatsbezoek aan Qatar.",
-   "rubriek": "Economie",
-   "score": 7.05,
-   "verified_at": "2026-12-07T13:01:51.203193+00:00",
-   "posted_at": "2026-12-07T11:51:12+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129906570775462399"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129920495633956982"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2129936001808101712"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129946596355797111"
-    }
-   ]
-  },
-  {
-   "id": "c9024",
-   "headline_nl": "Accenture ontslaat topman Amerika John Walsh vanwege relatie met medewerker",
-   "summary_nl": "Het consultancybedrijf Accenture heeft John Walsh, de topman van de activiteiten in Amerika, ontslagen vanwege een relatie met een medewerker. Walsh was een van de langstzittende senior leiders van het bedrijf.",
-   "rubriek": "Economie",
-   "score": 5.6,
-   "verified_at": "2026-12-07T12:15:45.324007+00:00",
-   "posted_at": "2026-12-07T11:42:51+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129906518212444220"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129904467021549987"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129911001738801363"
-    }
-   ]
-  },
-  {
-   "id": "c9011",
-   "headline_nl": "Nieuw obesitasmedicijn van Eli Lilly verslaat Zepbound in directe studie",
-   "summary_nl": "Het volgende generatie obesitasmedicijn van Eli Lilly is het eerste dat Zepbound overtreft in gewichtsverlies, in een directe late-stage studie. Het resultaat kan de markt voor afslankmedicijnen verder veranderen.",
-   "rubriek": "Tech",
-   "score": 5.3,
-   "verified_at": "2026-12-07T12:00:14.270001+00:00",
-   "posted_at": "2026-12-07T11:33:17+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129902060430594191"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129903791407313083"
-    },
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2129958904423465191"
     }
    ]
   }
