@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-08T13:24:35.317629+00:00",
+ "generated": "2026-12-08T13:27:57.592280+00:00",
  "videos": [
+  {
+   "date": "2026-12-08",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c9647",
+   "headline_nl": "Trump: Zelensky 'nooit overwogen' voor uitnodiging G20-top in Miami",
+   "rubriek": "Buitenland",
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_5_132752.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_5_132752.jpg",
+   "produced_at": "2026-12-08T13:27:57.592101+00:00"
+  },
   {
    "date": "2026-12-08",
    "position": 4,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_5_131345.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_5_131345.jpg",
    "produced_at": "2026-11-26T13:13:54.375539+00:00"
-  },
-  {
-   "date": "2026-11-26",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c1929",
-   "headline_nl": "Berendsen in China: Nederland wil MATCH Act tegenhouden, chipsamenwerking afgesproken",
-   "rubriek": "Economie",
-   "duration_s": 38,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_4_104233.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_4_104233.jpg",
-   "produced_at": "2026-11-26T10:42:38.905438+00:00"
   }
  ],
  "show": {
