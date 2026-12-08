@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:53:48.458975+00:00",
+ "generated": "2026-12-08T07:09:24.721462+00:00",
  "news": [
   {
    "id": "c9682",
@@ -21,6 +21,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130189099571007984"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130194417864568835"
     }
    ]
   },
@@ -140,6 +144,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130149962121986200"
+    }
+   ]
+  },
+  {
+   "id": "c9620",
+   "headline_nl": "Centraal Tokio krijgt recordhoeveelheid regen in een jaar",
+   "summary_nl": "Het centrum van Tokio heeft dit jaar 2.230 millimeter regen gehad, meer dan ooit sinds de metingen in 1875 begonnen. Dat meldde het Japanse weerbureau.",
+   "rubriek": "Buitenland",
+   "score": 3.2,
+   "verified_at": "2026-12-08T07:09:24.721462+00:00",
+   "posted_at": "2026-12-08T02:58:34+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2130134914783932424"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130192295886475613"
     }
    ]
   },
@@ -703,6 +726,29 @@
    ]
   },
   {
+   "id": "c9411",
+   "headline_nl": "Feyenoord speelt in Champions League tegen Viking op kunstgras",
+   "summary_nl": "Feyenoord neemt dinsdag het op tegen Viking FK, dat thuis op kunstgras speelt. Trainer Van Bronckhorst legt uit waarom zijn ploeg niet op die ondergrond heeft getraind.",
+   "rubriek": "Sport",
+   "score": 4.2,
+   "verified_at": "2026-12-08T07:09:24.721462+00:00",
+   "posted_at": "2026-12-07T19:39:45+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130024484165812625"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130050179684594175"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130195578533576768"
+    }
+   ]
+  },
+  {
    "id": "c9396",
    "headline_nl": "Nestlé onderzoekt datalek; hackers eisen 80 miljoen dollar in bitcoin of Monero",
    "summary_nl": "Nestlé onderzoekt een inbraak in zijn systemen waarbij hackers losgeld eisen van 80 miljoen dollar. Het bedrijf heeft de zaak nog niet publiekelijk bevestigd of toegelicht.",
@@ -1192,6 +1238,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2130024858759094399"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130192687672267128"
     }
    ]
   },
@@ -3342,60 +3392,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2129915898139955513"
-    }
-   ]
-  },
-  {
-   "id": "c8643",
-   "headline_nl": "Chinese COMAC sluit binnenlandse deals voor 210 C919-toestellen op luchtvaartbeurs",
-   "summary_nl": "Het Chinese vliegtuigbedrijf COMAC heeft op een luchtvaartbeurs contracten gesloten voor 210 C919-straalvliegtuigen met binnenlandse klanten. Het toestel moet de concurrentie van Airbus en Boeing in China uitdagen.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T04:28:51+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2129849324058132888"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129800094136619491"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129797218047848555"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129795246527783122"
-    }
-   ]
-  },
-  {
-   "id": "c8615",
-   "headline_nl": "Mercedes-akkoord schort 35-urenweek op als blauwdruk voor Duitse industrie",
-   "summary_nl": "Mercedes heeft met de vakbond afspraken gemaakt om de 35-urenweek tijdelijk op te schorten. Het Financial Times-bericht ziet dit als voorbeeld voor andere Duitse bedrijven.",
-   "rubriek": "Economie",
-   "score": 4.15,
-   "verified_at": "2026-12-07T13:33:47.755547+00:00",
-   "posted_at": "2026-12-07T04:14:42+00:00",
-   "sources": [
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2129791687408898280"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129847078247346604"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129871298197082481"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129926918426288187"
     }
    ]
   }
