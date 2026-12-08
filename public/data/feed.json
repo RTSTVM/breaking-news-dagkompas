@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T09:29:38.562483+00:00",
+ "generated": "2026-12-08T09:45:11.152215+00:00",
  "news": [
+  {
+   "id": "c9834",
+   "headline_nl": "Bestuurder (34) en bezoeker (37) slachtoffers van ongeval bij tankstation A32",
+   "summary_nl": "Bij het ongeval bij het tankstation langs de A32 zijn een bestuurder (34) en een bezoeker (37) slachtoffer geworden. Het dodelijke ongeluk speelde zich af in Friesland.",
+   "rubriek": "Binnenland",
+   "score": 4.2,
+   "verified_at": "2026-12-08T09:45:11.152215+00:00",
+   "posted_at": "2026-12-08T09:08:51+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130228100571262996"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130233900345524605"
+    }
+   ]
+  },
   {
    "id": "c9823",
    "headline_nl": "Indonesië evacueert ruim 3.600 mensen uit rellen in Papoea-stad",
@@ -97,6 +116,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130220533258011056"
+    }
+   ]
+  },
+  {
+   "id": "c9705",
+   "headline_nl": "Techsector stabiliseert na Nvidia-uitverkoop op Amerikaanse beurzen",
+   "summary_nl": "Amerikaanse techaandelen zijn na de uitverkoop door Nvidia weer stabiel. De markt blijft gevoelig voor nieuws over Nvidia en de chipsector.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-08T09:45:11.152215+00:00",
+   "posted_at": "2026-12-08T06:09:32+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130182971902591416"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130234273735021003"
     }
    ]
   },
@@ -2006,8 +2044,8 @@
   },
   {
    "id": "c9050",
-   "headline_nl": "Brand in waterstofleiding Maasvlakte is gedoofd",
-   "summary_nl": "De brand in de waterstofleiding op de Maasvlakte is gedoofd. Eerder was de leiding nog niet leeg en versnelde stikstof de ontlading.",
+   "headline_nl": "Waterstofbrand Maasvlakte gedoofd; mogelijk miljoenenschade voor havenbedrijven",
+   "summary_nl": "De brand in de waterstofleiding op de Maasvlakte is gedoofd. Havenbedrijven kunnen mogelijk miljoenen euro's schade lijden.",
    "rubriek": "Binnenland",
    "score": 6.1,
    "verified_at": "2026-12-07T13:01:51.203193+00:00",
@@ -3052,8 +3090,8 @@
   },
   {
    "id": "c8596",
-   "headline_nl": "AfD-leider Siegmund zegt over meerderheid te beschikken om alleen Saksen-Anhalt te regeren",
-   "summary_nl": "Ulrich Siegmund van de AfD stelt dat hij de stemmen heeft om zonder coalitiepartner een meerderheid te vormen in Saksen-Anhalt. Dit zou de eerste far-right deelstaatleider sinds het nazitijdperk zijn.",
+   "headline_nl": "AfD-kandidaat Siegmund mist premierschap Saksen-Anhalt met één stem",
+   "summary_nl": "In de eerste stemronde voor de deelstaatpremier van Saksen-Anhalt kreeg AfD-kandidaat Ulrich Siegmund één stem te weinig. Andere partijen weigerden de AfD de deelstaatregering te laten overnemen.",
    "rubriek": "Buitenland",
    "score": 5.75,
    "verified_at": "2026-12-07T12:00:14.270001+00:00",
@@ -3350,52 +3388,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2129998188828598652"
-    }
-   ]
-  },
-  {
-   "id": "c8735",
-   "headline_nl": "Chinese leiders houden economisch beleid aan tot volgend jaar",
-   "summary_nl": "De top van de Chinese overheid houdt het belangrijkste economische beleid tot volgend jaar gelijk. Booming export maakt terughoudendheid mogelijk, ondanks een zwakke binnenlandse vraag.",
-   "rubriek": "Economie",
-   "score": 4.5,
-   "verified_at": "2026-12-07T13:33:47.755547+00:00",
-   "posted_at": "2026-12-07T06:25:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129824516037652969"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129928054797447517"
-    }
-   ]
-  },
-  {
-   "id": "c8830",
-   "headline_nl": "Mona Keijzer presenteert partij VooruitCVN, doet mee in alle provincies",
-   "summary_nl": "Mona Keijzer heeft haar nieuwe partij gepresenteerd, die VooruitCVN heet. De partij doet in alle provincies mee aan de Statenverkiezingen.",
-   "rubriek": "Binnenland",
-   "score": 4.3,
-   "verified_at": "2026-12-07T16:27:03.177028+00:00",
-   "posted_at": "2026-12-07T05:58:08+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129817719029538830"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129956020147429455"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129973342484435158"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2129975439934566637"
     }
    ]
   }
