@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:32:15.198738+00:00",
+ "generated": "2026-12-08T10:47:37.430110+00:00",
  "news": [
   {
    "id": "c9890",
@@ -44,6 +44,25 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2130248415858819501"
+    }
+   ]
+  },
+  {
+   "id": "c9861",
+   "headline_nl": "New York Times klaagt AI-bedrijf van Elon Musk aan om auteursrecht",
+   "summary_nl": "De New York Times heeft het AI-bedrijf van Elon Musk aangeklaagd wegens inbreuk op auteursrecht. De krant stelt dat haar artikelen zonder toestemming zijn gebruikt.",
+   "rubriek": "Tech",
+   "score": 4.3,
+   "verified_at": "2026-12-08T10:47:37.430110+00:00",
+   "posted_at": "2026-12-08T09:36:15+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130234997705420896"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130248773863444914"
     }
    ]
   },
@@ -288,6 +307,25 @@
     {
      "name": "BleepingComputer",
      "url": "https://x.com/BleepinComputer/status/2130220564249796717"
+    }
+   ]
+  },
+  {
+   "id": "c9706",
+   "headline_nl": "KLM schrapt 92 vluchten rond kerst en oud en nieuw door buitendienststelling toestellen",
+   "summary_nl": "KLM heeft besloten 92 vluchten te annuleren in de kerstperiode en rond de jaarwisseling, omdat toestellen niet inzetbaar zijn. Reizigers die op deze vluchten zijn geboekt, worden door de luchtvaartmaatschappij benaderd.",
+   "rubriek": "Binnenland",
+   "score": 5.05,
+   "verified_at": "2026-12-08T10:47:37.430110+00:00",
+   "posted_at": "2026-12-08T05:57:39+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130179983720993101"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130251056374288865"
     }
    ]
   },
@@ -3330,52 +3368,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2129942670495867024"
-    }
-   ]
-  },
-  {
-   "id": "c8820",
-   "headline_nl": "Toezichthouder start formele beoordeling van betrokkenen bij Manchester City-vonnis",
-   "summary_nl": "De Independent Football Regulator is begonnen met formele beoordelingen van personen die genoemd worden in het vonnis over Manchester City. Dit volgt op het 958 pagina's tellende dossier dat de Premier League publiceerde.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T07:12:16+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129837995536564396"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2129836371602780606"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129892388634034524"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2129895416544309501"
-    }
-   ]
-  },
-  {
-   "id": "c8636",
-   "headline_nl": "Transnet herstart activiteiten in haven Durban na cyberaanval",
-   "summary_nl": "Transnet Port Terminals start de activiteiten in Durban weer op, nadat het force majeure had afgekondigd door de cyberaanval op de operationele systemen. De aanval trof containerterminals in vijf Zuid-Afrikaanse havens.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T07:10:09+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2129858397839270244"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129835841774133524"
     }
    ]
   }
