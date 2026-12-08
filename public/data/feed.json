@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T13:38:16.212154+00:00",
+ "generated": "2026-12-08T13:53:53.954626+00:00",
  "news": [
+  {
+   "id": "c10058",
+   "headline_nl": "Alisson wil blijven bij Liverpool, maar toekomst is nog onzeker",
+   "summary_nl": "Keeper Alisson zegt dat zijn wens is om bij Liverpool te blijven en dat de club dat ook wil. Er wordt nog gesproken over zijn toekomst, maar een akkoord is er nog niet.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-08T13:53:53.954626+00:00",
+   "posted_at": "2026-12-08T13:40:17+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130296581266256160"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2130296408238408110"
+    }
+   ]
+  },
   {
    "id": "c10035",
    "headline_nl": "Ocasio-Cortez kiest voor Amerikaanse Senaat in 2028 en valt af voor presidentschap",
@@ -109,6 +128,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130277472323162125"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130293818209796491"
     }
    ]
   },
@@ -147,6 +170,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130273942275506236"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130296689877496221"
     }
    ]
   },
@@ -1034,6 +1061,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130134566883017128"
+    }
+   ]
+  },
+  {
+   "id": "c9600",
+   "headline_nl": "Wall Street en cryptobedrijven steunen noodplan om Bitcoin tegen AI te beschermen",
+   "summary_nl": "Topontwikkelaars van Bitcoin werken aan een noodinspanning om de onderliggende code te beschermen tegen de groeiende AI-dreiging. Financiële partijen en cryptobedrijven uit Wall Street steunen dit plan.",
+   "rubriek": "Tech",
+   "score": 4.15,
+   "verified_at": "2026-12-08T13:53:53.954626+00:00",
+   "posted_at": "2026-12-08T02:20:12+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130125261316272514"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130294071650582564"
     }
    ]
   },
@@ -3318,44 +3364,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2130226756703678722"
-    }
-   ]
-  },
-  {
-   "id": "c8934",
-   "headline_nl": "Eurozone-economie groeit in derde kwartaal met 0,4 procent",
-   "summary_nl": "De economie van de eurozone is in het derde kwartaal van 2026 met 0,4 procent gegroeid ten opzichte van het voorgaande kwartaal. Op jaarbasis bedraagt de groei 1,3 procent, aldus Eurostat.",
-   "rubriek": "Economie",
-   "score": 5.95,
-   "verified_at": "2026-12-07T12:31:16.956127+00:00",
-   "posted_at": "2026-12-07T10:00:02+00:00",
-   "sources": [
-    {
-     "name": "Eurostat",
-     "url": "https://x.com/EU_Eurostat/status/2129878594864505072"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129913872815387097"
-    }
-   ]
-  },
-  {
-   "id": "c8935",
-   "headline_nl": "Beleggers kijken uit naar Fed-besluit en veilingen van 119 miljard dollar",
-   "summary_nl": "Beleggers richten zich op het aankomende rentebesluit van de Amerikaanse centrale bank en op Amerikaanse schatkistveilingen van 119 miljard dollar. Analisten van Morgan Stanley verwachten dat het besluit de aandelenrally een nieuwe impuls kan geven.",
-   "rubriek": "Economie",
-   "score": 5.45,
-   "verified_at": "2026-12-07T10:11:15.004224+00:00",
-   "posted_at": "2026-12-07T09:50:09+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129878004629151950"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129876106111037604"
     }
    ]
   }
