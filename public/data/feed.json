@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T23:02:10.106217+00:00",
+ "generated": "2026-12-08T23:17:33.423095+00:00",
  "news": [
+  {
+   "id": "c10507",
+   "headline_nl": "GameStop verkoopt volledige bitcoinpositie voor 328,7 miljoen dollar",
+   "summary_nl": "Uit een kwartaalrapport blijkt dat GameStop 3.858 bitcoin heeft verkocht voor 328,7 miljoen dollar en nu geen bitcoin meer aanhoudt. Het bedrijf had eerder bitcoin gekocht en als onderpand gebruikt.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-08T23:17:33.423095+00:00",
+   "posted_at": "2026-12-08T22:35:49+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2130431179321205065"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130438246521884813"
+    }
+   ]
+  },
   {
    "id": "c10483",
    "headline_nl": "Manchester United en RB Leipzig spelen 1-1 in Champions League",
@@ -155,6 +174,25 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2130399292955476178"
+    }
+   ]
+  },
+  {
+   "id": "c10425",
+   "headline_nl": "Britse Lagerhuis keurt 3 miljard pond voor eerste fase Westminster-restauratie goed",
+   "summary_nl": "Parlementsleden hebben een plan van 3 miljard pond goedgekeurd voor de eerste fase van de restauratie van het Westminster-complex. Het gebouw heeft ingrijpend onderhoud nodig.",
+   "rubriek": "Buitenland",
+   "score": 3.95,
+   "verified_at": "2026-12-08T23:17:33.423095+00:00",
+   "posted_at": "2026-12-08T20:09:28+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130394351897309187"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130438537803665869"
     }
    ]
   },
@@ -760,6 +798,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130373128874262842"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130437613136048208"
     }
    ]
   },
@@ -3370,44 +3412,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2130013475137351903"
-    }
-   ]
-  },
-  {
-   "id": "c9281",
-   "headline_nl": "Eli Lilly zet maandelijks obesitasmedicijn door naar pivotale studies",
-   "summary_nl": "Eli Lilly gaat met een obesitasmedicijn dat maandelijks wordt toegediend naar pivotale studies. Het bedrijf richt zich op behandelingen met langer werkende effecten.",
-   "rubriek": "Tech",
-   "score": 4.3,
-   "verified_at": "2026-12-07T20:05:43.871514+00:00",
-   "posted_at": "2026-12-07T17:03:34+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129985180395815391"
-    },
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2130026939771506980"
-    }
-   ]
-  },
-  {
-   "id": "c9286",
-   "headline_nl": "Bohemian Rhapsody nummer 1 in Top 2000; Dolly Parton in top tien na overlijden",
-   "summary_nl": "De Top 2000 is onthuld met Bohemian Rhapsody op nummer 1. Dolly Parton komt na haar overlijden voor het eerst in de top tien terecht.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.2,
-   "verified_at": "2026-12-07T18:16:42.707683+00:00",
-   "posted_at": "2026-12-07T17:01:26+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129984641419391008"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130000199703564750"
     }
    ]
   }
