@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-08T14:09:27.266177+00:00",
+ "generated": "2026-12-08T14:25:40.039048+00:00",
  "news": [
+  {
+   "id": "c10074",
+   "headline_nl": "Amazon sluit grote contractdeal met creator Kai Cenat",
+   "summary_nl": "Amazon heeft een grote contractdeal gesloten met de creator Kai Cenat. De overeenkomst omvat ook opties voor tv- en filmprojecten.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-08T14:25:40.039048+00:00",
+   "posted_at": "2026-12-08T14:00:11+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130301415100968982"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130301454691057919"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130304674230157703"
+    }
+   ]
+  },
   {
    "id": "c10072",
    "headline_nl": "Mbappé en Konaté in selectie Real Madrid voor duel met Arsenal",
@@ -41,8 +64,8 @@
   },
   {
    "id": "c10046",
-   "headline_nl": "Gewonde bij nieuwe waterstoflekkage in havengebied Rotterdam",
-   "summary_nl": "Bij een nieuwe waterstoflekkage in het Rotterdamse havengebied is een persoon gewond geraakt. Het incident volgt op de eerdere waterstofbrand bij de Maasvlakte.",
+   "headline_nl": "Gewonde bij waterstoflekkage in Rotterdamse haven; lekkage lijkt gestopt",
+   "summary_nl": "Bij een waterstoflekkage in het havengebied van Rotterdam is iemand gewond geraakt. De veiligheidsregio meldt dat de lekkage waarschijnlijk al gestopt is.",
    "rubriek": "Binnenland",
    "score": 6.1,
    "verified_at": "2026-12-08T14:09:27.266177+00:00",
@@ -55,6 +78,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2130299132933804384"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130305315941871709"
     }
    ]
   },
@@ -74,6 +101,10 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2130296408238408110"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130303501699829952"
     }
    ]
   },
@@ -954,8 +985,8 @@
   },
   {
    "id": "c9660",
-   "headline_nl": "Brand op Qatarese LNG-tanker bij Hormuz na aanval; Qatar spreekt van escalatie",
-   "summary_nl": "Een Qatarese LNG-tanker is in brand gevlogen in de Straat van Hormuz nadat het schip laat op maandag was getroffen. Qatar bevestigde de aanval en spreekt van een ernstige escalatie.",
+   "headline_nl": "Qatar geeft Iran de schuld van aanval op LNG-tanker bij Hormuz; brand nog gaande",
+   "summary_nl": "Qatar wijt de aanval op de LNG-tanker bij de Straat van Hormuz aan Iran. De brand aan boord is nog niet geheel onder controle en de spanningen in de Golf nemen toe.",
    "rubriek": "Buitenland",
    "score": 7.75,
    "verified_at": "2026-12-08T08:11:40.177569+00:00",
@@ -3329,33 +3360,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2129959126025326722"
-    }
-   ]
-  },
-  {
-   "id": "c8967",
-   "headline_nl": "NASA toont eerste beelden van Nancy Grace Roman-telescoop",
-   "summary_nl": "NASA heeft maandag de eerste beelden van de Nancy Grace Roman Space Telescope getoond. Wetenschappers hopen dat de telescoop een nieuw tijdperk in de astronomie inluidt.",
-   "rubriek": "Tech",
-   "score": 3.15,
-   "verified_at": "2026-12-07T21:55:19.803947+00:00",
-   "posted_at": "2026-12-07T10:19:59+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2129883612673699963"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130053822777045374"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130059860515451338"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130142717707776250"
     }
    ]
   }
