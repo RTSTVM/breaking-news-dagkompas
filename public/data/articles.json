@@ -1,6 +1,98 @@
 {
- "generated": "2026-12-08T20:11:32.227561+00:00",
+ "generated": "2026-12-08T20:17:25.955044+00:00",
  "articles": [
+  {
+   "id": "c10414",
+   "headline": "McLaren vraagt herziening van vijf seconden tijdstraf voor Norris in Abu Dhabi",
+   "rubriek": "Sport",
+   "lead": "McLaren heeft een verzoek ingediend om de vijf seconden tijdstraf voor Lando Norris in de Grand Prix van Abu Dhabi te laten herzien. Die straf kostte het team de derde plaats bij de constructeurs.",
+   "body": "Het Formule 1-team bevestigt dat het een zogeheten petition for a right to review heeft ingediend bij de wedstrijdleiding. Het gaat om de tijdstraf die Norris tijdens de Grand Prix van Abu Dhabi kreeg. McLaren legt zich daar niet bij neer.\n\nDe straf had directe gevolgen voor de stand bij de constructeurs. McLaren verloor daardoor de derde plaats.\n\nEen herziening is niet vanzelfsprekend. Om het verzoek in behandeling te laten nemen, moet McLaren de stewards overtuigen dat er een significant en relevant nieuw element is. Dat element moet bovendien niet beschikbaar zijn geweest toen de oorspronkelijke beslissing werd genomen. Pas als dat lukt, wordt de straf opnieuw bekeken, en dan is nog niet gezegd dat ze ook wordt teruggedraaid.",
+   "published_at": "2026-12-08T20:03:25+00:00",
+   "sources": [
+    {
+     "name": "Chris Medland",
+     "url": "https://x.com/ChrisMedlandF1/status/2130393653319516609"
+    },
+    {
+     "name": "Erik van Haren",
+     "url": "https://x.com/ErikvHaren/status/2130393163198255503"
+    },
+    {
+     "name": "Chris Medland",
+     "url": "https://x.com/ChrisMedlandF1/status/2130392825892327678"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/28680795/pexels-photo-28680795.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Philipp Fahlbusch",
+    "credit_url": "https://www.pexels.com/@philipp-fahlbusch-2985340",
+    "pexels_id": 28680795,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-08T20:16:40.930120+00:00"
+  },
+  {
+   "id": "c10401",
+   "headline": "Google lanceert Nano Banana 3 met nauwkeurigere beeldbewerking",
+   "rubriek": "Tech",
+   "lead": "Google heeft dinsdag Nano Banana 3 uitgebracht, een nieuw AI-model voor beeldbewerking. Het model moet het mogelijk maken één onderdeel van een afbeelding aan te passen zonder dat de rest verandert.",
+   "body": "Daarmee pakt Google een bekend probleem van AI-beeldgeneratoren aan: ze veranderen vaak meer dan gevraagd. Gebruikers selecteren een object door erop te tikken, eromheen te tekenen of het te beschrijven. Het model past dan alleen dat element aan. Schaduwen en reflecties passen zich zo nodig automatisch aan. Google brengt het model naar een groter publiek zonder de kosten te verhogen.\n\nNano Banana 3 kan ook transparante achtergronden maken, werkt nauwkeuriger met tekst en kleuren en houdt meerdere afbeeldingen beter consistent. Platte afbeeldingen splitst het op in lagen die je los kunt bewerken. Ontwerpers kunnen exacte hexadecimale kleurcodes en specifieke lettertypen opgeven. Via Google Flow en de API maken ze gelaagde SVG-bestanden met tekst die je kunt aanpassen in plaats van opnieuw te genereren.\n\nGoogle-ceo Sundar Pichai schreef op X dat de uitdaging bij beeldgeneratie niet meer is om iets nieuws te maken. Het gaat erom één klein ding te veranderen zonder de rest kwijt te raken die je goed vond.\n\nOok de Gemini-app kreeg een nieuwe beeldinterface, met herbruikbare eigen stijlen en sjablonen. Gewone gebruikers genereren tot vier afbeeldingen tegelijk, abonnees van Pro en Ultra tot tien. Interfaceontwerper Johnnie Manzari, eerder ontwerper bij Apple, sprak tegenover WIRED over het doel van 'pixel-level control'.\n\nGoogle moet nog terrein goedmaken. Voor de lancering stond OpenAI's GPT Image 2.6 Sunburst bovenaan de ranglijst van Artificial Analysis met 1.266 punten. Microsofts MAI-Image-2.7 haalde 1.214 punten en Googles Nano Banana 2.1 haalde 1.172. Ook FLUX 3.1 van Black Forest Labs scoorde hoger dan het vorige Google-model. Nano Banana 3 stond bij het schrijven nog niet in de ranglijst.\n\nVolgens Yannik Marek, medeoprichter van ComfyUI, worden de meeste beeldmodellen beoordeeld op één mooi plaatje. ComfyUI kijkt vooral of een team er een werkproces omheen kan bouwen.\n\nGoogle rolt Nano Banana 3 wereldwijd uit in Gemini, Search en andere producten. Sommige geavanceerde bewerkfuncties blijven beperkt tot bepaalde toepassingen en abonnementen.",
+   "published_at": "2026-12-08T19:47:15+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130388758197362963"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130392070275674598"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10401.jpg",
+    "credit": "Decrypt",
+    "credit_url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop?utm_source=twitter&utm_medium=social&utm_campaign=auto",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-08T20:16:52.805477+00:00"
+  },
+  {
+   "id": "c10392",
+   "headline": "Communicatiedirecteur Witte Huis Steven Cheung vertrekt begin 2027",
+   "rubriek": "Buitenland",
+   "lead": "Steven Cheung vertrekt aan het begin van 2027 als communicatiedirecteur van het Witte Huis. Hij maakte dinsdag via X bekend dat hij overstapt naar de private sector.",
+   "body": "Cheung schrijft dat hij na twee jaar in het Witte Huis en tien jaar naast president Trump heeft besloten om aan het begin van het nieuwe jaar te vertrekken. Hij wil zich richten op projecten buiten de overheid.\n\nIn zijn bericht noemt hij het een eer om te werken voor wat hij 'de grootste president uit de geschiedenis' noemt. Volgens Cheung komen er de komende twee jaar nog 'vele successen'. Het woord dat bij hem opkomt is dankbaarheid: richting Trump, het team dat Trump om zich heen heeft verzameld en de MAGA-beweging. Zijn afscheid sluit hij af met de woorden dat het nooit 'vaarwel' is, maar 'tot ziens onderweg'.\n\nCheung staat bekend om zijn felle houding tegenover de media. In 2016 begon hij bij Trumps eerste presidentiële campagne als hoofd van het rapid-responseteam. Daarvoor werkte hij in de communicatie van het vechtsportbedrijf UFC. In Trumps eerste regering was hij directeur strategische respons, tot hij in 2018 vertrok. Later werkte hij mee aan de campagne van 2020 en voor de superPAC MAGA Inc. Bij de campagne van 2024 was hij communicatiedirecteur.\n\nZijn vertrek volgt op meer wisselingen in de communicatie van het Witte Huis. Trump maakte vrijdag bekend dat Mike Waltz, nu ambassadeur van de Verenigde Staten bij de VN, per 1 januari de nieuwe persvoorlichter wordt. Die functie is leeg sinds het vertrek van Katie Zacharia in oktober. Zij begon op 12 oktober en vertrok vijf dagen later, na veel kritiek op haar korte optreden.\n\nTrump liet na de verkiezingen van 3 november ook zijn stafchef Susie Wiles vervangen door Stephen Miller, drie dagen na de nederlaag van de Republikeinen.",
+   "published_at": "2026-12-08T19:30:30+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130384543689613455"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130390867634479360"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130391240495800719"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10392.jpg",
+    "credit": "Deadline",
+    "credit_url": "https://deadline.com/2026/12/steven-cheung-to-depart-trump-communications-director-1237244454/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-08T20:17:08.147031+00:00"
+  },
   {
    "id": "c10371",
    "headline": "AZ Onder-19 uitgeschakeld in UEFA Youth League",
@@ -966,6 +1058,38 @@
    "written_at": "2026-12-08T20:00:46.363176+00:00"
   },
   {
+   "id": "c10040",
+   "headline": "Galaxy Digital biedt UBS-vermogensklanten in VS toegang tot crypto-ETP's",
+   "rubriek": "Economie",
+   "lead": "Galaxy Digital biedt in de VS geschikte vermogensklanten van UBS een route om direct gehouden cryptovaluta zoals bitcoin om te zetten in beursgenoteerde spotproducten (ETP's).",
+   "body": "Klanten van de vermogensbeheerdivisie van UBS in de Verenigde Staten die hiervoor in aanmerking komen, kunnen hun cryptovaluta voortaan via Galaxy omzetten in spot-ETP's. Het gaat om crypto die zij zelf direct in bezit hebben, zoals bitcoin.\n\nDe constructie werkt via een lening. Klanten lenen hun crypto, bijvoorbeeld bitcoin, uit aan een dochteronderneming van Galaxy. Als terugbetaling kunnen zij aandelen van een ETP ontvangen.\n\nGalaxy adviseert UBS daarnaast over de strategie rond digitale activa.",
+   "published_at": "2026-12-08T13:22:25+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130291984552071211"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130291910698795060"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130391975585006004"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/9260562/pexels-photo-9260562.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Atlantic Ambience",
+    "credit_url": "https://www.pexels.com/@freestockpro",
+    "pexels_id": 9260562,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-08T20:17:15.943272+00:00"
+  },
+  {
    "id": "c10035",
    "headline": "Ocasio-Cortez kiest voor Amerikaanse Senaat in 2028 en valt af voor presidentschap",
    "rubriek": "Buitenland",
@@ -1812,6 +1936,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-08T19:14:14.330875+00:00"
+  },
+  {
+   "id": "c9819",
+   "headline": "Waterverdrag over Ganges tussen India en Bangladesh verloopt binnen dagen",
+   "rubriek": "Buitenland",
+   "lead": "Het dertig jaar oude verdrag over de verdeling van het Gangeswater tussen India en Bangladesh loopt binnen enkele dagen af. Tientallen miljoenen mensen zijn voor hun watervoorziening afhankelijk van de rivier.",
+   "body": "Het verdrag regelt hoe India en Bangladesh het water van de Ganges met elkaar delen. Die afspraak verloopt nu, en dat zet de toekomstige watervoorziening onder druk. Het gaat om water dat voor tientallen miljoenen mensen van levensbelang is.\n\nOf het verdrag kan worden verlengd of vervangen, is de vraag waar het nu om draait. Nikkei Asia publiceert een opiniestuk met de titel: kunnen India en Bangladesh het Gangesverdrag in leven houden?\n\nHet stuk is geschreven door Brahma Chellaney, hoogleraar strategische studies aan het onafhankelijke Centre for Policy Research in New Delhi en fellow aan de Robert Bosch Academy in Berlijn. Hij is auteur van negen boeken, onder wie \"Water: Asia's New Battleground\". Dat boek won de Bernard Schwartz Book Award.",
+   "published_at": "2026-12-08T08:46:14+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130222407059202178"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130393803915677798"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9819.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/AFP/status/2130222407059202178",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-08T20:17:25.910818+00:00"
   },
   {
    "id": "c9823",
@@ -17508,146 +17660,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T17:27:57.733951+00:00"
-  },
-  {
-   "id": "c6264",
-   "headline": "Hack reserveringssystemen restaurants treft door heel Nederland ook Librije",
-   "rubriek": "Tech",
-   "lead": "Hackers hebben reserveringssystemen van restaurants in heel Nederland gekraakt, onder meer dat van De Librije in Zwolle. Klanten krijgen valse WhatsApp-berichten met het verzoek een aanbetaling te doen.",
-   "body": "Wie een tafel wil reserveren, krijgt via WhatsApp een bericht dat hij moet betalen om de reservering te bevestigen. Die berichten zijn vals. Restaurants waarschuwen hun gasten daarom om niet in te gaan op zulke verzoeken.\n\nHet lijkt te gaan om het systeem Zenchef. Dat platform beheert boekingen voor veel restaurants via verschillende systemen, waaronder Guestplan, MeetFrank, Tebi en Formitable. Guestplan zegt op zijn website dat de oorzaak bij Zenchef ligt. \"Uit ons onderzoek blijkt dat de reserveringsgegevens die zijn gebruikt in de berichten van Zenchef afkomstig zijn\", schrijft het bedrijf. Zenchef zelf was nog niet bereikbaar voor commentaar.\n\nDe Librije in Zwolle werkt inmiddels met een ander reserveringssysteem. Het restaurant laat via Instagram Stories weten dat er sprake was van ongewenste toegang tot het voormalige systeem. \"We nemen dit zeer serieus en werken hard aan een veilige oplossing\", schrijft het. Gasten moeten volgens De Librije niet reageren op berichten die uit naam van het restaurant worden verstuurd.\n\nOok Boutique Hotel Eemland is getroffen en waarschuwt op Instagram voor de valse WhatsApp-berichten. Daarnaast zijn verschillende Brabantse restaurants slachtoffer. Het Eindhovense KetelHuis stuurt zijn klanten een waarschuwing per mail.\n\nHoeveel restaurants zijn getroffen, is nog niet duidelijk. Ook is nog niet zeker hoeveel geld er is buitgemaakt. Volgens de website van Zenchef gebruiken wereldwijd meer dan 36.000 restaurants zijn reserveringssystemen.",
-   "published_at": "2026-12-02T09:16:18+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128055647442817026"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128062087876272326"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6264.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/economie/6418502/grote-hack-bij-reserveringssystemen-restaurants-onder-meer-librije-getroffen.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T09:54:08.519060+00:00"
-  },
-  {
-   "id": "c6255",
-   "headline": "Israëlische troepen ontruimen vier illegale buitenposten op de Westelijke Jordaanoever",
-   "rubriek": "Buitenland",
-   "lead": "Israëlische troepen hebben vier van de zes illegale buitenposten op de Westelijke Jordaanoever ontruimd. Daarbij werden dertien mensen aangehouden.",
-   "body": "Israëlische veiligheidstroepen deden een inval in een groep Joodse nederzettingsposten op de Westelijke Jordaanoever. Vier van de zes illegale buitenposten zijn inmiddels ontruimd. Dertien mensen werden bij de actie aangehouden.\n\nVolgens Israël zelf zijn de buitenposten brandhaarden van het toenemende geweld tegen Palestijnen in het gebied. Dat geweld neemt op de hele Westelijke Jordaanoever toe, zegt het land.",
-   "published_at": "2026-12-02T09:15:09+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2128055359013023945"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128059138823368753"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/18326146/pexels-photo-18326146.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Clément Proust",
-    "credit_url": "https://www.pexels.com/@clement-proust-363898785",
-    "pexels_id": 18326146,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T09:54:12.287818+00:00"
-  },
-  {
-   "id": "c6242",
-   "headline": "Eisenkot zet belangrijke stap bij vorming van nieuwe Israëlische regering",
-   "rubriek": "Buitenland",
-   "lead": "Gadi Eisenkot heeft een coalitiedeal gesloten met de voormalige premiers Naftali Bennett en Yair Lapid, zegt zijn partij Yashar. Daarmee komt een regering zonder Benjamin Netanyahu dichterbij.",
-   "body": "Eisenkot, voormalig topmilitair en politiek rivaal van premier Netanyahu, wil snel een regering aan het parlement voorleggen. \"Mijn partners en ik zijn van plan snel een regering te presenteren aan het parlement, zodat die haar kan goedkeuren\", liet hij weten. Volgens Eisenkot is zijn blok voorbereid en op elkaar afgestemd voor de volgende, belangrijkste fase: het vormen van de 38e regering van Israël.\n\nEisenkot mocht als eerste proberen een coalitie te smeden na de parlementsverkiezingen van oktober. Dat was een uitdaging, want geen van de politieke blokken had een meerderheid gekregen.\n\nBennett krijgt naar verwachting het ministerie van Financiën, schrijft Haaretz. Buitenlandse Zaken gaat vermoedelijk naar Lapid. Als het Eisenkot lukt een regering te vormen, kan dat het einde betekenen van het premierschap van Netanyahu. Die opperde eerder een regering van nationale eenheid met een roterend premierschap, maar daar is geen deal over gesloten.\n\nEisenkot heeft tot 6 december de tijd om een coalitie rond te krijgen. Verlenging van die deadline is mogelijk. De vier partijen die tot het zogenoemde anti-Netanyahublok worden gerekend, waaronder Yashar van Eisenkot en B'Yachad van Bennett en Lapid, hebben samen 48 van de 120 zetels. Met de twee andere partijen in dat blok sloot Eisenkot eerder al overeenkomsten.\n\nEen parlementaire meerderheid heeft hij daarmee nog niet. Daarvoor is steun van andere partijen nodig. Ook kan een minderheidsregering worden gevormd.",
-   "published_at": "2026-12-02T09:05:19+00:00",
-   "sources": [
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2128052882050027751"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2128071518542553295"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6242.jpg",
-    "credit": "RD.nl (Reformatorisch Dagblad)",
-    "credit_url": "https://www.rd.nl/artikel/eisenkot-zet-belangrijke-stap-richting-nieuwe-regering-israel-1",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T10:40:55.990330+00:00"
-  },
-  {
-   "id": "c6229",
-   "headline": "Tankers in Straat van Hormuz getroffen door mijnen en aanvallen, ook LNG-tanker geraakt",
-   "rubriek": "Buitenland",
-   "lead": "Meerdere tankers in de Straat van Hormuz zijn volgens Iran in brand gevlogen nadat ze op mijnen botsten. Later meldde UKMTO een nieuwe aanval op een LNG-tanker in dezelfde vaarroute.",
-   "body": "Iran meldt dat sinds gisteren meerdere tankers in brand zijn geraakt in de Straat van Hormuz. Volgens het land voeren de schepen op mijnen in het water.\n\nOp de dag erna kwam er een nieuwe melding. Een LNG-tanker die door de Straat van Hormuz voer, is aangevallen, zo laat UKMTO weten. Dat is de Britse organisatie die incidenten op zee in de regio bijhoudt.\n\nDe aanvallen hebben de gasexport uit Qatar niet stilgelegd. Het land exporteert ondanks de recente incidenten nog ongeveer de helft van het niveau van voor de oorlog.",
-   "published_at": "2026-12-02T08:39:00+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2128046261211152625"
-    },
-    {
-     "name": "Stephen Stapczynski",
-     "url": "https://x.com/SStapczynski/status/2128118258100560205"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6229.jpg",
-    "credit": "Stephen Stapczynski",
-    "credit_url": "https://x.com/SStapczynski/status/2128118258100560205",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T13:48:15.041642+00:00"
-  },
-  {
-   "id": "c6222",
-   "headline": "Aandeel Berkeley keldert 30 procent na winstwaarschuwing huizenbouwer",
-   "rubriek": "Economie",
-   "lead": "Het aandeel van de Britse huizenbouwer Berkeley zakt met ongeveer 30 procent na een winstwaarschuwing. Het bedrijf is de nieuwste huizenbouwer die moet melden dat de winst tegenvalt.",
-   "body": "Beleggers reageerden fel op het nieuws van Berkeley. Het bedrijf waarschuwt voor lagere winst en ziet zijn beurskoers in één klap met bijna een derde dalen.\n\nBerkeley is niet de eerste Britse huizenbouwer die met slecht nieuws komt. Eerder waarschuwden al meer bedrijven in de sector voor tegenvallende resultaten.\n\nDe koersval volgt op enkele zware dagen voor de Britse huizenbouwers op de beurt. De aandelen in de sector stevenen af op een van de slechtste jaren in tientallen jaren. Dat laat zien wat een verzwakkende woningmarkt voor de bedrijven betekent.",
-   "published_at": "2026-12-02T08:27:03+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2128043252792078530"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128066720522776605"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/14128509/pexels-photo-14128509.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Jan van der Wolf",
-    "credit_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
-    "pexels_id": 14128509,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T10:24:58.912877+00:00"
   }
  ]
 }
