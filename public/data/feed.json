@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T18:20:24.585878+00:00",
+ "generated": "2026-12-08T18:36:22.943011+00:00",
  "news": [
+  {
+   "id": "c10300",
+   "headline_nl": "Canva zet AI-assistent Cora in om gebruikers te trekken na groeivertraging",
+   "summary_nl": "Canva hoopt met zijn AI-assistent Cora meer gebruikers te trekken, na een vertraging in de groei. Het gaat om een productupdate.",
+   "rubriek": "Tech",
+   "score": 2.95,
+   "verified_at": "2026-12-08T18:36:22.943011+00:00",
+   "posted_at": "2026-12-08T18:09:05+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2130364055307137132"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130366827553259843"
+    }
+   ]
+  },
   {
    "id": "c10265",
    "headline_nl": "SEC wil crypto-regels versoepelen; richtlijn voor cryptolening mogelijk voor de feestdagen",
@@ -350,6 +369,33 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2130355809288949952"
+    }
+   ]
+  },
+  {
+   "id": "c10080",
+   "headline_nl": "Huis stemt over noodbegroting tot 19 maart; shutdown dreigt vrijdag",
+   "summary_nl": "Het Huis van Afgevaardigden behandelt een tijdelijke financieringswet die op 19 maart afloopt. Zonder akkoord dreigt vrijdag een overheidsshutdown, terwijl Johnson en Thune botsen over het pakket.",
+   "rubriek": "Buitenland",
+   "score": 6.05,
+   "verified_at": "2026-12-08T18:36:22.943011+00:00",
+   "posted_at": "2026-12-08T14:17:55+00:00",
+   "sources": [
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2130305878754578843"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2130351734878843213"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2130353084992041469"
+    },
+    {
+     "name": "Manu Raju",
+     "url": "https://x.com/mkraju/status/2130366153214271547"
     }
    ]
   },
@@ -1101,6 +1147,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2130338274921116098"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130366507695620121"
     }
    ]
   },
@@ -3358,52 +3408,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2129922790262190242"
-    }
-   ]
-  },
-  {
-   "id": "c9049",
-   "headline_nl": "Bus raast in Turkije van helling af, schokkende beelden",
-   "summary_nl": "Beelden tonen een bus die met hoge snelheid van een helling afraast in Turkije. Over slachtoffers en de oorzaak is op dit moment nog weinig bekend.",
-   "rubriek": "Buitenland",
-   "score": 5.25,
-   "verified_at": "2026-12-07T14:05:19.097265+00:00",
-   "posted_at": "2026-12-07T12:23:03+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129914584588812675"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129938119445078078"
-    }
-   ]
-  },
-  {
-   "id": "c9050",
-   "headline_nl": "Waterstofbrand Maasvlakte gedoofd; mogelijk miljoenenschade voor havenbedrijven",
-   "summary_nl": "De brand in de waterstofleiding op de Maasvlakte is gedoofd. Havenbedrijven kunnen mogelijk miljoenen euro's schade lijden.",
-   "rubriek": "Binnenland",
-   "score": 6.1,
-   "verified_at": "2026-12-07T13:01:51.203193+00:00",
-   "posted_at": "2026-12-07T12:11:32+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129911686505070904"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2129918636814938348"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129938121340956857"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2129956388969357385"
     }
    ]
   }
