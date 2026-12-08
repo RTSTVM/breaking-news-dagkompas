@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:58:41.717867+00:00",
+ "generated": "2026-12-08T00:13:42.356360+00:00",
  "news": [
   {
    "id": "c9533",
@@ -17,6 +17,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130084995159015586"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130087500760731854"
     }
    ]
   },
@@ -151,6 +155,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130077511832727980"
+    }
+   ]
+  },
+  {
+   "id": "c9436",
+   "headline_nl": "Trump reikt Kennedy Center Honors-medailles uit",
+   "summary_nl": "President Trump was aanwezig bij een ceremonie waarin medailles van de Kennedy Center Honors werden uitgereikt. CNBC deelde beelden van het evenement.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-08T00:13:42.356360+00:00",
+   "posted_at": "2026-12-07T20:23:41+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130035541848781294"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2130086253584343053"
     }
    ]
   },
@@ -3365,29 +3388,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130028562187186687"
-    }
-   ]
-  },
-  {
-   "id": "c8628",
-   "headline_nl": "Adama Barrow wint presidentsverkiezingen in Gambia voor derde termijn",
-   "summary_nl": "De zittende president Adama Barrow heeft de verkiezingen in Gambia gewonnen en gaat voor een derde termijn. Kiezers kozen voor een bekende kandidaat om werkloosheid en de hoge levensduurte aan te pakken.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-06T22:45:03+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2129708726206464310"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2129818203480363169"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2129913816330961104"
     }
    ]
   }
