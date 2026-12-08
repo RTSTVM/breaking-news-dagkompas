@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T07:40:28.455913+00:00",
+ "generated": "2026-12-08T07:56:06.299819+00:00",
  "news": [
   {
    "id": "c9747",
@@ -17,6 +17,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130201141090607200"
+    }
+   ]
+  },
+  {
+   "id": "c9735",
+   "headline_nl": "Wayne Rooney wint I'm A Celebrity… Get Me Out Of Here!",
+   "summary_nl": "Voormalig voetballer Wayne Rooney is uitgeroepen tot winnaar van I'm A Celebrity… Get Me Out Of Here! Hij ontving de titel 'King of the Jungle'.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.0,
+   "verified_at": "2026-12-08T07:56:06.299819+00:00",
+   "posted_at": "2026-12-08T07:00:09+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130195711668916412"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130204722531381602"
     }
    ]
   },
@@ -41,8 +60,8 @@
   },
   {
    "id": "c9682",
-   "headline_nl": "Kettingbotsing met tien voertuigen op A28 bij Hattemerbroek; file van twee uur",
-   "summary_nl": "Op de A28 bij Hattemerbroek heeft een kettingbotsing met naar schatting tien voertuigen geleid tot een enorme file. Automobilisten richting Amersfoort kunnen tot twee uur vertraging oplopen.",
+   "headline_nl": "Rijstroken A28 bij Hattemerbroek weer vrij; file door kettingbotsing neemt af",
+   "summary_nl": "De rijstroken op de A28 bij knooppunt Hattemerbroek zijn weer vrijgegeven. De vertraging richting Amersfoort, die was opgelopen tot 170 minuten, neemt nu af.",
    "rubriek": "Binnenland",
    "score": 4.5,
    "verified_at": "2026-12-08T06:53:48.458975+00:00",
@@ -3349,29 +3368,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2130051207813091395"
-    }
-   ]
-  },
-  {
-   "id": "c8733",
-   "headline_nl": "KNMI geeft code geel voor plaatselijk dichte mist in het noorden",
-   "summary_nl": "In de noordelijke helft van Nederland komt deze ochtend plaatselijk dichte mist voor. Het KNMI heeft daarvoor code geel afgegeven en weggebruikers worden gewaarschuwd hun snelheid aan te passen.",
-   "rubriek": "Binnenland",
-   "score": 6.5,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T05:26:35+00:00",
-   "sources": [
-    {
-     "name": "Rijkswaterstaat Verkeersinformatie",
-     "url": "https://x.com/RWSverkeersinfo/status/2129813672398651529"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2129810441136447843"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129809776875811016"
     }
    ]
   }

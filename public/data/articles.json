@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T07:52:51.212363+00:00",
+ "generated": "2026-12-08T07:58:19.919259+00:00",
  "articles": [
   {
    "id": "c9747",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-08T07:42:27.640806+00:00"
+  },
+  {
+   "id": "c9735",
+   "headline": "Wayne Rooney wint I'm A Celebrity… Get Me Out Of Here!",
+   "rubriek": "Cultuur en leven",
+   "lead": "Wayne Rooney heeft het Britse realityprogramma I'm A Celebrity… Get Me Out Of Here! gewonnen. De oud-voetballer werd maandag door het stemmende publiek uitgeroepen tot 'King of the Jungle'.",
+   "body": "De voormalig international van Engeland, die honderdtwintig interlands speelde, werd samen met andere bekende gezichten in de Australische jungle gedropt. Daar moesten de deelnemers verschillende opdrachten en spellen uitvoeren. Kijkers bepalen wie mag blijven. De winnaar mag zich King of the Jungle noemen.\n\nRooney reageerde dankbaar. 'Ik ben iedereen die op mij heeft gestemd, en al mijn kampgenoten, zo dankbaar', zei hij. 'Dit is een van de meest geweldige ervaringen van mijn leven geweest.'\n\nMet zijn winst doet Rooney het beter dan zijn vrouw Coleen. Zij werd in de editie van 2024 tweede. Hij is bovendien niet de eerste voetballer die het programma won. Eerder lukte dat ook voetbalster Jill Scott en voetbalcoach Harry Redknapp.\n\nWekenlang kreeg Rooney niets mee van de buitenwereld. Bij zijn oude club Manchester United gebeurde in die tijd veel. De club stelde Mauricio Pochettino aan als nieuwe manager. Die verloor zijn eerste drie duels op rij, waardoor de laatste plek in de Premier League dreigde.\n\nWoedende fans hielden daarna de spelersbus tegen. United won vervolgens van Coventry City en maakte daarmee een einde aan een reeks van elf wedstrijden zonder zege. Ook ontsloeg de club directeur voetbalzaken Jason Wilcox. United staat op de negentiende plek in de Premier League.",
+   "published_at": "2026-12-08T07:00:09+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130195711668916412"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130204722531381602"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9735.jpg",
+    "credit": "AD Sportwereld",
+    "credit_url": "https://www.ad.nl/voetbal/wayne-rooney-de-king-of-the-jungle-als-winnaar-van-im-a-celebrity-get-me-out-of-here~a71bf077/?slug_rd=1",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-08T07:58:19.909148+00:00"
   },
   {
    "id": "c9703",
@@ -17620,34 +17648,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T15:50:28.235883+00:00"
-  },
-  {
-   "id": "c5612",
-   "headline": "Nvidia en Cerebras werken samen; aandeel Cerebras stijgt 19 procent",
-   "rubriek": "Tech",
-   "lead": "Nvidia en chipbouwer Cerebras starten een meerjarige samenwerking om AI-agents sneller te maken. Het aandeel Cerebras schoot daarop dinsdag ruim 19 procent omhoog.",
-   "body": "De twee bedrijven richten zich op ontwikkelaars en op de inferencemarkt, waar getrainde AI-modellen daadwerkelijk worden gebruikt. Het doel is agentachtig werk binnen AI-systemen te versnellen, zodat agents productiever zijn en sneller reageren. Nvidia en Cerebras zijn eigenlijk concurrenten.\n\nIn de eerste stap neemt Nvidia het verwerken van prompts voor zijn rekening. Het systeem gebruikt daarvoor GB300 NVL72-systemen. Cerebras genereert de tokens met zijn CS-3-systemen. Nvidia's opensourcesoftware Dynamo coördineert dat proces. Datacenterbeheerders kunnen de grafische processors van Nvidia volgens een gezamenlijk persbericht flexibel inzetten, afhankelijk van de vraag.\n\nDe gecombineerde oplossing komt dit jaar beschikbaar via Cerebras Cloud en wordt al in datacenters ingezet. Cerebras wil volgend jaar Nvidia's Vera Rubin-chips en zijn eigen CS-4- en CS-5-systemen in het ontwerp opnemen. Het bedrijf onderzoekt ook koppelingen met andere Nvidia-infrastructuur.\n\n\"Agents drijven de vraag naar snellere en nieuwe inferencetaken op\", zegt Ian Buck, vicepresident hyperscale en high-performance computing bij Nvidia. Volgens hem biedt de oplossing inferentie met lange context en extreem lage vertraging, wat de kansen voor agentdiensten vergroot. Cerebras-medeoprichter en technisch directeur Sean Lie stelt dat elke nieuwe generatie modellen de vorm van inference verandert. Volgens hem profiteert het hele ecosysteem als ontwikkelaars beide architecturen in hetzelfde systeem kunnen inzetten.\n\nIn het persbericht noemen de bedrijven mogelijke toepassingen in wetenschappelijk onderzoek, e-commerce en retail, financieel onderzoek en softwareontwikkeling.\n\nHet aandeel Nvidia won dinsdag zo'n 3 procent. Die dag begon ook de conferentie GTC DC van het bedrijf, waar Buck de keynote zou geven. Cerebras maakte vorige maand een clouddeal met Microsoft bekend, naast bestaande afspraken met onder meer Amazon en Oracle. Het bedrijf ging in mei van dit jaar naar de beurs. De koers zakte de afgelopen weken onder de beursintroductieprijs.",
-   "published_at": "2026-12-01T15:30:00+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2127787306795090250"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127832523950465054"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5612.png",
-    "credit": "Decrypt",
-    "credit_url": "https://x.com/DecryptMedia/status/2127787306795090250",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T18:44:20.959460+00:00"
   }
  ]
 }
