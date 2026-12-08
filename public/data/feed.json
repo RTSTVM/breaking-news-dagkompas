@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T09:45:11.152215+00:00",
+ "generated": "2026-12-08T10:00:47.866850+00:00",
  "news": [
   {
    "id": "c9834",
@@ -78,6 +78,25 @@
    ]
   },
   {
+   "id": "c9752",
+   "headline_nl": "Banksy onthult muurschildering bij Downing Street ter ere van Michael Caine",
+   "summary_nl": "Op Whitehall, dicht bij Downing Street, is een nieuw werk van Banksy verschenen. Het eerbetoon aan de overleden acteur heeft de kunstenaar zelf via zijn sociale media bevestigd.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.6,
+   "verified_at": "2026-12-08T10:00:47.866850+00:00",
+   "posted_at": "2026-12-08T07:21:50+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130201169393778825"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130239946338279468"
+    }
+   ]
+  },
+  {
    "id": "c9747",
    "headline_nl": "Amerikaanse staatsrente nauwelijks bewogen; markt let op mogelijke Fed-verhoging",
    "summary_nl": "De Amerikaanse staatsrentes bewogen nauwelijks, terwijl beleggers de koers van de Federal Reserve afwegen. Ze houden rekening met een renteverhoging die verder reikt dan verwacht.",
@@ -135,6 +154,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2130234273735021003"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2130239884501700819"
     }
    ]
   },
@@ -1592,8 +1615,8 @@
   },
   {
    "id": "c9184",
-   "headline_nl": "Rechtszaak Overasselt van start in Arnhem; 34 verdachten komen voor de rechter",
-   "summary_nl": "De rechtszaak rond Overasselt is begonnen in Arnhem. Volgens NU.nl verschijnen 34 verdachten voor de rechter, eerder werd gemeld dat het om de eerste elf ging.",
+   "headline_nl": "Rechtszaak Overasselt van start in Arnhem; OM heeft nog maanden nodig",
+   "summary_nl": "De rechtszaak rond Overasselt is in Arnhem begonnen met 34 verdachten. Tijdens de start werd ook het huis van Jan G. doorzocht, en het OM heeft nog maanden nodig voor het onderzoek.",
    "rubriek": "Binnenland",
    "score": 4.2,
    "verified_at": "2026-12-07T15:54:47.895792+00:00",
@@ -3361,33 +3384,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2130023929246859272"
-    }
-   ]
-  },
-  {
-   "id": "c8650",
-   "headline_nl": "Nieuwe peiling: Franse kandidaat Lisnard kan in tweede ronde gelijk staan met Le Pen",
-   "summary_nl": "Een nieuwe peiling laat zien dat de Franse presidentskandidaat David Lisnard in de tweede ronde even sterk zou kunnen zijn als Marine Le Pen. Lisnard is burgemeester van Cannes.",
-   "rubriek": "Buitenland",
-   "score": 4.5,
-   "verified_at": "2026-12-07T09:55:40.679635+00:00",
-   "posted_at": "2026-12-07T06:29:31+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2129839545906868544"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2129825614865617089"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129873591705489748"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2129998188828598652"
     }
    ]
   }
