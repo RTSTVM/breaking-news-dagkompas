@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-08T13:17:33.286952+00:00",
+ "generated": "2026-12-08T13:24:35.317629+00:00",
  "videos": [
+  {
+   "date": "2026-12-08",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c9477",
+   "headline_nl": "Nvidia-jurist: 'Ik weet niet wat Jensen dacht' over meenemen apparaten naar China",
+   "rubriek": "Tech",
+   "duration_s": 35,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_4_132427.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_4_132427.jpg",
+   "produced_at": "2026-12-08T13:24:35.317487+00:00"
+  },
+  {
+   "date": "2026-12-08",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c9185",
+   "headline_nl": "Nederland steunt Oekraïne met 380 miljoen dollar militaire hulp via NAVO-lijst",
+   "rubriek": "Buitenland",
+   "duration_s": 36,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_3_132200.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_3_132200.jpg",
+   "produced_at": "2026-12-08T13:22:06.464918+00:00"
+  },
   {
    "date": "2026-12-08",
    "position": 2,
@@ -696,30 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_4_104233.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_4_104233.jpg",
    "produced_at": "2026-11-26T10:42:38.905438+00:00"
-  },
-  {
-   "date": "2026-11-26",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c1770",
-   "headline_nl": "Nvidia stopt levering van chips aan Zuidoost-Azië",
-   "rubriek": "Economie",
-   "duration_s": 39,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_3_092008.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_3_092008.jpg",
-   "produced_at": "2026-11-26T09:20:13.848212+00:00"
-  },
-  {
-   "date": "2026-11-26",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c1752",
-   "headline_nl": "Israël bevestigt dood Hamas-functionaris Khaled Abu Nada bij luchtaanval in Deir al-Balah",
-   "rubriek": "Buitenland",
-   "duration_s": 37,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_2_091702.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-26/item_2_091702.jpg",
-   "produced_at": "2026-11-26T09:17:08.020749+00:00"
   }
  ],
  "show": {

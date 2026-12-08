@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:07:10.141493+00:00",
+ "generated": "2026-12-08T13:22:37.581287+00:00",
  "news": [
   {
    "id": "c9983",
@@ -36,6 +36,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130279150875210097"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130287899329360089"
     }
    ]
   },
@@ -299,6 +303,25 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2130248415858819501"
+    }
+   ]
+  },
+  {
+   "id": "c9873",
+   "headline_nl": "Cindy Crawford wil niet praten over dood van zoon: 'Het gaat niet goed met me'",
+   "summary_nl": "Cindy Crawford wil geen vragen beantwoorden over de dood van haar zoon. Ze laat weten dat het niet goed met haar gaat.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-08T13:22:37.581287+00:00",
+   "posted_at": "2026-12-08T09:57:06+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130240242678415727"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130286321360891911"
     }
    ]
   },
@@ -3321,25 +3344,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2129901951089348908"
-    }
-   ]
-  },
-  {
-   "id": "c8936",
-   "headline_nl": "Geen dubbele energiebelasting op thuisbatterijen in 2027",
-   "summary_nl": "Eigenaars van thuisbatterijen hoeven in 2027 geen dubbele energiebelasting te betalen. Dat is goed nieuws voor deze huishoudens.",
-   "rubriek": "Binnenland",
-   "score": 5.15,
-   "verified_at": "2026-12-07T11:27:37.300534+00:00",
-   "posted_at": "2026-12-07T09:47:03+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2129875326398599264"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129883622693904518"
     }
    ]
   }
