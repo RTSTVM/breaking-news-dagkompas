@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-08T06:38:05.796601+00:00",
+ "generated": "2026-12-08T06:53:48.458975+00:00",
  "news": [
+  {
+   "id": "c9682",
+   "headline_nl": "Kettingbotsing met tien voertuigen op A28 bij Hattemerbroek; file van twee uur",
+   "summary_nl": "Op de A28 bij Hattemerbroek heeft een kettingbotsing met naar schatting tien voertuigen geleid tot een enorme file. Automobilisten richting Amersfoort kunnen tot twee uur vertraging oplopen.",
+   "rubriek": "Binnenland",
+   "score": 4.5,
+   "verified_at": "2026-12-08T06:53:48.458975+00:00",
+   "posted_at": "2026-12-08T05:22:55+00:00",
+   "sources": [
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2130171244050030609"
+    },
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2130177335559389671"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130189099571007984"
+    }
+   ]
+  },
   {
    "id": "c9668",
    "headline_nl": "34 jaar cel voor man die een van de grootste branden in Californië stichtte",
@@ -301,6 +324,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130095927373312264"
+    }
+   ]
+  },
+  {
+   "id": "c9530",
+   "headline_nl": "Oud-deelnemer WK-darts (51) plotseling overleden",
+   "summary_nl": "Een voormalig deelnemer aan het WK darts is op 51-jarige leeftijd onverwacht overleden. Verdere details zijn nog niet bekend.",
+   "rubriek": "Sport",
+   "score": 4.25,
+   "verified_at": "2026-12-08T06:53:48.458975+00:00",
+   "posted_at": "2026-12-07T23:05:38+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130076295195447625"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2130191445541679589"
     }
    ]
   },
@@ -3354,56 +3396,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2129926918426288187"
-    }
-   ]
-  },
-  {
-   "id": "c8651",
-   "headline_nl": "Brand Maasvlakte onder controle; Shell stopt met affakkelen, hulpdiensten vertrekken",
-   "summary_nl": "De brand op de Maasvlakte is onder controle en de N15 is weer open voor verkeer. Shell stopt met affakkelen en de hulpdiensten vertrekken van het terrein.",
-   "rubriek": "Binnenland",
-   "score": 6.05,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T04:12:06+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2129843126244163843"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2129828781254742154"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2129815387974021208"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2129791034875933023"
-    }
-   ]
-  },
-  {
-   "id": "c8663",
-   "headline_nl": "Pakistan beschuldigt Indiase inlichtingendienst van dodelijke aanval op kopermijn",
-   "summary_nl": "De Pakistaanse regering wijt een dodelijke aanval op een kopermijn aan de Indiase geheime dienst. Het bericht bevat verder weinig details.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T04:05:09+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2129826702226292850"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129811932420940212"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129789282470486163"
     }
    ]
   }
