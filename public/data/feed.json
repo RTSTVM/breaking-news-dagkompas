@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T16:30:03.975450+00:00",
+ "generated": "2026-12-08T16:46:01.783982+00:00",
  "news": [
+  {
+   "id": "c10192",
+   "headline_nl": "Comicschrijver Frank Miller overleden op 69-jarige leeftijd",
+   "summary_nl": "Frank Miller, de stripmaker achter Batman: The Dark Knight Returns, Sin City en 300, is op 69-jarige leeftijd overleden. Zijn werk heeft de comic- en filmwereld sterk beïnvloed.",
+   "rubriek": "Cultuur en leven",
+   "score": 5.35,
+   "verified_at": "2026-12-08T16:46:01.783982+00:00",
+   "posted_at": "2026-12-08T16:00:48+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130331769472008558"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130339059700728023"
+    }
+   ]
+  },
   {
    "id": "c10165",
    "headline_nl": "SEC stelt nieuwe regels voor tokenized effecten en crypto-activa voor",
@@ -580,6 +599,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130266159958110303"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130336223847711218"
     }
    ]
   },
@@ -737,6 +760,29 @@
    ]
   },
   {
+   "id": "c9837",
+   "headline_nl": "Mamdani wil ruim 8 miljard dollar extra belasting voor rijkste New Yorkers",
+   "summary_nl": "New Yorks burgemeester Zohran Mamdani pleit voor meer dan 8 miljard dollar per jaar aan nieuwe belastingen op de hoogste inkomens en winstgevendste bedrijven. Het voorstel zal naar verwachting voor veel discussie zorgen.",
+   "rubriek": "Buitenland",
+   "score": 5.3,
+   "verified_at": "2026-12-08T16:46:01.783982+00:00",
+   "posted_at": "2026-12-08T09:05:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130227140993974535"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130248547404566819"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130338274921116098"
+    }
+   ]
+  },
+  {
    "id": "c9838",
    "headline_nl": "Winst wereldwijde luchtvaart volgend jaar naar verwachting met ruim een derde omlaag",
    "summary_nl": "Volgens een prognose zal de winst van de wereldwijde luchtvaartsector volgend jaar met meer dan een derde dalen door sterk stijgende brandstofkosten. De marges komen onder druk te staan, terwijl de vraag naar reizen blijft groeien.",
@@ -853,8 +899,8 @@
   },
   {
    "id": "c9775",
-   "headline_nl": "Kenia gaat in beroep tegen rechterlijk verbod op medische samenwerking met VS",
-   "summary_nl": "Kenia's minister van Volksgezondheid laat weten dat de regering in beroep gaat tegen de uitspraak van het Hooggerechtshof. Hiv-, tbc- en malariabehandelingen blijven volgens hem gewoon doorgaan.",
+   "headline_nl": "Hooggerechtshof Kenia vernietigt gezondheidsdeal met VS van 208 miljard shilling",
+   "summary_nl": "Het Hooggerechtshof heeft de gezondheidsovereenkomst tussen Kenia en de VS van 208 miljard shilling nietig verklaard vanwege gebrek aan publieke inspraak. Het eerder aangekondigde beroep van de overheid staat hier los van.",
    "rubriek": "Buitenland",
    "score": 4.55,
    "verified_at": "2026-12-08T09:29:38.562483+00:00",
@@ -1154,6 +1200,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2130315129837523359"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2130335478943461518"
     }
    ]
   },
@@ -3346,52 +3396,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2129963791634817131"
-    }
-   ]
-  },
-  {
-   "id": "c8989",
-   "headline_nl": "Oranje Leeuwinnen sluiten 2026 af als nummer negen op FIFA-ranglijst",
-   "summary_nl": "Het Nederlands vrouwenvoetbalelftal sluit 2026 af als nummer negen van de FIFA-wereldranglijst. Eerder stegen de Oranjevrouwen na hun plaatsing voor het WK.",
-   "rubriek": "Sport",
-   "score": 4.3,
-   "verified_at": "2026-12-07T11:44:41.174748+00:00",
-   "posted_at": "2026-12-07T10:56:33+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129892815639306750"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129901045770068064"
-    }
-   ]
-  },
-  {
-   "id": "c8987",
-   "headline_nl": "Thom Haye aangevallen in spelerstunnel na Indonesische competitiewedstrijd",
-   "summary_nl": "Oud-Eredivisiespeler Thom Haye is in de spelerstunnel neergeslagen na het duel Persebaya - Persib Bandung, dat met 1-3 eindigde. Meerdere spelers werden na afloop aangevallen.",
-   "rubriek": "Sport",
-   "score": 4.35,
-   "verified_at": "2026-12-07T11:27:37.300534+00:00",
-   "posted_at": "2026-12-07T10:51:55+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129896489044394447"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129891648192586042"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2129894385777099163"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2129905567863029960"
     }
    ]
   }
