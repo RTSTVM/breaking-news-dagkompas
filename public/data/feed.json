@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:50:33.658215+00:00",
+ "generated": "2026-12-08T05:05:34.281011+00:00",
  "news": [
   {
    "id": "c9633",
@@ -40,6 +40,29 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2130144376894677462"
+    }
+   ]
+  },
+  {
+   "id": "c9628",
+   "headline_nl": "Chinese export stijgt met een derde ondanks Europese en Amerikaanse druk",
+   "summary_nl": "De Chinese export is met ongeveer een derde gegroeid, ondanks tegenwerking uit de EU en de VS. De groei versterkt de zorgen over handelsonevenwicht met het Westen.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-08T05:05:34.281011+00:00",
+   "posted_at": "2026-12-08T03:26:48+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130142021381660938"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2130149330258366503"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130159223426142491"
     }
    ]
   },
@@ -3377,25 +3400,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130014511398584493"
-    }
-   ]
-  },
-  {
-   "id": "c8869",
-   "headline_nl": "Twee hulpverleners met Ebola-spullen doodgeschoten in Congo",
-   "summary_nl": "Twee mannen die hulpgoederen voor de Ebola-bestrijding vervoerden, zijn gedood bij een gewapende aanval in Congo. WHO-topman Tedros waarschuwt dat geweld de inperking van het virus belemmert.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-07T10:11:15.004224+00:00",
-   "posted_at": "2026-12-07T02:55:00+00:00",
-   "sources": [
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2129771631509754064"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129877366264541529"
     }
    ]
   }
