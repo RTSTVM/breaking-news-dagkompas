@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T01:30:42.560133+00:00",
+ "generated": "2026-12-08T01:46:00.779287+00:00",
  "news": [
   {
    "id": "c9542",
@@ -22,8 +22,8 @@
   },
   {
    "id": "c9533",
-   "headline_nl": "Nvidia-topjurist ondervraagd door Congresleden; vragen over exportnaleving blijven",
-   "summary_nl": "Tijdens een besloten briefing voor leden van het Huis van Afgevaardigden bleef de topjurist van Nvidia antwoord schuldig op vragen over exportcontrole. Die vragen gaan over het schandaal dat leidde tot het ontslag van Jensen Huang.",
+   "headline_nl": "Nvidia blokkeerde deals met Super Micro vanwege zorgen over eindgebruikers",
+   "summary_nl": "Volgens de getuigenis van Nvidia's topjurist blokkeerde het bedrijf meerdere verkoopdeals met serverbouwer Super Micro. De zorgen betroffen wie de uiteindelijke gebruikers van de chips zouden zijn. De ondervraging door het Congres loopt door.",
    "rubriek": "Tech",
    "score": 4.95,
    "verified_at": "2026-12-07T23:43:16.958414+00:00",
@@ -44,6 +44,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130095927373312264"
+    }
+   ]
+  },
+  {
+   "id": "c9505",
+   "headline_nl": "Britse Conservatieven beloven lagere zegelbelasting op aandelen",
+   "summary_nl": "De Tories beloven een verlaging van de zegelbelasting op aandelen en een hervorming van de Isa-spaargeldregeling. Het is een verkiezingsbelofte in het Verenigd Koninkrijk.",
+   "rubriek": "Buitenland",
+   "score": 4.35,
+   "verified_at": "2026-12-08T01:46:00.779287+00:00",
+   "posted_at": "2026-12-07T22:09:28+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130062162525622555"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130113925748248825"
     }
    ]
   },
@@ -76,8 +95,8 @@
   },
   {
    "id": "c9471",
-   "headline_nl": "Taylor Sheridan en Jeremy Renner spreken Congres toe over federale filmbelastingkorting",
-   "summary_nl": "Taylor Sheridan en Jeremy Renner zullen voor het Amerikaanse Congres pleiten voor een federale film- en belastingkorting. Zo willen ze filmproductie in de VS terughalen.",
+   "headline_nl": "Trump verwacht dat federale filmbelastingkorting vroeg of laat door het Congres komt",
+   "summary_nl": "Trump zei tegen Deadline dat hij er vrij zeker van is dat de federale belastingkorting voor film- en televisieproducties het Congres zal passeren. Taylor Sheridan en Jeremy Renner pleitten eerder voor de maatregel bij het Congres.",
    "rubriek": "Cultuur en leven",
    "score": 3.15,
    "verified_at": "2026-12-07T22:10:44.887341+00:00",
@@ -3369,25 +3388,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2129724438903951479"
-    }
-   ]
-  },
-  {
-   "id": "c8788",
-   "headline_nl": "VS weigert Japanse wens om meer Patriot-raketten binnenlands te bouwen",
-   "summary_nl": "De Verenigde Staten hebben verzoeken van Japan afgewezen om meer Patriot-raketten op eigen bodem te produceren. Dat meldt Bloomberg op basis van ingewijden.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-12-07T09:39:23.427081+00:00",
-   "posted_at": "2026-12-06T23:45:11+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129723861423833316"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2129773444577567026"
     }
    ]
   }
