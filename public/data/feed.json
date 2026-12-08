@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T11:03:11.475085+00:00",
+ "generated": "2026-12-08T11:18:12.133450+00:00",
  "news": [
+  {
+   "id": "c9928",
+   "headline_nl": "Recordwarmte in december in Japan en Hongkong; honderden records gebroken",
+   "summary_nl": "In Japan en Hongkong zijn in december ongewoon hoge temperaturen gemeten, met honderden nieuwe records. Hongkong verwacht daarna een forse afkoeling naar 16 graden.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-08T11:18:12.133450+00:00",
+   "posted_at": "2026-12-08T10:51:26+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130254866870050949"
+    },
+    {
+     "name": "Maximiliano Herrera (Extreme Temperatures)",
+     "url": "https://x.com/extremetemps/status/2130253914222321801"
+    }
+   ]
+  },
   {
    "id": "c9890",
    "headline_nl": "Verdacht pakketje bij Tweede Kamer blijkt relatiegeschenk",
@@ -464,6 +483,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130241351346196591"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130252735178301823"
     }
    ]
   },
@@ -3345,29 +3368,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2129882763239027171"
-    }
-   ]
-  },
-  {
-   "id": "c8871",
-   "headline_nl": "Skydance en Mediawan gaan samen tv-drama's produceren in zeven markten",
-   "summary_nl": "Skydance en het Franse Mediawan werken samen aan de productie van televisiedrama's in zeven landen. Het is een zakelijke samenwerking binnen de mediasector.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.55,
-   "verified_at": "2026-12-07T14:20:52.744114+00:00",
-   "posted_at": "2026-12-07T07:48:24+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2129855378213208484"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2129845466972193106"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2129942670495867024"
     }
    ]
   }

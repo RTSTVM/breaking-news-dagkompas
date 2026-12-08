@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-08T11:14:31.425903+00:00",
+ "generated": "2026-12-08T11:20:02.480839+00:00",
  "articles": [
+  {
+   "id": "c9928",
+   "headline": "Recordwarmte in december in Japan en Hongkong; honderden records gebroken",
+   "rubriek": "Buitenland",
+   "lead": "In Japan zijn in december honderden hitterecords gebroken, terwijl Hongkong twee recordwarme decembernachten kende. Daar daalt de temperatuur donderdag en vrijdag naar ongeveer 16 graden.",
+   "body": "Volgens Maximiliano Herrera, die extreme temperaturen volgt, sneuvelden in Japan 753 maandrecords. Alleen al in twee dagen vielen ongeveer 600 records voor de hoogste minimumtemperatuur, sommige met een marge van 7 tot 8 graden. Herrera spreekt van een ongekende gebeurtenis in de klimaatgeschiedenis.\n\nOp Ishigaki bleef het 's nachts 26,1 graden. Dat is de warmste winternacht ooit in Japan, en een waarde die bij augustus past. In Naha werd een marathon stilgelegd vanwege gevaarlijke hitte. Ook de maximumtemperaturen braken records, volgens de Japanse weerdienst JMA.\n\nOok in Hongkong was het ongewoon warm. In december werden daar twee recordhoge minimumtemperaturen gemeten.\n\nNu komt de omslag. Het Hong Kong Observatory meldde dinsdag dat een koufront boven het noorden van de provincie Guangdong woensdag over de kuststreken trekt. Dat brengt toenemende buien, soms zwaar, en kans op onweer.\n\nWoensdagnacht zakt de temperatuur in de stad naar ongeveer 20 graden, in de New Territories een paar graden lager. Donderdag en vrijdag koelt het af tot rond de 16 graden.",
+   "published_at": "2026-12-08T10:51:26+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130254866870050949"
+    },
+    {
+     "name": "Maximiliano Herrera (Extreme Temperatures)",
+     "url": "https://x.com/extremetemps/status/2130253914222321801"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9928.png",
+    "credit": "Maximiliano Herrera (Extreme Temperatures)",
+    "credit_url": "https://x.com/extremetemps/status/2130253914222321801",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-08T11:20:02.473570+00:00"
+  },
   {
    "id": "c9890",
    "headline": "Verdacht pakketje bij Tweede Kamer blijkt relatiegeschenk",
@@ -17604,34 +17632,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T20:00:54.644249+00:00"
-  },
-  {
-   "id": "c5750",
-   "headline": "AWS presenteert eerste eigen open-weight AI-model als Amerikaans alternatief",
-   "rubriek": "Tech",
-   "lead": "Amazon Web Services heeft Ergo gepresenteerd, het eerste open-weight AI-model dat het bedrijf zelf ontwikkelde. Het is bedoeld als Amerikaans alternatief voor bedrijven die hun prompts en data niet willen delen met commerciële modelmakers.",
-   "body": "AWS maakte Ergo bekend op de eigen conferentie re:Invent in Las Vegas. Het model heeft 1,1 biljoen parameters en is ontworpen voor taken die lang duren. Daardoor is het vooral geschikt voor AI-agents. Het is al afgestemd op programmeertaken. Bedrijven kunnen het model zelf trainen voor andere taken.\n\nBedrijven kunnen Ergo downloaden en op hun eigen infrastructuur draaien, of via de tools SGLang en vLLM. De gewichten staan onder een gratis licentie bij Hugging Face. Bedrijven mogen het model aanpassen en in commerciële producten gebruiken. Ergo is wel geoptimaliseerd voor Amazons eigen chips en AI-systemen. Via Amazon Bedrock draait het op de Trainium3-chip en haalt het meer dan 400 tokens per seconde. In een turbostand zijn dat er volgens AWS meer dan 2.000. Amazon test daarvoor een tweede chip, de Trainium3SR, met SRAM-geheugen. Later kunnen ook andere modellen daar gebruik van maken.\n\nOp Bedrock kost Ergo 1 dollar per miljoen invoertokens en 3 dollar per miljoen uitvoertokens. Dat ligt onder de prijs van veel andere modellen. Peter DeSantis, topman bij Amazon en leider van de AGI-eenheid, noemt Ergo voor het meeste werk dat bedrijven nu met modellen doen een toonaangevend model. Amazons eerdere Nova-modellen staan niet bovenaan de openbare ranglijsten.\n\nAWS wil met Ergo twee wensen van klanten invullen. Ze willen dat hun prompts privé blijven en ze willen de kosten beheersen, zegt Ron Diamant, vicepresident chips bij AWS. Binnen Amazon gebruiken engineeringteams Ergo als tijd en kosten per taak voorop staan. Is dat minder belangrijk, dan kiezen ze soms voor Claude.\n\nDe timing hangt samen met onzekerheid over Chinese open modellen. Die zijn populair door hun lage prijzen en staan ook op Bedrock, onder meer van DeepSeek, MiniMax en Z.ai. In juli meldde Axios dat het Amerikaanse ministerie van Handel overwoog Chinese labs op de entity list te zetten. Bedrijven zouden dan een licentie nodig hebben. Op 18 november meldde Reuters dat de regering overwoog bedrijven te verplichten het gebruik van Chinese modellen op hun website te vermelden. Klanten zijn volgens DeSantis bezorgd over beveiliging, regelgeving en toegang. Ze vragen zich af of ze over drie of zes maanden nog toegang hebben tot een niet-Amerikaans model.\n\nErgo is zo'n half jaar in ontwikkeling. Het kwam voort uit een samenwerking tussen de chip- en modelteams, nadat DeSantis een groep ging leiden waarin AGI, chips en quantumcomputing zijn samengebracht. Beide teams moesten een dag per week bij elkaar op kantoor werken. Daarbij bleek volgens Diamant dat bestaande modelvormen niet ideaal zijn voor de hardware.",
-   "published_at": "2026-12-01T17:49:05+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2127822305673843197"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127822346648011229"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5750.png",
-    "credit": "TechCrunch",
-    "credit_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/?utm_medium=organic_social&utm_source=TWITTER",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T18:13:11.610679+00:00"
   }
  ]
 }
