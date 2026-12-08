@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T02:32:10.996962+00:00",
+ "generated": "2026-12-08T02:47:38.917559+00:00",
  "news": [
+  {
+   "id": "c9595",
+   "headline_nl": "Goud houdt stand terwijl beleggers renteverhogingen van de Fed inschatten",
+   "summary_nl": "Beleggers wegen de kans op Amerikaanse renteverhogingen af vóór het laatste rentebesluit van de Federal Reserve dit jaar. Goud houdt daardoor voorlopig stand.",
+   "rubriek": "Economie",
+   "score": 4.45,
+   "verified_at": "2026-12-08T02:47:38.917559+00:00",
+   "posted_at": "2026-12-08T02:00:15+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130120239778050200"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2130126652877275425"
+    }
+   ]
+  },
   {
    "id": "c9564",
    "headline_nl": "Japanse economie krimpt sterker: derde kwartaal herzien naar 0,8 procent",
@@ -312,6 +331,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130097576611373264"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130129977144393745"
     }
    ]
   },
@@ -1000,6 +1023,25 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2129985390748533196"
+    }
+   ]
+  },
+  {
+   "id": "c9167",
+   "headline_nl": "Macron bewondert nieuwe glas-in-loodramen van Notre-Dame",
+   "summary_nl": "President Macron heeft de nieuwe glas-in-loodramen van de Parijse kathedraal Notre-Dame bekeken en geprezen. De ramen zijn onderdeel van de restauratie na de brand.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-08T02:47:38.917559+00:00",
+   "posted_at": "2026-12-07T14:41:22+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129949393306427562"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130126649555558895"
     }
    ]
   },
@@ -3354,44 +3396,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2129752802041688408"
-    }
-   ]
-  },
-  {
-   "id": "c8765",
-   "headline_nl": "WHI Holdings stelt grootste Japanse beursgang van het jaar uit na datalek",
-   "summary_nl": "WHI Holdings heeft de beursgang uitgesteld die het grootste Japanse IPO van het jaar had moeten worden. Een datalek zette het plan van 652 miljoen dollar, gesteund door Bain Capital en GIC, uit het spoor.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T01:09:36+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129798094044680639"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129745103610581385"
-    }
-   ]
-  },
-  {
-   "id": "c8653",
-   "headline_nl": "Thaise premier debatteert over motie van wantrouwen rond corruptie en economie",
-   "summary_nl": "Het Thaise parlement debatteert over een motie van wantrouwen tegen premier. De oppositie verwijt de regering corruptie en een zwakke economie.",
-   "rubriek": "Buitenland",
-   "score": 5.05,
-   "verified_at": "2026-12-07T09:13:05.169922+00:00",
-   "posted_at": "2026-12-07T00:20:10+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129837280135200999"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129732663942480318"
     }
    ]
   }

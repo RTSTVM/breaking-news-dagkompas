@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-08T02:44:27.432933+00:00",
+ "generated": "2026-12-08T02:49:49.608521+00:00",
  "articles": [
+  {
+   "id": "c9595",
+   "headline": "Goud houdt stand terwijl beleggers renteverhogingen van de Fed inschatten",
+   "rubriek": "Economie",
+   "lead": "De goudprijs houdt voorlopig stand. Beleggers wegen af hoe groot de kans is op renteverhogingen in de Verenigde Staten, vlak voor het laatste rentebesluit van de Federal Reserve dit jaar.",
+   "body": "Goud schommelt weinig, nu de markt de blik richt op de Amerikaanse centrale bank. De Fed komt binnenkort bijeen voor haar laatste beleidsvergadering van het jaar. Beleggers proberen in te schatten of de rente omhoog gaat.\n\nOver het verloop van de dag is er niet één beeld. Volgens het ene bericht bleef de prijs van het edelmetaal stabiel. Een ander bericht meldt juist dat goud daalt, omdat beleggers wachten op signalen van de Fed over het beleid.",
+   "published_at": "2026-12-08T02:00:15+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130120239778050200"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2130126652877275425"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/35065436/pexels-photo-35065436.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "yun zhu",
+    "credit_url": "https://www.pexels.com/@yun-zhu-2157767250",
+    "pexels_id": 35065436,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-08T02:49:36.871020+00:00"
+  },
   {
    "id": "c9564",
    "headline": "Japanse economie krimpt sterker: derde kwartaal herzien naar 0,8 procent",
@@ -1328,6 +1356,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-07T17:20:16.777562+00:00"
+  },
+  {
+   "id": "c9167",
+   "headline": "Macron bewondert nieuwe glas-in-loodramen van Notre-Dame",
+   "rubriek": "Cultuur en leven",
+   "lead": "Notre-Dame heeft zes nieuwe glas-in-loodramen onthuld, zesenhalf jaar na de brand van 2019. President Macron bekeek ze maandag en sprak van een nieuwe fase in de 'wedergeboorte' van de kathedraal.",
+   "body": "De ramen zijn gemaakt door de Franse schilderes Claire Tabouret. Ze tonen scènes rond Pinksteren, het feest van de nederdaling van de Heilige Geest op de apostelen. Aartsbisdom Parijs koos dat thema. De kleuren zijn fel: turkoois, geel, roze en rood. Simon-Marq uit Reims maakte het glas, volgens het Elysée de oudste nog actieve glasmakerij van Frankrijk.\n\nMacron bezocht de kathedraal precies twee jaar na de heropening, samen met aartsbisschop Laurent Ulrich. Hij sprak met Tabouret en straalde. 'De motieven komen prachtig uit. Het is indrukwekkend', zei hij. De ramen zijn zeven meter hoog en vier meter breed. Samen beslaan ze ongeveer 120 van de 2.500 vierkante meter glas-in-lood in Notre-Dame.\n\nDe nieuwe ramen vervangen ramen uit 1864 die de brand wel hadden doorstaan. Die kwamen uit de restauratie onder architect Eugène Viollet-le-Duc. Ze worden nu gerestaureerd en krijgen een plek in het Château de Pierrefonds, zo'n 75 kilometer ten noordoosten van Parijs.\n\nDe keuze zorgt voor verzet. Erfgoedorganisaties spanden meerdere rechtszaken aan. Een spoedverzoek om de werkzaamheden te stoppen werd afgewezen, in afwachting van een uitspraak ten gronde die in 2027 kan komen. De organisaties vinden dat het project indruist tegen het Handvest van Venetië, dat zegt dat een restauratie een 'uitzonderlijk karakter' moet behouden. Het Elysée wijst erop dat de ramen omkeerbaar zijn: ze kunnen worden weggehaald en vervangen. De Académie des Beaux-Arts spreekt van een 'willekeurig besluit van de machthebbers'.\n\nMacron wilde een 'element van moderne architectuur' in de wederopbouw, maar moest zijn ambities na felle kritiek terugschroeven. Ook de kosten vallen slecht. Het project kost vier miljoen euro, volledig betaald door de staat, die eigenaar is van de kathedraal. De wederopbouw tot de heropening in december 2024 kostte circa 700 miljoen euro en kwam uit giften van mecenassen en particulieren.\n\nMacron maakte van Notre-Dame een symbool van zijn presidentschap. Bij de heropening op 7 december 2024 zei hij: 'We hebben herontdekt wat grote naties kunnen: het onmogelijke bereiken.' Sindsdien gebruikt hij de term 'Notre-Dame-methode' voor snelle uitvoering van industriële projecten. De restauratiewerkzaamheden lopen naar verwachting door tot 2033 of 2034. Ook de rozetramen, waaronder de grote aan de kant van het voorplein, staan op het programma. De financiering daarvoor wordt nog gezocht.",
+   "published_at": "2026-12-07T14:41:22+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2129949393306427562"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130126649555558895"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9167.png",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/332992/video/macron-bewondert-nieuwe-glas-in-loodramen-van-notre-dame.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-08T02:49:49.596682+00:00"
   },
   {
    "id": "c9171",
@@ -17630,70 +17686,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-01T13:59:16.445443+00:00"
-  },
-  {
-   "id": "c5462",
-   "headline": "Democratische leiding in Huis stemt tegen vergunningswet voor infrastructuur",
-   "rubriek": "Buitenland",
-   "lead": "De Democratische top in het Huis van Afgevaardigden stemt tegen de hervorming van de vergunningsregels voor infrastructuur. Een aantal Democraten steunt het wetsvoorstel wel. Een procedurele stemming slaagde met 213 tegen 210 stemmen.",
-   "body": "Het Huis nam dinsdag een belangrijke horde voor de Bipartisan American Affordability and Jobs Act, kortweg BAAJA. De procedurele stemming haalde een krappe meerderheid van 213 tegen 210. Later op de dag volgt de stemming over de wet zelf. Daarna kan het voorstel naar het bureau van president Donald Trump. Die heeft gezegd de maatregel te steunen.\n\nDemocratisch leider Jeffries zei eerder op de dag dat hij niet actief stemmen zou werven tegen het voorstel, maar zat daar volgens eigen woorden dicht tegenaan. Het wetsvoorstel is volgens hem nog in ontwikkeling en haalt niet het niveau waarmee het brede steun van Democraten kan krijgen. Hij noemde problemen met de zekerheid voor projecten, met de milieuwet NEPA en met de soevereiniteit van indianenstammen. Op sommige punten gaat het voorstel volgens hem te ver.\n\nJeffries verwachtte dat alle Democraten tegen de procedurevoorstel zouden stemmen. Een aantal Democraten had echter al gezegd Republikeinen te helpen om dat voorstel door te loodsen, zodat de wet in stemming kan komen. Later op dinsdag werd duidelijk dat de Democratische fractieleiding nee stemt, terwijl enkele Democratische Kamerleden ja stemmen.\n\nDe wet is het resultaat van jarenlange onderhandelingen. Een tweepartijdig viertal in de Senaat bemiddelde. Het voorstel legt wettelijke termijnen op voor milieubeoordelingen en maakt het moeilijker om via de rechter projecten te blokkeren. Ook komen er aanpassingen om de aanleg van grote hoogspanningslijnen over staatsgrenzen heen te vergemakkelijken. Voorstanders van die onderdelen, onder wie Democraten en groepen voor schone energie, zeggen dat het veel schone energie kan vrijmaken. Wind- en zonneprojecten wachten nu vaak lang op een aansluiting op het net.\n\nDe energiesector en de technologiesector willen de wet graag. Energieproducenten zeggen dat ze sneller meer energie kunnen opwekken als er minder milieubeoordelingen nodig zijn voor nieuwe of uitgebreide centrales. De techsector heeft die stroom nodig voor datacenters die de groei van kunstmatige intelligentie aandrijven.\n\nBinnen de Democratische partij is het voorstel omstreden, terwijl de partij zich opmaakt om in januari de volledige controle over het Congres te nemen. Voorstanders onder de Democraten zeggen dat de wet de energiekosten verlaagt. Dat is volgens hen nodig na de hoge kosten van levensonderhoud, die de grootste blauwe golf van deze eeuw veroorzaakten. Tegenstanders vinden dat de wet langlopende milieuwetten afzwakt. Ze denken een betere deal te kunnen sluiten zodra ze de meerderheid terugpakken. Ook wijzen ze op verzet van indianenstammen. Die stellen dat de aanpassing van de National Historic Preservation Act hun inspraak in de vergunningverlening beperkt.\n\nEen coalitie van schone-energiegroepen, vakbonden en fossiele-brandstofbedrijven steunt de wet. Milieuorganisaties en stammen verzetten zich ertegen.",
-   "published_at": "2026-12-01T13:17:39+00:00",
-   "sources": [
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2127753995879940510"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2127766410629906800"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2127877942009032957"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2127882897105330379"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5462.png",
-    "credit": "Jake Sherman",
-    "credit_url": "https://x.com/JakeSherman/status/2127877942009032957",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T22:04:38.941997+00:00"
-  },
-  {
-   "id": "c5449",
-   "headline": "Groene kandidaat Tondelier trekt zich terug en steunt Mélenchon voor Franse presidentsverkiezing",
-   "rubriek": "Buitenland",
-   "lead": "De Franse Groenen-kandidaat Marine Tondelier stapt uit de race voor het presidentschap en steunt Jean-Luc Mélenchon. Haar partij moet het akkoord met zijn La France Insoumise nog goedkeuren.",
-   "body": "Tondelier maakte maandagavond bekend dat zij zich wil terugtrekken en Mélenchon steunt. Ze noemde de afspraak met zijn partij \"een historisch akkoord voor een historische verkiezing\". Het akkoord bevat een gezamenlijke lijst met beleidsprioriteiten en samen optrekken bij de volgende parlementsverkiezingen. Groene leden stemmen van 10 tot en met 13 december over het voorstel. Keuren zij het goed, dan geldt Tondelier officieel niet meer als kandidaat.\n\nTondelier zit in de peilingen tussen 1 en 3 procent. Een peiling van Cluster17 van 30 november zet Marine Le Pen op ongeveer 28,5 procent en Mélenchon op 17 procent. Mélenchon heeft een ruime voorsprong op de andere kandidaten in de strijd om de tweede plek. Haalt hij de tweede ronde, dan staat voor het eerst sinds de winst van François Hollande in 2012 weer een linkse kandidaat in de finale.\n\nDe twee partijen verschillen sterk over Europa en Oekraïne. De Groenen willen een federaler Europa, Mélenchon is kritisch over de EU. In het akkoord wordt de Franse uittreding uit de NAVO \"geleidelijk\". Eerst volgt een vertrek uit de geïntegreerde militaire commandostructuur, en het parlement moet beslissen of het moment daarvoor gepast is. Ook willen beide partijen werken aan Europese veiligheid en defensie-autonomie.\n\nOver Oekraïne staat in de tekst dat Frankrijk het land blijft steunen met financiële hulp en met wapens en civiele uitrusting. Beide partijen willen bevroren Russische tegoeden in beslag nemen en de buitenlandse schuld van Oekraïne kwijtschelden. Ook bevestigt het akkoord dat de grenzen van Oekraïne onschendbaar zijn. Tondelier zei dat de partijen gemeenschappelijke grond hebben gezocht en dat de Oekraïners \"gerustgesteld\" zullen zijn.\n\nBinnen de Groenen is er felle kritiek. Yannick Jadot, de presidentskandidaat van 2022, verliet de partij na de aankondiging van Tondelier dat ze een coalitie wilde onderzoeken. Hij steunt de door de Socialisten gesteunde Raphaël Glucksmann. Jadot verweet Tondelier de waarden te verlaten die de geschiedenis van de partij hebben gevormd. Parlementslid Jérémie Iordanoff stapte ook op en sprak van een \"monumentale fout\". De Duitse Groene Bondsdaglid Anton Hofreiter bekritiseerde zijn Franse partijgenoten omdat ze zich willen aansluiten bij een alliantie die de Europese Unie wil verzwakken.\n\nAansluitend zei Aissa Ghalmi, die namens de Groenen de onderhandelingen voerde, dat de partij campagne gaat voeren om Mélenchon niet alleen in de tweede ronde te krijgen, maar ook te laten winnen. Mélenchon sloot eerder al een vergelijkbaar akkoord met Génération.s, en enkele parlementsleden van de Communistische Partij hebben hem eveneens steun toegezegd.",
-   "published_at": "2026-12-01T13:09:48+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2127752020853461446"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2127781482378703213"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c5449.jpg",
-    "credit": "POLITICO Europe",
-    "credit_url": "https://www.politico.eu/article/jean-luc-melenchon-cements-status-as-top-marine-le-pen-challenger-with-likely-green-endorsement/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-01T15:34:57.227812+00:00"
   }
  ]
 }
