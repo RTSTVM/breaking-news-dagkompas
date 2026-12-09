@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:00:53.304126+00:00",
+ "generated": "2026-12-09T08:16:17.539883+00:00",
  "news": [
   {
    "id": "c10766",
@@ -116,6 +116,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130543441771966917"
+    }
+   ]
+  },
+  {
+   "id": "c10656",
+   "headline_nl": "Congres wil nieuwe exportcontroles op AI-chips naar China snel goedkeuren",
+   "summary_nl": "Het Amerikaanse Congres staat op het punt nieuwe exportcontroles aan te nemen die bedrijven als Nvidia en ASML beletten geavanceerde AI-chips en apparatuur naar China te verkopen. Stemmingen worden de komende dagen verwacht, met steun van beide partijen.",
+   "rubriek": "Tech",
+   "score": 6.15,
+   "verified_at": "2026-12-09T08:16:17.539883+00:00",
+   "posted_at": "2026-12-09T04:00:16+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130512828872171837"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130573381108113516"
     }
    ]
   },
@@ -484,6 +503,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130567308691063110"
+    }
+   ]
+  },
+  {
+   "id": "c10487",
+   "headline_nl": "Napoli wint 2-1 van Club Brugge in Champions League",
+   "summary_nl": "Napoli won met 2-1 van Club Brugge in de Champions League. De Belgische club verliest hiermee een belangrijke wedstrijd in de competitie.",
+   "rubriek": "Sport",
+   "score": 5.35,
+   "verified_at": "2026-12-09T08:16:17.539883+00:00",
+   "posted_at": "2026-12-08T21:56:08+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130421193299652810"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130571769291350116"
     }
    ]
   },
@@ -3382,60 +3420,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2130260326385893743"
-    }
-   ]
-  },
-  {
-   "id": "c9479",
-   "headline_nl": "Amerikaanse beurzen lager, techsector trekt markt naar beneden",
-   "summary_nl": "De Amerikaanse aandelenmarkten sloten lager op maandag, aangevoerd door de technologiesector. Tesla en Nvidia verloren fors, terwijl beleggers op de techaandelen de winst namen.",
-   "rubriek": "Economie",
-   "score": 5.8,
-   "verified_at": "2026-12-07T21:39:55.036099+00:00",
-   "posted_at": "2026-12-07T21:23:24+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130050695663624434"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130050566579425692"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2130051971138687338"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130077936065634663"
-    }
-   ]
-  },
-  {
-   "id": "c9477",
-   "headline_nl": "Nvidia-jurist: 'Ik weet niet wat Jensen dacht' over meenemen apparaten naar China",
-   "summary_nl": "Het transcript van de verklaring van Nvidia-jurist Tim Teter tegen twee Huis-commissies is vrijgegeven. Teter zei in zijn verklaring van 2 december dat hij niet weet wat CEO Jensen Huang dacht toen hij zijn persoonlijke apparaten naar China meenam.",
-   "rubriek": "Tech",
-   "score": 5.9,
-   "verified_at": "2026-12-08T02:32:10.996962+00:00",
-   "posted_at": "2026-12-07T21:20:46+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130051084206952473"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130050894997659961"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130049904156262853"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130125566468587695"
     }
    ]
   }
