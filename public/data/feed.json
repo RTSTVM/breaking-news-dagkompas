@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-09T22:52:49.145428+00:00",
+ "generated": "2026-12-09T23:08:15.906121+00:00",
  "news": [
+  {
+   "id": "c11553",
+   "headline_nl": "Verbod op aandelenhandel door Congresleden aangenomen; voorstel Luna haalt niet",
+   "summary_nl": "Het Huis van Afgevaardigden heeft het verbod op aandelenhandel door Congresleden van Bryan Steil aangenomen. Een vergelijkbaar voorstel van Anna Paulina Luna haalde de vereiste tweederdemeerderheid niet.",
+   "rubriek": "Buitenland",
+   "score": 5.35,
+   "verified_at": "2026-12-09T23:08:15.906121+00:00",
+   "posted_at": "2026-12-09T22:12:27+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130787685509796128"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2130797137596473430"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2130795395609461058"
+    }
+   ]
+  },
   {
    "id": "c11546",
    "headline_nl": "Porto wint 2-1 bij Liverpool in Champions League",
@@ -396,6 +419,14 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2130758566411989012"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2130795381327855833"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2130795057988989364"
     }
    ]
   },
@@ -3349,25 +3380,6 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2130507024857465208"
-    }
-   ]
-  },
-  {
-   "id": "c10300",
-   "headline_nl": "Canva zet AI-assistent Cora in om gebruikers te trekken na groeivertraging",
-   "summary_nl": "Canva hoopt met zijn AI-assistent Cora meer gebruikers te trekken, na een vertraging in de groei. Het gaat om een productupdate.",
-   "rubriek": "Tech",
-   "score": 2.95,
-   "verified_at": "2026-12-08T18:36:22.943011+00:00",
-   "posted_at": "2026-12-08T18:09:05+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2130364055307137132"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130366827553259843"
     }
    ]
   }
