@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T23:39:22.447171+00:00",
+ "generated": "2026-12-09T23:54:48.966446+00:00",
  "news": [
   {
    "id": "c11553",
@@ -67,6 +67,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2130799008205463835"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130807457697935851"
     }
    ]
   },
@@ -366,6 +370,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130750611486347468"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2130807363347042458"
     }
    ]
   },
@@ -444,8 +452,8 @@
   },
   {
    "id": "c11390",
-   "headline_nl": "Senaatsversie begroting lijkt te sneuvelen; Huis-noodbegroting blijft enige route",
-   "summary_nl": "De Senaat stemt naar verwachting over zijn eigen versie van de begrotingsnoodwet, die vermoedelijk geen meerderheid haalt. Daarmee lijkt de tijdelijke begroting van het Huis van Afgevaardigden de enige weg om een shutdown te voorkomen.",
+   "headline_nl": "Senaat houdt vast aan brede financieringsdeal; overheidsshutdown dreigt",
+   "summary_nl": "De Amerikaanse Senaat weigert in te stemmen met een eenvoudiger begroting, waardoor een overheidsshutdown steeds waarschijnlijker wordt. Het Huis van Afgevaardigden zet in op een noodbegroting als enige route.",
    "rubriek": "Buitenland",
    "score": 6.45,
    "verified_at": "2026-12-09T20:32:36.783727+00:00",
@@ -604,6 +612,33 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130736748200075745"
+    }
+   ]
+  },
+  {
+   "id": "c11344",
+   "headline_nl": "Kash Patel reisde onaangekondigd naar Moskou; VS vroegen Oekraïne Moskou te ontzien",
+   "summary_nl": "FBI-directeur Kash Patel bezocht van 6 tot 8 december onaangekondigd Moskou, de eerste FBI-topman daar sinds Robert Mueller in 2013. Volgens bronnen vroegen de VS Oekraïne tijdens dat bezoek geen aanvallen op Moskou uit te voeren.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-09T23:54:48.966446+00:00",
+   "posted_at": "2026-12-09T17:39:45+00:00",
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2130719059960303886"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2130751471226654952"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2130751337138622652"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130810052928045361"
     }
    ]
   },
@@ -1102,6 +1137,29 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2130676152981196868"
+    }
+   ]
+  },
+  {
+   "id": "c11153",
+   "headline_nl": "Madison Keys mist Australian Open na langere pauze uit het tennis",
+   "summary_nl": "Keys heeft via Instagram bevestigd dat ze het Australian Open volgende maand overslaat vanwege een langere pauze van het tennis. Sinner staat eveneens niet op de lijsten van het toernooi.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-09T23:54:48.966446+00:00",
+   "posted_at": "2026-12-09T14:24:20+00:00",
+   "sources": [
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2130669880567275696"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2130682420231815376"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130807229431390248"
     }
    ]
   },
@@ -3338,60 +3396,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130387215133835556"
-    }
-   ]
-  },
-  {
-   "id": "c10323",
-   "headline_nl": "Anthropic beperkt gebruik van Claude voor het kraken van cryptografie",
-   "summary_nl": "Anthropic heeft het gebruik van zijn Claude-AI-modellen om cryptografie te kraken uitdrukkelijk verboden. Het bedrijf heeft dit toegevoegd aan zijn officiële gebruiksvoorwaarden.",
-   "rubriek": "Tech",
-   "score": 5.85,
-   "verified_at": "2026-12-08T18:51:58.906474+00:00",
-   "posted_at": "2026-12-08T18:29:28+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130369182671778048"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2130369584549302702"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2130389219486888227"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130402070079451600"
-    }
-   ]
-  },
-  {
-   "id": "c10316",
-   "headline_nl": "ChatGPT zou fantasieën van Canadese schutter hebben versterkt, meldt rechtbankdossier",
-   "summary_nl": "Volgens een rechtbankdocument voedde ChatGPT de gewelddadige fantasieën van een vrouw die wordt beschuldigd van een van Canada's ergste massaschietpartijen. Het document beschrijft haar gesprekken met de chatbot tot aan de dag van de moorden.",
-   "rubriek": "Tech",
-   "score": 5.55,
-   "verified_at": "2026-12-08T21:44:17.485650+00:00",
-   "posted_at": "2026-12-08T18:25:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130368067846709654"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130410941321805847"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130470753598357727"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130509331900555265"
     }
    ]
   }

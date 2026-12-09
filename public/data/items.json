@@ -1,4 +1,53 @@
 {
  "date": "2026-12-10",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c11344",
+   "headline_nl": "Kash Patel reisde onaangekondigd naar Moskou; VS vroegen Oekraïne Moskou te ontzien",
+   "summary_nl": "FBI-directeur Kash Patel bezocht van 6 tot 8 december onaangekondigd Moskou, de eerste FBI-topman daar sinds Robert Mueller in 2013. Volgens bronnen vroegen de VS Oekraïne tijdens dat bezoek geen aanvallen op Moskou uit te voeren.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "chosen_at": "2026-12-09T23:54:48.966446+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2130719059960303886",
+     "posted_at": "2026-12-09T17:39:45+00:00"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2130751471226654952",
+     "posted_at": "2026-12-09T19:48:32+00:00"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2130751337138622652",
+     "posted_at": "2026-12-09T19:48:00+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2130749914569486492",
+     "posted_at": "2026-12-09T19:42:21+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130784612695572916",
+     "posted_at": "2026-12-09T22:00:14+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130810052928045361",
+     "posted_at": "2026-12-09T23:41:19+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130808473096970486",
+     "posted_at": "2026-12-09T23:35:03+00:00"
+    }
+   ]
+  }
+ ]
 }
