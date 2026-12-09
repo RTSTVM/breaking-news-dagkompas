@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-09T10:52:02.024501+00:00",
+ "generated": "2026-12-09T11:07:23.117889+00:00",
  "news": [
+  {
+   "id": "c10958",
+   "headline_nl": "Twintig jaar teeltverbod na aardappelwratziekte in Groningen en Drenthe",
+   "summary_nl": "Bij vijf akkerbouwbedrijven in Groningen en Drenthe is aardappelwratziekte vastgesteld. Er geldt een teeltverbod van twintig jaar voor aardappelen op de getroffen percelen.",
+   "rubriek": "Binnenland",
+   "score": 6.2,
+   "verified_at": "2026-12-09T11:07:23.117889+00:00",
+   "posted_at": "2026-12-09T10:57:10+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130617746052296846"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130618889738305925"
+    }
+   ]
+  },
+  {
+   "id": "c10949",
+   "headline_nl": "Excelsior hervat training na virusuitbraak in de selectie",
+   "summary_nl": "Excelsior is het trainen hervat na een virusuitbraak binnen de selectie. De club hoopt het duel met PEC Zwolle te kunnen spelen.",
+   "rubriek": "Sport",
+   "score": 3.55,
+   "verified_at": "2026-12-09T11:07:23.117889+00:00",
+   "posted_at": "2026-12-09T10:46:24+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130615035613348218"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130618462775267465"
+    }
+   ]
+  },
   {
    "id": "c10926",
    "headline_nl": "Cboe onderzoekt tokenisatie van aandelen en ETF's met Ondo Finance",
@@ -36,6 +74,10 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2130595894638915909"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130617514409275720"
     }
    ]
   },
@@ -3342,56 +3384,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130134566883017128"
-    }
-   ]
-  },
-  {
-   "id": "c9600",
-   "headline_nl": "Wall Street en cryptobedrijven steunen noodplan om Bitcoin tegen AI te beschermen",
-   "summary_nl": "Topontwikkelaars van Bitcoin werken aan een noodinspanning om de onderliggende code te beschermen tegen de groeiende AI-dreiging. Financiële partijen en cryptobedrijven uit Wall Street steunen dit plan.",
-   "rubriek": "Tech",
-   "score": 4.15,
-   "verified_at": "2026-12-08T13:53:53.954626+00:00",
-   "posted_at": "2026-12-08T02:20:12+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130125261316272514"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130294071650582564"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130404572371755374"
-    }
-   ]
-  },
-  {
-   "id": "c9595",
-   "headline_nl": "Goud houdt stand terwijl beleggers renteverhogingen van de Fed inschatten",
-   "summary_nl": "Beleggers wegen de kans op Amerikaanse renteverhogingen af vóór het laatste rentebesluit van de Federal Reserve dit jaar. Goud houdt daardoor voorlopig stand.",
-   "rubriek": "Economie",
-   "score": 4.45,
-   "verified_at": "2026-12-08T02:47:38.917559+00:00",
-   "posted_at": "2026-12-08T02:00:15+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130120239778050200"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2130126652877275425"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2130306138281300329"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2130454363747332320"
     }
    ]
   }

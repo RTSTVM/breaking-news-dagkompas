@@ -46,6 +46,29 @@
      "posted_at": "2026-12-09T09:30:20+00:00"
     }
    ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c10958",
+   "headline_nl": "Twintig jaar teeltverbod na aardappelwratziekte in Groningen en Drenthe",
+   "summary_nl": "Bij vijf akkerbouwbedrijven in Groningen en Drenthe is aardappelwratziekte vastgesteld. Er geldt een teeltverbod van twintig jaar voor aardappelen op de getroffen percelen.",
+   "rubriek": "Binnenland",
+   "score": 6.2,
+   "chosen_at": "2026-12-09T11:07:23.117889+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130617746052296846",
+     "posted_at": "2026-12-09T10:57:10+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130618889738305925",
+     "posted_at": "2026-12-09T11:01:42+00:00"
+    }
+   ]
   }
  ]
 }
