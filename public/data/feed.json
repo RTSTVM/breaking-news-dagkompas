@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T15:33:37.723046+00:00",
+ "generated": "2026-12-09T15:49:11.738968+00:00",
  "news": [
+  {
+   "id": "c11168",
+   "headline_nl": "Robben en Ribéry opgenomen in Hall of Fame van Bayern München",
+   "summary_nl": "Bayern München heeft oud-spelers Arjen Robben en Franck Ribéry opgenomen in de Hall of Fame van de club. Robben is een Nederlander.",
+   "rubriek": "Sport",
+   "score": 2.9,
+   "verified_at": "2026-12-09T15:49:11.738968+00:00",
+   "posted_at": "2026-12-09T14:44:36+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130674983794045242"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130687405661245707"
+    }
+   ]
+  },
   {
    "id": "c11150",
    "headline_nl": "Google lanceert kleine AI-helpers",
@@ -148,8 +167,8 @@
   },
   {
    "id": "c11090",
-   "headline_nl": "Kouamé redt zeven matchpoints en forceert beslissende tiebreak tegen Basile",
-   "summary_nl": "Kouamé heeft in de vijfde set zeven matchpoints weggewerkt en de tiebreak afgedwongen. Na vier opeenvolgende punten van 2-6 achter houdt hij de wedstrijd in leven in Reggio Calabria.",
+   "headline_nl": "Kouamé redt acht matchpoints en wint van Basile na 0-2-achterstand in sets",
+   "summary_nl": "Moïse Kouamé redde acht matchpoints en keerde een 0-2-achterstand in sets om tegen Pierluigi Basile op de NextGen ATP Finals in Reggio Calabria. Hij wint de wedstrijd na een spannende tiebreak in de beslissende sets.",
    "rubriek": "Sport",
    "score": 3.0,
    "verified_at": "2026-12-09T13:42:59.766060+00:00",
@@ -1011,6 +1030,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130573381108113516"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130686431802622319"
     }
    ]
   },
@@ -3337,25 +3360,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2130272670365151246"
-    }
-   ]
-  },
-  {
-   "id": "c9879",
-   "headline_nl": "Anthony Joshua sluit pensioen uit na gevecht tegen Tyson Fury in Cardiff",
-   "summary_nl": "Bokser Anthony Joshua sluit een carrièrestop uit na zijn zwaargewichtgevecht tegen Tyson Fury op vrijdag in Cardiff. Het sportnieuws heeft geen Nederlandse of Belgische betrokkenheid.",
-   "rubriek": "Sport",
-   "score": 3.35,
-   "verified_at": "2026-12-08T11:49:16.415103+00:00",
-   "posted_at": "2026-12-08T09:50:19+00:00",
-   "sources": [
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2130238534816878759"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2130264029763609022"
     }
    ]
   }
