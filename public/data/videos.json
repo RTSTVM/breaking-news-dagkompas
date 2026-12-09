@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-09T11:23:09.765375+00:00",
+ "generated": "2026-12-09T11:50:21.254483+00:00",
  "videos": [
+  {
+   "date": "2026-12-09",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c10989",
+   "headline_nl": "Koning Willem-Alexander en Máxima ontvangen met erewacht in Doha",
+   "rubriek": "Buitenland",
+   "duration_s": 31,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_4_115011.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_4_115011.jpg",
+   "produced_at": "2026-12-09T11:50:21.254375+00:00"
+  },
   {
    "date": "2026-12-09",
    "position": 3,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_4_131351.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_4_131351.jpg",
    "produced_at": "2026-11-27T13:13:56.818998+00:00"
-  },
-  {
-   "date": "2026-11-27",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c2398",
-   "headline_nl": "Trump wijzigt NAVO-verklaring met Rutte eenzijdig door Oekraïne toe te voegen",
-   "rubriek": "Buitenland",
-   "duration_s": 36,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_3_092640.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_3_092640.jpg",
-   "produced_at": "2026-11-27T09:26:47.969413+00:00"
   }
  ],
  "show": {
