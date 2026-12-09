@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T01:20:47.693077+00:00",
+ "generated": "2026-12-09T01:35:48.389058+00:00",
  "news": [
+  {
+   "id": "c10572",
+   "headline_nl": "Trump: 'Er is geen inflatie' en roept Fed op groei niet te smoren",
+   "summary_nl": "President Trump heeft via sociale media laten weten dat er geen inflatie is en dat de groei niet gesmoord mag worden. Het bericht komt op een moment dat de Fed een renteverhoging overweegt.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-09T01:35:48.389058+00:00",
+   "posted_at": "2026-12-09T00:32:46+00:00",
+   "sources": [
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/NickTimiraos/status/2130460610617835821"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130470901019812246"
+    }
+   ]
+  },
   {
    "id": "c10561",
    "headline_nl": "Isabel May keert terug als dochter van Sidney Prescott in Scream 8",
@@ -519,6 +538,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2130410941321805847"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130470753598357727"
     }
    ]
   },
@@ -3417,25 +3440,6 @@
     {
      "name": "Wu Blockchain (Colin Wu)",
      "url": "https://x.com/WuBlockchain/status/2130018723608314324"
-    }
-   ]
-  },
-  {
-   "id": "c9324",
-   "headline_nl": "Vrouw (76) overleden bij zware chaletbrand vlak over de Belgische grens",
-   "summary_nl": "Een Nederlandse vrouw van 76 jaar is overleden na een zware brand in een chalet vlak over de Belgische grens. De oorzaak van de brand is nog niet bekend.",
-   "rubriek": "Binnenland",
-   "score": 4.85,
-   "verified_at": "2026-12-07T18:32:21.714410+00:00",
-   "posted_at": "2026-12-07T17:49:03+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2129996626160673202"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130005992767184975"
     }
    ]
   }
