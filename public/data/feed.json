@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T05:10:59.512843+00:00",
+ "generated": "2026-12-09T05:26:26.787263+00:00",
  "news": [
+  {
+   "id": "c10680",
+   "headline_nl": "Citi verlaagt koersdoel voor Zuid-Koreaanse aandelen voor 2027",
+   "summary_nl": "Citigroup heeft zijn koersverwachting voor Zuid-Koreaanse aandelen in 2027 naar beneden bijgesteld. De bank twijfelt aan de AI-handel, net als andere Wall Street-banken.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-09T05:26:26.787263+00:00",
+   "posted_at": "2026-12-09T04:40:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130522852407361733"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130530269618717015"
+    }
+   ]
+  },
   {
    "id": "c10629",
    "headline_nl": "Trump liet via adviseur Natalie Harp Fed-bestuurders mailen om rentes te verlagen",
@@ -71,6 +90,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130521582854435229"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130530242221547795"
     }
    ]
   },
@@ -1524,6 +1547,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130358059046224256"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130530599408726069"
     }
    ]
   },
@@ -3429,33 +3456,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2130066969013506350"
-    }
-   ]
-  },
-  {
-   "id": "c9411",
-   "headline_nl": "Viking FK wint 3-2 van Feyenoord; slechtste reeks in 37 jaar",
-   "summary_nl": "Feyenoord verliest in Stavanger met 3-2 van Viking FK. Een 3-3 in de slotfase werd afgekeurd, en de club beleeft de slechtste reeks zonder zege in 37 jaar.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-08T07:09:24.721462+00:00",
-   "posted_at": "2026-12-07T19:39:45+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130024484165812625"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130050179684594175"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2130195578533576768"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130209482005516780"
     }
    ]
   }
