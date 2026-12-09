@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T23:23:47.675143+00:00",
+ "generated": "2026-12-09T23:39:22.447171+00:00",
  "news": [
   {
    "id": "c11553",
@@ -21,6 +21,10 @@
     {
      "name": "Jake Sherman",
      "url": "https://x.com/JakeSherman/status/2130795395609461058"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2130803316154040348"
     }
    ]
   },
@@ -132,6 +136,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130785362985333129"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130804501917716882"
     }
    ]
   },
@@ -765,6 +773,33 @@
     {
      "name": "José Morgado",
      "url": "https://x.com/josemorgado/status/2130703168484909369"
+    }
+   ]
+  },
+  {
+   "id": "c11273",
+   "headline_nl": "Vroegere mazelenvaccinatie voor baby's van 6 tot 11 maanden aangeraden",
+   "summary_nl": "Gezinnen met baby's van zes tot elf maanden die in of naar gebieden met mazelenuitbraken gaan, kunnen vroeger vaccineren, adviseert STAT. Het advies volgt op de opleving van mazelen in de VS.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.55,
+   "verified_at": "2026-12-09T23:39:22.447171+00:00",
+   "posted_at": "2026-12-09T16:34:24+00:00",
+   "sources": [
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2130702614660628737"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2130711843098272094"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2130771824732467471"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130803441354068163"
     }
    ]
   },
@@ -3357,33 +3392,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130509331900555265"
-    }
-   ]
-  },
-  {
-   "id": "c10322",
-   "headline_nl": "Neon brengt biopic over Basquiat, 'Samo Lives', naar het grote scherm",
-   "summary_nl": "Neon heeft de wereldwijde distributierechten verworven voor de biopic 'Samo Lives' over Jean-Michel Basquiat. De film wordt geregisseerd door Julius Onah.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.2,
-   "verified_at": "2026-12-09T03:54:17.960730+00:00",
-   "posted_at": "2026-12-08T18:15:45+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130365732953411856"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130374493201977801"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130415549905874967"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2130507024857465208"
     }
    ]
   }
