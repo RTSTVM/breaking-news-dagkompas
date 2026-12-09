@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T03:38:43.816158+00:00",
+ "generated": "2026-12-09T03:54:17.960730+00:00",
  "news": [
   {
    "id": "c10629",
@@ -554,6 +554,25 @@
    ]
   },
   {
+   "id": "c10341",
+   "headline_nl": "Pentagon-CTO: zonder FY27-geld voor AI en autonomie loopt het mis",
+   "summary_nl": "De Amerikaanse Pentagon-CTO zegt dat hij 'bummed' zal zijn als er geen financiering voor AI-infrastructuur en autonome systemen komt in het begrotingsjaar 2027. Het gaat om een discussie over het Amerikaanse defensiebudget.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-09T03:54:17.960730+00:00",
+   "posted_at": "2026-12-08T18:58:01+00:00",
+   "sources": [
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/BreakingDefense/status/2130376370597319039"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130505252059140486"
+    }
+   ]
+  },
+  {
    "id": "c10347",
    "headline_nl": "Damsteker Roman D. heeft volgens onderzoekers PTSS en is mogelijk verminderd toerekeningsvatbaar",
    "summary_nl": "Onderzoekers hebben bij de Oekraïense verdachte Roman D. posttraumatische stressstoornis vastgesteld. Hij is mogelijk verminderd toerekeningsvatbaar.",
@@ -642,6 +661,33 @@
    ]
   },
   {
+   "id": "c10322",
+   "headline_nl": "Neon brengt biopic over Basquiat, 'Samo Lives', naar het grote scherm",
+   "summary_nl": "Neon heeft de wereldwijde distributierechten verworven voor de biopic 'Samo Lives' over Jean-Michel Basquiat. De film wordt geregisseerd door Julius Onah.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.2,
+   "verified_at": "2026-12-09T03:54:17.960730+00:00",
+   "posted_at": "2026-12-08T18:15:45+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130365732953411856"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130374493201977801"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130415549905874967"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2130507024857465208"
+    }
+   ]
+  },
+  {
    "id": "c10300",
    "headline_nl": "Canva zet AI-assistent Cora in om gebruikers te trekken na groeivertraging",
    "summary_nl": "Canva hoopt met zijn AI-assistent Cora meer gebruikers te trekken, na een vertraging in de groei. Het gaat om een productupdate.",
@@ -657,6 +703,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130366827553259843"
+    }
+   ]
+  },
+  {
+   "id": "c10302",
+   "headline_nl": "Documentairenominaties PGA Awards bekend, met onder meer de Musk-documentaire",
+   "summary_nl": "De Producers Guild heeft de nominaties voor de documentaireprijs van de PGA Awards 2027 bekendgemaakt. Onder de genomineerden is ook de documentaire 'Musk'.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-09T03:54:17.960730+00:00",
+   "posted_at": "2026-12-08T18:00:11+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130364322266423383"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130361815892947134"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2130505999425663016"
     }
    ]
   },
@@ -3375,79 +3444,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130037198372176117"
-    }
-   ]
-  },
-  {
-   "id": "c9377",
-   "headline_nl": "CBS bestelt spinoffs 'Edgewater Medical' en 'Strike Force' voor 2027-28",
-   "summary_nl": "Zender CBS heeft de spinoff Edgewater Medical van Sheriff Country en de serie Strike Force besteld voor het seizoen 2027-28. Beide series worden uitgezonden in de Amerikaanse televisiesamenstelling.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.0,
-   "verified_at": "2026-12-07T19:34:28.324723+00:00",
-   "posted_at": "2026-12-07T19:00:04+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130014496425153001"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130015124383826055"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130016433535140192"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130020677134827792"
-    }
-   ]
-  },
-  {
-   "id": "c9372",
-   "headline_nl": "Chelsea en Manchester United spelen in FA Cup-derde ronde",
-   "summary_nl": "Chelsea en Manchester United zijn in de loting voor de derde ronde van de FA Cup tegen elkaar getrokken. Het duel is een van de hoogtepunten van de ronde.",
-   "rubriek": "Sport",
-   "score": 4.25,
-   "verified_at": "2026-12-07T19:03:42.556057+00:00",
-   "posted_at": "2026-12-07T18:59:14+00:00",
-   "sources": [
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2130014624703778837"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130014287389208604"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130022090229026992"
-    }
-   ]
-  },
-  {
-   "id": "c9378",
-   "headline_nl": "Dave Franco en Alison Brie herenigd in horrorfilm Resolution",
-   "summary_nl": "Dave Franco en Alison Brie spelen samen mee in de nieuwe horrorfilm Resolution van Blumhouse Atomic en Universal. Ook Jessica Rothe maakt deel uit van de cast.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-07T19:50:05.847752+00:00",
-   "posted_at": "2026-12-07T18:56:33+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130013611657445403"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130020846957981987"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130037741882679695"
     }
    ]
   }
