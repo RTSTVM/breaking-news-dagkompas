@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:08:37.740290+00:00",
+ "generated": "2026-12-09T12:13:54.047324+00:00",
  "articles": [
   {
    "id": "c10989",
@@ -384,6 +384,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-09T11:58:28.731524+00:00"
+  },
+  {
+   "id": "c10767",
+   "headline": "Gesprekken tussen Yashar en UTJ hervat; Eisenkot wil reservisten spreken",
+   "rubriek": "Buitenland",
+   "lead": "De gesprekken tussen Yashar en de haredische partij UTJ worden hervat. Eisenkot zit volgens berichtgeving in een laatste poging om een coalitie te vormen.",
+   "body": "De onderhandelingen tussen Yashar en UTJ gaan weer van start. UTJ is een haredische partij. Het gesprek draait om zorgen over de haredische dienstplicht.\n\nEisenkot zou daarnaast reservisten ontmoeten. Ook die ontmoeting hangt samen met de zorgen over de dienstplicht voor haredische mannen. Eisenkot zit inmiddels in wat wordt omschreven als laatste coalitiegesprekken, een allerlaatste poging om de onderhandelingen tot een resultaat te brengen.",
+   "published_at": "2026-12-09T07:09:45+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2130560516141555826"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130634849387979187"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8441790/pexels-photo-8441790.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Kampus Production",
+    "credit_url": "https://www.pexels.com/@kampus",
+    "pexels_id": 8441790,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-09T12:13:54.038960+00:00"
   },
   {
    "id": "c10753",
@@ -17652,34 +17680,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T16:24:59.894885+00:00"
-  },
-  {
-   "id": "c6611",
-   "headline": "Anthropic vindt snellere aanvallen op wiskunde achter post-quantum-encryptie",
-   "rubriek": "Tech",
-   "lead": "Anthropic heeft snellere methoden gevonden om de wiskunde achter de encryptiestandaarden ML-KEM en ML-DSA aan te vallen. De resultaten gelden vooral voor zeer grote sleutels, maar zorgen in de sector voor onrust.",
-   "body": "Beide methoden zijn gebouwd op roostercryptografie, een vorm van beveiliging die als geavanceerd geldt. Eind november kwam aan het licht dat Anthropic theoretische zwakke plekken heeft gevonden. Die zouden misbruikt kunnen worden door een krachtige quantumcomputer. Zo'n computer bestaat nog niet, al werken sommige bedrijven er naar verluidt aan om de technologie binnen enkele jaren te leveren.\n\nSommige cryptografen denken nu dat een bredere doorbraak waarschijnlijker is geworden. Vooral cryptografen die met blockchains werken, maken zich zorgen over de theoretische dreiging voor roostercryptografie en voor al wijdverbreide technieken zoals RSA.\n\nAndere experts nuanceren dat. Zij stellen dat een algemene doorbraak geen risico is en dat de ontdekking bij het normale verloop van wetenschappelijke vooruitgang hoort. Yehuda Lindell, hoofd cryptografie bij Coinbase, schreef op X dat het resultaat de kijk op sommige soorten roostercryptografie verandert. Volgens hem is er wel een quantumcomputer nodig die er nu niet is, en is de aanval zelfs dan niet praktisch tegen de huidige standaarden. Hij waarschuwde ook tegen het verspreiden van geruchten.\n\nOnderzoekers van Cloudflare zeggen dat versleutelde data en internetverbindingen veilig blijven. Ze willen het internet wel snel upgraden naar de nieuwste beveiligingsstandaarden.\n\nRebecca Krauthamer, topvrouw van cryptografiebedrijf QuSecure, spreekt van een wake-upcall. Haar advies is om wendbaar te zijn: bedrijven moeten kunnen wisselen tussen verschillende digitale sloten, zonder dat de betalingsstromen die ze beschermen stilvallen. Dat heet cryptoagility. Het idee is niet nieuw, maar de recente wiskundige doorbraken maken het volgens haar urgenter.\n\nDe Amerikaanse Nationale Veiligheidsdienst NSA liet woensdag weten dat organisaties de overstap naar post-quantum-cryptografie voorrang moeten geven, voordat verouderde systemen misbruikt kunnen worden.\n\nOok beleggers kijken mee. Sylvia Jablonski van Defiance ETFs ziet kansen voor wie quantumbedrijven lang vasthoudt. De quantum-ETF van Defiance staat sinds half augustus ongeveer 20 procent lager, maar won de afgelopen vijf dagen zo'n 8 procent.",
-   "published_at": "2026-12-02T15:45:10+00:00",
-   "sources": [
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2128153511409959066"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128209451635110209"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6611.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html?taid=6b107120c5a9b00001ad933f&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T19:59:54.363039+00:00"
   }
  ]
 }

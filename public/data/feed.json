@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T11:54:28.968486+00:00",
+ "generated": "2026-12-09T12:09:55.357989+00:00",
  "news": [
   {
    "id": "c10989",
@@ -177,6 +177,10 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2130595490341290408"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2130632686133981583"
     }
    ]
   },
@@ -200,6 +204,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2130630863641559314"
+    }
+   ]
+  },
+  {
+   "id": "c10846",
+   "headline_nl": "Amerikaanse techaandelen onder druk voor Fed-besluit",
+   "summary_nl": "Amerikaanse technologieaandelen staan onder druk voorafgaand aan het rentebesluit van de Federal Reserve. Beleggers wachten af wat de Fed gaat doen.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-09T12:09:55.357989+00:00",
+   "posted_at": "2026-12-09T08:47:35+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130585135208673328"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130633632251277646"
     }
    ]
   },
@@ -257,6 +280,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130629677853425849"
+    }
+   ]
+  },
+  {
+   "id": "c10767",
+   "headline_nl": "Gesprekken tussen Yashar en UTJ hervat; Eisenkot wil reservisten spreken",
+   "summary_nl": "De gesprekken tussen Yashar en de haredische partij UTJ worden naar verluidt hervat. Eisenkot zou daarnaast reservisten ontmoeten vanwege zorgen over de haredische dienstplicht.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-09T12:09:55.357989+00:00",
+   "posted_at": "2026-12-09T07:09:45+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2130560516141555826"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130634849387979187"
     }
    ]
   },
@@ -685,6 +727,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130519063554064410"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130633583174017491"
     }
    ]
   },
@@ -3302,60 +3348,6 @@
     {
      "name": "FT Europe",
      "url": "https://x.com/ftbrussels/status/2130335478943461518"
-    }
-   ]
-  },
-  {
-   "id": "c9660",
-   "headline_nl": "Qatar geeft Iran de schuld van aanval op LNG-tanker bij Hormuz; brand nog gaande",
-   "summary_nl": "Qatar wijt de aanval op de LNG-tanker bij de Straat van Hormuz aan Iran. De brand aan boord is nog niet geheel onder controle en de spanningen in de Golf nemen toe.",
-   "rubriek": "Buitenland",
-   "score": 7.75,
-   "verified_at": "2026-12-08T08:11:40.177569+00:00",
-   "posted_at": "2026-12-08T04:45:11+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130161745805152714"
-    },
-    {
-     "name": "Stephen Stapczynski",
-     "url": "https://x.com/SStapczynski/status/2130187010858254688"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130210566933188702"
-    },
-    {
-     "name": "Stephen Stapczynski",
-     "url": "https://x.com/SStapczynski/status/2130215002359644624"
-    }
-   ]
-  },
-  {
-   "id": "c9647",
-   "headline_nl": "Trump: Zelensky 'nooit overwogen' voor uitnodiging G20-top in Miami",
-   "summary_nl": "Trump zegt dat hij er nooit aan heeft gedacht president Zelensky uit te nodigen voor de G20-top in Miami. Rusland's president Poetin heeft wel een uitnodiging van Washington gekregen.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-08T07:24:53.241519+00:00",
-   "posted_at": "2026-12-08T04:31:25+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2130158285844021723"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2130158284032155670"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130195971762176395"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130224279622947030"
     }
    ]
   }
