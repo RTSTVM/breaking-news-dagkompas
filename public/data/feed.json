@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T06:28:19.143447+00:00",
+ "generated": "2026-12-09T06:43:36.184871+00:00",
  "news": [
+  {
+   "id": "c10737",
+   "headline_nl": "Stichting Lira daagt Meta voor de rechter om AI-training met Nederlandse teksten",
+   "summary_nl": "Stichting Lira stapt naar de rechter omdat Meta teksten van Nederlandse schrijvers gebruikt om AI-modellen te trainen. Ook Nederlandse schrijvers klagen de eigenaar van WhatsApp aan om hetzelfde gebruik.",
+   "rubriek": "Tech",
+   "score": 5.15,
+   "verified_at": "2026-12-09T06:43:36.184871+00:00",
+   "posted_at": "2026-12-09T06:33:07+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130551297237520880"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130553365817864503"
+    }
+   ]
+  },
   {
    "id": "c10712",
    "headline_nl": "Storingen bij check-in en andere systemen op Haneda en andere Japanse luchthavens",
@@ -335,6 +354,25 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2130438246521884813"
+    }
+   ]
+  },
+  {
+   "id": "c10484",
+   "headline_nl": "AEK Athene en Galatasaray spelen 3-3 in Champions League",
+   "summary_nl": "AEK Athene en Galatasaray eindigden in een spectaculair gelijkspel van 3-3. Het duel was een van de wedstrijden van de Champions League-speelronde op dinsdag.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-09T06:43:36.184871+00:00",
+   "posted_at": "2026-12-08T22:03:06+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130422948192244106"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130551953000174020"
     }
    ]
   },
@@ -3398,52 +3436,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130101352529309766"
-    }
-   ]
-  },
-  {
-   "id": "c9446",
-   "headline_nl": "Atletiekloopster Frehiwot Gesese (20) dood; man vermoedelijk dader ook dood gevonden",
-   "summary_nl": "Ethiopische atletiekloopster Frehiwot Gesese is dood aangetroffen in haar huis in Addis Abeba. Haar man, die als belangrijkste verdachte geldt, is later ook dood gevonden naast een briefje waarin hij verantwoordelijkheid zou erkennen.",
-   "rubriek": "Sport",
-   "score": 4.55,
-   "verified_at": "2026-12-07T23:27:51.548159+00:00",
-   "posted_at": "2026-12-07T20:41:42+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2130040075727548914"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130077511832727980"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130131308739203155"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2130228977058910602"
-    }
-   ]
-  },
-  {
-   "id": "c9448",
-   "headline_nl": "Netflix-topman Sarandos: Narnia en Charlie zijn belangrijk experiment voor bioscoop",
-   "summary_nl": "Netflix-topman Ted Sarandos blikt vooruit op het theatrale jaar van Netflix. Hij noemt de films Narnia en Charlie een belangrijk experiment.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-08T00:44:26.300146+00:00",
-   "posted_at": "2026-12-07T20:30:46+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130037321651327464"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130095057336189141"
     }
    ]
   }
