@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-09T12:09:55.357989+00:00",
+ "generated": "2026-12-09T12:25:24.410620+00:00",
  "news": [
+  {
+   "id": "c11030",
+   "headline_nl": "Christian Eriksen beëindigt zijn profcarrière op 34-jarige leeftijd",
+   "summary_nl": "Christian Eriksen heeft via Instagram bekendgemaakt dat hij stopt als profvoetballer. De Deense middenvelder verliet onlangs Wolfsburg in onderling overleg.",
+   "rubriek": "Sport",
+   "score": 5.85,
+   "verified_at": "2026-12-09T12:25:24.410620+00:00",
+   "posted_at": "2026-12-09T12:15:15+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130638844076720328"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130637397960372343"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2130639487114076226"
+    }
+   ]
+  },
   {
    "id": "c10989",
    "headline_nl": "Koning Willem-Alexander en Máxima ontvangen met erewacht in Doha",
@@ -158,6 +181,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130612930135671284"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2130638356090327143"
     }
    ]
   },
@@ -606,8 +633,8 @@
   },
   {
    "id": "c10599",
-   "headline_nl": "Knesset stemt morgen om 14.00 uur over regering Eisenkot",
-   "summary_nl": "Het Israëlische parlement stemt morgen om 14.00 uur over de vorming van een regering onder leiding van Eisenkot. Eerder meldde Eisenkot voldoende steun te hebben, maar Yashar-Kamerlid Chili Tropper heeft inmiddels met hem gebroken.",
+   "headline_nl": "Yashar legt coalitieakkoord voor vóór Knesset-stemming over regering Eisenkot",
+   "summary_nl": "Yashar heeft het coalitieakkoord ingediend voor de stemming over de nieuwe regering van Eisenkot. Het akkoord belooft wetgeving over de vrijstelling van Haredi's van dienstplicht en een staatscommissie van onderzoek.",
    "rubriek": "Buitenland",
    "score": 7.4,
    "verified_at": "2026-12-09T06:12:51.948766+00:00",
@@ -3321,33 +3348,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130185143910273297"
-    }
-   ]
-  },
-  {
-   "id": "c9663",
-   "headline_nl": "Macron wil tot twintig nieuwe kerncentrales bouwen, waarvan zes al goedgekeurd",
-   "summary_nl": "De Franse president Macron kondigt een ambitieus kernenergieplan aan met de bouw van tot twintig reactoren van de nieuwe generatie. Zes daarvan zijn al goedgekeurd.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-08T13:07:10.141493+00:00",
-   "posted_at": "2026-12-08T04:54:47+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130164162596831246"
-    },
-    {
-     "name": "Javier Blas",
-     "url": "https://x.com/JavierBlas/status/2130283549131780150"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130315129837523359"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2130335478943461518"
     }
    ]
   }
