@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-09T13:42:59.766060+00:00",
+ "generated": "2026-12-09T13:58:36.993416+00:00",
  "news": [
   {
    "id": "c11090",
-   "headline_nl": "Next Gen ATP Finals gestart met partij Basile tegen Kouamé",
-   "summary_nl": "Het Next Gen ATP Finals-toernooi is van start gegaan met de openingspartij tussen Basile en Kouamé. Basile heeft in de wedstrijd een reeks punten op rij gewonnen.",
+   "headline_nl": "Basile wint eerste set van Kouamé op Next Gen ATP Finals",
+   "summary_nl": "Op de Next Gen ATP Finals won Basile de eerste set van Kouamé met 4-2 na 22 minuten. Kouamé had eerder vier opeenvolgende setpunten weggewerkt.",
    "rubriek": "Sport",
    "score": 3.0,
    "verified_at": "2026-12-09T13:42:59.766060+00:00",
@@ -17,6 +17,14 @@
     {
      "name": "Tennis TV",
      "url": "https://x.com/TennisTV/status/2130652095137095705"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2130657431546204374"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2130656174865252778"
     }
    ]
   },
@@ -582,6 +590,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130573381108113516"
+    }
+   ]
+  },
+  {
+   "id": "c10657",
+   "headline_nl": "Zuid-Koreaanse handelsminister bekritiseert Amerikaanse protectionistische handelsstappen",
+   "summary_nl": "De Zuid-Koreaanse handelsminister stelt de logica achter de nieuwste protectionistische handelsmaatregelen van de VS in twijfel. Hij relativeert tegelijk het risico op straftarieven voor zijn land.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-09T13:58:36.993416+00:00",
+   "posted_at": "2026-12-09T03:55:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130511514650006010"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130656248039084483"
     }
    ]
   },
@@ -2737,8 +2764,8 @@
   },
   {
    "id": "c9914",
-   "headline_nl": "Bitcoin herstelt boven 48.000 dollar na forse koersdaling",
-   "summary_nl": "De bitcoinkoers is na het weekend van het dieptepunt met ruim 19 procent gestegen en staat weer boven 48.000 dollar. Spot-bitcoin-ETF's kregen dinsdag 418 miljoen dollar aan instroom, de grootste dagelijkse instroom sinds 21 oktober.",
+   "headline_nl": "Bitcoin test 50.000 dollar na instroom van 632 miljoen dollar in ETF's",
+   "summary_nl": "Bitcoin-ETF's trokken weer 632 miljoen dollar aan, waarna de koers de grens van 50.000 dollar aantikte. Eerder herstelde de koers zich boven 48.000 dollar na een forse daling.",
    "rubriek": "Economie",
    "score": 5.55,
    "verified_at": "2026-12-08T12:04:48.061100+00:00",
@@ -3333,29 +3360,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2130392019902074928"
-    }
-   ]
-  },
-  {
-   "id": "c9703",
-   "headline_nl": "Woolworths sluit online winkelen tijdelijk na tweede cyberaanval in een week",
-   "summary_nl": "Woolworths, de grootste supermarktketen van Australië, heeft online bestellen tijdelijk stilgelegd. Het bedrijf onderzoekt een tweede cyberaanval in minder dan een week.",
-   "rubriek": "Tech",
-   "score": 4.85,
-   "verified_at": "2026-12-08T07:24:53.241519+00:00",
-   "posted_at": "2026-12-08T06:00:14+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130180633238425706"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130197517094486481"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2130220564249796717"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:56:36.618690+00:00",
+ "generated": "2026-12-09T14:01:49.016971+00:00",
  "articles": [
   {
    "id": "c11090",
@@ -814,6 +814,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-09T08:21:10.204178+00:00"
+  },
+  {
+   "id": "c10657",
+   "headline": "Zuid-Koreaanse handelsminister bekritiseert Amerikaanse protectionistische handelsstappen",
+   "rubriek": "Economie",
+   "lead": "De Zuid-Koreaanse handelsminister trekt de logica achter de nieuwste protectionistische handelsstappen van de Verenigde Staten in twijfel. Het risico op straftarieven voor zijn land noemt hij beperkt.",
+   "body": "Minister Park van Handel plaatst vraagtekens bij de recente Amerikaanse handelsmaatregelen. Over het chipbeleid van president Trump zegt hij dat het tegenstrijdig is.\n\nTegelijk relativeert hij de kans dat Zuid-Korea wordt geraakt door tarieven op straffend niveau. Seoul verwacht dat de afspraak met Washington overeind blijft.\n\nDie afspraak houdt een tarief van 15 procent in. Volgens Park gaat Zuid-Korea ervan uit dat dit akkoord met de Verenigde Staten standhoudt.",
+   "published_at": "2026-12-09T03:55:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130511514650006010"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130656248039084483"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10657.jpg",
+    "credit": "Nikkei Asia",
+    "credit_url": "https://asia.nikkei.com/economy/trade/south-korea-calls-trump-s-chip-policy-contradictory",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-09T14:01:49.008621+00:00"
   },
   {
    "id": "c10640",
@@ -17654,34 +17682,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T17:27:46.818172+00:00"
-  },
-  {
-   "id": "c6697",
-   "headline": "Live KNVB-beker: Heerenveen tegen De Treffers, later Fortuna Sittard-Twente",
-   "rubriek": "Sport",
-   "lead": "In de KNVB-beker ontvangt sc Heerenveen vanavond De Treffers. Later op de avond volgt het Eredivisie-onderonsje tussen Fortuna Sittard en FC Twente.",
-   "body": "De bekeravond is begonnen met het duel in Heerenveen. De Friezen spelen thuis tegen De Treffers, dat onder leiding staat van trainer Theo Janssen.\n\nHeerenveen kijkt tegen een mogelijke bekerverrassing aan. De vraag is of de ploeg de goede reeks van de afgelopen weken in de competitie voortzet.\n\nLater op de avond staat een tweede duel op het programma. Dan treffen Fortuna Sittard en FC Twente elkaar, twee clubs uit de Eredivisie.",
-   "published_at": "2026-12-02T17:06:21+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128173941478895751"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128182969210638358"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6697.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/voetbal/6418567/knvb-beker-de-treffers-van-theo-janssen-mist-grote-kans-in-heerenveen.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T17:58:43.199374+00:00"
   }
  ]
 }
