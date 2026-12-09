@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-09T00:34:43.743204+00:00",
+ "generated": "2026-12-09T00:49:59.942120+00:00",
  "news": [
+  {
+   "id": "c10561",
+   "headline_nl": "Isabel May keert terug als dochter van Sidney Prescott in Scream 8",
+   "summary_nl": "Actrice Isabel May speelt opnieuw de rol van Sidney Prescott's dochter in Scream 8 van Paramount. De film wordt geregisseerd door Vanessa en Joseph Winter, naar een script van Guy Busick.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-09T00:49:59.942120+00:00",
+   "posted_at": "2026-12-09T00:20:47+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130459835770827020"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130459405749747824"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130457594615742597"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130460949731815606"
+    }
+   ]
+  },
   {
    "id": "c10540",
    "headline_nl": "Samsung neemt Modexus Solutions over voor 14,5 miljard dollar",
@@ -160,8 +187,8 @@
   },
   {
    "id": "c10446",
-   "headline_nl": "Lululemon stopt met schoenen en zet nieuwe koers onder CEO Heidi O'Neill",
-   "summary_nl": "Het yogakledingmerk Lululemon trekt zich terug uit de schoenenmarkt. Het is de eerste grote strategische koerswijziging van nieuwe CEO Heidi O'Neill.",
+   "headline_nl": "Lululemon verlaagt jaarprognose tijdens eerste kwartaal van nieuwe CEO Heidi O'Neill",
+   "summary_nl": "Lululemon heeft de jaarverwachting verlaagd in het eerste kwartaal onder CEO Heidi O'Neill. Het verlies illustreert hoe moeilijk de omslag van de worstelende yogakledingketen wordt.",
    "rubriek": "Economie",
    "score": 3.55,
    "verified_at": "2026-12-08T21:59:45.731949+00:00",
@@ -174,6 +201,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130417570817692055"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130462463871111335"
     }
    ]
   },
@@ -312,6 +343,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130439797931909536"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130462454228349187"
     }
    ]
   },
@@ -3401,25 +3436,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130005992767184975"
-    }
-   ]
-  },
-  {
-   "id": "c9325",
-   "headline_nl": "BlackRock, Coinbase en Galaxy steunen plan tegen kwantumrisico voor bitcoin",
-   "summary_nl": "BlackRock, Coinbase en Galaxy Digital steunen een plan om bitcoin te beschermen tegen kwantumaanvallen. Het plan volgt op zorgen over de beveiliging van het bitcoinnetwerk.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-07T21:24:11.589103+00:00",
-   "posted_at": "2026-12-07T17:47:15+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2129996171233861964"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130045973736849484"
     }
    ]
   }
