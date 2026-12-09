@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T02:36:59.729521+00:00",
+ "generated": "2026-12-09T02:52:22.112389+00:00",
  "news": [
+  {
+   "id": "c10608",
+   "headline_nl": "Houthi's vallen Kingdom Tower in de Saudische hoofdstad Riyad aan",
+   "summary_nl": "Houthi-rebellen hebben het Kingdom Tower-gebouw in Riyad aangevallen, meldt de Financial Times. Het is een escalatie waarbij de Saudische hoofdstad doelwit wordt, midden in de spanningen rond Iran.",
+   "rubriek": "Buitenland",
+   "score": 8.05,
+   "verified_at": "2026-12-09T02:52:22.112389+00:00",
+   "posted_at": "2026-12-09T02:24:59+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130488851328024658"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130490628987289934"
+    }
+   ]
+  },
   {
    "id": "c10572",
    "headline_nl": "Trump: 'Er is geen inflatie' en roept Fed op groei niet te smoren",
@@ -1026,8 +1045,8 @@
   },
   {
    "id": "c10080",
-   "headline_nl": "Huis stemt over noodbegroting tot 19 maart; shutdown dreigt vrijdag",
-   "summary_nl": "Het Huis van Afgevaardigden behandelt een tijdelijke financieringswet die op 19 maart afloopt. Zonder akkoord dreigt vrijdag een overheidsshutdown, terwijl Johnson en Thune botsen over het pakket.",
+   "headline_nl": "Senaat presenteert noodbegroting; Huis moet vrijdag stemmen om shutdown te voorkomen",
+   "summary_nl": "De Senaat heeft de noodbegroting tot 19 maart gepresenteerd, inclusief 12,5 miljard dollar voor de FAA. Het grotere pakket van het Huis is nog niet vrijgegeven, en een shutdown dreigt vrijdag.",
    "rubriek": "Buitenland",
    "score": 6.05,
    "verified_at": "2026-12-08T18:36:22.943011+00:00",
@@ -3425,29 +3444,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130067713531715978"
-    }
-   ]
-  },
-  {
-   "id": "c9337",
-   "headline_nl": "Frankrijk kondigt nieuwe onderwijsinvesteringen aan na gewelddadige protesten",
-   "summary_nl": "De Franse regering maakt extra geld vrij voor onderwijs na gewelddadige protesten. Het kabinet hoopt zo de onrust te temperen.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-07T23:27:51.548159+00:00",
-   "posted_at": "2026-12-07T18:11:03+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130002159475286381"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130077434665894200"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130219608347160925"
     }
    ]
   }
