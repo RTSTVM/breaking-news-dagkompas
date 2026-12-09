@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T21:50:00.704305+00:00",
+ "generated": "2026-12-09T22:05:32.304461+00:00",
  "news": [
+  {
+   "id": "c11525",
+   "headline_nl": "Congres wil beperkingen op training met Boeing-Saab T-7 na problemen met toestel",
+   "summary_nl": "Zowel het Huis van Afgevaardigden als de Senaat stellen in de defensiewetgeving beperkingen voor op de training met het T-7-trainingsvliegtuig. De maatregel volgt op problemen met het toestel eerder dit jaar.",
+   "rubriek": "Buitenland",
+   "score": 3.95,
+   "verified_at": "2026-12-09T22:05:32.304461+00:00",
+   "posted_at": "2026-12-09T21:45:07+00:00",
+   "sources": [
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/BreakingDefense/status/2130782218939248787"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130780810512916565"
+    }
+   ]
+  },
   {
    "id": "c11503",
    "headline_nl": "Telemundo-topman Luis Fernández gaat met pensioen; Javier Pons wordt president",
@@ -252,8 +271,8 @@
   },
   {
    "id": "c11390",
-   "headline_nl": "Huis keurt tijdelijke begroting tot 19 maart goed; Senaat schrapt eigen stemming",
-   "summary_nl": "Het Amerikaanse Huis van Afgevaardigden keurde met 344 tegen 74 stemmen een tijdelijke begroting tot 19 maart goed. De Senaat heeft haar stemming over een eigen megawetsvoorstel geschrapt en moet de tijdelijke begroting nog goedkeuren.",
+   "headline_nl": "Senaatsversie begroting lijkt te sneuvelen; Huis-noodbegroting blijft enige route",
+   "summary_nl": "De Senaat stemt naar verwachting over zijn eigen versie van de begrotingsnoodwet, die vermoedelijk geen meerderheid haalt. Daarmee lijkt de tijdelijke begroting van het Huis van Afgevaardigden de enige weg om een shutdown te voorkomen.",
    "rubriek": "Buitenland",
    "score": 6.45,
    "verified_at": "2026-12-09T20:32:36.783727+00:00",
@@ -3357,25 +3376,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130340754988073120"
-    }
-   ]
-  },
-  {
-   "id": "c10210",
-   "headline_nl": "P!nk vraagt na twintig jaar huwelijk scheiding aan van Carey Hart",
-   "summary_nl": "Zangeres P!nk heeft na twintig jaar huwelijk de scheiding aangevraagd bij Carey Hart. Het bericht verscheen op NU.nl.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.0,
-   "verified_at": "2026-12-08T17:17:49.983300+00:00",
-   "posted_at": "2026-12-08T16:16:15+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130335658795270518"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130347798256287995"
     }
    ]
   }
