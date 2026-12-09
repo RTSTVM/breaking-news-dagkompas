@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T18:57:59.758572+00:00",
+ "generated": "2026-12-09T19:13:42.449592+00:00",
  "news": [
   {
    "id": "c11398",
@@ -59,6 +59,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130736417995186575"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130738021423010193"
     }
    ]
   },
@@ -335,6 +339,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130716643403714624"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130738008659763307"
     }
    ]
   },
@@ -381,6 +389,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130707806391005265"
+    }
+   ]
+  },
+  {
+   "id": "c11182",
+   "headline_nl": "Solana start werkgroep voor quantumbestendige beveiliging met zestig partners",
+   "summary_nl": "Het Solana-netwerk heeft een werkgroep opgericht voor post-quantumbeveiliging, met zestig deelnemers waaronder Coinbase en Binance. Het doel is de beveiliging op het hoofdnetwerk tegen maart 2027 te hebben.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-09T19:13:42.449592+00:00",
+   "posted_at": "2026-12-09T14:58:36+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130678504844915177"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130738978307604618"
     }
    ]
   },
@@ -1284,6 +1311,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130669766809354522"
+    }
+   ]
+  },
+  {
+   "id": "c10795",
+   "headline_nl": "JCB-topman moet voor Brits parlement over verkoop graafmachines aan Rusland",
+   "summary_nl": "De topman van graafmachinebouwer JCB wordt door Britse parlementsleden ondervraagd over beschuldigingen dat zijn machines in Rusland terechtkomen. Het gaat om mogelijke schendingen van sanctieregels.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-09T19:13:42.449592+00:00",
+   "posted_at": "2026-12-09T07:37:48+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130567573875880145"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130739277189271991"
     }
    ]
   },
@@ -3342,52 +3388,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130350465002983489"
-    }
-   ]
-  },
-  {
-   "id": "c10053",
-   "headline_nl": "Tether investeert strategisch in Ethena Labs om DeFi-liquiditeit te vergroten",
-   "summary_nl": "Tether kondigt een strategische investering aan in Ethena Labs. Ethena gaat USDT en USAT inzetten in meer DeFi-toepassingen en blockchainnetwerken.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-08T14:09:27.266177+00:00",
-   "posted_at": "2026-12-08T13:44:14+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2130297404780138694"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130301386583638224"
-    }
-   ]
-  },
-  {
-   "id": "c10046",
-   "headline_nl": "Opnieuw waterstoflek in Rotterdamse haven; lekkages volgens bedrijf 'puur toeval'",
-   "summary_nl": "In de Rotterdamse haven is opnieuw waterstof gelekt, na eerdere lekkages. Volgens de betrokken partij waren de lekkages puur toeval.",
-   "rubriek": "Binnenland",
-   "score": 6.1,
-   "verified_at": "2026-12-08T14:09:27.266177+00:00",
-   "posted_at": "2026-12-08T13:43:40+00:00",
-   "sources": [
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2130297259854348348"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130299132933804384"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130305315941871709"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130309913456803931"
     }
    ]
   }
