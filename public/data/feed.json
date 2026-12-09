@@ -1,10 +1,37 @@
 {
- "generated": "2026-12-09T03:07:52.702449+00:00",
+ "generated": "2026-12-09T03:23:15.910140+00:00",
  "news": [
   {
+   "id": "c10629",
+   "headline_nl": "Trump liet via adviseur Natalie Harp Fed-bestuurders mailen om rentes te verlagen",
+   "summary_nl": "Volgens de New York Times en CNBC heeft Natalie Harp, adviseur van president Trump, dit weekend e-mails gestuurd naar leden van de Federal Reserve met de eis de rente te verlagen. De e-mail kwam overeen met een bericht dat Trump eerder op Truth Social plaatste, en het Witte Huis wilde er geen vragen over beantwoorden.",
+   "rubriek": "Buitenland",
+   "score": 7.4,
+   "verified_at": "2026-12-09T03:23:15.910140+00:00",
+   "posted_at": "2026-12-09T02:59:59+00:00",
+   "sources": [
+    {
+     "name": "Maggie Haberman",
+     "url": "https://x.com/maggieNYT/status/2130500827076817108"
+    },
+    {
+     "name": "Maggie Haberman",
+     "url": "https://x.com/maggieNYT/status/2130500439447572528"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130500047099830593"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130497660582760592"
+    }
+   ]
+  },
+  {
    "id": "c10608",
-   "headline_nl": "Houthi's vallen Kingdom Tower in de Saudische hoofdstad Riyad aan",
-   "summary_nl": "Houthi-rebellen hebben het Kingdom Tower-gebouw in Riyad aangevallen, meldt de Financial Times. Het is een escalatie waarbij de Saudische hoofdstad doelwit wordt, midden in de spanningen rond Iran.",
+   "headline_nl": "Houthi-aanval op Kingdom Tower in Riyad verwondt minstens dertien mensen",
+   "summary_nl": "Saudische autoriteiten melden dat bij een Houthi-aanval op de Kingdom Tower in Riyad minstens dertien mensen gewond zijn geraakt. De aanval is een nieuwe escalatie in de strijd tussen de Houthi's en Saudi-Arabië.",
    "rubriek": "Buitenland",
    "score": 8.05,
    "verified_at": "2026-12-09T02:52:22.112389+00:00",
@@ -17,6 +44,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130490628987289934"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130497983867244817"
     }
    ]
   },
@@ -3417,33 +3448,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2130029300048957628"
-    }
-   ]
-  },
-  {
-   "id": "c9355",
-   "headline_nl": "Rutte: Rusland weigert over vrede te praten; ruim 700.000 Russische doden",
-   "summary_nl": "NAVO-chef Rutte zegt dat Poetin niet bereid is over vrede te praten, en noemt dit 'een grote test'. Volgens Rutte zijn inmiddels ruim 700.000 Russen omgekomen in de oorlog tegen Oekraïne, het hoogste aantal dat een publieke functionaris tot nu toe noemde.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-07T19:34:28.324723+00:00",
-   "posted_at": "2026-12-07T18:42:25+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130010055332278767"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130018293180227928"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130017441430307222"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130067713531715978"
     }
    ]
   }
