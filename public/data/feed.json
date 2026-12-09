@@ -1,6 +1,67 @@
 {
- "generated": "2026-12-09T17:39:46.513890+00:00",
+ "generated": "2026-12-09T17:55:22.126491+00:00",
  "news": [
+  {
+   "id": "c11353",
+   "headline_nl": "Champions League-avond: PSV tegen Atlético, Real Betis tegen Como",
+   "summary_nl": "Op deze Champions League-avond speelt PSV tegen Atlético Madrid en Real Betis tegen Como. Een liveblog volgt de wedstrijden.",
+   "rubriek": "Sport",
+   "score": 6.1,
+   "verified_at": "2026-12-09T17:55:22.126491+00:00",
+   "posted_at": "2026-12-09T17:44:39+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130720356075778134"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130720292125495576"
+    }
+   ]
+  },
+  {
+   "id": "c11335",
+   "headline_nl": "Norwich City-coach Philippe Clement heeft alvleesklierkanker",
+   "summary_nl": "Norwich City-trainer Philippe Clement heeft bekendgemaakt dat hij alvleesklierkanker heeft. Het nieuws is vandaag naar buiten gebracht.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-09T17:55:22.126491+00:00",
+   "posted_at": "2026-12-09T17:27:41+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2130716025410785730"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130718851599843583"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130719854076567707"
+    }
+   ]
+  },
+  {
+   "id": "c11291",
+   "headline_nl": "Hack boekingssysteem campings: gegevens van 81.000 gasten buitgemaakt",
+   "summary_nl": "Bij de hack van een reserveringssysteem voor campings en vakantieparken zijn gegevens van 81.000 gasten buitgemaakt. Het gaat om persoonsgegevens van mensen die een verblijf hebben geboekt.",
+   "rubriek": "Tech",
+   "score": 3.8,
+   "verified_at": "2026-12-09T17:55:22.126491+00:00",
+   "posted_at": "2026-12-09T16:50:55+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130706771014557872"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130719960020173201"
+    }
+   ]
+  },
   {
    "id": "c11271",
    "headline_nl": "Jan Kumstat wint razendsnel van Sakamoto op ATP NextGen Finals",
@@ -193,6 +254,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130674202143305828"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130719153568862274"
     }
    ]
   },
@@ -917,8 +982,8 @@
   },
   {
    "id": "c10850",
-   "headline_nl": "Iran sluit overheidsdiensten en scholen door griepuitbraak en energietekort",
-   "summary_nl": "Iran sluit overheidsdiensten en scholen vanwege een griepuitbraak en een tekort aan energie. Eerder werd al gemeld dat overheidskantoren en bedrijven dicht gaan om brandstof te sparen.",
+   "headline_nl": "Iran laat provincies scholen en kantoren sluiten tot 21 december",
+   "summary_nl": "Provinciegouverneurs in Iran mogen overheidskantoren, scholen en universiteiten dicht houden tot 21 december. De maatregel moet brandstof besparen terwijl een Amerikaanse marineblokkade de voorraden onder druk zet.",
    "rubriek": "Buitenland",
    "score": 6.75,
    "verified_at": "2026-12-09T11:54:28.968486+00:00",
@@ -3303,83 +3368,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130279147154894912"
-    }
-   ]
-  },
-  {
-   "id": "c9977",
-   "headline_nl": "Microsoft-president: AI 'glijdt buiten onze controle' en pleit voor veiligheidsregels",
-   "summary_nl": "De president van Microsoft stelt dat AI buiten de controle van mensen dreigt te raken. Hij roept op tot wetgeving voor de veiligheid van AI.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-08T12:36:02.433911+00:00",
-   "posted_at": "2026-12-08T12:07:27+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130273046363574714"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130275014649741822"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130277472323162125"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130293818209796491"
-    }
-   ]
-  },
-  {
-   "id": "c9971",
-   "headline_nl": "Fed verwacht woensdag renteverhoging; markt let op signalen voor januari",
-   "summary_nl": "De Amerikaanse centrale bank zal naar verwachting woensdag de rente verhogen. Beleggers letten op de renteprojecties en op aanwijzingen over een mogelijke verhoging in januari.",
-   "rubriek": "Economie",
-   "score": 6.4,
-   "verified_at": "2026-12-08T12:20:16.024212+00:00",
-   "posted_at": "2026-12-08T12:05:17+00:00",
-   "sources": [
-    {
-     "name": "Nick Timiraos",
-     "url": "https://x.com/NickTimiraos/status/2130272807917347021"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130272501393490336"
-    },
-    {
-     "name": "Federal Reserve",
-     "url": "https://x.com/federalreserve/status/2130327929234075958"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130364285775659012"
-    }
-   ]
-  },
-  {
-   "id": "c9978",
-   "headline_nl": "Bosz over uitsupporters: 'Maar dan moeten ze zich wel gedragen'",
-   "summary_nl": "Trainer Bosz hecht waarde aan uitsupporters, maar stelt dat zij zich wel correct moeten gedragen. Hij reageert in een videointerview bij NU.nl.",
-   "rubriek": "Sport",
-   "score": 3.35,
-   "verified_at": "2026-12-08T12:36:02.433911+00:00",
-   "posted_at": "2026-12-08T12:01:56+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130271657231110511"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130273942275506236"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130296689877496221"
     }
    ]
   }
