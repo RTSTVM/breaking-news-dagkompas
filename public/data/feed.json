@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:13:42.449592+00:00",
+ "generated": "2026-12-09T19:29:29.123553+00:00",
  "news": [
   {
    "id": "c11398",
@@ -209,6 +209,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130725274509795766"
+    }
+   ]
+  },
+  {
+   "id": "c11275",
+   "headline_nl": "VS-Hooggerechtshof bespreekt deportatie naar derde landen op woensdag",
+   "summary_nl": "Het Amerikaanse Hooggerechtshof behandelt woensdag de zogenoemde 'third-country removals', waarbij ongedocumenteerde migranten naar landen worden gestuurd die niet hun eigen land zijn. De zaak kan grote gevolgen hebben voor het migratiebeleid van de regering-Trump.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-09T19:29:29.123553+00:00",
+   "posted_at": "2026-12-09T16:58:04+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130708570538758210"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130744084776022113"
     }
    ]
   },
@@ -454,6 +473,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130719153568862274"
+    }
+   ]
+  },
+  {
+   "id": "c11146",
+   "headline_nl": "Consumenten hamsteren CBD voor federaal hennepverbod van 11 december",
+   "summary_nl": "Vóór het federale verbod op hennep van 11 december kopen Amerikaanse consumenten massaal CBD-behandelingen. President Trump en het Congres komen nog niet tot een akkoord.",
+   "rubriek": "Economie",
+   "score": 4.8,
+   "verified_at": "2026-12-09T19:29:29.123553+00:00",
+   "posted_at": "2026-12-09T14:30:15+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130671370581229667"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130742314523861135"
     }
    ]
   },
@@ -2005,8 +2043,8 @@
   },
   {
    "id": "c10564",
-   "headline_nl": "Hezbollah-aanhangers branden banden en botsen met politie in Beiroet",
-   "summary_nl": "In Beiroet branden Hezbollah-aanhangers banden en raken ze slaags met de politie. Er gaan oproepen rond voor een landelijke staking nadat de Libanese president een rechtszaak aankondigde over in beslag genomen explosieven.",
+   "headline_nl": "Hezbollah-protesten breiden zich uit over Libanon; vrees voor onrust",
+   "summary_nl": "Hezbollah-aanhangers branden banden en botsen met de politie in Beiroet. De protesten verspreiden zich nu over heel Libanon en er bestaat angst voor civiele onrust.",
    "rubriek": "Buitenland",
    "score": 6.45,
    "verified_at": "2026-12-09T07:45:13.112605+00:00",
@@ -3342,52 +3380,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2130373209253945811"
-    }
-   ]
-  },
-  {
-   "id": "c10068",
-   "headline_nl": "VS maken alternatieve beleggingen in pensioenplannen juridisch makkelijker",
-   "summary_nl": "Het Amerikaanse ministerie van Arbeid heeft een regel uitgegeven om het juridische risico voor werkgevers bij alternatieve beleggingen in 401(k)-plannen te verkleinen. De regel moet het opnemen van zulke beleggingen eenvoudiger maken.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-08T14:41:17.434241+00:00",
-   "posted_at": "2026-12-08T13:50:59+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130299102030110995"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130308416690143377"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130313460239995290"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130330320641699998"
-    }
-   ]
-  },
-  {
-   "id": "c10063",
-   "headline_nl": "Braziliaanse markt keldert na begrotingspakket dat als ontoereikend wordt gezien",
-   "summary_nl": "Braziliaanse effecten daalden dinsdag nadat het begrotingspakket van president Lula werd gepresenteerd. Beleggers vinden het onvoldoende om de oplopende fiscale problemen aan te pakken.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-08T17:33:40.756653+00:00",
-   "posted_at": "2026-12-08T13:49:19+00:00",
-   "sources": [
-    {
-     "name": "The Brazilian Report",
-     "url": "https://x.com/BrazilianReport/status/2130298683371524323"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130350465002983489"
     }
    ]
   }
