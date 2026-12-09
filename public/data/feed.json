@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:57:27.372451+00:00",
+ "generated": "2026-12-09T06:12:51.948766+00:00",
  "news": [
   {
    "id": "c10680",
@@ -17,6 +17,29 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130530269618717015"
+    }
+   ]
+  },
+  {
+   "id": "c10660",
+   "headline_nl": "Coté De Pablo keert terug als Ziva in derde seizoen NCIS: Origins",
+   "summary_nl": "Coté De Pablo keert terug als Ziva David om het derde seizoen van NCIS: Origins af te sluiten. Het is een terugkeer van het personage uit de hoofdserie.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-09T06:12:51.948766+00:00",
+   "posted_at": "2026-12-09T04:00:20+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130512845951660243"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130517508352569825"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130543441771966917"
     }
    ]
   },
@@ -98,6 +121,25 @@
    ]
   },
   {
+   "id": "c10599",
+   "headline_nl": "Eisenkot meldt voldoende steun om premier van Israël te worden",
+   "summary_nl": "Yashar-leider Gadi Eisenkot heeft na bijna zes weken coalitieonderhandelingen aangekondigd dat hij de benodigde stemmen heeft. Een officiële Knesset-stemming over zijn benoeming tot premier moet nog volgen.",
+   "rubriek": "Buitenland",
+   "score": 7.4,
+   "verified_at": "2026-12-09T06:12:51.948766+00:00",
+   "posted_at": "2026-12-09T02:00:40+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2130482733419737518"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130543952168132816"
+    }
+   ]
+  },
+  {
    "id": "c10596",
    "headline_nl": "Rio Tinto investeert 2,9 miljard dollar in koperreserve in Utah",
    "summary_nl": "Rio Tinto wil 2,9 miljard dollar uitgeven aan de uitbreiding van zijn koperreserve in Utah. De investering past in de Amerikaanse inzet om binnenlandse grondstoffenvoorziening veilig te stellen.",
@@ -113,6 +155,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130504216921678144"
+    }
+   ]
+  },
+  {
+   "id": "c10580",
+   "headline_nl": "Dimon en Solomon naar AI-rondetafel met Trump-taskforce",
+   "summary_nl": "Topbankiers Jamie Dimon van JPMorgan en David Solomon van Goldman Sachs nemen woensdag deel aan een rondetafel met de AI-taskforce van president Trump. Het gesprek richt zich op het beleid rond kunstmatige intelligentie.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-09T06:12:51.948766+00:00",
+   "posted_at": "2026-12-09T01:10:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130469995075227764"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130544759517147645"
     }
    ]
   },
@@ -3391,71 +3452,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2130129977144393745"
-    }
-   ]
-  },
-  {
-   "id": "c9439",
-   "headline_nl": "Suno heeft geen bezwaar tegen YouTube-demonetisering van AI-muziek",
-   "summary_nl": "AI-muziekgenerator Suno accepteert dat YouTube AI-nummers niet meer laat verdienen. Het bedrijf zet daarmee geen stap om dat beleid aan te vechten.",
-   "rubriek": "Tech",
-   "score": 2.95,
-   "verified_at": "2026-12-07T22:26:18.671200+00:00",
-   "posted_at": "2026-12-07T20:19:12+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130034410674442432"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130061686665318832"
-    }
-   ]
-  },
-  {
-   "id": "c9422",
-   "headline_nl": "Gewapende bende probeert drugsbaas te bevrijden uit kliniek in Bolivia",
-   "summary_nl": "In Bolivia heeft een gewapende groep geprobeerd een drugsbaas uit een kliniek te bevrijden. Beelden van de poging zijn verspreid door NU.nl.",
-   "rubriek": "Buitenland",
-   "score": 4.25,
-   "verified_at": "2026-12-07T20:53:01.014410+00:00",
-   "posted_at": "2026-12-07T20:06:31+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130031219177873689"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130037242089402787"
-    }
-   ]
-  },
-  {
-   "id": "c9404",
-   "headline_nl": "Clevelandse werpers Clase en Ortiz schuldig bevonden in wedschandaal",
-   "summary_nl": "Een jury in New York heeft de honkbalwerpers Emmanuel Clase en Luis Ortiz schuldig bevonden aan een complot om worpen te manipuleren voor een gokschema. Het gaat om een Amerikaanse sportzaak zonder Nederlandse of Belgische betrokkenheid.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-07T20:37:18.214418+00:00",
-   "posted_at": "2026-12-07T19:45:12+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130025856730878092"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130035070698233941"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2130057438879764579"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2130066969013506350"
     }
    ]
   }
