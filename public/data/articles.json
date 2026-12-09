@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:21:25.007907+00:00",
+ "generated": "2026-12-09T17:26:39.629251+00:00",
  "articles": [
   {
    "id": "c11271",
@@ -372,6 +372,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-09T16:39:51.400639+00:00"
+  },
+  {
+   "id": "c11106",
+   "headline": "Sui activeert quantumbestendige handtekeningen op mainnet",
+   "rubriek": "Tech",
+   "lead": "Het Sui-netwerk heeft quantumbestendige handtekeningen op het mainnet geactiveerd. Met protocolversie 145 kunnen accounts transacties ondertekenen met ML-DSA-65, een post-quantumstandaard.",
+   "body": "Met protocolversie 145 kunnen accounts op Sui hun transacties ondertekenen met ML-DSA-65. Dat is de post-quantumstandaard die het Amerikaanse NIST in 2024 publiceerde. Op het testnet van Sui draaide het schema al sinds november.\n\nDe nieuwe handtekening is optioneel. Gebruikers kunnen overstappen op ML-DSA-65 zonder hun tegoeden te verplaatsen en zonder hun adres te veranderen.\n\nOndersteuning voor hardware wallets en het upgraden van de sleutels van validators volgen in 2027.",
+   "published_at": "2026-12-09T13:30:01+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130656212144594981"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130710926303134041"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11106.png",
+    "credit": "Decrypt",
+    "credit_url": "https://x.com/DecryptMedia/status/2130656212144594981",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-09T17:26:39.622365+00:00"
   },
   {
    "id": "c11087",
@@ -17626,34 +17654,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T00:25:16.393094+00:00"
-  },
-  {
-   "id": "c6886",
-   "headline": "Trump belde Schumer gisteravond, meldt kantoor van Schumer",
-   "rubriek": "Buitenland",
-   "lead": "President Donald Trump heeft dinsdagavond gebeld met Chuck Schumer, de leider van de Democraten in de Senaat. Dat meldt het kantoor van Schumer zelf.",
-   "body": "Het telefoongesprek vond plaats op de avond voor de bekendmaking. Schumers kantoor bevestigde het contact en heeft een eigen samenvatting van het gesprek verspreid.\n\nDe melding kwam woensdag naar buiten via Amerikaanse politieke verslaggevers, die het nieuws overnamen van Schumers team.",
-   "published_at": "2026-12-02T21:38:19+00:00",
-   "sources": [
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2128244339436556315"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2128242382437036093"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6886.jpg",
-    "credit": "Kaitlan Collins",
-    "credit_url": "https://x.com/kaitlancollins/status/2128244339436556315",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T22:10:36.021212+00:00"
   }
  ]
 }
