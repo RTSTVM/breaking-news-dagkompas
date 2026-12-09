@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T20:00:46.432850+00:00",
+ "generated": "2026-12-09T20:16:40.352929+00:00",
  "news": [
+  {
+   "id": "c11462",
+   "headline_nl": "Politie onderzoekt mogelijk opzettelijke brand bij waterstofleiding Maasvlakte",
+   "summary_nl": "De politie onderzoekt onder leiding van het Openbaar Ministerie of de brand bij een waterstofleiding op de Maasvlakte van zondagavond 6 december opzettelijk is veroorzaakt. Het onderzoek loopt nog.",
+   "rubriek": "Binnenland",
+   "score": 5.15,
+   "verified_at": "2026-12-09T20:16:40.352929+00:00",
+   "posted_at": "2026-12-09T20:02:28+00:00",
+   "sources": [
+    {
+     "name": "Politie Eenheid Rotterdam",
+     "url": "https://x.com/POL_Rotterdam/status/2130756376854966425"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130754976381129115"
+    }
+   ]
+  },
   {
    "id": "c11450",
    "headline_nl": "Farm bill naar Huis van Afgevaardigden; senatoren willen biobrandstofregels aanpassen",
@@ -450,6 +469,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130738008659763307"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130754361454465249"
     }
    ]
   },
@@ -3357,25 +3380,6 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2130414618069897575"
-    }
-   ]
-  },
-  {
-   "id": "c10107",
-   "headline_nl": "JA21 en SGP krijgen kritiek op wetsvoorstel tegen versterkte gebedsoproepen",
-   "summary_nl": "Een wetsvoorstel van JA21 en SGP om versterkte gebedsoproepen te verbieden wordt door critici als discriminatoir bestempeld. Het voorstel staat op de politieke agenda.",
-   "rubriek": "Binnenland",
-   "score": 4.95,
-   "verified_at": "2026-12-08T17:49:32.388299+00:00",
-   "posted_at": "2026-12-08T14:22:19+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130306986428285282"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2130355809288949952"
     }
    ]
   }
