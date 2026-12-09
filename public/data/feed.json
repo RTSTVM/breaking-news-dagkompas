@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T11:38:54.182712+00:00",
+ "generated": "2026-12-09T11:54:28.968486+00:00",
  "news": [
   {
    "id": "c10989",
@@ -181,6 +181,29 @@
    ]
   },
   {
+   "id": "c10850",
+   "headline_nl": "Iran sluit overheidskantoren en bedrijven om brandstof te sparen",
+   "summary_nl": "Iran sluit overheidskantoren en bedrijven om brandstof te besparen, omdat de oorlog de energievoorziening onder druk zet. Het land kampt met toenemende tekorten.",
+   "rubriek": "Buitenland",
+   "score": 6.75,
+   "verified_at": "2026-12-09T11:54:28.968486+00:00",
+   "posted_at": "2026-12-09T09:00:52+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2130588479704748118"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130630913323126832"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130630863641559314"
+    }
+   ]
+  },
+  {
    "id": "c10826",
    "headline_nl": "Wereldwijd minder journalisten vermoord in 2026 dan in eerdere jaren",
    "summary_nl": "Het aantal vermoorde journalisten wereldwijd ligt in 2026 duidelijk lager dan in eerdere jaren. Dat blijkt uit cijfers die NU.nl meldt.",
@@ -215,6 +238,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130605703232626917"
+    }
+   ]
+  },
+  {
+   "id": "c10801",
+   "headline_nl": "China 'zeer bezorgd' over CIA-steun aan Amerikaanse AI-bedrijven",
+   "summary_nl": "China reageert zeer bezorgd op een bericht dat de CIA leidende Amerikaanse AI-bedrijven helpt hun technologische voorsprong te behouden. Het bericht komt van Bloomberg.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-09T11:54:28.968486+00:00",
+   "posted_at": "2026-12-09T07:35:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130566877252321761"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130629677853425849"
     }
    ]
   },
@@ -3314,52 +3356,6 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2130224279622947030"
-    }
-   ]
-  },
-  {
-   "id": "c9649",
-   "headline_nl": "Acht Oost-Aziatische voetbalbonden steunen Infantino voor FIFA-voorzitterschap",
-   "summary_nl": "Acht voetbalbonden uit Oost-Azië hebben zich achter FIFA-president Infantino geschaard. Hij wil opnieuw voorzitter worden van de wereldvoetbalbond.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-12-08T10:16:40.073282+00:00",
-   "posted_at": "2026-12-08T04:25:06+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130156691023139044"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130241351346196591"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130252735178301823"
-    }
-   ]
-  },
-  {
-   "id": "c9633",
-   "headline_nl": "Australische centrale bank houdt rente ongewijzigd op 18-jaarshoogte",
-   "summary_nl": "De Reserve Bank of Australia laat het kasrentetarief in december ongewijzigd en pauzeert daarmee na eerdere verhogingen. De Australische economie groeit langzamer.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-08T03:49:10.904202+00:00",
-   "posted_at": "2026-12-08T03:39:47+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130145965734518967"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://x.com/SBSNews/status/2130145288165654881"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130174321800642929"
     }
    ]
   }
