@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T04:40:15.717808+00:00",
+ "generated": "2026-12-09T04:55:31.631316+00:00",
  "news": [
   {
    "id": "c10629",
@@ -48,6 +48,29 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2130497983867244817"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130524047926591985"
+    }
+   ]
+  },
+  {
+   "id": "c10610",
+   "headline_nl": "Chinese consumentenprijzen stijgen minder hard; laagste niveau in vier maanden",
+   "summary_nl": "De consumentenprijsinflatie in China is in november gedaald tot het laagste niveau in vier maanden. Het effect van hogere energieprijzen is uitgewerkt.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-09T04:55:31.631316+00:00",
+   "posted_at": "2026-12-09T02:12:54+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130485812735148058"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130521582854435229"
     }
    ]
   },
@@ -3433,25 +3456,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130209482005516780"
-    }
-   ]
-  },
-  {
-   "id": "c9396",
-   "headline_nl": "Nestlé onderzoekt datalek; hackers eisen 80 miljoen dollar in bitcoin of Monero",
-   "summary_nl": "Nestlé onderzoekt een inbraak in zijn systemen waarbij hackers losgeld eisen van 80 miljoen dollar. Het bedrijf heeft de zaak nog niet publiekelijk bevestigd of toegelicht.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-07T20:53:01.014410+00:00",
-   "posted_at": "2026-12-07T19:35:02+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130023297978941542"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130037198372176117"
     }
    ]
   }
