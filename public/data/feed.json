@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T02:21:43.190264+00:00",
+ "generated": "2026-12-09T02:36:59.729521+00:00",
  "news": [
   {
    "id": "c10572",
@@ -44,6 +44,25 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2130460949731815606"
+    }
+   ]
+  },
+  {
+   "id": "c10544",
+   "headline_nl": "NDAA-defensiewet woensdag op agenda van het Amerikaanse Huis van Afgevaardigden",
+   "summary_nl": "De jaarlijkse defensiewet NDAA wordt woensdag toegevoegd aan de regels van het Amerikaanse Huis van Afgevaardigden. Daarmee komt het wetsvoorstel in het verdere parlementaire traject.",
+   "rubriek": "Buitenland",
+   "score": 3.95,
+   "verified_at": "2026-12-09T02:36:59.729521+00:00",
+   "posted_at": "2026-12-08T23:41:07+00:00",
+   "sources": [
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2130447615158542386"
+    },
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/BreakingDefense/status/2130488613771116984"
     }
    ]
   },
@@ -3429,25 +3448,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2130219608347160925"
-    }
-   ]
-  },
-  {
-   "id": "c9338",
-   "headline_nl": "Binance-oprichter CZ koopt al weken bijna dagelijks bitcoin",
-   "summary_nl": "Changpeng Zhao zegt de afgelopen maand bijna elke dag bitcoin te hebben gekocht en zijn stablecoins te hebben opgebruikt. Hij benadrukt dat hij niet verkoopt en geen hefboom gebruikt.",
-   "rubriek": "Economie",
-   "score": 3.35,
-   "verified_at": "2026-12-07T19:34:28.324723+00:00",
-   "posted_at": "2026-12-07T18:01:08+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2129999666792091919"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2130018723608314324"
     }
    ]
   }
