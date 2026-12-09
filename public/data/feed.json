@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:52:01.019192+00:00",
+ "generated": "2026-12-09T17:07:47.853135+00:00",
  "news": [
   {
    "id": "c11271",
@@ -25,6 +25,25 @@
     {
      "name": "José Morgado",
      "url": "https://x.com/josemorgado/status/2130703168484909369"
+    }
+   ]
+  },
+  {
+   "id": "c11248",
+   "headline_nl": "Andrew Tate aangeklaagd voor seksuele handelingen met 15-jarig meisje",
+   "summary_nl": "Andrew Tate is aangeklaagd wegens seksuele handelingen met een 15-jarig meisje, meldt De Telegraaf. Het is nog onduidelijk wanneer de zaak voor de rechter komt.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-09T17:07:47.853135+00:00",
+   "posted_at": "2026-12-09T16:18:00+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130698487557759241"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130706762793693336"
     }
    ]
   },
@@ -67,9 +86,28 @@
    ]
   },
   {
+   "id": "c11215",
+   "headline_nl": "BBC-financiering domineert vragenuur; Britse regering schuift besluit door",
+   "summary_nl": "Het vragenuur in het Britse parlement werd beheerst door de financiering van de BBC. De regering heeft de beslissing doorgeschoven naar volgende week.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-09T17:07:47.853135+00:00",
+   "posted_at": "2026-12-09T15:30:45+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130686596160872524"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130707808559460753"
+    }
+   ]
+  },
+  {
    "id": "c11177",
-   "headline_nl": "Verkoop van bestaande woningen in VS daalt in november bijna 15 procent",
-   "summary_nl": "De verkoop van bestaande woningen in de Verenigde Staten is in november met bijna 15 procent gedaald. De prijzen dalen tegelijkertijd eindelijk.",
+   "headline_nl": "Verkoop bestaande woningen VS daalt in november met 6,2 procent",
+   "summary_nl": "De verkoop van bestaande woningen in de VS is in november met 6,2 procent gedaald naar 3,49 miljoen units op jaarbasis. Dat is lager dan de verwachting van analisten van 3,6 miljoen.",
    "rubriek": "Economie",
    "score": 4.55,
    "verified_at": "2026-12-09T16:36:20.947846+00:00",
@@ -86,6 +124,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130701527249527257"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130707806391005265"
     }
    ]
   },
@@ -354,6 +396,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130682893659758601"
+    }
+   ]
+  },
+  {
+   "id": "c11060",
+   "headline_nl": "Apollo maakt John Zito tot favoriet om Marc Rowan op te volgen als CEO",
+   "summary_nl": "Volgens de Financial Times staat John Zito op de eerste plaats om Marc Rowan als topman van Apollo op te volgen. Rowan is de huidige CEO van de vermogensbeheerder.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-09T17:07:47.853135+00:00",
+   "posted_at": "2026-12-09T12:45:37+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130645037922894259"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2130708471557320719"
     }
    ]
   },
@@ -836,6 +897,25 @@
    ]
   },
   {
+   "id": "c10823",
+   "headline_nl": "Alwaleed bin Talal verkoopt belang in Four Seasons aan Bill Gates' investeringsfirma",
+   "summary_nl": "Kingdom Holding van prins Alwaleed bin Talal heeft een belang van 469,6 miljoen dollar in Four Seasons verkocht aan de investeringsfirma van Bill Gates. Het verkoopt het belang aan de Gates-firma na een langdurig partnerschap.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-09T17:07:47.853135+00:00",
+   "posted_at": "2026-12-09T08:10:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130575687249523017"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130707660555083937"
+    }
+   ]
+  },
+  {
    "id": "c10804",
    "headline_nl": "Noord-Korea vuurt meerdere ballistische raketten af, meldt Seoul",
    "summary_nl": "Noord-Korea heeft volgens Seoul meerdere ballistische raketten afgevuurd in de richting van de Oostzee van Korea. De Japanse regering had eerder gemeld dat een raket mogelijk was gelanceerd.",
@@ -920,6 +1000,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130675701535657996"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130706760914587833"
     }
    ]
   },
@@ -3304,86 +3388,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130345776375087439"
-    }
-   ]
-  },
-  {
-   "id": "c9943",
-   "headline_nl": "Matthijs de Ligt kijkt pijnvrij terug op zware periode met slepende rugblessure",
-   "summary_nl": "Matthijs de Ligt heeft meer dan dertig wedstrijden gemist door een slepende rugblessure. De verdediger van Manchester United kan inmiddels weer pijnvrij spelen.",
-   "rubriek": "Sport",
-   "score": 2.55,
-   "verified_at": "2026-12-08T12:36:02.433911+00:00",
-   "posted_at": "2026-12-08T11:16:29+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130260219892478027"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130273991659069868"
-    }
-   ]
-  },
-  {
-   "id": "c9932",
-   "headline_nl": "Minister Berendsen stelt sluiting ambassades uit; NAVO-partners vroegen heroverweging",
-   "summary_nl": "Minister Berendsen heeft de sluiting van ambassades uitgesteld. Eerder vroegen negen NAVO-partnerlanden om heroverweging van het besluit.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-08T20:42:31.208386+00:00",
-   "posted_at": "2026-12-08T11:11:48+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130259043646083512"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130401838851613092"
-    }
-   ]
-  },
-  {
-   "id": "c9919",
-   "headline_nl": "22-jarige Garsel D. verdacht van verkrachting en doding van Khadija (40); daad gefilmd",
-   "summary_nl": "De 22-jarige Garsel D. wordt verdacht van de verkrachting en doding van Khadija (40) uit Venlo. Volgens De Telegraaf filmde hij de daad.",
-   "rubriek": "Binnenland",
-   "score": 5.45,
-   "verified_at": "2026-12-08T11:49:16.415103+00:00",
-   "posted_at": "2026-12-08T10:53:26+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130254417718902946"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130262753977708669"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130271488552976498"
-    }
-   ]
-  },
-  {
-   "id": "c9928",
-   "headline_nl": "Recordwarmte in december in Japan en Hongkong; honderden records gebroken",
-   "summary_nl": "In Japan en Hongkong zijn in december ongewoon hoge temperaturen gemeten, met honderden nieuwe records. Hongkong verwacht daarna een forse afkoeling naar 16 graden.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-08T11:18:12.133450+00:00",
-   "posted_at": "2026-12-08T10:51:26+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130254866870050949"
-    },
-    {
-     "name": "Maximiliano Herrera (Extreme Temperatures)",
-     "url": "https://x.com/extremetemps/status/2130253914222321801"
     }
    ]
   }
