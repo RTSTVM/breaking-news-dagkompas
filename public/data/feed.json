@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-09T14:46:14.050716+00:00",
+ "generated": "2026-12-09T15:01:55.573970+00:00",
  "news": [
+  {
+   "id": "c11150",
+   "headline_nl": "Google lanceert kleine AI-helpers",
+   "summary_nl": "Google heeft een nieuwe reeks kleine AI-assistenten gelanceerd. Over functies en beschikbaarheid is in het bericht weinig bekend.",
+   "rubriek": "Tech",
+   "score": 3.35,
+   "verified_at": "2026-12-09T15:01:55.573970+00:00",
+   "posted_at": "2026-12-09T14:33:05+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2130672083331870992"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130674202143305828"
+    }
+   ]
+  },
+  {
+   "id": "c11137",
+   "headline_nl": "NAVO-gesprekken over veiligheidsgaranties voor Oekraïne boeken waarschijnlijk geen doorbraak",
+   "summary_nl": "Gesprekken over veiligheidsgaranties voor Oekraïne, geopperd door Amerikaans gezant Jared Kushner, zouden volgens bronnen weinig opleveren. Rusland weigert te onderhandelen over een einde aan de volledige oorlog.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "verified_at": "2026-12-09T15:01:55.573970+00:00",
+   "posted_at": "2026-12-09T14:29:52+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130671274183569885"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2130676152981196868"
+    }
+   ]
+  },
   {
    "id": "c11152",
    "headline_nl": "Ajax zonder Ter Stegen en Berghuis naar Sint-Truiden in Conference League",
@@ -17,6 +55,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2130672061731234041"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130675707437035995"
     }
    ]
   },
@@ -36,6 +78,25 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2130666043815153826"
+    }
+   ]
+  },
+  {
+   "id": "c11133",
+   "headline_nl": "Amazon brengt always-on AI-apparaat Bee Eclipse uit",
+   "summary_nl": "Amazon presenteert de Bee Eclipse, een AI-apparaat dat altijd aanstaat. Techsite TechCrunch waarschuwt dat het past bij een reeks gadgets die de privacy onder druk zetten.",
+   "rubriek": "Tech",
+   "score": 3.35,
+   "verified_at": "2026-12-09T15:01:55.573970+00:00",
+   "posted_at": "2026-12-09T14:03:07+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2130664541432217657"
+    },
+    {
+     "name": "Mark Gurman",
+     "url": "https://x.com/markgurman/status/2130675516290326955"
     }
    ]
   },
@@ -625,6 +686,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2130665731213902296"
+    }
+   ]
+  },
+  {
+   "id": "c10779",
+   "headline_nl": "Zelensky: VS wil niet dat Oekraïne de oorlog tegen Rusland wint",
+   "summary_nl": "In een exclusief interview met POLITICO zegt president Zelensky dat de Trump-regering niet wil dat Oekraïne wint. Hij waarschuwt dat de ongelijke Amerikaanse steun burgerslachtoffers heeft gekost.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-09T15:01:55.573970+00:00",
+   "posted_at": "2026-12-09T07:26:52+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130564824518054357"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130627963162911122"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130675701535657996"
     }
    ]
   },
@@ -3272,98 +3356,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130233900345524605"
-    }
-   ]
-  },
-  {
-   "id": "c9837",
-   "headline_nl": "Mamdani wil ruim 8 miljard dollar extra belasting voor rijkste New Yorkers",
-   "summary_nl": "New Yorks burgemeester Zohran Mamdani pleit voor meer dan 8 miljard dollar per jaar aan nieuwe belastingen op de hoogste inkomens en winstgevendste bedrijven. Het voorstel zal naar verwachting voor veel discussie zorgen.",
-   "rubriek": "Buitenland",
-   "score": 5.3,
-   "verified_at": "2026-12-08T16:46:01.783982+00:00",
-   "posted_at": "2026-12-08T09:05:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130227140993974535"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130248547404566819"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130338274921116098"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130366507695620121"
-    }
-   ]
-  },
-  {
-   "id": "c9838",
-   "headline_nl": "Winst wereldwijde luchtvaart volgend jaar naar verwachting met ruim een derde omlaag",
-   "summary_nl": "Volgens een prognose zal de winst van de wereldwijde luchtvaartsector volgend jaar met meer dan een derde dalen door sterk stijgende brandstofkosten. De marges komen onder druk te staan, terwijl de vraag naar reizen blijft groeien.",
-   "rubriek": "Economie",
-   "score": 4.9,
-   "verified_at": "2026-12-08T11:49:16.415103+00:00",
-   "posted_at": "2026-12-08T09:00:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130225906568274258"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130262749724697053"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130334677814645232"
-    }
-   ]
-  },
-  {
-   "id": "c9843",
-   "headline_nl": "Gazaanse student mag terug naar college in Maastricht na onterechte Hamas-link",
-   "summary_nl": "Een Gazaanse student aan een Maastrichtse hogeschool mag weer naar college, nadat zijn onterechte link met Hamas is weerlegd. De student was eerder van zijn opleiding gehaald.",
-   "rubriek": "Binnenland",
-   "score": 3.95,
-   "verified_at": "2026-12-08T19:55:23.377249+00:00",
-   "posted_at": "2026-12-08T08:56:20+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130224952301257050"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130388984597553334"
-    }
-   ]
-  },
-  {
-   "id": "c9822",
-   "headline_nl": "Gevangene Jessica Lancini (44) ontsnapt uit cel en wordt door federale politie gezocht",
-   "summary_nl": "Jessica Lancini, die een straf van 30 jaar uitzit voor moord op haar ex-man, is ontsnapt door kleren te ruilen met haar 15-jarige dochter. Zij staat nu op de Belgische lijst van meest gezochten.",
-   "rubriek": "Binnenland",
-   "score": 3.55,
-   "verified_at": "2026-12-08T19:08:02.364277+00:00",
-   "posted_at": "2026-12-08T08:49:40+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130223273103478976"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130322691555000449"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130377372381716987"
     }
    ]
   }
