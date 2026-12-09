@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T13:27:21.187161+00:00",
+ "generated": "2026-12-09T13:42:59.766060+00:00",
  "news": [
+  {
+   "id": "c11090",
+   "headline_nl": "Next Gen ATP Finals gestart met partij Basile tegen Kouamé",
+   "summary_nl": "Het Next Gen ATP Finals-toernooi is van start gegaan met de openingspartij tussen Basile en Kouamé. Basile heeft in de wedstrijd een reeks punten op rij gewonnen.",
+   "rubriek": "Sport",
+   "score": 3.0,
+   "verified_at": "2026-12-09T13:42:59.766060+00:00",
+   "posted_at": "2026-12-09T13:13:39+00:00",
+   "sources": [
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2130653860356333800"
+    },
+    {
+     "name": "Tennis TV",
+     "url": "https://x.com/TennisTV/status/2130652095137095705"
+    }
+   ]
+  },
   {
    "id": "c11071",
    "headline_nl": "CNBC lanceert nieuwe digitale abonnementen en AI-beleggingstools op 11 januari",
@@ -21,6 +40,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2130648702914339040"
+    }
+   ]
+  },
+  {
+   "id": "c11047",
+   "headline_nl": "Matthijs de Ligt krijgt volgens eigen zeggen zijn vorm terug bij Manchester United",
+   "summary_nl": "Verdediger Matthijs de Ligt zegt dat hij bij Manchester United weer op zijn niveau begint te komen. Het is een uitspraak over zijn vorm.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-09T13:42:59.766060+00:00",
+   "posted_at": "2026-12-09T12:39:21+00:00",
+   "sources": [
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2130643461942698426"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130654482484654370"
     }
    ]
   },
@@ -633,8 +671,8 @@
   },
   {
    "id": "c10608",
-   "headline_nl": "Houthi-aanval op Kingdom Tower in Riyad verwondt minstens dertien mensen",
-   "summary_nl": "Saudische autoriteiten melden dat bij een Houthi-aanval op de Kingdom Tower in Riyad minstens dertien mensen gewond zijn geraakt. De aanval is een nieuwe escalatie in de strijd tussen de Houthi's en Saudi-Arabië.",
+   "headline_nl": "Houthi's treffen vijf wolkenkrabbers in Riyad; Kingdom Tower raakte dertien mensen",
+   "summary_nl": "De Houthi's hebben in de afgelopen maand vijf wolkenkrabbers in Riyad geraakt, waarvan de laatste drie in de wijk Olaya. Bij de aanval op de Kingdom Tower zijn minstens dertien mensen gewond geraakt.",
    "rubriek": "Buitenland",
    "score": 8.05,
    "verified_at": "2026-12-09T02:52:22.112389+00:00",
@@ -3318,52 +3356,6 @@
     {
      "name": "BleepingComputer",
      "url": "https://x.com/BleepinComputer/status/2130220564249796717"
-    }
-   ]
-  },
-  {
-   "id": "c9706",
-   "headline_nl": "KLM schrapt 92 vluchten rond kerst en oud en nieuw door buitendienststelling toestellen",
-   "summary_nl": "KLM heeft besloten 92 vluchten te annuleren in de kerstperiode en rond de jaarwisseling, omdat toestellen niet inzetbaar zijn. Reizigers die op deze vluchten zijn geboekt, worden door de luchtvaartmaatschappij benaderd.",
-   "rubriek": "Binnenland",
-   "score": 5.05,
-   "verified_at": "2026-12-08T10:47:37.430110+00:00",
-   "posted_at": "2026-12-08T05:57:39+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130179983720993101"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130251056374288865"
-    }
-   ]
-  },
-  {
-   "id": "c9682",
-   "headline_nl": "Rijstroken A28 bij Hattemerbroek weer vrij; file door kettingbotsing neemt af",
-   "summary_nl": "De rijstroken op de A28 bij knooppunt Hattemerbroek zijn weer vrijgegeven. De vertraging richting Amersfoort, die was opgelopen tot 170 minuten, neemt nu af.",
-   "rubriek": "Binnenland",
-   "score": 4.5,
-   "verified_at": "2026-12-08T06:53:48.458975+00:00",
-   "posted_at": "2026-12-08T05:22:55+00:00",
-   "sources": [
-    {
-     "name": "Rijkswaterstaat Verkeersinformatie",
-     "url": "https://x.com/RWSverkeersinfo/status/2130171244050030609"
-    },
-    {
-     "name": "Rijkswaterstaat Verkeersinformatie",
-     "url": "https://x.com/RWSverkeersinfo/status/2130177335559389671"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130189099571007984"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130194417864568835"
     }
    ]
   }
