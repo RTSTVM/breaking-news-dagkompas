@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T20:48:20.651158+00:00",
+ "generated": "2026-12-09T21:03:21.394026+00:00",
  "news": [
+  {
+   "id": "c11482",
+   "headline_nl": "Darwin Blanch wint openingspartij op NextGen ATP Finals van Federico Cina",
+   "summary_nl": "De Amerikaan Darwin Blanch won zijn eerste partij op de NextGen ATP Finals met 2-4, 4-2, 4-2, 4-3 van Federico Cina. Het toernooi is in volle gang.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-09T21:03:21.394026+00:00",
+   "posted_at": "2026-12-09T20:29:23+00:00",
+   "sources": [
+    {
+     "name": "Tennis TV",
+     "url": "https://x.com/TennisTV/status/2130761749657788809"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2130764704847180030"
+    }
+   ]
+  },
   {
    "id": "c11468",
    "headline_nl": "Mbappé overtreft Messi's Champions League-record met 78 doelpunten",
@@ -49,8 +68,8 @@
   },
   {
    "id": "c11462",
-   "headline_nl": "Politie onderzoekt mogelijk opzettelijke brand bij waterstofleiding Maasvlakte",
-   "summary_nl": "De politie onderzoekt onder leiding van het Openbaar Ministerie of de brand bij een waterstofleiding op de Maasvlakte van zondagavond 6 december opzettelijk is veroorzaakt. Het onderzoek loopt nog.",
+   "headline_nl": "Sporen van opzet gevonden bij waterstofbrand op Maasvlakte",
+   "summary_nl": "Bij de brand bij de waterstofleiding op de Maasvlakte zijn sporen van opzet aangetroffen. De politie onderzoekt de zaak verder.",
    "rubriek": "Binnenland",
    "score": 5.15,
    "verified_at": "2026-12-09T20:16:40.352929+00:00",
@@ -63,6 +82,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2130754976381129115"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130765716617875578"
     }
    ]
   },
@@ -152,8 +175,8 @@
   },
   {
    "id": "c11390",
-   "headline_nl": "Huis keurt tijdelijke begroting tot 19 maart goed met 344 stemmen voor; Senaat moet nog",
-   "summary_nl": "Het Amerikaanse Huis van Afgevaardigden heeft een tijdelijke begroting aangenomen die doorloopt tot 19 maart, met 344 stemmen voor en 74 tegen. Nu is de Senaat aan zet, waar ook twee volledige jaarbegrotingen nog moeten worden behandeld.",
+   "headline_nl": "Huis keurt tijdelijke begroting tot 19 maart goed; Senaat schrapt eigen stemming",
+   "summary_nl": "Het Amerikaanse Huis van Afgevaardigden keurde met 344 tegen 74 stemmen een tijdelijke begroting tot 19 maart goed. De Senaat heeft haar stemming over een eigen megawetsvoorstel geschrapt en moet de tijdelijke begroting nog goedkeuren.",
    "rubriek": "Buitenland",
    "score": 6.45,
    "verified_at": "2026-12-09T20:32:36.783727+00:00",
@@ -335,6 +358,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130721962343514473"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130763838144565482"
     }
    ]
   },
@@ -630,6 +657,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130707806391005265"
+    }
+   ]
+  },
+  {
+   "id": "c11185",
+   "headline_nl": "Emi Martinez noemt Birmingham een 'begraafplaats' en krijgt tegenreactie",
+   "summary_nl": "Chelsea-keeper Emi Martinez noemde Birmingham een 'begraafplaats' en 'erg lelijk'. Zijn uitspraken leidden tot een reactie op sociale media.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-09T21:03:21.394026+00:00",
+   "posted_at": "2026-12-09T15:02:36+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2130679510320418857"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130764675100844531"
     }
    ]
   },
@@ -1033,8 +1079,8 @@
   },
   {
    "id": "c11056",
-   "headline_nl": "Match Act in Amerikaanse defensiebegroting vergroot risico's voor ASML",
-   "summary_nl": "De Match Act is opgenomen in de Amerikaanse defensiebegroting, wat de risico's voor chipmachinebouwer ASML vergroot. De wet raakt de exportmogelijkheden van Europese chipapparatuur.",
+   "headline_nl": "Minister Sjoerdsma probeert schade Match Act voor ASML in Washington te beperken",
+   "summary_nl": "Minister Sjoerdsma wil in Washington de gevolgen van de Match Act voor ASML beperken. Volgens RTL Nieuws is hij vrijwel zeker dat de ASML-wet in de VS wordt aangenomen, terwijl NRC de missie kansloos noemt.",
    "rubriek": "Tech",
    "score": 5.15,
    "verified_at": "2026-12-09T14:14:30.910040+00:00",
@@ -3318,56 +3364,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2130354559356641656"
-    }
-   ]
-  },
-  {
-   "id": "c10185",
-   "headline_nl": "Huis van singer-songwriter James Taylor verwoest door brand",
-   "summary_nl": "Het huis van singer-songwriter James Taylor is volledig verwoest door een brand. Er zijn volgens de berichtgeving geen meldingen van gewonden.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-08T18:04:59.272719+00:00",
-   "posted_at": "2026-12-08T16:06:03+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130333090723619235"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130358137442164889"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130423244528271616"
-    }
-   ]
-  },
-  {
-   "id": "c10192",
-   "headline_nl": "Comicschrijver Frank Miller overleden op 69-jarige leeftijd",
-   "summary_nl": "Frank Miller, de stripmaker achter Batman: The Dark Knight Returns, Sin City en 300, is op 69-jarige leeftijd overleden. Zijn werk heeft de comic- en filmwereld sterk beïnvloed.",
-   "rubriek": "Cultuur en leven",
-   "score": 5.35,
-   "verified_at": "2026-12-08T16:46:01.783982+00:00",
-   "posted_at": "2026-12-08T16:00:48+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130331769472008558"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130339059700728023"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130346413225832690"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130351321848979714"
     }
    ]
   }
