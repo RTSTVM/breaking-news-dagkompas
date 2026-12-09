@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-09T11:56:05.255240+00:00",
+ "generated": "2026-12-09T13:22:15.364945+00:00",
  "videos": [
+  {
+   "date": "2026-12-09",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c10860",
+   "headline_nl": "Spotify schrapt honderden banen en wil kantoor in Nederland sluiten",
+   "rubriek": "Tech",
+   "duration_s": 28,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_5_132208.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_5_132208.jpg",
+   "produced_at": "2026-12-09T13:22:15.364848+00:00"
+  },
   {
    "date": "2026-12-09",
    "position": 4,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_5_131608.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_5_131608.jpg",
    "produced_at": "2026-11-27T13:16:15.923026+00:00"
-  },
-  {
-   "date": "2026-11-27",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c2652",
-   "headline_nl": "Franse economie krimpt 0,2 procent in derde kwartaal",
-   "rubriek": "Economie",
-   "duration_s": 30,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_4_131351.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_4_131351.jpg",
-   "produced_at": "2026-11-27T13:13:56.818998+00:00"
   }
  ],
  "show": {
