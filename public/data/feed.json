@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T06:12:51.948766+00:00",
+ "generated": "2026-12-09T06:28:19.143447+00:00",
  "news": [
+  {
+   "id": "c10712",
+   "headline_nl": "Storingen bij check-in en andere systemen op Haneda en andere Japanse luchthavens",
+   "summary_nl": "Op de luchthaven Haneda in Tokio en op andere Japanse vliegvelden zijn storingen gemeld bij de check-in en andere systemen. Reizigers kunnen vertraging ondervinden.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "verified_at": "2026-12-09T06:28:19.143447+00:00",
+   "posted_at": "2026-12-09T05:51:52+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2130540915093799112"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130546113144844674"
+    }
+   ]
+  },
   {
    "id": "c10680",
    "headline_nl": "Citi verlaagt koersdoel voor Zuid-Koreaanse aandelen voor 2027",
@@ -3425,33 +3444,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130095057336189141"
-    }
-   ]
-  },
-  {
-   "id": "c9436",
-   "headline_nl": "Trump reikt Kennedy Center Honors-medailles uit",
-   "summary_nl": "President Trump was aanwezig bij een ceremonie waarin medailles van de Kennedy Center Honors werden uitgereikt. CNBC deelde beelden van het evenement.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-08T00:13:42.356360+00:00",
-   "posted_at": "2026-12-07T20:23:41+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130035541848781294"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2130086253584343053"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130097576611373264"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130129977144393745"
     }
    ]
   }
