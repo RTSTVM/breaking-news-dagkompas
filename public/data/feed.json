@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:17:36.270778+00:00",
+ "generated": "2026-12-09T15:33:37.723046+00:00",
  "news": [
   {
    "id": "c11150",
@@ -148,8 +148,8 @@
   },
   {
    "id": "c11090",
-   "headline_nl": "Kouamé redt drie matchpoints en forceert vijfde set tegen Basile",
-   "summary_nl": "Basile leidde met 2-0 in sets, maar Kouamé redde in de vierde set drie matchpoints. Na een tiebreak van 9-9 staat het gelijk en volgt een beslissende vijfde set op de Next Gen ATP Finals.",
+   "headline_nl": "Kouamé redt zeven matchpoints en forceert beslissende tiebreak tegen Basile",
+   "summary_nl": "Kouamé heeft in de vijfde set zeven matchpoints weggewerkt en de tiebreak afgedwongen. Na vier opeenvolgende punten van 2-6 achter houdt hij de wedstrijd in leven in Reggio Calabria.",
    "rubriek": "Sport",
    "score": 3.0,
    "verified_at": "2026-12-09T13:42:59.766060+00:00",
@@ -212,6 +212,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2130648702914339040"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130682893659758601"
     }
    ]
   },
@@ -468,6 +472,25 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2130614032143200437"
+    }
+   ]
+  },
+  {
+   "id": "c10913",
+   "headline_nl": "Glasgow Film Festival kondigt openingsfilm van 2027 aan",
+   "summary_nl": "Het Glasgow Film Festival heeft de openingsfilm van de editie van 2027 bekendgemaakt. Ook de gala-avond van de nieuwe Lord Provost is aangekondigd.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-09T15:33:37.723046+00:00",
+   "posted_at": "2026-12-09T09:43:38+00:00",
+   "sources": [
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2130599242053873743"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130680724936384753"
     }
    ]
   },
@@ -3333,25 +3356,6 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2130264029763609022"
-    }
-   ]
-  },
-  {
-   "id": "c9867",
-   "headline_nl": "Kamer debatteert over ingrijpen in politieke partijen: ledenplicht en partijverbod",
-   "summary_nl": "De Tweede Kamer bespreekt voorstellen die partijen dwingen leden te eisen op straffe van uitsluiting van verkiezingen en vrouwen op kandidatenlijsten te plaatsen. Ook een mogelijk partijverbod staat op de agenda, en niet iedereen is daar enthousiast over.",
-   "rubriek": "Binnenland",
-   "score": 5.15,
-   "verified_at": "2026-12-08T19:08:02.364277+00:00",
-   "posted_at": "2026-12-08T09:45:31+00:00",
-   "sources": [
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2130237329139011789"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130374324586504576"
     }
    ]
   }
