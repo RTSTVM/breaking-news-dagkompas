@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T15:49:11.738968+00:00",
+ "generated": "2026-12-09T16:04:55.863416+00:00",
  "news": [
+  {
+   "id": "c11223",
+   "headline_nl": "Echtgenoot van Noorse prinses Märtha Louise met spoed geopereerd",
+   "summary_nl": "Durek Verrett, echtgenoot van prinses Märtha Louise van Noorwegen, is met spoed geopereerd. Over zijn toestand zijn voorlopig geen verdere details bekend.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.0,
+   "verified_at": "2026-12-09T16:04:55.863416+00:00",
+   "posted_at": "2026-12-09T15:46:34+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130692656724365327"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130690575523262589"
+    }
+   ]
+  },
   {
    "id": "c11168",
    "headline_nl": "Robben en Ribéry opgenomen in Hall of Fame van Bayern München",
@@ -17,6 +36,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2130687405661245707"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130690585564516400"
     }
    ]
   },
@@ -626,8 +649,8 @@
   },
   {
    "id": "c10850",
-   "headline_nl": "Iran sluit overheidskantoren en bedrijven om brandstof te sparen",
-   "summary_nl": "Iran sluit overheidskantoren en bedrijven om brandstof te besparen, omdat de oorlog de energievoorziening onder druk zet. Het land kampt met toenemende tekorten.",
+   "headline_nl": "Iran sluit overheidsdiensten en scholen door griepuitbraak en energietekort",
+   "summary_nl": "Iran sluit overheidsdiensten en scholen vanwege een griepuitbraak en een tekort aan energie. Eerder werd al gemeld dat overheidskantoren en bedrijven dicht gaan om brandstof te sparen.",
    "rubriek": "Buitenland",
    "score": 6.75,
    "verified_at": "2026-12-09T11:54:28.968486+00:00",
@@ -2472,8 +2495,8 @@
   },
   {
    "id": "c10121",
-   "headline_nl": "Managers van Megaspeed hadden contact met Chinese inlichtingendienst",
-   "summary_nl": "Meerdere leidinggevenden van het bedrijf Megaspeed onderhielden volgens Amerikaanse functionarissen contact met China's belangrijkste spionagedienst. Het gaat om een breder patroon dan alleen Alice Huang.",
+   "headline_nl": "Megaspeed ontkent dat Shao namens het bedrijf handelde in Nvidia-smokkelzaak",
+   "summary_nl": "Megaspeed zegt Shuwei Shao, die in een Amerikaans onderzoek naar gesmokkelde Nvidia-chips wordt genoemd, nooit gemachtigd te hebben om namens het bedrijf op te treden. Eerder kwam naar buiten dat managers van Megaspeed contact hadden met een Chinese inlichtingendienst.",
    "rubriek": "Tech",
    "score": 6.8,
    "verified_at": "2026-12-08T15:59:24.186537+00:00",
@@ -3341,25 +3364,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2130300022856053084"
-    }
-   ]
-  },
-  {
-   "id": "c9874",
-   "headline_nl": "EU wil transactieverbod voor cryptobeurs KuCoin in nieuw Rusland-sanctiepakket",
-   "summary_nl": "De Europese Commissie stelt in een 22e sanctiepakket tegen Rusland een transactieverbod voor cryptobeurs KuCoin voor, samen met zestien andere banken, betaalbedrijven en cryptobedrijven. EU-ambassadeurs debatteren nog over de definitieve tekst.",
-   "rubriek": "Economie",
-   "score": 5.8,
-   "verified_at": "2026-12-08T12:20:16.024212+00:00",
-   "posted_at": "2026-12-08T09:50:23+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2130267011989307788"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130272670365151246"
     }
    ]
   }
