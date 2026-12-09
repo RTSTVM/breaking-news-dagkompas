@@ -92,6 +92,62 @@
      "posted_at": "2026-12-09T11:21:13+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c10860",
+   "headline_nl": "Spotify schrapt honderden banen en wil kantoor in Nederland sluiten",
+   "summary_nl": "Streamingdienst Spotify schrapt honderden banen wereldwijd. Het bedrijf wil ook het kantoor in Nederland sluiten.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "chosen_at": "2026-12-09T13:11:38.158251+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130589887539675240",
+     "posted_at": "2026-12-09T09:06:28+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130613443178689007",
+     "posted_at": "2026-12-09T10:40:04+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130612930135671284",
+     "posted_at": "2026-12-09T10:38:02+00:00"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2130638356090327143",
+     "posted_at": "2026-12-09T12:19:04+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c10630",
+   "headline_nl": "Tusk sluit drie akkoorden met China, waaronder over landbouw en directe vluchten",
+   "summary_nl": "Tijdens het bezoek van de Poolse premier Tusk aan China tekenden beide landen drie overeenkomsten, waaronder een over landbouwsamenwerking. Polen kreeg ook de toezegging dat de directe vliegverbinding met Peking hersteld wordt.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "chosen_at": "2026-12-09T13:11:38.158251+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130500052510793907",
+     "posted_at": "2026-12-09T03:09:29+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130620985472692627",
+     "posted_at": "2026-12-09T11:10:02+00:00"
+    }
+   ]
   }
  ]
 }
