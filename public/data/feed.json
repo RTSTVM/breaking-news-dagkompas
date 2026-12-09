@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T08:47:23.399860+00:00",
+ "generated": "2026-12-09T09:02:57.294757+00:00",
  "news": [
+  {
+   "id": "c10753",
+   "headline_nl": "Zelfincheckingssysteem Cathay Pacific valt uit op Hongkong en Narita",
+   "summary_nl": "Het zelfincheckingssysteem van Cathay Pacific heeft storingen op de luchthavens van Hongkong en Narita. Reizigers moesten noodgedwongen met de hand inchecken.",
+   "rubriek": "Tech",
+   "score": 4.45,
+   "verified_at": "2026-12-09T09:02:57.294757+00:00",
+   "posted_at": "2026-12-09T06:46:29+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130554660830535928"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130583242227040433"
+    }
+   ]
+  },
   {
    "id": "c10766",
    "headline_nl": "Sophie Exterkate (19) zet na stoppen met handbal koers naar schaatsen",
@@ -139,6 +158,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130573381108113516"
+    }
+   ]
+  },
+  {
+   "id": "c10640",
+   "headline_nl": "Nancy Pelosi houdt laatste toespraak in het Amerikaanse Congres",
+   "summary_nl": "De Democratische politica Nancy Pelosi, een langdurige China-hardliner, heeft haar laatste speech in het Amerikaanse Congres gehouden. Haar vertrek markeert het einde van een lange parlementaire carrière.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-09T09:02:57.294757+00:00",
+   "posted_at": "2026-12-09T03:22:43+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130503379122032787"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130583600735162486"
     }
    ]
   },
@@ -3382,52 +3420,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130144121654296860"
-    }
-   ]
-  },
-  {
-   "id": "c9505",
-   "headline_nl": "Britse Conservatieven beloven lagere zegelbelasting op aandelen",
-   "summary_nl": "De Tories beloven een verlaging van de zegelbelasting op aandelen en een hervorming van de Isa-spaargeldregeling. Het is een verkiezingsbelofte in het Verenigd Koninkrijk.",
-   "rubriek": "Buitenland",
-   "score": 4.35,
-   "verified_at": "2026-12-08T01:46:00.779287+00:00",
-   "posted_at": "2026-12-07T22:09:28+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130062162525622555"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130113925748248825"
-    }
-   ]
-  },
-  {
-   "id": "c9492",
-   "headline_nl": "Liberalen van Carney winnen twee zetels, maar verliezen Montreal",
-   "summary_nl": "Premier Mark Carney breidt zijn greep op het Canadese parlement uit nadat de Liberalen bij tussentijdse verkiezingen twee districten veroverden. Een verrassend verlies in Montreal toont echter groeiende onrust over zijn klimaatbeleid.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-08T06:38:05.796601+00:00",
-   "posted_at": "2026-12-07T21:58:34+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130059417500455355"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130184393935270090"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130218436563210684"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130267675586687167"
     }
    ]
   }

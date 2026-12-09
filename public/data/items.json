@@ -1,4 +1,28 @@
 {
  "date": "2026-12-09",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c10612",
+   "headline_nl": "Tandartspraktijk Hiroshima: politie vermoedt dat dader eerst een ander doodde en zichzelf",
+   "summary_nl": "Bij een vermoedelijke schietpartij in een tandartspraktijk in Hiroshima zijn twee mensen om het leven gekomen. Volgens de politie heeft één persoon waarschijnlijk de ander gedood en daarna zichzelf.",
+   "rubriek": "Buitenland",
+   "score": 6.1,
+   "chosen_at": "2026-12-09T09:02:57.294757+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2130492291282551124",
+     "posted_at": "2026-12-09T02:38:39+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130565349493858406",
+     "posted_at": "2026-12-09T07:28:57+00:00"
+    }
+   ]
+  }
+ ]
 }
