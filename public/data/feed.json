@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:25:24.410620+00:00",
+ "generated": "2026-12-09T12:41:05.221239+00:00",
  "news": [
   {
    "id": "c11030",
@@ -21,6 +21,10 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2130639487114076226"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130642661304320348"
     }
    ]
   },
@@ -78,6 +82,10 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2130619795175277050"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130643451783815365"
     }
    ]
   },
@@ -158,6 +166,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130617514409275720"
+    }
+   ]
+  },
+  {
+   "id": "c10907",
+   "headline_nl": "Dick Schreuder reist NEC-selectie alsnog achterna ondanks privéomstandigheden",
+   "summary_nl": "Trainer Dick Schreuder reist ondanks persoonlijke omstandigheden alsnog met de selectie van NEC mee. Hij sluit zich zo weer aan bij zijn ploeg.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-09T12:41:05.221239+00:00",
+   "posted_at": "2026-12-09T09:26:20+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130594888567701683"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130641050876232039"
     }
    ]
   },
@@ -3329,25 +3356,6 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2130202776731005424"
-    }
-   ]
-  },
-  {
-   "id": "c9668",
-   "headline_nl": "34 jaar cel voor man die een van de grootste branden in Californië stichtte",
-   "summary_nl": "Een man is veroordeeld tot 34 jaar cel voor het stichten van een van de grootste branden die Californië ooit heeft gekend. Het vonnis is vandaag bekendgemaakt.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-08T06:38:05.796601+00:00",
-   "posted_at": "2026-12-08T05:01:30+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130165854293680444"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130185143910273297"
     }
    ]
   }
