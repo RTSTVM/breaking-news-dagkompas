@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:23:59.653314+00:00",
+ "generated": "2026-12-09T17:39:46.513890+00:00",
  "news": [
   {
    "id": "c11271",
@@ -63,6 +63,10 @@
     {
      "name": "Finbarr Bermingham",
      "url": "https://x.com/fbermingham/status/2130700995042693534"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130716530375536998"
     }
    ]
   },
@@ -82,6 +86,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130690575523262589"
+    }
+   ]
+  },
+  {
+   "id": "c11229",
+   "headline_nl": "Bank of Canada verhoogt beleidsrente met 0,25 procentpunt naar 2,75 procent",
+   "summary_nl": "De Canadese centrale bank heeft de beleidsrente met een kwart procentpunt verhoogd naar 2,75 procent. Goud in Canadese dollars steeg na het besluit naar sessiehoogtes.",
+   "rubriek": "Economie",
+   "score": 5.3,
+   "verified_at": "2026-12-09T17:39:46.513890+00:00",
+   "posted_at": "2026-12-09T15:43:59+00:00",
+   "sources": [
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2130689925683032546"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130716643403714624"
     }
    ]
   },
@@ -346,6 +369,44 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2130698526682235122"
+    }
+   ]
+  },
+  {
+   "id": "c11091",
+   "headline_nl": "Sam Oomen rijdt voor Decathlon; overstap lijkt rond",
+   "summary_nl": "Wielrenner Sam Oomen was donderdag op trainingsrit met Decathlon, wat een overstap zou bevestigen. Officiële bevestiging is nog niet gedaan.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-09T17:39:46.513890+00:00",
+   "posted_at": "2026-12-09T13:16:35+00:00",
+   "sources": [
+    {
+     "name": "Daniel Benson",
+     "url": "https://x.com/dnlbenson/status/2130652833636635095"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2130713403408687354"
+    }
+   ]
+  },
+  {
+   "id": "c11086",
+   "headline_nl": "MIT krijgt eerste buiten de campus geïnstalleerde Google-quantumcomputer",
+   "summary_nl": "Het MIT wordt gastheer van het eerste Google-quantumcomputersysteem dat buiten de campussen van het bedrijf staat. Het doel is de technologie samen verder te ontwikkelen.",
+   "rubriek": "Tech",
+   "score": 3.55,
+   "verified_at": "2026-12-09T17:39:46.513890+00:00",
+   "posted_at": "2026-12-09T13:15:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130652451590000933"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130716607219450113"
     }
    ]
   },
@@ -3319,75 +3380,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130296689877496221"
-    }
-   ]
-  },
-  {
-   "id": "c9964",
-   "headline_nl": "Schreuder reist niet mee met NEC naar Armenië door privéomstandigheden",
-   "summary_nl": "NEC-trainer Dick Schreuder gaat niet mee naar Armenië voor het Europa League-duel met Ararat-Armenia. Hij blijft om privéredenen in Nederland.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-08T12:51:31.918723+00:00",
-   "posted_at": "2026-12-08T11:41:37+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130266543531421709"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130279148803285180"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130293361382658156"
-    }
-   ]
-  },
-  {
-   "id": "c9950",
-   "headline_nl": "Mariah Carey krijgt 600.000 dollar advocaatkosten terug na kersthitzaak",
-   "summary_nl": "Mariah Carey krijgt een bedrag van 600.000 dollar aan advocaatkosten terug na de rechtszaak over haar kersthit. Het gaat om een financiële afwikkeling van het juridische conflict.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-08T22:31:20.751863+00:00",
-   "posted_at": "2026-12-08T11:31:33+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130264012822602050"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130426435387154882"
-    }
-   ]
-  },
-  {
-   "id": "c9937",
-   "headline_nl": "Trafigura keert 8 miljard dollar uit aan handelaren na recordwinst",
-   "summary_nl": "Grondstoffenhandelaar Trafigura geeft 8 miljard dollar aan handelaren nu de winsten een record hebben bereikt. Het bedrijf profiteert van de sterke handelsresultaten.",
-   "rubriek": "Economie",
-   "score": 4.9,
-   "verified_at": "2026-12-08T11:49:16.415103+00:00",
-   "posted_at": "2026-12-08T11:16:53+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130260322401276033"
-    },
-    {
-     "name": "Javier Blas",
-     "url": "https://x.com/JavierBlas/status/2130261960042107076"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130297609566744825"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130310973193904289"
     }
    ]
   }
