@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-09T10:50:21.411469+00:00",
+ "generated": "2026-12-09T10:55:50.336586+00:00",
  "articles": [
+  {
+   "id": "c10926",
+   "headline": "Cboe onderzoekt tokenisatie van aandelen en ETF's met Ondo Finance",
+   "rubriek": "Economie",
+   "lead": "Beursoperator Cboe Global Markets onderzoekt samen met techbedrijf Ondo Finance of aandelen en ETF's die aan de Cboe-beurs genoteerd staan, kunnen worden getokeniseerd voor beleggers buiten de Verenigde Staten.",
+   "body": "Cboe, de op twee na grootste beursoperator van de VS, en Ondo Finance hebben daarvoor een intentieovereenkomst (MOU) getekend. Het is de eerste stap van Cboe op het gebied van tokenisatie: het omzetten van traditionele beleggingen naar de blockchain.\n\nDe twee partijen kijken samen met uitgevers van aandelen en ETF's naar de mogelijkheden om deze producten te tokeniseren. Het gaat daarbij om bepaalde, in aanmerking komende beleggers buiten de VS.\n\nDe samenwerking beperkt zich niet tot de tokens zelf. Cboe en Ondo onderzoeken ook een handelsplatform in de VS voor getokeniseerde aandelen. Ook bekijken ze hoe marktdata en indices van Cboe kunnen worden gebruikt in getokeniseerde producten en in producten die aan een index zijn gekoppeld.\n\nDaarnaast willen de partijen nagaan hoe derivaten van Cboe kunnen helpen bij risicobeheer in getokeniseerde markten.\n\nCboe stelt dat het alleen activa tokeniseert als de uitgever daarmee instemt. Of en wanneer producten van start gaan, hangt volgens het bedrijf af van de vraag van klanten en van de wettelijke eisen.",
+   "published_at": "2026-12-09T10:04:20+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130614696348692804"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130614032143200437"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10926.jpg",
+    "credit": "CoinDesk",
+    "credit_url": "https://x.com/CoinDesk/status/2130614032143200437",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-09T10:55:34.951484+00:00"
+  },
   {
    "id": "c10886",
    "headline": "Knesset schrapt onderdeel van rechterlijke hervorming, eerste wetgevende zege Eisenkot-blok",
@@ -32,6 +60,38 @@
    },
    "version": 2,
    "written_at": "2026-12-09T10:09:09.945974+00:00"
+  },
+  {
+   "id": "c10860",
+   "headline": "Spotify schrapt honderden banen en wil kantoor in Nederland sluiten",
+   "rubriek": "Tech",
+   "lead": "Spotify zegt afscheid te nemen van ongeveer 400 medewerkers, zo'n 5 procent van het personeel. Het bedrijf wil ook het kantoor in Amsterdam sluiten. Volgend jaar volgen mogelijk meer ontslagen.",
+   "body": "De streamingdienst maakte de reorganisatie woensdag bekend in een persbericht. Spotify wil meer focus aanbrengen, de bedrijfsvoering vereenvoudigen en de leiderschapsstructuur aanpassen. Het bedrijf zegt meer duidelijkheid nodig te hebben over wie waarvoor verantwoordelijk is, en teams die snel beslissen en handelen.\n\nDe twee topbestuurders, Alex Norström en Gustav Söderström, noemen het \"het moeilijkste soort beslissing dat we nemen\". Ze schrijven dat het bedrijf afscheid neemt van ongeveer 400 collega's.\n\nDaar blijft het niet bij. Spotify stelt ook veranderingen voor in enkele landen, die volgend jaar ongeveer 250 banen kunnen raken. Die plannen moeten nog langs de ondernemingsraden. In dat kader wil Spotify het Nederlandse kantoor in Amsterdam sluiten. In Duitsland verdwijnen een aantal vestigingen en gaat het bedrijf minder engineers in het land inzetten, zodat het ontwikkelwerk op minder plekken plaatsvindt.\n\nSpotify wil zich richten op de steden die het belangrijkst zijn: Stockholm, Londen, São Paulo, New York, Singapore en Los Angeles. Het bedrijf spreekt van de grootste verandering in de sector sinds piraterij en de opkomst van mobiel internet.\n\nOpvallend is dat het financieel goed gaat. Spotify boekte in de eerste helft van dit jaar 1,37 miljard euro winst. In het derde kwartaal steeg de omzet met 16 procent naar 4,97 miljard euro. Het aantal betalende abonnees groeide met 9 procent naar 306 miljoen en de dienst telde bijna 800 miljoen maandelijkse actieve gebruikers.\n\nEerder dit jaar zette Spotify al minder externe krachten in, schrapte het open vacatures en bespaarde het op vastgoed, software en leveranciers om het aantal ontslagen te beperken. In 2023 verloren 200 medewerkers hun baan, 2 procent van het personeel. Het aandeel Spotify steeg na de aankondiging 1 procent in de nahandel.",
+   "published_at": "2026-12-09T09:06:28+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130589887539675240"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130613443178689007"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130612930135671284"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10860.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/media/6419274/spotify-schrapt-honderden-banen-en-wil-kantoor-in-nederland-sluiten.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-09T10:55:50.329350+00:00"
   },
   {
    "id": "c10861",
@@ -17628,62 +17688,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T16:09:28.921086+00:00"
-  },
-  {
-   "id": "c6559",
-   "headline": "VinFast boekt groter verlies in derde kwartaal door internationale expansie",
-   "rubriek": "Economie",
-   "lead": "De Vietnamese elektrische autofabrikant VinFast heeft in het derde kwartaal een groter verlies geleden. Het bedrijf zit krap bij kas door zijn dure internationale expansiestrategie.",
-   "body": "Het verlies van VinFast liep in het derde kwartaal verder op. Het bedrijf kampt met financiële druk door de kosten van zijn uitbreiding over de landsgrenzen.\n\nHet verlies bedraagt 1 miljard dollar. VinFast breidt uit met fabrieken voor elektrische auto's in Mexico en de Filipijnen.",
-   "published_at": "2026-12-02T15:00:33+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128142281651757285"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128150964158836992"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/29988963/pexels-photo-29988963.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Cemrecan Yurtman",
-    "credit_url": "https://www.pexels.com/@cmrcn",
-    "pexels_id": 29988963,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T15:53:08.570303+00:00"
-  },
-  {
-   "id": "c6562",
-   "headline": "Zware regen beschadigt meer dan 20.000 tenten in Gaza",
-   "rubriek": "Buitenland",
-   "lead": "Zware regen heeft in Gaza volgens lokale autoriteiten meer dan 20.000 tenten beschadigd. Ook ziekenhuisafdelingen stroomden vol met modderig water. De storm zou nog ongeveer acht dagen aanhouden.",
-   "body": "Ontheemde Palestijnen moesten hun versleten tenten in de nacht van dinsdag op woensdag verstevigen. Dat hielp niet genoeg: duizenden tenten liepen onder. Op sommige ziekenhuisafdelingen stond het water vol modder.\n\nDe Palestijnse burgerbescherming waarschuwt dat meer dan tweeduizend gebouwen dreigen in te storten. Na de instorting van een gebouw in Gaza-Stad zijn drie mensen naar het Al Shifa-ziekenhuis gebracht.\n\nIsraël kwam vorige maand al onder druk te staan na eerdere overstromingen. Dat kwam onder meer van de Raad van Vrede van de Amerikaanse president Donald Trump. Buitenlandse regeringen en hulporganisaties riepen Israël op meer onderkomens en wintervoorraden toe te laten.\n\nIsraël zegt inmiddels meer dan 103.000 tenten voor de Gazastrook te hebben geregeld. Ook zouden 9.400 vrachtwagens met wintervoorraden het gebied zijn binnengekomen.\n\nHulporganisatie CARE schetst een ander beeld. Volgens de organisatie beperkt Israël de toegang tot noodzakelijke winterhulp nog steeds, ondanks maandenlange waarschuwingen. CARE spreekt van een tekort van ruim 80 procent aan dekens en matrassen. Nog geen 1 procent van de benodigde winterkleding is beschikbaar.\n\nRuim 1,3 miljoen Palestijnen wonen nog in tenten en tijdelijke onderkomens. Bijna een miljoen mensen verblijft volgens CARE op plekken met een middelgroot tot groot risico op overstromingen. Hulpverleners hebben te weinig middelen om het water af te voeren. Daardoor neemt het risico op diarree en huidinfecties toe.\n\n\"Gezinnen zitten opnieuw in het water, met doorweekte kleding, dekens en matrassen\", zegt CARE-woordvoerder Deniz Dönmez. \"Ze hebben vaak geen droge plek om te slapen. Voor jonge kinderen die al ziek of ondervoed zijn, kan dit levensbedreigend zijn.\"\n\nHamas en Israël zijn het nog altijd niet eens over de voorwaarden voor een definitief einde aan het conflict. Het gaat onder meer om de ontwapening van Hamas, de terugtrekking van Israëlische troepen en de wederopbouw van Gaza. Die wederopbouw kan volgens Israël pas beginnen als Hamas volledig is ontwapend.",
-   "published_at": "2026-12-02T14:56:30+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128141263861915847"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2128289400505151634"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6562.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/midden-oostenconflict/6418545/ziekenhuizen-en-duizenden-tenten-overstroomd-door-zware-regenval-in-gaza.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-03T00:55:55.483389+00:00"
   }
  ]
 }

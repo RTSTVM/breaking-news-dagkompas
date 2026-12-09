@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T10:36:31.156151+00:00",
+ "generated": "2026-12-09T10:52:02.024501+00:00",
  "news": [
+  {
+   "id": "c10926",
+   "headline_nl": "Cboe onderzoekt tokenisatie van aandelen en ETF's met Ondo Finance",
+   "summary_nl": "Beursoperator Cboe werkt samen met Ondo Finance om te onderzoeken of Cboe-genoteerde aandelen en ETF's getokeniseerd kunnen worden voor beleggers buiten de VS. Bloomberg meldt het partnerschap.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-09T10:52:02.024501+00:00",
+   "posted_at": "2026-12-09T10:04:20+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130614696348692804"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130614032143200437"
+    }
+   ]
+  },
   {
    "id": "c10886",
    "headline_nl": "Knesset schrapt onderdeel van rechterlijke hervorming, eerste wetgevende zege Eisenkot-blok",
@@ -17,6 +36,29 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2130595894638915909"
+    }
+   ]
+  },
+  {
+   "id": "c10860",
+   "headline_nl": "Spotify schrapt honderden banen en wil kantoor in Nederland sluiten",
+   "summary_nl": "Streamingdienst Spotify schrapt honderden banen wereldwijd. Het bedrijf wil ook het kantoor in Nederland sluiten.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-09T10:52:02.024501+00:00",
+   "posted_at": "2026-12-09T09:06:28+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130589887539675240"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130613443178689007"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130612930135671284"
     }
    ]
   },
@@ -3350,52 +3392,6 @@
     {
      "name": "Kitco News",
      "url": "https://x.com/KitcoNewsNOW/status/2130454363747332320"
-    }
-   ]
-  },
-  {
-   "id": "c9588",
-   "headline_nl": "Gezondheidsgroep hanteert nieuwe norm voor sterfgevallen door mazelen",
-   "summary_nl": "Een internationale gezondheidsgroep heeft een nieuwe standaard vastgesteld voor wat als sterfgeval door mazelen geldt. Dat moet beter inzicht geven in de werkelijke impact van de ziekte.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-12-08T03:49:10.904202+00:00",
-   "posted_at": "2026-12-08T01:23:58+00:00",
-   "sources": [
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2130111106974728643"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130145385939120500"
-    }
-   ]
-  },
-  {
-   "id": "c9564",
-   "headline_nl": "Japanse economie krimpt sterker: derde kwartaal herzien naar 0,8 procent",
-   "summary_nl": "Japan heeft het bbp over het derde kwartaal naar beneden bijgesteld. Op jaarbasis krimpt de economie nu met 0,8 procent.",
-   "rubriek": "Economie",
-   "score": 5.3,
-   "verified_at": "2026-12-08T02:32:10.996962+00:00",
-   "posted_at": "2026-12-08T00:30:51+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130097740872908971"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2130125540598091847"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130132851060257086"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130135144392737266"
     }
    ]
   }
