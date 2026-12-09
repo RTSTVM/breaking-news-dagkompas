@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-09T19:44:57.825813+00:00",
+ "generated": "2026-12-09T20:00:46.432850+00:00",
  "news": [
+  {
+   "id": "c11450",
+   "headline_nl": "Farm bill naar Huis van Afgevaardigden; senatoren willen biobrandstofregels aanpassen",
+   "summary_nl": "Het Amerikaanse Huis van Afgevaardigden brengt de farm bill deze week naar de vloer, zegt de Republikeinse leiding. Zes Republikeinse senatoren, onder wie de op een na hoogste Republikein, steunen het wetsvoorstel niet zolang de biobrandstofverplichtingen niet worden aangepakt.",
+   "rubriek": "Buitenland",
+   "score": 5.0,
+   "verified_at": "2026-12-09T20:00:46.432850+00:00",
+   "posted_at": "2026-12-09T19:44:59+00:00",
+   "sources": [
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2130750578464612856"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130750611486347468"
+    }
+   ]
+  },
+  {
+   "id": "c11451",
+   "headline_nl": "Fed verhoogt rente met 0,25 procentpunt, ondanks wens Trump",
+   "summary_nl": "De Amerikaanse centrale bank heeft unaniem besloten de rente met een kwart procentpunt te verhogen. Voorzitter Kevin Warsh zegt dat de Fed onafhankelijk handelt en ontkent een e-mail van Trump te hebben ontvangen.",
+   "rubriek": "Economie",
+   "score": 7.8,
+   "verified_at": "2026-12-09T20:00:46.432850+00:00",
+   "posted_at": "2026-12-09T19:42:50+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130753841209462879"
+    },
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/NickTimiraos/status/2130751148999024904"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130752832626184608"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2130752698853339542"
+    }
+   ]
+  },
   {
    "id": "c11444",
    "headline_nl": "Real Betis en Como spelen 0-0 in Champions League",
@@ -469,6 +515,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2130738978307604618"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130751146104959001"
     }
    ]
   },
@@ -1051,6 +1101,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2130731781016207771"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130752826330521837"
     }
    ]
   },
@@ -1855,8 +1909,8 @@
   },
   {
    "id": "c10629",
-   "headline_nl": "Trump liet via adviseur Natalie Harp Fed-bestuurders mailen om rentes te verlagen",
-   "summary_nl": "Volgens de New York Times en CNBC heeft Natalie Harp, adviseur van president Trump, dit weekend e-mails gestuurd naar leden van de Federal Reserve met de eis de rente te verlagen. De e-mail kwam overeen met een bericht dat Trump eerder op Truth Social plaatste, en het Witte Huis wilde er geen vragen over beantwoorden.",
+   "headline_nl": "Warsh ontkent e-mail van Trump-adviseur te hebben ontvangen om rentes te verlagen",
+   "summary_nl": "Fed-voorzitter Warsh zegt dat hij niet de e-mail ontving die andere Fed-bestuurders via adviseur Natalie Harp kregen. Hij hoorde er van hen over en zegt dat de inhoud grotendeels overeenkomt met wat Trump al eerder openbaar zei.",
    "rubriek": "Buitenland",
    "score": 7.4,
    "verified_at": "2026-12-09T03:23:15.910140+00:00",
@@ -3322,52 +3376,6 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2130355809288949952"
-    }
-   ]
-  },
-  {
-   "id": "c10080",
-   "headline_nl": "Senaat presenteert noodbegroting; Huis moet vrijdag stemmen om shutdown te voorkomen",
-   "summary_nl": "De Senaat heeft de noodbegroting tot 19 maart gepresenteerd, inclusief 12,5 miljard dollar voor de FAA. Het grotere pakket van het Huis is nog niet vrijgegeven, en een shutdown dreigt vrijdag.",
-   "rubriek": "Buitenland",
-   "score": 6.05,
-   "verified_at": "2026-12-08T18:36:22.943011+00:00",
-   "posted_at": "2026-12-08T14:17:55+00:00",
-   "sources": [
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130305878754578843"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130351734878843213"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130353084992041469"
-    },
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2130366153214271547"
-    }
-   ]
-  },
-  {
-   "id": "c10082",
-   "headline_nl": "Oekraïne krijgt financiering voor schuilplaatsen en luchtverdediging tijdens bezoek Finland",
-   "summary_nl": "Tijdens Zelensky's bezoek aan Finland is steun toegezegd voor schuilplaatsen en luchtverdediging. Zelensky wil de inhoud van het pakket niet openbaar maken om Rusland niet te helpen.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-08T15:59:24.186537+00:00",
-   "posted_at": "2026-12-08T14:06:48+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2130303081036349816"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130329433957634370"
     }
    ]
   }
