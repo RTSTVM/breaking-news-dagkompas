@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-09T22:05:32.304461+00:00",
+ "generated": "2026-12-09T22:21:13.466902+00:00",
  "news": [
+  {
+   "id": "c11533",
+   "headline_nl": "Nvidia-topman Huang krijgt salaris van 1 dollar tot einde boekjaar",
+   "summary_nl": "Nvidia meldt in een 8-K-document dat het salaris van topman Jensen Huang wordt teruggebracht tot 1 dollar tot het einde van het boekjaar. Het bedrijf heeft geen reden voor de maatregel gegeven in de melding.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2026-12-09T22:21:13.466902+00:00",
+   "posted_at": "2026-12-09T21:49:06+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2130781811907199064"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130784203587412394"
+    }
+   ]
+  },
+  {
+   "id": "c11529",
+   "headline_nl": "Nvidia dient vertraagd kwartaalrapport in na gemiste deadline",
+   "summary_nl": "Nvidia heeft zijn kwartaalrapport bij de Amerikaanse toezichthouder SEC pas ingediend nadat de deadline van vorige week was verstreken. Het bedrijf heeft nog geen verdere toelichting gegeven.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-09T22:21:13.466902+00:00",
+   "posted_at": "2026-12-09T21:45:17+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130781044525699308"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130780849998344333"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130785951806890056"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130783718641967212"
+    }
+   ]
+  },
   {
    "id": "c11525",
    "headline_nl": "Congres wil beperkingen op training met Boeing-Saab T-7 na problemen met toestel",
@@ -17,6 +63,48 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130780810512916565"
+    }
+   ]
+  },
+  {
+   "id": "c11530",
+   "headline_nl": "Huis van Afgevaardigden keurt verbod op Chinese auto's in VS tot 2042 goed",
+   "summary_nl": "Het Amerikaanse Huis van Afgevaardigden heeft een wetsvoorstel aangenomen dat Chinese voertuigen tot minstens 2042 uit de VS weert. Het voorstel moet nog door de Senaat.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-09T22:21:13.466902+00:00",
+   "posted_at": "2026-12-09T21:42:47+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130780746595930574"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130780221494178077"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130785362985333129"
+    }
+   ]
+  },
+  {
+   "id": "c11512",
+   "headline_nl": "Trump noemt inflatie 'stupiditeit' na renteverhoging van de Fed",
+   "summary_nl": "Trump reageert fel op de renteverhoging van de Federal Reserve en stelt dat niet succes maar 'stupiditeit' inflatie veroorzaakt. Zijn reactie volgt op een verhoging die hij volgens eerdere berichten niet had gewild.",
+   "rubriek": "Economie",
+   "score": 6.2,
+   "verified_at": "2026-12-09T22:21:13.466902+00:00",
+   "posted_at": "2026-12-09T21:26:43+00:00",
+   "sources": [
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2130776179393134684"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130782795547205890"
     }
    ]
   },
@@ -137,8 +225,8 @@
   },
   {
    "id": "c11470",
-   "headline_nl": "Arsenal - Real Madrid 2-4 bij rust; Bellingham scoort in extra tijd",
-   "summary_nl": "Arsenal en Real Madrid spelen een spannende eerste helft, met Real Madrid op 2-4 bij rust. Jude Bellingham scoorde in de extra tijd van de eerste helft.",
+   "headline_nl": "Real Madrid wint 4-2 van Arsenal in Champions League; Mbappé man of the match",
+   "summary_nl": "Arsenal en Real Madrid eindigden in de Champions League 2-4. Alle zes doelpunten vielen in de eerste helft, en Real Madrid is zeker van een plek in de topacht.",
    "rubriek": "Sport",
    "score": 4.65,
    "verified_at": "2026-12-09T20:32:36.783727+00:00",
@@ -409,8 +497,8 @@
   },
   {
    "id": "c11353",
-   "headline_nl": "Champions League-avond: PSV tegen Atlético, Real Betis tegen Como",
-   "summary_nl": "Op deze Champions League-avond speelt PSV tegen Atlético Madrid en Real Betis tegen Como. Een liveblog volgt de wedstrijden.",
+   "headline_nl": "PSV en Atlético Madrid delen de punten: 1-1 in Champions League",
+   "summary_nl": "Ricardo Pepi maakte vlak voor tijd de gelijkmaker na een discutabele strafschop voor Atlético. Real Betis en Como speelden in dezelfde avond 0-0.",
    "rubriek": "Sport",
    "score": 6.1,
    "verified_at": "2026-12-09T17:55:22.126491+00:00",
@@ -550,6 +638,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2130744084776022113"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130783304924229760"
     }
    ]
   },
@@ -642,6 +734,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130716530375536998"
+    }
+   ]
+  },
+  {
+   "id": "c11236",
+   "headline_nl": "Oekraïense aanval op Taganrog: minstens acht doden en 78 gewonden",
+   "summary_nl": "Oekraïne trof een dronefabriek in Taganrog. Regionale autoriteiten melden nu minstens acht doden en 78 mensen die medische hulp nodig hebben.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-09T22:21:13.466902+00:00",
+   "posted_at": "2026-12-09T16:00:50+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2130694165172191392"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130785822785835088"
     }
    ]
   },
@@ -3265,117 +3376,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2130373921849454875"
-    }
-   ]
-  },
-  {
-   "id": "c10265",
-   "headline_nl": "SEC wil crypto-regels versoepelen; richtlijn voor cryptolening mogelijk voor de feestdagen",
-   "summary_nl": "SEC-voorzitter Atkins zei dat de toezichthouder onnodige regeldruk voor crypto wil wegnemen. Een medewerker van de SEC liet weten dat er mogelijk voor de feestdagen initiële richtlijnen komen over cryptoleningstrategieën.",
-   "rubriek": "Economie",
-   "score": 4.15,
-   "verified_at": "2026-12-08T17:33:40.756653+00:00",
-   "posted_at": "2026-12-08T17:13:31+00:00",
-   "sources": [
-    {
-     "name": "U.S. Securities and Exchange Commission",
-     "url": "https://x.com/SECGov/status/2130350818281029813"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2130350070084039161"
-    }
-   ]
-  },
-  {
-   "id": "c10241",
-   "headline_nl": "EU wil meer concessies van China en bereidt tegenmaatregelen voor",
-   "summary_nl": "Brussel voelt zich gesterkt door een akkoord over hybride voertuigen en zoekt meer toegevingen van Peking. Als de gesprekken stuklopen, is de EU klaar om met tegenmaatregelen te reageren.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-08T20:42:31.208386+00:00",
-   "posted_at": "2026-12-08T17:05:24+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130348027587993908"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130401309371076619"
-    }
-   ]
-  },
-  {
-   "id": "c10226",
-   "headline_nl": "Drie verdachten aangeklaagd om Nvidia-servers illegaal naar China te leiden",
-   "summary_nl": "Het Amerikaanse ministerie van Justitie heeft drie verdachten aangeklaagd, onder wie het hoofd van een bedrijf dat Chinese raket- en radaronderdelen ontwikkelt. Zij zouden servers met Nvidia-technologie naar China hebben omgeleid.",
-   "rubriek": "Tech",
-   "score": 5.8,
-   "verified_at": "2026-12-08T17:17:49.983300+00:00",
-   "posted_at": "2026-12-08T16:36:07+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130342234121961614"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130340658397233193"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130345334417014821"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2130347446727266574"
-    }
-   ]
-  },
-  {
-   "id": "c10212",
-   "headline_nl": "Vader van Kevin De Bruyne reageert op situatie rond zijn zoon",
-   "summary_nl": "De vader van Kevin De Bruyne heeft zich uitgesproken over de situatie rond zijn zoon. Het gaat om de discussie over een mogelijke overstap.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-12-08T17:17:49.983300+00:00",
-   "posted_at": "2026-12-08T16:22:45+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130337296184480251"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2130347080073740299"
-    }
-   ]
-  },
-  {
-   "id": "c10215",
-   "headline_nl": "HBO deelt volledige trailer van Harry Potter-serie uit",
-   "summary_nl": "HBO heeft een volledige, langere trailer van de Harry Potter-serie gepubliceerd. Eerder was al een eerste officiële trailer met onder meer Peeves en Fluffy te zien.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-08T17:01:53.252036+00:00",
-   "posted_at": "2026-12-08T16:20:44+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130337983094304924"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130336785616318737"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130342480809951463"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130340754988073120"
     }
    ]
   }
