@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-09T13:22:15.364945+00:00",
+ "generated": "2026-12-09T13:30:13.171377+00:00",
  "videos": [
+  {
+   "date": "2026-12-09",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c10630",
+   "headline_nl": "Tusk sluit drie akkoorden met China, waaronder over landbouw en directe vluchten",
+   "rubriek": "Buitenland",
+   "duration_s": 35,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_6_132523.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_6_132523.jpg",
+   "produced_at": "2026-12-09T13:25:31.631776+00:00"
+  },
   {
    "date": "2026-12-09",
    "position": 5,
@@ -708,26 +720,14 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-28/item_1_090737.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-28/item_1_090737.jpg",
    "produced_at": "2026-11-28T09:07:43.321344+00:00"
-  },
-  {
-   "date": "2026-11-27",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c2653",
-   "headline_nl": "Franse inflatie daalt sterker dan verwacht door lagere energiekosten",
-   "rubriek": "Economie",
-   "duration_s": 32,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_5_131608.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_5_131608.jpg",
-   "produced_at": "2026-11-27T13:16:15.923026+00:00"
   }
  ],
  "show": {
   "date": "2026-12-09",
   "title": "Breaking News - de uitzending",
-  "duration_s": 221,
-  "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/uitzending_115547.mp4",
-  "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/uitzending_115547.jpg",
-  "produced_at": "2026-12-09T11:56:05.255211+00:00"
+  "duration_s": 224,
+  "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/uitzending_132948.mp4",
+  "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/uitzending_132948.jpg",
+  "produced_at": "2026-12-09T13:30:13.171309+00:00"
  }
 }

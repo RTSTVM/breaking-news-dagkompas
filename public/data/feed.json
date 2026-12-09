@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-09T13:11:38.158251+00:00",
+ "generated": "2026-12-09T13:27:21.187161+00:00",
  "news": [
+  {
+   "id": "c11071",
+   "headline_nl": "CNBC lanceert nieuwe digitale abonnementen en AI-beleggingstools op 11 januari",
+   "summary_nl": "Zakenzender CNBC introduceert volgende maand nieuwe digitale abonnementen en AI-gestuurde beleggingstools. De abonnementsvormen worden tegelijk uitgebreid met nieuwe functies.",
+   "rubriek": "Economie",
+   "score": 2.55,
+   "verified_at": "2026-12-09T13:27:21.187161+00:00",
+   "posted_at": "2026-12-09T13:00:10+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130649248332919157"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130648710606672320"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130648702914339040"
+    }
+   ]
+  },
   {
    "id": "c11030",
    "headline_nl": "Christian Eriksen beëindigt zijn profcarrière op 34-jarige leeftijd",
@@ -720,6 +743,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130544759517147645"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130648666004218230"
     }
    ]
   },
@@ -3337,25 +3364,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2130194417864568835"
-    }
-   ]
-  },
-  {
-   "id": "c9670",
-   "headline_nl": "PLA-luchtmacht toont hoogwaardige kunstvluchten op luchtvaartshow Zhuhai",
-   "summary_nl": "De Chinese luchtmacht heeft op de luchtvaartshow in Zhuhai precisievluchten laten zien. Het ging om een demonstratie van kunstvliegen op hoog niveau.",
-   "rubriek": "Buitenland",
-   "score": 3.35,
-   "verified_at": "2026-12-08T07:40:28.455913+00:00",
-   "posted_at": "2026-12-08T05:10:07+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130168020299612643"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130202776731005424"
     }
    ]
   }
