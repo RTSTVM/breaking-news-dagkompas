@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T09:02:57.294757+00:00",
+ "generated": "2026-12-09T09:18:21.138926+00:00",
  "news": [
   {
    "id": "c10753",
@@ -480,6 +480,25 @@
    ]
   },
   {
+   "id": "c10542",
+   "headline_nl": "Auto met zwaailichten verdwijnt in enorm zinkgat",
+   "summary_nl": "Een auto met zwaailichten is in een groot zinkgat verdwenen, zo meldt De Telegraaf. De oorzaak van het zinkgat en eventuele slachtoffers zijn in het bericht niet duidelijk.",
+   "rubriek": "Binnenland",
+   "score": 3.6,
+   "verified_at": "2026-12-09T09:18:21.138926+00:00",
+   "posted_at": "2026-12-08T23:25:22+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130443650295345634"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130589889427095607"
+    }
+   ]
+  },
+  {
    "id": "c10523",
    "headline_nl": "Matt Reeves tekent meerjarige eerstekijkdeal bij Warner Bros. Pictures",
    "summary_nl": "Filmmaker Matt Reeves, bekend van The Batman, heeft een meerjarige eerstekijkdeal getekend bij Warner Bros. Pictures. Hierdoor krijgt de studio als eerste zicht op zijn nieuwe projecten.",
@@ -645,6 +664,25 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2130452129626169615"
+    }
+   ]
+  },
+  {
+   "id": "c10472",
+   "headline_nl": "Raphinha heeft dit seizoen 26 doelpunten in Champions League en La Liga",
+   "summary_nl": "Barcelona-spits Raphinha heeft dit seizoen vijf keer gescoord in de Champions League en 21 keer in La Liga. Dat meldt voetbaljournalist Fabrizio Romano.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-09T09:18:21.138926+00:00",
+   "posted_at": "2026-12-08T21:36:43+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130416308215046490"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130589776206246266"
     }
    ]
   },
@@ -3374,52 +3412,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130095927373312264"
-    }
-   ]
-  },
-  {
-   "id": "c9530",
-   "headline_nl": "Oud-WK-darter Jason Heaver (51) plotseling overleden",
-   "summary_nl": "Oud-WK-darter Jason Heaver is op 51-jarige leeftijd plotseling overleden. Hij nam eerder deel aan het WK darts.",
-   "rubriek": "Sport",
-   "score": 4.25,
-   "verified_at": "2026-12-08T06:53:48.458975+00:00",
-   "posted_at": "2026-12-07T23:05:38+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2130076295195447625"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2130191445541679589"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130196081971437896"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130218186922430803"
-    }
-   ]
-  },
-  {
-   "id": "c9522",
-   "headline_nl": "Patiënt in Australië test negatief op ebola",
-   "summary_nl": "Gezondheidsautoriteiten van New South Wales melden dat een patiënt in een biocontainment-centrum negatief is getest op ebola. Het ging om een man die uit het ebola-epicentrum was teruggekeerd.",
-   "rubriek": "Buitenland",
-   "score": 5.05,
-   "verified_at": "2026-12-08T03:49:10.904202+00:00",
-   "posted_at": "2026-12-07T22:47:19+00:00",
-   "sources": [
-    {
-     "name": "SBS News",
-     "url": "https://x.com/SBSNews/status/2130071687399932140"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130144121654296860"
     }
    ]
   }
