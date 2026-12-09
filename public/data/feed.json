@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T07:14:06.058472+00:00",
+ "generated": "2026-12-09T07:29:40.135601+00:00",
  "news": [
   {
    "id": "c10737",
@@ -36,6 +36,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130546113144844674"
+    }
+   ]
+  },
+  {
+   "id": "c10701",
+   "headline_nl": "Man die zich als piloot voordeed, krijgt zes maanden cel na 245 gratis vluchten",
+   "summary_nl": "Een man die deed alsof hij piloot was, is veroordeeld tot zes maanden cel. Hij zou zich op die manier 245 keer gratis hebben laten vervoeren.",
+   "rubriek": "Buitenland",
+   "score": 2.55,
+   "verified_at": "2026-12-09T07:29:40.135601+00:00",
+   "posted_at": "2026-12-09T05:10:34+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130530521021354161"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130558499473985702"
     }
    ]
   },
@@ -3421,25 +3440,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130045120661668331"
-    }
-   ]
-  },
-  {
-   "id": "c9451",
-   "headline_nl": "Schumer schetst prioriteiten voor 2027: lonen, zorg en brandstofprijzen",
-   "summary_nl": "Senaatsleider Schumer heeft in de Senaat zijn prioriteiten voor 2027 uiteengezet. Hij noemt onder meer een hoger minimumloon, lagere brandstofprijzen en het terugdraaien van tarieven.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-08T00:59:56.904574+00:00",
-   "posted_at": "2026-12-07T20:52:46+00:00",
-   "sources": [
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130042857272537597"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130101352529309766"
     }
    ]
   }
