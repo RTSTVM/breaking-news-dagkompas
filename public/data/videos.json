@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-09T10:26:23.583718+00:00",
+ "generated": "2026-12-09T11:23:09.765375+00:00",
  "videos": [
+  {
+   "date": "2026-12-09",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c10958",
+   "headline_nl": "Twintig jaar teeltverbod na aardappelwratziekte in Groningen en Drenthe",
+   "rubriek": "Binnenland",
+   "duration_s": 31,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_3_112300.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_3_112300.jpg",
+   "produced_at": "2026-12-09T11:23:09.765233+00:00"
+  },
   {
    "date": "2026-12-09",
    "position": 2,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_3_092640.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_3_092640.jpg",
    "produced_at": "2026-11-27T09:26:47.969413+00:00"
-  },
-  {
-   "date": "2026-11-27",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c2390",
-   "headline_nl": "Nvidia laat fabrikanten serverleveringen naar Maleisië, Singapore, Thailand en Indonesië pauzeren",
-   "rubriek": "Tech",
-   "duration_s": 39,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_2_092416.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-27/item_2_092416.jpg",
-   "produced_at": "2026-11-27T09:24:20.566579+00:00"
   }
  ],
  "show": {
