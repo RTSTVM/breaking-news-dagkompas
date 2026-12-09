@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T00:19:18.360680+00:00",
+ "generated": "2026-12-09T00:34:43.743204+00:00",
  "news": [
+  {
+   "id": "c10540",
+   "headline_nl": "Samsung neemt Modexus Solutions over voor 14,5 miljard dollar",
+   "summary_nl": "Samsung koopt Modexus Solutions voor 14,5 miljard dollar als onderdeel van de inzet op AI-koeling. De overname past in de wedloop om datacenters en AI-infrastructuur koeler en efficiënter te maken.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-09T00:34:43.743204+00:00",
+   "posted_at": "2026-12-08T23:27:20+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130444143109255178"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130457767026511951"
+    }
+   ]
+  },
   {
    "id": "c10523",
    "headline_nl": "Matt Reeves tekent meerjarige eerstekijkdeal bij Warner Bros. Pictures",
@@ -3401,29 +3420,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130045973736849484"
-    }
-   ]
-  },
-  {
-   "id": "c9316",
-   "headline_nl": "Internationaal Strafhof stelt onderhandelingskader op over Amerikaanse sancties",
-   "summary_nl": "Het Internationaal Strafhof richt een onderhandelingskader in om de Amerikaanse sancties aan te pakken. Het hof stuurt ook een delegatie naar de VS om over de sancties van president Trump te praten.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-07T18:01:06.223659+00:00",
-   "posted_at": "2026-12-07T17:41:14+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2129996984945713318"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2129994658482720794"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130060359796957656"
     }
    ]
   }
