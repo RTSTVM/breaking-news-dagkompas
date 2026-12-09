@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T14:30:34.863662+00:00",
+ "generated": "2026-12-09T14:46:14.050716+00:00",
  "news": [
+  {
+   "id": "c11152",
+   "headline_nl": "Ajax zonder Ter Stegen en Berghuis naar Sint-Truiden in Conference League",
+   "summary_nl": "Trainer Míchel Sánchez heeft zijn selectie bekendgemaakt voor het Conference League-duel met Sint-Truiden. Doelman Marc ter Stegen en Steven Berghuis zijn niet meegereisd.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-09T14:46:14.050716+00:00",
+   "posted_at": "2026-12-09T14:19:16+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130668606262538488"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130672061731234041"
+    }
+   ]
+  },
   {
    "id": "c11128",
    "headline_nl": "Rivian lanceert handsfree rijsysteem om concurrentie met Tesla aan te gaan",
@@ -197,6 +216,10 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2130666767542620402"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2130669128864391270"
     }
    ]
   },
@@ -224,6 +247,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130642661304320348"
+    }
+   ]
+  },
+  {
+   "id": "c10984",
+   "headline_nl": "Nscale schrapt overname van Anyscale ter waarde van 1,65 miljard dollar",
+   "summary_nl": "Het Britse datacenterbedrijf Nscale trekt zich terug uit een overname van softwarebedrijf Anyscale van 1,65 miljard dollar. Volgens Bloomberg loopt het bedrijf vast in zijn kasstromen.",
+   "rubriek": "Economie",
+   "score": 5.0,
+   "verified_at": "2026-12-09T14:46:14.050716+00:00",
+   "posted_at": "2026-12-09T11:15:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130622257890296198"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130671311181783383"
     }
    ]
   },
@@ -541,6 +583,29 @@
    ]
   },
   {
+   "id": "c10793",
+   "headline_nl": "Zelensky: VS heeft macht om Poetin te stoppen, maar ziet de wil niet",
+   "summary_nl": "Zelensky staat bovenaan de jaarlijkse machtsranglijst van POLITICO voor Europa. In een interview zegt hij dat de VS de macht heeft om Poetin te stoppen, maar dat hij die wil niet ziet.",
+   "rubriek": "Buitenland",
+   "score": 3.9,
+   "verified_at": "2026-12-09T14:46:14.050716+00:00",
+   "posted_at": "2026-12-09T07:42:13+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130568686037553553"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130662859172630829"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130669766809354522"
+    }
+   ]
+  },
+  {
    "id": "c10801",
    "headline_nl": "China 'zeer bezorgd' over CIA-steun aan Amerikaanse AI-bedrijven",
    "summary_nl": "China reageert zeer bezorgd op een bericht dat de CIA leidende Amerikaanse AI-bedrijven helpt hun technologische voorsprong te behouden. Het bericht komt van Bloomberg.",
@@ -736,6 +801,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130530269618717015"
+    }
+   ]
+  },
+  {
+   "id": "c10671",
+   "headline_nl": "AOC reageert op Moreno: geothermie-wet die hij steunde",
+   "summary_nl": "Ocasio-Cortez reageerde fel op senator Bernie Moreno, die volgens haar vorige week haar wetsvoorstel over geothermische vergunningen steunde. Het is een politiek steekspel in het Amerikaanse Congres.",
+   "rubriek": "Buitenland",
+   "score": 2.95,
+   "verified_at": "2026-12-09T14:46:14.050716+00:00",
+   "posted_at": "2026-12-09T04:31:06+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130520588888297696"
+    },
+    {
+     "name": "Manu Raju",
+     "url": "https://x.com/mkraju/status/2130669240546136210"
     }
    ]
   },
@@ -3280,98 +3364,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130377372381716987"
-    }
-   ]
-  },
-  {
-   "id": "c9819",
-   "headline_nl": "Waterverdrag over Ganges tussen India en Bangladesh verloopt binnen dagen",
-   "summary_nl": "Het dertig jaar oude verdrag over de Ganges loopt af, terwijl tientallen miljoenen mensen afhankelijk zijn van de rivier. Onzekerheid over de watervoorziening neemt toe.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-08T20:11:07.335869+00:00",
-   "posted_at": "2026-12-08T08:46:14+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130222407059202178"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130393803915677798"
-    }
-   ]
-  },
-  {
-   "id": "c9823",
-   "headline_nl": "Indonesië evacueert ruim 3.600 mensen uit rellen in Papoea-stad",
-   "summary_nl": "Het Indonesische leger heeft meer dan 3.600 mensen geëvacueerd uit een Papoea-stad waar het tot rellen kwam. De onrust onderstreept het groeiende separatisme in de regio.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-08T09:13:55.182783+00:00",
-   "posted_at": "2026-12-08T08:45:56+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130222332522238297"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130227493642629397"
-    }
-   ]
-  },
-  {
-   "id": "c9820",
-   "headline_nl": "Franse presidentskandidaat David Lisnard staat voor beslissende week",
-   "summary_nl": "De opkomende kandidaat David Lisnard moet deze week laten zien of hij meer is dan een kortstondige sensatie in de Franse campagne. POLITICO beschrijft het als een cruciale week voor hem.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-08T15:12:36.045277+00:00",
-   "posted_at": "2026-12-08T08:43:13+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130221649685319997"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130309032166453439"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130317736894964131"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130320893284872694"
-    }
-   ]
-  },
-  {
-   "id": "c9804",
-   "headline_nl": "Azure en AWS vallen tegen wil en dank onder strenge EU-regels voor Big Tech",
-   "summary_nl": "Microsoft Azure en Amazon Web Services worden onder de Digital Markets Act van de EU gebracht, tegen hun wil in. Dat betekent dat zij net als grote platforms strengere verplichtingen krijgen.",
-   "rubriek": "Tech",
-   "score": 4.9,
-   "verified_at": "2026-12-08T10:16:40.073282+00:00",
-   "posted_at": "2026-12-08T08:10:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130213301812404240"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130240827800572208"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130245168326475942"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130262429246386457"
     }
    ]
   }
