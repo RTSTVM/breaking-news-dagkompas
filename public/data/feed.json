@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-09T16:36:20.947846+00:00",
+ "generated": "2026-12-09T16:52:01.019192+00:00",
  "news": [
+  {
+   "id": "c11271",
+   "headline_nl": "Jan Kumstat wint razendsnel van Sakamoto op ATP NextGen Finals",
+   "summary_nl": "Jan Kumstat (19) won in 48 minuten met 4-1, 4-1, 4-1 van Rei Sakamoto op de ATP NextGen Finals. Het is de snelste wedstrijd ooit op dit toernooi.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-09T16:52:01.019192+00:00",
+   "posted_at": "2026-12-09T16:36:14+00:00",
+   "sources": [
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2130704964725207402"
+    },
+    {
+     "name": "Tennis TV",
+     "url": "https://x.com/TennisTV/status/2130704364905918733"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2130703076751253724"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2130703168484909369"
+    }
+   ]
+  },
+  {
+   "id": "c11239",
+   "headline_nl": "EU-topfunctionarissen willen Xi Jinping ontmoeten op G20-top in Miami",
+   "summary_nl": "Hoge EU-functionarissen zoeken volgens bronnen een ontmoeting met de Chinese president Xi op de zijlijn van de G20-top in Miami. Het doel is het tegengaan van de overcapaciteit en de toenemende stroom Chinese importen.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-09T16:52:01.019192+00:00",
+   "posted_at": "2026-12-09T16:10:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130696492432138534"
+    },
+    {
+     "name": "Finbarr Bermingham",
+     "url": "https://x.com/fbermingham/status/2130700995042693534"
+    }
+   ]
+  },
   {
    "id": "c11223",
    "headline_nl": "Echtgenoot van Noorse prinses Märtha Louise met spoed geopereerd",
@@ -36,6 +82,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2130698779720397193"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130701527249527257"
     }
    ]
   },
@@ -181,6 +231,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2130698297778070002"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130704705735012491"
     }
    ]
   },
@@ -1463,6 +1517,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130575179281571994"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130702599661773163"
     }
    ]
   },
@@ -3326,52 +3384,6 @@
     {
      "name": "Maximiliano Herrera (Extreme Temperatures)",
      "url": "https://x.com/extremetemps/status/2130253914222321801"
-    }
-   ]
-  },
-  {
-   "id": "c9911",
-   "headline_nl": "Xi Jinping en Tusk pleiten voor meer dialoog vanwege protectionisme",
-   "summary_nl": "Chinese president Xi Jinping zei tegen de Poolse premier Donald Tusk dat beide landen de dialoog moeten versterken. Hij wees op oplopend protectionisme en wereldwijde instabiliteit.",
-   "rubriek": "Buitenland",
-   "score": 5.35,
-   "verified_at": "2026-12-08T13:07:10.141493+00:00",
-   "posted_at": "2026-12-08T10:45:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130252311045738963"
-    },
-    {
-     "name": "Finbarr Bermingham",
-     "url": "https://x.com/fbermingham/status/2130281396749095092"
-    }
-   ]
-  },
-  {
-   "id": "c9914",
-   "headline_nl": "Bitcoin test 50.000 dollar na instroom van 632 miljoen dollar in ETF's",
-   "summary_nl": "Bitcoin-ETF's trokken weer 632 miljoen dollar aan, waarna de koers de grens van 50.000 dollar aantikte. Eerder herstelde de koers zich boven 48.000 dollar na een forse daling.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-08T12:04:48.061100+00:00",
-   "posted_at": "2026-12-08T10:37:36+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130250432983506988"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130266159958110303"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130336223847711218"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130346679740063935"
     }
    ]
   }
