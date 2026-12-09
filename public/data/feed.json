@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:04:50.729967+00:00",
+ "generated": "2026-12-09T10:20:48.998994+00:00",
  "news": [
   {
    "id": "c10886",
@@ -36,6 +36,25 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2130595490341290408"
+    }
+   ]
+  },
+  {
+   "id": "c10804",
+   "headline_nl": "Noord-Korea vuurt meerdere ballistische raketten af, meldt Seoul",
+   "summary_nl": "Noord-Korea heeft volgens Seoul meerdere ballistische raketten afgevuurd in de richting van de Oostzee van Korea. De Japanse regering had eerder gemeld dat een raket mogelijk was gelanceerd.",
+   "rubriek": "Buitenland",
+   "score": 6.85,
+   "verified_at": "2026-12-09T10:20:48.998994+00:00",
+   "posted_at": "2026-12-09T07:58:18+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2130572735629971504"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130605703232626917"
     }
    ]
   },
@@ -3373,25 +3392,6 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2130135144392737266"
-    }
-   ]
-  },
-  {
-   "id": "c9549",
-   "headline_nl": "Meerdere woningen ontruimd door brand in Rotterdam; vuur breidt zich uit",
-   "summary_nl": "In Rotterdam zijn meerdere woningen ontruimd vanwege een brand die zich uitbreidt. Hulpdiensten zijn ter plaatse.",
-   "rubriek": "Binnenland",
-   "score": 6.0,
-   "verified_at": "2026-12-08T05:51:40.545404+00:00",
-   "posted_at": "2026-12-08T00:01:37+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130090382562087315"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130172642997018689"
     }
    ]
   }

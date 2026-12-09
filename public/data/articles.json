@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:19:41.160259+00:00",
+ "generated": "2026-12-09T10:24:57.429126+00:00",
  "articles": [
   {
    "id": "c10886",
@@ -25,7 +25,11 @@
     "pexels_id": 9623142,
     "origin": "pexels"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_2_102108.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_2_102108.jpg",
+    "duration_s": 28
+   },
    "version": 2,
    "written_at": "2026-12-09T10:09:09.945974+00:00"
   },
@@ -56,6 +60,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-09T10:09:22.769576+00:00"
+  },
+  {
+   "id": "c10804",
+   "headline": "Noord-Korea vuurt meerdere ballistische raketten af, meldt Seoul",
+   "rubriek": "Buitenland",
+   "lead": "Noord-Korea heeft woensdag meerdere ballistische raketten afgevuurd in de richting van de Oostzee van Korea, meldt Seoul. Het Japanse ministerie van Defensie spreekt van twee vermoedelijke ballistische raketten.",
+   "body": "Het Zuid-Koreaanse opperbevel meldt dat Noord-Korea meerdere ballistische raketten met een kort bereik heeft gelanceerd. Ze vlogen richting de zee tussen het Koreaanse schiereiland en Japan. Zuid-Korea noemt die de Oostzee, Japan spreekt van de Japanse Zee.\n\nHet Japanse ministerie van Defensie meldt twee vermoedelijke ballistische raketten. Volgens bronnen binnen de Japanse regering kwamen ze waarschijnlijk buiten de exclusieve economische zone van Japan terecht. Een Japanse regeringsbron zegt dat er geen schade is gemeld.\n\nPremier Sanae Takaichi gaf overheidsdiensten opdracht alles in het werk te stellen om informatie te verzamelen en te analyseren. Die informatie moet snel en nauwkeurig met het publiek worden gedeeld. Ook moet de veiligheid op zee en in de lucht gewaarborgd blijven.\n\nDe Japanse kustwacht riep schepen op nieuwe informatie in de gaten te houden. Ze moeten uit de buurt blijven van eventuele neergekomen voorwerpen.\n\nNoord-Korea vuurde de afgelopen maanden vaker raketten af in de richting van de zee tussen beide landen. Op 4 november testte het land nog nieuwe luchtafweer- en kruisraketten.",
+   "published_at": "2026-12-09T07:58:18+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2130572735629971504"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130605703232626917"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10804.jpg",
+    "credit": "Kyodo News",
+    "credit_url": "https://english.kyodonews.net/articles/-/93986",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-09T10:24:57.417664+00:00"
   },
   {
    "id": "c10753",
@@ -17652,34 +17684,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T00:55:55.483389+00:00"
-  },
-  {
-   "id": "c6532",
-   "headline": "122 lichamen in Kaapstad gevonden; mogelijk uitvaartfraude",
-   "rubriek": "Buitenland",
-   "lead": "De politie in Kaapstad onderzoekt de vondst van 122 lichamen op verschillende plekken in de stad. Er is een vermoeden van uitvaartfraude. Een verdachte is aangehouden en inmiddels op borgtocht vrij.",
-   "body": "De lichamen werden in november gevonden, verspreid over een periode van twee weken. Tien lagen in gedeelde kisten op twee begraafplaatsen, de rest in een opslagruimte in de stad. Op Maitland Cemetery, de grootste begraafplaats van Kaapstad, lag een kist met zes lichamen. Op Kuils River Cemetery, ten oosten van de stad, werden vier lichamen op één plek aangetroffen. Die vondsten brachten de politie naar de opslagruimte.\n\nDe politie heeft tot nu toe dertig lichamen kunnen identificeren. Bij nog eens dertig lukt dat voorlopig niet, omdat ze te ver in ontbinding zijn. Agenten werken eraan om meer lichamen te identificeren.\n\nEr zijn vier fraudezaken geopend. Een verdachte is aangehouden. Volgens Bongani Maqashalala, de plaatsvervangend commissaris van de politie in de provincie Westkaap, heeft hij agenten naar een deel van de lichamen geleid. Maqashalala sprak op een persconferentie over de kwartaalcijfers over criminaliteit.\n\nRechercheurs vermoeden dat een aantal lichamen twee jaar geleden al gecremeerd had moeten zijn. Families kregen volgens Maqashalala wel as en crematiebewijzen mee. \"Die zijn uiteraard vervalst\", zei hij. De uitvaartondernemingen worden onderzocht voor fraude, omdat ze de families volgens hem verkeerde informatie gaven.\n\nDe verdachte is op borgtocht vrijgelaten. De zaak is uitgesteld tot januari 2027. In Zuid-Afrika nemen zaken van fraude met uitvaartverzekeringen de laatste jaren toe. Aantijgingen tegen uitvaartondernemingen zelf komen ongebruikelijk voor.",
-   "published_at": "2026-12-02T14:49:17+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2128139446667153797"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2128182798687019029"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6532.jpg",
-    "credit": "BBC News (World)",
-    "credit_url": "https://www.bbc.com/news/articles/ck7v2mqd93mgo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_id=8B4206F4-EE5F-11F1-A871-CDB46B0B6F20&at_medium=social&at_campaign=Social_Flow&at_bbc_team=editorial&at_link_type=web_link&at_ptr_name=twitter&at_campaign_type=owned&at_format=link&at_link_origin=BBCWorld",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T17:59:07.033426+00:00"
   }
  ]
 }
