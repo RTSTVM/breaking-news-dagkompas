@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T19:29:29.123553+00:00",
+ "generated": "2026-12-09T19:44:57.825813+00:00",
  "news": [
+  {
+   "id": "c11444",
+   "headline_nl": "Real Betis en Como spelen 0-0 in Champions League",
+   "summary_nl": "In de Champions League eindigde Real Betis tegen Como op 0-0. Er zijn geen Nederlandse spelers bij betrokken.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-09T19:44:57.825813+00:00",
+   "posted_at": "2026-12-09T19:38:57+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130749582137032890"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130749056662339805"
+    }
+   ]
+  },
   {
    "id": "c11398",
    "headline_nl": "Herseninfarct treft oud-politicus Arend Jan Boekestijn (67)",
@@ -17,6 +36,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130736420151029936"
+    }
+   ]
+  },
+  {
+   "id": "c11383",
+   "headline_nl": "Healey temperert hoop op snelle hervormingen om energierekeningen te verlagen",
+   "summary_nl": "De Britse minister Healey zegt dat er niet snel hervormingen komen die de energierekeningen op korte termijn verlagen. Hij dempt daarmee verwachtingen over vroege ingrepen.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-09T19:44:57.825813+00:00",
+   "posted_at": "2026-12-09T18:16:09+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130728218688643075"
+    },
+    {
+     "name": "Javier Blas",
+     "url": "https://x.com/JavierBlas/status/2130747064254611504"
     }
    ]
   },
@@ -190,6 +228,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130736415994511638"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130747760609558879"
     }
    ]
   },
@@ -3326,60 +3368,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2130329433957634370"
-    }
-   ]
-  },
-  {
-   "id": "c10074",
-   "headline_nl": "Amazon sluit grote contractdeal met creator Kai Cenat",
-   "summary_nl": "Amazon heeft een grote contractdeal gesloten met de creator Kai Cenat. De overeenkomst omvat ook opties voor tv- en filmprojecten.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-08T14:25:40.039048+00:00",
-   "posted_at": "2026-12-08T14:00:11+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130301415100968982"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130301454691057919"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130304674230157703"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130307922219397217"
-    }
-   ]
-  },
-  {
-   "id": "c10072",
-   "headline_nl": "Mbappé en Konaté in selectie Real Madrid voor duel met Arsenal",
-   "summary_nl": "Kylian Mbappé en Ibrahima Konaté zijn opgenomen in de selectie van Real Madrid voor het Champions League-duel met Arsenal. Mbappé was tot het laatste moment onzeker over zijn deelname.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-08T14:09:27.266177+00:00",
-   "posted_at": "2026-12-08T13:55:40+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130301857277051218"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130300278414934157"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130373266397356232"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130373209253945811"
     }
    ]
   }
