@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:01:55.573970+00:00",
+ "generated": "2026-12-09T15:17:36.270778+00:00",
  "news": [
   {
    "id": "c11150",
@@ -59,6 +59,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130675707437035995"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130677641707421812"
     }
    ]
   },
@@ -144,8 +148,8 @@
   },
   {
    "id": "c11090",
-   "headline_nl": "Basile wint van Kouamé met 4-2, 4-2 op Next Gen ATP Finals",
-   "summary_nl": "De Italiaanse wildcard Basile heeft Kouamé in twee sets verslagen op de Next Gen ATP Finals. De wedstrijd duurde 41 minuten.",
+   "headline_nl": "Kouamé redt drie matchpoints en forceert vijfde set tegen Basile",
+   "summary_nl": "Basile leidde met 2-0 in sets, maar Kouamé redde in de vierde set drie matchpoints. Na een tiebreak van 9-9 staat het gelijk en volgt een beslissende vijfde set op de Next Gen ATP Finals.",
    "rubriek": "Sport",
    "score": 3.0,
    "verified_at": "2026-12-09T13:42:59.766060+00:00",
@@ -281,6 +285,25 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2130669128864391270"
+    }
+   ]
+  },
+  {
+   "id": "c11046",
+   "headline_nl": "PowNed doet aangifte van bedreiging met mes in Amsterdam",
+   "summary_nl": "YouTuber PowNed heeft aangifte gedaan na een bedreiging met een mes in Amsterdam. Het incident wordt onderzocht.",
+   "rubriek": "Binnenland",
+   "score": 4.85,
+   "verified_at": "2026-12-09T15:17:36.270778+00:00",
+   "posted_at": "2026-12-09T12:26:18+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130640177303306588"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130680351429198189"
     }
    ]
   },
@@ -904,6 +927,25 @@
     {
      "name": "Manu Raju",
      "url": "https://x.com/mkraju/status/2130669240546136210"
+    }
+   ]
+  },
+  {
+   "id": "c10672",
+   "headline_nl": "Bad Bunny noemt Witte Huis 'comedy show' na gebruik van zijn muziek door ICE",
+   "summary_nl": "Popster Bad Bunny noemde het Witte Huis een 'f***ing comedy show' nadat de regering zijn muziek gebruikte in promotie voor de immigratiedienst ICE. Hij zegt dat de wereld om het Witte Huis lacht.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-09T15:17:36.270778+00:00",
+   "posted_at": "2026-12-09T04:29:27+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130520172800958883"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2130679838369546657"
     }
    ]
   },
@@ -3310,52 +3352,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130374324586504576"
-    }
-   ]
-  },
-  {
-   "id": "c9861",
-   "headline_nl": "New York Times klaagt AI-bedrijf van Elon Musk aan om auteursrecht",
-   "summary_nl": "De New York Times heeft het AI-bedrijf van Elon Musk aangeklaagd wegens inbreuk op auteursrecht. De krant stelt dat haar artikelen zonder toestemming zijn gebruikt.",
-   "rubriek": "Tech",
-   "score": 4.3,
-   "verified_at": "2026-12-08T10:47:37.430110+00:00",
-   "posted_at": "2026-12-08T09:36:15+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130234997705420896"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130248773863444914"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2130317248094957641"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130327333873586454"
-    }
-   ]
-  },
-  {
-   "id": "c9834",
-   "headline_nl": "Bestuurder (34) en bezoeker (37) slachtoffers van ongeval bij tankstation A32",
-   "summary_nl": "Bij het ongeval bij het tankstation langs de A32 zijn een bestuurder (34) en een bezoeker (37) slachtoffer geworden. Het dodelijke ongeluk speelde zich af in Friesland.",
-   "rubriek": "Binnenland",
-   "score": 4.2,
-   "verified_at": "2026-12-08T09:45:11.152215+00:00",
-   "posted_at": "2026-12-08T09:08:51+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130228100571262996"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130233900345524605"
     }
    ]
   }
