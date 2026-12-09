@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:20:40.367870+00:00",
+ "generated": "2026-12-09T16:36:20.947846+00:00",
  "news": [
   {
    "id": "c11223",
@@ -17,6 +17,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130690575523262589"
+    }
+   ]
+  },
+  {
+   "id": "c11177",
+   "headline_nl": "Verkoop van bestaande woningen in VS daalt in november bijna 15 procent",
+   "summary_nl": "De verkoop van bestaande woningen in de Verenigde Staten is in november met bijna 15 procent gedaald. De prijzen dalen tegelijkertijd eindelijk.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-09T16:36:20.947846+00:00",
+   "posted_at": "2026-12-09T15:05:39+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130680281862472137"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130698779720397193"
     }
    ]
   },
@@ -147,6 +166,25 @@
    ]
   },
   {
+   "id": "c11105",
+   "headline_nl": "Google: toekomstige quantumcomputers zouden bitcoin-sleutel in 21 seconden kunnen kraken",
+   "summary_nl": "Onderzoekers van Google Quantum AI schatten dat een netwerk van toekomstige quantumcomputers een bitcoin-privésleutel in 21 seconden zou kunnen kraken. De hardware bestaat nog niet en kwetsbare systemen zullen naar verwachting eerst overstappen op post-quantumcryptografie.",
+   "rubriek": "Tech",
+   "score": 4.6,
+   "verified_at": "2026-12-09T16:36:20.947846+00:00",
+   "posted_at": "2026-12-09T13:33:59+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130657210090811408"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130698297778070002"
+    }
+   ]
+  },
+  {
    "id": "c11087",
    "headline_nl": "Chris Brown schikt zaak over hondenaanval; huishoudster krijgt 9,5 miljoen dollar",
    "summary_nl": "Zanger Chris Brown heeft een schikking getroffen in een zaak over een aanval waarbij zijn hond een vrouw in het gezicht beet. De huishoudster krijgt 9,5 miljoen dollar.",
@@ -185,6 +223,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130660424102109481"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130698526682235122"
     }
    ]
   },
@@ -667,6 +709,10 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2130632686133981583"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2130700878734840081"
     }
    ]
   },
@@ -3326,44 +3372,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2130346679740063935"
-    }
-   ]
-  },
-  {
-   "id": "c9892",
-   "headline_nl": "Anthropic en OpenAI vinden fout in zwakkere versie van elliptische-curvecryptografie",
-   "summary_nl": "Volgens een rapport hebben onderzoekers van Anthropic en OpenAI een fout gevonden in een zwakkere variant van elliptische-curvecryptografie. De impact op bestaande systemen is nog onduidelijk.",
-   "rubriek": "Tech",
-   "score": 4.2,
-   "verified_at": "2026-12-08T21:59:45.731949+00:00",
-   "posted_at": "2026-12-08T10:14:15+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130244557614772350"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2130415897118433741"
-    }
-   ]
-  },
-  {
-   "id": "c9890",
-   "headline_nl": "Verdacht pakketje bij Tweede Kamer blijkt relatiegeschenk",
-   "summary_nl": "Een verdacht pakketje bij een gebouw van de Tweede Kamer bleek een relatiegeschenk te zijn. Er was daarmee geen veiligheidsdreiging.",
-   "rubriek": "Binnenland",
-   "score": 5.5,
-   "verified_at": "2026-12-08T10:32:15.198738+00:00",
-   "posted_at": "2026-12-08T10:11:16+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130243806956011829"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130245092136845472"
     }
    ]
   }

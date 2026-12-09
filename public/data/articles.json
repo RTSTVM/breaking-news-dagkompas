@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:34:19.917915+00:00",
+ "generated": "2026-12-09T16:39:51.414108+00:00",
  "articles": [
   {
    "id": "c11223",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-09T16:08:26.366472+00:00"
+  },
+  {
+   "id": "c11177",
+   "headline": "Verkoop van bestaande woningen in VS daalt in november bijna 15 procent",
+   "rubriek": "Economie",
+   "lead": "De verkoop van bestaande woningen in de Verenigde Staten is in november met 14,7 procent gedaald ten opzichte van een jaar eerder. Het tempo is het laagst sinds 2010. De huizenprijzen geven voor het tweede maand op rij iets mee.",
+   "body": "Op jaarbasis kwam de verkoop uit op 3,49 miljoen woningen, gecorrigeerd voor seizoen. Dat is 6,2 procent minder dan in oktober, meldt de Amerikaanse makelaarsvereniging NAR. Analisten rekenden op 3,6 miljoen.\n\nNAR-hoofdeconoom Lawrence Yun verwacht een zwart jaar. \"Zonder twijfel is 2026 het jaar met de laagste woningverkoop sinds 1995\", zei hij tegen journalisten. De cijfers zijn gebaseerd op afgesloten verkopen. De contracten zijn dus waarschijnlijk in september en oktober getekend. In die maanden steeg de gemiddelde rente op een 30-jarige vaste hypotheek volgens Mortgage News Daily snel, van rond de 6 procent naar boven de 7,5 procent.\n\nHet aanbod groeit wel. Eind november stonden er 1,50 miljoen woningen te koop, 4,2 procent meer dan een jaar eerder. Bij het huidige verkooptempo is dat genoeg voor 5,2 maanden. Pas bij zes maanden is de markt in balans tussen kopers en verkopers. Er is dus nog altijd te weinig aanbod voor de vraag.\n\nDe prijzen komen intussen onder druk. De mediane verkoopprijs was in november 409.400 dollar, 0,1 procent lager dan een jaar eerder. Het is de tweede maand op rij met een daling, want het cijfer voor oktober is naar beneden bijgesteld. De betaalbaarheid ligt volgens de NAR ver onder het historische gemiddelde.\n\n\"De huizenprijzen stijgen landelijk niet meer en verkopers beseffen dat ze hun vraagprijs misschien moeten verlagen als een huis al langer te koop staat en ze moeten verkopen\", aldus Yun. Volgens hem hebben de meeste huiseigenaren nog altijd flink wat overwaarde door de grote prijsstijgingen sinds voor de pandemie.\n\nDe verkoop daalde in het hele land, maar het hardst in het westen en het zuiden. Het westen is het duurste deel van de VS. In het zuiden is doorgaans de meeste activiteit.\n\nEen woning stond mediaan 39 dagen te koop, tegen 35 dagen in oktober en 36 dagen een jaar eerder. Zo'n 30 procent van de woningen werd contant betaald, tegen 29 procent in oktober en 27 procent een jaar geleden. Starters maakten een kleine comeback: zij kochten 31 procent van de woningen, tegen 29 procent in oktober en 30 procent in 2025.",
+   "published_at": "2026-12-09T15:05:39+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130680281862472137"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130698779720397193"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11177.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html?taid=6b196e431878d90001a1a810&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-09T16:39:39.539058+00:00"
   },
   {
    "id": "c11168",
@@ -196,6 +224,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-09T15:06:20.245173+00:00"
+  },
+  {
+   "id": "c11105",
+   "headline": "Google: toekomstige quantumcomputers zouden bitcoin-sleutel in 21 seconden kunnen kraken",
+   "rubriek": "Tech",
+   "lead": "Onderzoekers van Google Quantum AI en het Zweedse KTH schatten dat een netwerk van toekomstige quantumcomputers een bitcoin-privésleutel in 21 seconden kan kraken. Zo'n aanval zou slagen voordat een transactie is bevestigd.",
+   "body": "De schatting staat in een nieuw paper dat dinsdag verscheen, getiteld \"Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies\". Het beschrijft hoe meerdere quantumcomputers samen de tijd drastisch kunnen verkorten die nodig is om de cryptografie achter bitcointransacties te breken.\n\nVolgens de onderzoekers zijn daarvoor tot dertien quantumcomputers nodig die via een quantumnetwerk met elkaar verbonden zijn. Bij gewone netwerkverbindingen gaat het om 37 machines. Een enkele, vooraf voorbereide quantumcomputer zou ongeveer 292 seconden nodig hebben om een privésleutel te achterhalen. Door het werk te verdelen zakt die tijd naar zo'n 21 seconden, uitgaande van een snelle supergeleidende architectuur.\n\nDat is relevant omdat bitcoin gemiddeld elke tien minuten een nieuw blok maakt. Volgens het wiskundige model van de onderzoekers stijgt de kans dat een sleutel wordt achterhaald vóór bevestiging van een transactie daardoor van 61,4 procent naar 96,6 procent. Ook adressen die hun publieke sleutel achter een hash verbergen, geven die sleutel meestal prijs zodra de eigenaar zijn munten uitgeeft. Daardoor ontstaat een kwetsbaar moment. De voorbereide machines kunnen bovendien opnieuw worden gebruikt voor veel verschillende sleutels.\n\nToch is er een groot voorbehoud: de benodigde machines bestaan nog niet. Het Bitcoin Security Consortium noemt het paper een theoretische schatting zonder nieuwe machine of experiment en stelt dat er vandaag niets verandert voor bitcoin. Volgens het consortium is er niet één zo'n machine bekend en verwachten de meeste experts er niet vóór de jaren 2030 een. De onderzoekers erkennen zelf dat quantumnetwerken technisch nog een onopgelost probleem zijn, zeker voor de supergeleidende architectuur achter de schatting van 21 seconden.\n\nBitcoin-ontwikkelaars werken al aan alternatieven voor de huidige cryptografie. Ze onderzoeken handtekeningen op basis van hashes, die niet kwetsbaar zijn voor de aanval uit het paper. Bedrijven als BlackRock, Coinbase en Galaxy steunen pogingen om de overstap naar quantumbestendige cryptografie te versnellen. Een eerste ontwerp voor die upgrade ligt er al. Ontwikkelaars mikken op eind januari 2027 voor conceptvoorstellen over quantumbestendige handtekeningen en hun integratie in het netwerk.",
+   "published_at": "2026-12-09T13:33:59+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130657210090811408"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130698297778070002"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11105.jpg",
+    "credit": "CoinDesk",
+    "credit_url": "https://x.com/CoinDesk/status/2130657210090811408",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-09T16:39:51.400639+00:00"
   },
   {
    "id": "c11087",
@@ -17602,70 +17658,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-02T21:54:16.882191+00:00"
-  },
-  {
-   "id": "c6858",
-   "headline": "Apple-winkels kampen met tekort aan reserveonderdelen voor iPhone Duo",
-   "rubriek": "Tech",
-   "lead": "Apple-winkels kampen met een tekort aan vervangende schermen en andere onderdelen voor de iPhone Duo. Sommige klanten staan op een wachtlijst voor reparatie of een vervangend toestel.",
-   "body": "Het tekort bemoeilijkt de introductie van de vouwbare telefoon, die sinds de lancering te maken heeft met gebarsten schermen. Het is de eerste keer dat Apple op de markt voor vouwbare toestellen stapt. Het bedrijf noemde de schermproblemen eerder een probleem voor slechts een kleine minderheid van de toestellen.\n\nApple pakte de gebarsten schermen aanvankelijk aan door complete toestellen te vervangen. Onlangs schakelde het bedrijf over op reparatie. Omdat klanten met gebarsten schermen blijven binnenkomen, hebben winkels vaak te weinig geschikte onderdelen. Dat blijkt uit een intern memo dat recent rondging. Volgens dat memo is het probleem binnenkort opgelost.\n\nNu draait Apple de eerdere koerswijziging deels terug. Winkels mogen beschadigde Duo's weer omruilen voor een vervangend toestel of een nieuw winkeltoestel als er geen onderdelen beschikbaar zijn. Zijn die toestellen er ook niet, dan moeten klanten wachten. Het memo noemt verder de mogelijkheid om onderdelen te bestellen.\n\nDe levering van nieuwe toestellen is flink verbeterd. Online bestellingen komen deze maand binnen. Bij de lancering was de beschikbaarheid nog beperkt.\n\nDe Duo verkoopt ondanks de problemen goed. Uit recent onderzoek blijkt dat de telefoon beter verkoopt dan andere vouwbare modellen van Samsung, de leider op die markt. Apple staat onder druk om nieuwe inkomstenbronnen aan te boren. Het bedrijf, dat nu wordt geleid door topman John Ternus, heeft te maken met stijgende geheugenprijzen door de AI-hausse.",
-   "published_at": "2026-12-02T20:38:25+00:00",
-   "sources": [
-    {
-     "name": "Mark Gurman",
-     "url": "https://x.com/markgurman/status/2128227534122680589"
-    },
-    {
-     "name": "Mark Gurman",
-     "url": "https://x.com/markgurman/status/2128227310264308075"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128256679011602472"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2128260187819560972"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6858.jpg",
-    "credit": "TechCrunch",
-    "credit_url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/?utm_medium=organic_social&utm_source=TWITTER",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-02T23:08:31.261621+00:00"
-  },
-  {
-   "id": "c6845",
-   "headline": "Japan voert geen algemeen leeftijdsverbod op sociale media voor kinderen in",
-   "rubriek": "Tech",
-   "lead": "Japan stuurt niet aan op een algemeen leeftijdsverbod voor kinderen op sociale media. Het Japanse agentschap voor kinderen en gezinnen ziet te weinig grond om hun rechten zo in te perken, zegt een regeringsbron.",
-   "body": "Het Children and Families Agency zal waarschijnlijk geen brede, op leeftijd gebaseerde beperkingen invoeren voor het socialemediagebruik van kinderen. Dat zegt een regeringsbron woensdag. De zorg is dat er onvoldoende grond is om de rechten van kinderen in te perken.\n\nEen panel van experts bij het agentschap boog zich over de vraag of Japan het voorbeeld moet volgen van landen die sociale media voor kinderen verbieden of beperken. Die landen doen dat uit zorg over de geestelijke gezondheid van kinderen en het risico op schadelijke inhoud. In een tussenrapport van juli stelde het panel nog dat de discussie over leeftijdsgrenzen verder verdiept moest worden.\n\nBinnen het panel klonk ook kritiek. Sommige leden wezen erop dat sociale media kinderen een plek geven waar ze zich erkend voelen. Ook vonden zij dat er een sterkere wetenschappelijke onderbouwing nodig is om de vrijheid van meningsuiting van kinderen te beperken.\n\nIn plaats van een algemeen verbod wil het agentschap aanbieders van sociale media verplichten de leeftijd van gebruikers te controleren. Dat moet gebeuren met de identificatienummerkaarten die de meeste inwoners van Japan hebben, aldus de bron.\n\nHet panel maakt naar verwachting binnenkort zijn eindrapport op, mogelijk al voor het einde van deze maand. Het doel is om wetgeving in te dienen tijdens de parlementaire zitting die in januari begint.\n\nAustralië heeft sociale media verboden voor kinderen onder de 16. De Europese Commissie presenteerde de EU Kids Act, met voorgestelde maatregelen om het gebruik door kinderen onder de 15 te beperken.",
-   "published_at": "2026-12-02T20:18:21+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2128222256442601659"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2128311984982753418"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c6845.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/business/technology/japan-to-forgo-blanket-age-based-social-media-ban-for-children",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-03T02:42:50.257051+00:00"
   }
  ]
 }
