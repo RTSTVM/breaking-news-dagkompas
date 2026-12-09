@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-09T18:42:27.010723+00:00",
+ "generated": "2026-12-09T18:57:59.758572+00:00",
  "news": [
+  {
+   "id": "c11398",
+   "headline_nl": "Herseninfarct treft oud-politicus Arend Jan Boekestijn (67)",
+   "summary_nl": "Arend Jan Boekestijn (67) heeft een herseninfarct gehad, zo meldt De Telegraaf. Hij zegt snel weer te kunnen praten.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-09T18:57:59.758572+00:00",
+   "posted_at": "2026-12-09T18:25:18+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130730522020069787"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130736420151029936"
+    }
+   ]
+  },
   {
    "id": "c11387",
    "headline_nl": "De Ligt reageert op kritiek van Gary Neville en protesten van fans",
@@ -21,6 +40,56 @@
    ]
   },
   {
+   "id": "c11363",
+   "headline_nl": "NOS-presentator Jeroen Overbeek (60) overleden",
+   "summary_nl": "NOS-presentator Jeroen Overbeek is op 60-jarige leeftijd overleden, meldt RTL Nieuws. Er zijn verder nog geen details bekend over de doodsoorzaak.",
+   "rubriek": "Cultuur en leven",
+   "score": 6.1,
+   "verified_at": "2026-12-09T18:57:59.758572+00:00",
+   "posted_at": "2026-12-09T18:04:37+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130725317094363640"
+    },
+    {
+     "name": "Rob Jetten (minister-president)",
+     "url": "https://x.com/MinPres/status/2130736736799961559"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130736417995186575"
+    }
+   ]
+  },
+  {
+   "id": "c11374",
+   "headline_nl": "Anthony Joshua tikt Tyson Fury tijdens face-off",
+   "summary_nl": "Anthony Joshua kriebelde Tyson Fury tijdens hun laatste confrontatie voor hun gevecht. BBC Sport doet verslag van het moment.",
+   "rubriek": "Sport",
+   "score": 3.0,
+   "verified_at": "2026-12-09T18:57:59.758572+00:00",
+   "posted_at": "2026-12-09T17:58:35+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2130723801474519489"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2130727987771515388"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130736423330357482"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130736414333485169"
+    }
+   ]
+  },
+  {
    "id": "c11353",
    "headline_nl": "Champions League-avond: PSV tegen Atlético, Real Betis tegen Como",
    "summary_nl": "Op deze Champions League-avond speelt PSV tegen Atlético Madrid en Real Betis tegen Como. Een liveblog volgt de wedstrijden.",
@@ -36,6 +105,14 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130720292125495576"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130737028031746124"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130736748200075745"
     }
    ]
   },
@@ -105,6 +182,10 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2130723496586367206"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130736415994511638"
     }
    ]
   },
@@ -462,8 +543,8 @@
   },
   {
    "id": "c11106",
-   "headline_nl": "Sui activeert quantumbestendige handtekeningen op mainnet",
-   "summary_nl": "Het Sui-netwerk heeft met protocolversie 145 ondertekening met de ML-DSA-65-standaard ingeschakeld op het mainnet. Accounts kunnen transacties nu ondertekenen met dit post-quantumalgoritme dat sinds november op het testnet draaide.",
+   "headline_nl": "Sui activeert quantumbestendige validatorsleutels op mainnet",
+   "summary_nl": "Sui heeft de upgrade naar quantumbestendige validatorsleutels live gezet op het mainnet, zo corrigeert CoinDesk een eerder bericht. Sui heeft nog geen hardwarewallet; Ledger ondersteunt wel initiële ML-DSA-handtekeningen.",
    "rubriek": "Tech",
    "score": 3.6,
    "verified_at": "2026-12-09T17:23:59.653314+00:00",
@@ -476,6 +557,10 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2130710926303134041"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2130735005580120468"
     }
    ]
   },
@@ -1578,6 +1663,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130686431802622319"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130734944284512504"
     }
    ]
   },
@@ -3299,71 +3388,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130309913456803931"
-    }
-   ]
-  },
-  {
-   "id": "c10058",
-   "headline_nl": "Alisson wil blijven bij Liverpool, maar toekomst is nog onzeker",
-   "summary_nl": "Keeper Alisson zegt dat zijn wens is om bij Liverpool te blijven en dat de club dat ook wil. Er wordt nog gesproken over zijn toekomst, maar een akkoord is er nog niet.",
-   "rubriek": "Sport",
-   "score": 3.35,
-   "verified_at": "2026-12-08T13:53:53.954626+00:00",
-   "posted_at": "2026-12-08T13:40:17+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130296581266256160"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2130296408238408110"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130303501699829952"
-    }
-   ]
-  },
-  {
-   "id": "c10056",
-   "headline_nl": "New York Times koopt filmplatform Letterboxd voor 330 miljoen dollar",
-   "summary_nl": "De New York Times neemt het filmplatform Letterboxd over voor 330 miljoen dollar. Het platform is vooral bekend om de beoordelingen en lijstjes van filmliefhebbers.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-12-08T19:55:23.377249+00:00",
-   "posted_at": "2026-12-08T13:31:26+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130294182468022581"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130386193703682105"
-    }
-   ]
-  },
-  {
-   "id": "c10040",
-   "headline_nl": "Galaxy Digital biedt UBS-vermogensklanten in VS toegang tot crypto-ETP's",
-   "summary_nl": "Galaxy Digital gaat in de VS eligibele vermogensklanten van UBS de mogelijkheid geven om direct gehouden cryptovaluta zoals bitcoin om te zetten in beursgenoteerde producten. CoinDesk meldt dit als exclusief nieuws.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-08T20:11:07.335869+00:00",
-   "posted_at": "2026-12-08T13:22:25+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2130291984552071211"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2130291910698795060"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130391975585006004"
     }
    ]
   }
