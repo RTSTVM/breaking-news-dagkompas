@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:20:48.998994+00:00",
+ "generated": "2026-12-09T10:36:31.156151+00:00",
  "news": [
   {
    "id": "c10886",
@@ -121,8 +121,8 @@
   },
   {
    "id": "c10712",
-   "headline_nl": "Storingen bij check-in en andere systemen op Haneda en andere Japanse luchthavens",
-   "summary_nl": "Op de luchthaven Haneda in Tokio en op andere Japanse vliegvelden zijn storingen gemeld bij de check-in en andere systemen. Reizigers kunnen vertraging ondervinden.",
+   "headline_nl": "Vluchten in Japan geannuleerd na storing bij reisbedrijf Amadeus",
+   "summary_nl": "Door een storing bij het reissoftwarebedrijf Amadeus zijn vluchten in heel Japan geannuleerd. Ook check-insystemen op Haneda en andere luchthavens liggen er nog door stil.",
    "rubriek": "Buitenland",
    "score": 5.5,
    "verified_at": "2026-12-09T06:28:19.143447+00:00",
@@ -135,6 +135,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130546113144844674"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130610005657178354"
     }
    ]
   },
