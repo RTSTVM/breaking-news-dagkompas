@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T03:14:22.784106+00:00",
+ "generated": "2026-12-10T03:29:41.361398+00:00",
  "news": [
   {
    "id": "c11658",
@@ -202,8 +202,8 @@
   },
   {
    "id": "c11533",
-   "headline_nl": "Nvidia-topman Huang krijgt salaris van 1 dollar tot einde boekjaar",
-   "summary_nl": "Nvidia meldt in een 8-K-document dat het salaris van topman Jensen Huang wordt teruggebracht tot 1 dollar tot het einde van het boekjaar. Het bedrijf heeft geen reden voor de maatregel gegeven in de melding.",
+   "headline_nl": "Huang verliest tot 189 miljoen dollar bij vertrek; salaris 1 dollar",
+   "summary_nl": "Nvidia-topman Jensen Huang heeft bij zijn vertrek tot 189 miljoen dollar aan aandelen verloren. Hij krijgt tot het einde van het boekjaar een salaris van 1 dollar.",
    "rubriek": "Tech",
    "score": 4.95,
    "verified_at": "2026-12-09T22:21:13.466902+00:00",
@@ -297,6 +297,29 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130804501917716882"
+    }
+   ]
+  },
+  {
+   "id": "c11531",
+   "headline_nl": "Amerikaanse inflatiecijfers (CPI) komen donderdag uit",
+   "summary_nl": "Het Amerikaanse CPI-inflatierapport wordt donderdag gepubliceerd en geldt als een belangrijke indicator voor het vervolg van het renentebeleid. Analisten kijken vooral naar de kerninflatie.",
+   "rubriek": "Economie",
+   "score": 4.4,
+   "verified_at": "2026-12-10T03:29:41.361398+00:00",
+   "posted_at": "2026-12-09T21:41:44+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130779956753961066"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130819649818218736"
+    },
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/NickTimiraos/status/2130861784148152365"
     }
    ]
   },
@@ -1091,6 +1114,33 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130803441354068163"
+    }
+   ]
+  },
+  {
+   "id": "c11272",
+   "headline_nl": "November 2026 wereldwijd recordwarm; aarde voor het eerst meer dan 2 graden warmer",
+   "summary_nl": "November 2026 was wereldwijd recordwarm en de aarde was voor het eerst meer dan 2 graden opgewarmd ten opzichte van het pre-industriële niveau. In de VS was het de warmste herfst ooit gemeten.",
+   "rubriek": "Buitenland",
+   "score": 4.3,
+   "verified_at": "2026-12-10T03:29:41.361398+00:00",
+   "posted_at": "2026-12-09T16:33:53+00:00",
+   "sources": [
+    {
+     "name": "Maximiliano Herrera (Extreme Temperatures)",
+     "url": "https://x.com/extremetemps/status/2130703455694328099"
+    },
+    {
+     "name": "Maximiliano Herrera (Extreme Temperatures)",
+     "url": "https://x.com/extremetemps/status/2130702485719503141"
+    },
+    {
+     "name": "Maximiliano Herrera (Extreme Temperatures)",
+     "url": "https://x.com/extremetemps/status/2130711943782781046"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130860116601720988"
     }
    ]
   },
@@ -3350,60 +3400,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130462463871111335"
-    }
-   ]
-  },
-  {
-   "id": "c10435",
-   "headline_nl": "Slavia Praag verrast met 5-3 bij Bayern; Barcelona wint 2-1 van City",
-   "summary_nl": "Slavia Praag won verrassend met 5-3 van Bayern München in de Champions League. Barcelona versloeg Manchester City met 2-1 en staat daarmee bovenaan de competitie.",
-   "rubriek": "Sport",
-   "score": 6.6,
-   "verified_at": "2026-12-08T22:15:18.509586+00:00",
-   "posted_at": "2026-12-08T20:34:41+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130400694439920076"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130421496547787085"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130421124232028666"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130420608492003819"
-    }
-   ]
-  },
-  {
-   "id": "c10434",
-   "headline_nl": "Man United leidt bij Aston Villa 1-0 na treffer van Mount",
-   "summary_nl": "Manchester United heeft op Villa Park de leiding genomen via een afwerking van Mount. De wedstrijd is nog gaande en de stand kan nog veranderen.",
-   "rubriek": "Sport",
-   "score": 5.9,
-   "verified_at": "2026-12-08T20:42:31.208386+00:00",
-   "posted_at": "2026-12-08T20:26:16+00:00",
-   "sources": [
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2130400840657912025"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2130400665537278172"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2130400560515891651"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2130399292955476178"
     }
    ]
   }
