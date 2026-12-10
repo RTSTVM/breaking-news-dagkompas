@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-10T10:59:13.928641+00:00",
+ "generated": "2026-12-10T11:14:46.324674+00:00",
  "news": [
+  {
+   "id": "c11970",
+   "headline_nl": "Unai Emery tekent nieuw langetermijncontract bij Aston Villa",
+   "summary_nl": "Trainer Unai Emery heeft een nieuw langlopend contract getekend bij Aston Villa. Dat meldt Sky Sports.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-10T11:14:46.324674+00:00",
+   "posted_at": "2026-12-10T10:37:16+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2130975125272965486"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130981490565472672"
+    }
+   ]
+  },
   {
    "id": "c11932",
    "headline_nl": "Oekraïne vaardigt arrestatiebevel uit tegen ex-perschef Zelensky Iuliia Mendel",
@@ -36,6 +55,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2130977100874002583"
+    }
+   ]
+  },
+  {
+   "id": "c11926",
+   "headline_nl": "Le Pens partij steunt moties van wantrouwen tegen regering-Lecornu niet",
+   "summary_nl": "De partij van Marine Le Pen zal de moties van wantrouwen tegen de Franse regering vrijdag niet steunen. Premier Lecornu krijgt daarmee ruimte om de begroting voor 2027 door het parlement te loodsen.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "verified_at": "2026-12-10T11:14:46.324674+00:00",
+   "posted_at": "2026-12-10T09:50:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130963245464723838"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130981786020725020"
     }
    ]
   },
@@ -208,6 +246,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130952871814283636"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130979012180947043"
     }
    ]
   },
@@ -3354,44 +3396,6 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2130664483223658896"
-    }
-   ]
-  },
-  {
-   "id": "c10680",
-   "headline_nl": "Citi verlaagt koersdoel voor Zuid-Koreaanse aandelen voor 2027",
-   "summary_nl": "Citigroup heeft zijn koersverwachting voor Zuid-Koreaanse aandelen in 2027 naar beneden bijgesteld. De bank twijfelt aan de AI-handel, net als andere Wall Street-banken.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-09T05:26:26.787263+00:00",
-   "posted_at": "2026-12-09T04:40:05+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130522852407361733"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130530269618717015"
-    }
-   ]
-  },
-  {
-   "id": "c10671",
-   "headline_nl": "AOC reageert op Moreno: geothermie-wet die hij steunde",
-   "summary_nl": "Ocasio-Cortez reageerde fel op senator Bernie Moreno, die volgens haar vorige week haar wetsvoorstel over geothermische vergunningen steunde. Het is een politiek steekspel in het Amerikaanse Congres.",
-   "rubriek": "Buitenland",
-   "score": 2.95,
-   "verified_at": "2026-12-09T14:46:14.050716+00:00",
-   "posted_at": "2026-12-09T04:31:06+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130520588888297696"
-    },
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2130669240546136210"
     }
    ]
   }
