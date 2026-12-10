@@ -122,6 +122,29 @@
      "posted_at": "2026-12-10T09:15:31+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c11932",
+   "headline_nl": "Oekraïne vaardigt arrestatiebevel uit tegen ex-perschef Zelensky Iuliia Mendel",
+   "summary_nl": "Oekraïense autoriteiten hebben een arrestatiebevel uitgevaardigd tegen Iuliia Mendel, voormalig persvoorlichter van Zelensky, wegens vermeend hoogverraad onder de oorlogswet. Mendel is een fel criticus van de president geworden en verspreidt volgens de berichtgeving beweringen die de Kremlin-propaganda weerspiegelen.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "chosen_at": "2026-12-10T10:59:13.928641+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/ChristopherJM/status/2130969091460493789",
+     "posted_at": "2026-12-10T10:13:17+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2130975135452586414",
+     "posted_at": "2026-12-10T10:37:18+00:00"
+    }
+   ]
   }
  ]
 }
