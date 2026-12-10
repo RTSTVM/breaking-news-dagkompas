@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-10T16:27:28.145456+00:00",
+ "generated": "2026-12-10T16:43:37.178858+00:00",
  "news": [
+  {
+   "id": "c12295",
+   "headline_nl": "Trailer en premieredatum voor tweede seizoen 'A Knight of the Seven Kingdoms'",
+   "summary_nl": "De trailer en premieperiode van het tweede seizoen van 'A Knight of the Seven Kingdoms' zijn bekendgemaakt. De première staat gepland voor februari.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-10T16:43:37.178858+00:00",
+   "posted_at": "2026-12-10T16:14:40+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2131060879835984203"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131060034964725766"
+    }
+   ]
+  },
+  {
+   "id": "c12272",
+   "headline_nl": "YouTube lanceert een apart boekenhub",
+   "summary_nl": "YouTube introduceert een speciale hub voor boeken. Die moet boekenfans een plek op het platform geven.",
+   "rubriek": "Tech",
+   "score": 2.95,
+   "verified_at": "2026-12-10T16:43:37.178858+00:00",
+   "posted_at": "2026-12-10T16:00:10+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2131056386406773135"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131062643859317005"
+    }
+   ]
+  },
   {
    "id": "c12273",
    "headline_nl": "Dancing With the Stars-spinoff verhuist naar Californië met belastingkrediet van 5,2 miljoen dollar",
@@ -44,6 +82,25 @@
    ]
   },
   {
+   "id": "c12208",
+   "headline_nl": "Norwich-fans halen massaal geld op voor zieke trainer Philippe Clement",
+   "summary_nl": "Supporters van Norwich City zamelen via crowdfunding veel geld in voor trainer Philippe Clement, die ziek is. Het initiatief wordt breed gedeeld.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-10T16:43:37.178858+00:00",
+   "posted_at": "2026-12-10T15:05:38+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131042662161482057"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131061236393816343"
+    }
+   ]
+  },
+  {
    "id": "c12215",
    "headline_nl": "Kumstat plaatst zich voor halve finale NextGen ATP Finals",
    "summary_nl": "Kumstat wint zijn groep op het NextGen ATP Finals-toernooi en bereikt de halve finale. Sakamoto en Kouame strijden de volgende dag om de tweede plek in de groep.",
@@ -72,8 +129,8 @@
   },
   {
    "id": "c12203",
-   "headline_nl": "Fed legt nieuwe kapitaalregels voor banken vast, met zeldzame onenigheid",
-   "summary_nl": "De Federal Reserve bespreekt en legt de definitieve kapitaalregels voor banken vast. Er is bij de stemming zeldzame tegenstem van bestuursleden.",
+   "headline_nl": "Fed keurt nieuwe kapitaalregels voor banken goed met 4-3 stemming",
+   "summary_nl": "De Fed heeft de definitieve Basel III-kapitaalregels voor banken aangenomen met een stemming van 4-3. Volgens FT krijgen Wall Street-banken daardoor ruim 60 miljard dollar extra kapitaalruimte.",
    "rubriek": "Economie",
    "score": 5.8,
    "verified_at": "2026-12-10T15:09:51.698604+00:00",
@@ -86,6 +143,14 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2131040032941052001"
+    },
+    {
+     "name": "Federal Reserve",
+     "url": "https://x.com/federalreserve/status/2131061948750164246"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131061473799495844"
     }
    ]
   },
@@ -124,6 +189,29 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2131056348293198013"
+    }
+   ]
+  },
+  {
+   "id": "c12156",
+   "headline_nl": "Rechter laat staatszaak tegen Mangione doorgaan ondanks federaal pleidooi",
+   "summary_nl": "Een rechter heeft bepaald dat de staatszaak tegen Luigi Mangione voor de moord op UnitedHealth-topman kan doorgaan, ondanks het federale pleidooi. CNBC meldt de uitspraak.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-10T16:43:37.178858+00:00",
+   "posted_at": "2026-12-10T14:10:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131028675248222393"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131036523323670878"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131060771522011518"
     }
    ]
   },
@@ -3320,98 +3408,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130660429714075779"
-    }
-   ]
-  },
-  {
-   "id": "c11084",
-   "headline_nl": "Twee raadsleden en familielid opgepakt voor stemfraude in Gorinchem",
-   "summary_nl": "Twee gemeenteraadsleden en een familielid zijn aangehouden in verband met stemfraude in Gorinchem. Het onderzoek naar de verkiezingen loopt.",
-   "rubriek": "Binnenland",
-   "score": 5.45,
-   "verified_at": "2026-12-09T14:14:30.910040+00:00",
-   "posted_at": "2026-12-09T13:22:33+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130654334916661514"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130662287501381699"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130660424102109481"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130698526682235122"
-    }
-   ]
-  },
-  {
-   "id": "c11091",
-   "headline_nl": "Sam Oomen rijdt voor Decathlon; overstap lijkt rond",
-   "summary_nl": "Wielrenner Sam Oomen was donderdag op trainingsrit met Decathlon, wat een overstap zou bevestigen. Officiële bevestiging is nog niet gedaan.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-12-09T17:39:46.513890+00:00",
-   "posted_at": "2026-12-09T13:16:35+00:00",
-   "sources": [
-    {
-     "name": "Daniel Benson",
-     "url": "https://x.com/dnlbenson/status/2130652833636635095"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2130713403408687354"
-    }
-   ]
-  },
-  {
-   "id": "c11086",
-   "headline_nl": "MIT krijgt eerste buiten de campus geïnstalleerde Google-quantumcomputer",
-   "summary_nl": "Het MIT wordt gastheer van het eerste Google-quantumcomputersysteem dat buiten de campussen van het bedrijf staat. Het doel is de technologie samen verder te ontwikkelen.",
-   "rubriek": "Tech",
-   "score": 3.55,
-   "verified_at": "2026-12-09T17:39:46.513890+00:00",
-   "posted_at": "2026-12-09T13:15:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130652451590000933"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130716607219450113"
-    }
-   ]
-  },
-  {
-   "id": "c11090",
-   "headline_nl": "Kouamé redt acht matchpoints en wint van Basile na 0-2-achterstand in sets",
-   "summary_nl": "Moïse Kouamé redde acht matchpoints en keerde een 0-2-achterstand in sets om tegen Pierluigi Basile op de NextGen ATP Finals in Reggio Calabria. Hij wint de wedstrijd na een spannende tiebreak in de beslissende sets.",
-   "rubriek": "Sport",
-   "score": 3.0,
-   "verified_at": "2026-12-09T13:42:59.766060+00:00",
-   "posted_at": "2026-12-09T13:13:39+00:00",
-   "sources": [
-    {
-     "name": "José Morgado",
-     "url": "https://x.com/josemorgado/status/2130653860356333800"
-    },
-    {
-     "name": "Tennis TV",
-     "url": "https://x.com/TennisTV/status/2130652095137095705"
-    },
-    {
-     "name": "José Morgado",
-     "url": "https://x.com/josemorgado/status/2130657431546204374"
-    },
-    {
-     "name": "José Morgado",
-     "url": "https://x.com/josemorgado/status/2130656174865252778"
     }
    ]
   }
