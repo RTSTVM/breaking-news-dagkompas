@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T05:17:30.384873+00:00",
+ "generated": "2026-12-10T05:33:08.324180+00:00",
  "news": [
   {
    "id": "c11718",
@@ -132,6 +132,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130887747401371996"
+    }
+   ]
+  },
+  {
+   "id": "c11586",
+   "headline_nl": "TF1 en M6 starten fusiegesprekken om Franse mediareus te vormen",
+   "summary_nl": "De Franse commerciële zenders TF1 en M6 zijn begonnen met gesprekken over een fusie. Zo zou een grote Franse omroepgroep ontstaan.",
+   "rubriek": "Economie",
+   "score": 4.15,
+   "verified_at": "2026-12-10T05:33:08.324180+00:00",
+   "posted_at": "2026-12-09T23:24:39+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130805856396861660"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130833556792656292"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130894047736648123"
     }
    ]
   },
@@ -549,6 +572,44 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130822331710746643"
+    }
+   ]
+  },
+  {
+   "id": "c11491",
+   "headline_nl": "Russische rechter verlengt hechtenis van Japanse journalist wegens spionage",
+   "summary_nl": "Een Russische rechtbank heeft de detentie van een Japanse journalist verlengd. Hij wordt verdacht van spionage.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-10T05:33:08.324180+00:00",
+   "posted_at": "2026-12-09T20:49:11+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130766734416097439"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130895245474689352"
+    }
+   ]
+  },
+  {
+   "id": "c11480",
+   "headline_nl": "Tether: overreserves gekrompen tot boven 6 miljard dollar na cryptodaling",
+   "summary_nl": "Tether zegt dat de reserves boven wat het aan USDT-houders verschuldigd is, zijn gekrompen van 8 miljard dollar eind september tot boven de 6 miljard dollar. Het bedrijf houdt vol dat zijn stablecoin van 171 miljard dollar volledig gedekt is.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-10T05:33:08.324180+00:00",
+   "posted_at": "2026-12-09T20:30:10+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2130761948425760773"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2130896687912927642"
     }
    ]
   },
@@ -3327,75 +3388,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2130600905611284898"
-    }
-   ]
-  },
-  {
-   "id": "c10484",
-   "headline_nl": "AEK Athene en Galatasaray spelen 3-3 in Champions League",
-   "summary_nl": "AEK Athene en Galatasaray eindigden in een spectaculair gelijkspel van 3-3. Het duel was een van de wedstrijden van de Champions League-speelronde op dinsdag.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-09T06:43:36.184871+00:00",
-   "posted_at": "2026-12-08T22:03:06+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130422948192244106"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130551953000174020"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130555923718389946"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2130565175539368431"
-    }
-   ]
-  },
-  {
-   "id": "c10485",
-   "headline_nl": "Aston Villa en PSG spelen 1-1 in Champions League",
-   "summary_nl": "Aston Villa en Paris Saint-Germain eindigden in een gelijkspel van 1-1. Het duel maakte deel uit van de Champions League-speelronde van dinsdag.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-09T08:00:53.304126+00:00",
-   "posted_at": "2026-12-08T21:56:52+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130421378595918213"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130438152217407964"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130567308691063110"
-    }
-   ]
-  },
-  {
-   "id": "c10487",
-   "headline_nl": "Napoli wint 2-1 van Club Brugge in Champions League",
-   "summary_nl": "Napoli won met 2-1 van Club Brugge in de Champions League. De Belgische club verliest hiermee een belangrijke wedstrijd in de competitie.",
-   "rubriek": "Sport",
-   "score": 5.35,
-   "verified_at": "2026-12-09T08:16:17.539883+00:00",
-   "posted_at": "2026-12-08T21:56:08+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130421193299652810"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130571769291350116"
     }
    ]
   }
