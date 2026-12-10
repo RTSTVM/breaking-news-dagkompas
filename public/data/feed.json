@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:17:55.075106+00:00",
+ "generated": "2026-12-10T18:33:39.808288+00:00",
  "news": [
   {
    "id": "c12374",
@@ -289,6 +289,33 @@
    ]
   },
   {
+   "id": "c12248",
+   "headline_nl": "Netanyahu spreekt in Knesset; Gezamenlijke Lijst verlaat zaal uit protest",
+   "summary_nl": "Premier Netanyahu is begonnen met zijn toespraak in de Knesset. Leden van de Gezamenlijke Lijst verlieten de zaal in protest.",
+   "rubriek": "Buitenland",
+   "score": 5.85,
+   "verified_at": "2026-12-10T18:33:39.808288+00:00",
+   "posted_at": "2026-12-10T16:09:35+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131058756582846598"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131076388048269745"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131082443922837974"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131090435917418722"
+    }
+   ]
+  },
+  {
    "id": "c12263",
    "headline_nl": "Kabinet wil vanaf 2030 suikerbelasting op bewerkt voedsel invoeren",
    "summary_nl": "Het kabinet wil vanaf 2030 een suikerbelasting heffen op bewerkt eten. Het voorstel moet het suikergebruik en gezondheidsproblemen terugdringen.",
@@ -304,6 +331,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131066175715004857"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2131089619412234271"
     }
    ]
   },
@@ -3413,33 +3444,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2130860116601720988"
-    }
-   ]
-  },
-  {
-   "id": "c11248",
-   "headline_nl": "Andrew Tate in VK aangeklaagd voor vier nieuwe zedenfeiten met meisje van 15",
-   "summary_nl": "Andrew Tate is in het Verenigd Koninkrijk aangeklaagd voor vier nieuwe tenlasteleggingen van seksuele handelingen met een 15-jarig meisje. Dit is een aanvulling op de eerdere aanklacht in deze zaak.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-09T17:07:47.853135+00:00",
-   "posted_at": "2026-12-09T16:18:00+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130698487557759241"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130706762793693336"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130728055404376368"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130820309255332241"
     }
    ]
   }
