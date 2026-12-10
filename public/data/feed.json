@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T13:20:00.397250+00:00",
+ "generated": "2026-12-10T13:35:01.239139+00:00",
  "news": [
   {
    "id": "c12086",
@@ -48,6 +48,25 @@
    ]
   },
   {
+   "id": "c12057",
+   "headline_nl": "Yolanthe Cabau vertelt dat ze als kind seksueel misbruikt werd",
+   "summary_nl": "Yolanthe Cabau heeft openhartig verteld dat ze als kind seksueel misbruikt werd. Ze zegt dat ze daardoor nu niemand dicht bij zich wil hebben.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-10T13:35:01.239139+00:00",
+   "posted_at": "2026-12-10T12:13:45+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130999406367252622"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131013835238560109"
+    }
+   ]
+  },
+  {
    "id": "c12058",
    "headline_nl": "Nestlé: onbevoegde derde had toegang tot data; hackers eisen 80 miljoen dollar",
    "summary_nl": "Nestlé meldt dat een onbevoegde derde toegang had tot gegevens van medewerkers, consumenten en partners. Het bedrijf zegt dat de bedrijfsvoering ongestoord is en dat het de autoriteiten en betrokkenen informeert, na berichten dat hackers losgeld van 80 miljoen dollar eisten.",
@@ -86,6 +105,10 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/BarakRavid/status/2130998778903871556"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2131011157272010764"
     }
    ]
   },
@@ -521,6 +544,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130954554254458971"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2131011840369189350"
     }
    ]
   },
@@ -1548,6 +1575,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130974566759440780"
+    },
+    {
+     "name": "Javier Blas",
+     "url": "https://x.com/JavierBlas/status/2131014109978034536"
     }
    ]
   },
@@ -1571,6 +1602,10 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2130907261925237155"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2131011556163064304"
     }
    ]
   },
@@ -3349,33 +3384,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130641050876232039"
-    }
-   ]
-  },
-  {
-   "id": "c10860",
-   "headline_nl": "Spotify schrapt honderden banen en wil kantoor in Nederland sluiten",
-   "summary_nl": "Streamingdienst Spotify schrapt honderden banen wereldwijd. Het bedrijf wil ook het kantoor in Nederland sluiten.",
-   "rubriek": "Tech",
-   "score": 5.55,
-   "verified_at": "2026-12-09T10:52:02.024501+00:00",
-   "posted_at": "2026-12-09T09:06:28+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130589887539675240"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130613443178689007"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130612930135671284"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2130638356090327143"
     }
    ]
   }
