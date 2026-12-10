@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-10T10:12:20.832262+00:00",
+ "generated": "2026-12-10T10:27:55.829097+00:00",
  "news": [
+  {
+   "id": "c11918",
+   "headline_nl": "Berlinale 2027 kondigt eerste wereldpremières aan met Hopkins, Zegler en Galitzine",
+   "summary_nl": "Het Berlinale-filmfestival 2027 heeft de eerste wereldpremières bekendgemaakt. Onder meer films met Anthony Hopkins, Nicholas Galitzine, Ella Purnell en Rachel Zegler worden daar vertoond.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-10T10:27:55.829097+00:00",
+   "posted_at": "2026-12-10T09:39:05+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130960486195921070"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2130960897107751094"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2130968508444106851"
+    }
+   ]
+  },
+  {
+   "id": "c11888",
+   "headline_nl": "Brand op Maasvlakte mogelijk sabotage van ander land; politie onderzoekt",
+   "summary_nl": "De brand op de Maasvlakte is mogelijk aangestoken en zou volgens NU.nl een sabotageactie van een ander land kunnen zijn, wat volgens bronnen past in het huidige dreigingsbeeld. De politie onderzoekt verdachten.",
+   "rubriek": "Binnenland",
+   "score": 5.1,
+   "verified_at": "2026-12-10T10:27:55.829097+00:00",
+   "posted_at": "2026-12-10T09:02:08+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130951184101843416"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130969259652100594"
+    }
+   ]
+  },
   {
    "id": "c11828",
    "headline_nl": "Olivia Dean schikt copyrightzaak met uitgever van Bill Withers",
@@ -284,6 +326,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130897406120305143"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2130967257941762190"
     }
    ]
   },
@@ -887,8 +933,8 @@
   },
   {
    "id": "c11490",
-   "headline_nl": "Ex-NBA-speler Malik Beasley pleit schuldig in zaak over sportweddenschappen",
-   "summary_nl": "Voormalig NBA-speler Malik Beasley heeft schuld bekend in een zaak rond sportweddenschappen. Het nieuws heeft beperkte relevantie voor Nederland en België.",
+   "headline_nl": "Ex-NBA-speler Malik Beasley bekent NBA-duels gemanipuleerd te hebben voor gokschulden",
+   "summary_nl": "Ex-NBA-speler Malik Beasley heeft schuld toegegeven in een zaak over sportweddenschappen en bekent NBA-wedstrijden te hebben gemanipuleerd om gokschulden. Hij had eerder al schuldig gepleit.",
    "rubriek": "Sport",
    "score": 4.4,
    "verified_at": "2026-12-10T00:40:59.529369+00:00",
@@ -901,6 +947,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130822331710746643"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130969254715359506"
     }
    ]
   },
@@ -3330,44 +3380,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130656248039084483"
-    }
-   ]
-  },
-  {
-   "id": "c10640",
-   "headline_nl": "Nancy Pelosi houdt laatste toespraak in het Amerikaanse Congres",
-   "summary_nl": "De Democratische politica Nancy Pelosi, een langdurige China-hardliner, heeft haar laatste speech in het Amerikaanse Congres gehouden. Haar vertrek markeert het einde van een lange parlementaire carrière.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-09T09:02:57.294757+00:00",
-   "posted_at": "2026-12-09T03:22:43+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130503379122032787"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130583600735162486"
-    }
-   ]
-  },
-  {
-   "id": "c10630",
-   "headline_nl": "Tusk sluit drie akkoorden met China, waaronder over landbouw en directe vluchten",
-   "summary_nl": "Tijdens het bezoek van de Poolse premier Tusk aan China tekenden beide landen drie overeenkomsten, waaronder een over landbouwsamenwerking. Polen kreeg ook de toezegging dat de directe vliegverbinding met Peking hersteld wordt.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-09T11:23:08.650601+00:00",
-   "posted_at": "2026-12-09T03:09:29+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130500052510793907"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130620985472692627"
     }
    ]
   }
