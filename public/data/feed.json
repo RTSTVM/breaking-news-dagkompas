@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T02:44:02.436300+00:00",
+ "generated": "2026-12-10T02:59:03.167278+00:00",
  "news": [
   {
    "id": "c11658",
@@ -703,6 +703,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2130837471764332761"
+    }
+   ]
+  },
+  {
+   "id": "c11380",
+   "headline_nl": "Gerasimov toont Poetin kaart met Russische opmars, ver voor op werkelijkheid",
+   "summary_nl": "Volgens verslaggever Yaroslav Trofimov toonde de Russische generaal Gerasimov aan Poetin een kaart met opmars die tot 20 tot 30 kilometer voorloopt op de werkelijke frontlinie. Het gat tussen Russische claims en de situatie op het terrein groeit volgens hem terwijl Oekraïne terrein herwint.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-10T02:59:03.167278+00:00",
+   "posted_at": "2026-12-09T18:18:52+00:00",
+   "sources": [
+    {
+     "name": "Yaroslav Trofimov",
+     "url": "https://x.com/yarotrof/status/2130728903920476495"
+    },
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/TheStudyofWar/status/2130852073063297473"
     }
    ]
   },
@@ -3381,33 +3400,6 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2130399292955476178"
-    }
-   ]
-  },
-  {
-   "id": "c10419",
-   "headline_nl": "Johnson twijfelt aan Nvidia-topman Huang: 'Er zijn nog vragen te beantwoorden'",
-   "summary_nl": "Speaker Johnson zegt zich zorgen te maken over nationale veiligheid na het verhoor van Nvidia-topman Jensen Huang. Hij geeft aan dat sommige beweringen nog niet bewezen zijn, maar dat ze wel zorgwekkend zijn.",
-   "rubriek": "Tech",
-   "score": 6.15,
-   "verified_at": "2026-12-09T14:30:34.863662+00:00",
-   "posted_at": "2026-12-08T20:23:24+00:00",
-   "sources": [
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2130397854766088397"
-    },
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2130494078584545300"
-    },
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2130667556033749504"
-    },
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2130730280583668159"
     }
    ]
   }
