@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:20:47.140042+00:00",
+ "generated": "2026-12-10T19:36:35.774127+00:00",
  "news": [
   {
    "id": "c12424",
@@ -668,6 +668,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131057995844882678"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2131108699326333268"
+    }
+   ]
+  },
+  {
+   "id": "c12148",
+   "headline_nl": "Oekraïne treft drone-fabriek in Taganrog; minstens veertien doden",
+   "summary_nl": "Een Oekraïense aanval op een drone-fabriek in de Russische stad Taganrog heeft volgens de autoriteiten minstens veertien mensen gedood. Eerder werd gesproken van negen doden en 78 gewonden.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "verified_at": "2026-12-10T19:36:35.774127+00:00",
+   "posted_at": "2026-12-10T14:13:21+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2131029506114683044"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2131108033958740285"
     }
    ]
   },
@@ -922,8 +945,8 @@
   },
   {
    "id": "c12061",
-   "headline_nl": "EU-top over meerjarenbegroting ingekort; extra top gepland in januari",
-   "summary_nl": "De discussie over de Europese meerjarenbegroting wordt een maand uitgesteld naar januari, omdat de scheidende Spaanse premier geen besluiten meer kan nemen. De EU-top van volgende week wordt ingekort tot één dag op 16 december.",
+   "headline_nl": "Macron zet alles op akkoord over EU-meerjarenbegroting; extra top gepland in januari",
+   "summary_nl": "Franse president Macron zal volgens Ursula von der Leyen er alles aan doen om een akkoord over de volgende meerjarenbegroting van de EU te bereiken. De top over de begroting is ingekort en er komt in januari een extra top.",
    "rubriek": "Buitenland",
    "score": 4.5,
    "verified_at": "2026-12-10T12:48:50.752670+00:00",
@@ -3425,29 +3448,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130747760609558879"
-    }
-   ]
-  },
-  {
-   "id": "c11332",
-   "headline_nl": "Broadcom boekt beter dan verwachte kwartaalcijfers en geeft hogere prognose",
-   "summary_nl": "Broadcom heeft voor het vierde fiscale kwartaal beter dan verwachte resultaten gepresenteerd. Ook de prognose voor het lopende kwartaal ligt boven de verwachtingen van analisten.",
-   "rubriek": "Economie",
-   "score": 3.8,
-   "verified_at": "2026-12-10T00:40:59.529369+00:00",
-   "posted_at": "2026-12-09T17:17:47+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130713532626768023"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130777585265062253"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130819804038623510"
     }
    ]
   }
