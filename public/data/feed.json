@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-10T14:54:20.370599+00:00",
+ "generated": "2026-12-10T15:09:51.698604+00:00",
  "news": [
+  {
+   "id": "c12203",
+   "headline_nl": "Fed legt nieuwe kapitaalregels voor banken vast, met zeldzame onenigheid",
+   "summary_nl": "De Federal Reserve bespreekt en legt de definitieve kapitaalregels voor banken vast. Er is bij de stemming zeldzame tegenstem van bestuursleden.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-10T15:09:51.698604+00:00",
+   "posted_at": "2026-12-10T14:55:11+00:00",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://x.com/federalreserve/status/2131041441191477377"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2131040032941052001"
+    }
+   ]
+  },
   {
    "id": "c12140",
    "headline_nl": "Sakamoto wint van Basile op NextGen ATP Finals en blijft in de race",
@@ -1088,6 +1107,10 @@
     {
      "name": "Kitco News",
      "url": "https://x.com/KitcoNewsNOW/status/2131034933116428586"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2131039546087207361"
     }
    ]
   },
@@ -1258,8 +1281,8 @@
   },
   {
    "id": "c11586",
-   "headline_nl": "TF1 en M6 starten fusiegesprekken om Franse mediareus te vormen",
-   "summary_nl": "De Franse commerciële zenders TF1 en M6 zijn begonnen met gesprekken over een fusie. Zo zou een grote Franse omroepgroep ontstaan.",
+   "headline_nl": "TF1 onderhandelt over overname van M6 voor circa 2,1 miljard dollar",
+   "summary_nl": "De Franse zender TF1 voert volgens TheWrap gesprekken over de overname van concurrent M6 voor ongeveer 2,1 miljard dollar. Het doel is een grote Franse mediareus te vormen.",
    "rubriek": "Economie",
    "score": 4.15,
    "verified_at": "2026-12-10T05:33:08.324180+00:00",
@@ -1276,6 +1299,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130894047736648123"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131042133230645346"
     }
    ]
   },
@@ -3393,25 +3420,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2130730501577011265"
-    }
-   ]
-  },
-  {
-   "id": "c10988",
-   "headline_nl": "Nederlander rijdt 121 km/u te hard in Frankrijk en moet auto inleveren",
-   "summary_nl": "Een Nederlandse bestuurder is in Frankrijk betrapt op 121 kilometer per uur te hard en moet zijn auto inleveren. NU.nl meldt het voorval.",
-   "rubriek": "Binnenland",
-   "score": 3.4,
-   "verified_at": "2026-12-09T14:14:30.910040+00:00",
-   "posted_at": "2026-12-09T11:11:34+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130621371503796722"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130664108131271059"
     }
    ]
   }
