@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-10T21:26:52.672102+00:00",
+ "generated": "2026-12-10T21:42:29.678124+00:00",
  "news": [
+  {
+   "id": "c12494",
+   "headline_nl": "Gouverneur Oekraïense centrale bank Pyshnyy treedt af",
+   "summary_nl": "Andriy Pyshnyy, gouverneur van de Nationale Bank van Oekraïne, heeft zijn ontslag ingediend bij president Zelensky. In zijn ontslagbrief benadrukt hij de stabiliteit van het Oekraïense bankwezen tijdens de oorlog.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-10T21:42:29.678124+00:00",
+   "posted_at": "2026-12-10T20:40:58+00:00",
+   "sources": [
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/ChristopherJM/status/2131127062304067637"
+    },
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/ChristopherJM/status/2131127054880199016"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2131138415307505830"
+    }
+   ]
+  },
   {
    "id": "c12488",
    "headline_nl": "Eurogroep keurt verklaring goed over conceptbegrotingen eurolanden 2027",
@@ -356,8 +379,8 @@
   },
   {
    "id": "c12320",
-   "headline_nl": "Hackers stalen gegevens van meer dan 100.000 mensen uit FBI-systeem",
-   "summary_nl": "Hackers zijn in een FBI-systeem ingebroken en hebben persoonlijke gegevens van meer dan 100.000 mensen buitgemaakt. Het gaat onder meer om rechters, Congresmedewerkers en personeel van het Witte Huis, volgens een Amerikaanse politicus die de FBI-directeur wil laten verschijnen.",
+   "headline_nl": "Raskin beschuldigt FBI-topman van vertuschen van tweede datalek",
+   "summary_nl": "Congreslid Jamie Raskin beschuldigt de FBI-directeur ervan een tweede datalek bij de FBI dit jaar te willen verhullen. Eerder werden gegevens van meer dan 100.000 mensen gestolen.",
    "rubriek": "Tech",
    "score": 6.4,
    "verified_at": "2026-12-10T19:52:20.004140+00:00",
@@ -374,6 +397,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2131125563951554708"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2131139159884435562"
     }
    ]
   },
@@ -3449,25 +3476,6 @@
     {
      "name": "Breaking Defense",
      "url": "https://x.com/BreakingDefense/status/2130759769547739158"
-    }
-   ]
-  },
-  {
-   "id": "c11398",
-   "headline_nl": "Herseninfarct treft oud-politicus Arend Jan Boekestijn (67)",
-   "summary_nl": "Arend Jan Boekestijn (67) heeft een herseninfarct gehad, zo meldt De Telegraaf. Hij zegt snel weer te kunnen praten.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-09T18:57:59.758572+00:00",
-   "posted_at": "2026-12-09T18:25:18+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130730522020069787"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130736420151029936"
     }
    ]
   }
