@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:22:36.276615+00:00",
+ "generated": "2026-12-10T14:38:38.556173+00:00",
  "news": [
   {
    "id": "c12140",
@@ -141,8 +141,8 @@
   },
   {
    "id": "c12058",
-   "headline_nl": "Nestlé: onbevoegde derde had toegang tot data; hackers eisen 80 miljoen dollar",
-   "summary_nl": "Nestlé meldt dat een onbevoegde derde toegang had tot gegevens van medewerkers, consumenten en partners. Het bedrijf zegt dat de bedrijfsvoering ongestoord is en dat het de autoriteiten en betrokkenen informeert, na berichten dat hackers losgeld van 80 miljoen dollar eisten.",
+   "headline_nl": "Nestlé beperkt interne toegang na hack; hackers eisen 80 miljoen dollar",
+   "summary_nl": "Nestlé heeft tijdelijk de toegang tot bepaalde interne rapportages en tools beperkt nadat hackers ongeautoriseerd toegang kregen tot bedrijfsdata. De hackers eisen 80 miljoen dollar.",
    "rubriek": "Tech",
    "score": 5.55,
    "verified_at": "2026-12-10T12:48:50.752670+00:00",
@@ -159,6 +159,10 @@
     {
      "name": "BleepingComputer",
      "url": "https://x.com/BleepinComputer/status/2131027419070894238"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131033757490548958"
     }
    ]
   },
@@ -1038,6 +1042,10 @@
     {
      "name": "Kitco News",
      "url": "https://x.com/KitcoNewsNOW/status/2131028339183820945"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2131034933116428586"
     }
    ]
   },
