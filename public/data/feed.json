@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T07:21:32.928188+00:00",
+ "generated": "2026-12-10T07:37:03.198290+00:00",
  "news": [
   {
    "id": "c11776",
@@ -17,6 +17,25 @@
     {
      "name": "EU Council",
      "url": "https://x.com/EUCouncil/status/2130924464615673880"
+    }
+   ]
+  },
+  {
+   "id": "c11762",
+   "headline_nl": "TSMC-omzet in november stijgt sterk door aanhoudende vraag naar AI-chips",
+   "summary_nl": "De omzet van chipmaker TSMC is in november flink gestegen. De vraag naar AI-chips blijft sterk.",
+   "rubriek": "Tech",
+   "score": 5.3,
+   "verified_at": "2026-12-10T07:37:03.198290+00:00",
+   "posted_at": "2026-12-10T05:59:52+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130905316833333710"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130928030646141250"
     }
    ]
   },
@@ -3365,33 +3384,6 @@
     {
      "name": "Breaking Defense",
      "url": "https://x.com/BreakingDefense/status/2130488613771116984"
-    }
-   ]
-  },
-  {
-   "id": "c10540",
-   "headline_nl": "Samsung neemt Modexus Solutions over voor 14,5 miljard dollar",
-   "summary_nl": "Samsung koopt Modexus Solutions voor 14,5 miljard dollar als onderdeel van de inzet op AI-koeling. De overname past in de wedloop om datacenters en AI-infrastructuur koeler en efficiënter te maken.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-09T00:34:43.743204+00:00",
-   "posted_at": "2026-12-08T23:27:20+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130444143109255178"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130457767026511951"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130484307328115143"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130483834751750542"
     }
    ]
   }
