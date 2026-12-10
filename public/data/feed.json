@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-10T13:35:01.239139+00:00",
+ "generated": "2026-12-10T13:51:17.854984+00:00",
  "news": [
+  {
+   "id": "c12089",
+   "headline_nl": "Poetin: Russisch kernarsenaal is superieur aan dat van de NAVO",
+   "summary_nl": "Tijdens zijn jaarlijkse persconferentie zei Poetin dat Moskous moderne kernwapens die van de NAVO overtreffen. Hij beweerde ook dat Rusland veel meer tactische kernwapens heeft dan de NAVO-landen samen.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "verified_at": "2026-12-10T13:51:17.854984+00:00",
+   "posted_at": "2026-12-10T13:17:14+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131015383616237714"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2131021165120442784"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2131021162222112843"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2131021159860711911"
+    }
+   ]
+  },
   {
    "id": "c12086",
    "headline_nl": "",
@@ -1423,8 +1450,8 @@
   },
   {
    "id": "c11531",
-   "headline_nl": "Amerikaanse inflatiecijfers (CPI) komen donderdag uit",
-   "summary_nl": "Het Amerikaanse CPI-inflatierapport wordt donderdag gepubliceerd en geldt als een belangrijke indicator voor het vervolg van het renentebeleid. Analisten kijken vooral naar de kerninflatie.",
+   "headline_nl": "VS-inflatie blijft in november op 3,7 procent; maandcijfer daalt 0,1 procent",
+   "summary_nl": "De consumentenprijzen zijn in november maandelijks met 0,1 procent gedaald, onder meer door lagere benzineprijzen. Het jaarcijfer bleef steken op 3,7 procent.",
    "rubriek": "Economie",
    "score": 4.4,
    "verified_at": "2026-12-10T03:29:41.361398+00:00",
@@ -1441,6 +1468,10 @@
     {
      "name": "Nick Timiraos",
      "url": "https://x.com/NickTimiraos/status/2130861784148152365"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131021929251266704"
     }
    ]
   },
@@ -3365,25 +3396,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130617514409275720"
-    }
-   ]
-  },
-  {
-   "id": "c10907",
-   "headline_nl": "Dick Schreuder reist NEC-selectie alsnog achterna ondanks privéomstandigheden",
-   "summary_nl": "Trainer Dick Schreuder reist ondanks persoonlijke omstandigheden alsnog met de selectie van NEC mee. Hij sluit zich zo weer aan bij zijn ploeg.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-09T12:41:05.221239+00:00",
-   "posted_at": "2026-12-09T09:26:20+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130594888567701683"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130641050876232039"
     }
    ]
   }
