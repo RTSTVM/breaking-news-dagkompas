@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:46:38.670822+00:00",
+ "generated": "2026-12-10T05:02:08.265891+00:00",
  "news": [
   {
    "id": "c11658",
@@ -71,6 +71,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130877682858549617"
+    }
+   ]
+  },
+  {
+   "id": "c11601",
+   "headline_nl": "Tokiose beurs overweegt handel na sluitingstijd",
+   "summary_nl": "De Tokyo Stock Exchange onderzoekt of er na sluitingstijd gehandeld kan worden, om aan te sluiten op de Amerikaanse en Aziatische markten. Het gaat om een plan in een vroeg stadium.",
+   "rubriek": "Economie",
+   "score": 2.9,
+   "verified_at": "2026-12-10T05:02:08.265891+00:00",
+   "posted_at": "2026-12-10T00:14:03+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130818289836175547"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130825399621787668"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130887747401371996"
     }
    ]
   },
@@ -3389,29 +3412,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2130407990981226780"
-    }
-   ]
-  },
-  {
-   "id": "c10446",
-   "headline_nl": "Lululemon verlaagt jaarprognose tijdens eerste kwartaal van nieuwe CEO Heidi O'Neill",
-   "summary_nl": "Lululemon heeft de jaarverwachting verlaagd in het eerste kwartaal onder CEO Heidi O'Neill. Het verlies illustreert hoe moeilijk de omslag van de worstelende yogakledingketen wordt.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-08T21:59:45.731949+00:00",
-   "posted_at": "2026-12-08T20:55:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130405819694940256"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130417570817692055"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130462463871111335"
     }
    ]
   }

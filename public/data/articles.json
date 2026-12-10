@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T05:00:34.243870+00:00",
+ "generated": "2026-12-10T05:05:45.664275+00:00",
  "articles": [
   {
    "id": "c11658",
@@ -92,6 +92,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T02:32:44.932562+00:00"
+  },
+  {
+   "id": "c11601",
+   "headline": "Tokiose beurs overweegt handel na sluitingstijd",
+   "rubriek": "Economie",
+   "lead": "De Tokyo Stock Exchange onderzoekt of er na de reguliere sluitingstijd gehandeld kan worden. Daarmee wil de beurs aansluiten op de Amerikaanse en Aziatische markten.",
+   "body": "De beurs van Tokio kijkt naar handel buiten de gebruikelijke uren. Het doel is om beter te kunnen meebewegen met ontwikkelingen op de Amerikaanse en andere Aziatische beurzen.\n\nStrategen waarschuwen voor de gevolgen van langere handelstijden. Volgens hen krijgen Japanse aandelen waarschijnlijk te maken met een dunnere liquiditeit en meer koersschommelingen als de beurs de handel verlengt.",
+   "published_at": "2026-12-10T00:14:03+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130818289836175547"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130825399621787668"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130887747401371996"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11601.jpg",
+    "credit": "Nikkei Asia",
+    "credit_url": "https://asia.nikkei.com/business/markets/tokyo-stock-exchange-eyes-after-hours-trading-to-follow-us-asian-markets",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-10T05:05:45.656663+00:00"
   },
   {
    "id": "c11587",
@@ -17658,34 +17690,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T15:37:07.971856+00:00"
-  },
-  {
-   "id": "c7338",
-   "headline": "Svitolina zorgt voor ophef met reactie op insinuatie over Sabalenka",
-   "rubriek": "Sport",
-   "lead": "Elina Svitolina zorgt voor ophef met haar reactie op een insinuatie over Aryna Sabalenka. De Oekraïense tennisster antwoordde opvallend koeltjes: 'We hebben allemaal een test gedaan'.",
-   "body": "Svitolina kreeg een vraag voorgelegd die een insinuatie over Sabalenka bevatte. Haar antwoord was kort en weinig enthousiast. 'We hebben allemaal een test gedaan', zei ze.\n\nMet die uitspraak trok de tennisster de aandacht. Haar reactie wordt omschreven als lauw, en de insinuatie zelf als merkwaardig.",
-   "published_at": "2026-12-03T10:59:12+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128443932480516352"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2128444543204786594"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/5739111/pexels-photo-5739111.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "cottonbro studio",
-    "credit_url": "https://www.pexels.com/@cottonbro",
-    "pexels_id": 5739111,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-03T11:15:48.924567+00:00"
   }
  ]
 }
