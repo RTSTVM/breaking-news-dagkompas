@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-10T00:10:17.077551+00:00",
+ "generated": "2026-12-10T00:25:35.718613+00:00",
  "news": [
+  {
+   "id": "c11579",
+   "headline_nl": "Australische toezichthouder onderzoekt sociale media om leeftijdsgrens",
+   "summary_nl": "Een jaar na de invoering van de minimumleeftijd voor sociale media onderzoekt de Australische eSafety-commissaris meerdere platforms op naleving. Het gaat om het handhaven van de regels die jongeren moeten beschermen.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-10T00:25:35.718613+00:00",
+   "posted_at": "2026-12-09T23:00:14+00:00",
+   "sources": [
+    {
+     "name": "SBS News",
+     "url": "https://x.com/SBSNews/status/2130799713989320769"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130815843630301455"
+    }
+   ]
+  },
   {
    "id": "c11562",
    "headline_nl": "Skydance haalt YouTube en Disney in op Nielsen-kijkcijfers voor oktober",
@@ -191,8 +210,8 @@
   },
   {
    "id": "c11512",
-   "headline_nl": "Trump noemt inflatie 'stupiditeit' na renteverhoging van de Fed",
-   "summary_nl": "Trump reageert fel op de renteverhoging van de Federal Reserve en stelt dat niet succes maar 'stupiditeit' inflatie veroorzaakt. Zijn reactie volgt op een verhoging die hij volgens eerdere berichten niet had gewild.",
+   "headline_nl": "Trump: Fed doet 'alles om de economie te doden' na unanieme renteverhoging",
+   "summary_nl": "Trump heeft de Federal Reserve beschuldigd van het 'alles doen om de economie te doden' nadat de centrale bank unaniem de rente verhoogde. Hij negeerde daarmee zijn oproep tot lagere leenkosten.",
    "rubriek": "Economie",
    "score": 6.2,
    "verified_at": "2026-12-09T22:21:13.466902+00:00",
@@ -205,6 +224,10 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2130782795547205890"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130818549434253316"
     }
    ]
   },
@@ -490,8 +513,8 @@
   },
   {
    "id": "c11390",
-   "headline_nl": "Senaat houdt vast aan brede financieringsdeal; overheidsshutdown dreigt",
-   "summary_nl": "De Amerikaanse Senaat weigert in te stemmen met een eenvoudiger begroting, waardoor een overheidsshutdown steeds waarschijnlijker wordt. Het Huis van Afgevaardigden zet in op een noodbegroting als enige route.",
+   "headline_nl": "Democraten blokkeren Senaatsdeal; overheidsshutdown dreigt",
+   "summary_nl": "Democraten hebben de poging van Senaatsleider Thune om een groot eindejaarspakket met financieringswet door de Senaat te loodsen geblokkeerd. Thune overweegt nog welke stap volgt, terwijl de overheid dreigt stil te vallen.",
    "rubriek": "Buitenland",
    "score": 6.45,
    "verified_at": "2026-12-09T20:32:36.783727+00:00",
@@ -3381,25 +3404,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2130378379622801917"
-    }
-   ]
-  },
-  {
-   "id": "c10341",
-   "headline_nl": "Pentagon-CTO: zonder FY27-geld voor AI en autonomie loopt het mis",
-   "summary_nl": "De Amerikaanse Pentagon-CTO zegt dat hij 'bummed' zal zijn als er geen financiering voor AI-infrastructuur en autonome systemen komt in het begrotingsjaar 2027. Het gaat om een discussie over het Amerikaanse defensiebudget.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-09T03:54:17.960730+00:00",
-   "posted_at": "2026-12-08T18:58:01+00:00",
-   "sources": [
-    {
-     "name": "Breaking Defense",
-     "url": "https://x.com/BreakingDefense/status/2130376370597319039"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130505252059140486"
     }
    ]
   }
