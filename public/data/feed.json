@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-10T14:06:57.938996+00:00",
+ "generated": "2026-12-10T14:22:36.276615+00:00",
  "news": [
+  {
+   "id": "c12140",
+   "headline_nl": "Sakamoto wint van Basile op NextGen ATP Finals en blijft in de race",
+   "summary_nl": "Rei Sakamoto heeft Pierluigi Basile in 63 minuten verslagen met 4-3(2), 4-2, 4-1 op de NextGen ATP Finals. Het is zijn eerste overwinning op dit toernooi en hij blijft in de Blauwe Groep.",
+   "rubriek": "Sport",
+   "score": 3.8,
+   "verified_at": "2026-12-10T14:22:36.276615+00:00",
+   "posted_at": "2026-12-10T13:57:12+00:00",
+   "sources": [
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2131025442069258627"
+    },
+    {
+     "name": "Tennis TV",
+     "url": "https://x.com/TennisTV/status/2131030645782560791"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2131029591439421774"
+    },
+    {
+     "name": "Tennis TV",
+     "url": "https://x.com/TennisTV/status/2131028056848404878"
+    }
+   ]
+  },
   {
    "id": "c12114",
    "headline_nl": "Margot Robbie, Audra McDonald en Jacob Elordi worden gastheren Met Gala 2027",
@@ -128,6 +155,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2131003498011496648"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2131027419070894238"
     }
    ]
   },
@@ -197,6 +228,25 @@
    ]
   },
   {
+   "id": "c11977",
+   "headline_nl": "Man uit 'echte Truman Show' zegt dat tv-hoax hem boos en beschaamd achterliet",
+   "summary_nl": "De persoon die het onderwerp was van een televisiehoax, vertelt dat het hem boos en beschaamd heeft gemaakt. Het verhaal gaat over de impact van een jarenlang geënsceneerd leven op televisie.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-10T14:22:36.276615+00:00",
+   "posted_at": "2026-12-10T10:56:49+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130980045321593308"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131030764355748313"
+    }
+   ]
+  },
+  {
    "id": "c11991",
    "headline_nl": "Vingegaard vertelt emotionele anekdote over Wout van Aert op UCI-gala",
    "summary_nl": "Jonas Vingegaard vertelde op het UCI-gala over een emotioneel moment met Wout van Aert. Hij zei dat hij daarbij moest huilen.",
@@ -235,6 +285,10 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2130999825755705429"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131026979969237245"
     }
    ]
   },
@@ -965,6 +1019,44 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2131002174767272266"
+    }
+   ]
+  },
+  {
+   "id": "c11664",
+   "headline_nl": "Goudprijs daalt door zorgen over inflatie",
+   "summary_nl": "De goudprijs is gedaald vanwege zorgen over inflatie. Beleggers reageren daarmee op het recente Fed-besluit en de verwachtingen voor de rente.",
+   "rubriek": "Economie",
+   "score": 4.35,
+   "verified_at": "2026-12-10T14:22:36.276615+00:00",
+   "posted_at": "2026-12-10T02:55:44+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2130858978535989593"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2131028339183820945"
+    }
+   ]
+  },
+  {
+   "id": "c11659",
+   "headline_nl": "Khanna en Massie willen opnieuw Trumps oorlogsbevoegdheden beperken",
+   "summary_nl": "Congresleden Ro Khanna en Thomas Massie zetten een nieuwe stap om de oorlogsbevoegdheden van president Trump in te perken. Minister Rubio stelt dat er momenteel geen grote gevechtsoperaties aan de gang zijn.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "verified_at": "2026-12-10T14:22:36.276615+00:00",
+   "posted_at": "2026-12-10T02:41:25+00:00",
+   "sources": [
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2130855374379000141"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2131027437861425399"
     }
    ]
   },
@@ -3316,82 +3408,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130643451783815365"
-    }
-   ]
-  },
-  {
-   "id": "c10949",
-   "headline_nl": "Excelsior hervat training na virusuitbraak in de selectie",
-   "summary_nl": "Excelsior is het trainen hervat na een virusuitbraak binnen de selectie. De club hoopt het duel met PEC Zwolle te kunnen spelen.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-09T11:07:23.117889+00:00",
-   "posted_at": "2026-12-09T10:46:24+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130615035613348218"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130618462775267465"
-    }
-   ]
-  },
-  {
-   "id": "c10926",
-   "headline_nl": "Cboe onderzoekt tokenisatie van aandelen en ETF's met Ondo Finance",
-   "summary_nl": "Beursoperator Cboe werkt samen met Ondo Finance om te onderzoeken of Cboe-genoteerde aandelen en ETF's getokeniseerd kunnen worden voor beleggers buiten de VS. Bloomberg meldt het partnerschap.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-09T10:52:02.024501+00:00",
-   "posted_at": "2026-12-09T10:04:20+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130614696348692804"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2130614032143200437"
-    }
-   ]
-  },
-  {
-   "id": "c10913",
-   "headline_nl": "Glasgow Film Festival kondigt openingsfilm van 2027 aan",
-   "summary_nl": "Het Glasgow Film Festival heeft de openingsfilm van de editie van 2027 bekendgemaakt. Ook de gala-avond van de nieuwe Lord Provost is aangekondigd.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.0,
-   "verified_at": "2026-12-09T15:33:37.723046+00:00",
-   "posted_at": "2026-12-09T09:43:38+00:00",
-   "sources": [
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2130599242053873743"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130680724936384753"
-    }
-   ]
-  },
-  {
-   "id": "c10900",
-   "headline_nl": "Melrose krijgt bod van 8,8 miljard pond van private-equityfondsen",
-   "summary_nl": "Het Britse industriële concern Melrose heeft een overnamebod ontvangen van 8,8 miljard pond van private-equityfondsen. Het bod moet nog worden beoordeeld door het bestuur.",
-   "rubriek": "Economie",
-   "score": 4.95,
-   "verified_at": "2026-12-09T11:38:54.182712+00:00",
-   "posted_at": "2026-12-09T09:41:20+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130598662652743983"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130623504559022542"
     }
    ]
   }
