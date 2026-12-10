@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:11:12.340053+00:00",
+ "generated": "2026-12-10T21:26:52.672102+00:00",
  "news": [
   {
    "id": "c12488",
@@ -44,6 +44,25 @@
     {
      "name": "Jake Sherman",
      "url": "https://x.com/JakeSherman/status/2131122934580212043"
+    }
+   ]
+  },
+  {
+   "id": "c12466",
+   "headline_nl": "Picnic PostNL krijgt geen WorldTour-licentie voor 2027",
+   "summary_nl": "Het wielerteam Picnic PostNL heeft voor 2027 geen WorldTour-licentie gekregen, meldt WielerFlits. Het team moet dus op een lager niveau verder.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-10T21:26:52.672102+00:00",
+   "posted_at": "2026-12-10T19:54:14+00:00",
+   "sources": [
+    {
+     "name": "Daniel Benson",
+     "url": "https://x.com/dnlbenson/status/2131115291459588218"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2131135560635035771"
     }
    ]
   },
@@ -1030,6 +1049,14 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2131073992991572094"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131136917668311375"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131133980950839391"
     }
    ]
   },
@@ -1574,8 +1601,8 @@
   },
   {
    "id": "c11946",
-   "headline_nl": "Wall Street lager; Dow verliest 1.000 punten door AI-zorgen en havikke Fed",
-   "summary_nl": "De Dow Jones daalde met ruim 1.000 punten door zorgen over AI-investeringen en renteverhogingen door de Fed. De koersdaling zet de beurs verder onder druk.",
+   "headline_nl": "Dow verliest 1.500 punten, slechtste dag sinds begin november",
+   "summary_nl": "Wall Street sluit lager door zorgen over AI-investeringen en hardnekkige inflatie, en de Dow verliest ruim 1.500 punten. Ook chipfabrikanten als Nvidia dalen, en Nvidia nadert een nieuw jaarlaag.",
    "rubriek": "Economie",
    "score": 6.45,
    "verified_at": "2026-12-10T15:41:31.828228+00:00",
@@ -3441,25 +3468,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130736420151029936"
-    }
-   ]
-  },
-  {
-   "id": "c11394",
-   "headline_nl": "Japan wil nucleair bewapende schepen noodhavens laten aandoen",
-   "summary_nl": "De Japanse regering wil toestaan dat schepen met kernwapens noodhavens in Japan aandoen. Het voorstel roept de vraag op naar het Japanse beleid rond kernwapens.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-10T01:42:37.573435+00:00",
-   "posted_at": "2026-12-09T18:22:56+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130729928807084211"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130837471764332761"
     }
    ]
   }
