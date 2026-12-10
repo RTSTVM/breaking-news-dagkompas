@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-10T05:02:08.265891+00:00",
+ "generated": "2026-12-10T05:17:30.384873+00:00",
  "news": [
+  {
+   "id": "c11718",
+   "headline_nl": "Tweede Kamer waarschijnlijk akkoord met alle begrotingen; kabinet krijgt steun Pro en Volt",
+   "summary_nl": "De Tweede Kamer stemt vandaag naar verwachting in met alle begrotingen, zo meldt RTL Nieuws. Het kabinet heeft daarvoor de steun van Pro en Volt.",
+   "rubriek": "Binnenland",
+   "score": 6.8,
+   "verified_at": "2026-12-10T05:17:30.384873+00:00",
+   "posted_at": "2026-12-10T05:01:11+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130891036767527187"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130890549158879522"
+    }
+   ]
+  },
+  {
+   "id": "c11703",
+   "headline_nl": "Nvidia korter Huangs salaris en waarschuwt voor boetes om chipsmokkel naar China",
+   "summary_nl": "Nvidia neemt het salaris van topman Jensen Huang af en waarschuwt voor aanzienlijke boetes door mogelijke smokkel van chips naar China. Het bedrijf staat onder toenemende controle van toezichthouders.",
+   "rubriek": "Tech",
+   "score": 5.15,
+   "verified_at": "2026-12-10T05:17:30.384873+00:00",
+   "posted_at": "2026-12-10T04:33:08+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130883487724949965"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130889875616579816"
+    }
+   ]
+  },
   {
    "id": "c11658",
    "headline_nl": "Filmpremière 'Werewulf' in Los Angeles met onder anderen Willem Dafoe en Ethel Cain",
@@ -117,6 +155,25 @@
    ]
   },
   {
+   "id": "c11570",
+   "headline_nl": "Nvidia waarschuwt voor mogelijk 'materiële' boetes door chipleveringen naar Taiwan",
+   "summary_nl": "Nvidia meldt in een kwartaalrapport aan de SEC dat het mogelijk fors beboet kan worden voor chipleveringen via Taiwan aan één onbekende klant. Het bedrijf staat al onder onderzoek vanwege een vermeend China-spionageschandaal.",
+   "rubriek": "Tech",
+   "score": 5.35,
+   "verified_at": "2026-12-10T05:17:30.384873+00:00",
+   "posted_at": "2026-12-09T23:11:52+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130802642058187158"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130890130520936918"
+    }
+   ]
+  },
+  {
    "id": "c11579",
    "headline_nl": "Australië legt TikTok boete op van 240.000 dollar onder minimumleeftijdwet",
    "summary_nl": "De Australische toezichthouder heeft TikTok een boete van 240.000 dollar opgelegd onder de nieuwe wet voor een minimumleeftijd op sociale media. Het is een van de eerste handhavingsmaatregelen onder deze wet.",
@@ -182,6 +239,44 @@
     {
      "name": "Eleanor Terrett",
      "url": "https://x.com/EleanorTerrett/status/2130803316154040348"
+    }
+   ]
+  },
+  {
+   "id": "c11536",
+   "headline_nl": "Ginette Kolinka, overlevende van Auschwitz, overleden op 101-jarige leeftijd",
+   "summary_nl": "Ginette Kolinka, een van de laatste overlevenden van Auschwitz-Birkenau, is 101 jaar oud overleden. President Macron eerde haar met een bericht op X.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-10T05:17:30.384873+00:00",
+   "posted_at": "2026-12-09T22:00:13+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2130784609054920912"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2130889823955325355"
+    }
+   ]
+  },
+  {
+   "id": "c11543",
+   "headline_nl": "Lille wint 1-0 bij Stuttgart in Champions League",
+   "summary_nl": "Lille heeft Stuttgart in de Champions League met 1-0 verslagen. Er zijn geen Nederlandse of Belgische spelers bij betrokken.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-10T05:17:30.384873+00:00",
+   "posted_at": "2026-12-09T21:58:05+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2130784071936532688"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2130892177152803069"
     }
    ]
   },
@@ -3301,117 +3396,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130571769291350116"
-    }
-   ]
-  },
-  {
-   "id": "c10483",
-   "headline_nl": "Manchester United en RB Leipzig spelen 1-1 in Champions League",
-   "summary_nl": "Manchester United kwam op voorsprong tegen RB Leipzig, maar gaf die later uit handen. Het duel op Old Trafford eindigde in een gelijkspel, waardoor United na de tweede wedstrijd onder Pochettino nog geen tweede zege boekte.",
-   "rubriek": "Sport",
-   "score": 4.65,
-   "verified_at": "2026-12-08T22:15:18.509586+00:00",
-   "posted_at": "2026-12-08T21:51:28+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130422949840568504"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130421259574149287"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2130420019284558089"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2130420461532238234"
-    }
-   ]
-  },
-  {
-   "id": "c10479",
-   "headline_nl": "Fusie Tesla en SpaceX van de baan; Musk staat voor China-dilemma",
-   "summary_nl": "Onderhandelingen over een fusie tussen Tesla en SpaceX zijn gestrand, volgens Bloomberg vooral door een onoplosbaar geschil over de omrekenverhouding. South China Morning Post schrijft dat Musk nu een lastige keuze moet maken over zijn positie in China.",
-   "rubriek": "Tech",
-   "score": 6.2,
-   "verified_at": "2026-12-08T22:15:18.509586+00:00",
-   "posted_at": "2026-12-08T21:45:36+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130418541861961774"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130422244660662692"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130452242931044731"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2130452129626169615"
-    }
-   ]
-  },
-  {
-   "id": "c10472",
-   "headline_nl": "Raphinha heeft dit seizoen 26 doelpunten in Champions League en La Liga",
-   "summary_nl": "Barcelona-spits Raphinha heeft dit seizoen vijf keer gescoord in de Champions League en 21 keer in La Liga. Dat meldt voetbaljournalist Fabrizio Romano.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-09T09:18:21.138926+00:00",
-   "posted_at": "2026-12-08T21:36:43+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130416308215046490"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130589776206246266"
-    }
-   ]
-  },
-  {
-   "id": "c10464",
-   "headline_nl": "HBO-serie Harry Potter verschijnt met Kerst 2026",
-   "summary_nl": "De nieuwe Harry Potter-serie van HBO komt deze kerst uit. Uitvoerend producent David Heyman zegt dat de serie zowel nieuwe kijkers als fans van de films aanspreekt.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.8,
-   "verified_at": "2026-12-08T21:44:17.485650+00:00",
-   "posted_at": "2026-12-08T21:29:01+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130414418651681009"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130414370609877287"
-    }
-   ]
-  },
-  {
-   "id": "c10457",
-   "headline_nl": "Jake Paul voorspelt zege van Joshua op Fury in Battle of Britain",
-   "summary_nl": "Bokser Jake Paul verwacht dat Anthony Joshua Tyson Fury zal verslaan en zelfs zijn kaak zal breken. Het gevecht vindt plaats in Cardiff.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-08T21:13:51.479180+00:00",
-   "posted_at": "2026-12-08T21:03:40+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2130408196254953740"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2130407990981226780"
     }
    ]
   }
