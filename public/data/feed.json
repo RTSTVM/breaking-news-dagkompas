@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:29:22.607998+00:00",
+ "generated": "2026-12-10T22:44:57.207294+00:00",
  "news": [
   {
    "id": "c12549",
@@ -90,6 +90,44 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131141669475209563"
+    }
+   ]
+  },
+  {
+   "id": "c12516",
+   "headline_nl": "Bybit wil in 2027 volledig overstappen naar quantumbestendige beveiliging",
+   "summary_nl": "Cryptobeurs Bybit mikt op het einde van september 2027 om de volledige infrastructuur over te zetten naar post-quantumbeveiliging. Koude portefeuilles krijgen vanaf het eerste kwartaal voorrang, na een hack van 1,5 miljard dollar in 2025.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-10T22:44:57.207294+00:00",
+   "posted_at": "2026-12-10T21:20:28+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2131136994516287756"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2131156345466519603"
+    }
+   ]
+  },
+  {
+   "id": "c12508",
+   "headline_nl": "Satya Nadella investeert persoonlijk in AI-agentstartup Runlayer",
+   "summary_nl": "Microsoft-topman Satya Nadella heeft persoonlijk geïnvesteerd in Runlayer, een startup die software biedt om AI-agents te beheren. Ook AI-chef Mustafa Suleyman deed mee aan de ronde, die het totale kapitaal op meer dan 132 miljoen dollar brengt.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-10T22:44:57.207294+00:00",
+   "posted_at": "2026-12-10T21:00:13+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2131131899011608665"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2131154261052400109"
     }
    ]
   },
@@ -3414,56 +3452,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2130759327921103113"
-    }
-   ]
-  },
-  {
-   "id": "c11470",
-   "headline_nl": "Real Madrid wint 4-2 van Arsenal in Champions League; Mbappé man of the match",
-   "summary_nl": "Arsenal en Real Madrid eindigden in de Champions League 2-4. Alle zes doelpunten vielen in de eerste helft, en Real Madrid is zeker van een plek in de topacht.",
-   "rubriek": "Sport",
-   "score": 4.65,
-   "verified_at": "2026-12-09T20:32:36.783727+00:00",
-   "posted_at": "2026-12-09T20:04:32+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130755494369427751"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130760412945924329"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130767869239816466"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130767220879843731"
-    }
-   ]
-  },
-  {
-   "id": "c11462",
-   "headline_nl": "Sporen van opzet gevonden bij waterstofbrand op Maasvlakte",
-   "summary_nl": "Bij de brand bij de waterstofleiding op de Maasvlakte zijn sporen van opzet aangetroffen. De politie onderzoekt de zaak verder.",
-   "rubriek": "Binnenland",
-   "score": 5.15,
-   "verified_at": "2026-12-09T20:16:40.352929+00:00",
-   "posted_at": "2026-12-09T20:02:28+00:00",
-   "sources": [
-    {
-     "name": "Politie Eenheid Rotterdam",
-     "url": "https://x.com/POL_Rotterdam/status/2130756376854966425"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130754976381129115"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130765716617875578"
     }
    ]
   }

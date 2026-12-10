@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:42:37.278012+00:00",
+ "generated": "2026-12-10T22:48:01.573114+00:00",
  "articles": [
   {
    "id": "c12549",
@@ -128,6 +128,62 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T22:00:42.096110+00:00"
+  },
+  {
+   "id": "c12516",
+   "headline": "Bybit wil in 2027 volledig overstappen naar quantumbestendige beveiliging",
+   "rubriek": "Tech",
+   "lead": "Cryptobeurs Bybit wil eind september 2027 de volledige infrastructuur hebben omgezet naar post-quantumbeveiliging. Koude portefeuilles krijgen vanaf het eerste kwartaal van 2027 voorrang.",
+   "body": "Bybit heeft een eerste actieplan voor post-quantumbeveiliging gepresenteerd. De beurs wil in fasen overstappen op post-quantumcryptografie (PQC). De bescherming van koude portefeuilles, waarin crypto offline wordt bewaard, is daarbij de eerste prioriteit.\n\nDe beurs verloor in 2025 bij een hack 1,5 miljard dollar. Volgens Bybit kan de sector daarom niet wachten met de voorbereiding op quantumdreigingen.\n\nOp dit moment beoordeelt Bybit al welke portefeuilles voorrang moeten krijgen. Ook beperkt het bedrijf onnodige blootstelling van publieke sleutels. Die maatregelen bieden nog geen volledige bescherming tegen quantumaanvallen.\n\nBybit heeft verder een eerste inventarisatie van zijn cryptografische afhankelijkheden afgerond. Daarnaast testte de beurs of het handtekeningalgoritme ML-DSA goed samenwerkt met andere systemen.\n\nIn het eerste kwartaal van 2027 begint de uitrol over de kritieke communicatieverbindingen. De migratie aan de kant van het platform moet eind van het derde kwartaal van 2027 klaar zijn.\n\nUpgrades van autorisatie op blockchainniveau en de bijbehorende verhuizing van tegoeden hangen af van hoe ver elk ondersteund netwerk is.",
+   "published_at": "2026-12-10T21:20:28+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2131136994516287756"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2131156345466519603"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/3520692/pexels-photo-3520692.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Miguel Á. Padriñán",
+    "credit_url": "https://www.pexels.com/@padrinan",
+    "pexels_id": 3520692,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-10T22:47:49.676106+00:00"
+  },
+  {
+   "id": "c12508",
+   "headline": "Satya Nadella investeert persoonlijk in AI-agentstartup Runlayer",
+   "rubriek": "Tech",
+   "lead": "Microsoft-topman Satya Nadella heeft persoonlijk geïnvesteerd in Runlayer, een startup die AI-agents beveiligt en beheert. De ronde van 90 miljoen dollar waardeert het bedrijf op 850 miljoen dollar.",
+   "body": "Runlayer haalde een Series B op van 90 miljoen dollar, onder leiding van Iconiq. Naast Nadella deden ook Mustafa Suleyman, AI-chef van Microsoft, en Jeff Weiner mee. Weiner is oud-CEO van LinkedIn en inmiddels oprichter van een eigen durfkapitaalbedrijf. Het totale opgehaalde kapitaal komt volgens Runlayer op 132 miljoen dollar. Opvallend is dat de software van Runlayer concurreert met Agent 365, het eigen product van Microsoft voor het beheren van AI-agents.\n\nDe ronde kwam volgens het bedrijf in minder dan een week rond. Het was een zogeheten preemptive ronde, waarbij investeerders het bedrijf vroegtijdig een aanbod doen. Het is al de derde financieringsronde van Runlayer in een jaar tijd.\n\nRunlayer bouwt voort op de MCP-server (Model Context Protocol). Via die standaard openen bedrijven hun apps en data voor AI-agents. Runlayer voegt daar een laag van beveiliging en toezicht aan toe. Agents krijgen een eigen identiteit en beperkte rechten, en hun handelingen worden vastgelegd. De software moet ook ongewenste acties en andere beveiligingsrisico's tegenhouden. Daarnaast spoort ze agents op die medewerkers zelf hebben ingevoerd. Bedrijven krijgen bovendien een catalogus met goedgekeurde tools en vaardigheden, waaronder meer dan 18.000 MCP-koppelingen.\n\nRunlayer kwam in november 2025 uit stealth, met steun van Khosla. Oprichter en CEO is Andrew Berman, die eerder babyfoonmaker Nanit oprichtte, en Vowel, een startup voor AI-videovergaderen die in 2024 naar Zapier ging. Het bedrijf noemt klanten als AppLovin, Baseten, Decagon, Gusto, Klaviyo, Lemonade en PagerDuty, en Fortune 500-bedrijven als Hertz.\n\nIconiq schrijft in een blog dat Runlayer in praktijktests is verkozen boven enkele van de grootste namen in beveiliging. Beveiligings- en IT-topmannen met wie de investeerder sprak, noemden het volgens Iconiq het platform bij uitstek in deze categorie.\n\nRunlayer had onlangs een openbaar conflict met Rippling, een potentiële klant. Die tekende geen contract, maar bouwde een eigen concurrerend product. Runlayer spande een rechtszaak aan en Rippling diende een tegenvordering in. Beide partijen trokken hun zaak uiteindelijk in, om langdurige en dure procedures te vermijden.",
+   "published_at": "2026-12-10T21:00:13+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2131131899011608665"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2131154261052400109"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12508.jpg",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-10T22:48:01.563040+00:00"
   },
   {
    "id": "c12494",
@@ -17714,62 +17770,6 @@
    },
    "version": 2,
    "written_at": "2026-12-04T09:13:37.098314+00:00"
-  },
-  {
-   "id": "c8222",
-   "headline": "Interesse in hernieuwbare energie groeit, ondanks beperkte klimaatafspraken",
-   "rubriek": "Economie",
-   "lead": "De belangstelling voor hernieuwbare energie groeit snel, ook nadat de VN-klimaattop COP31 geen akkoord over minder fossiel gebruik opleverde. Experts wijzen op goedkope zonne-energie en zorgen over geïmporteerde brandstoffen.",
-   "body": "Vorig jaar leverden duurzame bronnen voor het eerst in meer dan een eeuw meer elektriciteit dan kolen, meldt denktank Ember. Hernieuwbare energie zorgde voor bijna 34 procent van de wereldwijde stroom, kolen voor 33 procent. Zonne-energie groeide razendsnel, windenergie won gestaag terrein.\n\nDe klimaattop in Turkije eindigde zonder overkoepelend akkoord, na een bitter gevecht over fossiele brandstoffen. Wel steunden zo'n 80 landen een vrijwillige afspraak om elektrificatie te versnellen. Het aandeel elektriciteit in het wereldwijde energiegebruik moet daarmee stijgen van ongeveer 21 procent nu naar 35 procent in 2035.\n\nVolgens Putra Adhiguna van het Energy Shift Institute in Indonesië komt de verschuiving vooral door economische krachten die niet afhangen van afspraken op klimaattoppen. De energieschok door de oorlog met Iran jaagt de brandstofprijzen op en doet de interesse in zonnepanelen en elektrische auto's stijgen. Chaiwat Wirutthanakit, die in Thailand zonnepanelen installeert, zit tot februari vol rond Bangkok. 'Als er oorlog is, een overstroming of een stroomstoring, hebben we onze eigen elektriciteit', zegt hij.\n\nDe cijfers liggen in lijn met die trend. Wind en zon leverden in 2025 ongeveer drie keer zoveel stroom als in 2015. Bijna 86 procent van de nieuw bijgebouwde energiecapaciteit was vorig jaar hernieuwbaar. Volgens het internationale energieagentschap IRENA zijn hernieuwbare bronnen in de meeste markten inmiddels de goedkoopste nieuwe stroombron. Ember-analist Muyi Yang zegt dat de transitie steeds meer wordt aangejaagd door economie, energiezekerheid en industriële ontwikkeling. Zo kan ze volgens hem de wisselende klimaatpolitiek doorstaan.\n\nChina speelt een grote rol. Het land was vorig jaar goed voor meer dan de helft van de nieuwe hernieuwbare capaciteit wereldwijd en is een topexporteur van zonnepanelen, accu's en elektrische auto's. De Filipijnen werden in het eerste kwartaal van 2026 de op een na grootste afnemer van Chinese zonnepanelen, met ongeveer drie keer zoveel import als een jaar eerder, meldt het Internationaal Energieagentschap (IEA). Ivan Cano van installateur EcoSolutions zegt dat het aantal aanvragen is gestegen van vier à vijf per week naar zoveel per dag. India zal tussen 2026 en 2031 naar verwachting na China de meeste nieuwe hernieuwbare capaciteit bijplaatsen. Vorig jaar installeerde het land voor het eerst meer zonne-energie dan de Verenigde Staten.\n\nEr zijn ook rem­men. Verouderde stroomnetten, beperkte opslag van energie en geldgebrek vertragen de groei, vooral in minder ontwikkelde regio's zoals Zuidoost-Azië. Het IEA telde in november projecten voor hernieuwbare stroom en batterijopslag met samen 3.000 gigawatt aan capaciteit die ver gevorderd zijn, maar nog op een netaansluiting wachten. In de Verenigde Staten vormen bovendien de importheffingen op Chinese producten een vraagteken. De regering-Trump verhoogde die begin 2025 en heeft verdere verhogingen voor 2027 voorgesteld. Ook groeide de vraag naar fossiele brandstoffen mee met de stijgende vraag naar elektriciteit.\n\nMadhura Joshi van denktank E3G vindt dat landen eerdere klimaatbeloften te traag uitvoeren. Op COP28 in Dubai in 2023 spraken landen af de capaciteit voor hernieuwbare stroom te verdrievoudigen en het tempo van energiebesparing te verdubbelen vóór 2030. 'Gaan we snel genoeg? Nee, de actie moet zeker versnellen', zegt Joshi.",
-   "published_at": "2026-12-04T08:25:40+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2128767679494574545"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2128824342595137852"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8222.jpg",
-    "credit": "Kyodo News",
-    "credit_url": "https://english.kyodonews.net/articles/-/93507",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-04T12:16:50.457599+00:00"
-  },
-  {
-   "id": "c8215",
-   "headline": "Cesc Fàbregas opgenomen in de Premier League Hall of Fame",
-   "rubriek": "Sport",
-   "lead": "Cesc Fàbregas is opgenomen in de Premier League Hall of Fame. De oud-middenvelder van Arsenal en Chelsea krijgt de erkenning voor zijn jaren in de Engelse competitie.",
-   "body": "Fàbregas speelde 350 wedstrijden op het hoogste Engelse niveau, eerst voor Arsenal en later voor Chelsea. Dat laatste nemen supporters van The Gunners hem nog steeds kwalijk. Als technisch vaardige spelmaker kwam hij tot vijftig doelpunten en 118 assists. Alleen Ryan Giggs (162) en Kevin De Bruyne (119) gaven er meer in de Premier League.\n\nMet Chelsea won Fàbregas twee landstitels, een League Cup en een FA Cup. Die laatste beker pakte hij ook met Arsenal.\n\nDe huidige trainer van Como reageert vereerd en nederig. 'Het betekent enorm veel voor me, omdat ik de beste jaren van mijn leven in de Premier League speelde, de beste en meest uitdagende competitie ter wereld', zegt hij. Hij noemt zijn twee periodes bij Arsenal en Chelsea twee hoofdstukken vol fantastische herinneringen. De landstitel winnen is een hoogtepunt uit zijn loopbaan. 'Het was een droom die uitkwam om dat twee keer te doen.'\n\nDe Hall of Famers worden gekozen door ex-spelers en ex-trainers die zelf al in de lijst staan. Arsène Wenger stemde voor Fàbregas. 'Je zal nergens op de wereld iemand vinden die vindt dat het niet verdiend is', zegt de Fransman, die Fàbregas bij Arsenal onder zijn hoede had.\n\nFàbregas, wereldkampioen van 2010, noemt Wenger zijn 'tweede vader'. Hij bood ook zijn excuses aan. 'Mijn grootste spijt in het leven is dat ik de Premier League niet met Arsenal heb gewonnen.' Hij zegt het te betreuren dat hij Wenger op bepaalde momenten pijn heeft gedaan en teleurgesteld.\n\nFàbregas is de 28ste voormalig speler of trainer in de Hall of Fame. Drie dagen eerder werd zijn oud-teamgenoot Sol Campbell opgenomen. Dennis Bergkamp is voorlopig de enige Nederlander in de lijst.",
-   "published_at": "2026-12-04T08:17:55+00:00",
-   "sources": [
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2128765730887729620"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2128802741321658581"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8215.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/premier-league-hall-of-fame-uitgebreid-met-tweevoudig-kampioen-fabregas",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-04T10:58:15.761247+00:00"
   }
  ]
 }
