@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:41:06.418391+00:00",
+ "generated": "2026-12-10T09:56:41.414090+00:00",
  "news": [
   {
    "id": "c11828",
@@ -59,6 +59,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130951260287176848"
+    }
+   ]
+  },
+  {
+   "id": "c11807",
+   "headline_nl": "Amerikaanse staatsrente stijgt na havikachtige koers van de Fed",
+   "summary_nl": "De rente op Amerikaanse staatsobligaties loopt op nu beleggers de havikachtige koerswijziging van de Fed verwerken. Het signaal kan ook invloed hebben op andere financiële markten.",
+   "rubriek": "Economie",
+   "score": 4.8,
+   "verified_at": "2026-12-10T09:56:41.414090+00:00",
+   "posted_at": "2026-12-10T07:13:54+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2130923947084451929"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130961332434272448"
     }
    ]
   },
@@ -3357,25 +3376,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130497660582760592"
-    }
-   ]
-  },
-  {
-   "id": "c10612",
-   "headline_nl": "Tandartspraktijk Hiroshima: politie vermoedt dat dader eerst een ander doodde en zichzelf",
-   "summary_nl": "Bij een vermoedelijke schietpartij in een tandartspraktijk in Hiroshima zijn twee mensen om het leven gekomen. Volgens de politie heeft één persoon waarschijnlijk de ander gedood en daarna zichzelf.",
-   "rubriek": "Buitenland",
-   "score": 6.1,
-   "verified_at": "2026-12-09T07:45:13.112605+00:00",
-   "posted_at": "2026-12-09T02:38:39+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130492291282551124"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130565349493858406"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:54:21.790434+00:00",
+ "generated": "2026-12-10T09:59:42.231008+00:00",
  "articles": [
   {
    "id": "c11828",
@@ -53,7 +53,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_4_095610.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_4_095610.jpg",
+    "duration_s": 34
+   },
    "version": 2,
    "written_at": "2026-12-10T09:44:10.936942+00:00"
   },
@@ -88,6 +92,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T09:28:21.261160+00:00"
+  },
+  {
+   "id": "c11807",
+   "headline": "Amerikaanse staatsrente stijgt na havikachtige koers van de Fed",
+   "rubriek": "Economie",
+   "lead": "De rente op Amerikaanse staatsobligaties liep donderdagochtend op, maar bewoog daarna nauwelijks meer. Beleggers verwerken de renteverhoging van de Fed en wachten op nieuwe inflatiecijfers.",
+   "body": "De Amerikaanse centrale bank verhoogde woensdag de rente met 0,25 procentpunt, naar een bandbreedte van 4,00 tot 4,25 procent. Beleggers lazen daarin een havikachtiger koers. Toch daalde de rente op staatsobligaties die dag eerst.\n\nDe Fed verwacht nu dat de beleidsrente eind 2027 gemiddeld op 4,6 procent staat. In september was dat nog 4,1 procent. Die raming wijst op nog twee renteverhogingen van een kwart procentpunt. Een stem meer, en de Fed had zelfs een derde verhoging volgend jaar in het vooruitzicht gesteld.\n\nDonderdag stond de rente op tienjarige staatsobligaties vlak op 4,943 procent. Op dertigjarige leningen was dat 5,313 procent. De tweejaarsrente, die dichter bij de korte beleidsrente beweegt, bleef op 4,783 procent steken. Bij obligaties bewegen rente en koers in tegengestelde richting.\n\nDe Fed benadrukte in haar verklaring dat de inflatie hoog blijft. Het besluit moet helpen om de inflatie op tijd terug te brengen naar de doelstelling van 2 procent. Fed-voorzitter Kevin Warsh wees erop dat marktverwachtingen over inflatie de goede kant op bewegen. Volgens hem valt de daling daarvan samen met lagere prijzen voor energie en een brede groep andere grondstoffen.\n\nDonderdag volgen de inflatiecijfers over november. Beleggers kijken of goedkopere benzine de kerninflatie omlaag trekt. Volgens prognoses van Trading Economics stijgt de totale inflatie met 3,8 procent op jaarbasis. Voor de kerninflatie verwachten analisten een stijging van 2,9 procent.",
+   "published_at": "2026-12-10T07:13:54+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2130923947084451929"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130961332434272448"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11807.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html?taid=6b1a7403cd0c570001c4a261&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-10T09:59:42.221431+00:00"
   },
   {
    "id": "c11796",
@@ -17666,34 +17698,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T14:34:24.851332+00:00"
-  },
-  {
-   "id": "c7473",
-   "headline": "EU beschuldigt Meta van tekortschieten bij aanpak van oplichtingsadvertenties",
-   "rubriek": "Tech",
-   "lead": "De Europese Commissie beschuldigt Meta ervan gebruikers van Facebook en Instagram onvoldoende te beschermen tegen oplichtingsadvertenties. Het techbedrijf riskeert daardoor een forse boete.",
-   "body": "Volgens de voorlopige bevindingen van de Commissie staan er miljoenen misleidende advertenties op de twee platforms. Gebruikers lopen daardoor het risico op ernstige financiële schade. Brussel stelt dat Meta de Europese wet voor online content, de Digital Services Act (DSA), overtreedt. Het bedrijf zou de risico's van zulke advertenties niet goed in kaart brengen en te weinig doen om ze aan te pakken.\n\nAls voorbeeld noemt de Commissie dat Meta bepaalde trucs van oplichters niet voldoende onderzoekt. Het gaat om content die met AI is gemaakt en om advertenties waarin ten onrechte wordt gesuggereerd dat bekende personen verdienen aan beleggingskansen. Een hoge EU-ambtenaar waarschuwt dat AI misleidende advertenties \"sneller, goedkoper en overtuigender\" maakt, bijvoorbeeld met deepfakes van beroemdheden.\n\nMeta heeft volgens dezelfde ambtenaar wel maatregelen genomen, maar die zijn \"makkelijk te omzeilen\". Ook stelt het bedrijf de identiteit van de adverteerder niet goed genoeg vast. Wie op zo'n advertentie klikt, komt meestal op een nepsite terecht. Daar worden mensen soms aangezet hun betaalgegevens in te vullen. Consumenten leden in 2025 volgens officiële schattingen 4,2 miljard euro schade door betalingsfraude.\n\nDe Commissie eist onder meer dat gebruikers grote aantallen verdachte advertenties kunnen melden. Meta moet daarnaast effectieve maatregelen nemen om zulk materiaal vooraf en achteraf op te sporen en aan te pakken. Eurocommissaris Henna Virkkunen, verantwoordelijk voor technologie, zegt dat Meta zich harder moet inspannen om te voorkomen dat advertenties dienen als middel voor financiële oplichting.\n\nMeta verdedigt zich. Een woordvoerder zegt dat het bedrijf sinds vorig jaar 16 miljoen accounts heeft verwijderd die verbonden zijn aan criminele oplichtingscentra. Alleen in het afgelopen jaar haalde Meta meer dan 159 miljoen oplichtingsadvertenties offline, 92 procent daarvan voordat iemand ze meldde.\n\nMeta kan nu de bevindingen inzien en zich tegen de beschuldigingen verweren. Worden de standpunten van de Commissie bevestigd, dan kan een boete oplopen tot 6 procent van de wereldwijde jaaromzet. Meta valt sinds 2024 onder een breder onderzoek naar desinformatie en de zichtbaarheid van politieke content. Maandag sloot de Commissie een ander deel van dat onderzoek af zonder boete, nadat Meta had toegezegd het melden van illegale content op Facebook en Instagram te vergemakkelijken.",
-   "published_at": "2026-12-03T14:00:19+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2128489576763187274"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128489512653213716"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7473.jpg",
-    "credit": "AFP News Agency",
-    "credit_url": "https://x.com/AFP/status/2128489576763187274",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-03T14:18:51.414233+00:00"
   }
  ]
 }
