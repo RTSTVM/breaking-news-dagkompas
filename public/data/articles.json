@@ -1,6 +1,66 @@
 {
- "generated": "2026-12-10T12:47:27.069884+00:00",
+ "generated": "2026-12-10T12:53:01.994509+00:00",
  "articles": [
+  {
+   "id": "c12061",
+   "headline": "EU-top over meerjarenbegroting ingekort; extra top gepland in januari",
+   "rubriek": "Buitenland",
+   "lead": "De discussie over de Europese meerjarenbegroting is een maand uitgesteld naar januari. De Spaanse scheidend premier Sánchez kan geen besluiten meer nemen over dit onderwerp. De EU-top van volgende week wordt daardoor ingekort.",
+   "body": "De bespreking van de EU-meerjarenbegroting schuift op naar de tweede helft van januari. Er wordt een extra top over de begroting ingepland. De reden is dat de Spaanse scheidend premier Sánchez geen besluiten meer kan nemen over dit belangrijke onderwerp.\n\nDe EU-top van volgende week duurt daardoor maar één dag. De leiders komen op 16 december bijeen.\n\nOok de Italiaanse premier Meloni heeft zich over het tijdpad uitgelaten. Zij zegt niet in te stemmen met de volgende meerjarenbegroting van de EU alleen om een tijdlijn te halen. Die tijdlijn was naar voren gehaald om te voorkomen dat een mogelijke Franse extreemrechtse regering de onderhandelingen zou frustreren.",
+   "published_at": "2026-12-10T12:34:27+00:00",
+   "sources": [
+    {
+     "name": "Roel Schreinemachers",
+     "url": "https://x.com/RoelSchrein/status/2131005087514583312"
+    },
+    {
+     "name": "Roel Schreinemachers",
+     "url": "https://x.com/RoelSchrein/status/2131004615055343919"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131004772983435651"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/7327878/pexels-photo-7327878.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Christian Wasserfallen",
+    "credit_url": "https://www.pexels.com/@christian-wasserfallen-14125573",
+    "pexels_id": 7327878,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-10T12:52:36.254694+00:00"
+  },
+  {
+   "id": "c12058",
+   "headline": "Nestlé: onbevoegde derde had toegang tot data; hackers eisen 80 miljoen dollar",
+   "rubriek": "Tech",
+   "lead": "Een onbevoegde derde heeft toegang gehad tot gegevens van medewerkers, consumenten en partners van Nestlé. Hackers eisen naar eigen zeggen 80 miljoen dollar losgeld van het voedingsconcern.",
+   "body": "Nestlé bevestigt het incident. Het bedrijf zegt maatregelen te hebben genomen om de schade in te dammen en heeft externe cybersecurityspecialisten ingeschakeld voor het onderzoek.\n\nDe bedrijfsvoering loopt volgens Nestlé gewoon door. \"Onze bedrijfsactiviteiten en ons vermogen om onze klanten en consumenten te bedienen, blijven ongestoord\", laat het concern weten.\n\nHet bedrijf heeft de relevante autoriteiten op de hoogte gebracht. Ook de betrokken personen worden geïnformeerd, voor zover dat van toepassing is. Nestlé zegt de situatie zeer serieus te nemen en betreurt de bezorgdheid die dit mogelijk veroorzaakt.\n\nDe hackers zeggen zelf dat ze 80 miljoen dollar eisen, ruim 73 miljoen euro. Ze dreigen vertrouwelijke documenten openbaar te maken als het bedrijf achter merken als KitKat en Nespresso niet betaalt.\n\nDe hack komt op een moment dat bedrijven wereldwijd te maken hebben met steeds geavanceerdere cyberdreigingen. Hackers richten zich daarbij op uiteenlopende bedrijven, van supermarkten tot financiële dienstverleners.",
+   "published_at": "2026-12-10T12:13:43+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130999399920607476"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131003498011496648"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12058.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6419423/hackers-krijgen-toegang-tot-bedrijfs-en-klantgegevens-nestle.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-10T12:52:43.351550+00:00"
+  },
   {
    "id": "c12050",
    "headline": "Eisenkots nieuwe regering wil grote koerswijziging in Israëls buitenlands beleid",
@@ -960,6 +1020,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T07:09:37.553081+00:00"
+  },
+  {
+   "id": "c11735",
+   "headline": "EU wil voorkomen dat werknemers door AI-agent worden ontslagen",
+   "rubriek": "Tech",
+   "lead": "De Europese Commissie wil voorkomen dat een algoritme of AI-systeem werknemers ontslaat. Een uitgelekt conceptwetsvoorstel bepaalt dat een mens altijd het laatste woord heeft bij zo'n besluit.",
+   "body": "Het gaat om een concept van de Quality Jobs Act, dat de Commissie op 15 december wil presenteren. Volgens de uitgelekte tekst moet een ontslagbesluit worden genomen door een mens en niet door een systeem voor algoritmisch management. Het concept bevat ook plannen om werknemers de kans te geven AI-gestuurde functioneringsbeoordelingen aan te vechten. Die informatie kon niet onafhankelijk worden bevestigd.\n\nEurocommissaris voor werkgelegenheid Roxana Mînzatu bevestigde de lijn donderdag in een gesprek met de Financial Times. Aan het eind van een ontslagproces hoort volgens haar altijd een mens te staan. Is er algoritmisch management in het spel, dan moet daar menselijk toezicht tegenover staan.\n\nDe Commissie maakt in een consultatie van juli onderscheid tussen AI en algoritmisch management, de geautomatiseerde aansturing van personeel. Machines kunnen geen empathie of flexibiliteit tonen, stelt de Commissie daarin. Besluiten van groot belang, zoals een promotie, een disciplinaire maatregel of een ontslag, moeten daarom door een mens worden genomen die echt zelf kan beslissen over de uitkomst.\n\nHet gebruik van AI bij personeelsbeslissingen is al jaren omstreden. In juli beweerden 26 medewerkers van Meta dat AI-hulpmiddelen bij ontslagrondes werknemers met een beperking en mensen met beschermd verlof benadeelden. Meta zegt dat mensen meebeslisten. De rechter heeft niet vastgesteld of AI onterecht is gebruikt. In april 2023 oordeelde het Amsterdamse gerechtshof dat Uber en Ola het account van Londense chauffeurs wegens vermoede fraude volledig geautomatiseerd en zonder menselijke tussenkomst hadden gesloten.\n\nAntonio Aloisi, hoogleraar rechten aan IE University in Madrid, noemt het een absoluut minimum van fatsoen dat machines hier niets te zeggen hebben. Volgens hem mag een mens geen tussenpersoon zijn. Wie een aanbeveling van een systeem beoordeelt, moet de macht, de tijd en de informatie hebben om die te wantrouwen en de uitkomst te wijzigen. Hij waarschuwt dat het uitgelekte concept het complexe kader dreigt te verwateren.\n\nDe EU kent al regels. De platformrichtlijn voor gigwerkers uit 2024 schrijft toezicht door personeel op geautomatiseerde systemen voor, met menselijk toezicht op belangrijke besluiten. Ook moeten werknemers weten dat zulke systemen worden gebruikt. Artikel 22 van de AVG geeft mensen bovendien het recht belangrijke geautomatiseerde besluiten over werk en financiën aan te vechten als er geen mens bij betrokken is. Aloisi wijst op een leemte: wat gebeurt er als software een besluit vormt dat een manager formeel zelf neemt?",
+   "published_at": "2026-12-10T05:17:16+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130894594166411628"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2130900349061918806"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131005827456668092"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11735.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html?taid=6b1a9d73cb2f890001773907&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-10T12:53:01.983248+00:00"
   },
   {
    "id": "c11718",
@@ -17622,90 +17714,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-04T04:35:17.204161+00:00"
-  },
-  {
-   "id": "c7702",
-   "headline": "Cast en premièredatum van RuPaul's Drag Race seizoen 19 bekend",
-   "rubriek": "Cultuur en leven",
-   "lead": "MTV heeft de veertien deelnemers aan seizoen 19 van RuPaul's Drag Race bekendgemaakt. Het nieuwe seizoen begint op vrijdag 8 januari 2027 met afleveringen van negentig minuten.",
-   "body": "De zender stelde de nieuwe groep queens donderdag voor. De winnares strijdt om 200.000 dollar en een samenwerking met Anastasia Beverly Hills Cosmetics. De première is op 8 januari om 20.00 uur Amerikaanse oostkusttijd (ET) en Pacifische tijd (PT).\n\nDe veertien deelnemers zijn Aggy Dune (Rochester), Apple Aday (Honolulu), Bea Effay (New York), Eda Mame (San Diego), Fabi (Seattle), Julie J (Brooklyn), Lisa Jalopy (Grand Rapids), Orusha San Miguel (Orlando), Queen Onya (Minneapolis), Safari Kelli (Memphis), Tammy Fay Carrington (Birmingham), The Girl Named Jack (Columbus), Trudy Tective (Los Angeles) en Vanity Unfair (Chicago).\n\nAggy Dune schrijft geschiedenis. Met 62 jaar is zij de oudste queen die ooit aan het programma meedoet. Apple Aday komt uit Hawaii en heeft Sasha Colby, winnares van seizoen 15, als drag-tante. Bea Effay studeerde musicaltheater en doet drag sinds drieënhalf jaar. Haar drag-zus is Plasma uit seizoen 16.\n\nEda Mame komt oorspronkelijk uit de Filipijnen en noemt zichzelf de K-popqueen van San Diego. Fabi is overdag instructeur bij SoulCycle. Haar drag-moeder is Jane Don't uit seizoen 18, haar drag-tante Irene the Alien uit seizoen 15. Julie J laat zich inspireren door Grace Jones en won titels als Entertainer of the Year en Miss Bushwick. Lisa Jalopy kreeg een opleiding in improvisatie en sketchcomedy bij Second City in Chicago. Orusha San Miguel komt oorspronkelijk uit Puerto Rico en danst sinds haar twaalfde.\n\nIn de première betreden de queens de Werkroom en moeten ze meteen over een catwalk voor een 'Chaotic Couture'-show. Ze weten dan niet wie er precies kijkt. Bij de eerste maxi-challenge staat een Talent Extravaganza op het programma.\n\nNa elke aflevering volgt Untucked om 21.30 uur ET/PT op MTV. Dat programma laat zien wat er achter de schermen gebeurt terwijl de queens op hun lot wachten.",
-   "published_at": "2026-12-03T17:15:59+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2128539069345063164"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2128538751525921277"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7702.jpg",
-    "credit": "TheWrap",
-    "credit_url": "https://www.thewrap.com/creative-content/tv-shows/rupauls-drag-race-season-19-cast-meet-the-queens/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-03T17:31:32.273396+00:00"
-  },
-  {
-   "id": "c7691",
-   "headline": "Ethiopisch parlement kiest voor presidentieel systeem met termijnbeperking",
-   "rubriek": "Buitenland",
-   "lead": "Het Ethiopische parlement heeft een grondwetswijziging goedgekeurd die het parlementaire stelsel vervangt door een presidentieel systeem. Het staatshoofd mag maximaal twee termijnen aanblijven.",
-   "body": "Ethiopische volksvertegenwoordigers stemden in met de aanpassing van de grondwet. Het land stapt daarmee af van het parlementaire systeem en kiest voor een presidentieel stelsel.\n\nDe wijziging beperkt de macht van het staatshoofd in tijd: een president mag niet langer dan twee termijnen aan het roer staan.\n\nPremier Abiy Ahmed wordt vanaf april president van het land.",
-   "published_at": "2026-12-03T17:15:11+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128538548831650242"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2128544463782056249"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7691.jpg",
-    "credit": "Daily Nation",
-    "credit_url": "https://x.com/NationAfrica/status/2128544463782056249",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-03T17:59:13.983503+00:00"
-  },
-  {
-   "id": "c7706",
-   "headline": "Jeffries en Trump spraken vanochtend telefonisch met elkaar",
-   "rubriek": "Buitenland",
-   "lead": "President Donald Trump en Hakeem Jeffries, de Democratische leider in het Huis van Afgevaardigden, hebben donderdagochtend met elkaar gesproken. Republikeinen en Democraten proberen intussen een deal te sluiten om een shutdown van de overheid te voorkomen.",
-   "body": "Trump en Jeffries spraken elkaar donderdagochtend. Dat werd eerst bekend bij abonnees van de sms-dienst van Punchbowl News.\n\nHet gesprek vindt plaats op een gevoelig moment. Republikeinen en Democraten zoeken naar een akkoord om te voorkomen dat de overheid op slot gaat.\n\nJeffries is de leider van de Democraten in het Huis van Afgevaardigden.",
-   "published_at": "2026-12-03T17:13:58+00:00",
-   "sources": [
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2128538243075584031"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2128611525338284239"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7706.png",
-    "credit": "Jake Sherman",
-    "credit_url": "https://x.com/JakeSherman/status/2128538243075584031",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-03T22:26:14.105531+00:00"
   }
  ]
 }

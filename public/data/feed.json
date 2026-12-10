@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-10T12:33:06.639648+00:00",
+ "generated": "2026-12-10T12:48:50.752670+00:00",
  "news": [
+  {
+   "id": "c12061",
+   "headline_nl": "EU-top over meerjarenbegroting ingekort; extra top gepland in januari",
+   "summary_nl": "De discussie over de Europese meerjarenbegroting wordt een maand uitgesteld naar januari, omdat de scheidende Spaanse premier geen besluiten meer kan nemen. De EU-top van volgende week wordt ingekort tot één dag op 16 december.",
+   "rubriek": "Buitenland",
+   "score": 4.5,
+   "verified_at": "2026-12-10T12:48:50.752670+00:00",
+   "posted_at": "2026-12-10T12:34:27+00:00",
+   "sources": [
+    {
+     "name": "Roel Schreinemachers",
+     "url": "https://x.com/RoelSchrein/status/2131005087514583312"
+    },
+    {
+     "name": "Roel Schreinemachers",
+     "url": "https://x.com/RoelSchrein/status/2131004615055343919"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131004772983435651"
+    }
+   ]
+  },
+  {
+   "id": "c12058",
+   "headline_nl": "Nestlé: onbevoegde derde had toegang tot data; hackers eisen 80 miljoen dollar",
+   "summary_nl": "Nestlé meldt dat een onbevoegde derde toegang had tot gegevens van medewerkers, consumenten en partners. Het bedrijf zegt dat de bedrijfsvoering ongestoord is en dat het de autoriteiten en betrokkenen informeert, na berichten dat hackers losgeld van 80 miljoen dollar eisten.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-10T12:48:50.752670+00:00",
+   "posted_at": "2026-12-10T12:13:43+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130999399920607476"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131003498011496648"
+    }
+   ]
+  },
   {
    "id": "c12050",
    "headline_nl": "Eisenkots nieuwe regering wil grote koerswijziging in Israëls buitenlands beleid",
@@ -693,6 +735,29 @@
    ]
   },
   {
+   "id": "c11735",
+   "headline_nl": "EU wil voorkomen dat werknemers door AI-agent worden ontslagen",
+   "summary_nl": "De Europese Unie werkt aan maatregelen die moeten garanderen dat niemand door een AI-agent wordt ontslagen. Het plan werd gemeld door de Financial Times.",
+   "rubriek": "Tech",
+   "score": 5.35,
+   "verified_at": "2026-12-10T12:48:50.752670+00:00",
+   "posted_at": "2026-12-10T05:17:16+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130894594166411628"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2130900349061918806"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131005827456668092"
+    }
+   ]
+  },
+  {
    "id": "c11718",
    "headline_nl": "Tweede Kamer waarschijnlijk akkoord met alle begrotingen; kabinet krijgt steun Pro en Volt",
    "summary_nl": "De Tweede Kamer stemt vandaag naar verwachting in met alle begrotingen, zo meldt RTL Nieuws. Het kabinet heeft daarvoor de steun van Pro en Volt.",
@@ -740,8 +805,8 @@
   },
   {
    "id": "c11704",
-   "headline_nl": "Indiase toezichthouder onderzoekt onderhoud SpiceJet en wil stop op nieuwe boekingen",
-   "summary_nl": "De Indiase luchtvaartautoriteit onderzoekt het onderhoud van SpiceJet en heeft de maatschappij gevraagd geen nieuwe boekingen meer aan te nemen. Dat bemoeilijkt de pogingen van de budgetmaatschappij om de activiteiten te hervatten.",
+   "headline_nl": "SpiceJet schort vluchten op tot 17 december; beurs schorst handel in aandeel",
+   "summary_nl": "De Indiase luchtvaartmaatschappij SpiceJet heeft de vluchtstop verlengd tot en met 17 december. De beurs BSE heeft de handel in het aandeel opgeschort.",
    "rubriek": "Economie",
    "score": 2.55,
    "verified_at": "2026-12-10T07:52:32.806631+00:00",
@@ -758,6 +823,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130973343247413583"
+    },
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2131003382840353009"
     }
    ]
   },
@@ -3315,71 +3384,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130666798857007227"
-    }
-   ]
-  },
-  {
-   "id": "c10856",
-   "headline_nl": "Yen op viermaandslaagste tegen dollar na Fed-renteverhoging",
-   "summary_nl": "De yen verzwakte na het Fed-besluit tot een dieptepunt van vier maanden tegen de dollar. De markt let op een mogelijke interventie door Japan.",
-   "rubriek": "Economie",
-   "score": 4.45,
-   "verified_at": "2026-12-09T20:32:36.783727+00:00",
-   "posted_at": "2026-12-09T09:00:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130588299135697349"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130761636453425645"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130814807406264467"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130834907328880747"
-    }
-   ]
-  },
-  {
-   "id": "c10846",
-   "headline_nl": "Amerikaanse techaandelen onder druk voor Fed-besluit",
-   "summary_nl": "Amerikaanse technologieaandelen staan onder druk voorafgaand aan het rentebesluit van de Federal Reserve. Beleggers wachten af wat de Fed gaat doen.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-12-09T12:09:55.357989+00:00",
-   "posted_at": "2026-12-09T08:47:35+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130585135208673328"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130633632251277646"
-    }
-   ]
-  },
-  {
-   "id": "c10826",
-   "headline_nl": "Wereldwijd minder journalisten vermoord in 2026 dan in eerdere jaren",
-   "summary_nl": "Het aantal vermoorde journalisten wereldwijd ligt in 2026 duidelijk lager dan in eerdere jaren. Dat blijkt uit cijfers die NU.nl meldt.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-09T11:38:54.182712+00:00",
-   "posted_at": "2026-12-09T08:11:28+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130576047561126368"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130624526882841005"
     }
    ]
   }
