@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-10T06:50:21.282724+00:00",
+ "generated": "2026-12-10T07:05:51.413802+00:00",
  "news": [
+  {
+   "id": "c11744",
+   "headline_nl": "Herziene Amazon-bezorgwet New York laat bedrijf bezorgbedrijven gebruiken",
+   "summary_nl": "Onder herziene wetgeving mag Amazon in New York zijn netwerk van kleine bezorgbedrijven blijven gebruiken. Het wetsvoorstel schrapt de eis dat het bedrijf duizenden chauffeurs direct in dienst neemt.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-10T07:05:51.413802+00:00",
+   "posted_at": "2026-12-10T05:33:11+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130898601010151554"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130917946071351537"
+    }
+   ]
+  },
   {
    "id": "c11718",
    "headline_nl": "Tweede Kamer waarschijnlijk akkoord met alle begrotingen; kabinet krijgt steun Pro en Volt",
@@ -837,6 +856,25 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2130749056662339805"
+    }
+   ]
+  },
+  {
+   "id": "c11424",
+   "headline_nl": "Democratische senatoren willen verzekeraarsbazen naar Washington roepen",
+   "summary_nl": "Twee Democratische senatoren willen volgend jaar de topmannen van grote particuliere zorgverzekeraars laten verhoren. Ze willen zo aantonen dat meer Amerikanen naar overheidsgestuurde zorgdekking moeten.",
+   "rubriek": "Buitenland",
+   "score": 5.35,
+   "verified_at": "2026-12-10T07:05:51.413802+00:00",
+   "posted_at": "2026-12-09T19:09:08+00:00",
+   "sources": [
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2130741554453078276"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130920495763616018"
     }
    ]
   },
@@ -3354,56 +3392,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130589889427095607"
-    }
-   ]
-  },
-  {
-   "id": "c10523",
-   "headline_nl": "Matt Reeves tekent meerjarige eerstekijkdeal bij Warner Bros. Pictures",
-   "summary_nl": "Filmmaker Matt Reeves, bekend van The Batman, heeft een meerjarige eerstekijkdeal getekend bij Warner Bros. Pictures. Hierdoor krijgt de studio als eerste zicht op zijn nieuwe projecten.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-09T00:03:57.587699+00:00",
-   "posted_at": "2026-12-08T23:03:02+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130438030783922653"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130442785966944283"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130446337502277861"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130448861185638474"
-    }
-   ]
-  },
-  {
-   "id": "c10507",
-   "headline_nl": "GameStop verkoopt volledige bitcoinpositie voor 328,7 miljoen dollar",
-   "summary_nl": "Uit een kwartaalrapport blijkt dat GameStop 3.858 bitcoin heeft verkocht voor 328,7 miljoen dollar en nu geen bitcoin meer aanhoudt. Het bedrijf had eerder bitcoin gekocht en als onderpand gebruikt.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-08T23:17:33.423095+00:00",
-   "posted_at": "2026-12-08T22:35:49+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2130431179321205065"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2130438246521884813"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130600905611284898"
     }
    ]
   }
