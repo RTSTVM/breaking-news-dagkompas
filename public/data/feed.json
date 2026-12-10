@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-10T07:05:51.413802+00:00",
+ "generated": "2026-12-10T07:21:32.928188+00:00",
  "news": [
+  {
+   "id": "c11776",
+   "headline_nl": "EU bereikt politiek akkoord over digitale euro",
+   "summary_nl": "Europese lidstaten en het Europees Parlement hebben een politiek akkoord bereikt over de digitale euro. Voorzitter António Costa spreekt van een veilig betaalmiddel dat de Europese autonomie versterkt; de volgende stap is de uitgifte.",
+   "rubriek": "Economie",
+   "score": 6.75,
+   "verified_at": "2026-12-10T07:21:32.928188+00:00",
+   "posted_at": "2026-12-10T06:33:17+00:00",
+   "sources": [
+    {
+     "name": "António Costa",
+     "url": "https://x.com/eucopresident/status/2130913727859798327"
+    },
+    {
+     "name": "EU Council",
+     "url": "https://x.com/EUCouncil/status/2130924464615673880"
+    }
+   ]
+  },
   {
    "id": "c11744",
    "headline_nl": "Herziene Amazon-bezorgwet New York laat bedrijf bezorgbedrijven gebruiken",
@@ -3373,25 +3392,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130483834751750542"
-    }
-   ]
-  },
-  {
-   "id": "c10542",
-   "headline_nl": "Auto met zwaailichten verdwijnt in enorm zinkgat",
-   "summary_nl": "Een auto met zwaailichten is in een groot zinkgat verdwenen, zo meldt De Telegraaf. De oorzaak van het zinkgat en eventuele slachtoffers zijn in het bericht niet duidelijk.",
-   "rubriek": "Binnenland",
-   "score": 3.6,
-   "verified_at": "2026-12-09T09:18:21.138926+00:00",
-   "posted_at": "2026-12-08T23:25:22+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130443650295345634"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130589889427095607"
     }
    ]
   }
