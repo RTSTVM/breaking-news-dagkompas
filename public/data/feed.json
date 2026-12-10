@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:56:41.414090+00:00",
+ "generated": "2026-12-10T10:12:20.832262+00:00",
  "news": [
   {
    "id": "c11828",
@@ -78,6 +78,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130961332434272448"
+    }
+   ]
+  },
+  {
+   "id": "c11800",
+   "headline_nl": "Nipah-virus in Telangana: vijf doden en bijna 700 mensen in quarantaine",
+   "summary_nl": "In de Indiase deelstaat Telangana zijn vijf doden door het Nipah-virus gemeld en worden bijna 700 mensen in quarantaine gehouden. Autoriteiten vermoeden dat de verkoop van toddy, een palmwijn, de besmettingen veroorzaakt en hebben die verkoop verboden.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-10T10:12:20.832262+00:00",
+   "posted_at": "2026-12-10T07:11:43+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130923399400604136"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130965759928967403"
     }
    ]
   },
@@ -3349,33 +3368,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130620985472692627"
-    }
-   ]
-  },
-  {
-   "id": "c10629",
-   "headline_nl": "Warsh: geen e-mail van Trump-regering ontvangen, wel via Fed-collega's bekend",
-   "summary_nl": "Fed-voorzitter Warsh zegt dat hij geen e-mail van de Trump-regering kreeg over het rentebesluit. Hij wist er wel van via andere Fed-bestuurders.",
-   "rubriek": "Buitenland",
-   "score": 7.4,
-   "verified_at": "2026-12-09T03:23:15.910140+00:00",
-   "posted_at": "2026-12-09T02:59:59+00:00",
-   "sources": [
-    {
-     "name": "Maggie Haberman",
-     "url": "https://x.com/maggieNYT/status/2130500827076817108"
-    },
-    {
-     "name": "Maggie Haberman",
-     "url": "https://x.com/maggieNYT/status/2130500439447572528"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130500047099830593"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130497660582760592"
     }
    ]
   }
