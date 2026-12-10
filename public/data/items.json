@@ -48,6 +48,34 @@
      "posted_at": "2026-12-09T23:35:03+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c11522",
+   "headline_nl": "Drone-aanval op helikopter van Colombiaanse president De la Espriella; één dode",
+   "summary_nl": "De helikopter van Colombiaans president Abelardo de la Espriella is nabij de grens met Ecuador het doelwit geweest van een drone-aanval. Bij de aanval kwam één persoon om het leven en raakte een ander ernstig gewond.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "chosen_at": "2026-12-10T00:56:27.571687+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130782592261595281",
+     "posted_at": "2026-12-09T21:52:12+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130782862853255509",
+     "posted_at": "2026-12-09T21:53:17+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130824842492440801",
+     "posted_at": "2026-12-10T00:40:05+00:00"
+    }
+   ]
   }
  ]
 }

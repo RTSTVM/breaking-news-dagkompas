@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:40:59.529369+00:00",
+ "generated": "2026-12-10T00:56:27.571687+00:00",
  "news": [
   {
    "id": "c11579",
@@ -86,6 +86,29 @@
    ]
   },
   {
+   "id": "c11522",
+   "headline_nl": "Drone-aanval op helikopter van Colombiaanse president De la Espriella; één dode",
+   "summary_nl": "De helikopter van Colombiaans president Abelardo de la Espriella is nabij de grens met Ecuador het doelwit geweest van een drone-aanval. Bij de aanval kwam één persoon om het leven en raakte een ander ernstig gewond.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-10T00:56:27.571687+00:00",
+   "posted_at": "2026-12-09T21:52:12+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130782592261595281"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130782862853255509"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130824842492440801"
+    }
+   ]
+  },
+  {
    "id": "c11533",
    "headline_nl": "Nvidia-topman Huang krijgt salaris van 1 dollar tot einde boekjaar",
    "summary_nl": "Nvidia meldt in een 8-K-document dat het salaris van topman Jensen Huang wordt teruggebracht tot 1 dollar tot het einde van het boekjaar. Het bedrijf heeft geen reden voor de maatregel gegeven in de melding.",
@@ -114,8 +137,8 @@
   },
   {
    "id": "c11529",
-   "headline_nl": "Nvidia dient vertraagd kwartaalrapport in na gemiste deadline",
-   "summary_nl": "Nvidia heeft zijn kwartaalrapport bij de Amerikaanse toezichthouder SEC pas ingediend nadat de deadline van vorige week was verstreken. Het bedrijf heeft nog geen verdere toelichting gegeven.",
+   "headline_nl": "Nvidia dient vertraagd kwartaalrapport in vol waarschuwingen over export en China",
+   "summary_nl": "Nvidia heeft na een gemiste deadline zijn kwartaalrapport ingediend. Het rapport bevat uitgebreide waarschuwingen over exportnaleving, verkoop in China en problemen bij neocloud-klanten.",
    "rubriek": "Tech",
    "score": 5.55,
    "verified_at": "2026-12-09T22:21:13.466902+00:00",
@@ -3381,33 +3404,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130394966950068492"
-    }
-   ]
-  },
-  {
-   "id": "c10392",
-   "headline_nl": "Communicatiedirecteur Witte Huis Steven Cheung vertrekt begin 2027",
-   "summary_nl": "Steven Cheung meldt dat hij aan het begin van 2027 zijn functie als communicatiedirecteur van het Witte Huis verlaat om naar de private sector te gaan. Het vertrek was eerder al aangekondigd, nu is de datum bekend.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-08T20:11:07.335869+00:00",
-   "posted_at": "2026-12-08T19:30:30+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130384543689613455"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130390867634479360"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130391240495800719"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130413044190597514"
     }
    ]
   }

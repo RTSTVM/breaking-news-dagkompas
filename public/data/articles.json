@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:55:18.698756+00:00",
+ "generated": "2026-12-10T01:00:30.667749+00:00",
  "articles": [
   {
    "id": "c11579",
@@ -110,6 +110,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-09T22:46:00.314653+00:00"
+  },
+  {
+   "id": "c11522",
+   "headline": "Drone-aanval op helikopter van Colombiaanse president De la Espriella; één dode",
+   "rubriek": "Buitenland",
+   "lead": "De helikopter van de Colombiaanse president Abelardo de la Espriella is woensdag het doelwit geweest van een drone-aanval nabij de grens met Ecuador. Eén persoon kwam om, een ander raakte ernstig gewond.",
+   "body": "Dat zegt De la Espriella zelf. Volgens de president werd zijn helikopter getroffen door een aanval met een drone in het zuidwesten van Colombia. Hij stelt dat hij het doelwit was.\n\nBij de aanval kwam één persoon om het leven. Een tweede persoon raakte ernstig gewond.\n\nDe aanval komt in een periode waarin het geweld in het Andesland toeneemt.",
+   "published_at": "2026-12-09T21:52:12+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130782592261595281"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130782862853255509"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130824842492440801"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11522.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/AFP/status/2130782592261595281",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-10T01:00:30.656624+00:00"
   },
   {
    "id": "c11533",
@@ -17638,38 +17670,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T14:50:06.934862+00:00"
-  },
-  {
-   "id": "c7297",
-   "headline": "Aandelenfutures gemengd in afwachting van verhoor Nvidia-topman Huang",
-   "rubriek": "Economie",
-   "lead": "Nvidia-topman Jensen Huang wordt donderdag in het openbaar ondervraagd door de Amerikaanse Senaat. Beleggers wachten dat verhoor af: de futures op Amerikaanse aandelen lopen uiteen.",
-   "body": "Huang verschijnt om 10.00 uur Amerikaanse oostkusttijd voor de bankencommissie van de Senaat. De hoorzitting heet 'Protecting America's AI Advantage: Oversight of U.S. Export Controls' en gaat over toezicht op de exportbeperkingen voor geavanceerde Amerikaanse technologie. Het is volgens de verwachting de eerste van meerdere optredens van Huang voor het Congres in de komende maanden.\n\nEerder deze week werd Huang al bijna twaalf uur lang achter gesloten deuren ondervraagd door leden van het Huis van Afgevaardigden. Daar ging het om de naleving van de exportregels voor chips en om zorgen over de nationale veiligheid. Op woensdag was Nvidia-jurist Tim Teter een hele dag aan de beurt. Huang stapte in november op als topman, maar keerde binnen enkele dagen terug.\n\nRepublikein Brian Mast, voorzitter van de commissie Buitenlandse Zaken in het Huis, sprak na afloop van Huangs verhoor van 'opzettelijke blindheid' voor het snijvlak van nationale veiligheid en Nvidia's chips. Volgens Mast antwoordde Huang vaak met 'ik herinner het me niet' of 'ik weet het niet'. Leden van beide partijen zijn kritisch. Zij gebruiken de kwestie om te pleiten voor strengere exportwetten, waarvan er meerdere in de defensiebegrotingswet zitten. Het Congres kan daar deze maand over stemmen.\n\nIn de schriftelijke verklaring voor de Senaat schrijft Huang dat hij niet geloofde dat het Singaporese bedrijf Megaspeed chips naar China doorsluisde. Dat bedrijf valt onder een federaal onderzoek naar het mogelijk omleiden van geavanceerde AI-chips naar China. 'Het is mijn overtuiging dat Nvidia geen beperkte chips heeft verkocht aan een klant waarvan het dacht dat die chips naar China zou doorvoeren', aldus Huang.\n\nOok een andere zaak speelt mee. Uit documenten die het private inlichtingenbureau Tesari opspoorde, blijkt dat Nvidia's A800-chips zijn gebruikt om de AI te trainen van een satelliet van het Chinese Chang Guang Satellite Technology. Die satelliet ging later naar de Iraanse Revolutionaire Garde en werd gebruikt om Amerikaanse bases in het Midden-Oosten te viseren. De VS sanctioneerden Chang Guang na aanvallen in Saoedi-Arabië en Jordanië. De A800 viel toen nog niet onder exportbeperkingen, maar later beperkten de VS de verkoop naar China wel.",
-   "published_at": "2026-12-03T10:02:04+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2128429552019832869"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2128473109363573239"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2128471491146584408"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7297.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://x.com/CNBC/status/2128471491146584408",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-03T13:01:29.178748+00:00"
   }
  ]
 }
