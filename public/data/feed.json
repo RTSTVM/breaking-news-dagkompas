@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T07:37:03.198290+00:00",
+ "generated": "2026-12-10T07:52:32.806631+00:00",
  "news": [
   {
    "id": "c11776",
@@ -97,6 +97,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2130897406120305143"
+    }
+   ]
+  },
+  {
+   "id": "c11704",
+   "headline_nl": "Indiase toezichthouder onderzoekt onderhoud SpiceJet en wil stop op nieuwe boekingen",
+   "summary_nl": "De Indiase luchtvaartautoriteit onderzoekt het onderhoud van SpiceJet en heeft de maatschappij gevraagd geen nieuwe boekingen meer aan te nemen. Dat bemoeilijkt de pogingen van de budgetmaatschappij om de activiteiten te hervatten.",
+   "rubriek": "Economie",
+   "score": 2.55,
+   "verified_at": "2026-12-10T07:52:32.806631+00:00",
+   "posted_at": "2026-12-10T04:30:10+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130882743164641474"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130930532288450893"
     }
    ]
   },
@@ -384,6 +403,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130788625725997415"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2130931024884560127"
     }
    ]
   },
@@ -3365,25 +3388,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2130460949731815606"
-    }
-   ]
-  },
-  {
-   "id": "c10544",
-   "headline_nl": "NDAA-defensiewet woensdag op agenda van het Amerikaanse Huis van Afgevaardigden",
-   "summary_nl": "De jaarlijkse defensiewet NDAA wordt woensdag toegevoegd aan de regels van het Amerikaanse Huis van Afgevaardigden. Daarmee komt het wetsvoorstel in het verdere parlementaire traject.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-09T02:36:59.729521+00:00",
-   "posted_at": "2026-12-08T23:41:07+00:00",
-   "sources": [
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130447615158542386"
-    },
-    {
-     "name": "Breaking Defense",
-     "url": "https://x.com/BreakingDefense/status/2130488613771116984"
     }
    ]
   }
