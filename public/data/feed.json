@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-10T01:57:58.403230+00:00",
+ "generated": "2026-12-10T02:13:23.151479+00:00",
  "news": [
+  {
+   "id": "c11643",
+   "headline_nl": "Nscale stopt bouw van datacenter van 45 miljard dollar voor Anthropic",
+   "summary_nl": "Het Britse bedrijf Nscale heeft de bouw van een datacenter van 45 miljard dollar voor AI-bedrijf Anthropic stilgelegd, meldt de Financial Times. Er is nog geen officiële reden genoemd in het bericht.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-10T02:13:23.151479+00:00",
+   "posted_at": "2026-12-10T01:52:31+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2130843069092147673"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130847485224534154"
+    }
+   ]
+  },
+  {
+   "id": "c11587",
+   "headline_nl": "Familie trekt onrechtmatige-doodklacht tegen zanger D4vd in",
+   "summary_nl": "De familie van Celeste Rivas Hernandez heeft de onrechtmatige-doodklacht tegen zanger D4vd ingetrokken. Eerder was de klacht aangespannen na haar dood.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-10T02:13:23.151479+00:00",
+   "posted_at": "2026-12-09T23:17:05+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2130803955152408656"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2130845955843055721"
+    }
+   ]
+  },
   {
    "id": "c11579",
    "headline_nl": "Australië legt TikTok boete op van 240.000 dollar onder minimumleeftijdwet",
@@ -3370,48 +3408,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2130398115970576565"
-    }
-   ]
-  },
-  {
-   "id": "c10401",
-   "headline_nl": "Google lanceert Nano Banana 3 met nauwkeurigere beeldbewerking",
-   "summary_nl": "Google brengt Nano Banana 3 uit, een nieuw AI-model voor beeldbewerking. Het moet concurreren met OpenAI en Photoshop door preciezere bewerkingen mogelijk te maken.",
-   "rubriek": "Tech",
-   "score": 4.75,
-   "verified_at": "2026-12-08T20:11:07.335869+00:00",
-   "posted_at": "2026-12-08T19:47:15+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2130388758197362963"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130392070275674598"
-    }
-   ]
-  },
-  {
-   "id": "c10398",
-   "headline_nl": "Amerikaanse toezichthouders houden Citi onder consent orders",
-   "summary_nl": "De Amerikaanse toezichthouders laten Citigroup onder de zogeheten consent orders vallen. Dat is een tegenslag voor het herstelplan van de bank.",
-   "rubriek": "Economie",
-   "score": 4.95,
-   "verified_at": "2026-12-08T23:33:06.822813+00:00",
-   "posted_at": "2026-12-08T19:46:58+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130388687921799305"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130439797931909536"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130462454228349187"
     }
    ]
   }
