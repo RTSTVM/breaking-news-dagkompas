@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:25:16.029552+00:00",
+ "generated": "2026-12-10T09:41:06.418391+00:00",
  "news": [
   {
    "id": "c11828",
@@ -17,6 +17,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130952869889167497"
+    }
+   ]
+  },
+  {
+   "id": "c11810",
+   "headline_nl": "Noord-Korea vuurt voor tweede dag op rij ballistische raketten af",
+   "summary_nl": "Noord-Korea heeft opnieuw ballistische raketten afgevuurd, voor de tweede dag op rij. Japan meldde eerder de eerste lancering en bevestigt nu de herhaling.",
+   "rubriek": "Buitenland",
+   "score": 7.05,
+   "verified_at": "2026-12-10T09:41:06.418391+00:00",
+   "posted_at": "2026-12-10T07:27:36+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2130927396039918075"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130954554254458971"
     }
    ]
   },
@@ -292,6 +311,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130847485224534154"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130957341574996004"
     }
    ]
   },
@@ -3353,33 +3376,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130565349493858406"
-    }
-   ]
-  },
-  {
-   "id": "c10608",
-   "headline_nl": "Houthi's treffen vijf wolkenkrabbers in Riyad; Kingdom Tower raakte dertien mensen",
-   "summary_nl": "De Houthi's hebben in de afgelopen maand vijf wolkenkrabbers in Riyad geraakt, waarvan de laatste drie in de wijk Olaya. Bij de aanval op de Kingdom Tower zijn minstens dertien mensen gewond geraakt.",
-   "rubriek": "Buitenland",
-   "score": 8.05,
-   "verified_at": "2026-12-09T02:52:22.112389+00:00",
-   "posted_at": "2026-12-09T02:24:59+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130488851328024658"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130490628987289934"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130497983867244817"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130524047926591985"
     }
    ]
   }
