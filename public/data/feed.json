@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-10T12:48:50.752670+00:00",
+ "generated": "2026-12-10T13:04:27.113670+00:00",
  "news": [
+  {
+   "id": "c12086",
+   "headline_nl": "",
+   "summary_nl": "De KNVB heeft AZ-trainer Leeroy Echteld een extra wedstrijd geschorst na beledigingen aan het adres van scheidsrechter Serdar Gözübüyük. AZ-directeur Merijn Zeeman krijgt een boete.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-10T13:04:27.113670+00:00",
+   "posted_at": "2026-12-10T12:43:53+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131007343886221402"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131006992173179166"
+    }
+   ]
+  },
   {
    "id": "c12061",
    "headline_nl": "EU-top over meerjarenbegroting ingekort; extra top gepland in januari",
@@ -21,6 +40,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131004772983435651"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2131007996222177533"
     }
    ]
   },
@@ -120,6 +143,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130982579088089104"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2131009991318376476"
     }
    ]
   },
@@ -349,6 +376,25 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2130968508444106851"
+    }
+   ]
+  },
+  {
+   "id": "c11905",
+   "headline_nl": "Tyson Fury noemt gevecht tegen Anthony Joshua 'grootste gevecht ooit'",
+   "summary_nl": "Bokser Tyson Fury zegt het een eer te vinden om deel te nemen aan het gevecht tegen Anthony Joshua op vrijdagavond. Hij daagt Joshua uit om op die avond te laten zien wie de bedrieger is.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-10T13:04:27.113670+00:00",
+   "posted_at": "2026-12-10T09:20:04+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2130955697378468235"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2131007413633663179"
     }
    ]
   },
@@ -3330,60 +3376,6 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2130638356090327143"
-    }
-   ]
-  },
-  {
-   "id": "c10861",
-   "headline_nl": "Anthony Joshua wil zijn baby pas zien na gevecht met Tyson Fury",
-   "summary_nl": "Bokser Anthony Joshua heeft aangegeven zijn pasgeboren baby pas te willen ontmoeten na zijn gevecht met Tyson Fury. Hij zet zijn sportieve doel voorop.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-09T10:04:50.729967+00:00",
-   "posted_at": "2026-12-09T09:06:27+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130589885518008498"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2130595490341290408"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2130632686133981583"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2130700878734840081"
-    }
-   ]
-  },
-  {
-   "id": "c10850",
-   "headline_nl": "Iran laat provincies scholen en kantoren sluiten tot 21 december",
-   "summary_nl": "Provinciegouverneurs in Iran mogen overheidskantoren, scholen en universiteiten dicht houden tot 21 december. De maatregel moet brandstof besparen terwijl een Amerikaanse marineblokkade de voorraden onder druk zet.",
-   "rubriek": "Buitenland",
-   "score": 6.75,
-   "verified_at": "2026-12-09T11:54:28.968486+00:00",
-   "posted_at": "2026-12-09T09:00:52+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2130588479704748118"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130630913323126832"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130630863641559314"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130666798857007227"
     }
    ]
   }
