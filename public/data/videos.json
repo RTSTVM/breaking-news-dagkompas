@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-10T01:18:03.979529+00:00",
+ "generated": "2026-12-10T07:31:08.710229+00:00",
  "videos": [
+  {
+   "date": "2026-12-10",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c11776",
+   "headline_nl": "EU bereikt politiek akkoord over digitale euro",
+   "rubriek": "Economie",
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_3_073104.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_3_073104.jpg",
+   "produced_at": "2026-12-10T07:31:08.710067+00:00"
+  },
   {
    "date": "2026-12-10",
    "position": 2,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-28/item_4_141650.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-28/item_4_141650.jpg",
    "produced_at": "2026-11-28T14:16:56.332725+00:00"
-  },
-  {
-   "date": "2026-11-28",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c3425",
-   "headline_nl": "A12 bij Den Haag weer open na blokkade door klimaatactivisten",
-   "rubriek": "Binnenland",
-   "duration_s": 32,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-28/item_3_131702.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-28/item_3_131702.jpg",
-   "produced_at": "2026-11-28T13:17:07.458989+00:00"
   }
  ],
  "show": {
