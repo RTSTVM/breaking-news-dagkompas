@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:25:35.718613+00:00",
+ "generated": "2026-12-10T00:40:59.529369+00:00",
  "news": [
   {
    "id": "c11579",
@@ -270,6 +270,25 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2130811812442681483"
+    }
+   ]
+  },
+  {
+   "id": "c11490",
+   "headline_nl": "Ex-NBA-speler Malik Beasley pleit schuldig in zaak over sportweddenschappen",
+   "summary_nl": "Voormalig NBA-speler Malik Beasley heeft schuld bekend in een zaak rond sportweddenschappen. Het nieuws heeft beperkte relevantie voor Nederland en België.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-10T00:40:59.529369+00:00",
+   "posted_at": "2026-12-09T21:00:42+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130769632675918004"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130822331710746643"
     }
    ]
   },
@@ -785,6 +804,29 @@
    ]
   },
   {
+   "id": "c11332",
+   "headline_nl": "Broadcom boekt beter dan verwachte kwartaalcijfers en geeft hogere prognose",
+   "summary_nl": "Broadcom heeft voor het vierde fiscale kwartaal beter dan verwachte resultaten gepresenteerd. Ook de prognose voor het lopende kwartaal ligt boven de verwachtingen van analisten.",
+   "rubriek": "Economie",
+   "score": 3.8,
+   "verified_at": "2026-12-10T00:40:59.529369+00:00",
+   "posted_at": "2026-12-09T17:17:47+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130713532626768023"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130777585265062253"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130819804038623510"
+    }
+   ]
+  },
+  {
    "id": "c11326",
    "headline_nl": "Parul Agrawal vertrekt als hoofd drama bij Warner Bros. TV voor fusie met Paramount",
    "summary_nl": "Parul Agrawal stapt op als hoofd drama van Warner Bros. Television, vlak voor de fusie met Paramount TV Studios. Het vertrek is een van de personeelswisselingen rond de fusie.",
@@ -901,8 +943,8 @@
   },
   {
    "id": "c11248",
-   "headline_nl": "Andrew Tate aangeklaagd voor seksuele handelingen met 15-jarig meisje",
-   "summary_nl": "Andrew Tate is aangeklaagd wegens seksuele handelingen met een 15-jarig meisje, meldt De Telegraaf. Het is nog onduidelijk wanneer de zaak voor de rechter komt.",
+   "headline_nl": "Andrew Tate in VK aangeklaagd voor vier nieuwe zedenfeiten met meisje van 15",
+   "summary_nl": "Andrew Tate is in het Verenigd Koninkrijk aangeklaagd voor vier nieuwe tenlasteleggingen van seksuele handelingen met een 15-jarig meisje. Dit is een aanvulling op de eerdere aanklacht in deze zaak.",
    "rubriek": "Buitenland",
    "score": 5.15,
    "verified_at": "2026-12-09T17:07:47.853135+00:00",
@@ -919,6 +961,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2130728055404376368"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2130820309255332241"
     }
    ]
   },
@@ -3362,48 +3408,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2130413044190597514"
-    }
-   ]
-  },
-  {
-   "id": "c10371",
-   "headline_nl": "AZ Onder-19 uitgeschakeld in UEFA Youth League",
-   "summary_nl": "De beloftenploeg van AZ is uitgeschakeld in de UEFA Youth League. Het toernooi bereikte daarmee zijn einde voor de Alkmaarse jeugd.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-08T19:39:39.473256+00:00",
-   "posted_at": "2026-12-08T19:10:50+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130379595283320867"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2130384267800941013"
-    }
-   ]
-  },
-  {
-   "id": "c10375",
-   "headline_nl": "Oranje-handbalsters zeker van hoofdronde EK na nederlaag Oostenrijk",
-   "summary_nl": "Het Nederlandse handbalvrouwenteam heeft zich alsnog geplaatst voor de hoofdronde van het EK. Dat gebeurde dankzij de nederlaag van Oostenrijk.",
-   "rubriek": "Sport",
-   "score": 5.85,
-   "verified_at": "2026-12-08T19:24:02.844486+00:00",
-   "posted_at": "2026-12-08T19:06:00+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130378457007681617"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2130378523319918774"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2130378379622801917"
     }
    ]
   }
