@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:54:15.983320+00:00",
+ "generated": "2026-12-10T09:09:44.804405+00:00",
  "news": [
   {
    "id": "c11796",
@@ -63,6 +63,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130937380982903120"
+    }
+   ]
+  },
+  {
+   "id": "c11769",
+   "headline_nl": "Aziatische beurzen gesteund door Broadcom; bitcoin zakt na Fed-besluit",
+   "summary_nl": "Aziatische aandelenmarkten krijgen steun van de goede kwartaalcijfers van Broadcom. Bitcoin daalt stevig na het rentebesluit van de Fed, en de markt volgt de ontwikkelingen live.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-10T09:09:44.804405+00:00",
+   "posted_at": "2026-12-10T06:14:39+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130909035939410168"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130945627014005002"
     }
    ]
   },
@@ -3361,25 +3380,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2130648666004218230"
-    }
-   ]
-  },
-  {
-   "id": "c10567",
-   "headline_nl": "Onrust in VVD over kandidatuur Weekers als lijsttrekker Eerste Kamer",
-   "summary_nl": "Binnen de VVD is onrust ontstaan over de kandidatuur van Weekers als lijsttrekker voor de Eerste Kamer. Volgens критici zou die kandidatuur niet rechtsgeldig zijn.",
-   "rubriek": "Binnenland",
-   "score": 5.2,
-   "verified_at": "2026-12-09T10:04:50.729967+00:00",
-   "posted_at": "2026-12-09T00:33:07+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130460697800630275"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130598874259624355"
     }
    ]
   }
