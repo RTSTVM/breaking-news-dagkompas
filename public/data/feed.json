@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-10T20:40:00.361949+00:00",
+ "generated": "2026-12-10T20:55:36.341714+00:00",
  "news": [
+  {
+   "id": "c12488",
+   "headline_nl": "Eurogroep keurt verklaring goed over conceptbegrotingen eurolanden 2027",
+   "summary_nl": "De Eurogroep van financieministers heeft een verklaring aangenomen over de ontwerpbegrotingen van de eurolanden voor 2027. Ook stonden een IMF-review van het eurobeleid en AI als groeifactor op de agenda.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-10T20:55:36.341714+00:00",
+   "posted_at": "2026-12-10T20:22:18+00:00",
+   "sources": [
+    {
+     "name": "EU Council",
+     "url": "https://x.com/EUCouncil/status/2131122356211028377"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131126843763806228"
+    }
+   ]
+  },
   {
    "id": "c12451",
    "headline_nl": "AZ wint met 1-0 van Sturm Graz en pakt ticket voor achtste finales Europa League",
@@ -214,8 +233,8 @@
   },
   {
    "id": "c12343",
-   "headline_nl": "Amerikaans Huis verwerpt procedureregel voor college-sportwet met 205-220 stemmen",
-   "summary_nl": "Het Huis van Afgevaardigden heeft de procedureregel voor de college-sportwet verworpen met 205 stemmen voor en 220 tegen. Twaalf Republikeinen stemden tegen, en de kwestie ligt voorlopig stil.",
+   "headline_nl": "Republikeinen in Huis herzien college-sportwet na verworpen procedureregel",
+   "summary_nl": "Na het verwerpen van de procedureregel voor de college-sportwet willen Republikeinse leiders het wetsvoorstel aanpassen. Het Huis gaat de regel opnieuw behandelen.",
    "rubriek": "Buitenland",
    "score": 4.85,
    "verified_at": "2026-12-10T20:23:45.219005+00:00",
@@ -305,6 +324,10 @@
     {
      "name": "BleepingComputer",
      "url": "https://x.com/BleepinComputer/status/2131111786929647721"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131125563951554708"
     }
    ]
   },
@@ -508,6 +531,10 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2131099579886231884"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2131126653120319933"
     }
    ]
   },
@@ -1245,8 +1272,8 @@
   },
   {
    "id": "c12050",
-   "headline_nl": "Eisenkot wordt Israëlisch premier; Knesset keurt nieuwe regering goed met 58 tegen 50",
-   "summary_nl": "De Knesset heeft de regering onder leiding van Gadi Eisenkot goedgekeurd met 58 stemmen voor en 50 tegen, waarmee Benjamin Netanyahu wordt opgevolgd. De nieuwe coalitie bestrijkt het politieke spectrum maar heeft op zichzelf geen meerderheid in het parlement.",
+   "headline_nl": "Eisenkot legt eed af als Israëlisch premier; Netanyahu verliest macht",
+   "summary_nl": "Gadi Eisenkot is beëdigd als Israëls 15e premier nadat de Knesset zijn regering goedkeurde met 58 tegen 50 stemmen. Hiermee komt een einde aan het ambt van Netanyahu, en buitenlandse leiders feliciteren Eisenkot.",
    "rubriek": "Buitenland",
    "score": 6.55,
    "verified_at": "2026-12-10T12:33:06.639648+00:00",
@@ -3429,25 +3456,6 @@
     {
      "name": "Institute for the Study of War",
      "url": "https://x.com/TheStudyofWar/status/2130876337510392101"
-    }
-   ]
-  },
-  {
-   "id": "c11383",
-   "headline_nl": "Healey temperert hoop op snelle hervormingen om energierekeningen te verlagen",
-   "summary_nl": "De Britse minister Healey zegt dat er niet snel hervormingen komen die de energierekeningen op korte termijn verlagen. Hij dempt daarmee verwachtingen over vroege ingrepen.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-09T19:44:57.825813+00:00",
-   "posted_at": "2026-12-09T18:16:09+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130728218688643075"
-    },
-    {
-     "name": "Javier Blas",
-     "url": "https://x.com/JavierBlas/status/2130747064254611504"
     }
    ]
   }
