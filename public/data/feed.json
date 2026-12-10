@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-10T18:33:39.808288+00:00",
+ "generated": "2026-12-10T18:49:15.419364+00:00",
  "news": [
+  {
+   "id": "c12385",
+   "headline_nl": "James Cameron sluit exclusieve film- en tv-deal met Skydance",
+   "summary_nl": "Skydance heeft een exclusief partnerschap met filmmaker James Cameron en zijn bedrijf Lightstorm aangekondigd. Cameron ontwikkelt en produceert nieuwe films en series en regisseert twee grote bioscoopfilms.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-10T18:49:15.419364+00:00",
+   "posted_at": "2026-12-10T18:19:33+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131091891596808211"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2131092705619112393"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131093284676051120"
+    }
+   ]
+  },
   {
    "id": "c12374",
    "headline_nl": "Eerste trailer van CBS-serie 'Einstein' met Matthew Gray Gubler",
@@ -86,6 +109,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131069401436692588"
+    }
+   ]
+  },
+  {
+   "id": "c12321",
+   "headline_nl": "Republikeinse senaatsleiders laten Pentagon-steun los om shutdown te voorkomen",
+   "summary_nl": "Senaatsrepublikeinen geven hun poging op om snel geld vrij te maken voor uitgeputte Pentagon-munitie. Zo kan een beperkt tijdelijk uitgavenpakket snel worden aangenomen en wordt een shutdown op zaterdag vermeden.",
+   "rubriek": "Buitenland",
+   "score": 7.65,
+   "verified_at": "2026-12-10T18:49:15.419364+00:00",
+   "posted_at": "2026-12-10T16:50:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131068940738494638"
+    },
+    {
+     "name": "Manu Raju",
+     "url": "https://x.com/mkraju/status/2131092502732034489"
     }
    ]
   },
@@ -833,6 +875,25 @@
    ]
   },
   {
+   "id": "c12069",
+   "headline_nl": "Senator Lummis dient HOLD Act in over nieuwe munten bij bitcoin-ETF's",
+   "summary_nl": "Senator Lummis heeft de HOLD Act ingediend, die bitcoin-ETF's verplicht nieuwe munten uit een netwerkfork minstens 180 dagen te behouden. Het wetsvoorstel moet voorkomen dat fondsen zoals IBIT zulke munten eenzijdig laten liggen.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-10T18:49:15.419364+00:00",
+   "posted_at": "2026-12-10T12:33:08+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2131004287173919200"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131095917910532503"
+    }
+   ]
+  },
+  {
    "id": "c12057",
    "headline_nl": "Yolanthe Cabau vertelt dat ze als kind seksueel misbruikt werd",
    "summary_nl": "Yolanthe Cabau heeft openhartig verteld dat ze als kind seksueel misbruikt werd. Ze zegt dat ze daardoor nu niemand dicht bij zich wil hebben.",
@@ -1330,6 +1391,10 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2131007413633663179"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2131093494353584480"
     }
    ]
   },
@@ -1349,6 +1414,10 @@
     {
      "name": "EU Council",
      "url": "https://x.com/EUCouncil/status/2131048201369043336"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2131096155069043136"
     }
    ]
   },
@@ -3363,87 +3432,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130719960020173201"
-    }
-   ]
-  },
-  {
-   "id": "c11271",
-   "headline_nl": "Jan Kumstat wint razendsnel van Sakamoto op ATP NextGen Finals",
-   "summary_nl": "Jan Kumstat (19) won in 48 minuten met 4-1, 4-1, 4-1 van Rei Sakamoto op de ATP NextGen Finals. Het is de snelste wedstrijd ooit op dit toernooi.",
-   "rubriek": "Sport",
-   "score": 3.35,
-   "verified_at": "2026-12-09T16:52:01.019192+00:00",
-   "posted_at": "2026-12-09T16:36:14+00:00",
-   "sources": [
-    {
-     "name": "José Morgado",
-     "url": "https://x.com/josemorgado/status/2130704964725207402"
-    },
-    {
-     "name": "Tennis TV",
-     "url": "https://x.com/TennisTV/status/2130704364905918733"
-    },
-    {
-     "name": "José Morgado",
-     "url": "https://x.com/josemorgado/status/2130703076751253724"
-    },
-    {
-     "name": "José Morgado",
-     "url": "https://x.com/josemorgado/status/2130703168484909369"
-    }
-   ]
-  },
-  {
-   "id": "c11273",
-   "headline_nl": "Vroegere mazelenvaccinatie voor baby's van 6 tot 11 maanden aangeraden",
-   "summary_nl": "Gezinnen met baby's van zes tot elf maanden die in of naar gebieden met mazelenuitbraken gaan, kunnen vroeger vaccineren, adviseert STAT. Het advies volgt op de opleving van mazelen in de VS.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.55,
-   "verified_at": "2026-12-09T23:39:22.447171+00:00",
-   "posted_at": "2026-12-09T16:34:24+00:00",
-   "sources": [
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2130702614660628737"
-    },
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2130711843098272094"
-    },
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2130771824732467471"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130803441354068163"
-    }
-   ]
-  },
-  {
-   "id": "c11272",
-   "headline_nl": "November 2026 wereldwijd recordwarm; aarde voor het eerst meer dan 2 graden warmer",
-   "summary_nl": "November 2026 was wereldwijd recordwarm en de aarde was voor het eerst meer dan 2 graden opgewarmd ten opzichte van het pre-industriële niveau. In de VS was het de warmste herfst ooit gemeten.",
-   "rubriek": "Buitenland",
-   "score": 4.3,
-   "verified_at": "2026-12-10T03:29:41.361398+00:00",
-   "posted_at": "2026-12-09T16:33:53+00:00",
-   "sources": [
-    {
-     "name": "Maximiliano Herrera (Extreme Temperatures)",
-     "url": "https://x.com/extremetemps/status/2130703455694328099"
-    },
-    {
-     "name": "Maximiliano Herrera (Extreme Temperatures)",
-     "url": "https://x.com/extremetemps/status/2130702485719503141"
-    },
-    {
-     "name": "Maximiliano Herrera (Extreme Temperatures)",
-     "url": "https://x.com/extremetemps/status/2130711943782781046"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130860116601720988"
     }
    ]
   }
