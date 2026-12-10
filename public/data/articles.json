@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-10T16:09:21.837077+00:00",
+ "generated": "2026-12-10T16:14:33.066336+00:00",
  "articles": [
+  {
+   "id": "c12241",
+   "headline": "Nasdaq plant handelsplatform voor getokeniseerde aandelen in 2027",
+   "rubriek": "Economie",
+   "lead": "Nasdaq wil in het tweede kwartaal van 2027 een handelsplatform voor getokeniseerde aandelen lanceren. Het platform, Latitude ATS genaamd, komt er samen met Bank of New York en cryptobeurs Kraken.",
+   "body": "Het nieuwe platform moet digitaal handelen mogelijk maken dat altijd doorloopt. Nasdaq zet daarmee een stap richting een handelsomgeving die niet aan vaste beurstijden is gebonden.\n\nLatitude ATS is een handelsplatform voor getokeniseerde aandelen. Handel wordt dezelfde dag afgewikkeld. Ook de toestemming van de uitgevers van de aandelen is vanaf het begin ingebouwd in het systeem.\n\nBank of New York en Payward, het moederbedrijf van Kraken, zijn de eerste partijen die de afwikkeling verzorgen. Het systeem is al getest op het Canton Network.",
+   "published_at": "2026-12-10T15:48:45+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131053847460139163"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2131053513836994798"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12241.jpg",
+    "credit": "CoinDesk",
+    "credit_url": "https://x.com/CoinDesk/status/2131053513836994798",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-10T16:14:33.055937+00:00"
+  },
   {
    "id": "c12215",
    "headline": "Kumstat plaatst zich voor halve finale NextGen ATP Finals",
@@ -17682,34 +17710,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-03T22:41:49.011755+00:00"
-  },
-  {
-   "id": "c7849",
-   "headline": "Acronis verhelpt actief misbruikt lek in Backup; CISA zet het op misbruiklijst",
-   "rubriek": "Tech",
-   "lead": "Acronis heeft hotfixes uitgebracht voor een actief misbruikt lek in de Backup-extensie voor cPanel, WHM en Plesk. De Amerikaanse cyberdienst CISA zette de kwetsbaarheid op de lijst met bekende misbruikte lekken.",
-   "body": "De kwetsbaarheid heeft het kenmerk CVE-2026-87887 en is als ernstig beoordeeld. Het gaat om onjuiste autorisatie. Daardoor kunnen aanvallers op afstand zonder bijzondere rechten bij gevoelige informatie komen.\n\nDe Acronis Backup-plugin koppelt de hostingpanelen cPanel, WebHost Manager (WHM) en Plesk aan Acronis Cyber Protect Cloud. Beheerders gebruiken hem om websites, databases, mailboxen en hostingaccounts te herstellen na een calamiteit.\n\nIn een waarschuwing van donderdag meldt Acronis dat het misbruik is waargenomen. Het gaat om beperkte, gerichte aanvallen op installaties van de plugin voor cPanel en WHM. Acronis schrijft dat de kwetsbaarheid in het wild wordt uitgebuit.\n\nGebruikers van de Plesk-extensie moeten zo snel mogelijk updaten naar build 1.8.12-659. Voor cPanel en WHM is een hotfix beschikbaar voor Acronis Backup 1.9.3. Wie versie 1.9.4 draait, krijgt het advies terug te gaan naar de vorige versie en daarna te upgraden naar Acronis Backup 1.9.3.1031.\n\nAcronis raadt klanten ook aan te controleren op tekenen van een mogelijke inbraak. Let op onverwachte wijzigingen in beschermingsplannen en op onbekende pre- en postcommando's in de back-upopties.\n\nCISA nam de kwetsbaarheid op in de Known Exploited Vulnerabilities Catalog. Federale Amerikaanse overheidsinstanties moeten hun systemen binnen twee weken beveiligen, zoals Binding Operational Directive 26-04 voorschrijft. Die richtlijn geldt alleen voor die instanties, maar CISA roept alle beveiligingsteams op de kwetsbaarheid te patchen, ook in het bedrijfsleven. Volgens de dienst is dit type lek een veelgebruikte aanvalsroute voor kwaadwillenden en vormt het grote risico's voor de federale overheid.\n\nIn september verhielp Acronis al een ander actief misbruikt lek in Acronis Backup, met kenmerk CVE-2026-87886. Ook dat werd volgens het bedrijf in beperkte, gerichte aanvallen misbruikt.",
-   "published_at": "2026-12-03T20:19:06+00:00",
-   "sources": [
-    {
-     "name": "CISA Cyber",
-     "url": "https://x.com/CISACyber/status/2128584833853001767"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2128755559528644671"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c7849.jpg",
-    "credit": "CISA Cyber",
-    "credit_url": "https://x.com/CISACyber/status/2128584833853001767",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-04T08:10:11.583704+00:00"
   }
  ]
 }
