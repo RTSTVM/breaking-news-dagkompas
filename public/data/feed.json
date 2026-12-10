@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-10T12:01:54.768673+00:00",
+ "generated": "2026-12-10T12:17:30.478624+00:00",
  "news": [
+  {
+   "id": "c12034",
+   "headline_nl": "Fallon Sherrock verdedigt zich na kritiek op deelname aan Netflix-show",
+   "summary_nl": "Darter Fallon Sherrock reageert op de kritiek die ze kreeg omdat ze meedoet aan een Netflix-programma. Ze stelt dat ze geen enkele regel heeft overtreden.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-10T12:17:30.478624+00:00",
+   "posted_at": "2026-12-10T11:42:14+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2130991475085226459"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130995105150415076"
+    }
+   ]
+  },
   {
    "id": "c11991",
    "headline_nl": "Vingegaard vertelt emotionele anekdote over Wout van Aert op UCI-gala",
@@ -315,6 +334,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130965759928967403"
+    }
+   ]
+  },
+  {
+   "id": "c11795",
+   "headline_nl": "Vergrijzing levert 100.000 extra beschikbare woningen op",
+   "summary_nl": "Doordat ouderen verhuizen naar bijvoorbeeld zorgwoningen of kleinere huizen, komen er volgens een berekening 100.000 woningen extra beschikbaar. Dit kan de woningmarkt in Nederland ontlasten.",
+   "rubriek": "Binnenland",
+   "score": 4.7,
+   "verified_at": "2026-12-10T12:17:30.478624+00:00",
+   "posted_at": "2026-12-10T07:02:14+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130921011088429409"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130994474889179496"
     }
    ]
   },
@@ -3358,52 +3396,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130565186394149034"
-    }
-   ]
-  },
-  {
-   "id": "c10738",
-   "headline_nl": "Meta Muse komt in Nederland beschikbaar, populaire AI-dienst uit de VS",
-   "summary_nl": "De in de VS populaire AI-dienst Meta Muse wordt uitgerold naar Nederland. Gebruikers kunnen de dienst vanaf nu ook hier gebruiken.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-12-09T18:11:03.553131+00:00",
-   "posted_at": "2026-12-09T06:41:21+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130553369383043081"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2130722922855600440"
-    }
-   ]
-  },
-  {
-   "id": "c10737",
-   "headline_nl": "Stichting Lira daagt Meta voor de rechter om AI-training met Nederlandse teksten",
-   "summary_nl": "Stichting Lira stapt naar de rechter omdat Meta teksten van Nederlandse schrijvers gebruikt om AI-modellen te trainen. Ook Nederlandse schrijvers klagen de eigenaar van WhatsApp aan om hetzelfde gebruik.",
-   "rubriek": "Tech",
-   "score": 5.15,
-   "verified_at": "2026-12-09T06:43:36.184871+00:00",
-   "posted_at": "2026-12-09T06:33:07+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130551297237520880"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130553365817864503"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130579227757928797"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130626382208151741"
     }
    ]
   }
