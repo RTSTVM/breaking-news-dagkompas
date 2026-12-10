@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-10T12:17:30.478624+00:00",
+ "generated": "2026-12-10T12:33:06.639648+00:00",
  "news": [
+  {
+   "id": "c12050",
+   "headline_nl": "Eisenkots nieuwe regering wil grote koerswijziging in Israëls buitenlands beleid",
+   "summary_nl": "Eisenkot onthulde de ministers voor zijn veiligheidskabinet en de nieuwe regering plant ingrijpende veranderingen in het beleid over Iran, de Westelijke Jordaanoever en de betrekkingen met de VS. De plannen worden nog uitgewerkt en de regeringsvorming is niet afgerond.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "verified_at": "2026-12-10T12:33:06.639648+00:00",
+   "posted_at": "2026-12-10T12:11:15+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2130999749234888723"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2130999126901031322"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2130998778903871556"
+    }
+   ]
+  },
   {
    "id": "c12034",
    "headline_nl": "Fallon Sherrock verdedigt zich na kritiek op deelname aan Netflix-show",
@@ -21,6 +44,25 @@
    ]
   },
   {
+   "id": "c12008",
+   "headline_nl": "Gegevens van 1,7 miljoen passagiers gestolen bij hack Changi-luchthaven",
+   "summary_nl": "Bij een hack van de luchthaven Changi in Singapore zijn gegevens van ruim 1,7 miljoen passagiers buitgemaakt. De omvang en de herkomst van de hack worden nog onderzocht.",
+   "rubriek": "Tech",
+   "score": 5.15,
+   "verified_at": "2026-12-10T12:33:06.639648+00:00",
+   "posted_at": "2026-12-10T11:28:21+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130987983570346300"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131001002794885529"
+    }
+   ]
+  },
+  {
    "id": "c11991",
    "headline_nl": "Vingegaard vertelt emotionele anekdote over Wout van Aert op UCI-gala",
    "summary_nl": "Jonas Vingegaard vertelde op het UCI-gala over een emotioneel moment met Wout van Aert. Hij zei dat hij daarbij moest huilen.",
@@ -36,6 +78,44 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130982579088089104"
+    }
+   ]
+  },
+  {
+   "id": "c11978",
+   "headline_nl": "Eritrese staatsburgers geblokkeerd om het Verenigd Koninkrijk te bezoeken",
+   "summary_nl": "Het Verenigd Koninkrijk heeft Eritrese staatsburgers de toegang tot het land ontzegd. Het besluit maakt deel uit van het strengere migratiebeleid.",
+   "rubriek": "Buitenland",
+   "score": 3.8,
+   "verified_at": "2026-12-10T12:33:06.639648+00:00",
+   "posted_at": "2026-12-10T10:50:07+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130978360041873896"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2130999825755705429"
+    }
+   ]
+  },
+  {
+   "id": "c11985",
+   "headline_nl": "Bitcoin-marktwaarde zakt weer onder 1 biljoen dollar",
+   "summary_nl": "De marktwaarde van bitcoin is weer onder de 1 biljoen dollar gezakt. De koers ligt ruim 60 procent onder het record van oktober 2025 en is in dertig dagen met ongeveer 35 procent gedaald.",
+   "rubriek": "Economie",
+   "score": 4.8,
+   "verified_at": "2026-12-10T12:33:06.639648+00:00",
+   "posted_at": "2026-12-10T10:49:28+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2130978196594311500"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130999205086847425"
     }
    ]
   },
@@ -97,6 +177,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2130975135452586414"
+    }
+   ]
+  },
+  {
+   "id": "c11922",
+   "headline_nl": "Olifanten helpen bij zoektocht naar Indiase tijger op de vlucht",
+   "summary_nl": "Al zes dagen zoeken autoriteiten in India naar een tijger die op de vlucht is. Nu worden ook olifanten ingezet om het dier op te sporen.",
+   "rubriek": "Buitenland",
+   "score": 3.2,
+   "verified_at": "2026-12-10T12:33:06.639648+00:00",
+   "posted_at": "2026-12-10T09:56:07+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2130964770350088419"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130999411014545523"
     }
    ]
   },
@@ -239,6 +338,67 @@
    ]
   },
   {
+   "id": "c11884",
+   "headline_nl": "Geweld in Overasselt draait om cocaïneruzie, zegt justitie",
+   "summary_nl": "Volgens justitie hangt het geweld in Overasselt samen met een ruzie over cocaïne tussen Jos Leijdekkers en een groep dieven en smokkelaars. Onder de hoofdrolspelers zijn de broers Edgar en Pieter van L. en Jan G.",
+   "rubriek": "Binnenland",
+   "score": 4.4,
+   "verified_at": "2026-12-10T12:33:06.639648+00:00",
+   "posted_at": "2026-12-10T08:56:07+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2130949671220641842"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131000271111164023"
+    }
+   ]
+  },
+  {
+   "id": "c11877",
+   "headline_nl": "Marleen de Rooy reageert op overlijden van collega Jeroen Overbeek",
+   "summary_nl": "Presentatrice Marleen de Rooy staat stil bij het overlijden van haar collega Jeroen Overbeek. Ze omschrijft hem als een typische, bijzondere persoonlijkheid.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.6,
+   "verified_at": "2026-12-10T12:33:06.639648+00:00",
+   "posted_at": "2026-12-10T08:47:29+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130947497942012047"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2130993589182214562"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130999401917079599"
+    }
+   ]
+  },
+  {
+   "id": "c11856",
+   "headline_nl": "Ecuador haalt tiental krokodillen op die bende gebruikte om slachtoffers te laten verdwijnen",
+   "summary_nl": "De Ecuadoraanse autoriteiten hebben ongeveer twaalf krokodillen teruggevonden waarvan wordt aangenomen dat een criminele bende ze gebruikte om slachtoffers te laten verdwijnen. Het verhaal werd door het AFP-nieuwsbureau gemeld.",
+   "rubriek": "Buitenland",
+   "score": 3.95,
+   "verified_at": "2026-12-10T12:33:06.639648+00:00",
+   "posted_at": "2026-12-10T08:24:20+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130941671529390112"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2130999408317649169"
+    }
+   ]
+  },
+  {
    "id": "c11828",
    "headline_nl": "Olivia Dean schikt copyrightzaak met uitgever van Bill Withers",
    "summary_nl": "Zangeres Olivia Dean heeft een copyrightzaak geschikt met de uitgever van Bill Withers. Over de details van de schikking is niets bekendgemaakt.",
@@ -315,6 +475,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130961332434272448"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131002254555512926"
     }
    ]
   },
@@ -334,6 +498,29 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130965759928967403"
+    }
+   ]
+  },
+  {
+   "id": "c11798",
+   "headline_nl": "Met Office: 2027 zeer waarschijnlijk warmste jaar ooit gemeten",
+   "summary_nl": "Het Britse weerinstituut Met Office verwacht dat 2027 wereldwijd zeer waarschijnlijk het warmste jaar ooit wordt. Die voorspelling volgt op eerdere recordcijfers voor de opwarming van de aarde.",
+   "rubriek": "Buitenland",
+   "score": 4.15,
+   "verified_at": "2026-12-10T12:33:06.639648+00:00",
+   "posted_at": "2026-12-10T07:06:43+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130922142011154579"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2130980954587979885"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2130998479975547103"
     }
    ]
   },
@@ -571,6 +758,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130973343247413583"
+    }
+   ]
+  },
+  {
+   "id": "c11691",
+   "headline_nl": "Modi bezoekt Tsjechië, Canada, VS en België en wil nieuwe handelsdeals sluiten",
+   "summary_nl": "Indiase premier Modi reist naar Tsjechië, Canada, de Verenigde Staten en België om handelsakkoorden te sluiten nu sommige landen door Amerikaans handelsbeleid op zoek zijn naar nieuwe partners. Verwacht wordt dat hij ook het vrijhandelsakkoord met de Europese Unie ondertekent.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-10T12:33:06.639648+00:00",
+   "posted_at": "2026-12-10T04:00:03+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2130875163621138545"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2131002174767272266"
     }
    ]
   },
@@ -3174,228 +3380,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2130624526882841005"
-    }
-   ]
-  },
-  {
-   "id": "c10823",
-   "headline_nl": "Alwaleed bin Talal verkoopt belang in Four Seasons aan Bill Gates' investeringsfirma",
-   "summary_nl": "Kingdom Holding van prins Alwaleed bin Talal heeft een belang van 469,6 miljoen dollar in Four Seasons verkocht aan de investeringsfirma van Bill Gates. Het verkoopt het belang aan de Gates-firma na een langdurig partnerschap.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-09T17:07:47.853135+00:00",
-   "posted_at": "2026-12-09T08:10:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130575687249523017"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130707660555083937"
-    }
-   ]
-  },
-  {
-   "id": "c10804",
-   "headline_nl": "Noord-Korea vuurt meerdere ballistische raketten af, meldt Seoul",
-   "summary_nl": "Noord-Korea heeft volgens Seoul meerdere ballistische raketten afgevuurd in de richting van de Oostzee van Korea. De Japanse regering had eerder gemeld dat een raket mogelijk was gelanceerd.",
-   "rubriek": "Buitenland",
-   "score": 6.85,
-   "verified_at": "2026-12-09T10:20:48.998994+00:00",
-   "posted_at": "2026-12-09T07:58:18+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130572735629971504"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130605703232626917"
-    }
-   ]
-  },
-  {
-   "id": "c10793",
-   "headline_nl": "Zelensky: VS heeft macht om Poetin te stoppen, maar ziet de wil niet",
-   "summary_nl": "Zelensky staat bovenaan de jaarlijkse machtsranglijst van POLITICO voor Europa. In een interview zegt hij dat de VS de macht heeft om Poetin te stoppen, maar dat hij die wil niet ziet.",
-   "rubriek": "Buitenland",
-   "score": 3.9,
-   "verified_at": "2026-12-09T14:46:14.050716+00:00",
-   "posted_at": "2026-12-09T07:42:13+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130568686037553553"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130662859172630829"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130669766809354522"
-    }
-   ]
-  },
-  {
-   "id": "c10795",
-   "headline_nl": "JCB-topman moet voor Brits parlement over verkoop graafmachines aan Rusland",
-   "summary_nl": "De topman van graafmachinebouwer JCB wordt door Britse parlementsleden ondervraagd over beschuldigingen dat zijn machines in Rusland terechtkomen. Het gaat om mogelijke schendingen van sanctieregels.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-09T19:13:42.449592+00:00",
-   "posted_at": "2026-12-09T07:37:48+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130567573875880145"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130739277189271991"
-    }
-   ]
-  },
-  {
-   "id": "c10801",
-   "headline_nl": "China 'zeer bezorgd' over CIA-steun aan Amerikaanse AI-bedrijven",
-   "summary_nl": "China reageert zeer bezorgd op een bericht dat de CIA leidende Amerikaanse AI-bedrijven helpt hun technologische voorsprong te behouden. Het bericht komt van Bloomberg.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-09T11:54:28.968486+00:00",
-   "posted_at": "2026-12-09T07:35:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130566877252321761"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130629677853425849"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130665731213902296"
-    }
-   ]
-  },
-  {
-   "id": "c10779",
-   "headline_nl": "Zelensky: VS wil niet dat Oekraïne de oorlog tegen Rusland wint",
-   "summary_nl": "In een exclusief interview met POLITICO zegt president Zelensky dat de Trump-regering niet wil dat Oekraïne wint. Hij waarschuwt dat de ongelijke Amerikaanse steun burgerslachtoffers heeft gekost.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-09T15:01:55.573970+00:00",
-   "posted_at": "2026-12-09T07:26:52+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130564824518054357"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2130627963162911122"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130675701535657996"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130706760914587833"
-    }
-   ]
-  },
-  {
-   "id": "c10767",
-   "headline_nl": "Eisenkot sluit coalitieakkoord met ultraorthodoxe partij UTJ",
-   "summary_nl": "Formateur Eisenkot heeft een akkoord gesloten met de ultraorthodoxe partij UTJ. Een vertrouwensstemming in de Knesset moet de nieuwe regering nog bevestigen.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-09T12:09:55.357989+00:00",
-   "posted_at": "2026-12-09T07:09:45+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2130560516141555826"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130634849387979187"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130660776696271209"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2130667550753063359"
-    }
-   ]
-  },
-  {
-   "id": "c10769",
-   "headline_nl": "Geen Russische dieselschepen meer in Amerikaanse havens sinds Trump-Putin-deal",
-   "summary_nl": "Sinds de controversiële dieseldeal van Trump en Poetin in oktober heeft geen enkel schip met Russische diesel een Amerikaanse haven aangedaan. Juridische risico's en reputatieschade zouden de scheepvaart hebben doen omkeren.",
-   "rubriek": "Economie",
-   "score": 4.15,
-   "verified_at": "2026-12-09T16:20:40.367870+00:00",
-   "posted_at": "2026-12-09T07:00:05+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130558081687748643"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130595144093090009"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2130617812393828414"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2130695043841245446"
-    }
-   ]
-  },
-  {
-   "id": "c10753",
-   "headline_nl": "Zelfincheckingssysteem Cathay Pacific valt uit op Hongkong en Narita",
-   "summary_nl": "Het zelfincheckingssysteem van Cathay Pacific heeft storingen op de luchthavens van Hongkong en Narita. Reizigers moesten noodgedwongen met de hand inchecken.",
-   "rubriek": "Tech",
-   "score": 4.45,
-   "verified_at": "2026-12-09T09:02:57.294757+00:00",
-   "posted_at": "2026-12-09T06:46:29+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130554660830535928"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130583242227040433"
-    }
-   ]
-  },
-  {
-   "id": "c10766",
-   "headline_nl": "Sophie Exterkate (19) zet na stoppen met handbal koers naar schaatsen",
-   "summary_nl": "Sophie Exterkate heeft noodgedwongen afscheid genomen van het handbal en richt zich nu op haar droom als schaatsster. Ze vertelt over teleurstellingen die ze op haar weg tegenkwam.",
-   "rubriek": "Sport",
-   "score": 2.15,
-   "verified_at": "2026-12-09T07:45:13.112605+00:00",
-   "posted_at": "2026-12-09T06:44:51+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2130554247682953601"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130565186394149034"
     }
    ]
   }
