@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-10T19:04:54.295321+00:00",
+ "generated": "2026-12-10T19:20:47.140042+00:00",
  "news": [
+  {
+   "id": "c12424",
+   "headline_nl": "Nvidia-aandeel wist herstel na terugkeer Huang volledig uit",
+   "summary_nl": "Het aandeel Nvidia dreigt de koersstijging van 952 miljard dollar die volgde op de terugkeer van Jensen Huang als topman volledig kwijt te raken. Het aandeel zakt nu zelfs onder het niveau van voor zijn comeback.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "verified_at": "2026-12-10T19:20:47.140042+00:00",
+   "posted_at": "2026-12-10T18:57:48+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131102549054791994"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131101090074517885"
+    }
+   ]
+  },
+  {
+   "id": "c12386",
+   "headline_nl": "Lena Dunham stapt op als boekschrijver van Broadway-musical '10 Things I Hate About You'",
+   "summary_nl": "Lena Dunham verlaat de Broadway-musical '10 Things I Hate About You' als boekschrijver. Zij noemt planningsconflicten als reden.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-10T19:20:47.140042+00:00",
+   "posted_at": "2026-12-10T18:21:37+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131091985465487625"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2131102138726314294"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131104472994639888"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131102127934349637"
+    }
+   ]
+  },
   {
    "id": "c12385",
    "headline_nl": "James Cameron sluit exclusieve film- en tv-deal met Skydance",
@@ -381,6 +427,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2131089619412234271"
+    }
+   ]
+  },
+  {
+   "id": "c12274",
+   "headline_nl": "Regisseur Dean DeBlois over nieuwe trailer van 'How to Train Your Dragon 2'",
+   "summary_nl": "Regisseur Dean DeBlois analyseert de nieuwe trailer van 'How to Train Your Dragon 2'. Hij geeft toelichting op de keuzes erin.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.2,
+   "verified_at": "2026-12-10T19:20:47.140042+00:00",
+   "posted_at": "2026-12-10T16:05:58+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131057848075628626"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131103554421326271"
     }
    ]
   },
@@ -1890,8 +1955,8 @@
   },
   {
    "id": "c11703",
-   "headline_nl": "Nvidia korter Huangs salaris en waarschuwt voor boetes om chipsmokkel naar China",
-   "summary_nl": "Nvidia neemt het salaris van topman Jensen Huang af en waarschuwt voor aanzienlijke boetes door mogelijke smokkel van chips naar China. Het bedrijf staat onder toenemende controle van toezichthouders.",
+   "headline_nl": "Nvidia wil chips verhuren aan buitenlandse klanten om smokkel te beperken",
+   "summary_nl": "Nvidia stelt voor chips aan buitenlandse klanten te verhuren om smokkel naar China tegen te gaan, en waarschuwt voor boetes. Het bedrijf zegt maatregelen te nemen om toekomstige omleiding van technologie te voorkomen.",
    "rubriek": "Tech",
    "score": 5.15,
    "verified_at": "2026-12-10T05:17:30.384873+00:00",
@@ -3383,67 +3448,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130819804038623510"
-    }
-   ]
-  },
-  {
-   "id": "c11326",
-   "headline_nl": "Parul Agrawal vertrekt als hoofd drama bij Warner Bros. TV voor fusie met Paramount",
-   "summary_nl": "Parul Agrawal stapt op als hoofd drama van Warner Bros. Television, vlak voor de fusie met Paramount TV Studios. Het vertrek is een van de personeelswisselingen rond de fusie.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.55,
-   "verified_at": "2026-12-09T18:11:03.553131+00:00",
-   "posted_at": "2026-12-09T17:10:16+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130711639578365977"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130725274509795766"
-    }
-   ]
-  },
-  {
-   "id": "c11275",
-   "headline_nl": "VS-Hooggerechtshof bespreekt deportatie naar derde landen op woensdag",
-   "summary_nl": "Het Amerikaanse Hooggerechtshof behandelt woensdag de zogenoemde 'third-country removals', waarbij ongedocumenteerde migranten naar landen worden gestuurd die niet hun eigen land zijn. De zaak kan grote gevolgen hebben voor het migratiebeleid van de regering-Trump.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-09T19:29:29.123553+00:00",
-   "posted_at": "2026-12-09T16:58:04+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130708570538758210"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130744084776022113"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130783304924229760"
-    }
-   ]
-  },
-  {
-   "id": "c11291",
-   "headline_nl": "Hack boekingssysteem campings: gegevens van 81.000 gasten buitgemaakt",
-   "summary_nl": "Bij de hack van een reserveringssysteem voor campings en vakantieparken zijn gegevens van 81.000 gasten buitgemaakt. Het gaat om persoonsgegevens van mensen die een verblijf hebben geboekt.",
-   "rubriek": "Tech",
-   "score": 3.8,
-   "verified_at": "2026-12-09T17:55:22.126491+00:00",
-   "posted_at": "2026-12-09T16:50:55+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130706771014557872"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130719960020173201"
     }
    ]
   }
