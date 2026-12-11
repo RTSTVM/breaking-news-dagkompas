@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T11:36:36.402586+00:00",
+ "generated": "2026-12-11T11:51:37.283344+00:00",
  "news": [
   {
    "id": "c12966",
@@ -76,8 +76,8 @@
   },
   {
    "id": "c12903",
-   "headline_nl": "Aapje Punch, wereldberoemd geworden, overleden in Japanse dierentuin",
-   "summary_nl": "Het verstoten aapje Punch, dat wereldwijd bekendheid kreeg, is overleden in een Japanse dierentuin. Het dier werd eerder vooral bekend door beelden van zijn leven in de dierentuin.",
+   "headline_nl": "Aapje Punch overleden na darminfectie in Japanse dierentuin",
+   "summary_nl": "Het wereldberoemde aapje Punch is overleden in een Japanse dierentuin. Een darminfectie bleek de doodsoorzaak.",
    "rubriek": "Cultuur en leven",
    "score": 4.0,
    "verified_at": "2026-12-11T10:03:24.339575+00:00",
@@ -259,6 +259,63 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131323224998764619"
+    }
+   ]
+  },
+  {
+   "id": "c12841",
+   "headline_nl": "Tyson Fury en Anthony Joshua strijden zaterdag om WBA-supertitel",
+   "summary_nl": "Tyson Fury en Anthony Joshua gaan in de vroege zaterdagochtend tegen elkaar om de WBA-supertitel. Het is onduidelijk wie er als winnaar uit de strijd komt.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-11T11:51:37.283344+00:00",
+   "posted_at": "2026-12-11T07:47:29+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2131294787990888598"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2131351679153152067"
+    }
+   ]
+  },
+  {
+   "id": "c12839",
+   "headline_nl": "Bitcoin zakt terug naar rond 46.000 dollar na nieuwe beursuitverkoop",
+   "summary_nl": "De bitcoinkoers heeft het herstel van de dag verloren en zakt richting 46.000 dollar. De koers ligt ongeveer 63 procent onder het record van oktober 2025.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-11T11:51:37.283344+00:00",
+   "posted_at": "2026-12-11T07:35:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131291656825479671"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131351933894242634"
+    }
+   ]
+  },
+  {
+   "id": "c12815",
+   "headline_nl": "Britse economie groeit onverwacht niet in oktober",
+   "summary_nl": "De Britse economie is in oktober onverwacht niet gegroeid, zo blijkt uit cijfers. Het is een tegenvaller voor de Britse economie.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-11T11:51:37.283344+00:00",
+   "posted_at": "2026-12-11T07:13:29+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131286232298643460"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131349538677903598"
     }
    ]
   },
@@ -488,6 +545,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131317313966117351"
+    }
+   ]
+  },
+  {
+   "id": "c12718",
+   "headline_nl": "Olieprijs zakt naar laagste punt in vier maanden op hoop op vrede met Iran",
+   "summary_nl": "De olieprijs daalt naar het laagste niveau in vier maanden door hoop op een einde aan het conflict met Iran. Beleggers reageren op signalen van de-escalatie.",
+   "rubriek": "Economie",
+   "score": 6.4,
+   "verified_at": "2026-12-11T11:51:37.283344+00:00",
+   "posted_at": "2026-12-11T04:45:04+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131248882084381158"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131328183454642299"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131351287358783520"
     }
    ]
   },
@@ -2916,8 +2996,8 @@
   },
   {
    "id": "c11977",
-   "headline_nl": "Man uit 'echte Truman Show' zegt dat tv-hoax hem boos en beschaamd achterliet",
-   "summary_nl": "De persoon die het onderwerp was van een televisiehoax, vertelt dat het hem boos en beschaamd heeft gemaakt. Het verhaal gaat over de impact van een jarenlang geënsceneerd leven op televisie.",
+   "headline_nl": "Deense komiek boos over Truman Show-achtige hoax; TV2 vindt ernstige fouten",
+   "summary_nl": "Een Deense komiek zegt boos en beschaamd te zijn over de Truman Show-achtige praankreeks. Een onderzoek van TV2 vond ernstige fouten en tekortkomingen in de serie.",
    "rubriek": "Cultuur en leven",
    "score": 2.6,
    "verified_at": "2026-12-10T14:22:36.276615+00:00",
@@ -2934,6 +3014,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131182576194777232"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131349055397933126"
     }
    ]
   },
@@ -3348,90 +3432,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2130999401917079599"
-    }
-   ]
-  },
-  {
-   "id": "c11856",
-   "headline_nl": "Ecuador haalt tiental krokodillen op die bende gebruikte om slachtoffers te laten verdwijnen",
-   "summary_nl": "De Ecuadoraanse autoriteiten hebben ongeveer twaalf krokodillen teruggevonden waarvan wordt aangenomen dat een criminele bende ze gebruikte om slachtoffers te laten verdwijnen. Het verhaal werd door het AFP-nieuwsbureau gemeld.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-10T12:33:06.639648+00:00",
-   "posted_at": "2026-12-10T08:24:20+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130941671529390112"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130999408317649169"
-    }
-   ]
-  },
-  {
-   "id": "c11828",
-   "headline_nl": "Olivia Dean schikt copyrightzaak met uitgever van Bill Withers",
-   "summary_nl": "Zangeres Olivia Dean heeft een copyrightzaak geschikt met de uitgever van Bill Withers. Over de details van de schikking is niets bekendgemaakt.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-10T09:25:16.029552+00:00",
-   "posted_at": "2026-12-10T07:37:35+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130929907047768410"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130952869889167497"
-    }
-   ]
-  },
-  {
-   "id": "c11810",
-   "headline_nl": "Noord-Korea vuurt voor tweede dag op rij ballistische raketten af",
-   "summary_nl": "Noord-Korea heeft opnieuw ballistische raketten afgevuurd, voor de tweede dag op rij. Japan meldde eerder de eerste lancering en bevestigt nu de herhaling.",
-   "rubriek": "Buitenland",
-   "score": 7.05,
-   "verified_at": "2026-12-10T09:41:06.418391+00:00",
-   "posted_at": "2026-12-10T07:27:36+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130927396039918075"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130954554254458971"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2131011840369189350"
-    }
-   ]
-  },
-  {
-   "id": "c11816",
-   "headline_nl": "A7 bij Joure: ongeval met zeven voertuigen, verkeer rijdt langs de plek; 85 minuten vertraging",
-   "summary_nl": "Na het ongeval met zeven voertuigen op de A7 bij Joure rijdt het verkeer via de rechterrijstrook langs de plaats van het ongeval. De vertraging richting Joure loopt op tot 85 minuten, en bergen en schoonmaken duurt naar verwachting tot 09.30 uur.",
-   "rubriek": "Binnenland",
-   "score": 5.75,
-   "verified_at": "2026-12-10T09:25:16.029552+00:00",
-   "posted_at": "2026-12-10T07:22:32+00:00",
-   "sources": [
-    {
-     "name": "Rijkswaterstaat Verkeersinformatie",
-     "url": "https://x.com/RWSverkeersinfo/status/2130926121549992087"
-    },
-    {
-     "name": "Rijkswaterstaat Verkeersinformatie",
-     "url": "https://x.com/RWSverkeersinfo/status/2130929380612272546"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130951260287176848"
     }
    ]
   }
