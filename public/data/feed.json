@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:15:37.583531+00:00",
+ "generated": "2026-12-11T15:31:33.946584+00:00",
  "news": [
   {
    "id": "c13182",
@@ -17,6 +17,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2131399348042846269"
+    }
+   ]
+  },
+  {
+   "id": "c13169",
+   "headline_nl": "Wennink stuurt brief aan Jetten: 'Economie op het spel, Den Haag te afwachtend'",
+   "summary_nl": "Ex-minister Wennink stuurt een kritische brief aan premier Jetten. Hij stelt dat de economie op het spel staat en dat Den Haag te afwachtend is, een jaar na zijn advies.",
+   "rubriek": "Economie",
+   "score": 4.15,
+   "verified_at": "2026-12-11T15:31:33.946584+00:00",
+   "posted_at": "2026-12-11T14:33:08+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2131396873135018007"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131408864914366467"
     }
    ]
   },
@@ -63,6 +82,25 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2131386910522356172"
+    }
+   ]
+  },
+  {
+   "id": "c13131",
+   "headline_nl": "Anis Hadj Moussa weer inzetbaar voor Feyenoord tegen Groningen",
+   "summary_nl": "Feyenoord kan zondag tegen FC Groningen weer beschikken over Anis Hadj Moussa. Trainer Van Bronckhorst heeft ook verder goed nieuws uit de ziekenboeg.",
+   "rubriek": "Sport",
+   "score": 3.55,
+   "verified_at": "2026-12-11T15:31:33.946584+00:00",
+   "posted_at": "2026-12-11T13:31:43+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131381415333834833"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131408628221366482"
     }
    ]
   },
@@ -297,6 +335,10 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2131367345243234555"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131407435029958837"
     }
    ]
   },
@@ -520,8 +562,8 @@
   },
   {
    "id": "c12908",
-   "headline_nl": "Autoaanslag in Kiev doodt vier mensen; brigadegeneraal onder de doden",
-   "summary_nl": "Bij de autobomaanslag in centraal Kiev zijn volgens bronnen brigadegeneraal Serhii Sirchenko en twee andere officieren omgekomen. De aanslag wordt nu als terreurdaad onderzocht en het vierde slachtoffer is nog niet geïdentificeerd.",
+   "headline_nl": "Autoaanslag in Kiev doodt vier mensen; aanklager spreekt van terreuraanslag",
+   "summary_nl": "Bij een autoexplosie in centraal Kiev zijn vier mensen om het leven gekomen en is een persoon gewond geraakt. De Oekraïense aanklager heeft de aanslag als terroristische aanslag aangemerkt, en de SBU ziet het als onderdeel van Russische destabilisatie.",
    "rubriek": "Buitenland",
    "score": 7.45,
    "verified_at": "2026-12-11T10:18:52.777695+00:00",
@@ -799,6 +841,14 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2131351933894242634"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2131406461158801773"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131405757128089878"
     }
    ]
   },
@@ -884,8 +934,8 @@
   },
   {
    "id": "c12793",
-   "headline_nl": "Amerikaanse beurzen lager door zorgen over inflatie en AI-sector",
-   "summary_nl": "Wall Street staat in het rood door zorgen over de inflatie en de AI-sector. Beleggers reageren nerveus op de aandelenmarkt.",
+   "headline_nl": "Amerikaanse beurzen kennen slechtste dag van 2026 door zorgen over inflatie en AI",
+   "summary_nl": "De S&P 500 heeft volgens één maatstaf de slechtste dag van 2026 achter de rug. Zorgen over inflatie en de AI-sector drukten de koersen.",
    "rubriek": "Economie",
    "score": 5.8,
    "verified_at": "2026-12-11T07:59:14.308654+00:00",
@@ -902,6 +952,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131355830893023425"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131406746916618633"
     }
    ]
   },
@@ -1258,6 +1312,29 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2131305696922612152"
+    }
+   ]
+  },
+  {
+   "id": "c12696",
+   "headline_nl": "Chileens museum kocht bekende jurk die Diana droeg in 1994",
+   "summary_nl": "Het Museo de la Moda in Chili is de koper van de off-the-shoulder jurk die Diana droeg op de avond dat Charles overspel toegaf. Tien verzamelaars dongen mee naar het kledingstuk.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.2,
+   "verified_at": "2026-12-11T15:31:33.946584+00:00",
+   "posted_at": "2026-12-11T03:59:41+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131237459274944561"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131375342757589401"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131408629907468710"
     }
    ]
   },
@@ -3383,71 +3460,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2131097265322254814"
-    }
-   ]
-  },
-  {
-   "id": "c12086",
-   "headline_nl": "",
-   "summary_nl": "De KNVB heeft AZ-trainer Leeroy Echteld een extra wedstrijd geschorst na beledigingen aan het adres van scheidsrechter Serdar Gözübüyük. AZ-directeur Merijn Zeeman krijgt een boete.",
-   "rubriek": "Sport",
-   "score": 4.6,
-   "verified_at": "2026-12-10T13:04:27.113670+00:00",
-   "posted_at": "2026-12-10T12:43:53+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131007343886221402"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131006992173179166"
-    }
-   ]
-  },
-  {
-   "id": "c12061",
-   "headline_nl": "EU-top over meerjarenbegroting uitgesteld; akkoord pas in januari verwacht",
-   "summary_nl": "De EU-top van volgende week is uitgesteld, waardoor de leiders het niet eens worden over de meerjarenbegroting. Costa wil in januari opnieuw overleggen, terwijl Spanje de begroting volgens de FT gijzelt.",
-   "rubriek": "Buitenland",
-   "score": 4.5,
-   "verified_at": "2026-12-10T12:48:50.752670+00:00",
-   "posted_at": "2026-12-10T12:34:27+00:00",
-   "sources": [
-    {
-     "name": "Roel Schreinemachers",
-     "url": "https://x.com/RoelSchrein/status/2131005087514583312"
-    },
-    {
-     "name": "Roel Schreinemachers",
-     "url": "https://x.com/RoelSchrein/status/2131004615055343919"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131004772983435651"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2131007996222177533"
-    }
-   ]
-  },
-  {
-   "id": "c12069",
-   "headline_nl": "Senator Lummis dient HOLD Act in over nieuwe munten bij bitcoin-ETF's",
-   "summary_nl": "Senator Lummis heeft de HOLD Act ingediend, die bitcoin-ETF's verplicht nieuwe munten uit een netwerkfork minstens 180 dagen te behouden. Het wetsvoorstel moet voorkomen dat fondsen zoals IBIT zulke munten eenzijdig laten liggen.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-12-10T18:49:15.419364+00:00",
-   "posted_at": "2026-12-10T12:33:08+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2131004287173919200"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2131095917910532503"
     }
    ]
   }
