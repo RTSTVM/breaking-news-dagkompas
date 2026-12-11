@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-11T13:29:18.171902+00:00",
+ "generated": "2026-12-11T13:32:13.940711+00:00",
  "videos": [
+  {
+   "date": "2026-12-11",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c12617",
+   "headline_nl": "EU wil nieuwe handelsinstrumenten inzetten tegen China",
+   "rubriek": "Economie",
+   "duration_s": 36,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_6_133204.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_6_133204.jpg",
+   "produced_at": "2026-12-11T13:32:13.940580+00:00"
+  },
   {
    "date": "2026-12-11",
    "position": 5,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_1_021951.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_1_021951.jpg",
    "produced_at": "2026-11-30T02:19:56.184014+00:00"
-  },
-  {
-   "date": "2026-11-29",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c3886",
-   "headline_nl": "Zwitsers stemmen voor versoepeling van wapenexportregels, blijkt uit prognose",
-   "rubriek": "Buitenland",
-   "duration_s": 37,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-29/item_6_133024.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-29/item_6_133024.jpg",
-   "produced_at": "2026-11-29T13:30:29.774078+00:00"
   }
  ],
  "show": {
