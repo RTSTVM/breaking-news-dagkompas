@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T00:47:46.171609+00:00",
+ "generated": "2026-12-11T01:03:07.107680+00:00",
  "news": [
   {
    "id": "c12596",
@@ -105,6 +105,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131162171719528779"
+    }
+   ]
+  },
+  {
+   "id": "c12554",
+   "headline_nl": "Australië kondigt uitgavenbeperkingen aan die pas in 2028 ingaan",
+   "summary_nl": "De Australische regering geeft toe aan druk om de uitgaven te beperken. De meeste bezuinigingen gaan pas in 2028 in.",
+   "rubriek": "Economie",
+   "score": 3.9,
+   "verified_at": "2026-12-11T01:03:07.107680+00:00",
+   "posted_at": "2026-12-10T22:02:02+00:00",
+   "sources": [
+    {
+     "name": "SBS News",
+     "url": "https://x.com/SBSNews/status/2131147453453791598"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131189737431912717"
     }
    ]
   },
@@ -3437,25 +3456,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2130770774105669924"
-    }
-   ]
-  },
-  {
-   "id": "c11500",
-   "headline_nl": "Cinema United wil bioscopen laten meeliften op Hollywoods belastingkrediet",
-   "summary_nl": "Cinema United pleit voor opname van bioscoopverbouwingen in een wetsvoorstel over federale belastingkredieten. De branche wil zo ook van de fiscale steun profiteren.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-10T00:10:17.077551+00:00",
-   "posted_at": "2026-12-09T21:01:12+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130769758954090980"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130811812442681483"
     }
    ]
   }
