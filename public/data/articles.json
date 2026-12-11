@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-11T12:54:22.731379+00:00",
+ "generated": "2026-12-11T13:00:48.732814+00:00",
  "articles": [
+  {
+   "id": "c13050",
+   "headline": "EU keurt bijna 3 miljard euro voor Oekraïne goed na hervormingen",
+   "rubriek": "Buitenland",
+   "lead": "De EU geeft bijna 3 miljard euro vrij voor Oekraïne. Het geld komt uit de Ukraine Facility en volgt op zeven hervormingen die Kyiv heeft doorgevoerd.",
+   "body": "De betaling werd op 11 december goedgekeurd. Het gaat om ongeveer 3 miljard euro, omgerekend zo'n 3,25 miljard dollar. De EU koppelt haar steun aan hervormingen die nodig zijn voor EU-lidmaatschap en die het Internationaal Monetair Fonds (IMF) vraagt. Oekraïne is voor ongeveer tweederde van zijn totale financiële behoefte afhankelijk van buitenlandse steun.\n\nDe doorgevoerde hervormingen raken onder meer het openbaar bestuur, het beheer van de overheidsfinanciën, de rechtspraak, mensenrechten, de strijd tegen corruptie en witwassen, het beheer van staatsbezit, het ondernemingsklimaat, de energiesector, transport en digitalisering.\n\nPremier Serhii Koretskyi reageerde op X. Volgens hem erkent het besluit de hervormingen die Oekraïne blijft doorvoeren, ook onder voortdurende Russische aanvallen. Hij zegt dat vier openstaande stappen zijn afgerond en drie stappen eerder klaar waren dan gepland. Het geld helpt volgens hem bij het betalen van salarissen en pensioenen, en bij scholen, ziekenhuizen en het energiesysteem.\n\nOekraïne zette de afgelopen tijd extra vaart achter wetgeving die aan buitenlandse steun hangt. Eerder had Koretskyi gewaarschuwd dat het geldkrappe land miljarden dreigde te mislopen door stokkende hervormingen. Het parlement nam de afgelopen maanden wetten aan over belasting op e-commerce en internationale pakketten, en over de regulering van cryptovaluta. Dat deed het vanwege de afspraken met het IMF.\n\nMet deze uitbetaling heeft Oekraïne meer dan 43 miljard euro ontvangen uit de Ukraine Facility. Dat is een meerjarig steunprogramma dat afhangt van het doorvoeren van hervormingen. De Europese Raad noemt de betaling een belangrijke stap in het nakomen van de Europese toezeggingen.\n\nDaarmee is het gat in de begroting niet gedicht. Voor 2027 ontbreekt nog 70 miljard euro, dat Oekraïne met extra EU-financiering hoopt aan te vullen. In november stelde de Europese Commissie een lening van 45 miljard euro voor, die het grootste deel van dat tekort moet overbruggen. De EU-lidstaten steunen het voorstel breed. Het pakket is wel gekoppeld aan de onderhandelingen over de EU-begroting voor 2028-2034. Die zijn uitgesteld tot januari vanwege een aanstaande regeringswissel in Spanje.",
+   "published_at": "2026-12-11T12:33:15+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2131366702323491181"
+    },
+    {
+     "name": "EU Council",
+     "url": "https://x.com/EUCouncil/status/2131367839827365968"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c13050.jpg",
+    "credit": "The Kyiv Independent",
+    "credit_url": "https://kyivindependent.com/eu-greenlights-3-billion-euros-in-exchange-for-ukraine-passing-economic-reforms/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T12:59:44.918644+00:00"
+  },
   {
    "id": "c13031",
    "headline": "Liberman herinvoert administratieve detentie voor extremistische joodse kolonisten",
@@ -542,6 +570,34 @@
    "written_at": "2026-12-11T08:34:35.236662+00:00"
   },
   {
+   "id": "c12851",
+   "headline": "Zcash activeert quantumbestendige upgrade op testnet; mainnet volgt volgende week",
+   "rubriek": "Tech",
+   "lead": "Zcash heeft de quantumbestendige Bonsai-upgrade geactiveerd op het openbare testnetwerk. Volgens Dev Ojha van Valar Group volgt het echte netwerk volgende week.",
+   "body": "De netwerkupgrade NU8 draait sinds vrijdag om 06:13 UTC op het testnet, vanaf blokhoogte 4.726.000. Het eerste blok onder de nieuwe regels bevat een versie 7-transactie. Nodebeheerders moeten zebrad 8.0.0-rc.0 of Zakura 1.9.3 installeren om het geüpgradede testnet te volgen. Zcash zelf noemt de datum voor het hoofdnetwerk nog 'TBD', maar Ojha, medeoprichter van Valar Group, zegt dat het netwerk met echte ZEC volgende week overstapt.\n\nBonsai is een op hashfuncties gebaseerd handtekeningschema voor de transparante adressen van Zcash. Op die adressen zijn saldo's en overboekingen openbaar zichtbaar, net als bij Bitcoin. Omdat zulke handtekeningen alleen op hashfuncties steunen, zouden ze bestand zijn tegen quantumcomputers die krachtig genoeg zijn om de elliptische-curvehandtekeningen te kraken. Die worden nu gebruikt in de transparante pool van Zcash en door Bitcoin. De upgrade dekt zo'n 12 miljoen ZEC op transparante adressen, goed voor 70,6 procent van de afgestemde circulerende voorraad.\n\nBonsai werd op 3 december onthuld door Zakura, een gezamenlijk initiatief van Project Tachyon en Valar Group. Volgens Zakura kan een Ledger-hardwarewallet een Bonsai-handtekening in ongeveer 24 seconden zetten. Een bestaand gestandaardiseerd alternatief doet er bijna 11 minuten over.\n\nNU8 bevat ook een stop op stortingen in Sapling, de oudere afgeschermde pool waarin transactiegegevens versleuteld zijn. Bestaande houders kunnen nog gewoon opnemen, maar er kan geen nieuwe waarde meer bij. Ongeveer 2 procent van alle ZEC staat nog in Sapling, blijkt uit een forumbericht van Shielded Labs dat oprichter Zooko Wilcox donderdag deelde.\n\nDat bericht beschrijft ook een privé en quantumbestendig migratiepad voor Sapling-houders. Wie geld uit een afgeschermde pool haalt, maakt het bedrag bewust openbaar op de blockchain, zodat iedereen kan controleren of de saldo's kloppen. De zero-indexer-tool van Shielded Labs moet voorkomen dat walletservers die migraties aan het IP-adres van gebruikers koppelen. Dat gebeurt via een hub die de migraties elke 60 blokken, ongeveer 25 minuten, in geschudde batches publiceert.\n\nDe houders van Zcash stemden vrijwel unaniem voor. In een peiling die dinsdag sloot, steunde 99,95 procent van circa 1,63 miljoen uitgebrachte ZEC de invoering van een op SPHINCS gebaseerd quantumbestendig handtekeningschema voor transparante transacties, 'zo snel mogelijk'. Voor het uitschakelen van Sapling-stortingen stemde 99,99 procent.\n\nZcash heeft zijn quantumplannen versneld sinds Amerikaanse veiligheidsdiensten op 2 december opriepen sneller over te stappen op post-quantumcryptografie. In oktober verwachtte Zakura de ondersteuning nog in januari. In mei sprak Josh Swihart, CEO van Zcash Open Development Lab, over volledige post-quantumstatus binnen 12 tot 18 maanden.",
+   "published_at": "2026-12-11T07:55:02+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2131296689306673161"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131368153779167639"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12851.jpg",
+    "credit": "CoinDesk",
+    "credit_url": "https://x.com/CoinDesk/status/2131296689306673161",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T13:00:09.490030+00:00"
+  },
+  {
    "id": "c12841",
    "headline": "Tyson Fury en Anthony Joshua strijden zaterdag om WBA-supertitel",
    "rubriek": "Sport",
@@ -626,6 +682,34 @@
    "written_at": "2026-12-11T11:57:02.835936+00:00"
   },
   {
+   "id": "c12810",
+   "headline": "Trump wil handelswapenstilstand met China verlengen voor ontmoeting met Xi",
+   "rubriek": "Buitenland",
+   "lead": "President Trump verwacht dat de handelswapenstilstand met China wordt verlengd. Hij zegt dat vlak voor zijn laatste ontmoeting van dit jaar met Xi Jinping, die naar de G20-top in Miami reist.",
+   "body": "Trump sprak zich positief uit over de ontmoeting en beloofde de handelswapenstilstand met China te verlengen. Volgens hem koopt China bovendien 'een stuk meer sojabonen en andere dingen'. Het is zijn laatste ontmoeting met Xi dit jaar.\n\nChina bevestigde op vrijdag dat Xi naar de G20-top in Miami komt. Op de top houdt hij een toespraak over het standpunt van China over het bevorderen van economische groei en welvaart. Dat zei Mao Ning, woordvoerder van het Chinese ministerie van Buitenlandse Zaken.\n\nMao liet weten dat China klaarstaat om samen met alle partijen de uitdagingen aan te pakken. Volgens haar wil Peking meewerken aan wereldwijd bestuur en ontwikkeling, en helpen om de top in Miami tot positieve resultaten te brengen.\n\nBloomberg schrijft dat de grotere test voor de relatie tussen beide landen waarschijnlijk nog moet komen.",
+   "published_at": "2026-12-11T07:12:54+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131286085573783785"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131368418251039127"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/21234960/pexels-photo-21234960.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Wolfgang Weiser",
+    "credit_url": "https://www.pexels.com/@wolfgang-weiser-467045605",
+    "pexels_id": 21234960,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T13:00:17.004321+00:00"
+  },
+  {
    "id": "c12811",
    "headline": "Japanse rechter kent schadevergoeding toe na dood van Sri Lankaanse gedetineerde",
    "rubriek": "Buitenland",
@@ -652,6 +736,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T07:47:13.301434+00:00"
+  },
+  {
+   "id": "c12792",
+   "headline": "Japan plaatst langeafstandsraketsysteem op tweede locatie in Hokkaido",
+   "rubriek": "Buitenland",
+   "lead": "Japan heeft op een basis van de Grondzelfverdediging op Hokkaido een langeafstandsraketsysteem in gebruik genomen. Het is de tweede locatie van waaruit Japan een tegenaanval op buitenlandse vijanden kan uitvoeren.",
+   "body": "Het Japanse ministerie van Defensie plaatste vrijdag het Type-25 Hyper Velocity Gliding Projectile-systeem op Camp Kamifurano. De basis ligt in het noorden van het land, dicht bij de Koerilen. Rusland controleert die eilanden sinds het einde van de Tweede Wereldoorlog. Volgens woordvoerder Junichi Nakano is het systeem vrijdag in gebruik genomen.\n\nIn maart kreeg Camp Fuji in de prefectuur Shizuoka al dezelfde mogelijkheid. Met dit soort raketten wil Japan vijandelijke bases kunnen raken zodra een aanval op handen lijkt, nog voordat het land zelf schade lijdt. Raketten die van buiten het bereik van een tegenstander kunnen worden afgevuurd, moeten volgens Japan een invasie ontmoedigen.\n\nDe raketten worden vanaf de grond gelanceerd en hebben een bereik van enkele honderden kilometers. Het ministerie werkt aan een bereik van ongeveer 2000 kilometer. Ze vliegen met bovengeluidssnelheid op grote hoogte en zijn daardoor lastig te onderscheppen. Ze zijn bedoeld voor doelen op de grond, zoals binnenvallende troepen.\n\nMinister van Defensie Shinjiro Koizumi zei op een persconferentie dat zulke capaciteiten de afschrikking vergroten. Mogelijke tegenstanders gaan daardoor volgens hem twee keer nadenken over een aanval. De inzet is volgens hem uiterst belangrijk voor de verdediging van Japan. Eerder deze maand zei stafchef Masayoshi Arai dat de locatie op Hokkaido de afschrikking versterkt.\n\nRusland diende maandag een protest in bij de Japanse ambassade in Moskou. Het ministerie van Buitenlandse Zaken noemde de plannen volstrekt onaanvaardbaar en een directe bedreiging voor de Russische veiligheid. Moskou waarschuwde dat het compenserende tegenmaatregelen zou nemen als de plannen doorgingen. Koizumi wees de Russische zorgen af. Japans defensiebeleid richt zich volgens hem niet op specifieke landen of regio's als bedreiging.\n\nOok China reageerde. Woordvoerder Mao Ning zei dat Peking zich grote zorgen maakt en dat de inzet duidelijk verder gaat dan Japans uitsluitend defensieve beleid. Volgens haar wijst de inzet op een trend van hermilitarisering. Ze riep Tokio op de spanningen in de regio niet verder te vergroten.\n\nOok in Japan klinkt kritiek. Sommige mensen vragen het leger om meer uitleg over de plaatsing. Anderen vrezen dat de omgeving bij een crisis een doelwit wordt. Koizumi zei dat het ministerie geen openbare bijeenkomst voor bewoners plant en de uitrusting niet tentoonstelt. Wel beloofde hij omwonenden zorgvuldig te informeren.\n\nVolgens de planning komen de raketten uiterlijk eind maart ook op Camp Ebino in de prefectuur Miyazaki. Op Camp Kengun in Kumamoto kan het leger al Type-25-raketten tegen schepen lanceren. Daar komt uiterlijk eind maart een extra inzet. Vanaf april staat ook plaatsing van zulke raketten op Camp Fuji gepland.",
+   "published_at": "2026-12-11T07:01:12+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2131283139125445083"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2131366926748398060"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12792.jpg",
+    "credit": "Kyodo News",
+    "credit_url": "https://english.kyodonews.net/articles/-/94188",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T13:00:34.275548+00:00"
   },
   {
    "id": "c12793",
@@ -932,6 +1044,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T06:14:38.049861+00:00"
+  },
+  {
+   "id": "c12748",
+   "headline": "Dochter van Belgische seriemoordenaar ontdekt dat hij haar vader is",
+   "rubriek": "Binnenland",
+   "lead": "De dochter van de Belgische seriemoordenaar Jean Claude Ledegen is geschokt dat hij haar biologische vader blijkt. De politie wees hem vorige week aan als dader in meerdere beruchte cold cases.",
+   "body": "Volgens de Belgische politie pleegde Ledegen de moord op de 11-jarige Kim Heyrman en op de 17-jarige Tania Van Kerkhoven. Ook het verdwijnen van Kims broertje Ken (8) wordt hem aangerekend. De verdwijning van Kim en Ken in 1994 in Antwerpen is een van de bekendste cold cases van België. Jarenlang DNA-onderzoek wees uit dat Ledegen er mogelijk mee te maken had. Hij overleed afgelopen zomer op 73-jarige leeftijd, nadat hij een brief had gekregen met het verzoek DNA af te staan.\n\nNu doet zijn dochter anoniem haar verhaal, onder de schuilnaam Ingrid. \"Plots ben ik de dochter van een seriemoordenaar. Mijn vader heeft echt vreselijke dingen gedaan\", zegt ze. Vorige week stonden agenten bij haar voor de deur om te vertellen dat haar biologische vader als dader was aangewezen. Dat hij al was overleden, wist ze op dat moment niet. Ze hadden sinds 2001 geen contact meer.\n\nIngrid dacht eerst aan een vergissing. \"Ik dacht oprecht dat ze nog terug zouden komen om te zeggen dat ze zich hadden vergist\", zegt ze. Ze vroeg zelfs aan haar huisarts of de DNA-resultaten fout konden zijn. Pas toen zijn foto de volgende dag in de krant stond, besefte ze dat het waar was.\n\nZe werd als kind geadopteerd en kende haar biologische ouders niet. In 1996 zocht Ledegen contact met haar en ze spraken elkaar een aantal jaar. \"Hij was meteen heel vriendelijk\", zegt ze. Nu is ze bang dat mensen aan haar blauwe ogen, die ze van hem heeft, zullen zien wie haar vader was. Ze denkt ook veel aan de nabestaanden van de slachtoffers. Ze zegt dat ze niet meer eet en slaapt.\n\nDe politie meldde vorige week ook dat Ledegen eerder was veroordeeld voor kindermisbruik. Ze vermoedt dat hij bij meer zaken betrokken was en roept Belgen met informatie over hem op die te delen.",
+   "published_at": "2026-12-11T05:28:24+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131259785794539747"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131367777596301614"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/25052965/pexels-photo-25052965.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Shivansh  Sharma",
+    "credit_url": "https://www.pexels.com/@sincegameon",
+    "pexels_id": 25052965,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T13:00:48.672417+00:00"
   },
   {
    "id": "c12718",
@@ -17554,162 +17694,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-07T09:29:40.727155+00:00"
-  },
-  {
-   "id": "c8642",
-   "headline": "Doodstal bij verkeersongeluk met gospelband in Tanzania stijgt naar negen",
-   "rubriek": "Buitenland",
-   "lead": "Het dodental na het verkeersongeluk met de Tanzaniaanse gospelband Agape is gestegen naar negen. Daniel Baizire overleed aan zijn verwondingen, nadat hij op de intensive care was opgenomen.",
-   "body": "Het ongeluk gebeurde zondagmiddag in het district Mwanga in de regio Kilimanjaro, in het noorden van Tanzania. Het busje met negen bandleden botste frontaal op een vrachtwagen. Acht inzittenden stierven ter plekke. De negende, die zwaargewond was, overleed maandagochtend in het ziekenhuis. Het overlijden van Baizire is bekendgemaakt door Addo November Mwasongwe, voorzitter van de Tanzania Gospel Music Association.\n\nDe band was onderweg naar Arusha. Daar zou ze zondagavond optreden op een gospelevenement. Het ongeluk gebeurde op de hoofdweg tussen Dar es Salaam en Arusha. De vrachtwagen reed van Rwanda richting de havenstad Tanga.\n\nVolgens de politie wijzen eerste meldingen op onvoorzichtig rijden. De bestuurder van de Toyota Alphard probeerde vermoedelijk andere voertuigen in te halen en kwam zo de tegenligger tegen, zegt regionaal politiecommandant Simon Maigwa van Kilimanjaro. Vijf andere leden van de band reisden niet mee.\n\nAgape werd in 2021 opgericht en zit in Dar es Salaam. De groep heeft ook buiten Tanzania een publiek opgebouwd en trad op in Kenia en Zimbabwe. Ze staat bekend om energieke optredens en een geluid dat hedendaagse gospel mengt met Afrikaanse muziekstijlen als sebene en rumba. Een medewerker van de band, Elius Dauson Elias, zegt dat de groep diep geschokt is.\n\nPresident Samia Suluhu Hassan condoleerde de band, de nabestaanden en andere getroffenen. Ze citeerde daarbij Psalm 34:18 uit de Bijbel.\n\nDe lichamen gaan naar Dar es Salaam, waar woensdag een openbare afscheidsdienst volgt op dezelfde locatie als het laatste optreden van de band. Over de begrafenis wordt daarna overlegd met de families.",
-   "published_at": "2026-12-07T05:01:53+00:00",
-   "sources": [
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2129849864141836667"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2129803560158192018"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8642.jpg",
-    "credit": "Daily Nation",
-    "credit_url": "https://x.com/NationAfrica/status/2129849864141836667",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-07T09:29:56.138930+00:00"
-  },
-  {
-   "id": "c8683",
-   "headline": "Maleisië stuurt meer Myanmarese staatsburgers terug naar huis",
-   "rubriek": "Buitenland",
-   "lead": "Maleisië is maandag begonnen met het terugsturen van meer dan 1.400 Myanmarese staatsburgers. Mensenrechtenorganisaties maken zich zorgen over hun veiligheid in een land dat nog altijd in burgeroorlog verkeert.",
-   "body": "Het gaat om de tweede fase van een breder plan met de door het leger gesteunde regering van Myanmar. In september werden al 1.476 mensen teruggestuurd, onder wie kinderen. Die reisden toen op Myanmarese marineschepen naar huis. Volgens de zakelijke berichtgeving komt de nieuwe operatie, waar ook 33 kinderen bij zitten, boven de helft van de afspraak om 5.000 migranten uit detentie terug te sturen.\n\nGetuigen zagen maandagochtend meer dan twintig bussen onder begeleiding van beveiligingsvoertuigen aankomen op de marinebasis in Lumut, in de staat Perak. Een medewerker van het Maleisische ministerie van Binnenlandse Zaken had vrijdag gezegd dat 1.450 mensen uit de immigratiedepots terug moesten naar Myanmar. Wie er precies in de bussen zat, was maandag niet duidelijk.\n\nPremier Anwar Ibrahim zei in november dat de regering deze maand ongeveer 6.500 mensen wil terugsturen.\n\nHet ministerie benadrukt dat er geen houders van een vluchtelingenkaart of asielzoekers bij zitten. Het gaat alleen om Myanmarezen die hun straf voor immigratieovertredingen hebben uitgezeten. Volgens het ministerie gaan alleen mensen terug die daar zelf voor kiezen. Maleisische autoriteiten zeggen dat controles de vrijwilligheid moeten waarborgen. Ze willen met de operatie ook de drukte en de kosten in de detentiecentra verlagen.\n\nMensenrechtenorganisaties twijfelen aan die aanpak. Human Rights Watch sprak vorige week tien mensen die in september waren teruggestuurd. Sommigen kregen volgens de organisatie niet de kans om uitzetting te weigeren. De organisatie wil dat de vluchtelingenorganisatie van de VN, UNHCR, mensen uit Myanmar eerst mag screenen. Ook moet de regering openbaar maken hoe zij bepaalt of een terugkeer vrijwillig is. Activisten stellen vragen bij de betrouwbaarheid van de screening en bij het vermogen van Maleisië om mensen te herkennen die gevaar lopen op vervolging.\n\nDe uitzettingen volgen minder dan een maand nadat het hoogste VN-gerechtshof oordeelde dat het optreden van het Myanmarese leger tegen de Rohingya in 2017 neerkwam op genocide. Maleisië, een land met een moslimmeerderheid, gold lang als veilige haven voor mensen die het geweld in Myanmar ontvluchtten, vooral Rohingya. Het land raakt steeds meer geïrriteerd door de aanwezigheid van Myanmarese vluchtelingen. De regering noemt de opvang een financiële last en een risico voor de veiligheid.\n\nUNHCR kondigde vorige maand aan te stoppen met het registreren van vluchtelingen in Maleisië, omdat de regering een eigen systeem voor asielzoekers opzet.",
-   "published_at": "2026-12-07T04:32:35+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2129796188941472043"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129876377599918254"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8683.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/spotlight/immigration/malaysia-sends-more-myanmar-nationals-home",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-07T10:13:03.655864+00:00"
-  },
-  {
-   "id": "c8602",
-   "headline": "Indonesië evacueert honderden Papoea's na rellen met 64 doden",
-   "rubriek": "Buitenland",
-   "lead": "Indonesië evacueert honderden mensen uit steden in Papoea na rellen waarbij 64 doden zijn gevallen. De onrust begon met een dodelijke aanval op een studentenverblijf in Kendari.",
-   "body": "Het geweld laaide op na een aanval vorige week op een universiteitsverblijf in Kendari, bedoeld voor studenten uit Papoea. Die aanval veroorzaakte woede. Nepnieuws die het dodental te hoog voorstelde, wakkerde die woede verder aan. Daarna braken in meerdere steden rellen uit.\n\nDe Indonesische autoriteiten halen nu honderden mensen weg uit steden in Papoea. Het dodental van de rellen staat op 64.\n\nOver de omvang van de onrust bestaan ook andere cijfers. Bij de botsingen tussen inheemse Papoea's en inwoners die geen Papoea zijn, vielen vorige week minstens 62 doden en 69 gewonden. Zo'n 11.000 mensen moesten hun huis verlaten. De autoriteiten wijten het geweld aan online desinformatie.\n\nAnalisten wijzen op diepere spanningen. Volgens hen zit de kern in het streven van president Prabowo naar voedsel- en energiezekerheid in het land. Grootschalige landbouwprojecten en de betrokkenheid van het leger bij de uitvoering ervan kunnen de inheemse bevolking volgens die waarnemers verder van de overheid vervreemden.",
-   "published_at": "2026-12-07T04:32:16+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2129844661984317554"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129796107685564680"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8602.jpg",
-    "credit": "AFP News Agency",
-    "credit_url": "https://x.com/AFP/status/2129844661984317554",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-07T09:30:04.541915+00:00"
-  },
-  {
-   "id": "c8643",
-   "headline": "Chinese COMAC sluit binnenlandse deals voor 210 C919-toestellen op luchtvaartbeurs",
-   "rubriek": "Economie",
-   "lead": "Het Chinese staatsvliegtuigbouwer COMAC heeft op de luchtvaartbeurs in Zhuhai vaste bestellingen binnengehaald voor 210 C919-straalvliegtuigen. De orders komen van Chinese luchtvaartmaatschappijen en binnenlandse leasebedrijven.",
-   "body": "Naast de C919 bestelden klanten ook 10 regionale C909-toestellen vast. Voor nog eens 30 C909's tekende een klant een voorlopige order. COMAC maakte de financiële voorwaarden niet bekend. Op de vorige beurs in Zhuhai, in 2024, meldde het bedrijf op één dag 130 bestellingen. Nu ligt het aantal bijna twee keer zo hoog.\n\nDe grootste order kwam van SPDB Financial Leasing, de leasetak van Shanghai Pudong Development Bank, voor 100 C919's. Volgens COMAC is dit het eerste Chinese financiële leasebedrijf dat zo'n overeenkomst tekent. BOC Financial Leasing, de leasetak van Bank of China, bestelde 50 C919's en 10 C909's. Het is de eerste order van dat bedrijf voor in China gebouwde passagiersvliegtuigen.\n\nAir China en Sichuan Airlines namen elk 20 C919's af. Het gaat om een variant voor hooggelegen routes. Donghai Group, moederbedrijf van Greater Bay Airlines en Donghai Airlines, bestelde 20 toestellen om zijn vloot in de Greater Bay Area in Zuid-China uit te breiden. De C919 biedt plek aan maximaal 192 passagiers, afhankelijk van de indeling. Huaxia Airlines tekende een intentieverklaring om 30 opties uit een raamovereenkomst uit 2020 om te zetten in vaste C909-orders.\n\nCOMAC presenteerde ook een marktvoorspelling voor 2026 tot 2045. Het bedrijf verwacht dat China in die periode 9.706 nieuwe passagiersvliegtuigen krijgt, waaronder 7.300 smalrompvliegtuigen en 1.650 breedrompvliegtuigen. De Chinese passagiersvloot groeit volgens COMAC naar 10.306 toestellen in 2045, goed voor 20 procent van de wereldvloot. Het verkeer groeit met 5,8 procent per jaar. Boeing en Airbus rekenen op ongeveer 9.000 nieuwe toestellen in China tot 2045.\n\nCOMAC wil een alternatief worden voor het duopolie van Airbus en Boeing, maar leunt sterk op Chinese maatschappijen en kleinere luchtvaartmaatschappijen in Zuidoost-Azië, onder meer in Cambodja, Brunei, Laos, Vietnam en Indonesië. Westerse toezichthouders hebben de toestellen nog niet gecertificeerd.\n\nDe productie loopt achter. Volgens luchtvaartdataleverancier Cirium verwachtten de drie grote Chinese staatsmaatschappijen dit jaar 33 leveringen van de C919, maar kregen ze er tot nu toe 12. Amerikaanse exportbeperkingen op de LEAP-1C-motoren van CFM International spelen daarbij mee. Vorig jaar leverde COMAC 16 toestellen af, tegen een oorspronkelijke doelstelling van 75.",
-   "published_at": "2026-12-07T04:28:51+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2129849324058132888"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129800094136619491"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129797218047848555"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129795246527783122"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8643.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/business/aerospace-defense-industries/china-s-comac-strikes-domestic-deals-for-210-c919-jets-at-air-show",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-07T09:30:22.410636+00:00"
-  },
-  {
-   "id": "c8615",
-   "headline": "Mercedes-akkoord schort 35-urenweek op als blauwdruk voor Duitse industrie",
-   "rubriek": "Economie",
-   "lead": "Medewerkers van Mercedes-Benz gaan 2,5 uur per week extra werken zonder extra loon. In ruil investeert het concern meer dan 7 miljard euro in zijn Duitse fabrieken. Daarmee verdwijnt de 35-urenweek.",
-   "body": "Het personeel van Mercedes-Benz Group stemde maandag in met een akkoord dat de Duitse fabrieken moet behoeden voor sluiting. De werknemers werken 2,5 uur per week onbetaald extra. Daarmee verdwijnt de 35-urenweek, al decennia een standaard in de Duitse industrie. De afspraken gelden tot en met 31 december 2031.\n\nMercedes maakte het akkoord zaterdag bekend. Het bedrijf sloot de deal met vakbond IG Metall en vertegenwoordigers van de ondernemingsraad. Het concern investeert meer dan 7 miljard euro in zijn Duitse assemblagefabrieken en onderdelenfabrieken om die locaties voor de toekomst veilig te stellen. Het gaat om een voorlopig akkoord, dat in het weekend tot stand kwam na maanden van harde onderhandelingen.\n\n\"Na zeer intensieve onderhandelingen hebben we een belangrijke stap gezet om banen in Duitsland veilig te stellen\", zegt Britta Seeger, lid van de directie van Mercedes-Benz Group. Volgens haar is het resultaat een compromis dat veel van alle betrokkenen vraagt. \"De economische uitdagingen blijven groot. Dit pakket is het absolute minimum om investeringen in onze Duitse vestigingen mogelijk te maken.\"\n\nOok IG Metall noemt de gesprekken zwaar. Hoofdonderhandelaar Barbara Resch, districtsmanager van IG Metall Baden-Württemberg, zegt dat het om meer gaat dan concurrentiekracht. Het draait volgens haar om de toekomst van de Mercedes-vestigingen in Duitsland, om zekere banen en om de vooruitzichten van de mensen die elke dag bijdragen aan het succes van het bedrijf.\n\nDe Duitse autosector zit midden in een herstructurering, met veel banenverlies, fabriekssluitingen en stevige concurrentie wereldwijd. Het aandeel Mercedes steeg maandag 0,6 procent, dat van Volkswagen 1 procent. Beide bedrijven staan dit jaar meer dan 33 procent lager.\n\nEconomen zien het akkoord als mogelijke blauwdruk om de investeringen in de noodlijdende Duitse industrie nieuw leven in te blazen. Ook Volkswagen kan er baat bij hebben. Dat bedrijf onderhandelt met IG Metall over een grote reorganisatie, waarvan volgens berichten 100.000 ontslagen en de sluiting van enkele Duitse fabrieken deel uitmaken.\n\nRico Luman, sectoreconoom bij ING, denkt dat de Mercedes-deal Volkswagen kan helpen tot een eigen akkoord te komen. Toch is hij sceptisch over een vergelijkbare afspraak. Het verschil zit volgens hem in de omvang en aard van de reorganisatie en de ontslagen. \"Ik verwacht niet dat VW-medewerkers onder het huidige reorganisatieplan een soortgelijke deal accepteren\", zegt hij. Wel lijken vakbonden gezien de urgentie meer pijn te accepteren, en dat kan ruimte bieden om de huidige deal aan te passen.",
-   "published_at": "2026-12-07T04:14:42+00:00",
-   "sources": [
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2129791687408898280"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129847078247346604"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2129871298197082481"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129926918426288187"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8615.jpg",
-    "credit": "Financial Times",
-    "credit_url": "https://x.com/FT/status/2129871298197082481",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-07T13:38:33.607195+00:00"
   }
  ]
 }
