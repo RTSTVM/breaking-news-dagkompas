@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-11T11:51:37.283344+00:00",
+ "generated": "2026-12-11T12:07:11.002396+00:00",
  "news": [
+  {
+   "id": "c12999",
+   "headline_nl": "Van Dijk trainde niet met Liverpool; Gravenberch mist duel met Leeds",
+   "summary_nl": "Trainer Iraola meldt dat Virgil van Dijk knieklachten heeft en gisteren niet heeft getraind. Ryan Gravenberch is niet beschikbaar voor het duel met Leeds morgen.",
+   "rubriek": "Sport",
+   "score": 4.2,
+   "verified_at": "2026-12-11T12:07:11.002396+00:00",
+   "posted_at": "2026-12-11T11:32:59+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2131351536781468005"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131353664141017346"
+    }
+   ]
+  },
   {
    "id": "c12966",
    "headline_nl": "EU-Raad akkoord over nieuwe tabaksbelastingregels",
@@ -354,6 +373,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2131294095255457811"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131355830893023425"
     }
    ]
   },
@@ -3409,29 +3432,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131000271111164023"
-    }
-   ]
-  },
-  {
-   "id": "c11877",
-   "headline_nl": "Marleen de Rooy reageert op overlijden van collega Jeroen Overbeek",
-   "summary_nl": "Presentatrice Marleen de Rooy staat stil bij het overlijden van haar collega Jeroen Overbeek. Ze omschrijft hem als een typische, bijzondere persoonlijkheid.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.6,
-   "verified_at": "2026-12-10T12:33:06.639648+00:00",
-   "posted_at": "2026-12-10T08:47:29+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130947497942012047"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130993589182214562"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130999401917079599"
     }
    ]
   }
