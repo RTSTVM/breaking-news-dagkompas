@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-11T18:39:25.906282+00:00",
+ "generated": "2026-12-11T18:54:26.719640+00:00",
  "news": [
+  {
+   "id": "c13386",
+   "headline_nl": "Hugo Lloris stopt als profvoetballer op 39-jarige leeftijd",
+   "summary_nl": "Oud-keeper Hugo Lloris heeft aangekondigd te stoppen met professioneel voetbal. De Fransman werd in 2018 wereldkampioen met Frankrijk.",
+   "rubriek": "Sport",
+   "score": 5.0,
+   "verified_at": "2026-12-11T18:54:26.719640+00:00",
+   "posted_at": "2026-12-11T18:24:26+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131455658293879053"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2131455424259870976"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2131455080981492059"
+    }
+   ]
+  },
+  {
+   "id": "c13372",
+   "headline_nl": "Limburg wijst overnamebod Schiphol op Maastricht Airport af",
+   "summary_nl": "De provincie Limburg heeft het overnamebod van Schiphol op het noodlijdende Maastricht Airport afgewezen. Het vliegveld kampt al langer met financiële problemen.",
+   "rubriek": "Binnenland",
+   "score": 5.55,
+   "verified_at": "2026-12-11T18:54:26.719640+00:00",
+   "posted_at": "2026-12-11T18:21:15+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131454278141133280"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2131455010764443684"
+    }
+   ]
+  },
   {
    "id": "c13351",
    "headline_nl": "Netflix wint streamingrechten WK voetbal tot 2034 van Fox voor bijna 4 miljard dollar",
@@ -30,8 +72,8 @@
   },
   {
    "id": "c13318",
-   "headline_nl": "Trump: Poetin stemt in met feestdagen-staakt-het-vuren in Oekraïne",
-   "summary_nl": "Na een telefoongesprek met Poetin zegt Trump dat Rusland instemt met een staakt-het-vuren van 31 december tot 2 januari en van 6 tot 8 januari. Het Kyiv Independent wijst erop dat Rusland eerdere wapenstilstanden al heeft geschonden.",
+   "headline_nl": "Poetin roept eenzijdig kerst- en jaarwisselingsstaakt-het-vuren uit in Oekraïne",
+   "summary_nl": "Rusland heeft eenzijdig een staakt-het-vuren uitgeroepen voor de jaarwisseling en Kerst. Eerdere afspraken over wapenstilstanden zijn volgens berichtgeving door Rusland geschonden.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-11T17:37:03.411071+00:00",
@@ -144,6 +186,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131437822900863117"
+    }
+   ]
+  },
+  {
+   "id": "c13261",
+   "headline_nl": "Anthropic-medeoprichter Tom Brown schenkt aandelen aan bijna 20 miljoen kinderen",
+   "summary_nl": "Anthropic-medeoprichter Tom Brown doneert aandelen aan bijna twintig miljoen kinderen via de Trump Accounts. Het gaat om een grote filantropische schenking in het kader van dat programma.",
+   "rubriek": "Economie",
+   "score": 3.35,
+   "verified_at": "2026-12-11T18:54:26.719640+00:00",
+   "posted_at": "2026-12-11T16:08:48+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131420948456698187"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2131458768521015415"
     }
    ]
   },
@@ -264,8 +325,8 @@
   },
   {
    "id": "c13182",
-   "headline_nl": "VS-Senaat behandelt financieringswet vlak voor shutdown-deadline",
-   "summary_nl": "De Amerikaanse Senaat gaat stemmen over een financieringswet voor de overheid, uren voor de deadline die een shutdown kan veroorzaken. Volgens Congresleden is er weinig tijd over voor het afronden van het werk.",
+   "headline_nl": "Amerikaanse Senaat stemt voor tijdelijke financieringswet; shutdown lijkt af te wenden",
+   "summary_nl": "De Amerikaanse Senaat heeft een beperkte tijdelijke begrotingswet aangenomen om de overheid open te houden vlak voor de deadline van middernacht. Daarmee lijkt een gedeeltelijke sluiting van de overheid steeds minder waarschijnlijk.",
    "rubriek": "Buitenland",
    "score": 6.3,
    "verified_at": "2026-12-11T15:00:00.810889+00:00",
@@ -278,6 +339,14 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2131399348042846269"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131455830520172814"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131455230860509519"
     }
    ]
   },
@@ -3383,83 +3452,6 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2131126653120319933"
-    }
-   ]
-  },
-  {
-   "id": "c12295",
-   "headline_nl": "Trailer en premieredatum voor tweede seizoen 'A Knight of the Seven Kingdoms'",
-   "summary_nl": "De trailer en premieperiode van het tweede seizoen van 'A Knight of the Seven Kingdoms' zijn bekendgemaakt. De première staat gepland voor februari.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-10T16:43:37.178858+00:00",
-   "posted_at": "2026-12-10T16:14:40+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2131060879835984203"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2131060034964725766"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131070312221655299"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131074442096947344"
-    }
-   ]
-  },
-  {
-   "id": "c12289",
-   "headline_nl": "Rijke New Yorkers kunnen onder Mamdani-plan bijna 55 procent belasting betalen",
-   "summary_nl": "Onder het belastingplan van burgemeester Mamdani zouden rijke New Yorkers een belastingtarief van bijna 55 procent kunnen krijgen. CNBC analyseert het plan.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-10T17:15:27.611497+00:00",
-   "posted_at": "2026-12-10T16:14:21+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131059957113987564"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131071516548755675"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131072710713237843"
-    }
-   ]
-  },
-  {
-   "id": "c12248",
-   "headline_nl": "Netanyahu spreekt in Knesset; Gezamenlijke Lijst verlaat zaal uit protest",
-   "summary_nl": "Premier Netanyahu is begonnen met zijn toespraak in de Knesset. Leden van de Gezamenlijke Lijst verlieten de zaal in protest.",
-   "rubriek": "Buitenland",
-   "score": 5.85,
-   "verified_at": "2026-12-10T18:33:39.808288+00:00",
-   "posted_at": "2026-12-10T16:09:35+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2131058756582846598"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2131076388048269745"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2131082443922837974"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2131090435917418722"
     }
    ]
   }
