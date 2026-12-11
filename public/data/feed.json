@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-11T20:58:27.701740+00:00",
+ "generated": "2026-12-11T21:13:33.069853+00:00",
  "news": [
+  {
+   "id": "c13451",
+   "headline_nl": "Fusie Nexstar en Tegna blijft on hold na uitspraak Amerikaans appelhof",
+   "summary_nl": "Een Amerikaans appelhof weigerde het verbod op de fusie van mediabedrijven Nexstar en Tegna te beperken. De overname blijft daardoor opgeschort.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-11T21:13:33.069853+00:00",
+   "posted_at": "2026-12-11T20:32:15+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131487248776589648"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131493878264139779"
+    }
+   ]
+  },
   {
    "id": "c13419",
    "headline_nl": "Trump en Zelensky spreken 50 minuten telefonisch over oorlog in Oekraïne",
@@ -531,6 +550,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2131433684079174110"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131492999582318753"
     }
    ]
   },
@@ -1155,6 +1178,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2131357102295924849"
+    }
+   ]
+  },
+  {
+   "id": "c12948",
+   "headline_nl": "GTA VI wint acht prijzen bij The Game Awards, waaronder Game of the Year",
+   "summary_nl": "GTA VI domineerde de uitreiking van The Game Awards met acht prijzen, waaronder Game of the Year. Lucia uit het spel won ook een acteerprijs.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-11T21:13:33.069853+00:00",
+   "posted_at": "2026-12-11T10:22:21+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131333760108970063"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131492983790776665"
     }
    ]
   },
@@ -2168,8 +2210,8 @@
   },
   {
    "id": "c12641",
-   "headline_nl": "Iran roept opnieuw vrije dag uit om energieverbruik te beperken",
-   "summary_nl": "Iran heeft voor de tweede keer in vijf dagen een extra vrije dag uitgeroepen, nu voor zaterdag. Het land moet het energieverbruik volgens de regering met 20 procent terugbrengen.",
+   "headline_nl": "Iran verlengt landelijke sluiting om brandstof te sparen tijdens kou-golf",
+   "summary_nl": "Iran heeft de landelijke sluiting verlengd om brandstof te sparen, terwijl de oorlog de tekorten verergert in een kou-golf. Eerder had het land al een vrije dag uitgeroepen om het energieverbruik te beperken.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-11T10:03:24.339575+00:00",
@@ -3402,48 +3444,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131120160698224837"
-    }
-   ]
-  },
-  {
-   "id": "c12305",
-   "headline_nl": "NYSE zet tokenized aandelen op via Clear Street; lancering vóór jaareinde gepland",
-   "summary_nl": "Clear Street is aangewezen als clearingbroker voor een tokenized aandelenplatform gelieerd aan de NYSE. Het platform moet met 24/7-afwikkeling starten vóór het eind van het jaar, mits regelgevende goedkeuring.",
-   "rubriek": "Economie",
-   "score": 4.95,
-   "verified_at": "2026-12-10T17:15:27.611497+00:00",
-   "posted_at": "2026-12-10T16:40:00+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2131066410445025501"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2131070862321164333"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131123043703431578"
-    }
-   ]
-  },
-  {
-   "id": "c12311",
-   "headline_nl": "Levi Rigters wil revanche na MMA-debuut tegen Britse tegenstander",
-   "summary_nl": "Na een succesvol MMA-debuut krijgt Levi Rigters te maken met een Brit die revanche wil. Het duel is nog niet gedateerd.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-10T17:15:27.611497+00:00",
-   "posted_at": "2026-12-10T16:37:52+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2131065874224124256"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2131071724292554808"
     }
    ]
   }
