@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:43:47.504031+00:00",
+ "generated": "2026-12-11T07:59:14.308654+00:00",
  "news": [
   {
    "id": "c12811",
@@ -17,6 +17,44 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2131291123239014633"
+    }
+   ]
+  },
+  {
+   "id": "c12793",
+   "headline_nl": "Amerikaanse beurzen lager door zorgen over inflatie en AI-sector",
+   "summary_nl": "Wall Street staat in het rood door zorgen over de inflatie en de AI-sector. Beleggers reageren nerveus op de aandelenmarkt.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-11T07:59:14.308654+00:00",
+   "posted_at": "2026-12-11T07:00:09+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2131282877211938933"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131294095255457811"
+    }
+   ]
+  },
+  {
+   "id": "c12789",
+   "headline_nl": "Schaatscoach Bjarne Rykkje blijft in Noorwegen ondanks aanbiedingen in Nederland",
+   "summary_nl": "Schaatscoach Bjarne Rykkje kon in heel Nederland aan de slag, maar kiest ervoor in Noorwegen te blijven. Hij vindt het 'zonde' om dat weg te gooien.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-11T07:59:14.308654+00:00",
+   "posted_at": "2026-12-11T06:43:09+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2131278595528003728"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131291580459897113"
     }
    ]
   },
@@ -3358,52 +3396,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131163310863073378"
-    }
-   ]
-  },
-  {
-   "id": "c11664",
-   "headline_nl": "Goudprijs daalt door zorgen over inflatie",
-   "summary_nl": "De goudprijs is gedaald vanwege zorgen over inflatie. Beleggers reageren daarmee op het recente Fed-besluit en de verwachtingen voor de rente.",
-   "rubriek": "Economie",
-   "score": 4.35,
-   "verified_at": "2026-12-10T14:22:36.276615+00:00",
-   "posted_at": "2026-12-10T02:55:44+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2130858978535989593"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2131028339183820945"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2131034933116428586"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2131039546087207361"
-    }
-   ]
-  },
-  {
-   "id": "c11659",
-   "headline_nl": "Khanna en Massie willen opnieuw Trumps oorlogsbevoegdheden beperken",
-   "summary_nl": "Congresleden Ro Khanna en Thomas Massie zetten een nieuwe stap om de oorlogsbevoegdheden van president Trump in te perken. Minister Rubio stelt dat er momenteel geen grote gevechtsoperaties aan de gang zijn.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-10T14:22:36.276615+00:00",
-   "posted_at": "2026-12-10T02:41:25+00:00",
-   "sources": [
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2130855374379000141"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2131027437861425399"
     }
    ]
   }
