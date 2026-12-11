@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-11T05:54:56.165665+00:00",
+ "generated": "2026-12-11T06:10:35.727346+00:00",
  "news": [
+  {
+   "id": "c12749",
+   "headline_nl": "Ruim 20.000 mensen in Overijssel zonder stroom door brand in hoogspanningsstation",
+   "summary_nl": "Een brand in een hoogspanningsstation heeft ruim 20.000 huishoudens en bedrijven in Overijssel zonder stroom gelaten. Netbeheerder en hulpdiensten werken aan herstel.",
+   "rubriek": "Binnenland",
+   "score": 6.7,
+   "verified_at": "2026-12-11T06:10:35.727346+00:00",
+   "posted_at": "2026-12-11T05:28:32+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131259817994195030"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131266407992012835"
+    }
+   ]
+  },
   {
    "id": "c12715",
    "headline_nl": "Tijdperk Netanyahu komt ten einde met felle kritiek en genocideaanklacht",
@@ -844,6 +863,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2131118336335544355"
+    }
+   ]
+  },
+  {
+   "id": "c12418",
+   "headline_nl": "Russische raketaanvallen op Kyiv: meerdere doden en infrastructuur geraakt",
+   "summary_nl": "Bij nieuwe aanvallen met Russische ballistische raketten op Kyiv en de omgeving zijn meerdere doden gevallen. Een infrastructuurfaciliteit werd geraakt.",
+   "rubriek": "Buitenland",
+   "score": 7.45,
+   "verified_at": "2026-12-11T06:10:35.727346+00:00",
+   "posted_at": "2026-12-10T18:59:36+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2131101543021641808"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131264075673772306"
     }
    ]
   },
@@ -3398,52 +3436,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2130976003056889988"
-    }
-   ]
-  },
-  {
-   "id": "c11580",
-   "headline_nl": "Robert Pattinson reageert op zijn James Bond-rol: 'Het gaat mijn voorstellingsvermogen te boven'",
-   "summary_nl": "Acteur Robert Pattinson heeft in een interview gereageerd op zijn rol als nieuwe James Bond. Hij zegt dat de rol voor hem bijna onvoorstelbaar is.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.0,
-   "verified_at": "2026-12-10T08:38:44.773236+00:00",
-   "posted_at": "2026-12-09T23:07:37+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130801570342404182"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130817274118537528"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130937387450605638"
-    }
-   ]
-  },
-  {
-   "id": "c11579",
-   "headline_nl": "Australië legt TikTok boete op van 240.000 dollar onder minimumleeftijdwet",
-   "summary_nl": "De Australische toezichthouder heeft TikTok een boete van 240.000 dollar opgelegd onder de nieuwe wet voor een minimumleeftijd op sociale media. Het is een van de eerste handhavingsmaatregelen onder deze wet.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-10T00:25:35.718613+00:00",
-   "posted_at": "2026-12-09T23:00:14+00:00",
-   "sources": [
-    {
-     "name": "SBS News",
-     "url": "https://x.com/SBSNews/status/2130799713989320769"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130815843630301455"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130834812533641271"
     }
    ]
   }
