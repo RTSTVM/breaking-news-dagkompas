@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-11T11:05:29.430872+00:00",
+ "generated": "2026-12-11T11:20:57.365599+00:00",
  "news": [
+  {
+   "id": "c12966",
+   "headline_nl": "EU-Raad akkoord over nieuwe tabaksbelastingregels",
+   "summary_nl": "De EU-Raad heeft ingestemd met nieuwe regels voor tabaksaccijnzen, die ook nieuwe nicotineproducten en illegale handel aanpakken. Het doel is een tabaksvrije generatie in 2040.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-11T11:20:57.365599+00:00",
+   "posted_at": "2026-12-11T11:02:21+00:00",
+   "sources": [
+    {
+     "name": "EU Council",
+     "url": "https://x.com/EUCouncil/status/2131343828808556916"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131348054615740738"
+    }
+   ]
+  },
   {
    "id": "c12922",
    "headline_nl": "Maresca blikt terug op vertrek bij Chelsea en start bij Man City",
@@ -121,6 +140,25 @@
     {
      "name": "International Energy Agency",
      "url": "https://x.com/IEA/status/2131322480052650474"
+    }
+   ]
+  },
+  {
+   "id": "c12891",
+   "headline_nl": "Amerikaanse staatsobligaties stijgen door dalende techaandelen",
+   "summary_nl": "De Amerikaanse staatsobligaties gaan voor de derde dag op rij omhoog, omdat verliezen bij technologiefondsen de vraag naar veilige beleggingen aanwakkeren. Beleggers zoeken bescherming tegen onzekerheid op de aandelenmarkt.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-11T11:20:57.365599+00:00",
+   "posted_at": "2026-12-11T09:00:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131313073164066979"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131346529793241264"
     }
    ]
   },
@@ -516,8 +554,8 @@
   },
   {
    "id": "c12669",
-   "headline_nl": "Overheid onderzoekt datalek dat paspoorten van royals en ex-premiers lijkt bloot te leggen",
-   "summary_nl": "De Britse overheid onderzoekt een datalek waarbij paspoortgegevens van leden van het koningshuis en voormalige premiers zichtbaar lijken te zijn geworden. Het onderzoek loopt nog en de omvang van het lek is onduidelijk.",
+   "headline_nl": "Hacker zegt paspoortgegevens royals, politici en CEO's uit zes landen te hebben ingezien",
+   "summary_nl": "Een Amerikaanse hacker zegt zich toegang te hebben verschaft tot online immigratiesystemen van Nigeria en vijf andere landen. Hij zou paspoortgegevens en visumaanvragen van politici, royals en CEO's hebben ingezien, en de overheid onderzoekt het datalek.",
    "rubriek": "Buitenland",
    "score": 6.05,
    "verified_at": "2026-12-11T10:34:32.243556+00:00",
@@ -534,6 +572,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131333183169794292"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131346269960372399"
     }
    ]
   },
@@ -3390,48 +3432,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2130951260287176848"
-    }
-   ]
-  },
-  {
-   "id": "c11807",
-   "headline_nl": "Amerikaanse staatsrente stijgt na havikachtige koers van de Fed",
-   "summary_nl": "De rente op Amerikaanse staatsobligaties loopt op nu beleggers de havikachtige koerswijziging van de Fed verwerken. Het signaal kan ook invloed hebben op andere financiële markten.",
-   "rubriek": "Economie",
-   "score": 4.8,
-   "verified_at": "2026-12-10T09:56:41.414090+00:00",
-   "posted_at": "2026-12-10T07:13:54+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2130923947084451929"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130961332434272448"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131002254555512926"
-    }
-   ]
-  },
-  {
-   "id": "c11800",
-   "headline_nl": "Nipah-virus in Telangana: vijf doden en bijna 700 mensen in quarantaine",
-   "summary_nl": "In de Indiase deelstaat Telangana zijn vijf doden door het Nipah-virus gemeld en worden bijna 700 mensen in quarantaine gehouden. Autoriteiten vermoeden dat de verkoop van toddy, een palmwijn, de besmettingen veroorzaakt en hebben die verkoop verboden.",
-   "rubriek": "Buitenland",
-   "score": 4.8,
-   "verified_at": "2026-12-10T10:12:20.832262+00:00",
-   "posted_at": "2026-12-10T07:11:43+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130923399400604136"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130965759928967403"
     }
    ]
   }
