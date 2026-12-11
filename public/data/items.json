@@ -1,4 +1,56 @@
 {
  "date": "2026-12-11",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c12711",
+   "headline_nl": "Thaise premier Anutin overleeft motie van wantrouwen over corruptie",
+   "summary_nl": "Het Thaise parlement heeft premier Anutin gesteund in een motie van wantrouwen die verband hield met corruptieverwijten. Hij blijft daarmee aan de macht.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "chosen_at": "2026-12-11T09:01:28.957253+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131246434817339566",
+     "posted_at": "2026-12-11T04:35:21+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131279080376942643",
+     "posted_at": "2026-12-11T06:45:04+00:00"
+    }
+   ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c12861",
+   "headline_nl": "Indonesië kiest Prabowo-bondgenoot Amran als nieuwe vicepresident",
+   "summary_nl": "Amran, een bondgenoot van president Prabowo Subianto, wordt volgens SCMP gekozen als nieuwe vicepresident. De benoeming past in een herschikking van de macht in de Indonesische regering.",
+   "rubriek": "Buitenland",
+   "score": 6.05,
+   "chosen_at": "2026-12-11T09:01:28.957253+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131300885225676827",
+     "posted_at": "2026-12-11T08:11:43+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131301733888381084",
+     "posted_at": "2026-12-11T08:15:05+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2131305691415450070",
+     "posted_at": "2026-12-11T08:30:49+00:00"
+    }
+   ]
+  }
+ ]
 }
