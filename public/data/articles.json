@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:34:07.222146+00:00",
+ "generated": "2026-12-11T10:39:57.239593+00:00",
  "articles": [
   {
    "id": "c12922",
@@ -156,6 +156,42 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T09:37:15.207695+00:00"
+  },
+  {
+   "id": "c12875",
+   "headline": "Grote brand op bedrijventerrein Alkmaar, N242 afgesloten en NL-alert verstuurd",
+   "rubriek": "Binnenland",
+   "lead": "Op een bedrijventerrein in Alkmaar woedt een grote, uitslaande brand. De N242 is volledig afgesloten en er is een NL-alert verstuurd.",
+   "body": "Bij een bedrijf in Alkmaar is vrijdagochtend een grote brand uitgebroken. De vlammen slaan uit het pand, dat volledig in lichterlaaie staat. Het gaat om een bedrijfspand op een bedrijventerrein in de stad.\n\nDe N242 is volledig afgesloten. De reden is de rook die bij de brand vrijkomt. Automobilisten moeten rekening houden met hinder in de omgeving.\n\nDe autoriteiten verstuurden een NL-alert naar mensen in de buurt van de brand. Omwonenden wordt gevraagd binnen te blijven.\n\nOp beelden is te zien hoe het bedrijfspand in brand staat en hoe de rook door de lucht trekt.",
+   "published_at": "2026-12-11T08:35:27+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131307649291387027"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131306860380598575"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131310911272956299"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131333769139310859"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12875.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/333111/video/bedrijfspand-in-alkmaar-in-lichterlaaie-n242-afgesloten-vanwege-rook.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T10:39:20.313439+00:00"
   },
   {
    "id": "c12861",
@@ -498,6 +534,34 @@
    "written_at": "2026-12-11T06:45:37.031358+00:00"
   },
   {
+   "id": "c12757",
+   "headline": "Ledger waarschuwt: Taproot-bitcoin mogelijk gecompromitteerd bij oude app",
+   "rubriek": "Tech",
+   "lead": "Ledger waarschuwt gebruikers die bitcoin hebben verstuurd vanaf Taproot-adressen met een Bitcoin-app ouder dan versie 2.6.0. Zij moeten hun hele account als mogelijk gecompromitteerd zien en hun geld direct verplaatsen.",
+   "body": "Ledger zegt dat in sommige oudere versies van de Bitcoin-app een mogelijke route voor misbruik zat bij het ondertekenen van Taproot-transacties (adressen die beginnen met bc1p). Versie 2.6.0, uitgebracht op 12 november, sloot die route. Gebruikers moeten eerst updaten en daarna hun geld verplaatsen, bij voorkeur naar een nieuwe herstelzin die op het geüpdatete apparaat is aangemaakt. Het kan ook naar een ander account of een Native SegWit-adres (bc1q). Het volgende adres in hetzelfde Taproot-account is volgens Ledger niet genoeg.\n\nHerstelzinnen zijn volgens Ledger niet getroffen. Ook Native SegWit-, nested SegWit- en legacy-adressen lopen geen risico, net als Taproot-accounts die alleen bitcoin hebben ontvangen. Eigenaren van de oudere Ledger Nano S moeten hun Taproot-geld meteen naar een Native SegWit-account zetten, met een fee die hoog genoeg is voor snelle bevestiging, en Taproot op dat account niet meer gebruiken. Ledger benadrukt dat het nooit belt, stuurt of vraagt om de 24 woorden van de herstelzin.\n\nDe waarschuwing begon bij Robert Clarke, medeoprichter van Satflow en de quantum-veilige coin Qbit. Hij zegt dat hij de afgelopen dagen mensen hielp van wie Taproot-adressen waren leeggehaald. Volgens hem werd steeds alleen het Taproot-adres geplunderd, terwijl andere adressen van dezelfde herstelzin ongemoeid bleven. Clarke noemt dit zijn eigen onafhankelijke analyse en stuurde technische details en bewijs naar het securityteam van Ledger.\n\nGalaxy Research telde tussen 1 en 10 december 22 Taproot-adressen die zijn leeggehaald op een manier die past bij de meldingen. Ze hadden elk minstens 61 inputs ondertekend en bevatten samen ongeveer 1,1 bitcoin. Dat geld is sindsdien niet bewogen. Wie de adressen leeghaalde, blijkt volgens Galaxy niet uit de data.\n\nGalaxy denkt dat de kwetsbaarheid speelt bij Taproot-adressen die ongeveer 55 of meer inputs hebben ondertekend. Het telde ongeveer 52.000 van zulke adressen met samen 1.211 bitcoin, 0,006 procent van alle bitcoin en ruim 58 miljoen dollar. Exchanges, bridges en andere diensten zijn daarbij niet meegeteld. Die telling omvat adressen die met welk apparaat of welke software dan ook zijn ondertekend.\n\nVolgens Galaxy gaat het vrijwel zeker om iets specifieks aan de Bitcoin-app van Ledger en niet om een fout in Taproot of in Bitcoin zelf. Ledger paste in versie 2.6.0 aan hoe de app de nonces voor Taproot-handtekeningen genereert, de eenmalige willekeurige waarden in elke handtekening. Dat gebeurt nu volgens de methode die de Taproot-specificatie zelf aanbeveelt. Galaxy zegt dat er geen andere ondertekenaar in verband is gebracht met het probleem. Clarke wil zijn technische uitleg publiceren zodra mensen de tijd hebben gehad hun geld te verplaatsen.",
+   "published_at": "2026-12-11T05:54:09+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131329200535597487"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2131332398331654423"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12757.jpg",
+    "credit": "Decrypt",
+    "credit_url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw?utm_source=twitter&utm_medium=social&utm_campaign=auto",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T10:39:36.305906+00:00"
+  },
+  {
    "id": "c12749",
    "headline": "Ruim 20.000 mensen in Overijssel zonder stroom door brand in hoogspanningsstation",
    "rubriek": "Binnenland",
@@ -612,6 +676,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T07:48:07.339825+00:00"
+  },
+  {
+   "id": "c12669",
+   "headline": "Overheid onderzoekt datalek dat paspoorten van royals en ex-premiers lijkt bloot te leggen",
+   "rubriek": "Buitenland",
+   "lead": "De Britse regering onderzoekt met spoed een mogelijk datalek in buitenlandse immigratiesystemen. Een Amerikaanse beveiligingsonderzoeker publiceerde beelden van paspoorten die lijken te horen bij onder anderen prins Harry, Meghan en twee oud-premiers.",
+   "body": "De onderzoeker, Eaton Zveare, zegt dat hij zwakke plekken in de immigratiesystemen van zes landen heeft misbruikt. Het gaat om Nigeria, Ethiopië, Ghana, Zambia, Fiji en Sri Lanka. Daarmee kreeg hij naar eigen zeggen toegang tot gegevens van miljoenen mensen. Volgens hem zijn de gaten inmiddels gedicht.\n\nZveare plaatste donderdag op zijn blog foto's van paspoorten waarvan delen onleesbaar zijn gemaakt. Ze lijken van de hertog en hertogin van Sussex te zijn, en van de voormalige premiers Tony Blair en Boris Johnson. Die laatste twee kreeg hij via Nigeria in handen, zegt hij. Ook publiceerde hij visumaanvragen van de Franse president Emmanuel Macron en OpenAI-oprichter Sam Altman. Hij deed dat vlak voor een lezing op de beveiligingsconferentie Black Hat Europe in Londen.\n\nVia het Nigeriaanse systeem kon hij volgens Zveare bij 830.000 internationale paspoorten en meer dan 400.000 visumaanvragen. Daaronder zouden ook gegevens van Scandinavische royals, de Britse nationale veiligheidsadviseur Jonathan Powell en de Indiase premier Narendra Modi zitten. Verder noemt hij documenten die zouden horen bij Bill Gates en Angelina Jolie. In sommige gevallen had hij visumaanvragen kunnen goedkeuren of afwijzen, zegt hij.\n\nZveare vertelde dat zijn onderzoek maanden duurde en met ouderwetse handmatige technieken gebeurde. Met huidige AI-modellen was het volgens hem in minder dan een dag gelukt. De zes systemen zijn door verschillende partijen gebouwd, maar hebben volgens hem vergelijkbare fouten. Hij noemt dat verrassend voor zo belangrijke infrastructuur. Hij meldde de gebreken vorig jaar aan de Amerikaanse autoriteiten, die Nigeria waarschuwden. Ook de andere landen benaderde hij voor publicatie.\n\nDe Nigeriaanse immigratiedienst bevestigt het lek. Dat vond in 2025 plaats tijdens systeemupdates en onderhoud. Volgens woordvoerder Akinsola Akinlabi is nieuwe software met AI ingezet om de online grenssystemen extra te beveiligen. Sri Lanka laat weten dat een onderzoek door meerdere afdelingen loopt. Het gaat daar om een systeem voor de tijdelijke terugkeer van uitgezette Sri Lankanen.\n\nEen woordvoerder van de Britse regering zegt dat het kabinet met spoed onderzoekt of gegevens van Britse onderdanen uit internationale databases zijn gelekt. Zolang dat loopt, wil de regering niet verder reageren. Minister Wes Streeting zei dat de feiten nog worden vastgesteld. Hij wist niet of de getroffenen zijn geïnformeerd of nieuwe documenten kregen. Altman heeft naar verluidt zijn paspoort inmiddels vervangen. Het team van Harry en Meghan wil niet reageren.",
+   "published_at": "2026-12-11T03:06:40+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2131224117734965432"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131335103783825745"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131333183169794292"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12669.jpg",
+    "credit": "BBC News (World)",
+    "credit_url": "https://www.bbc.com/news/articles/c3n0lvylpgevo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_format=link&at_bbc_team=editorial&at_campaign_type=owned&at_medium=social&at_ptr_name=twitter&at_link_origin=BBCWorld&at_link_type=web_link&at_campaign=Social_Flow&at_link_id=E1115F4C-F50F-11F1-989C-B45BE060BC5D",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T10:39:57.224554+00:00"
   },
   {
    "id": "c12664",
@@ -17642,90 +17738,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-07T09:31:58.105653+00:00"
-  },
-  {
-   "id": "c8765",
-   "headline": "WHI Holdings stelt grootste Japanse beursgang van het jaar uit na datalek",
-   "rubriek": "Economie",
-   "lead": "WHI Holdings stelt zijn beursgang in Tokio uit. Het had de grootste Japanse beursgang van het jaar moeten worden, maar een datalek bracht het plan van 652 miljoen dollar in de problemen.",
-   "body": "Het Japanse softwarebedrijf voor personeelsadministratie wordt gesteund door investeerder Bain Capital en het Singaporese staatsfonds GIC. Volgens twee ingewijden, die anoniem willen blijven omdat de informatie niet openbaar is, kon WHI maandag waarschijnlijk niet de prijs van de beursgang bekendmaken, zoals gepland. Het bedrijf richt zich eerst op de aanpak van een cyberaanval.\n\nDe notering aan de beurs van Tokio stond gepland voor 15 december. Vorige week meldde WHI dat een aanvaller toegang had gekregen tot cloudopslag van een dochteronderneming. Daarbij zijn meer dan 2000 bestanden met persoonsgegevens gedownload.\n\nWHI had vorige week een prijsrange van 2340 tot 2460 yen per aandeel genoemd. Dat zou het bedrijf een beurswaarde geven van maximaal 380 miljard yen, omgerekend 2,38 miljard dollar.\n\nWHI en Bain reageerden niet op een verzoek om commentaar. GIC wilde niets zeggen.\n\nUit een enquête van persbureau Reuters blijkt dat een derde van de Japanse bedrijven is getroffen door cyberaanvallen, op eigen systemen of op die van dienstverleners. Rakuten annuleerde vorige maand de geplande uitgifte van 200 miljard yen aan bedrijfsobligaties, na een datalek bij de effectendochter van de groep. Volgens deskundigen maakt de opmars van AI cybercriminaliteit sneller, goedkoper en moeilijker op te sporen.",
-   "published_at": "2026-12-07T01:09:36+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129798094044680639"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129745103610581385"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8765.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html?taid=6b160750b6a45a0001ec80a9&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-07T09:32:06.985330+00:00"
-  },
-  {
-   "id": "c8653",
-   "headline": "Thaise premier debatteert over motie van wantrouwen rond corruptie en economie",
-   "rubriek": "Buitenland",
-   "lead": "De Thaise premier Anutin Charvirakul moet in het parlement een motie van wantrouwen doorstaan. De oppositie verwijt zijn regering corruptie en een zwakke economie.",
-   "body": "Het Thaise parlement debatteert over een motie van wantrouwen tegen premier Anutin Charvirakul. De oppositie wijt de regering corruptie en het slecht presteren van de economie.\n\nHet is de eerste keer dat Anutin zo'n stemming moet doorstaan sinds zijn verkiezingszege in februari. Naar verwachting overleeft zijn regering de stemming.\n\nEen overwinning zou volgens Bloomberg de weg kunnen vrijmaken voor een kabinetsherschikking.",
-   "published_at": "2026-12-07T00:20:10+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2129837280135200999"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129732663942480318"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/35013248/pexels-photo-35013248.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Daniel Miller",
-    "credit_url": "https://www.pexels.com/@daniel-miller-2106839",
-    "pexels_id": 35013248,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-07T09:32:11.179246+00:00"
-  },
-  {
-   "id": "c8618",
-   "headline": "Hezbollah-aanhangers blokkeren weg naar Beiroet na harde aanpak regering",
-   "rubriek": "Buitenland",
-   "lead": "Aanhangers van Hezbollah hebben de belangrijkste weg naar de luchthaven van Beiroet geblokkeerd. Ze protesteren tegen het optreden van de Libanese regering, ondanks een oproep van president Joseph Aoun om niet te escaleren.",
-   "body": "De onrust laaide zondag voor de zesde dag op rij op. Betogers blokkeerden de snelweg naar de enige internationale luchthaven van Libanon met vrachtwagens, hopen puin en brandende banden. Dat zeggen de staatsmedia en de media van Hezbollah. Later op de avond braken in Beiroet nieuwe protesten uit en kwamen andere grote wegen dicht, onder meer de Salim Salam-snelweg. Ook in de zuidelijke voorsteden, een bolwerk van Hezbollah, meldde het Libanese staatspersbureau NNA wegblokkades.\n\nHezbollah-parlementslid Hussein Hajj Hassan zei dat er geen terugtrekking komt van de protestbeweging op de luchthavenweg. Volgens hem organiseert de groep het protest daar opnieuw. Hezbollah-leider Naim Qassem beloofde zaterdag dat de protesten onbepaalde tijd doorgaan.\n\nDe regering meldt dat meer dan tachtig militairen en veiligheidsagenten gewond zijn geraakt tijdens zes dagen van botsingen. De spanning begon nadat justitie een zeldzame stap zette: het vervolgen van een zaak rond in beslag genomen explosieven van Hezbollah. In oktober onderschepten de autoriteiten een vrachtwagen vol munitie die Hezbollah vanuit het oosten van het land naar Beiroet vervoerde. Het openbaar ministerie heeft inmiddels dertien mensen aangeklaagd, onder wie twee mannen die werden aangehouden bij het vervoer van de explosieven.\n\nAoun noemde het recht om je mening te uiten legitiem, maar dat mag volgens hem niet ten koste gaan van de veiligheid en stabiliteit van het land. Hij riep iedereen op om acties te staken die de spanning kunnen vergroten. Volgens de president is de staat geen partij in een conflict met de eigen burgers, maar hun hoogste gezag en de garantie voor hun veiligheid.\n\nPremier Nawaf Salam beschuldigde demonstranten zaterdag van het gooien van explosieven, het blokkeren van wegen, schieten en het gebruik van molotovcocktails en vuurwerk met spijkers. Zondag zei hij dat de regering het recht op demonstreren blijft waarborgen, maar dat geweld onder geen enkele omstandigheid te tolereren is. Binnenlandminister Ahmad Hajjar zei dat betogers handgranaten naar de veiligheidstroepen gooiden. Daarnaar loopt een onderzoek. Zondag verbood hij de verkoop van vuurwerk in het hele land vanwege de uitzonderlijke omstandigheden.\n\nDe regering keurde eerder een plan goed om Hezbollah te ontwapenen. De groep beschuldigt de autoriteiten ervan te zwichten voor Amerikaanse en Israëlische druk. Hezbollah-functionaris Wafiq Safa dreigde vrijdag de hand af te hakken van iedereen die de leden of wapens van de partij aanvalt. Het leger meldde vrijdag dat de legercommandant sprak met Hezbollah-parlementariër Hassan Fadlallah over het behoud van het vreedzame karakter van de protesten.\n\nHezbollah is verzwakt uit twee opeenvolgende oorlogen met Israël sinds 2023, maar heeft nog altijd veel macht in Libanon. De Iraanse parlementsvoorzitter Mohammad Bagher Ghalibaf sprak zondag telefonisch met zijn Libanese collega en sprak steun uit aan het Islamitisch verzet in Libanon, aldus de Iraanse staatsomroep.",
-   "published_at": "2026-12-07T00:15:12+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2129776708580483463"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2129731416443261228"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8618.jpg",
-    "credit": "AFP News Agency",
-    "credit_url": "https://x.com/AFP/status/2129731416443261228",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-07T09:32:25.162917+00:00"
   }
  ]
 }

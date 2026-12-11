@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:18:52.777695+00:00",
+ "generated": "2026-12-11T10:34:32.243556+00:00",
  "news": [
   {
    "id": "c12922",
@@ -113,6 +113,33 @@
     {
      "name": "International Energy Agency",
      "url": "https://x.com/IEA/status/2131322480052650474"
+    }
+   ]
+  },
+  {
+   "id": "c12875",
+   "headline_nl": "Grote brand op bedrijventerrein Alkmaar, N242 afgesloten en NL-alert verstuurd",
+   "summary_nl": "Op een bedrijventerrein in Alkmaar woedt een uitslaande brand en de N242 is volledig afgesloten. Er is een NL-alert verstuurd en omwonenden wordt gevraagd binnen te blijven.",
+   "rubriek": "Binnenland",
+   "score": 6.75,
+   "verified_at": "2026-12-11T10:34:32.243556+00:00",
+   "posted_at": "2026-12-11T08:35:27+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131307649291387027"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131306860380598575"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131310911272956299"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131333769139310859"
     }
    ]
   },
@@ -369,6 +396,25 @@
    ]
   },
   {
+   "id": "c12757",
+   "headline_nl": "Ledger waarschuwt: Taproot-bitcoin mogelijk gecompromitteerd bij oude app",
+   "summary_nl": "Ledger adviseert gebruikers van bitcoin-app-versies ouder dan 2.6.0 die vanaf Taproot-adressen hebben verstuurd hun hele account als mogelijk gecompromitteerd te beschouwen en hun geld direct te verplaatsen. Herstelzinnen en niet-Taproot-accounts zijn volgens Ledger niet getroffen.",
+   "rubriek": "Tech",
+   "score": 4.8,
+   "verified_at": "2026-12-11T10:34:32.243556+00:00",
+   "posted_at": "2026-12-11T05:54:09+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131329200535597487"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2131332398331654423"
+    }
+   ]
+  },
+  {
    "id": "c12749",
    "headline_nl": "Ruim 20.000 mensen in Overijssel zonder stroom door brand in hoogspanningsstation",
    "summary_nl": "Een brand in een hoogspanningsstation heeft ruim 20.000 huishoudens en bedrijven in Overijssel zonder stroom gelaten. Netbeheerder en hulpdiensten werken aan herstel.",
@@ -453,6 +499,29 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2131305696922612152"
+    }
+   ]
+  },
+  {
+   "id": "c12669",
+   "headline_nl": "Overheid onderzoekt datalek dat paspoorten van royals en ex-premiers lijkt bloot te leggen",
+   "summary_nl": "De Britse overheid onderzoekt een datalek waarbij paspoortgegevens van leden van het koningshuis en voormalige premiers zichtbaar lijken te zijn geworden. Het onderzoek loopt nog en de omvang van het lek is onduidelijk.",
+   "rubriek": "Buitenland",
+   "score": 6.05,
+   "verified_at": "2026-12-11T10:34:32.243556+00:00",
+   "posted_at": "2026-12-11T03:06:40+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2131224117734965432"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131335103783825745"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131333183169794292"
     }
    ]
   },
@@ -3351,75 +3420,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2130965759928967403"
-    }
-   ]
-  },
-  {
-   "id": "c11798",
-   "headline_nl": "Met Office: 2027 zeer waarschijnlijk warmste jaar ooit gemeten",
-   "summary_nl": "Het Britse weerinstituut Met Office verwacht dat 2027 wereldwijd zeer waarschijnlijk het warmste jaar ooit wordt. Die voorspelling volgt op eerdere recordcijfers voor de opwarming van de aarde.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-12-10T12:33:06.639648+00:00",
-   "posted_at": "2026-12-10T07:06:43+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130922142011154579"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130980954587979885"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130998479975547103"
-    }
-   ]
-  },
-  {
-   "id": "c11795",
-   "headline_nl": "Vergrijzing levert 100.000 extra beschikbare woningen op",
-   "summary_nl": "Doordat ouderen verhuizen naar bijvoorbeeld zorgwoningen of kleinere huizen, komen er volgens een berekening 100.000 woningen extra beschikbaar. Dit kan de woningmarkt in Nederland ontlasten.",
-   "rubriek": "Binnenland",
-   "score": 4.7,
-   "verified_at": "2026-12-10T12:17:30.478624+00:00",
-   "posted_at": "2026-12-10T07:02:14+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130921011088429409"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130994474889179496"
-    }
-   ]
-  },
-  {
-   "id": "c11796",
-   "headline_nl": "Spelersbus Real Madrid vergeet Huijsen na wedstrijd tegen Arsenal",
-   "summary_nl": "Na de Champions League-wedstrijd tegen Arsenal is verdediger Huijsen per ongeluk achtergebleven bij de spelersbus van Real Madrid. De club deed de anekdote af als onderdeel van een drukke avond.",
-   "rubriek": "Sport",
-   "score": 3.75,
-   "verified_at": "2026-12-10T08:38:44.773236+00:00",
-   "posted_at": "2026-12-10T07:02:13+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130921006122319934"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130938315851342026"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130952871814283636"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130979012180947043"
     }
    ]
   }
