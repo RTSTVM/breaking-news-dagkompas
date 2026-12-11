@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-11T06:41:23.767153+00:00",
+ "generated": "2026-12-11T06:57:02.891429+00:00",
  "news": [
+  {
+   "id": "c12780",
+   "headline_nl": "Ajax-trainer Míchel krijgt ruzie met Belgische coach na wedstrijd",
+   "summary_nl": "Ajax-trainer Míchel kreeg na de wedstrijd een woordenwisseling met een Belgische coach over diens uitspraken. Míchel vond die uitspraken 'niet zo correct'.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-11T06:57:02.891429+00:00",
+   "posted_at": "2026-12-11T06:20:30+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2131272895896948998"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131276448694669480"
+    }
+   ]
+  },
+  {
+   "id": "c12777",
+   "headline_nl": "Nederland zakt verder weg van België op UEFA-coëfficiëntenranglijst",
+   "summary_nl": "Op de coëfficiëntenranglijst van de UEFA verdwijnt Nederland steeds meer uit zicht van België. Dat kan gevolgen hebben voor het aantal Europese plekken.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-11T06:57:02.891429+00:00",
+   "posted_at": "2026-12-11T06:18:22+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131272359810072588"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131275637197320379"
+    }
+   ]
+  },
   {
    "id": "c12762",
    "headline_nl": "Vrouwen halen achterstand op arbeidsmarkt bijna in, behalve bij lonen",
@@ -36,6 +74,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131266407992012835"
+    }
+   ]
+  },
+  {
+   "id": "c12711",
+   "headline_nl": "Thaise premier Anutin overleeft motie van wantrouwen over corruptie",
+   "summary_nl": "Het Thaise parlement heeft premier Anutin gesteund in een motie van wantrouwen die verband hield met corruptieverwijten. Hij blijft daarmee aan de macht.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-11T06:57:02.891429+00:00",
+   "posted_at": "2026-12-11T04:35:21+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131246434817339566"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131279080376942643"
     }
    ]
   },
@@ -185,6 +242,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131213641324044317"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131277825269207110"
     }
    ]
   },
@@ -3363,75 +3424,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2130977655063195946"
-    }
-   ]
-  },
-  {
-   "id": "c11601",
-   "headline_nl": "Tokiose beurs overweegt handel na sluitingstijd",
-   "summary_nl": "De Tokyo Stock Exchange onderzoekt of er na sluitingstijd gehandeld kan worden, om aan te sluiten op de Amerikaanse en Aziatische markten. Het gaat om een plan in een vroeg stadium.",
-   "rubriek": "Economie",
-   "score": 2.9,
-   "verified_at": "2026-12-10T05:02:08.265891+00:00",
-   "posted_at": "2026-12-10T00:14:03+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130818289836175547"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130825399621787668"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130887747401371996"
-    }
-   ]
-  },
-  {
-   "id": "c11586",
-   "headline_nl": "TF1 onderhandelt over overname van M6 voor circa 2,1 miljard dollar",
-   "summary_nl": "De Franse zender TF1 voert volgens TheWrap gesprekken over de overname van concurrent M6 voor ongeveer 2,1 miljard dollar. Het doel is een grote Franse mediareus te vormen.",
-   "rubriek": "Economie",
-   "score": 4.15,
-   "verified_at": "2026-12-10T05:33:08.324180+00:00",
-   "posted_at": "2026-12-09T23:24:39+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130805856396861660"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130833556792656292"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130894047736648123"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2131042133230645346"
-    }
-   ]
-  },
-  {
-   "id": "c11587",
-   "headline_nl": "Familie trekt onrechtmatige-doodklacht tegen zanger D4vd in",
-   "summary_nl": "De familie van Celeste Rivas Hernandez heeft de onrechtmatige-doodklacht tegen zanger D4vd ingetrokken. Eerder was de klacht aangespannen na haar dood.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.95,
-   "verified_at": "2026-12-10T02:13:23.151479+00:00",
-   "posted_at": "2026-12-09T23:17:05+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130803955152408656"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130845955843055721"
     }
    ]
   }
