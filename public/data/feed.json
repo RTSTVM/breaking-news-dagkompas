@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-11T02:35:27.070557+00:00",
+ "generated": "2026-12-11T02:50:47.033837+00:00",
  "news": [
+  {
+   "id": "c12652",
+   "headline_nl": "Aziatische aandelen en valuta's dalen door Fed-koers en AI-zorgen",
+   "summary_nl": "Aziatische beurzen en valuta's zijn gedaald door een haviker Federal Reserve en zorgen over AI. Beleggers reageren op het vooruitzicht van hogere rentes.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-11T02:50:47.033837+00:00",
+   "posted_at": "2026-12-11T02:21:42+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2131212802186498309"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2131217093156577372"
+    }
+   ]
+  },
   {
    "id": "c12649",
    "headline_nl": "Andrew Garfield op de rode loper bij première van 'Artificial' in Los Angeles",
@@ -21,6 +40,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131214521062855151"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131217630480777480"
     }
    ]
   },
@@ -113,6 +136,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2131200157169406333"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131216385715982705"
     }
    ]
   },
@@ -3429,33 +3456,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2130908187184296299"
-    }
-   ]
-  },
-  {
-   "id": "c11533",
-   "headline_nl": "Huang verliest tot 189 miljoen dollar bij vertrek; salaris 1 dollar",
-   "summary_nl": "Nvidia-topman Jensen Huang heeft bij zijn vertrek tot 189 miljoen dollar aan aandelen verloren. Hij krijgt tot het einde van het boekjaar een salaris van 1 dollar.",
-   "rubriek": "Tech",
-   "score": 4.95,
-   "verified_at": "2026-12-09T22:21:13.466902+00:00",
-   "posted_at": "2026-12-09T21:49:06+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2130781811907199064"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130784203587412394"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130799008205463835"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130807457697935851"
     }
    ]
   }
