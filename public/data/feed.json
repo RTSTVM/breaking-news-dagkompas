@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-11T23:32:33.359597+00:00",
+ "generated": "2026-12-11T23:47:49.478200+00:00",
  "news": [
   {
    "id": "c13497",
-   "headline_nl": "Schutter opent vuur in islamitisch centrum Milwaukee; dader zelf doodgeschoten",
-   "summary_nl": "Een 19-jarige man met nazisymbolen op zijn pantser schoot in een moskee in Milwaukee; volgens de politie is één persoon gedood en een ander gewond. De schutter is door de politie doodgeschoten, en het exacte aantal doden wordt nog bevestigd.",
+   "headline_nl": "Schutter met hakenkruis doodt één persoon in moskee in Wisconsin; dader doodgeschoten",
+   "summary_nl": "Een gewapende man met een hakenkruis op zijn pantser heeft bij een Amerikaanse moskee in Wisconsin één persoon gedood. De dader is zelf doodgeschoten.",
    "rubriek": "Buitenland",
    "score": 6.45,
    "verified_at": "2026-12-11T23:01:51.443992+00:00",
@@ -21,6 +21,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2131520243067388196"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131535285175607755"
     }
    ]
   },
@@ -40,6 +44,25 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2131504415672521009"
+    }
+   ]
+  },
+  {
+   "id": "c13468",
+   "headline_nl": "SEC stelt vereenvoudiging voor van meldplichten voor effectenuitlening en shortposities",
+   "summary_nl": "De Amerikaanse toezichthouder SEC wil de rapportageverplichtingen rond uitgeleende effecten en brutoshortposities verminderen. Het voorstel moet de administratieve lasten voor financiële instellingen verlagen.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-11T23:47:49.478200+00:00",
+   "posted_at": "2026-12-11T21:27:06+00:00",
+   "sources": [
+    {
+     "name": "U.S. Securities and Exchange Commission",
+     "url": "https://x.com/SECGov/status/2131501051115180543"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131533751385534835"
     }
    ]
   },
@@ -3413,33 +3436,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2131113304135553340"
-    }
-   ]
-  },
-  {
-   "id": "c12370",
-   "headline_nl": "NEC wint van Ararat Armenia in Europa League; Sierhuis en Linssen krijgen topcijfer",
-   "summary_nl": "NEC heeft Ararat Armenia verslagen en de vierde Europa League-zege behaald. Kaj Sierhuis en Bryan Linssen kregen het hoogste rapportcijfer van Voetbal International, een 7.",
-   "rubriek": "Sport",
-   "score": 5.6,
-   "verified_at": "2026-12-10T20:08:02.600040+00:00",
-   "posted_at": "2026-12-10T18:03:40+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131087468472541491"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131103737456304510"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2131112120955613498"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131116481748316344"
     }
    ]
   }
