@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-11T21:44:29.795645+00:00",
+ "generated": "2026-12-11T21:59:55.890436+00:00",
  "news": [
+  {
+   "id": "c13479",
+   "headline_nl": "OH Leuven wint bij Genk; Dirk Kuijt blijft verrassen als nieuwe trainer",
+   "summary_nl": "OH Leuven heeft vrijdagavond gewonnen bij RC Genk onder leiding van de Nederlander Dirk Kuijt. Het is de tweede overwinning van de 46-jarige trainer in zijn eerste week aan de leiding.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-12-11T21:59:55.890436+00:00",
+   "posted_at": "2026-12-11T21:39:05+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131504067646206351"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2131504415672521009"
+    }
+   ]
+  },
+  {
+   "id": "c13462",
+   "headline_nl": "Littler wint openingspartij WK darts van Kist",
+   "summary_nl": "Regerend wereldkampioen Luke Littler heeft Christian Kist verslagen in zijn eerste partij op het WK darts in Alexandra Palace. Littler wil zijn titel verdedigen en voor een derde opeenvolgende wereldtitel gaan.",
+   "rubriek": "Sport",
+   "score": 5.25,
+   "verified_at": "2026-12-11T21:59:55.890436+00:00",
+   "posted_at": "2026-12-11T21:14:25+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2131497858134376735"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2131503322368512439"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2131507591553724817"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2131507423223382030"
+    }
+   ]
+  },
   {
    "id": "c13451",
    "headline_nl": "Fusie Nexstar en Tegna blijft on hold na uitspraak Amerikaans appelhof",
@@ -17,6 +63,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131493878264139779"
+    }
+   ]
+  },
+  {
+   "id": "c13443",
+   "headline_nl": "Fed-gouverneur Waller verwijderde mail van Trump over renteverlagingen",
+   "summary_nl": "Fed-gouverneur Chris Waller zei dat hij de e-mail van Trump over renteverlagingen las en daarna verwijderde. De mail werd bezorgd via Natalie Harp.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-12-11T21:59:55.890436+00:00",
+   "posted_at": "2026-12-11T20:30:41+00:00",
+   "sources": [
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/NickTimiraos/status/2131486852402036839"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131504307547562053"
     }
    ]
   },
@@ -105,6 +170,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2131496085436682527"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131504451638690069"
     }
    ]
   },
@@ -179,8 +248,8 @@
   },
   {
    "id": "c13318",
-   "headline_nl": "Trump: tijdelijke wapenstilstand over feestdagen en uitwisseling van 3.400 gevangenen",
-   "summary_nl": "President Trump zegt dat tijdelijke wapenstilstanden de jaarwisseling en het orthodoxe kerstfeest zullen bestrijken, terwijl een gevangenenruil meer dan 3.400 mensen naar huis moet laten keren. Trump sprak hierover met Zelensky, na de eerdere eenzijdige wapenstilstand van Poetin.",
+   "headline_nl": "Zelensky steunt negendaagse feestwapenstilstand met Rusland",
+   "summary_nl": "Oekraïne steunt een voorgestelde wapenstilstand van negen dagen rond de feestdagen, na een telefoongesprek van 50 minuten met Trump. Zelensky zegt dat de drie tijdvakken nog worden afgestemd.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-11T17:37:03.411071+00:00",
@@ -1666,8 +1735,8 @@
   },
   {
    "id": "c12793",
-   "headline_nl": "Amerikaanse beurzen kennen slechtste dag van 2026 door zorgen over inflatie en AI",
-   "summary_nl": "De S&P 500 heeft volgens één maatstaf de slechtste dag van 2026 achter de rug. Zorgen over inflatie en de AI-sector drukten de koersen.",
+   "headline_nl": "Wall Street herstelt deels na slechtste dag van 2026; Nasdaq stijgt vrijdag",
+   "summary_nl": "Beleggers hebben een deel van de verliezen weer goedgemaakt. De Nasdaq steeg vrijdag, na een uitverkoop die deels werd aangewakkerd door twijfels over de financiering van AI.",
    "rubriek": "Economie",
    "score": 5.8,
    "verified_at": "2026-12-11T07:59:14.308654+00:00",
@@ -3371,79 +3440,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131077865395691854"
-    }
-   ]
-  },
-  {
-   "id": "c12326",
-   "headline_nl": "Fashion Police keert terug naar E! met Tan France als presentator",
-   "summary_nl": "Het programma Fashion Police keert terug op de Amerikaanse zender E!. Tan France wordt de nieuwe host.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.0,
-   "verified_at": "2026-12-10T17:31:09.932550+00:00",
-   "posted_at": "2026-12-10T17:00:06+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2131071471334334584"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131071614204928172"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131075353796092312"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2131072633097904564"
-    }
-   ]
-  },
-  {
-   "id": "c12320",
-   "headline_nl": "Raskin beschuldigt FBI-topman van vertuschen van tweede datalek",
-   "summary_nl": "Congreslid Jamie Raskin beschuldigt de FBI-directeur ervan een tweede datalek bij de FBI dit jaar te willen verhullen. Eerder werden gegevens van meer dan 100.000 mensen gestolen.",
-   "rubriek": "Tech",
-   "score": 6.4,
-   "verified_at": "2026-12-10T19:52:20.004140+00:00",
-   "posted_at": "2026-12-10T16:55:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131070195812741581"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2131111786929647721"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131125563951554708"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2131139159884435562"
-    }
-   ]
-  },
-  {
-   "id": "c12323",
-   "headline_nl": "Johan Derksen niet vervolgd voor uitspraken over DENK-Kamerlid Ergin",
-   "summary_nl": "Het Openbaar Ministerie vervolgt Johan Derksen niet voor zijn uitspraken over DENK-Kamerlid Ergin. Ergin had na die uitspraken aangifte gedaan.",
-   "rubriek": "Binnenland",
-   "score": 4.2,
-   "verified_at": "2026-12-10T17:15:27.611497+00:00",
-   "posted_at": "2026-12-10T16:51:53+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131071678062952607"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131069401436692588"
     }
    ]
   }
