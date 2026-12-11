@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-11T03:06:09.615976+00:00",
+ "generated": "2026-12-11T03:21:31.792982+00:00",
  "news": [
+  {
+   "id": "c12664",
+   "headline_nl": "Woolworths kampt na cyberaanval vier dagen met stilgelegde online verkoop",
+   "summary_nl": "De online boodschappendienst van de Australische supermarktketen Woolworths ligt al vier dagen stil door een verlammende cyberaanval. Beleggers hebben door de aanval 2,3 miljard dollar aan marktwaarde verloren.",
+   "rubriek": "Economie",
+   "score": 5.4,
+   "verified_at": "2026-12-11T03:21:31.792982+00:00",
+   "posted_at": "2026-12-11T02:50:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131219937041555492"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2131225830697111852"
+    }
+   ]
+  },
   {
    "id": "c12652",
    "headline_nl": "Aziatische aandelen en valuta's dalen door Fed-koers en AI-zorgen",
@@ -760,6 +779,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2131119740433350817"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131224192573935649"
     }
    ]
   },
@@ -3421,33 +3444,6 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2130892177152803069"
-    }
-   ]
-  },
-  {
-   "id": "c11546",
-   "headline_nl": "Porto wint 2-1 bij Liverpool in Champions League",
-   "summary_nl": "Porto heeft Liverpool in de Champions League met 2-1 verslagen. Er zijn geen Nederlandse of Belgische spelers bij betrokken.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-09T22:37:15.414004+00:00",
-   "posted_at": "2026-12-09T21:54:28+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130783162129404271"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130788625725997415"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130931024884560127"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130941616903127494"
     }
    ]
   }
