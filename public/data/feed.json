@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T00:32:23.118388+00:00",
+ "generated": "2026-12-11T00:47:46.171609+00:00",
  "news": [
   {
    "id": "c12596",
@@ -350,6 +350,25 @@
     {
      "name": "Jake Sherman",
      "url": "https://x.com/JakeSherman/status/2131122934580212043"
+    }
+   ]
+  },
+  {
+   "id": "c12485",
+   "headline_nl": "Uitspraak in zaak Le Pen kan dagen voor eerste ronde presidentsverkiezing vallen",
+   "summary_nl": "De juridische uitkomst voor Marine Le Pen kan worden bekendgemaakt vlak voor de eerste ronde van de Franse presidentsverkiezing. Le Pen is op dit moment de koploper in de peilingen.",
+   "rubriek": "Buitenland",
+   "score": 5.45,
+   "verified_at": "2026-12-11T00:47:46.171609+00:00",
+   "posted_at": "2026-12-10T20:05:00+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2131118000585547993"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131182198115959230"
     }
    ]
   },
@@ -1857,6 +1876,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2131030764355748313"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131182576194777232"
     }
    ]
   },
@@ -3433,29 +3456,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2130811812442681483"
-    }
-   ]
-  },
-  {
-   "id": "c11490",
-   "headline_nl": "Ex-NBA-speler Malik Beasley bekent NBA-duels gemanipuleerd te hebben voor gokschulden",
-   "summary_nl": "Ex-NBA-speler Malik Beasley heeft schuld toegegeven in een zaak over sportweddenschappen en bekent NBA-wedstrijden te hebben gemanipuleerd om gokschulden. Hij had eerder al schuldig gepleit.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-10T00:40:59.529369+00:00",
-   "posted_at": "2026-12-09T21:00:42+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130769632675918004"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130822331710746643"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130969254715359506"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T00:46:43.581746+00:00",
+ "generated": "2026-12-11T00:51:58.483639+00:00",
  "articles": [
   {
    "id": "c12596",
@@ -484,6 +484,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T21:14:21.816559+00:00"
+  },
+  {
+   "id": "c12485",
+   "headline": "Uitspraak in zaak Le Pen kan dagen voor eerste ronde presidentsverkiezing vallen",
+   "rubriek": "Buitenland",
+   "lead": "Het Franse Hof van Cassatie bekijkt op 4 maart het laatste beroep van Marine Le Pen tegen haar veroordeling voor verduistering. De uitspraak komt dus vlak voor de eerste ronde van de presidentsverkiezing, waarin zij nu de peilingen aanvoert.",
+   "body": "Het Hof van Cassatie maakte donderdag bekend dat het de zaak op 4 maart behandelt. Een uitspraak volgt volgens het hof ongeveer vier weken later. Die valt daarmee in het begin van april volgend jaar. De eerste ronde van de presidentsverkiezing staat gepland op 11 of 18 april.\n\nTwee rechtbanken verklaarden Le Pen schuldig aan verduistering van miljoenen euro's van het Europees Parlement. Europarlementariërs van haar partij Rassemblement National stelden assistenten aan die vooral of helemaal voor de partij werkten. Het hof van beroep in Parijs veroordeelde haar deze zomer tot een jaar huisarrest. Le Pen houdt vol onschuldig te zijn en ontkent dat zij opzettelijk een misdrijf heeft gepleegd.\n\nNaast het beroep ligt er ook een procedure over de grondwet. Aanstaande woensdag buigt het Hof van Cassatie zich over constitutionele bezwaren van Le Pens advocaten. Vindt het hof die bezwaren serieus genoeg, dan gaan ze door naar de Franse Constitutionele Raad. De procedure loopt dan vertraging op en een uitspraak voor de verkiezingen is waarschijnlijk niet meer mogelijk. Eerdere pogingen van Le Pen om de grondwettelijkheid van de aanklacht aan te vechten, mislukten allemaal.\n\nBlijft de veroordeling overeind, dan mag Le Pen volgens het artikel waarschijnlijk wel meedoen aan de race. De Constitutionele Raad bevestigt in maart de lijst met kandidaten. Wel heeft zij dan al haar nationale beroepsmogelijkheden uitgeput en geldt zij niet langer als onschuldig.",
+   "published_at": "2026-12-10T20:05:00+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2131118000585547993"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131182198115959230"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12485.jpg",
+    "credit": "POLITICO Europe",
+    "credit_url": "https://www.politico.eu/article/le-pen-embezzlement-appeal-ruling-days-before-france-presidential-election/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T00:51:58.473088+00:00"
   },
   {
    "id": "c12466",
@@ -17738,38 +17766,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-04T13:50:16.824133+00:00"
-  },
-  {
-   "id": "c8298",
-   "headline": "KLM schrapt bijna 50 verre vluchten in kerstvakantie door tekort aan toestellen",
-   "rubriek": "Economie",
-   "lead": "KLM schrapt in de kerstvakantie 46 verre vluchten vanaf Schiphol. De luchtvaartmaatschappij heeft te weinig beschikbare toestellen, zo maakte operationeel directeur Mathieu Essenberg donderdag bekend.",
-   "body": "Dat er zoveel vliegtuigen onbeschikbaar zijn, komt volgens Essenberg door schade aan toestellen, beperkte beschikbaarheid van reserveonderdelen en verplichte controles op instructie van de fabrikant. Onderhoud gebeurt het hele jaar door, maar nu stapelt het zich op.\n\nDat KLM juist verre vluchten schrapt, is een bewuste keuze. Volgens Essenberg heeft dat de minste impact op het totale vluchtnetwerk. \"We kiezen vluchten op routes met meerdere frequenties en veel omboekmogelijkheden. We streven ernaar alle passagiers naar hun bestemming te brengen\", zegt hij.\n\nDe annuleringen hebben ook gevolgen voor het cabinepersoneel. Hun roosters tijdens de kerstdagen veranderen. De cabinevakbond maakt zich zorgen over wat dat betekent voor het privéleven van de medewerkers.\n\nDe vakbond gaat vandaag nog in spoedoverleg met de directie.",
-   "published_at": "2026-12-04T10:20:09+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2128796491451949431"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2128823173630058772"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8298.jpg",
-    "credit": "NRC",
-    "credit_url": "https://www.nrc.nl/nieuws/2026/12/04/klm-schrapt-46-verre-vluchten-in-kerstvakantie-door-tekort-aan-toestellen-a4943037?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261204",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_3_122121.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_3_122121.jpg",
-    "duration_s": 31
-   },
-   "version": 2,
-   "written_at": "2026-12-04T12:16:34.289476+00:00"
   }
  ]
 }
