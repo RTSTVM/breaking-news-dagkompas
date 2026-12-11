@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-11T16:08:18.761255+00:00",
+ "generated": "2026-12-11T16:13:29.396298+00:00",
  "articles": [
+  {
+   "id": "c13234",
+   "headline": "Sakamoto naar halve finale NextGen ATP Finals na winst op Kouame",
+   "rubriek": "Sport",
+   "lead": "De Japanse tennisser Sakamoto heeft zich geplaatst voor de halve finale van de NextGen ATP Finals. Hij versloeg Kouame in drie sets en neemt het daar op tegen Landaluce.",
+   "body": "Sakamoto won zijn partij met 4-3, 4-2 en 4-1. Daarmee is hij een van de vier spelers die nog meedoen om de eindzege op het NextGen-toernooi.\n\nKouame is na de nederlaag uitgeschakeld.\n\nDe halve finale tussen Sakamoto en Landaluce staat morgen op het programma.",
+   "published_at": "2026-12-11T15:25:29+00:00",
+   "sources": [
+    {
+     "name": "Tennis TV",
+     "url": "https://x.com/TennisTV/status/2131410045518610906"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2131417240671060376"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5739119/pexels-photo-5739119.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "cottonbro studio",
+    "credit_url": "https://www.pexels.com/@cottonbro",
+    "pexels_id": 5739119,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T16:13:29.383539+00:00"
+  },
   {
    "id": "c13212",
    "headline": "Britse toezichthouder onderzoekt accountantscontrole van BDO bij Man City",
@@ -17700,34 +17728,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-07T12:04:16.704064+00:00"
-  },
-  {
-   "id": "c8848",
-   "headline": "Microsoft deelt maatregelen tegen kritieke Exchange-zero-day",
-   "rubriek": "Tech",
-   "lead": "Microsoft heeft noodmaatregelen gedeeld tegen een kritieke zero-day in Exchange Server. Aanvallers misbruiken de kwetsbaarheid al in cross-site scripting-aanvallen op gebruikers van Outlook Web Access.",
-   "body": "Het gaat om een spoofing-kwetsbaarheid met het nummer CVE-2026-145693. Exchange Server Subscription Edition is kwetsbaar. Ook Exchange 2016 en 2019 zijn geraakt, maar die versies worden niet meer ondersteund en krijgen geen beveiligingsupdate.\n\nDe aanval verloopt via e-mail. Een aanvaller stuurt een speciaal opgemaakt bericht naar een gebruiker. Opent die het in Outlook Web Access en is aan bepaalde interactievoorwaarden voldaan, dan kan willekeurige JavaScript draaien in de browser. Microsoft meldt dat misbruik al is vastgesteld.\n\nEen permanente update is er nog niet. Microsoft spreekt van een noodmaatregel. Die beschermt niet bij OWA-sessies in Internet Explorer of in Microsoft Edge in Internet Explorer-modus, omdat die browsers de Content Security Policy-bescherming niet ondersteunen. De maatregel is gelijk aan die tegen CVE-2026-42897, een andere XSS-kwetsbaarheid die als zero-day werd misbruikt en in juni werd gepatcht.\n\nOp Exchange SE-servers past de Exchange Emergency Mitigation Service de maatregel automatisch toe. Die dienst draait als Windows-service op Exchange Mailbox-servers en staat daar standaard aan. Microsoft voerde hem in september 2021 in, nadat hackersgroepen de zero-days ProxyShell en ProxyLogon hadden misbruikt om Exchange-servers te kraken.\n\nBeheerders die de dienst niet kunnen gebruiken, of servers in een air-gapped omgeving hebben, kunnen de nieuwste Exchange On-premises Mitigation Tool downloaden. Ze draaien het script in een Exchange Management Shell met verhoogde rechten. De maatregel veroorzaakt wel problemen.\n\nDe Amerikaanse cyberautoriteit CISA nam de kwetsbaarheid inmiddels op in de Known Exploited Vulnerabilities-catalogus en roept organisaties op de maatregelen toe te passen. In de afgelopen vijf jaar markeerde CISA 20 Exchange-kwetsbaarheden als actief misbruikt. Veertien daarvan werden ook door ransomwarebendes gebruikt.\n\nVoor de eerdere kwetsbaarheid, CVE-2026-42897, houdt het Shadowserver-platform bijna 5.000 online bereikbare kwetsbare Exchange-servers bij. De meeste staan in Europa (2.148) en Noord-Amerika (1.553).",
-   "published_at": "2026-12-07T08:30:56+00:00",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2129856171808862432"
-    },
-    {
-     "name": "CISA Cyber",
-     "url": "https://x.com/CISACyber/status/2130034871196152068"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c8848.jpg",
-    "credit": "BleepingComputer",
-    "credit_url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-07T20:42:03.390704+00:00"
   }
  ]
 }
