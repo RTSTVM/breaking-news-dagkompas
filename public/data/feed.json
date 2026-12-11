@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T21:13:33.069853+00:00",
+ "generated": "2026-12-11T21:29:07.015047+00:00",
  "news": [
   {
    "id": "c13451",
@@ -17,6 +17,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131493878264139779"
+    }
+   ]
+  },
+  {
+   "id": "c13444",
+   "headline_nl": "CDC bevestigt alle 17 sterfgevallen door mazelen dit jaar in de VS",
+   "summary_nl": "Het Amerikaanse CDC heeft alle 17 mazelensterfgevallen bevestigd die staten dit jaar meldden. Eerder waren er vertragingen na een conflict met Pennsylvania over wanneer een overlijden als gevolg van mazelen geldt.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-11T21:29:07.015047+00:00",
+   "posted_at": "2026-12-11T20:30:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131486726744907819"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2131499271648104855"
     }
    ]
   },
@@ -63,6 +82,29 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131479813642965361"
+    }
+   ]
+  },
+  {
+   "id": "c13394",
+   "headline_nl": "Heracles wint tweede periodetitel; NAC plaatst zich voor play-offs",
+   "summary_nl": "Heracles pakte ook de tweede periodetitel in de Keuken Kampioen Divisie met een overtuigende zege. NAC plaatst zich daarnaast voor de play-offs en Vitesse won eveneens.",
+   "rubriek": "Sport",
+   "score": 5.0,
+   "verified_at": "2026-12-11T21:29:07.015047+00:00",
+   "posted_at": "2026-12-11T18:46:07+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2131460537846210869"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2131493909759156696"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131496085436682527"
     }
    ]
   },
@@ -3398,52 +3440,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131069401436692588"
-    }
-   ]
-  },
-  {
-   "id": "c12321",
-   "headline_nl": "Republikeinse senaatsleiders laten Pentagon-steun los om shutdown te voorkomen",
-   "summary_nl": "Senaatsrepublikeinen geven hun poging op om snel geld vrij te maken voor uitgeputte Pentagon-munitie. Zo kan een beperkt tijdelijk uitgavenpakket snel worden aangenomen en wordt een shutdown op zaterdag vermeden.",
-   "rubriek": "Buitenland",
-   "score": 7.65,
-   "verified_at": "2026-12-10T18:49:15.419364+00:00",
-   "posted_at": "2026-12-10T16:50:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131068940738494638"
-    },
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2131092502732034489"
-    }
-   ]
-  },
-  {
-   "id": "c12299",
-   "headline_nl": "Canada begint met buitenlandse inlichtingendienst",
-   "summary_nl": "Canada richt een buitenlandse geheime dienst op, zoals premier Carney had aangekondigd. Volgens de regering hebben rivalen die ook al.",
-   "rubriek": "Buitenland",
-   "score": 5.9,
-   "verified_at": "2026-12-10T18:17:55.075106+00:00",
-   "posted_at": "2026-12-10T16:45:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131067687279247643"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2131087642733298076"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2131112996705272138"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131120160698224837"
     }
    ]
   }
