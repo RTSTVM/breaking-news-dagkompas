@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T18:08:12.089099+00:00",
+ "generated": "2026-12-11T18:23:51.836383+00:00",
  "news": [
   {
    "id": "c13351",
@@ -21,6 +21,10 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2131448235978101141"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131452079994491179"
     }
    ]
   },
@@ -86,6 +90,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2131447379173716338"
+    },
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/NickTimiraos/status/2131452179294593181"
     }
    ]
   },
@@ -772,6 +780,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2131411971392020963"
+    }
+   ]
+  },
+  {
+   "id": "c13018",
+   "headline_nl": "Ferrari van bijna 300.000 euro belandt in sloot in Helmond",
+   "summary_nl": "Een Ferrari van bijna 300.000 euro is in Helmond in een sloot beland. Over de oorzaak en eventuele gewonden is nog niets bekend.",
+   "rubriek": "Binnenland",
+   "score": 3.6,
+   "verified_at": "2026-12-11T18:23:51.836383+00:00",
+   "posted_at": "2026-12-11T12:02:19+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131358919843103161"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131454267651178761"
     }
    ]
   },
@@ -3433,29 +3460,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2131090435917418722"
-    }
-   ]
-  },
-  {
-   "id": "c12263",
-   "headline_nl": "Kabinet wil vanaf 2030 suikerbelasting op bewerkt voedsel invoeren",
-   "summary_nl": "Het kabinet wil vanaf 2030 een suikerbelasting heffen op bewerkt eten. Het voorstel moet het suikergebruik en gezondheidsproblemen terugdringen.",
-   "rubriek": "Binnenland",
-   "score": 5.9,
-   "verified_at": "2026-12-10T16:59:29.503753+00:00",
-   "posted_at": "2026-12-10T16:06:36+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131058004787184089"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131066175715004857"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2131089619412234271"
     }
    ]
   }
