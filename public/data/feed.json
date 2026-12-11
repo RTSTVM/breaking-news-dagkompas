@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T17:52:37.993615+00:00",
+ "generated": "2026-12-11T18:08:12.089099+00:00",
  "news": [
   {
    "id": "c13351",
@@ -17,13 +17,17 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131443959574757422"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2131448235978101141"
     }
    ]
   },
   {
    "id": "c13318",
-   "headline_nl": "Trump kondigt feestdagen-staakt-het-vuren aan tussen Rusland en Oekraïne",
-   "summary_nl": "Trump meldt na een telefoongesprek met Poetin dat Rusland instemt met een staakt-het-vuren van 31 december tot 2 januari en van 6 tot 8 januari. Trump hoopt dat Russen en Oekraïners het nieuwe jaar in vrede kunnen vieren.",
+   "headline_nl": "Trump: Poetin stemt in met feestdagen-staakt-het-vuren in Oekraïne",
+   "summary_nl": "Na een telefoongesprek met Poetin zegt Trump dat Rusland instemt met een staakt-het-vuren van 31 december tot 2 januari en van 6 tot 8 januari. Het Kyiv Independent wijst erop dat Rusland eerdere wapenstilstanden al heeft geschonden.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-11T17:37:03.411071+00:00",
@@ -63,6 +67,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131437821416161430"
+    }
+   ]
+  },
+  {
+   "id": "c13306",
+   "headline_nl": "Advocaat Fed-gouverneur Lisa Cook twijfelt aan eerlijkheid van hoorzitting",
+   "summary_nl": "De advocaat van Fed-gouverneur Lisa Cook uit nieuwe zorgen over een vergadering van het Witte Huis van maandag. Daar moeten beschuldigingen van hypotheekfraude tegen Cook worden beoordeeld.",
+   "rubriek": "Economie",
+   "score": 5.75,
+   "verified_at": "2026-12-11T18:08:12.089099+00:00",
+   "posted_at": "2026-12-11T16:50:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131431327295475900"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131447379173716338"
     }
    ]
   },
@@ -875,6 +898,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131381016459702505"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2131449536250093775"
     }
    ]
   },
@@ -3429,25 +3456,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2131089619412234271"
-    }
-   ]
-  },
-  {
-   "id": "c12274",
-   "headline_nl": "Regisseur Dean DeBlois over nieuwe trailer van 'How to Train Your Dragon 2'",
-   "summary_nl": "Regisseur Dean DeBlois analyseert de nieuwe trailer van 'How to Train Your Dragon 2'. Hij geeft toelichting op de keuzes erin.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.2,
-   "verified_at": "2026-12-10T19:20:47.140042+00:00",
-   "posted_at": "2026-12-10T16:05:58+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2131057848075628626"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131103554421326271"
     }
    ]
   }
