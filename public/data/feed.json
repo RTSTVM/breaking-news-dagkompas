@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:19:53.515194+00:00",
+ "generated": "2026-12-11T02:35:27.070557+00:00",
  "news": [
   {
    "id": "c12649",
@@ -17,6 +17,29 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2131209641908674932"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131214521062855151"
+    }
+   ]
+  },
+  {
+   "id": "c12636",
+   "headline_nl": "Japan overweegt Fed-faciliteit in te zetten om yen te steunen",
+   "summary_nl": "Japan zou overwegen een faciliteit van de Amerikaanse centrale bank te gebruiken om de yen te verdedigen, meldt WSJ. Dat past bij de zorgen over de zwakke Japanse munt.",
+   "rubriek": "Economie",
+   "score": 5.4,
+   "verified_at": "2026-12-11T02:35:27.070557+00:00",
+   "posted_at": "2026-12-11T01:37:57+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2131201791974953326"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131213641324044317"
     }
    ]
   },
@@ -3433,33 +3456,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2130807457697935851"
-    }
-   ]
-  },
-  {
-   "id": "c11529",
-   "headline_nl": "Nvidia dient vertraagd kwartaalrapport in vol waarschuwingen over export en China",
-   "summary_nl": "Nvidia heeft na een gemiste deadline zijn kwartaalrapport ingediend. Het rapport bevat uitgebreide waarschuwingen over exportnaleving, verkoop in China en problemen bij neocloud-klanten.",
-   "rubriek": "Tech",
-   "score": 5.55,
-   "verified_at": "2026-12-09T22:21:13.466902+00:00",
-   "posted_at": "2026-12-09T21:45:17+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130781044525699308"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130780849998344333"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130785951806890056"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130783718641967212"
     }
    ]
   }
