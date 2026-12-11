@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-11T09:16:29.843273+00:00",
+ "generated": "2026-12-11T09:32:18.482481+00:00",
  "news": [
+  {
+   "id": "c12896",
+   "headline_nl": "Russische kruisraketten treffen Oekraïne; explosies gemeld in Cherkasy",
+   "summary_nl": "Rusland heeft in de ochtend opnieuw kruisraketten op Oekraïne afgevuurd, met explosies in de regio Cherkasy. Volgens meldingen doodde de aanval minstens vier mensen in het land.",
+   "rubriek": "Buitenland",
+   "score": 7.45,
+   "verified_at": "2026-12-11T09:32:18.482481+00:00",
+   "posted_at": "2026-12-11T09:12:08+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2131319265852846241"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2131316090399858765"
+    }
+   ]
+  },
+  {
+   "id": "c12888",
+   "headline_nl": "IEA temperd hoop op herstel olieaanbod in 2027 door tankeraanvallen",
+   "summary_nl": "Het Internationaal Energieagentschap verwacht een later herstel van het olieaanbod in 2027, mede door aanvallen op tankers. Die aanvallen bedreigen het herstel van de olieproductie.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-11T09:32:18.482481+00:00",
+   "posted_at": "2026-12-11T09:06:12+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131314596493300026"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2131316134859194439"
+    }
+   ]
+  },
   {
    "id": "c12861",
    "headline_nl": "Indonesië kiest Prabowo-bondgenoot Amran als nieuwe vicepresident",
@@ -261,6 +299,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131313371806847275"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131317313966117351"
     }
    ]
   },
@@ -3342,44 +3384,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131194786514092186"
-    }
-   ]
-  },
-  {
-   "id": "c11762",
-   "headline_nl": "TSMC-omzet in november stijgt sterk door aanhoudende vraag naar AI-chips",
-   "summary_nl": "De omzet van chipmaker TSMC is in november flink gestegen. De vraag naar AI-chips blijft sterk.",
-   "rubriek": "Tech",
-   "score": 5.3,
-   "verified_at": "2026-12-10T07:37:03.198290+00:00",
-   "posted_at": "2026-12-10T05:59:52+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130905316833333710"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130928030646141250"
-    }
-   ]
-  },
-  {
-   "id": "c11744",
-   "headline_nl": "Herziene Amazon-bezorgwet New York laat bedrijf bezorgbedrijven gebruiken",
-   "summary_nl": "Onder herziene wetgeving mag Amazon in New York zijn netwerk van kleine bezorgbedrijven blijven gebruiken. Het wetsvoorstel schrapt de eis dat het bedrijf duizenden chauffeurs direct in dienst neemt.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-10T07:05:51.413802+00:00",
-   "posted_at": "2026-12-10T05:33:11+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130898601010151554"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130917946071351537"
     }
    ]
   }
