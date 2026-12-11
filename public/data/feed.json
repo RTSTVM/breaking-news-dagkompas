@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T04:23:08.429539+00:00",
+ "generated": "2026-12-11T04:38:31.168950+00:00",
  "news": [
   {
    "id": "c12664",
@@ -40,6 +40,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2131233008522797416"
+    }
+   ]
+  },
+  {
+   "id": "c12651",
+   "headline_nl": "Trump krijgt ere-titel van FBI-agent",
+   "summary_nl": "President Trump heeft een eretitel van FBI-agent ontvangen, zo meldt AFP. Het is een van de vele onderscheidingen die hij de afgelopen tijd kreeg.",
+   "rubriek": "Buitenland",
+   "score": 4.0,
+   "verified_at": "2026-12-11T04:38:31.168950+00:00",
+   "posted_at": "2026-12-11T02:14:32+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131210997423644939"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131244055669379474"
     }
    ]
   },
@@ -178,6 +197,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131171404347576470"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131245135669207333"
     }
    ]
   },
@@ -3425,33 +3448,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2130935901664739328"
-    }
-   ]
-  },
-  {
-   "id": "c11536",
-   "headline_nl": "Ginette Kolinka, overlevende van Auschwitz, overleden op 101-jarige leeftijd",
-   "summary_nl": "Ginette Kolinka, een van de laatste overlevenden van Auschwitz-Birkenau, is 101 jaar oud overleden. President Macron eerde haar met een bericht op X.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-10T05:17:30.384873+00:00",
-   "posted_at": "2026-12-09T22:00:13+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2130784609054920912"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130889823955325355"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130984022524260611"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131057994418839635"
     }
    ]
   }
