@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:49:48.010479+00:00",
+ "generated": "2026-12-11T17:05:22.391392+00:00",
  "news": [
   {
    "id": "c13236",
@@ -40,6 +40,25 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2131422024547307939"
+    }
+   ]
+  },
+  {
+   "id": "c13225",
+   "headline_nl": "Amerikaans Huis keurt vijfjarige landbouwwet goed; Senaat moet nog instemmen",
+   "summary_nl": "Het Amerikaanse Huis van Afgevaardigden heeft een vijfjarige landbouwwet aangenomen, inclusief een voedselhulpbepaling die door Democraten werd gesteund. De Senaat moet de wet nog behandelen voor het jaareinde.",
+   "rubriek": "Buitenland",
+   "score": 6.0,
+   "verified_at": "2026-12-11T17:05:22.391392+00:00",
+   "posted_at": "2026-12-11T15:29:51+00:00",
+   "sources": [
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2131411147274199509"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131430625122935056"
     }
    ]
   },
@@ -170,6 +189,25 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2131400705680285766"
+    }
+   ]
+  },
+  {
+   "id": "c13141",
+   "headline_nl": "Canada verwelkomt Indiase premier na jarenlange spanningen over moordzaak",
+   "summary_nl": "Canada, dat India eerder beschuldigde van betrokkenheid bij de moord op een Canadese burger, ontvangt nu de Indiase premier voor een officieel bezoek. Bloomberg noemt het een van de meest opvallende koerswijzigingen van premier Carney.",
+   "rubriek": "Buitenland",
+   "score": 4.9,
+   "verified_at": "2026-12-11T17:05:22.391392+00:00",
+   "posted_at": "2026-12-11T14:00:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131388555008016716"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2131433684079174110"
     }
    ]
   },
@@ -1572,6 +1610,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131408629907468710"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131430075249611012"
     }
    ]
   },
@@ -3390,52 +3432,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131071672924971294"
-    }
-   ]
-  },
-  {
-   "id": "c12179",
-   "headline_nl": "PSV verlengt contract van zwangere speler tot medio 2029",
-   "summary_nl": "PSV heeft het contract van een speler die zwanger is verlengd tot medio 2029. Het gaat om een nieuws bericht van Voetbal International.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-10T16:27:28.145456+00:00",
-   "posted_at": "2026-12-10T14:32:25+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131034305946353768"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131057995844882678"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2131108699326333268"
-    }
-   ]
-  },
-  {
-   "id": "c12148",
-   "headline_nl": "Oekraïne treft drone-fabriek in Taganrog; minstens veertien doden",
-   "summary_nl": "Een Oekraïense aanval op een drone-fabriek in de Russische stad Taganrog heeft volgens de autoriteiten minstens veertien mensen gedood. Eerder werd gesproken van negen doden en 78 gewonden.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-10T19:36:35.774127+00:00",
-   "posted_at": "2026-12-10T14:13:21+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2131029506114683044"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2131108033958740285"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2131142446218182733"
     }
    ]
   }
