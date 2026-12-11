@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-11T15:31:33.946584+00:00",
+ "generated": "2026-12-11T15:47:15.782113+00:00",
  "news": [
+  {
+   "id": "c13212",
+   "headline_nl": "Britse toezichthouder onderzoekt accountantscontrole van BDO bij Man City",
+   "summary_nl": "De Britse accountantstoezichthouder onderzoekt de controle van accountantskantoor BDO op de jaarrekening van Manchester City. Het onderzoek richt zich op de kwaliteit van de audit.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-11T15:47:15.782113+00:00",
+   "posted_at": "2026-12-11T15:23:31+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131409553874915775"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2131413683758592473"
+    }
+   ]
+  },
   {
    "id": "c13182",
    "headline_nl": "VS-Senaat behandelt financieringswet vlak voor shutdown-deadline",
@@ -358,6 +377,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131363343587815479"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2131411971392020963"
     }
    ]
   },
@@ -1220,6 +1243,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131367777596301614"
+    }
+   ]
+  },
+  {
+   "id": "c12728",
+   "headline_nl": "Texas koopt bijna 500 miljoen dollar aan goudstaven met geld uit reservefonds",
+   "summary_nl": "De Amerikaanse staat Texas heeft voor bijna een half miljard dollar goudstaven gekocht. Het geld komt uit de 'rainy day fund', de reserve die de staat kan aanspreken om begrotingstekorten op te vangen.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-11T15:47:15.782113+00:00",
+   "posted_at": "2026-12-11T05:05:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131253908756365543"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2131413423384621430"
     }
    ]
   },
@@ -3414,52 +3456,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2131021159860711911"
-    }
-   ]
-  },
-  {
-   "id": "c12108",
-   "headline_nl": "Hoofdverdachte dodelijke explosie Tarwekamp: 'Mijn spijt is oprecht'",
-   "summary_nl": "De hoofdverdachte van de dodelijke explosie bij Tarwekamp heeft zich in de rechtbank tot de slachtoffers gericht. Hij zei dat zijn spijt oprecht is.",
-   "rubriek": "Binnenland",
-   "score": 5.15,
-   "verified_at": "2026-12-10T14:54:20.370599+00:00",
-   "posted_at": "2026-12-10T13:08:27+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131013174048485821"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131035210577785315"
-    }
-   ]
-  },
-  {
-   "id": "c12119",
-   "headline_nl": "Time kiest Anthropic-topman Dario Amodei tot Person of the Year 2026",
-   "summary_nl": "Het Amerikaanse tijdschrift Time heeft Dario Amodei, de topman van AI-bedrijf Anthropic, uitgeroepen tot Person of the Year 2026. Dat meldt The Hollywood Reporter.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-12-10T17:46:50.504128+00:00",
-   "posted_at": "2026-12-10T13:03:58+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2131012045827109121"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131046233565499826"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2131079128908497120"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131097265322254814"
     }
    ]
   }
