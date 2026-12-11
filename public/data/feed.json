@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T03:52:25.795798+00:00",
+ "generated": "2026-12-11T04:07:45.851586+00:00",
  "news": [
   {
    "id": "c12664",
@@ -105,6 +105,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131213641324044317"
+    }
+   ]
+  },
+  {
+   "id": "c12616",
+   "headline_nl": "Nikkei daalt 3,3 procent door chipaandelen",
+   "summary_nl": "De Japanse beursindex Nikkei verliest 3,3 procent, vooral door koersdalingen van chipgerelateerde aandelen. Het is een van de scherpste dalingen van de week.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-11T04:07:45.851586+00:00",
+   "posted_at": "2026-12-11T00:23:43+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2131183107998888216"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2131190480763261381"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131238811329798360"
     }
    ]
   },
@@ -3429,25 +3452,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131057994418839635"
-    }
-   ]
-  },
-  {
-   "id": "c11543",
-   "headline_nl": "Lille wint 1-0 bij Stuttgart in Champions League",
-   "summary_nl": "Lille heeft Stuttgart in de Champions League met 1-0 verslagen. Er zijn geen Nederlandse of Belgische spelers bij betrokken.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-10T05:17:30.384873+00:00",
-   "posted_at": "2026-12-09T21:58:05+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130784071936532688"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130892177152803069"
     }
    ]
   }
