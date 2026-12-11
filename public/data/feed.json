@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-11T17:21:04.803288+00:00",
+ "generated": "2026-12-11T17:37:03.411071+00:00",
  "news": [
+  {
+   "id": "c13318",
+   "headline_nl": "Trump kondigt feestdagen-staakt-het-vuren aan tussen Rusland en Oekraïne",
+   "summary_nl": "Trump meldt na een telefoongesprek met Poetin dat Rusland instemt met een staakt-het-vuren van 31 december tot 2 januari en van 6 tot 8 januari. Trump hoopt dat Russen en Oekraïners het nieuwe jaar in vrede kunnen vieren.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-11T17:37:03.411071+00:00",
+   "posted_at": "2026-12-11T17:12:20+00:00",
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2131436936124387759"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2131440071089729584"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131439301665648974"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131441773096415337"
+    }
+   ]
+  },
   {
    "id": "c13307",
    "headline_nl": "Enzo Knol breekt borstbeen en nekwervels bij val tijdens snowboarden",
@@ -386,8 +413,8 @@
   },
   {
    "id": "c13101",
-   "headline_nl": "Japan kondigt defensiebudget van 413 miljard dollar aan voor komende vijf jaar",
-   "summary_nl": "Premier Takaichi heeft een defensiebudget van 413 miljard dollar aangekondigd voor de komende vijf jaar. Japan versterkt zo zijn militaire capaciteit in een veranderend veiligheidsklimaat in Azië.",
+   "headline_nl": "Japan trekt 66,3 biljoen yen (411 miljard dollar) uit voor defensie in vijf jaar",
+   "summary_nl": "Premier Takaichi heeft 66,3 biljoen yen (ongeveer 411 miljard dollar) gereserveerd voor defensie in de komende vijf jaar. Dat is volgens Bloomberg minder dan de VS en Japanse haviken eisen.",
    "rubriek": "Buitenland",
    "score": 5.8,
    "verified_at": "2026-12-11T14:44:17.804542+00:00",
@@ -611,6 +638,29 @@
     {
      "name": "EU Council",
      "url": "https://x.com/EUCouncil/status/2131367839827365968"
+    }
+   ]
+  },
+  {
+   "id": "c13057",
+   "headline_nl": "Meerderheid geplande datacenters in Texas heeft nog geen klanten",
+   "summary_nl": "Uit onderzoek van de Financial Times blijkt dat de meeste voorgenomen datacenters in Texas geen klanten hebben. Dat roept vragen op over de haalbaarheid van de AI-investeringen.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-11T17:37:03.411071+00:00",
+   "posted_at": "2026-12-11T12:28:01+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131365387367313561"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131426587455238209"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131440135912722705"
     }
    ]
   },
@@ -3402,44 +3452,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131058322627539044"
-    }
-   ]
-  },
-  {
-   "id": "c12241",
-   "headline_nl": "Nasdaq plant handelsplatform voor getokeniseerde aandelen in 2027",
-   "summary_nl": "Nasdaq wil in het tweede kwartaal van 2027 een handelsplatform lanceren voor getokeniseerde aandelen. Het platform wordt opgezet samen met BNY en cryptobeurs Kraken.",
-   "rubriek": "Economie",
-   "score": 3.9,
-   "verified_at": "2026-12-10T16:12:00.718423+00:00",
-   "posted_at": "2026-12-10T15:48:45+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131053847460139163"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2131053513836994798"
-    }
-   ]
-  },
-  {
-   "id": "c12201",
-   "headline_nl": "Amazon huurt Relativity Space in voor lancering internetsatellieten",
-   "summary_nl": "Amazon zet Relativity Space, het bedrijf van Eric Schmidt, in om de volgende generatie internetsatellieten te lanceren. Het past in de uitbouw van Amazons satellietnetwerk.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-12-10T22:29:22.607998+00:00",
-   "posted_at": "2026-12-10T15:05:54+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131042731908555224"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131153243854061954"
     }
    ]
   }
