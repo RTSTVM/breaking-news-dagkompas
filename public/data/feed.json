@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-11T12:07:11.002396+00:00",
+ "generated": "2026-12-11T12:22:48.478023+00:00",
  "news": [
+  {
+   "id": "c13010",
+   "headline_nl": "Drie nieuwe aanhoudingen in onderzoek naar kapperszaken Vlaardingen",
+   "summary_nl": "De politie Rotterdam heeft op woensdag 9 december drie nieuwe aanhoudingen verricht in het onderzoek naar de aanslagen op kapperszaken in Vlaardingen. Eerder werden al een jongen van 15, een jongen van 16 en een man van 20 opgepakt.",
+   "rubriek": "Binnenland",
+   "score": 4.25,
+   "verified_at": "2026-12-11T12:22:48.478023+00:00",
+   "posted_at": "2026-12-11T11:44:13+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131354363906179418"
+    },
+    {
+     "name": "Politie Eenheid Rotterdam",
+     "url": "https://x.com/POL_Rotterdam/status/2131357863184638196"
+    }
+   ]
+  },
   {
    "id": "c12999",
    "headline_nl": "Van Dijk trainde niet met Liverpool; Gravenberch mist duel met Leeds",
@@ -36,6 +55,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131348054615740738"
+    }
+   ]
+  },
+  {
+   "id": "c12947",
+   "headline_nl": "Frans parlement stemt unaniem voor schrappen van seksplicht in huwelijk",
+   "summary_nl": "De Franse Nationale Assemblee heeft met 420 stemmen voor en nul tegen ingestemd met het einde van de seksplicht binnen het huwelijk. Het voorstel moet nog verder door het wetgevingsproces.",
+   "rubriek": "Buitenland",
+   "score": 4.3,
+   "verified_at": "2026-12-11T12:22:48.478023+00:00",
+   "posted_at": "2026-12-11T10:22:22+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131333765666336896"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131358548848468306"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131357102295924849"
     }
    ]
   },
@@ -527,8 +569,8 @@
   },
   {
    "id": "c12757",
-   "headline_nl": "Ledger waarschuwt: Taproot-bitcoin mogelijk gecompromitteerd bij oude app",
-   "summary_nl": "Ledger adviseert gebruikers van bitcoin-app-versies ouder dan 2.6.0 die vanaf Taproot-adressen hebben verstuurd hun hele account als mogelijk gecompromitteerd te beschouwen en hun geld direct te verplaatsen. Herstelzinnen en niet-Taproot-accounts zijn volgens Ledger niet getroffen.",
+   "headline_nl": "Ledger: ongeveer 1 bitcoin mogelijk misbruikt via kwetsbaarheid in oude app",
+   "summary_nl": "Ledger meldt dat ongeveer 1 BTC in transacties is gezien die mogelijk wijzen op misbruik van een kwetsbaarheid in de oude Taproot-app. Gebruikers wordt geadviseerd hun geld direct te verplaatsen, en het onderzoek loopt nog.",
    "rubriek": "Tech",
    "score": 4.8,
    "verified_at": "2026-12-11T10:34:32.243556+00:00",
@@ -541,6 +583,10 @@
     {
      "name": "Wu Blockchain (Colin Wu)",
      "url": "https://x.com/WuBlockchain/status/2131332398331654423"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2131359253432766735"
     }
    ]
   },
@@ -3386,52 +3432,6 @@
     {
      "name": "Breaking Defense",
      "url": "https://x.com/BreakingDefense/status/2131132416458629606"
-    }
-   ]
-  },
-  {
-   "id": "c11888",
-   "headline_nl": "Brand op Maasvlakte mogelijk sabotage van ander land; politie onderzoekt",
-   "summary_nl": "De brand op de Maasvlakte is mogelijk aangestoken en zou volgens NU.nl een sabotageactie van een ander land kunnen zijn, wat volgens bronnen past in het huidige dreigingsbeeld. De politie onderzoekt verdachten.",
-   "rubriek": "Binnenland",
-   "score": 5.1,
-   "verified_at": "2026-12-10T10:27:55.829097+00:00",
-   "posted_at": "2026-12-10T09:02:08+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130951184101843416"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130969259652100594"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130977915080708589"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130977731600912636"
-    }
-   ]
-  },
-  {
-   "id": "c11884",
-   "headline_nl": "Geweld in Overasselt draait om cocaïneruzie, zegt justitie",
-   "summary_nl": "Volgens justitie hangt het geweld in Overasselt samen met een ruzie over cocaïne tussen Jos Leijdekkers en een groep dieven en smokkelaars. Onder de hoofdrolspelers zijn de broers Edgar en Pieter van L. en Jan G.",
-   "rubriek": "Binnenland",
-   "score": 4.4,
-   "verified_at": "2026-12-10T12:33:06.639648+00:00",
-   "posted_at": "2026-12-10T08:56:07+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130949671220641842"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131000271111164023"
     }
    ]
   }
