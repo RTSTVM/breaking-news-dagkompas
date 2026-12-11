@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:34:08.209827+00:00",
+ "generated": "2026-12-11T16:49:48.010479+00:00",
  "news": [
   {
    "id": "c13236",
@@ -17,6 +17,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2131418277385826560"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2131429948178956537"
     }
    ]
   },
@@ -135,6 +139,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2131419268881211726"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2131428144024592657"
     }
    ]
   },
@@ -1151,6 +1159,25 @@
    ]
   },
   {
+   "id": "c12800",
+   "headline_nl": "Brazilië plaatst eerste staatsobligaties in China voor 4,5 miljard yuan",
+   "summary_nl": "Brazilië heeft donderdag zijn eerste staatsobligaties op de binnenlandse Chinese markt verkocht, goed voor 4,5 miljard yuan (ongeveer 674 miljoen dollar). De uitgifte maakt deel uit van de panda-obligaties van het land.",
+   "rubriek": "Economie",
+   "score": 2.95,
+   "verified_at": "2026-12-11T16:49:48.010479+00:00",
+   "posted_at": "2026-12-11T06:50:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131280333509103948"
+    },
+    {
+     "name": "The Brazilian Report",
+     "url": "https://x.com/BrazilianReport/status/2131429888506614215"
+    }
+   ]
+  },
+  {
    "id": "c12788",
    "headline_nl": "WK darts 2026/27 begint vandaag in Alexandra Palace",
    "summary_nl": "Het wereldkampioenschap darts van seizoen 2026/27 start vandaag in Alexandra Palace in Londen. Het toernooi wordt georganiseerd door de PDC.",
@@ -1495,6 +1522,10 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/BarakRavid/status/2131364338346717413"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131429881909002572"
     }
    ]
   },
@@ -1868,8 +1899,8 @@
   },
   {
    "id": "c12590",
-   "headline_nl": "Nederland zoekt Europese steun tegen nieuwe Amerikaanse ASML-exportbeperkingen",
-   "summary_nl": "Nederland probeert Europese bondgenoten te winnen om zich te verzetten tegen een nieuwe Amerikaanse wet die de verkoop van ASML-machines in China verder beperkt. Volgens Bloomberg zou de wet in de komende dagen worden aangenomen.",
+   "headline_nl": "Sjoerdsma: MATCH Act moet na Washington-bezoek nog steeds van tafel",
+   "summary_nl": "Minister Sjoerdsma is na zijn bezoek aan Washington niet optimistischer geworden over de Amerikaanse exportbeperkingen voor ASML. Volgens hem moet de MATCH Act nog steeds van tafel.",
    "rubriek": "Tech",
    "score": 6.4,
    "verified_at": "2026-12-11T01:34:00.912273+00:00",
@@ -3405,33 +3436,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2131142446218182733"
-    }
-   ]
-  },
-  {
-   "id": "c12162",
-   "headline_nl": "Coinbase zet deadlines voor quantumbestendige bewaring van bitcoin",
-   "summary_nl": "Coinbase wil in januari 2027 alle bitcoin in bewaring quantumbestendig hebben en eind 2027 alle activa. Klanten hoeven hier zelf niets voor te doen.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-12-10T16:27:28.145456+00:00",
-   "posted_at": "2026-12-10T14:12:20+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2131029250446655573"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2131056348293198013"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131082798609895561"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2131113533911761243"
     }
    ]
   }
