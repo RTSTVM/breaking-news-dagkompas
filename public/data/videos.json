@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-11T12:51:32.602205+00:00",
+ "generated": "2026-12-11T13:08:49.568251+00:00",
  "videos": [
+  {
+   "date": "2026-12-11",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c13050",
+   "headline_nl": "EU keurt bijna 3 miljard euro voor Oekraïne goed na hervormingen",
+   "rubriek": "Buitenland",
+   "duration_s": 36,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_4_130841.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_4_130841.jpg",
+   "produced_at": "2026-12-11T13:08:49.568015+00:00"
+  },
   {
    "date": "2026-12-11",
    "position": 3,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-29/item_5_132724.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-29/item_5_132724.jpg",
    "produced_at": "2026-11-29T13:27:30.356156+00:00"
-  },
-  {
-   "date": "2026-11-29",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c3771",
-   "headline_nl": "Beach Boys-medeoprichter Mike Love overleden op 85-jarige leeftijd",
-   "rubriek": "Cultuur en leven",
-   "duration_s": 38,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-29/item_4_132221.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-29/item_4_132221.jpg",
-   "produced_at": "2026-11-29T13:22:27.121661+00:00"
   }
  ],
  "show": {

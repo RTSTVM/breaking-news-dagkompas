@@ -97,6 +97,72 @@
      "posted_at": "2026-12-11T12:37:46+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c11758",
+   "headline_nl": "Bank of Japan verhoogt naar verwachting volgende week rente naar 1,5 procent",
+   "summary_nl": "De Japanse centrale bank zou volgende week de beleidsrente verhogen naar 1,5 procent. Het zou een verdere stap zijn in het afbouwen van het lage rentebeleid.",
+   "rubriek": "Economie",
+   "score": 5.9,
+   "chosen_at": "2026-12-11T13:09:55.414600+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130906494702850248",
+     "posted_at": "2026-12-10T06:04:33+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130931334289707511",
+     "posted_at": "2026-12-10T07:43:15+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2131011068218544521",
+     "posted_at": "2026-12-10T13:00:05+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131194786514092186",
+     "posted_at": "2026-12-11T01:10:07+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131272790544191507",
+     "posted_at": "2026-12-11T06:20:05+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131372190704521534",
+     "posted_at": "2026-12-11T12:55:03+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c12617",
+   "headline_nl": "EU wil nieuwe handelsinstrumenten inzetten tegen China",
+   "summary_nl": "De Europese Unie werkt aan nieuwe handelsinstrumenten om China aan te pakken. Critici twijfelen of de maatregelen effectief zullen zijn.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "chosen_at": "2026-12-11T13:09:55.414600+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2131189623078486207",
+     "posted_at": "2026-12-11T00:49:36+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131257626008691082",
+     "posted_at": "2026-12-11T05:19:49+00:00"
+    }
+   ]
   }
  ]
 }
