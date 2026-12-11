@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T01:18:34.315261+00:00",
+ "generated": "2026-12-11T01:34:00.912273+00:00",
  "news": [
   {
    "id": "c12611",
@@ -48,6 +48,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131171404347576470"
+    }
+   ]
+  },
+  {
+   "id": "c12590",
+   "headline_nl": "Nederland zoekt Europese steun tegen nieuwe Amerikaanse ASML-exportbeperkingen",
+   "summary_nl": "Nederland probeert Europese bondgenoten te winnen om zich te verzetten tegen een nieuwe Amerikaanse wet die de verkoop van ASML-machines in China verder beperkt. Volgens Bloomberg zou de wet in de komende dagen worden aangenomen.",
+   "rubriek": "Tech",
+   "score": 6.4,
+   "verified_at": "2026-12-11T01:34:00.912273+00:00",
+   "posted_at": "2026-12-10T23:25:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131168342962569490"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2131194501767020867"
     }
    ]
   },
@@ -266,6 +285,29 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2131180999606145361"
+    }
+   ]
+  },
+  {
+   "id": "c12521",
+   "headline_nl": "Derde seizoen van P-Valley start met sterke kijkcijfers",
+   "summary_nl": "De derde reeks van de dramaserie P-Valley trekt sterke kijkcijfers bij de start. Het gaat om een nichetitel met een beperkt maatschappelijk bereik.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-11T01:34:00.912273+00:00",
+   "posted_at": "2026-12-10T21:17:34+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2131136261637497115"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131166141653676174"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131195362161660168"
     }
    ]
   },
@@ -2646,6 +2688,33 @@
    ]
   },
   {
+   "id": "c11758",
+   "headline_nl": "Bank of Japan verhoogt naar verwachting volgende week rente naar 1,5 procent",
+   "summary_nl": "De Japanse centrale bank zou volgende week de beleidsrente verhogen naar 1,5 procent. Het zou een verdere stap zijn in het afbouwen van het lage rentebeleid.",
+   "rubriek": "Economie",
+   "score": 5.9,
+   "verified_at": "2026-12-11T01:34:00.912273+00:00",
+   "posted_at": "2026-12-10T06:04:33+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130906494702850248"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2130931334289707511"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2131011068218544521"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131194786514092186"
+    }
+   ]
+  },
+  {
    "id": "c11762",
    "headline_nl": "TSMC-omzet in november stijgt sterk door aanhoudende vraag naar AI-chips",
    "summary_nl": "De omzet van chipmaker TSMC is in november flink gestegen. De vraag naar AI-chips blijft sterk.",
@@ -3383,83 +3452,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130780810512916565"
-    }
-   ]
-  },
-  {
-   "id": "c11530",
-   "headline_nl": "Huis van Afgevaardigden keurt verbod op Chinese auto's in VS tot 2042 goed",
-   "summary_nl": "Het Amerikaanse Huis van Afgevaardigden heeft een wetsvoorstel aangenomen dat Chinese voertuigen tot minstens 2042 uit de VS weert. Het voorstel moet nog door de Senaat.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-09T22:21:13.466902+00:00",
-   "posted_at": "2026-12-09T21:42:47+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130780746595930574"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130780221494178077"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130785362985333129"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2130804501917716882"
-    }
-   ]
-  },
-  {
-   "id": "c11531",
-   "headline_nl": "VS-inflatie blijft in november op 3,7 procent; maandcijfer daalt 0,1 procent",
-   "summary_nl": "De consumentenprijzen zijn in november maandelijks met 0,1 procent gedaald, onder meer door lagere benzineprijzen. Het jaarcijfer bleef steken op 3,7 procent.",
-   "rubriek": "Economie",
-   "score": 4.4,
-   "verified_at": "2026-12-10T03:29:41.361398+00:00",
-   "posted_at": "2026-12-09T21:41:44+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130779956753961066"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130819649818218736"
-    },
-    {
-     "name": "Nick Timiraos",
-     "url": "https://x.com/NickTimiraos/status/2130861784148152365"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131021929251266704"
-    }
-   ]
-  },
-  {
-   "id": "c11511",
-   "headline_nl": "Huis behandelt impeachment-amendement tegen Trump; Democraten stemmen 'present'",
-   "summary_nl": "In het Huis van Afgevaardigden is een amendement ingediend om Trump te impeachen. Republikein Massie is de enige GOP-er die 'present' stemt bij een poging de resolutie te doden, en veel Democraten, onder wie Jeffries, doen hetzelfde.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-09T22:52:49.145428+00:00",
-   "posted_at": "2026-12-09T21:29:39+00:00",
-   "sources": [
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130776914654847224"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130793558844059661"
-    },
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2130792480299729312"
     }
    ]
   }
