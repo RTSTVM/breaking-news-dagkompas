@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T18:54:26.719640+00:00",
+ "generated": "2026-12-11T19:10:00.783913+00:00",
  "news": [
   {
    "id": "c13386",
@@ -94,6 +94,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2131441773096415337"
+    }
+   ]
+  },
+  {
+   "id": "c13313",
+   "headline_nl": "Bierprijzen op WK darts sterk gestegen",
+   "summary_nl": "Een biertje kost tijdens het WK darten in Alexandra Palace fors meer dan gebruikelijk. Bezoekers moeten dus diep in de buidel tasten.",
+   "rubriek": "Sport",
+   "score": 3.0,
+   "verified_at": "2026-12-11T19:10:00.783913+00:00",
+   "posted_at": "2026-12-11T16:53:41+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2131432241288876496"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131459641611530717"
     }
    ]
   },
@@ -3425,33 +3444,6 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2131079776999731671"
-    }
-   ]
-  },
-  {
-   "id": "c12297",
-   "headline_nl": "Ron Howard dringt aan op federale filmbelastingkorting in Amerikaans Congres",
-   "summary_nl": "Regisseur Ron Howard roept het Amerikaanse Congres op een federale filmbelastingkorting in te voeren voordat het tijdvenster sluit. Hij spreekt van een keerpunt voor de Amerikaanse filmindustrie.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.55,
-   "verified_at": "2026-12-10T16:59:29.503753+00:00",
-   "posted_at": "2026-12-10T16:15:10+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2131060160923840703"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131064256389140577"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2131099579886231884"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2131126653120319933"
     }
    ]
   }
