@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-11T02:04:37.711644+00:00",
+ "generated": "2026-12-11T02:19:53.515194+00:00",
  "news": [
+  {
+   "id": "c12649",
+   "headline_nl": "Andrew Garfield op de rode loper bij première van 'Artificial' in Los Angeles",
+   "summary_nl": "Acteur Andrew Garfield is aangekomen bij de première van de film 'Artificial' in Los Angeles. Het gaat om een gebeurtenis rond de premiere zonder nieuws over de inhoud.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-11T02:19:53.515194+00:00",
+   "posted_at": "2026-12-11T02:09:09+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131209867730071970"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131209641908674932"
+    }
+   ]
+  },
   {
    "id": "c12611",
    "headline_nl": "NBC viert 100-jarig bestaan met feestelijke red carpet-avond",
@@ -3441,25 +3460,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130783718641967212"
-    }
-   ]
-  },
-  {
-   "id": "c11525",
-   "headline_nl": "Congres wil beperkingen op training met Boeing-Saab T-7 na problemen met toestel",
-   "summary_nl": "Zowel het Huis van Afgevaardigden als de Senaat stellen in de defensiewetgeving beperkingen voor op de training met het T-7-trainingsvliegtuig. De maatregel volgt op problemen met het toestel eerder dit jaar.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-09T22:05:32.304461+00:00",
-   "posted_at": "2026-12-09T21:45:07+00:00",
-   "sources": [
-    {
-     "name": "Breaking Defense",
-     "url": "https://x.com/BreakingDefense/status/2130782218939248787"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130780810512916565"
     }
    ]
   }
