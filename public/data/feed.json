@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T00:01:31.815537+00:00",
+ "generated": "2026-12-11T00:16:55.207935+00:00",
  "news": [
   {
    "id": "c12596",
@@ -133,8 +133,8 @@
   },
   {
    "id": "c12540",
-   "headline_nl": "Protect College Sports Act: Huis en Senaat zoeken akkoord over sportwet",
-   "summary_nl": "Het Amerikaanse Huis van Afgevaardigden past de Protect College Sports Act aan om hem door de Kamer te krijgen. Of de Senaat opnieuw tijd en steun heeft om het wetsvoorstel aan te nemen, is nog onduidelijk.",
+   "headline_nl": "Procedureel voorstel voor college-sportwet in Congres mislukt",
+   "summary_nl": "Wetgeving om de regels voor universitaire sport te herzien, de betalingen aan atleten te beperken en spelers één transfer per carrière toe te staan, is gestrand op een procedurele stemming. Huis en Senaat zoeken nog naar een akkoord.",
    "rubriek": "Buitenland",
    "score": 4.6,
    "verified_at": "2026-12-10T22:29:22.607998+00:00",
@@ -151,6 +151,10 @@
     {
      "name": "Manu Raju",
      "url": "https://x.com/mkraju/status/2131152022023877104"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131175897076015490"
     }
    ]
   },
@@ -431,6 +435,29 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2131124383452164538"
+    }
+   ]
+  },
+  {
+   "id": "c12440",
+   "headline_nl": "Amerikaans begrotingstekort in november 28 procent hoger dan een jaar eerder",
+   "summary_nl": "Het Amerikaanse begrotingstekort is in november gestegen en ligt 28 procent hoger dan een jaar eerder. De hogere rentelasten op de staatsschuld zijn daarvan een belangrijke oorzaak.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-11T00:16:55.207935+00:00",
+   "posted_at": "2026-12-10T19:15:51+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131105632467952020"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131122656535539899"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131174643373420968"
     }
    ]
   },
@@ -3437,33 +3464,6 @@
     {
      "name": "Javier Blas",
      "url": "https://x.com/JavierBlas/status/2131014109978034536"
-    }
-   ]
-  },
-  {
-   "id": "c11491",
-   "headline_nl": "Russische rechter verlengt hechtenis van Japanse journalist wegens spionage",
-   "summary_nl": "Een Russische rechtbank heeft de detentie van een Japanse journalist verlengd. Hij wordt verdacht van spionage.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-10T05:33:08.324180+00:00",
-   "posted_at": "2026-12-09T20:49:11+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130766734416097439"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130895245474689352"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130907261925237155"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2131011556163064304"
     }
    ]
   }
