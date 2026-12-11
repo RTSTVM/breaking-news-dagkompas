@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-11T01:03:07.107680+00:00",
+ "generated": "2026-12-11T01:18:34.315261+00:00",
  "news": [
+  {
+   "id": "c12611",
+   "headline_nl": "NBC viert 100-jarig bestaan met feestelijke red carpet-avond",
+   "summary_nl": "Tal van bekende gezichten van NBC, waaronder Jimmy Fallon, Simone Biles en Queen Latifah, verschenen op het rode tapijt bij de NBC100-viering. De live-uitzending van het jubileum was daarmee gestart.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-11T01:18:34.315261+00:00",
+   "posted_at": "2026-12-11T00:06:04+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131182078658265224"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131181899825750355"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131181223884267599"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131180538149118141"
+    }
+   ]
+  },
   {
    "id": "c12596",
    "headline_nl": "TelevisaUnivision maakt Juan Pablo Newman tot ceo; Daniel Alegre vertrekt",
@@ -346,6 +373,25 @@
    ]
   },
   {
+   "id": "c12471",
+   "headline_nl": "Japan geraakt door EU-quota voor Chinese auto's",
+   "summary_nl": "Japanse autofabrikanten komen klem te zitten tussen EU-quota die zich richten op Chinese automerken. Dat meldt Nikkei Asia.",
+   "rubriek": "Economie",
+   "score": 4.3,
+   "verified_at": "2026-12-11T01:18:34.315261+00:00",
+   "posted_at": "2026-12-10T20:08:13+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2131118810052583635"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131193510971797854"
+    }
+   ]
+  },
+  {
    "id": "c12468",
    "headline_nl": "Huis verwerpt opnieuw procedureregel voor defensiewet met chipexportcontroles",
    "summary_nl": "Het Amerikaanse Huis van Afgevaardigden heeft de jaarlijkse defensiewet met exportcontroles op AI-chips naar China niet door de procedure geloodst. Daarmee komt de aanpak van chipsmokkel naar China in gevaar.",
@@ -553,6 +599,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2131101090074517885"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2131192004797186057"
     }
    ]
   },
@@ -3410,52 +3460,6 @@
     {
      "name": "Manu Raju",
      "url": "https://x.com/mkraju/status/2130792480299729312"
-    }
-   ]
-  },
-  {
-   "id": "c11512",
-   "headline_nl": "Trump: Fed doet 'alles om de economie te doden' na unanieme renteverhoging",
-   "summary_nl": "Trump heeft de Federal Reserve beschuldigd van het 'alles doen om de economie te doden' nadat de centrale bank unaniem de rente verhoogde. Hij negeerde daarmee zijn oproep tot lagere leenkosten.",
-   "rubriek": "Economie",
-   "score": 6.2,
-   "verified_at": "2026-12-09T22:21:13.466902+00:00",
-   "posted_at": "2026-12-09T21:26:43+00:00",
-   "sources": [
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2130776179393134684"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2130782795547205890"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130818549434253316"
-    }
-   ]
-  },
-  {
-   "id": "c11503",
-   "headline_nl": "Telemundo-topman Luis Fernández gaat met pensioen; Javier Pons wordt president",
-   "summary_nl": "Luis Fernández trekt zich in de zomer van 2027 terug als voorzitter van Telemundo Enterprises. Javier Pons wordt opgeklommen tot president van het bedrijf.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-09T21:34:30.765084+00:00",
-   "posted_at": "2026-12-09T21:05:04+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130770730606629292"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2130771430375919997"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130770774105669924"
     }
    ]
   }
