@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:30:16.272072+00:00",
+ "generated": "2026-12-11T08:45:58.738808+00:00",
  "news": [
   {
    "id": "c12861",
@@ -17,6 +17,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131301733888381084"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2131305691415450070"
     }
    ]
   },
@@ -74,6 +78,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2131294095255457811"
+    }
+   ]
+  },
+  {
+   "id": "c12794",
+   "headline_nl": "Changi-luchthaven onderzoekt diefstal van gegevens van 1,7 miljoen passagiers",
+   "summary_nl": "De exploitant van Singapore's Changi Airport heeft een onderzoek ingesteld naar de diefstal van persoonsgegevens van 1,7 miljoen reizigers. Ook paspoortgegevens zouden zijn buitgemaakt.",
+   "rubriek": "Tech",
+   "score": 4.15,
+   "verified_at": "2026-12-11T08:45:58.738808+00:00",
+   "posted_at": "2026-12-11T06:59:39+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2131282747935363255"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131305516441743530"
     }
    ]
   },
@@ -272,6 +295,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131288307447267330"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131305696922612152"
     }
    ]
   },
@@ -3353,33 +3380,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2131005827456668092"
-    }
-   ]
-  },
-  {
-   "id": "c11718",
-   "headline_nl": "Tweede Kamer waarschijnlijk akkoord met alle begrotingen; kabinet krijgt steun Pro en Volt",
-   "summary_nl": "De Tweede Kamer stemt vandaag naar verwachting in met alle begrotingen, zo meldt RTL Nieuws. Het kabinet heeft daarvoor de steun van Pro en Volt.",
-   "rubriek": "Binnenland",
-   "score": 6.8,
-   "verified_at": "2026-12-10T05:17:30.384873+00:00",
-   "posted_at": "2026-12-10T05:01:11+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130891036767527187"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2130890549158879522"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131071674430742672"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131081110536757275"
     }
    ]
   }
