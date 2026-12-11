@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T05:24:08.278284+00:00",
+ "generated": "2026-12-11T05:39:31.535191+00:00",
  "news": [
   {
    "id": "c12664",
@@ -128,6 +128,25 @@
    ]
   },
   {
+   "id": "c12617",
+   "headline_nl": "EU wil nieuwe handelsinstrumenten inzetten tegen China",
+   "summary_nl": "De Europese Unie werkt aan nieuwe handelsinstrumenten om China aan te pakken. Critici twijfelen of de maatregelen effectief zullen zijn.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-12-11T05:39:31.535191+00:00",
+   "posted_at": "2026-12-11T00:49:36+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2131189623078486207"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131257626008691082"
+    }
+   ]
+  },
+  {
    "id": "c12616",
    "headline_nl": "Nikkei daalt 3,3 procent door chipaandelen",
    "summary_nl": "De Japanse beursindex Nikkei verliest 3,3 procent, vooral door koersdalingen van chipgerelateerde aandelen. Het is een van de scherpste dalingen van de week.",
@@ -247,6 +266,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2131167511941157182"
+    }
+   ]
+  },
+  {
+   "id": "c12574",
+   "headline_nl": "Techaandelen onder druk door AI-zorgen en stijgende rente",
+   "summary_nl": "Op de Amerikaanse beurs komt het tech- en mediasegment onder druk te staan door zorgen over AI en hogere rentes. Beleggers reageren met forse koersdalingen.",
+   "rubriek": "Economie",
+   "score": 6.05,
+   "verified_at": "2026-12-11T05:39:31.535191+00:00",
+   "posted_at": "2026-12-10T22:39:31+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131156889069314266"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131257684498264516"
     }
    ]
   },
@@ -3406,52 +3444,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2130813503682269329"
-    }
-   ]
-  },
-  {
-   "id": "c11553",
-   "headline_nl": "Verbod op aandelenhandel door Congresleden aangenomen; voorstel Luna haalt niet",
-   "summary_nl": "Het Huis van Afgevaardigden heeft het verbod op aandelenhandel door Congresleden van Bryan Steil aangenomen. Een vergelijkbaar voorstel van Anna Paulina Luna haalde de vereiste tweederdemeerderheid niet.",
-   "rubriek": "Buitenland",
-   "score": 5.35,
-   "verified_at": "2026-12-09T23:08:15.906121+00:00",
-   "posted_at": "2026-12-09T22:12:27+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130787685509796128"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130797137596473430"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130795395609461058"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2130803316154040348"
-    }
-   ]
-  },
-  {
-   "id": "c11541",
-   "headline_nl": "Borussia Dortmund wint 2-1 van Inter in Champions League",
-   "summary_nl": "Borussia Dortmund heeft Inter met 2-1 verslagen in de Champions League. Er zijn geen Nederlandse of Belgische spelers bij betrokken.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-10T08:08:19.970889+00:00",
-   "posted_at": "2026-12-09T22:01:40+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130784972877467981"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130935901664739328"
     }
    ]
   }
