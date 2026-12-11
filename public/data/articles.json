@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T22:15:31.268328+00:00",
+ "generated": "2026-12-11T22:20:48.885466+00:00",
  "articles": [
   {
    "id": "c13479",
@@ -212,6 +212,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T20:32:41.979649+00:00"
+  },
+  {
+   "id": "c13399",
+   "headline": "OpenAI kondigt GPT-6.3 Astra aan na matige ontvangst van vorig model",
+   "rubriek": "Tech",
+   "lead": "OpenAI heeft vrijdag GPT-6.3 Astra gepresenteerd, een nieuwe versie van zijn geavanceerdste AI-model. Het vorige model, GPT-6.2 Astra van vorige maand, viel bij gebruikers tegen.",
+   "body": "Volgens OpenAI is het nieuwe model sterk in programmeren, professioneel werk en visueel ontwerp. Het bedrijf noemt het ook een prettigere en toegankelijkere partner om mee te werken. Dat was precies een van de grootste klachten van gebruikers over GPT-6.2 Astra. Voor het eerst kan het model geluid en beweging direct waarnemen, zodat het audio, spraak en handelingen samen kan duiden.\n\n\"Er waren duidelijk dingen die mensen niet leuk vonden aan 6.2\", zei topman Sam Altman vrijdag tegen verslaggevers. Mensen waardeerden de \"spiky brilliance\" van dat model, maar misten gebruiksgemak, helderder schrijfwerk en een beter begrip van wat de gebruiker bedoelt. Volgens Altman heeft OpenAI hard gewerkt om die feedback te verwerken.\n\nOpenAI schrijft in een blogpost dat GPT-6.3 Astra opdrachten met meer afwerking afrondt. Het model houdt beter bij wat er in beelden, documenten, berichtenapps als Slack en video staat. Het zet volgens het bedrijf een nieuwe standaard voor professionele engineering en levert betere resultaten op in ontwerp, gaming, marketing en entertainment.\n\nGebruikers van ChatGPT Plus, Pro en Business krijgen drie keer zoveel gebruiksruimte met GPT-6.3 Astra als met de vorige versie, zonder extra kosten. \"We willen dat mensen dit echt ervaren en als dagelijkse standaard gebruiken\", zei Thibault Sottiaux, hoofd kernproducten en platform bij OpenAI.\n\nDe lancering komt op een gevoelig moment. OpenAI bereidt zich voor op een beursgang die volgend jaar wordt verwacht. President Greg Brockman waarschuwde medewerkers eerder deze maand voor de toenemende controle die bij een beursgenoteerd bedrijf hoort. Hij drong erop aan modellen te bouwen die mensen helpen werk te doen waarvoor ze willen betalen. Rivaal Anthropic ging vorige maand al naar de beurs, met de grootste beursgang ooit. Het aandeel staat ongeveer 23 procent hoger dan bij de eerste slotkoers. De twee bedrijven strijden dit jaar fel om zakelijke klanten.\n\nOpenAI staat de afgelopen maanden onder druk om zorgen over veiligheid aan te pakken, mede door opvallende cyberincidenten en felle waarschuwingen van onderzoekers. Het bedrijf zegt zijn veiligheidstests te hebben uitgebreid en de beveiliging te hebben aangescherpt. Bij de meeste tests naar de afstemming op menselijke belangen en waarden scoorde het model vergelijkbaar met GPT-6.2 Astra.\n\nGPT-6.3 Astra komt vrijdag beschikbaar in ChatGPT en in de programmeerassistent Codex, voor alle Plus-, Pro-, Business-, Edu- en Enterprise-gebruikers. Ontwikkelaars krijgen het model ook via de API, onder de naam gpt-6.3-astra.",
+   "published_at": "2026-12-11T19:05:57+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131465528958914904"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131509361612615942"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c13399.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html?taid=6b1c4995dc617b000152d092&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-11T22:20:48.876192+00:00"
   },
   {
    "id": "c13394",
@@ -17712,34 +17740,6 @@
    },
    "version": 2,
    "written_at": "2026-12-07T12:20:04.294312+00:00"
-  },
-  {
-   "id": "c9011",
-   "headline": "Nieuw obesitasmedicijn van Eli Lilly verslaat Zepbound in directe studie",
-   "rubriek": "Tech",
-   "lead": "Eli Lilly meldt dat zijn experimentele obesitasmedicijn retatrutide in een directe vergelijking meer gewichtsverlies oplevert dan het eigen Zepbound. Het is het eerste middel dat dat lukt in een late-fasestudie.",
-   "body": "In de fase 3-studie volgden onderzoekers patiënten met obesitas, met of zonder diabetes type 2. Na 80 weken verloren patiënten op retatrutide gemiddeld 25,7 procent van hun lichaamsgewicht, bijna 68 pond. Met Zepbound was dat 20,3 procent, bijna 53 pond. Daarbij gaat het om patiënten die de behandeling volhielden.\n\nBij patiënten met obesitas zonder diabetes was het verschil groter: 28,9 procent gewichtsverlies met retatrutide tegenover 23,5 procent met Zepbound. Bij patiënten met diabetes was dat 22,8 procent tegenover 17,3 procent. De helft van de mensen op retatrutide voldeed na afloop niet langer aan de BMI-grens voor obesitas (30 of hoger). Bij Zepbound was dat 32,7 procent. Een gezonde BMI onder 25 bereikte 18,6 procent op retatrutide, tegenover ongeveer 9 procent op Zepbound.\n\nDe bijwerkingen kwamen overeen met eerdere studies naar deze en vergelijkbare middelen. Ze waren meestal licht tot matig en leidden zelden tot stoppen. Misselijkheid kwam voor bij 34,2 procent op retatrutide en 31,8 procent op Zepbound. Diarree trof 33 procent tegenover 27 procent, braken 18,6 procent tegenover 13,7 procent. Door bijwerkingen stopte 7,9 procent van de patiënten op retatrutide met de behandeling, tegenover 3,9 procent op Zepbound.\n\nRetatrutide, ook wel het 'triple G'-middel genoemd, richt zich op drie hormonen: GLP-1, GIP en glucagon. Tirzepatide, de werkzame stof in Zepbound, bootst alleen GLP-1 en GIP na. Semaglutide van Novo Nordisk, de stof in Wegovy, bootst alleen GLP-1 na.\n\nKenneth Custer, president van Lilly Cardiometabolic Health, noemt het middel in een verklaring mogelijk 'een nieuwe belangrijke stap vooruit in de zorg voor obesitas'. Veel patiënten hebben volgens hem nog een extra optie nodig om hun behandeldoelen te halen.\n\nLilly wil in het eerste kwartaal van 2027 goedkeuring van de Amerikaanse toezichthouder FDA aanvragen voor gebruik bij obesitas. Analisten die StreetAccount verzamelde, verwachten eind 2028 ongeveer 1,4 miljard dollar omzet met het middel. Leerink-analist David Risinger rekent op 15 miljard dollar eind 2032. De gedetailleerde resultaten komen op een medisch congres en in een peer-reviewed tijdschrift.\n\nHet aandeel van Lilly steeg dit jaar bijna 33 procent. De beurswaarde van het bedrijf komt daarmee boven de 1,3 biljoen dollar.",
-   "published_at": "2026-12-07T11:33:17+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2129902060430594191"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2129903791407313083"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9011.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html?taid=6b16997d9f0de20001759b74&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-07T12:03:39.341542+00:00"
   }
  ]
 }
