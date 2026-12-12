@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-12T16:53:12.794619+00:00",
+ "generated": "2026-12-12T17:08:31.135267+00:00",
  "news": [
+  {
+   "id": "c13881",
+   "headline_nl": "Liverpool speelt 0-0 tegen Leeds; Brentford klimt naar vierde plaats",
+   "summary_nl": "Liverpool heeft in de Premier League met 0-0 gelijkgespeeld tegen Leeds United. Door het puntenverlies stijgt Brentford naar de vierde plaats in de competitie.",
+   "rubriek": "Sport",
+   "score": 4.25,
+   "verified_at": "2026-12-12T17:08:31.135267+00:00",
+   "posted_at": "2026-12-12T16:53:28+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131795591747469715"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2131794575760949377"
+    }
+   ]
+  },
   {
    "id": "c13863",
    "headline_nl": "Groenwoud tweede op 3 km achter Wiklund; Ning sneller dan Stolz en Nuis op 1000 m",
@@ -626,6 +645,10 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2131649018249810128"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131792462259564589"
     }
    ]
   },
@@ -3385,29 +3408,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131221189397815434"
-    }
-   ]
-  },
-  {
-   "id": "c12636",
-   "headline_nl": "Japan overweegt Fed-faciliteit in te zetten om yen te steunen",
-   "summary_nl": "Japan zou overwegen een faciliteit van de Amerikaanse centrale bank te gebruiken om de yen te verdedigen, meldt WSJ. Dat past bij de zorgen over de zwakke Japanse munt.",
-   "rubriek": "Economie",
-   "score": 5.4,
-   "verified_at": "2026-12-11T02:35:27.070557+00:00",
-   "posted_at": "2026-12-11T01:37:57+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2131201791974953326"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131213641324044317"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131277825269207110"
     }
    ]
   }
