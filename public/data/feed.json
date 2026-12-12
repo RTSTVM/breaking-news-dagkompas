@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-12T16:22:32.032565+00:00",
+ "generated": "2026-12-12T16:37:53.453269+00:00",
  "news": [
+  {
+   "id": "c13863",
+   "headline_nl": "Groenwoud tweede op 3 km achter Wiklund; Ning sneller dan Stolz en Nuis op 1000 m",
+   "summary_nl": "Bij de schaatswedstrijden eindigde Groenwoud als tweede op de 3 kilometer achter Ragne Wiklund. Op de 1000 meter was Ning sneller dan Stolz en Nuis.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-12T16:37:53.453269+00:00",
+   "posted_at": "2026-12-12T16:02:08+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131781659653472670"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131783749146660948"
+    }
+   ]
+  },
   {
    "id": "c13832",
    "headline_nl": "Max Verstappen is door persoonlijke omstandigheden afwezig bij FIA-gala in Shanghai",
@@ -17,6 +36,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131763717125656811"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131783753303224442"
     }
    ]
   },
@@ -140,6 +163,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2131766198979228142"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131783755400442088"
     }
    ]
   },
@@ -3381,25 +3408,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131277825269207110"
-    }
-   ]
-  },
-  {
-   "id": "c12617",
-   "headline_nl": "EU wil nieuwe handelsinstrumenten inzetten tegen China",
-   "summary_nl": "De Europese Unie werkt aan nieuwe handelsinstrumenten om China aan te pakken. Critici twijfelen of de maatregelen effectief zullen zijn.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-11T05:39:31.535191+00:00",
-   "posted_at": "2026-12-11T00:49:36+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2131189623078486207"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131257626008691082"
     }
    ]
   }
