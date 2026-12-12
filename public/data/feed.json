@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T00:18:09.696603+00:00",
+ "generated": "2026-12-12T00:33:29.227265+00:00",
  "news": [
   {
    "id": "c13516",
@@ -538,6 +538,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2131438190112477593"
+    }
+   ]
+  },
+  {
+   "id": "c13237",
+   "headline_nl": "Israëlische aanvallen in Gazastrook doden minstens tien mensen, onder wie basketballer",
+   "summary_nl": "Volgens Palestijnse media en Haaretz zijn bij Israëlische aanvallen in de Gazastrook minstens tien mensen omgekomen. Onder de doden is ook een Palestijnse basketballer.",
+   "rubriek": "Buitenland",
+   "score": 5.85,
+   "verified_at": "2026-12-12T00:33:29.227265+00:00",
+   "posted_at": "2026-12-11T15:45:50+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2131415166453436655"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2131484891665596609"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131543325782036859"
     }
    ]
   },
@@ -3401,33 +3424,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2131224192573935649"
-    }
-   ]
-  },
-  {
-   "id": "c12386",
-   "headline_nl": "Lena Dunham stapt op als boekschrijver van Broadway-musical '10 Things I Hate About You'",
-   "summary_nl": "Lena Dunham verlaat de Broadway-musical '10 Things I Hate About You' als boekschrijver. Zij noemt planningsconflicten als reden.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.0,
-   "verified_at": "2026-12-10T19:20:47.140042+00:00",
-   "posted_at": "2026-12-10T18:21:37+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131091985465487625"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2131102138726314294"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2131104472994639888"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131102127934349637"
     }
    ]
   }
