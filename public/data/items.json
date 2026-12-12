@@ -154,6 +154,29 @@
      "posted_at": "2026-12-12T17:11:14+00:00"
     }
    ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c13874",
+   "headline_nl": "Trump ontvangt Xi na G20-top voor privédiner; weinig verwachting van akkoord",
+   "summary_nl": "Trump zal Chinese president Xi Jinping aan het eind van de G20-top volgende week ontvangen voor een besloten diner. Amerikaanse functionarissen temperen de verwachtingen voor onderhandelingen of aankondigingen.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "chosen_at": "2026-12-12T17:39:23.723988+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131789942137266489",
+     "posted_at": "2026-12-12T16:35:03+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131800375854293125",
+     "posted_at": "2026-12-12T17:16:31+00:00"
+    }
+   ]
   }
  ]
 }

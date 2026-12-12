@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-12T17:23:54.643341+00:00",
+ "generated": "2026-12-12T17:39:23.723988+00:00",
  "news": [
+  {
+   "id": "c13891",
+   "headline_nl": "Politie in Wenen doodt verdachte van steekincident na aanval op agent",
+   "summary_nl": "Bij een arrestatie in Wenen viel een verdachte van een steekincident een agent aan. De politie schoot de verdachte dood.",
+   "rubriek": "Buitenland",
+   "score": 5.25,
+   "verified_at": "2026-12-12T17:39:23.723988+00:00",
+   "posted_at": "2026-12-12T17:11:14+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131799049145651463"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131801880850489683"
+    }
+   ]
+  },
   {
    "id": "c13881",
    "headline_nl": "Liverpool speelt 0-0 tegen Leeds; Brentford klimt naar vierde plaats",
@@ -21,6 +40,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131799054388515089"
+    }
+   ]
+  },
+  {
+   "id": "c13874",
+   "headline_nl": "Trump ontvangt Xi na G20-top voor privédiner; weinig verwachting van akkoord",
+   "summary_nl": "Trump zal Chinese president Xi Jinping aan het eind van de G20-top volgende week ontvangen voor een besloten diner. Amerikaanse functionarissen temperen de verwachtingen voor onderhandelingen of aankondigingen.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "verified_at": "2026-12-12T17:39:23.723988+00:00",
+   "posted_at": "2026-12-12T16:35:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131789942137266489"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131800375854293125"
     }
    ]
   },
@@ -3366,52 +3404,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131270271789039629"
-    }
-   ]
-  },
-  {
-   "id": "c12651",
-   "headline_nl": "Trump krijgt ere-titel van FBI-agent",
-   "summary_nl": "President Trump heeft een eretitel van FBI-agent ontvangen, zo meldt AFP. Het is een van de vele onderscheidingen die hij de afgelopen tijd kreeg.",
-   "rubriek": "Buitenland",
-   "score": 4.0,
-   "verified_at": "2026-12-11T04:38:31.168950+00:00",
-   "posted_at": "2026-12-11T02:14:32+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2131210997423644939"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2131244055669379474"
-    }
-   ]
-  },
-  {
-   "id": "c12641",
-   "headline_nl": "Iran verlengt landelijke sluiting om brandstof te sparen tijdens kou-golf",
-   "summary_nl": "Iran heeft de landelijke sluiting verlengd om brandstof te sparen, terwijl de oorlog de tekorten verergert in een kou-golf. Eerder had het land al een vrije dag uitgeroepen om het energieverbruik te beperken.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-11T10:03:24.339575+00:00",
-   "posted_at": "2026-12-11T02:09:48+00:00",
-   "sources": [
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/TheStudyofWar/status/2131209829360279731"
-    },
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/TheStudyofWar/status/2131209805981208918"
-    },
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/TheStudyofWar/status/2131223302752420161"
-    },
-    {
-     "name": "Javier Blas",
-     "url": "https://x.com/JavierBlas/status/2131325400844280258"
     }
    ]
   }
