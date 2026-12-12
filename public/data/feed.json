@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T01:19:24.722749+00:00",
+ "generated": "2026-12-12T01:34:43.635862+00:00",
  "news": [
   {
    "id": "c13516",
@@ -44,6 +44,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2131535285175607755"
+    }
+   ]
+  },
+  {
+   "id": "c13494",
+   "headline_nl": "Ex-topman van New York Public Radio klaagt om discriminatie en vergelding",
+   "summary_nl": "De voormalige CEO van New York Public Radio heeft een rechtszaak aangespannen wegens discriminatie en vergelding. Het is een nieuwe zaak in de Amerikaanse mediawereld.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.0,
+   "verified_at": "2026-12-12T01:34:43.635862+00:00",
+   "posted_at": "2026-12-11T22:12:18+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2131512427540033877"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131558122888335854"
     }
    ]
   },
@@ -484,6 +503,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131434730818256982"
+    }
+   ]
+  },
+  {
+   "id": "c13275",
+   "headline_nl": "Fed-bestuurder Goolsbee maakt zich zorgen dat inflatie 'erger wordt'",
+   "summary_nl": "Austan Goolsbee, president van de Chicago Fed, zegt dat inflatie in de Verenigde Staten aan het verslechteren is. Zijn uitspraak kan invloed hebben op de verwachtingen rond de rentebeslissingen van de Amerikaanse centrale bank.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-12T01:34:43.635862+00:00",
+   "posted_at": "2026-12-11T16:25:50+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131425235652038698"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131558426949915123"
     }
    ]
   },
@@ -3370,60 +3408,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2131118336335544355"
-    }
-   ]
-  },
-  {
-   "id": "c12418",
-   "headline_nl": "Russische raketaanvallen op Oekraïne: minstens 32 doden, ook in Kyiv",
-   "summary_nl": "Russische raketten en drones troffen Kyiv en andere steden, met minstens 32 doden volgens autoriteiten. Bij een autobom in centraal Kyiv kwamen daarnaast vier mensen om, onder wie drie militaire officieren.",
-   "rubriek": "Buitenland",
-   "score": 7.45,
-   "verified_at": "2026-12-11T06:10:35.727346+00:00",
-   "posted_at": "2026-12-10T18:59:36+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2131101543021641808"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131264075673772306"
-    },
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/ChristopherJM/status/2131320882593198519"
-    },
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/ChristopherJM/status/2131484756114383262"
-    }
-   ]
-  },
-  {
-   "id": "c12424",
-   "headline_nl": "Nvidia-aandeel wist herstel na terugkeer Huang volledig uit",
-   "summary_nl": "Het aandeel Nvidia dreigt de koersstijging van 952 miljard dollar die volgde op de terugkeer van Jensen Huang als topman volledig kwijt te raken. Het aandeel zakt nu zelfs onder het niveau van voor zijn comeback.",
-   "rubriek": "Tech",
-   "score": 5.8,
-   "verified_at": "2026-12-10T19:20:47.140042+00:00",
-   "posted_at": "2026-12-10T18:57:48+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131102549054791994"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131101090074517885"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2131192004797186057"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131206092931645559"
     }
    ]
   }
