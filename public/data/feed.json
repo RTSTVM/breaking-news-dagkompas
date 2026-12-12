@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:19:52.953276+00:00",
+ "generated": "2026-12-12T14:35:28.492110+00:00",
  "news": [
   {
    "id": "c13822",
@@ -44,6 +44,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131754158914961577"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2131756528826741152"
     }
    ]
   },
@@ -76,8 +80,8 @@
   },
   {
    "id": "c13736",
-   "headline_nl": "Koning aanvaardt ontslag Belgische regering-De Wever na mislukte begrotingsonderhandelingen",
-   "summary_nl": "Premier Bart De Wever heeft het ontslag van zijn regering aangeboden aan koning Filip, na het mislukken van de begrotingsonderhandelingen. De koning heeft het ontslag aanvaard en de regering belast met het voeren van de lopende zaken.",
+   "headline_nl": "Koning Filip aanvaardt ontslag De Wever; regering belast met lopende zaken",
+   "summary_nl": "Koning Filip heeft het ontslag van Belgisch premier Bart De Wever nu wel aanvaard. De regering is belast met de lopende zaken, na mislukte begrotingsonderhandelingen.",
    "rubriek": "Buitenland",
    "score": 6.15,
    "verified_at": "2026-12-12T11:46:08.503094+00:00",
@@ -408,6 +412,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2131664347596198121"
+    }
+   ]
+  },
+  {
+   "id": "c13615",
+   "headline_nl": "Iran breidt aanvallen uit om olie-export uit Golf te verstoren; tankers geraakt in Hormuz",
+   "summary_nl": "Iran heeft zijn aanvallen uitgebreid om de olie-export uit het Golfgebied te belemmeren, zo meldt de Financial Times. Eerder raakte al een tanker in de Straat van Hormuz.",
+   "rubriek": "Buitenland",
+   "score": 7.4,
+   "verified_at": "2026-12-12T14:35:28.492110+00:00",
+   "posted_at": "2026-12-12T05:31:13+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131622880706216167"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131755606574805091"
     }
    ]
   },
@@ -3397,33 +3420,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131245135669207333"
-    }
-   ]
-  },
-  {
-   "id": "c12590",
-   "headline_nl": "Sjoerdsma: MATCH Act moet na Washington-bezoek nog steeds van tafel",
-   "summary_nl": "Minister Sjoerdsma is na zijn bezoek aan Washington niet optimistischer geworden over de Amerikaanse exportbeperkingen voor ASML. Volgens hem moet de MATCH Act nog steeds van tafel.",
-   "rubriek": "Tech",
-   "score": 6.4,
-   "verified_at": "2026-12-11T01:34:00.912273+00:00",
-   "posted_at": "2026-12-10T23:25:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131168342962569490"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2131194501767020867"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131200157169406333"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131216385715982705"
     }
    ]
   }
