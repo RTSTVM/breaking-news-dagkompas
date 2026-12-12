@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-12T19:42:28.713024+00:00",
+ "generated": "2026-12-12T19:57:55.765748+00:00",
  "news": [
+  {
+   "id": "c13957",
+   "headline_nl": "Heerenveen klimt naar tweede plaats na ruime zege op Go Ahead Eagles",
+   "summary_nl": "SC Heerenveen won ruim van Go Ahead Eagles in de Eredivisie en klimt daarmee naar de verrassende tweede plaats. De thuisploeg blijft al enkele wedstrijden op rij winnen.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-12-12T19:57:55.765748+00:00",
+   "posted_at": "2026-12-12T19:42:30+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131837115071610995"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2131838349501493585"
+    }
+   ]
+  },
   {
    "id": "c13952",
    "headline_nl": "Manchester City en Chelsea eindigen in 3-3 gelijkspel",
@@ -21,6 +40,10 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2131835051788951795"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2131840200498414056"
     }
    ]
   },
@@ -44,6 +67,10 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2131832850647535688"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2131840335190061327"
     }
    ]
   },
@@ -3417,25 +3444,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131367777596301614"
-    }
-   ]
-  },
-  {
-   "id": "c12728",
-   "headline_nl": "Texas koopt bijna 500 miljoen dollar aan goudstaven met geld uit reservefonds",
-   "summary_nl": "De Amerikaanse staat Texas heeft voor bijna een half miljard dollar goudstaven gekocht. Het geld komt uit de 'rainy day fund', de reserve die de staat kan aanspreken om begrotingstekorten op te vangen.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-11T15:47:15.782113+00:00",
-   "posted_at": "2026-12-11T05:05:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131253908756365543"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2131413423384621430"
     }
    ]
   }
