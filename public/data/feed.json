@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:00:24.393494+00:00",
+ "generated": "2026-12-12T22:15:40.891867+00:00",
  "news": [
   {
    "id": "c13986",
@@ -132,6 +132,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131844772012667048"
+    }
+   ]
+  },
+  {
+   "id": "c13949",
+   "headline_nl": "Gu reageert op kritiek om trage reactie op dood van Liang",
+   "summary_nl": "Schaatser of skiester Gu reageert op Chinese fans die haar kritiseren om een trage reactie op de dood van Liang. Het verhaal werd gemeld door de South China Morning Post.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-12T22:15:40.891867+00:00",
+   "posted_at": "2026-12-12T19:35:10+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131835269678592030"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131871809012142429"
     }
    ]
   },
@@ -1062,8 +1081,8 @@
   },
   {
    "id": "c13644",
-   "headline_nl": "Nog 3000 adressen in Raalte zonder stroom na nachtelijke storing",
-   "summary_nl": "Na een nacht van doorwerken zijn in Raalte nog steeds ongeveer 3000 adressen zonder stroom. Het is nog onduidelijk wanneer alle huishoudens weer over elektriciteit beschikken.",
+   "headline_nl": "Raalte: na bijna 43 uur weer stroom, maar alleen voor noodzakelijke apparaten",
+   "summary_nl": "Na bijna 43 uur heeft iedereen in Raalte weer stroom, al is die alleen beschikbaar voor noodzakelijke apparaten. De storing na de nachtelijke uitval is hiermee grotendeels verholpen.",
    "rubriek": "Binnenland",
    "score": 4.5,
    "verified_at": "2026-12-12T15:36:39.488313+00:00",
@@ -1080,6 +1099,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131811131408670895"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131872443216048564"
     }
    ]
   },
@@ -3421,25 +3444,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131291580459897113"
-    }
-   ]
-  },
-  {
-   "id": "c12784",
-   "headline_nl": "Fyre Festival zoekt financiering voor geplande heropleving op Fiji",
-   "summary_nl": "Het omstreden Fyre Festival zoekt steun om een nieuwe editie op Fiji voor te bereiden. Het festival stond eerder bekend om het fiasco en de fraude rond de oorspronkelijke editie.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.15,
-   "verified_at": "2026-12-11T07:43:47.504031+00:00",
-   "posted_at": "2026-12-11T06:41:25+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2131278161153335337"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131288321926082665"
     }
    ]
   }
