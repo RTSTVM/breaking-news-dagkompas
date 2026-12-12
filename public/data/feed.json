@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:15:29.171173+00:00",
+ "generated": "2026-12-12T11:30:52.672069+00:00",
  "news": [
   {
    "id": "c13708",
@@ -109,6 +109,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2131698527587930408"
+    }
+   ]
+  },
+  {
+   "id": "c13652",
+   "headline_nl": "Moeder van Colleen Slemmer overleden; dochter werd door Christa Pike vermoord",
+   "summary_nl": "May Martinez, de moeder van Colleen Slemmer, is overleden, meldt de familie. Slemmer werd vermoord door Christa Pike, die later in de Verenigde Staten is geëxecuteerd.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-12T11:30:52.672069+00:00",
+   "posted_at": "2026-12-12T07:32:55+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131653508277448766"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131707061935464547"
     }
    ]
   },
@@ -3389,25 +3408,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2131141669475209563"
-    }
-   ]
-  },
-  {
-   "id": "c12516",
-   "headline_nl": "Bybit wil in 2027 volledig overstappen naar quantumbestendige beveiliging",
-   "summary_nl": "Cryptobeurs Bybit mikt op het einde van september 2027 om de volledige infrastructuur over te zetten naar post-quantumbeveiliging. Koude portefeuilles krijgen vanaf het eerste kwartaal voorrang, na een hack van 1,5 miljard dollar in 2025.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-12-10T22:44:57.207294+00:00",
-   "posted_at": "2026-12-10T21:20:28+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2131136994516287756"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2131156345466519603"
     }
    ]
   }
