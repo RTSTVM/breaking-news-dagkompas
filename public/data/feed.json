@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T02:20:23.094240+00:00",
+ "generated": "2026-12-12T02:35:42.944851+00:00",
  "news": [
   {
    "id": "c13553",
@@ -21,6 +21,10 @@
     {
      "name": "STAT",
      "url": "https://x.com/statnews/status/2131571971196412116"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131574081703297062"
     }
    ]
   },
@@ -439,8 +443,8 @@
   },
   {
    "id": "c13318",
-   "headline_nl": "Trump dringt aan op feestwapenstilstand in Oekraïne; kerstdatum blijft knelpunt",
-   "summary_nl": "Trump drukt op een feestelijke wapenstilstand in Oekraïne, maar de kerstdata blijven een knelpunt in de onderhandelingen. Zelensky steunde eerder een negendaagse wapenstilstand met Rusland.",
+   "headline_nl": "Rusland en Oekraïne spreken wapenstilstand af voor jaarwisseling; kerst blijft omstreden",
+   "summary_nl": "Rusland en Oekraïne hebben een wapenstilstand afgesproken van 31 december 2026 tot en met 2 januari 2027. Over andere kerstdata is nog geen overeenstemming, mede door het Kremlin-standpunt over de Oekraïense orthodoxe kerk.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-11T17:37:03.411071+00:00",
@@ -2745,6 +2749,33 @@
    ]
   },
   {
+   "id": "c12608",
+   "headline_nl": "Lecornu omzeilt stemming over deel van begroting 2027 na overleven motie van wantrouwen",
+   "summary_nl": "Premier Lecornu overleeft de eerste motie van wantrouwen over de begroting 2027. Hij probeert nu een stemming over een deel van de hoofdbegroting in de Nationale Assemblee te omzeilen, in de verwachting dat Marine Le Pen geen onrust op de financiele markten wil riskeren.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "verified_at": "2026-12-12T02:35:42.944851+00:00",
+   "posted_at": "2026-12-11T00:10:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131179671202955271"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131266488795369573"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131374701121347873"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131479186896269730"
+    }
+   ]
+  },
+  {
    "id": "c12611",
    "headline_nl": "NBC viert 100-jarig bestaan met feestelijke red carpet-avond",
    "summary_nl": "Tal van bekende gezichten van NBC, waaronder Jimmy Fallon, Simone Biles en Queen Latifah, verschenen op het rode tapijt bij de NBC100-viering. De live-uitzending van het jubileum was daarmee gestart.",
@@ -3397,25 +3428,6 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2131124383452164538"
-    }
-   ]
-  },
-  {
-   "id": "c12450",
-   "headline_nl": "Angolese regeringspartij kiest minister Homem als presidentskandidaat",
-   "summary_nl": "De regerende partij in Angola heeft minister van Binnenlandse Zaken Manuel Homem gekozen als presidentskandidaat voor de verkiezingen van volgend jaar. Hij geldt daarmee als mogelijke opvolger van president João Lourenço.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-11T07:43:47.504031+00:00",
-   "posted_at": "2026-12-10T19:30:15+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131109255700742449"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2131290978291978694"
     }
    ]
   }
