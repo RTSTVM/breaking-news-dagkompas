@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-12T02:05:07.535074+00:00",
+ "generated": "2026-12-12T02:20:23.094240+00:00",
  "news": [
+  {
+   "id": "c13553",
+   "headline_nl": "Amerikaanse Senaat keurt noodfinanciering goed en voorkomt overheidssluiting",
+   "summary_nl": "De Amerikaanse Senaat heeft een tijdelijk financieringspakket aangenomen vlak voor de middernachtdeadline, waardoor een gedeeltelijke sluiting van de overheid wordt voorkomen. Het pakket bevat geld voor onder meer AI en scheepsbouw van het Pentagon, maar laat een brede zorgpakket buiten beschouwing en verlengt Medicare-programma's met drie maanden.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "verified_at": "2026-12-12T02:20:23.094240+00:00",
+   "posted_at": "2026-12-12T02:05:29+00:00",
+   "sources": [
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/BreakingDefense/status/2131571107534614985"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131571274962833538"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2131571971196412116"
+    }
+   ]
+  },
   {
    "id": "c13516",
    "headline_nl": "VS-onderzoek naar batterijen dreigt met nieuwe tarieven voor China en Azië",
@@ -3393,29 +3416,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2131290978291978694"
-    }
-   ]
-  },
-  {
-   "id": "c12440",
-   "headline_nl": "Amerikaans begrotingstekort in november 28 procent hoger dan een jaar eerder",
-   "summary_nl": "Het Amerikaanse begrotingstekort is in november gestegen en ligt 28 procent hoger dan een jaar eerder. De hogere rentelasten op de staatsschuld zijn daarvan een belangrijke oorzaak.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-11T00:16:55.207935+00:00",
-   "posted_at": "2026-12-10T19:15:51+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131105632467952020"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131122656535539899"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131174643373420968"
     }
    ]
   }
