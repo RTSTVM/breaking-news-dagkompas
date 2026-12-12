@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:29:06.218414+00:00",
+ "generated": "2026-12-12T10:44:50.322246+00:00",
  "news": [
   {
    "id": "c13687",
@@ -193,6 +193,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131538281183547643"
+    }
+   ]
+  },
+  {
+   "id": "c13518",
+   "headline_nl": "Britse en Chinese strijdkrachten praten; eerste bezoek Chinese defensieminister in 26 jaar",
+   "summary_nl": "Britse en Chinese strijdkrachten hebben gesproken via een langlopend militair kanaal. De gesprekken volgen drie weken na het eerste bezoek van een Chinese defensieminister aan Londen in 26 jaar.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-12T10:44:50.322246+00:00",
+   "posted_at": "2026-12-11T23:31:25+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2131532337263321418"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131697540974452753"
     }
    ]
   },
@@ -3385,25 +3404,6 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2131154261052400109"
-    }
-   ]
-  },
-  {
-   "id": "c12497",
-   "headline_nl": "Witte Huis houdt hoorzitting over fraudeverdenking Fed-gouverneur Lisa Cook",
-   "summary_nl": "Het Witte Huis gaat maandag een hoorzitting houden over onbewezen verdenkingen van hypotheekfraude tegen Fed-gouverneur Lisa Cook. Cook heeft aangegeven niet deel te nemen.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-10T23:46:13.269778+00:00",
-   "posted_at": "2026-12-10T20:45:06+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131128091162386843"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131167270990671910"
     }
    ]
   }
