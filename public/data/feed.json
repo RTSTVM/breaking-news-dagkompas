@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-12T14:04:39.002562+00:00",
+ "generated": "2026-12-12T14:19:52.953276+00:00",
  "news": [
+  {
+   "id": "c13822",
+   "headline_nl": "PSV doet nieuw bod van 3 miljoen euro op Kevin De Bruyne bij Napoli",
+   "summary_nl": "PSV heeft een nieuw bod uitgebracht voor Kevin De Bruyne, na een eerste bod van 2 miljoen euro dat werd afgewezen. Volgens Fabrizio Romano is de Belgische routinier vastbesloten om in januari te vertrekken.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-12T14:19:52.953276+00:00",
+   "posted_at": "2026-12-12T14:01:08+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131751207924338998"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2131754601401753882"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131751229021696271"
+    }
+   ]
+  },
+  {
+   "id": "c13808",
+   "headline_nl": "Ragne Wiklund wint 1000 meter; Angel Daleman zilver en Femke Kok brons",
+   "summary_nl": "Ragne Wiklund heeft de 1000 meter op het schaatstoernooi gewonnen. Angel Daleman pakte zilver en Femke Kok brons.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-12T14:19:52.953276+00:00",
+   "posted_at": "2026-12-12T13:19:34+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2131740748793983003"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2131748723344498886"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131754158914961577"
+    }
+   ]
+  },
   {
    "id": "c13782",
    "headline_nl": "Jeffrey de Zwaan kansloos in eerste ronde WK darts; Scott Williams gaat door",
@@ -30,8 +76,8 @@
   },
   {
    "id": "c13736",
-   "headline_nl": "Belgische premier biedt opnieuw ontslag aan bij koning na mislukt overleg",
-   "summary_nl": "Na een mislukt overleg heeft de Belgische premier opnieuw zijn ontslag aangeboden aan koning Filip. Het politieke vastlopen in België duurt daarmee voort.",
+   "headline_nl": "Koning aanvaardt ontslag Belgische regering-De Wever na mislukte begrotingsonderhandelingen",
+   "summary_nl": "Premier Bart De Wever heeft het ontslag van zijn regering aangeboden aan koning Filip, na het mislukken van de begrotingsonderhandelingen. De koning heeft het ontslag aanvaard en de regering belast met het voeren van de lopende zaken.",
    "rubriek": "Buitenland",
    "score": 6.15,
    "verified_at": "2026-12-12T11:46:08.503094+00:00",
@@ -48,6 +94,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2131721480266219695"
+    },
+    {
+     "name": "Koninklijk Paleis",
+     "url": "https://x.com/MonarchieBe/status/2131751983027777998"
     }
    ]
   },
@@ -163,6 +213,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131703118521876694"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131753921248911780"
     }
    ]
   },
@@ -213,6 +267,48 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2131681223399317672"
+    }
+   ]
+  },
+  {
+   "id": "c13670",
+   "headline_nl": "Israëls nieuwe kabinet telt politici met Marokkaans, Tunesisch en Libisch joods erfgoed",
+   "summary_nl": "De nieuwe Israëlische regering bevat bewindslieden met een joodse achtergrond uit Marokko, Tunesië en Libië. Het gaat om een opvallende samenstelling van het kabinet.",
+   "rubriek": "Buitenland",
+   "score": 3.9,
+   "verified_at": "2026-12-12T14:19:52.953276+00:00",
+   "posted_at": "2026-12-12T08:34:27+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2131668993836515420"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131754718141599744"
+    }
+   ]
+  },
+  {
+   "id": "c13669",
+   "headline_nl": "Israëlische aanvallen in Gazastrook doden vier mensen volgens Palestijnse media",
+   "summary_nl": "Volgens Palestijnse media zijn in de nacht en ochtend vier mensen omgekomen bij Israëlische aanvallen in de Gazastrook. Het is onduidelijk of het om burgers of strijders gaat.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "verified_at": "2026-12-12T14:19:52.953276+00:00",
+   "posted_at": "2026-12-12T08:20:30+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2131665482604507554"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131751063728410756"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131754203458544070"
     }
    ]
   },
@@ -3328,102 +3424,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2131216385715982705"
-    }
-   ]
-  },
-  {
-   "id": "c12579",
-   "headline_nl": "Thomas Markle pleit niet schuldig aan bezit van kindermisbruikbeelden",
-   "summary_nl": "Thomas Markle, de vader van Meghan Markle, heeft in Los Angeles niet-schuldig gepleit tegen de aanklacht wegens bezit van seksueel misbruikmateriaal van kinderen. Hij ontkent daarmee de tenlasteleggingen.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.6,
-   "verified_at": "2026-12-10T23:46:13.269778+00:00",
-   "posted_at": "2026-12-10T22:50:08+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2131159560056340908"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131167511941157182"
-    }
-   ]
-  },
-  {
-   "id": "c12574",
-   "headline_nl": "Techaandelen onder druk door AI-zorgen en stijgende rente",
-   "summary_nl": "Op de Amerikaanse beurs komt het tech- en mediasegment onder druk te staan door zorgen over AI en hogere rentes. Beleggers reageren met forse koersdalingen.",
-   "rubriek": "Economie",
-   "score": 6.05,
-   "verified_at": "2026-12-11T05:39:31.535191+00:00",
-   "posted_at": "2026-12-10T22:39:31+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131156889069314266"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131257684498264516"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131286631265022434"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2131321727720280558"
-    }
-   ]
-  },
-  {
-   "id": "c12558",
-   "headline_nl": "Sydney Sweeney's thriller 'Hollow' krijgt releasedatum in 2028",
-   "summary_nl": "De film 'Hollow' van Lindsey Anderson Beer met Sydney Sweeney komt in 2028 uit bij Sony. Het gaat om een nieuwe film van de studio.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-10T23:15:50.636810+00:00",
-   "posted_at": "2026-12-10T22:08:40+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131149123302867167"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2131150039775052048"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2131162046100074663"
-    }
-   ]
-  },
-  {
-   "id": "c12549",
-   "headline_nl": "FC Twente verliest van Aarhus GF in Europa League",
-   "summary_nl": "FC Twente verloor in Denemarken van Aarhus GF en leed een nederlaag die volgens de media onnodig was. Twee spelers kregen een dikke onvoldoende.",
-   "rubriek": "Sport",
-   "score": 6.55,
-   "verified_at": "2026-12-10T22:13:38.449015+00:00",
-   "posted_at": "2026-12-10T22:03:03+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131148981023420822"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2131147710791053437"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131165807149257190"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131299327863844976"
     }
    ]
   }
