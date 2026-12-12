@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-12T20:43:39.533589+00:00",
+ "generated": "2026-12-12T20:58:59.169364+00:00",
  "news": [
+  {
+   "id": "c13972",
+   "headline_nl": "Kumstat verliest set bij NextGen ATP Finals na eerste set te hebben gewonnen",
+   "summary_nl": "Tennisser Kumstat won de eerste set van zijn wedstrijd op de NextGen ATP Finals, maar verliest daarna opeenvolgende games en de tweede set. De wedstrijd is nog gaande.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-12T20:58:59.169364+00:00",
+   "posted_at": "2026-12-12T20:34:38+00:00",
+   "sources": [
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2131852522847678567"
+    },
+    {
+     "name": "Tennis TV",
+     "url": "https://x.com/TennisTV/status/2131850233441075677"
+    }
+   ]
+  },
   {
    "id": "c13957",
    "headline_nl": "Heerenveen klimt naar tweede plaats na ruime zege op Go Ahead Eagles",
@@ -198,6 +217,10 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/BarakRavid/status/2131827581158559931"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2131852290835296482"
     }
    ]
   },
@@ -221,6 +244,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131813109102673937"
+    }
+   ]
+  },
+  {
+   "id": "c13886",
+   "headline_nl": "Protesten in heel Duitsland vragen om grondwettelijke toetsing van AfD",
+   "summary_nl": "In meerdere Duitse steden zijn mensen de straat op gegaan om een grondwettelijke toets van de AfD te eisen. Het is nog onduidelijk hoe groot de demonstraties zijn.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-12T20:58:59.169364+00:00",
+   "posted_at": "2026-12-12T17:05:34+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2131797620225876299"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131849134055235660"
     }
    ]
   },
@@ -3390,56 +3432,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131272356190388510"
-    }
-   ]
-  },
-  {
-   "id": "c12757",
-   "headline_nl": "Ledger: kwetsbaarheid treft zeven extra apps; mogelijk ruim 1 bitcoin misbruikt",
-   "summary_nl": "Ledger meldt dat zeven extra apps zijn getroffen door een kwetsbaarheid in de Taproot-beveiliging. Het probleem zit in een willekeurigheids-API in de Ledger SDK, waardoor privésleutels mogelijk te herleiden zijn.",
-   "rubriek": "Tech",
-   "score": 4.8,
-   "verified_at": "2026-12-11T10:34:32.243556+00:00",
-   "posted_at": "2026-12-11T05:54:09+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2131329200535597487"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2131332398331654423"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2131359253432766735"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2131381203307483385"
-    }
-   ]
-  },
-  {
-   "id": "c12754",
-   "headline_nl": "Storm in Gaza doodt vier mensen bij instortingen; baby overleden door kou",
-   "summary_nl": "In Gaza heeft een storm gebouwen doen instorten, waarbij vier mensen om het leven kwamen. Een baby is overleden aan de kou in de regen en het koude weer.",
-   "rubriek": "Buitenland",
-   "score": 5.4,
-   "verified_at": "2026-12-11T16:34:08.209827+00:00",
-   "posted_at": "2026-12-11T05:45:05+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2131263985886302695"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131423107151720516"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2131528219685773730"
     }
    ]
   }
