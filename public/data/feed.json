@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T15:21:38.635138+00:00",
+ "generated": "2026-12-12T15:36:39.488313+00:00",
  "news": [
   {
    "id": "c13832",
@@ -412,6 +412,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2131707061935464547"
+    }
+   ]
+  },
+  {
+   "id": "c13644",
+   "headline_nl": "Nog 3000 adressen in Raalte zonder stroom na nachtelijke storing",
+   "summary_nl": "Na een nacht van doorwerken zijn in Raalte nog steeds ongeveer 3000 adressen zonder stroom. Het is nog onduidelijk wanneer alle huishoudens weer over elektriciteit beschikken.",
+   "rubriek": "Binnenland",
+   "score": 4.5,
+   "verified_at": "2026-12-12T15:36:39.488313+00:00",
+   "posted_at": "2026-12-12T07:29:36+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131652673329840421"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131768191038718221"
     }
    ]
   },
@@ -3373,29 +3392,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131326887158788299"
-    }
-   ]
-  },
-  {
-   "id": "c12616",
-   "headline_nl": "Nikkei daalt 3,3 procent door chipaandelen",
-   "summary_nl": "De Japanse beursindex Nikkei verliest 3,3 procent, vooral door koersdalingen van chipgerelateerde aandelen. Het is een van de scherpste dalingen van de week.",
-   "rubriek": "Economie",
-   "score": 5.2,
-   "verified_at": "2026-12-11T04:07:45.851586+00:00",
-   "posted_at": "2026-12-11T00:23:43+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2131183107998888216"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2131190480763261381"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131238811329798360"
     }
    ]
   }
