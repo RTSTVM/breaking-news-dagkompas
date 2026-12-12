@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:33:45.471017+00:00",
+ "generated": "2026-12-12T13:49:16.404825+00:00",
  "news": [
   {
    "id": "c13782",
@@ -48,6 +48,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2131721480266219695"
+    }
+   ]
+  },
+  {
+   "id": "c13731",
+   "headline_nl": "Japan in poule met Mexico, Nederland en Algerije op WK vrouwenvoetbal",
+   "summary_nl": "Japan is ingedeeld bij Mexico, Nederland en Algerije voor het WK vrouwenvoetbal. Hiermee is de groepsindeling van het toernooi bekend.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-12T13:49:16.404825+00:00",
+   "posted_at": "2026-12-12T10:32:08+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2131698611843133807"
+    },
+    {
+     "name": "The Brazilian Report",
+     "url": "https://x.com/BrazilianReport/status/2131746465047326912"
     }
    ]
   },
@@ -3401,25 +3420,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131162171719528779"
-    }
-   ]
-  },
-  {
-   "id": "c12554",
-   "headline_nl": "Australië kondigt uitgavenbeperkingen aan die pas in 2028 ingaan",
-   "summary_nl": "De Australische regering geeft toe aan druk om de uitgaven te beperken. De meeste bezuinigingen gaan pas in 2028 in.",
-   "rubriek": "Economie",
-   "score": 3.9,
-   "verified_at": "2026-12-11T01:03:07.107680+00:00",
-   "posted_at": "2026-12-10T22:02:02+00:00",
-   "sources": [
-    {
-     "name": "SBS News",
-     "url": "https://x.com/SBSNews/status/2131147453453791598"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131189737431912717"
     }
    ]
   }
