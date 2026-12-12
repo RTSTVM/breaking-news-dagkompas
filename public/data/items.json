@@ -1,4 +1,131 @@
 {
  "date": "2026-12-12",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c13497",
+   "headline_nl": "Schutter met hakenkruis doodt één persoon in moskee in Wisconsin; dader doodgeschoten",
+   "summary_nl": "Een gewapende man met een hakenkruis op zijn pantser heeft bij een Amerikaanse moskee in Wisconsin één persoon gedood. De dader is zelf doodgeschoten.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "chosen_at": "2026-12-12T09:12:44.744027+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2131517002678222879",
+     "posted_at": "2026-12-11T22:30:29+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131520681930035615",
+     "posted_at": "2026-12-11T22:45:06+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131520243067388196",
+     "posted_at": "2026-12-11T22:43:22+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131535285175607755",
+     "posted_at": "2026-12-11T23:43:08+00:00"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2131537845563117861",
+     "posted_at": "2026-12-11T23:53:19+00:00"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131539726502957294",
+     "posted_at": "2026-12-12T00:00:47+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131537844493488410",
+     "posted_at": "2026-12-11T23:53:18+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131594144460227036",
+     "posted_at": "2026-12-12T03:37:01+00:00"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131611919047938242",
+     "posted_at": "2026-12-12T04:47:39+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2131664887575150898",
+     "posted_at": "2026-12-12T08:18:08+00:00"
+    }
+   ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c13553",
+   "headline_nl": "Amerikaanse Senaat keurt noodfinanciering goed en voorkomt overheidssluiting",
+   "summary_nl": "De Amerikaanse Senaat heeft een tijdelijk financieringspakket aangenomen vlak voor de middernachtdeadline, waardoor een gedeeltelijke sluiting van de overheid wordt voorkomen. Het pakket bevat geld voor onder meer AI en scheepsbouw van het Pentagon, maar laat een brede zorgpakket buiten beschouwing en verlengt Medicare-programma's met drie maanden.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "chosen_at": "2026-12-12T09:12:44.744027+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/BreakingDefense/status/2131571107534614985",
+     "posted_at": "2026-12-12T02:05:29+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131571274962833538",
+     "posted_at": "2026-12-12T02:06:09+00:00"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2131571971196412116",
+     "posted_at": "2026-12-12T02:08:55+00:00"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131574081703297062",
+     "posted_at": "2026-12-12T02:17:18+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131579496012648641",
+     "posted_at": "2026-12-12T02:38:49+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2131588636139209035",
+     "posted_at": "2026-12-12T03:15:08+00:00"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2131600330081083460",
+     "posted_at": "2026-12-12T04:01:36+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131632091972452777",
+     "posted_at": "2026-12-12T06:07:49+00:00"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2131653874134241461",
+     "posted_at": "2026-12-12T07:34:22+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131662037579149348",
+     "posted_at": "2026-12-12T08:06:48+00:00"
+    }
+   ]
+  }
+ ]
 }
