@@ -1,10 +1,29 @@
 {
- "generated": "2026-12-12T21:45:12.472207+00:00",
+ "generated": "2026-12-12T22:00:24.393494+00:00",
  "news": [
   {
+   "id": "c13986",
+   "headline_nl": "Rosie O'Donnell keert terug naar de Verenigde Staten",
+   "summary_nl": "Actrice en presentatrice Rosie O'Donnell is teruggekeerd naar de VS na een verblijf in Ierland. Ze laat weten dat ze er blijft.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.4,
+   "verified_at": "2026-12-12T22:00:24.393494+00:00",
+   "posted_at": "2026-12-12T21:08:21+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131858718145003674"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2131868918247555096"
+    }
+   ]
+  },
+  {
    "id": "c13972",
-   "headline_nl": "Blanch wint van Kumstat na tiebreak in derde set op NextGen ATP Finals",
-   "summary_nl": "Tennisser Blanch heeft Kumstat verslagen in de derde set via een tiebreak op de NextGen ATP Finals. Kumstat had de eerste set gewonnen, maar de wedstrijd is hiermee beslist.",
+   "headline_nl": "Blanch verslaat Kumstat en bereikt finale NextGen ATP Finals",
+   "summary_nl": "De laagst geklasseerde finalist ooit in de NextGen ATP Finals, Blanch, versloeg Kumstat in vier sets. Hij speelt morgen de finale tegen Martin Landaluce.",
    "rubriek": "Sport",
    "score": 3.6,
    "verified_at": "2026-12-12T20:58:59.169364+00:00",
@@ -205,6 +224,10 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2131847411522003333"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131867965804998666"
     }
    ]
   },
@@ -3417,33 +3440,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131288321926082665"
-    }
-   ]
-  },
-  {
-   "id": "c12780",
-   "headline_nl": "Ajax-trainer Míchel krijgt ruzie met Belgische coach na wedstrijd",
-   "summary_nl": "Ajax-trainer Míchel kreeg na de wedstrijd een woordenwisseling met een Belgische coach over diens uitspraken. Míchel vond die uitspraken 'niet zo correct'.",
-   "rubriek": "Sport",
-   "score": 3.35,
-   "verified_at": "2026-12-11T06:57:02.891429+00:00",
-   "posted_at": "2026-12-11T06:20:30+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2131272895896948998"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131276448694669480"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131288316691583415"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131288311419265344"
     }
    ]
   }
