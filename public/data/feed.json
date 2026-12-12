@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-12T08:11:07.366283+00:00",
+ "generated": "2026-12-12T08:26:29.054512+00:00",
  "news": [
+  {
+   "id": "c13646",
+   "headline_nl": "VS beschuldigen Mexico van bijdrage aan wereldwijde overcapaciteit",
+   "summary_nl": "De Verenigde Staten stellen dat Mexico handelt in lijn met praktijken die structurele overcapaciteit en productie veroorzaken. Die bevinding kan de spanningen vergroten voor de G20-top volgende week.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-12T08:26:29.054512+00:00",
+   "posted_at": "2026-12-12T07:15:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131649017842979250"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2131664347596198121"
+    }
+   ]
+  },
   {
    "id": "c13611",
    "headline_nl": "Explosies bij defensiefabriek nabij Belgrado: honderden gewonden, dorp ontruimd",
@@ -258,6 +277,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131533751385534835"
+    }
+   ]
+  },
+  {
+   "id": "c13471",
+   "headline_nl": "Handbalsters verliezen ruim van Frankrijk bij start hoofdfase",
+   "summary_nl": "De Nederlandse handbalsters hebben ruim verloren van Frankrijk bij de start van de hoofdfase. Er kregen ze 41 tegengoals.",
+   "rubriek": "Sport",
+   "score": 5.2,
+   "verified_at": "2026-12-12T08:26:29.054512+00:00",
+   "posted_at": "2026-12-11T21:23:31+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2131500150874849468"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2131664125356872166"
     }
    ]
   },
@@ -3366,52 +3404,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131126843763806228"
-    }
-   ]
-  },
-  {
-   "id": "c12471",
-   "headline_nl": "Japan geraakt door EU-quota voor Chinese auto's",
-   "summary_nl": "Japanse autofabrikanten komen klem te zitten tussen EU-quota die zich richten op Chinese automerken. Dat meldt Nikkei Asia.",
-   "rubriek": "Economie",
-   "score": 4.3,
-   "verified_at": "2026-12-11T01:18:34.315261+00:00",
-   "posted_at": "2026-12-10T20:08:13+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2131118810052583635"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131193510971797854"
-    }
-   ]
-  },
-  {
-   "id": "c12468",
-   "headline_nl": "Huis verwerpt opnieuw procedureregel voor defensiewet met chipexportcontroles",
-   "summary_nl": "Het Amerikaanse Huis van Afgevaardigden heeft de jaarlijkse defensiewet met exportcontroles op AI-chips naar China niet door de procedure geloodst. Daarmee komt de aanpak van chipsmokkel naar China in gevaar.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-10T21:11:12.340053+00:00",
-   "posted_at": "2026-12-10T20:05:13+00:00",
-   "sources": [
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2131118706407170304"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2131118056638214606"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2131124558740803820"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2131122934580212043"
     }
    ]
   }
