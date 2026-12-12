@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-12T19:27:07.421972+00:00",
+ "generated": "2026-12-12T19:42:28.713024+00:00",
  "news": [
+  {
+   "id": "c13952",
+   "headline_nl": "Manchester City en Chelsea eindigen in 3-3 gelijkspel",
+   "summary_nl": "Manchester City en Chelsea speelden zaterdagavond een spectaculair gelijkspel van 3-3. Chelsea-speler Levi Colwill scoorde voor beide ploegen, waarvan één doelpunt een late eigen goal was die lang werd nagekeken door de VAR.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-12T19:42:28.713024+00:00",
+   "posted_at": "2026-12-12T19:34:18+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131835309042110950"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2131835193413578929"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2131835051788951795"
+    }
+   ]
+  },
+  {
+   "id": "c13917",
+   "headline_nl": "Barcelona wint 6-0 bij Málaga; Fermín López scoort dubbel",
+   "summary_nl": "Barcelona won uiteindelijk met 6-0 van Málaga. Fermín López maakte twee doelpunten en was de uitblinker in de overwinning.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-12T19:42:28.713024+00:00",
+   "posted_at": "2026-12-12T18:18:30+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2131815974093602904"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2131833974888739177"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2131832850647535688"
+    }
+   ]
+  },
   {
    "id": "c13919",
    "headline_nl": "Chelsea verliest Emmanuel Emegha door hamstringblessure",
@@ -421,6 +467,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2131742822403285421"
+    }
+   ]
+  },
+  {
+   "id": "c13746",
+   "headline_nl": "Russische aanval doodt 25 burgers op bussen; Zelensky steunt kerstbestand",
+   "summary_nl": "Een Russische aanval op bussen kostte volgens AFP minstens 25 burgers het leven, terwijl een autobom in Kiev meerdere hoge militaire officieren doodde. Zelensky uitte daarna steun voor een mogelijk wapenstilstand tijdens de feestdagen.",
+   "rubriek": "Buitenland",
+   "score": 8.0,
+   "verified_at": "2026-12-12T19:42:28.713024+00:00",
+   "posted_at": "2026-12-12T11:30:05+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131713194729091393"
+    },
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/ChristopherJM/status/2131835914473099698"
     }
    ]
   },
@@ -3371,79 +3436,6 @@
     {
      "name": "Kitco News",
      "url": "https://x.com/KitcoNewsNOW/status/2131413423384621430"
-    }
-   ]
-  },
-  {
-   "id": "c12718",
-   "headline_nl": "Olieprijs zakt naar laagste punt in vier maanden op hoop op vrede met Iran",
-   "summary_nl": "De olieprijs daalt naar het laagste niveau in vier maanden door hoop op een einde aan het conflict met Iran. Beleggers reageren op signalen van de-escalatie.",
-   "rubriek": "Economie",
-   "score": 6.4,
-   "verified_at": "2026-12-11T11:51:37.283344+00:00",
-   "posted_at": "2026-12-11T04:45:04+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131248882084381158"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131328183454642299"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131351287358783520"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131391992001134712"
-    }
-   ]
-  },
-  {
-   "id": "c12711",
-   "headline_nl": "Thaise premier Anutin overleeft motie van wantrouwen over corruptie",
-   "summary_nl": "Het Thaise parlement heeft premier Anutin gesteund in een motie van wantrouwen die verband hield met corruptieverwijten. Hij blijft daarmee aan de macht.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-11T06:57:02.891429+00:00",
-   "posted_at": "2026-12-11T04:35:21+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131246434817339566"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131279080376942643"
-    }
-   ]
-  },
-  {
-   "id": "c12715",
-   "headline_nl": "Tijdperk Netanyahu komt ten einde met felle kritiek en genocideaanklacht",
-   "summary_nl": "Het politieke tijdperk van Netanyahu lijkt af te lopen, met felle kritiek op zijn beleid. Daarbij wordt ook een genocideaanklacht genoemd.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-11T05:54:56.165665+00:00",
-   "posted_at": "2026-12-11T04:24:06+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131243603372408968"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131260937277518269"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/BarakRavid/status/2131364338346717413"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131429881909002572"
     }
    ]
   }
