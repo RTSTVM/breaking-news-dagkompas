@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-11T13:37:24.336341+00:00",
+ "generated": "2026-12-12T09:20:55.109522+00:00",
  "videos": [
+  {
+   "date": "2026-12-12",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c13497",
+   "headline_nl": "Schutter met hakenkruis doodt één persoon in moskee in Wisconsin; dader doodgeschoten",
+   "rubriek": "Buitenland",
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_1_092047.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_1_092047.jpg",
+   "produced_at": "2026-12-12T09:20:55.109357+00:00"
+  },
   {
    "date": "2026-12-11",
    "position": 6,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_2_084152.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_2_084152.jpg",
    "produced_at": "2026-11-30T08:41:57.328933+00:00"
-  },
-  {
-   "date": "2026-11-30",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c4141",
-   "headline_nl": "Bank of Japan overweegt renteverhoging bij elke vergadering, ook de volgende",
-   "rubriek": "Economie",
-   "duration_s": 30,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_1_021951.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_1_021951.jpg",
-   "produced_at": "2026-11-30T02:19:56.184014+00:00"
   }
  ],
  "show": {
