@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-13T15:47:11.192049+00:00",
+ "generated": "2026-12-13T16:02:38.303692+00:00",
  "news": [
+  {
+   "id": "c14292",
+   "headline_nl": "Peiling: Lisnard zou Le Pen in tweede ronde verslaan",
+   "summary_nl": "Een peiling van Elabe laat zien dat de burgemeester van Cannes, David Lisnard, bij een stemming nu voorbij Marine Le Pen zou gaan in de tweede ronde van de Franse presidentsverkiezingen. Lisnard is de afgelopen maanden snel gestegen in de peilingen.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-13T16:02:38.303692+00:00",
+   "posted_at": "2026-12-13T15:58:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132143522409070778"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132143021818806735"
+    }
+   ]
+  },
+  {
+   "id": "c14300",
+   "headline_nl": "Arsenal wint 4-1 van Bournemouth en blijft in titelstrijd Premier League",
+   "summary_nl": "Arsenal heeft in de Premier League met 4-1 gewonnen van AFC Bournemouth. De zege houdt de club in de strijd om de landstitel, terwijl concurrent Brighton na een reeks puntenverlies ook won.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-13T16:02:38.303692+00:00",
+   "posted_at": "2026-12-13T15:54:08+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132142884313039238"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2132142032055312882"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2132142250285240493"
+    }
+   ]
+  },
   {
    "id": "c14289",
    "headline_nl": "Willem II en ADO Den Haag spelen 0-0 in degradatiekraker",
@@ -155,6 +197,25 @@
    ]
   },
   {
+   "id": "c14244",
+   "headline_nl": "Lee Majors, ster van 'The Six Million Dollar Man', overleden op 87-jarige leeftijd",
+   "summary_nl": "Acteur Lee Majors, bekend van de tv-serie 'The Six Million Dollar Man', is op 87-jarige leeftijd overleden. Hij was vooral bekend om zijn rol als Steve Austin in die serie.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.95,
+   "verified_at": "2026-12-13T16:02:38.303692+00:00",
+   "posted_at": "2026-12-13T13:23:46+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132104189472047307"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132141184445522228"
+    }
+   ]
+  },
+  {
    "id": "c14241",
    "headline_nl": "Profwielrenner opnieuw slachtoffer van aanrijding tijdens training",
    "summary_nl": "Een profwielrenner is tijdens een training aangereden door een automobilist. Hij waarschuwt dat wielrenners op de weg kwetsbaar zijn.",
@@ -189,6 +250,10 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2132114719754387946"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2132143055436222690"
     }
    ]
   },
@@ -2980,33 +3045,6 @@
    ]
   },
   {
-   "id": "c13212",
-   "headline_nl": "Britse toezichthouder onderzoekt accountantscontrole van BDO bij Man City",
-   "summary_nl": "De Britse accountantstoezichthouder onderzoekt de controle van accountantskantoor BDO op de jaarrekening van Manchester City. Het onderzoek richt zich op de kwaliteit van de audit.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-11T15:47:15.782113+00:00",
-   "posted_at": "2026-12-11T15:23:31+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131409553874915775"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2131413683758592473"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131418874700841013"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131469101176389866"
-    }
-   ]
-  },
-  {
    "id": "c13200",
    "headline_nl": "Storing bij Principal houdt negen dagen aan; 401(k)-klanten buitengesloten",
    "summary_nl": "Een systeemstoring bij Principal Foundation, een van de grootste 401(k)-aanbieders van de VS, duurt inmiddels negen dagen. Klanten kunnen hierdoor nog steeds niet bij hun accounts.",
@@ -3363,25 +3401,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2131528219685773730"
-    }
-   ]
-  },
-  {
-   "id": "c12728",
-   "headline_nl": "Texas koopt bijna 500 miljoen dollar aan goudstaven met geld uit reservefonds",
-   "summary_nl": "De Amerikaanse staat Texas heeft voor bijna een half miljard dollar goudstaven gekocht. Het geld komt uit de 'rainy day fund', de reserve die de staat kan aanspreken om begrotingstekorten op te vangen.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-11T15:47:15.782113+00:00",
-   "posted_at": "2026-12-11T05:05:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131253908756365543"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2131413423384621430"
     }
    ]
   },
