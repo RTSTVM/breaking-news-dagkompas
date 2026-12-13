@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-13T10:25:11.347352+00:00",
+ "generated": "2026-12-13T10:40:28.166895+00:00",
  "news": [
+  {
+   "id": "c14154",
+   "headline_nl": "PSV maakt opstelling bekend voor duel met Telstar",
+   "summary_nl": "PSV heeft de opstelling bekendgemaakt voor de wedstrijd tegen Telstar. Het is een competitiewedstrijd in de Eredivisie.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-13T10:40:28.166895+00:00",
+   "posted_at": "2026-12-13T10:05:12+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132054218676576704"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132061667299053750"
+    }
+   ]
+  },
   {
    "id": "c14153",
    "headline_nl": "Twee doden en veel gewonden bij busongeluk met Flixbus in Duitsland",
@@ -17,6 +36,33 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2132056564286812414"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132058573899518133"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132059309466931687"
+    }
+   ]
+  },
+  {
+   "id": "c14134",
+   "headline_nl": "Betogers in Israël roepen 'Dood aan Arabieren'; vijf agenten gewond",
+   "summary_nl": "Bij tegenbetogingen in Israël riepen demonstranten 'Dood aan Arabieren' en werd de voorruit van een Arabische chauffeur ingeslagen. Vijf politieagenten raakten gewond nadat Netanyahu door Eisenkot was verdrongen en zijn aanhangers opriep 'op te staan'.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-13T10:40:28.166895+00:00",
+   "posted_at": "2026-12-13T09:30:04+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2132045378581135749"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132059314281988531"
     }
    ]
   },
@@ -74,6 +120,25 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2132036306926547086"
+    }
+   ]
+  },
+  {
+   "id": "c14092",
+   "headline_nl": "Vermoedelijke sabotage op nieuwe treinverbinding naar Duitsland",
+   "summary_nl": "Op een nieuwe treinverbinding naar Duitsland is mogelijk sabotage gepleegd. Het onderzoek naar de oorzaak is gestart.",
+   "rubriek": "Binnenland",
+   "score": 5.4,
+   "verified_at": "2026-12-13T10:40:28.166895+00:00",
+   "posted_at": "2026-12-13T07:15:52+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132011606645105015"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132059307185205271"
     }
    ]
   },
@@ -3306,33 +3371,6 @@
    ]
   },
   {
-   "id": "c12875",
-   "headline_nl": "Grote brand op bedrijventerrein Alkmaar, N242 afgesloten en NL-alert verstuurd",
-   "summary_nl": "Op een bedrijventerrein in Alkmaar woedt een uitslaande brand en de N242 is volledig afgesloten. Er is een NL-alert verstuurd en omwonenden wordt gevraagd binnen te blijven.",
-   "rubriek": "Binnenland",
-   "score": 6.75,
-   "verified_at": "2026-12-11T10:34:32.243556+00:00",
-   "posted_at": "2026-12-11T08:35:27+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131307649291387027"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131306860380598575"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131310911272956299"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131333769139310859"
-    }
-   ]
-  },
-  {
    "id": "c12851",
    "headline_nl": "Zcash activeert quantumbestendige upgrade op testnet; mainnet volgt volgende week",
    "summary_nl": "Het Zcash-netwerk heeft de Bonsai-handtekeningupgrade, die bestand is tegen quantumcomputers, geactiveerd op het testnet. De upgrade gaat volgende week live op het hoofdnetwerk.",
@@ -3402,44 +3440,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2131405757128089878"
-    }
-   ]
-  },
-  {
-   "id": "c12815",
-   "headline_nl": "Britse economie groeit onverwacht niet in oktober",
-   "summary_nl": "De Britse economie is in oktober onverwacht niet gegroeid, zo blijkt uit cijfers. Het is een tegenvaller voor de Britse economie.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-11T11:51:37.283344+00:00",
-   "posted_at": "2026-12-11T07:13:29+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131286232298643460"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131349538677903598"
-    }
-   ]
-  },
-  {
-   "id": "c12810",
-   "headline_nl": "Trump wil handelswapenstilstand met China verlengen voor ontmoeting met Xi",
-   "summary_nl": "Voor zijn laatste ontmoeting van dit jaar met Xi Jinping heeft Trump toegezegd de handelswapenstilstand met China te verlengen. Bloomberg schrijft dat de grotere test voor de relatie nog moet komen.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-11T12:54:08.756092+00:00",
-   "posted_at": "2026-12-11T07:12:54+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131286085573783785"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131368418251039127"
     }
    ]
   }
