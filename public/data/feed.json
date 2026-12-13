@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-13T07:22:08.811321+00:00",
+ "generated": "2026-12-13T07:37:20.150399+00:00",
  "news": [
+  {
+   "id": "c14089",
+   "headline_nl": "Dortmund wint 4-2 van Augsburg; Veerman en Nmecha vallen op",
+   "summary_nl": "Borussia Dortmund heeft FC Augsburg met 4-2 verslagen en blijft zo koploper in de Bundesliga. Trainer Niko Kovac prees Joey Veerman en Felix Nmecha om hun bepalende rol in het positiespel.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-13T07:37:20.150399+00:00",
+   "posted_at": "2026-12-13T07:15:45+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132011645912105051"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132011577624973768"
+    }
+   ]
+  },
   {
    "id": "c14088",
    "headline_nl": "Gian van Veen maakt vandaag zijn debuut op WK darts",
@@ -3453,33 +3472,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131391983541215408"
-    }
-   ]
-  },
-  {
-   "id": "c12839",
-   "headline_nl": "Bitcoin herstelt naar rond 47.700 dollar; ETF's zien weer instroom",
-   "summary_nl": "Bitcoin klimt weer naar rond 47.700 dollar na een reeks van zes weken met uitstroom uit bitcoin-ETF's. Wekelijks kwam er 571 miljoen dollar binnen, al verloor de fondsen vrijdag nog 197,2 miljoen dollar netto.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-12-11T11:51:37.283344+00:00",
-   "posted_at": "2026-12-11T07:35:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131291656825479671"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2131351933894242634"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2131406461158801773"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2131405757128089878"
     }
    ]
   }
