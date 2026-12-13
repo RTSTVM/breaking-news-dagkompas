@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-13T13:56:10.118834+00:00",
+ "generated": "2026-12-13T14:51:53.883627+00:00",
  "videos": [
+  {
+   "date": "2026-12-13",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c14259",
+   "headline_nl": "Oud-PvdA-staatssecretaris Aad Kosto overleden op 88-jarige leeftijd",
+   "rubriek": "Binnenland",
+   "duration_s": 25,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_6_145147.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_6_145147.jpg",
+   "produced_at": "2026-12-13T14:51:53.883502+00:00"
+  },
   {
    "date": "2026-12-13",
    "position": 5,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_6_104517.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_6_104517.jpg",
    "produced_at": "2026-12-01T10:45:22.432212+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c5220",
-   "headline_nl": "Pandu Sjahrir stapt op als topbelegger van Indonesische fonds Danantara",
-   "rubriek": "Economie",
-   "duration_s": 29,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_5_095127.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_5_095127.jpg",
-   "produced_at": "2026-12-01T09:51:32.022888+00:00"
   }
  ],
  "show": {
