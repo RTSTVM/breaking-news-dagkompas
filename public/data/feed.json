@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T06:36:32.066437+00:00",
+ "generated": "2026-12-13T06:51:45.427365+00:00",
  "news": [
   {
    "id": "c14068",
@@ -17,6 +17,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131993288118776200"
+    }
+   ]
+  },
+  {
+   "id": "c14066",
+   "headline_nl": "NS-dienstregeling: vanaf nu krijgt elke treinlijn een eigen nummer",
+   "summary_nl": "De nieuwe dienstregeling van de NS gaat in en elke lijn krijgt een nummer. Reizigers moeten de nieuwe indeling in het begin even wennen.",
+   "rubriek": "Binnenland",
+   "score": 5.15,
+   "verified_at": "2026-12-13T06:51:45.427365+00:00",
+   "posted_at": "2026-12-13T05:17:04+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2131981711420346630"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131997396896809189"
     }
    ]
   },
@@ -1376,6 +1395,10 @@
     {
      "name": "Institute for the Study of War",
      "url": "https://x.com/TheStudyofWar/status/2131854616396509642"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132000094211764245"
     }
    ]
   },
@@ -3453,25 +3476,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131349538677903598"
-    }
-   ]
-  },
-  {
-   "id": "c12810",
-   "headline_nl": "Trump wil handelswapenstilstand met China verlengen voor ontmoeting met Xi",
-   "summary_nl": "Voor zijn laatste ontmoeting van dit jaar met Xi Jinping heeft Trump toegezegd de handelswapenstilstand met China te verlengen. Bloomberg schrijft dat de grotere test voor de relatie nog moet komen.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-11T12:54:08.756092+00:00",
-   "posted_at": "2026-12-11T07:12:54+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131286085573783785"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131368418251039127"
     }
    ]
   }
