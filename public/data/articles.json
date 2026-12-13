@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-13T11:53:27.424183+00:00",
+ "generated": "2026-12-13T11:58:53.101076+00:00",
  "articles": [
+  {
+   "id": "c14192",
+   "headline": "Groot containerschip vastgelopen in Westerschelde; sleepboten krijgen het niet los",
+   "rubriek": "Binnenland",
+   "lead": "Het containerschip Ambition is vastgelopen op een ondiep deel van de Westerschelde. Sleepboten kregen het ruim 350 meter lange schip tot nu toe niet los.",
+   "body": "Het schip was onderweg naar de haven van Antwerpen en liep rond 4.30 uur vast bij het Zeeuwse dorp Hoofdplaat. Volgens Rijkswaterstaat ligt de Ambition niet in de vaargeul.\n\nEen paar uur later probeerden sleepboten het schip los te trekken. Dat mislukte, omdat het waterpeil toen al gedaald was. In totaal zijn tien sleepboten ingezet.\n\nRond 16.30 uur volgt een nieuwe poging, want dan is het weer hoogwater. Het volgeladen schip is volgens Rijkswaterstaat niet beschadigd.\n\nHet vastgelopen schip hindert het overige scheepvaartverkeer van en naar Antwerpen niet. Over de oorzaak van het vastlopen wil een woordvoerder van Rijkswaterstaat voorlopig niets zeggen.",
+   "published_at": "2026-12-13T11:19:48+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132072995719987362"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132072992351879187"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132076193214087578"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14192.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/333173/video/gigantisch-containerschip-ligt-vast-in-de-westerschelde.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-13T11:58:38.500734+00:00"
+  },
   {
    "id": "c14154",
    "headline": "PSV maakt opstelling bekend voor duel met Telstar",
@@ -252,6 +284,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-13T08:54:34.117133+00:00"
+  },
+  {
+   "id": "c14080",
+   "headline": "Duizenden betogen in Amerikaanse steden voor gerechtigheid na moord op Jacky Liang",
+   "rubriek": "Buitenland",
+   "lead": "In meerdere grote Amerikaanse steden zijn duizenden mensen de straat op gegaan na de dood van de Chinese kok Jacky Liang Jiecai in New York. Ook in Europa waren protesten.",
+   "body": "Demonstranten zongen, scandeerden leuzen en zwaaiden met borden. Ze eisen gerechtigheid voor Liang, die op 25 november in de metro van New York werd aangevallen. Alleen al in New York, waar het geweld plaatsvond, kwamen duizenden mensen bijeen. Ook in San Francisco, München en Amsterdam gingen mensen de afgelopen week de straat op.\n\nDe 42-jarige kok was op weg van zijn werk naar huis. Hij werd in de metro aangevallen en op het perron van een station zwaar mishandeld. Negen dagen later overleed hij aan zijn verwondingen. Een paar dagen daarna hield de politie drie jongeren aan. De jongste van hen is twaalf jaar oud.\n\nIn Amsterdam verzamelden zaterdag honderden mensen op het Museumplein. Activisten hadden borden bij zich met leuzen als 'Stop Asian Hate' en 'Asian Lives Matter'. Volgens de organisatoren is anti-Aziatisch racisme ook in Nederland een groot probleem.\n\nDaar is onderzoek naar gedaan. Uit onderzoek van de Universiteit van Amsterdam uit 2024 bleek dat ruim een derde van de mensen met een Zuidoost-Aziatische achtergrond het jaar ervoor discriminatie had ervaren. Onder mensen met een Chinese achtergrond was dat de helft. Het ging vooral om scheldpartijen en racistische opmerkingen. Volgens de ondervraagden nam die discriminatie sinds de coronapandemie toe.\n\nIn de Verenigde Staten roept de zaak herinneringen op aan die periode. Toen steeg het aantal meldingen van racistisch geweld tegen Aziaten fors. In 2021 werd in San Francisco een bejaarde Thaise man tijdens zijn ochtendwandeling door een tiener tegen de grond gesmeten. Hij overleed twee dagen later.\n\nBinnen de Aziatisch-Amerikaanse gemeenschap is verdeeldheid over de aanpak van dit geweld. Een deel pleit voor harder politieoptreden en zwaardere straffen. Er is ook woede over het feit dat de jongste verdachte bij een veroordeling eerst maximaal achttien maanden in een jeugdinstelling kan worden geplaatst. Meer progressieve organisaties denken dat strenger straffen het probleem niet oplost. Zij willen onderwijs tegen raciale stereotypen en aanpak van maatschappelijke ongelijkheid. Ze vrezen bovendien dat de nadruk op de afkomst van de verdachten de spanningen tussen minderheidsgroepen vergroot.",
+   "published_at": "2026-12-13T06:15:08+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131996323851514099"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132077105995248091"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14080.jpg",
+    "credit": "NRC",
+    "credit_url": "https://www.nrc.nl/nieuws/2026/12/13/dood-chinese-kok-in-new-york-leidt-wereldwijd-tot-protesten-tegen-racisme-a4943693?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261213",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-13T11:58:53.087446+00:00"
   },
   {
    "id": "c14068",
@@ -17680,62 +17740,6 @@
    },
    "version": 2,
    "written_at": "2026-12-08T07:26:58.506604+00:00"
-  },
-  {
-   "id": "c9649",
-   "headline": "Acht Oost-Aziatische voetbalbonden steunen Infantino voor FIFA-voorzitterschap",
-   "rubriek": "Sport",
-   "lead": "Acht Oost-Aziatische voetbalbonden steunen Gianni Infantino bij de FIFA-voorzittersverkiezing in maart. De steunverklaring is maandag ondertekend tijdens een vergadering van de Oost-Aziatische voetbalfederatie EAFF in het Chinese Suzhou.",
-   "body": "De EAFF is een samenwerking van tien bonden. Infantino was zelf bij de vergadering aanwezig. Hij kreeg de steun van China, Taiwan, Noord-Korea, Guam, Hongkong, Zuid-Korea, Macau en Mongolië. Alleen Japan en de Noordelijke Marianen tekenden de verklaring niet. De Noordelijke Marianen zijn geen lid van de FIFA.\n\nDe steun vergroot de kans dat de 56-jarige Zwitser in maart een vierde termijn krijgt. De verkiezing vindt plaats op 18 maart tijdens het FIFA-congres in Marokko. Infantino werd eerder zonder tegenkandidaat gekozen. Nu heeft hij twee uitdagers en volgens Kyodo News heeft hij wereldwijd steun verzameld en geldt hij als de grote favoriet.\n\nDe tegenkandidaten zijn Kozo Tashima, erevoorzitter van de Japanse voetbalbond, en Philippe Diallo, voorzitter van de Franse voetbalbond. Tashima was eerder zelf voorzitter van de EAFF, die zich nu vrijwel unaniem achter Infantino schaart. Beide kandidaten kritiseren het leiderschap van Infantino sinds het WK van afgelopen zomer in Noord-Amerika. Ze keerden zich vooral tegen zijn inmiddels geschrapte plan om private investeerders toe te laten in een commerciële entiteit. Die entiteit zou rechten beheren die samenhangen met grote FIFA-toernooien, waaronder het WK.\n\nTashima en Diallo spraken maandag af samen te werken om Infantino te verslaan. Ze kwamen daarvoor bijeen in Belfast, ook met vertegenwoordigers van de Europese voetbalunie UEFA, die de kandidatuur van Diallo steunt. \"We hebben afgesproken samen te werken\", zei Tashima. \"Met z'n tweeën moeten we de stemmen binnenhalen die nu naar Infantino neigen.\" Tashima pleit voor meer transparantie en hervorming van het bestuur. Diallo wil het vertrouwen in de FIFA herstellen en besluiten op een meer gezamenlijke manier nemen.\n\nTashima zei bovendien dat hij tijdens de loting voor de EK-kwalificatie op zondag bemoedigende woorden hoorde van UEFA-functionarissen. \"Veel mensen van de UEFA zeiden tegen me: we waarderen uw moed.\"\n\nOok de Aziatische voetbalbond AFC steunt Infantino. AFC-voorzitter Salman bin Ibrahim Al Khalifa sprak in oktober op een congres in Tokio zijn steun uit voor een vierde termijn. Volgens NU.nl stelde de AFC zich aanvankelijk terughoudender op, maar kwam de bond daar later op terug.",
-   "published_at": "2026-12-08T04:25:06+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2130156691023139044"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130241351346196591"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9649.jpg",
-    "credit": "Kyodo News",
-    "credit_url": "https://english.kyodonews.net/articles/-/93819",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-08T10:23:14.264923+00:00"
-  },
-  {
-   "id": "c9633",
-   "headline": "Australische centrale bank houdt rente ongewijzigd op 18-jaarshoogte",
-   "rubriek": "Economie",
-   "lead": "De Reserve Bank of Australia laat de rente ongewijzigd op 4,85 procent, het hoogste niveau in 18 jaar. De centrale bank pauzeert na vijf renteverhogingen dit jaar, nu de groei vertraagt en de inflatie hoog blijft.",
-   "body": "Het besluit viel tijdens de laatste beleidsvergadering van het jaar. De bank zegt dat de inflatieverwachtingen het passend maken dat de financiële omstandigheden \"voor een tijd restrictief blijven\", zodat de inflatie terugkeert naar het doel. Economen hadden verwacht dat de bank de rente zou laten staan. Gouverneur Michele Bullock geeft later een persconferentie. De volgende vergadering staat gepland voor februari.\n\nDe economie koelt af. In het derde kwartaal groeide ze met 1,9 procent, het laagste tempo in ruim een jaar. Door de grotere import van apparatuur voor datacenters en de hogere leenkosten bleef de productie achter. De werkloosheid loopt op.\n\nDe inflatie geeft weinig ruimte. In oktober stegen de consumentenprijzen met 4,9 procent, harder dan economen voorspelden en ver boven de doelband van 2 tot 3 procent. De kerninflatie kwam uit op 3,8 procent. De bank was een van de eerste grote centrale banken die de rente verhoogde. Die inflatie komt volgens CNBC door een energieschok als gevolg van de oorlog met Iran, versterkt door de piek in de uitgaven aan datacenters voor kunstmatige intelligentie.\n\nDit jaar ging de rente in februari van 3,6 naar 3,85 procent. Daarna volgden verhogingen in maart en mei, naar 4,10 en 4,35 procent. In juni en augustus bleef de rente gelijk, in september en november verhoogde de bank hem opnieuw. Alleen IJsland heeft onder vergelijkbare economieën een hogere rente, namelijk 8 procent. In Nieuw-Zeeland staat de rente op 2,75 procent en in Canada op 2,5 procent.\n\nAbhijit Surya van Capital Economics denkt dat de verhogingscyclus voorbij is. De economie is volgens hem afgekoeld en de arbeidsmarkt verslechtert duidelijk. Hij verwacht de eerste verlaging in het vierde kwartaal van 2027. Carl Ang van MFS Investment Management wijst erop dat het effect van de verhogingen van september en november nog niet volledig voelbaar is, omdat monetair beleid doorgaans een jaar of langer nodig heeft. Volgens hem lijkt de bank meer gewicht te geven aan de neerwaartse risico's voor de groei.\n\nOok de woningmarkt staat onder druk. De huizenprijzen daalden in november landelijk met 1,7 procent, over het hele kwartaal met 4,5 procent, meldt databedrijf Cotality. Vergelijkingssite Canstar waarschuwt huishoudens zich voor te bereiden op minstens één extra verhoging in 2027. Bullock noemde de inflatie vorige week \"oncomfortabel hoog\" en zei dat de rente opnieuw kan worden ingezet als dat nodig is. Bij een hypotheek van 600.000 Australische dollar zou een verhoging van 0,25 procentpunt de maandlasten met 92 dollar verhogen.",
-   "published_at": "2026-12-08T03:39:47+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130145965734518967"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://x.com/SBSNews/status/2130145288165654881"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9633.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html?taid=6b177ca443fcfc0001f45bca&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-08T03:51:44.717084+00:00"
   }
  ]
 }
