@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:23:11.272136+00:00",
+ "generated": "2026-12-13T08:38:27.502156+00:00",
  "news": [
   {
    "id": "c14089",
@@ -59,6 +59,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2132021176499425767"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132027271481372994"
     }
    ]
   },
@@ -3361,33 +3365,6 @@
    ]
   },
   {
-   "id": "c12861",
-   "headline_nl": "Amran Sulaiman beëdigd als nieuwe vicepresident van Indonesië",
-   "summary_nl": "Landbouwminister Amran Sulaiman is beëdigd als nieuwe vicepresident van Indonesië. Hij is een bondgenoot van president Prabowo.",
-   "rubriek": "Buitenland",
-   "score": 6.05,
-   "verified_at": "2026-12-11T08:30:16.272072+00:00",
-   "posted_at": "2026-12-11T08:11:43+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131300885225676827"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131301733888381084"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2131305691415450070"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131336955807838416"
-    }
-   ]
-  },
-  {
    "id": "c12844",
    "headline_nl": "Netanyahu roept aanhangers op de straat te komen tegen regering-Eisenkot",
    "summary_nl": "Oud-premier Netanyahu riep vrijdag, uren nadat hij de macht verloor, zijn aanhangers op te komen tegen de regering van zijn opvolger Gadi Eisenkot. Het is een scherpe escalatie van de politieke strijd in Israël.",
@@ -3407,29 +3384,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2131329457688355146"
-    }
-   ]
-  },
-  {
-   "id": "c12848",
-   "headline_nl": "Fabriek met miljoenen illegale sigaretten opgerold in Emmen",
-   "summary_nl": "De politie heeft in Emmen een fabriek opgerold waar miljoenen illegale sigaretten werden gemaakt. In het pand waren ook slaapvertrekken voor personeel ingericht.",
-   "rubriek": "Binnenland",
-   "score": 4.55,
-   "verified_at": "2026-12-11T08:30:16.272072+00:00",
-   "posted_at": "2026-12-11T08:00:53+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131298161469608208"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131303064657141800"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131323224998764619"
     }
    ]
   },
@@ -3476,6 +3430,52 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131391983541215408"
+    }
+   ]
+  },
+  {
+   "id": "c12839",
+   "headline_nl": "Bitcoin herstelt naar rond 47.700 dollar; ETF's zien weer instroom",
+   "summary_nl": "Bitcoin klimt weer naar rond 47.700 dollar na een reeks van zes weken met uitstroom uit bitcoin-ETF's. Wekelijks kwam er 571 miljoen dollar binnen, al verloor de fondsen vrijdag nog 197,2 miljoen dollar netto.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-11T11:51:37.283344+00:00",
+   "posted_at": "2026-12-11T07:35:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131291656825479671"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131351933894242634"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2131406461158801773"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2131405757128089878"
+    }
+   ]
+  },
+  {
+   "id": "c12815",
+   "headline_nl": "Britse economie groeit onverwacht niet in oktober",
+   "summary_nl": "De Britse economie is in oktober onverwacht niet gegroeid, zo blijkt uit cijfers. Het is een tegenvaller voor de Britse economie.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-11T11:51:37.283344+00:00",
+   "posted_at": "2026-12-11T07:13:29+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131286232298643460"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131349538677903598"
     }
    ]
   }
