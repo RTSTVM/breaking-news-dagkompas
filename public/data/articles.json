@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:49:25.876131+00:00",
+ "generated": "2026-12-13T08:54:34.129926+00:00",
  "articles": [
   {
    "id": "c14089",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-13T07:42:46.907316+00:00"
+  },
+  {
+   "id": "c14088",
+   "headline": "Gian van Veen maakt vandaag zijn debuut op WK darts",
+   "rubriek": "Sport",
+   "lead": "Gian van Veen maakt vandaag zijn opwachting op het WK darts. Voor de Nederlander is het zijn eerste wedstrijd op het toernooi, nu het programma is bekendgemaakt.",
+   "body": "Gian van Veen komt vandaag voor het eerst in actie op het WK darts. Dat blijkt uit het programma van het toernooi, dat inmiddels is gepubliceerd.\n\nVoor Van Veen is het de eerste keer dat hij op dit WK aan de oche staat.",
+   "published_at": "2026-12-13T07:01:18+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132009749881225308"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2132007939917435367"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8762621/pexels-photo-8762621.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Kevin  Malik",
+    "credit_url": "https://www.pexels.com/@kevin-malik",
+    "pexels_id": 8762621,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-13T08:54:34.117133+00:00"
   },
   {
    "id": "c14068",
@@ -17708,34 +17736,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-08T02:33:39.613690+00:00"
-  },
-  {
-   "id": "c9549",
-   "headline": "Meerdere woningen ontruimd door brand in Rotterdam; vuur breidt zich uit",
-   "rubriek": "Binnenland",
-   "lead": "In Rotterdam-Hillegersberg zijn meerdere woningen ontruimd door een grote brand in een flatgebouw aan de Bergse Dorpsstraat. Het vuur ddreigde zich uit te breiden.",
-   "body": "De brand begon rond 23.15 uur in een woning op de vierde verdieping van een gebouw aan de Bergse Dorpsstraat. Even na middernacht meldde de veiligheidsregio dat het vuur zich leek uit te breiden. Meerdere woningen werden ontruimd.\n\nBij de brand kwam veel rook vrij. De veiligheidsregio adviseerde omwonenden de rook te vermijden en ramen en deuren gesloten te houden.\n\nRond 2.15 uur had de brandweer de situatie zo onder controle dat twee blusvoertuigen terugkeerden naar de kazerne. Twee andere eenheden worden afgelost door ploegen die sloopwerkzaamheden uitvoeren. Zij controleren of er nog brandhaarden in de vloeren of muren zitten.\n\nDe oorzaak van de brand is nog niet vastgesteld. Een woordvoerder van de veiligheidsregio zegt tegen Rijnmond dat de brand vermoedelijk ontstond door kortsluiting in de vloer.",
-   "published_at": "2026-12-08T00:01:37+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130090382562087315"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130172642997018689"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c9549.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/binnenland/6419121/meerdere-woningen-ontruimd-vanwege-brand-in-rotterdam.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-08T05:54:23.058996+00:00"
   }
  ]
 }
