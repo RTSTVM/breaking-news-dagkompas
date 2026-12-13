@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-13T13:44:21.399018+00:00",
+ "generated": "2026-12-13T13:59:38.233110+00:00",
  "news": [
+  {
+   "id": "c14241",
+   "headline_nl": "Profwielrenner opnieuw slachtoffer van aanrijding tijdens training",
+   "summary_nl": "Een profwielrenner is tijdens een training aangereden door een automobilist. Hij waarschuwt dat wielrenners op de weg kwetsbaar zijn.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-13T13:59:38.233110+00:00",
+   "posted_at": "2026-12-13T13:11:19+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2132101056670662789"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132109180420882898"
+    }
+   ]
+  },
   {
    "id": "c14217",
    "headline_nl": "Vrouw van The Killers-gitarist springt met baby uit raam tijdens overval",
@@ -45,8 +64,8 @@
   },
   {
    "id": "c14222",
-   "headline_nl": "Feyenoord speelt uit tegen FC Groningen; Hadj Moussa en Zechiël weer inzetbaar",
-   "summary_nl": "Trainer Van Bronckhorst kan bij de uitwedstrijd tegen FC Groningen weer rekenen op Anis Hadj Moussa en Gjivai Zechiël. Gijs Smal start voor het eerst dit seizoen.",
+   "headline_nl": "Groningen scoort in de derde minuut tegen Feyenoord: 1-0",
+   "summary_nl": "FC Groningen heeft al in de derde minuut de leiding genomen tegen Feyenoord. De wedstrijd is nog gaande.",
    "rubriek": "Sport",
    "score": 4.2,
    "verified_at": "2026-12-13T13:28:50.747202+00:00",
@@ -3417,25 +3436,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131553379201552800"
-    }
-   ]
-  },
-  {
-   "id": "c12728",
-   "headline_nl": "Texas koopt bijna 500 miljoen dollar aan goudstaven met geld uit reservefonds",
-   "summary_nl": "De Amerikaanse staat Texas heeft voor bijna een half miljard dollar goudstaven gekocht. Het geld komt uit de 'rainy day fund', de reserve die de staat kan aanspreken om begrotingstekorten op te vangen.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-11T15:47:15.782113+00:00",
-   "posted_at": "2026-12-11T05:05:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131253908756365543"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2131413423384621430"
     }
    ]
   }
