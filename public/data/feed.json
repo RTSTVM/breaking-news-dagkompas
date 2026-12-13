@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T12:12:06.482552+00:00",
+ "generated": "2026-12-13T12:27:23.370440+00:00",
  "news": [
   {
    "id": "c14194",
@@ -3234,33 +3234,6 @@
    ]
   },
   {
-   "id": "c13010",
-   "headline_nl": "Drie nieuwe aanhoudingen in onderzoek naar kapperszaken Vlaardingen",
-   "summary_nl": "De politie Rotterdam heeft op woensdag 9 december drie nieuwe aanhoudingen verricht in het onderzoek naar de aanslagen op kapperszaken in Vlaardingen. Eerder werden al een jongen van 15, een jongen van 16 en een man van 20 opgepakt.",
-   "rubriek": "Binnenland",
-   "score": 4.25,
-   "verified_at": "2026-12-11T12:22:48.478023+00:00",
-   "posted_at": "2026-12-11T11:44:13+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131354363906179418"
-    },
-    {
-     "name": "Politie Eenheid Rotterdam",
-     "url": "https://x.com/POL_Rotterdam/status/2131357863184638196"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131363440224502149"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131363342103068907"
-    }
-   ]
-  },
-  {
    "id": "c13002",
    "headline_nl": "Eisenkot benoemt jurist Yarden Ben Yosef tot kabinetssecretaris",
    "summary_nl": "De nieuwe Israëlische premier Eisenkot heeft juridisch expert Yarden Ben Yosef aangesteld als kabinetssecretaris. Het is een van de eerste benoemingen binnen zijn regering.",
@@ -3341,29 +3314,6 @@
    ]
   },
   {
-   "id": "c12947",
-   "headline_nl": "Frans parlement stemt unaniem voor schrappen van seksplicht in huwelijk",
-   "summary_nl": "De Franse Nationale Assemblee heeft met 420 stemmen voor en nul tegen ingestemd met het einde van de seksplicht binnen het huwelijk. Het voorstel moet nog verder door het wetgevingsproces.",
-   "rubriek": "Buitenland",
-   "score": 4.3,
-   "verified_at": "2026-12-11T12:22:48.478023+00:00",
-   "posted_at": "2026-12-11T10:22:22+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131333765666336896"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131358548848468306"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131357102295924849"
-    }
-   ]
-  },
-  {
    "id": "c12948",
    "headline_nl": "GTA VI wint acht prijzen bij The Game Awards, waaronder Game of the Year",
    "summary_nl": "GTA VI domineerde de uitreiking van The Game Awards met acht prijzen, waaronder Game of the Year. Lucia uit het spel won ook een acteerprijs.",
@@ -3436,6 +3386,48 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131368418251039127"
+    }
+   ]
+  },
+  {
+   "id": "c12792",
+   "headline_nl": "Japan plaatst langeafstandsraketsysteem op tweede locatie in Hokkaido",
+   "summary_nl": "Het Japanse ministerie van Defensie heeft een langeafstandsraketsysteem geplaatst op een basis van de Grondzelfverdediging in Hokkaido. Hiermee kan Japan nu vanaf twee locaties tegenaanvallen op buitenlandse vijanden uitvoeren.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-11T12:54:08.756092+00:00",
+   "posted_at": "2026-12-11T07:01:12+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2131283139125445083"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2131366926748398060"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2131375984544772537"
+    }
+   ]
+  },
+  {
+   "id": "c12800",
+   "headline_nl": "Brazilië plaatst eerste staatsobligaties in China voor 4,5 miljard yuan",
+   "summary_nl": "Brazilië heeft donderdag zijn eerste staatsobligaties op de binnenlandse Chinese markt verkocht, goed voor 4,5 miljard yuan (ongeveer 674 miljoen dollar). De uitgifte maakt deel uit van de panda-obligaties van het land.",
+   "rubriek": "Economie",
+   "score": 2.95,
+   "verified_at": "2026-12-11T16:49:48.010479+00:00",
+   "posted_at": "2026-12-11T06:50:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131280333509103948"
+    },
+    {
+     "name": "The Brazilian Report",
+     "url": "https://x.com/BrazilianReport/status/2131429888506614215"
     }
    ]
   }
