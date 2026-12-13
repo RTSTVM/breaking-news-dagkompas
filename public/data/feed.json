@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-13T05:20:32.073657+00:00",
+ "generated": "2026-12-13T05:35:42.262025+00:00",
  "news": [
+  {
+   "id": "c14041",
+   "headline_nl": "Putin neemt virtueel deel aan G20-top, Oekraïne buiten gesprek",
+   "summary_nl": "Trump zegt dat de Russische president Poetin virtueel deelneemt aan de G20-top van twee dagen. De Oekraïense leider is intussen buiten de bijeenkomst gehouden.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-13T05:35:42.262025+00:00",
+   "posted_at": "2026-12-13T03:10:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131949741244096625"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131982406932390156"
+    }
+   ]
+  },
   {
    "id": "c14014",
    "headline_nl": "Hongkongse activistische belegger eist 2,7 miljard dollar van ex-Nidec-bestuurders",
@@ -3441,33 +3460,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2131375984544772537"
-    }
-   ]
-  },
-  {
-   "id": "c12793",
-   "headline_nl": "Wall Street herstelt deels na slechtste dag van 2026; Nasdaq stijgt vrijdag",
-   "summary_nl": "Beleggers hebben een deel van de verliezen weer goedgemaakt. De Nasdaq steeg vrijdag, na een uitverkoop die deels werd aangewakkerd door twijfels over de financiering van AI.",
-   "rubriek": "Economie",
-   "score": 5.8,
-   "verified_at": "2026-12-11T07:59:14.308654+00:00",
-   "posted_at": "2026-12-11T07:00:09+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2131282877211938933"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131294095255457811"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131355830893023425"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131406746916618633"
     }
    ]
   }
