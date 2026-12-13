@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T11:11:14.924624+00:00",
+ "generated": "2026-12-13T11:26:35.243166+00:00",
  "news": [
   {
    "id": "c14154",
@@ -3222,33 +3222,6 @@
    ]
   },
   {
-   "id": "c12966",
-   "headline_nl": "EU-Raad akkoord over nieuwe tabaksbelastingregels",
-   "summary_nl": "De EU-Raad heeft ingestemd met nieuwe regels voor tabaksaccijnzen, die ook nieuwe nicotineproducten en illegale handel aanpakken. Het doel is een tabaksvrije generatie in 2040.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-11T11:20:57.365599+00:00",
-   "posted_at": "2026-12-11T11:02:21+00:00",
-   "sources": [
-    {
-     "name": "EU Council",
-     "url": "https://x.com/EUCouncil/status/2131343828808556916"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131348054615740738"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131381016459702505"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2131449536250093775"
-    }
-   ]
-  },
-  {
    "id": "c12978",
    "headline_nl": "Lumière Awards: 'La Gradiva' wint de meeste nominaties",
    "summary_nl": "De debuutfilm 'La Gradiva' heeft de meeste nominaties gekregen voor de Lumière Awards. De prijzen worden binnenkort uitgereikt.",
@@ -3352,25 +3325,6 @@
    ]
   },
   {
-   "id": "c12891",
-   "headline_nl": "Amerikaanse staatsobligaties stijgen door dalende techaandelen",
-   "summary_nl": "De Amerikaanse staatsobligaties gaan voor de derde dag op rij omhoog, omdat verliezen bij technologiefondsen de vraag naar veilige beleggingen aanwakkeren. Beleggers zoeken bescherming tegen onzekerheid op de aandelenmarkt.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-11T11:20:57.365599+00:00",
-   "posted_at": "2026-12-11T09:00:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131313073164066979"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131346529793241264"
-    }
-   ]
-  },
-  {
    "id": "c12851",
    "headline_nl": "Zcash activeert quantumbestendige upgrade op testnet; mainnet volgt volgende week",
    "summary_nl": "Het Zcash-netwerk heeft de Bonsai-handtekeningupgrade, die bestand is tegen quantumcomputers, geactiveerd op het testnet. De upgrade gaat volgende week live op het hoofdnetwerk.",
@@ -3440,6 +3394,44 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2131405757128089878"
+    }
+   ]
+  },
+  {
+   "id": "c12815",
+   "headline_nl": "Britse economie groeit onverwacht niet in oktober",
+   "summary_nl": "De Britse economie is in oktober onverwacht niet gegroeid, zo blijkt uit cijfers. Het is een tegenvaller voor de Britse economie.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-11T11:51:37.283344+00:00",
+   "posted_at": "2026-12-11T07:13:29+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131286232298643460"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131349538677903598"
+    }
+   ]
+  },
+  {
+   "id": "c12810",
+   "headline_nl": "Trump wil handelswapenstilstand met China verlengen voor ontmoeting met Xi",
+   "summary_nl": "Voor zijn laatste ontmoeting van dit jaar met Xi Jinping heeft Trump toegezegd de handelswapenstilstand met China te verlengen. Bloomberg schrijft dat de grotere test voor de relatie nog moet komen.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "verified_at": "2026-12-11T12:54:08.756092+00:00",
+   "posted_at": "2026-12-11T07:12:54+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2131286085573783785"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131368418251039127"
     }
    ]
   }
