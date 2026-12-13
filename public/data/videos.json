@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-12T18:08:01.814785+00:00",
+ "generated": "2026-12-13T09:25:04.687946+00:00",
  "videos": [
+  {
+   "date": "2026-12-13",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c14004",
+   "headline_nl": "Canada en India ondertekenen handelsdeal die 95 procent van tarieven verlaagt",
+   "rubriek": "Economie",
+   "duration_s": 34,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_1_092456.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_1_092456.jpg",
+   "produced_at": "2026-12-13T09:25:04.687870+00:00"
+  },
   {
    "date": "2026-12-12",
    "position": 5,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_1_093011.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_1_093011.jpg",
    "produced_at": "2026-12-01T09:30:17.529798+00:00"
-  },
-  {
-   "date": "2026-11-30",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c4096",
-   "headline_nl": "Martin Schindler wint PC Finals; Kevin Doets verliest finale met 11-8",
-   "rubriek": "Sport",
-   "duration_s": 31,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_6_131545.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-11-30/item_6_131545.jpg",
-   "produced_at": "2026-11-30T13:15:51.724017+00:00"
   }
  ],
  "show": {

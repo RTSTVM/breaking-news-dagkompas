@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T09:08:46.796926+00:00",
+ "generated": "2026-12-13T09:24:03.605802+00:00",
  "news": [
   {
    "id": "c14127",
@@ -3384,29 +3384,6 @@
    ]
   },
   {
-   "id": "c12844",
-   "headline_nl": "Netanyahu roept aanhangers op de straat te komen tegen regering-Eisenkot",
-   "summary_nl": "Oud-premier Netanyahu riep vrijdag, uren nadat hij de macht verloor, zijn aanhangers op te komen tegen de regering van zijn opvolger Gadi Eisenkot. Het is een scherpe escalatie van de politieke strijd in Israël.",
-   "rubriek": "Buitenland",
-   "score": 7.2,
-   "verified_at": "2026-12-11T09:16:29.843273+00:00",
-   "posted_at": "2026-12-11T08:02:59+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2131298687535964374"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2131311046216364346"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2131329457688355146"
-    }
-   ]
-  },
-  {
    "id": "c12851",
    "headline_nl": "Zcash activeert quantumbestendige upgrade op testnet; mainnet volgt volgende week",
    "summary_nl": "Het Zcash-netwerk heeft de Bonsai-handtekeningupgrade, die bestand is tegen quantumcomputers, geactiveerd op het testnet. De upgrade gaat volgende week live op het hoofdnetwerk.",
@@ -3476,6 +3453,25 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2131405757128089878"
+    }
+   ]
+  },
+  {
+   "id": "c12815",
+   "headline_nl": "Britse economie groeit onverwacht niet in oktober",
+   "summary_nl": "De Britse economie is in oktober onverwacht niet gegroeid, zo blijkt uit cijfers. Het is een tegenvaller voor de Britse economie.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-11T11:51:37.283344+00:00",
+   "posted_at": "2026-12-11T07:13:29+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131286232298643460"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131349538677903598"
     }
    ]
   }
