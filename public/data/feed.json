@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T11:26:35.243166+00:00",
+ "generated": "2026-12-13T11:41:36.114137+00:00",
  "news": [
   {
    "id": "c14154",
@@ -17,6 +17,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132061667299053750"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132072997540299072"
     }
    ]
   },
@@ -63,6 +67,14 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132059314281988531"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132071806152421592"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132073059007799796"
     }
    ]
   },
@@ -242,6 +254,29 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131990862443757799"
+    }
+   ]
+  },
+  {
+   "id": "c14054",
+   "headline_nl": "J.K. Rowling is niet bij HBO-première van Harry Potter vanwege 'familiezaken'",
+   "summary_nl": "Auteur J.K. Rowling heeft laten weten dat ze niet aanwezig zal zijn bij de première van de HBO-serie Harry Potter. Als reden noemt ze 'familiezaken'.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.0,
+   "verified_at": "2026-12-13T11:41:36.114137+00:00",
+   "posted_at": "2026-12-13T04:32:17+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2131970440574926868"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132042566149505255"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132072993929007350"
     }
    ]
   },
@@ -3413,25 +3448,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131349538677903598"
-    }
-   ]
-  },
-  {
-   "id": "c12810",
-   "headline_nl": "Trump wil handelswapenstilstand met China verlengen voor ontmoeting met Xi",
-   "summary_nl": "Voor zijn laatste ontmoeting van dit jaar met Xi Jinping heeft Trump toegezegd de handelswapenstilstand met China te verlengen. Bloomberg schrijft dat de grotere test voor de relatie nog moet komen.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-11T12:54:08.756092+00:00",
-   "posted_at": "2026-12-11T07:12:54+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131286085573783785"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131368418251039127"
     }
    ]
   }
