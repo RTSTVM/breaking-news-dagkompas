@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-13T12:42:48.570311+00:00",
+ "generated": "2026-12-13T12:58:19.063307+00:00",
  "news": [
+  {
+   "id": "c14217",
+   "headline_nl": "Vrouw van The Killers-gitarist springt met baby uit raam tijdens overval",
+   "summary_nl": "De vrouw van een gitarist van The Killers sprong met haar baby uit een raam tijdens een overval. Beide zijn gewond geraakt, aldus NU.nl.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.2,
+   "verified_at": "2026-12-13T12:58:19.063307+00:00",
+   "posted_at": "2026-12-13T12:25:26+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132089510762594713"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132091874399621226"
+    }
+   ]
+  },
   {
    "id": "c14194",
    "headline_nl": "Lisnard verwacht meer dan 12.000 mensen op campagnebijeenkomst in Lyon",
@@ -122,8 +141,8 @@
   },
   {
    "id": "c14153",
-   "headline_nl": "Twee doden en veel gewonden bij busongeluk met Flixbus in Duitsland",
-   "summary_nl": "Bij een ongeluk met een Flixbus in Duitsland zijn twee mensen om het leven gekomen en zijn er veel gewonden gevallen. Het ongeluk gebeurde in het noorden van het land.",
+   "headline_nl": "Twee doden en negentien gewonden bij busongeluk in Noord-Duitsland",
+   "summary_nl": "Bij een busongeluk in het besneeuwde Noord-Duitsland zijn minstens twee mensen om het leven gekomen. Negentien mensen raakten gewond.",
    "rubriek": "Buitenland",
    "score": 5.75,
    "verified_at": "2026-12-13T10:25:11.347352+00:00",
@@ -3139,25 +3158,6 @@
    ]
   },
   {
-   "id": "c13050",
-   "headline_nl": "EU keurt bijna 3 miljard euro voor Oekraïne goed na hervormingen",
-   "summary_nl": "De EU heeft een betaling van bijna 3 miljard euro vrijgegeven aan Oekraïne onder de Ukraine Facility. Het geld is de beloning voor hervormingen op het gebied van rechtspraak, corruptiebestrijding, zakelijk leven en energie.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-11T12:54:08.756092+00:00",
-   "posted_at": "2026-12-11T12:33:15+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2131366702323491181"
-    },
-    {
-     "name": "EU Council",
-     "url": "https://x.com/EUCouncil/status/2131367839827365968"
-    }
-   ]
-  },
-  {
    "id": "c13057",
    "headline_nl": "Meerderheid geplande datacenters in Texas heeft nog geen klanten",
    "summary_nl": "Uit onderzoek van de Financial Times blijkt dat de meeste voorgenomen datacenters in Texas geen klanten hebben. Dat roept vragen op over de haalbaarheid van de AI-investeringen.",
@@ -3318,67 +3318,6 @@
    ]
   },
   {
-   "id": "c12851",
-   "headline_nl": "Zcash activeert quantumbestendige upgrade op testnet; mainnet volgt volgende week",
-   "summary_nl": "Het Zcash-netwerk heeft de Bonsai-handtekeningupgrade, die bestand is tegen quantumcomputers, geactiveerd op het testnet. De upgrade gaat volgende week live op het hoofdnetwerk.",
-   "rubriek": "Tech",
-   "score": 3.6,
-   "verified_at": "2026-12-11T12:54:08.756092+00:00",
-   "posted_at": "2026-12-11T07:55:02+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2131296689306673161"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2131368153779167639"
-    }
-   ]
-  },
-  {
-   "id": "c12810",
-   "headline_nl": "Trump wil handelswapenstilstand met China verlengen voor ontmoeting met Xi",
-   "summary_nl": "Voor zijn laatste ontmoeting van dit jaar met Xi Jinping heeft Trump toegezegd de handelswapenstilstand met China te verlengen. Bloomberg schrijft dat de grotere test voor de relatie nog moet komen.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-11T12:54:08.756092+00:00",
-   "posted_at": "2026-12-11T07:12:54+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131286085573783785"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131368418251039127"
-    }
-   ]
-  },
-  {
-   "id": "c12792",
-   "headline_nl": "Japan plaatst langeafstandsraketsysteem op tweede locatie in Hokkaido",
-   "summary_nl": "Het Japanse ministerie van Defensie heeft een langeafstandsraketsysteem geplaatst op een basis van de Grondzelfverdediging in Hokkaido. Hiermee kan Japan nu vanaf twee locaties tegenaanvallen op buitenlandse vijanden uitvoeren.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-11T12:54:08.756092+00:00",
-   "posted_at": "2026-12-11T07:01:12+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2131283139125445083"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2131366926748398060"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2131375984544772537"
-    }
-   ]
-  },
-  {
    "id": "c12800",
    "headline_nl": "Brazilië plaatst eerste staatsobligaties in China voor 4,5 miljard yuan",
    "summary_nl": "Brazilië heeft donderdag zijn eerste staatsobligaties op de binnenlandse Chinese markt verkocht, goed voor 4,5 miljard yuan (ongeveer 674 miljoen dollar). De uitgifte maakt deel uit van de panda-obligaties van het land.",
@@ -3448,6 +3387,71 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2131444317608710637"
+    }
+   ]
+  },
+  {
+   "id": "c12754",
+   "headline_nl": "Storm in Gaza doodt vier mensen bij instortingen; baby overleden door kou",
+   "summary_nl": "In Gaza heeft een storm gebouwen doen instorten, waarbij vier mensen om het leven kwamen. Een baby is overleden aan de kou in de regen en het koude weer.",
+   "rubriek": "Buitenland",
+   "score": 5.4,
+   "verified_at": "2026-12-11T16:34:08.209827+00:00",
+   "posted_at": "2026-12-11T05:45:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131263985886302695"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2131423107151720516"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2131528219685773730"
+    }
+   ]
+  },
+  {
+   "id": "c12746",
+   "headline_nl": "Stellantis draait besluit over Toronto-fabriek terug; Canada en Ontario bijna rond",
+   "summary_nl": "Stellantis keert terug op zijn eerdere besluit na weken van ruzie met premier Carney, die het bedrijf verraad aan werknemers verweet. Canada en de provincie Ontario zijn bijna rond met het bedrijf over de fabriek bij Toronto.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-11T14:28:31.131896+00:00",
+   "posted_at": "2026-12-11T05:30:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131260224983965926"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2131389236154667045"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131553379201552800"
+    }
+   ]
+  },
+  {
+   "id": "c12728",
+   "headline_nl": "Texas koopt bijna 500 miljoen dollar aan goudstaven met geld uit reservefonds",
+   "summary_nl": "De Amerikaanse staat Texas heeft voor bijna een half miljard dollar goudstaven gekocht. Het geld komt uit de 'rainy day fund', de reserve die de staat kan aanspreken om begrotingstekorten op te vangen.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-11T15:47:15.782113+00:00",
+   "posted_at": "2026-12-11T05:05:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131253908756365543"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2131413423384621430"
     }
    ]
   }
