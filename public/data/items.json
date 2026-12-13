@@ -165,6 +165,29 @@
      "posted_at": "2026-12-13T13:25:52+00:00"
     }
    ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c14259",
+   "headline_nl": "Oud-PvdA-staatssecretaris Aad Kosto overleden op 88-jarige leeftijd",
+   "summary_nl": "Aad Kosto, voormalig PvdA-staatssecretaris, is overleden na een kort ziekbed, meldt De Telegraaf. Hij werd 88 jaar oud.",
+   "rubriek": "Binnenland",
+   "score": 5.6,
+   "chosen_at": "2026-12-13T14:45:32.579360+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132118325320634402",
+     "posted_at": "2026-12-13T14:19:56+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132122285867774344",
+     "posted_at": "2026-12-13T14:35:40+00:00"
+    }
+   ]
   }
  ]
 }
