@@ -142,6 +142,29 @@
      "posted_at": "2026-12-13T12:39:06+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c14165",
+   "headline_nl": "Rusland plaatst nucleair kunnen Sarmat-raket officieel in operationele dienst",
+   "summary_nl": "President Poetin heeft bevestigd dat de nucleair geschikte Sarmat-interkontinentale raket na succesvolle tests in gevechtsstatus is geplaatst. De raket maakt nu officieel deel uit van het Russische arsenaal.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "chosen_at": "2026-12-13T13:44:21.399018+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132061731492937877",
+     "posted_at": "2026-12-13T10:35:03+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132104718176735557",
+     "posted_at": "2026-12-13T13:25:52+00:00"
+    }
+   ]
   }
  ]
 }

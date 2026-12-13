@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:28:50.747202+00:00",
+ "generated": "2026-12-13T13:44:21.399018+00:00",
  "news": [
   {
    "id": "c14217",
@@ -36,6 +36,10 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132101998564561246"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132106047284298150"
     }
    ]
   },
@@ -59,6 +63,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132100980921569424"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132106196454605122"
     }
    ]
   },
@@ -129,8 +137,8 @@
   },
   {
    "id": "c14169",
-   "headline_nl": "Donyell Malen scoort in derby Lazio-Roma en evenaart Van Basten-record",
-   "summary_nl": "Donyell Malen heeft in de Derby della Capitale gescoord voor AS Roma. Met zijn treffer komt hij op 28 Serie A-doelpunten in een kalenderjaar en evenaart hij het Nederlandse record van Marco van Basten uit 1992.",
+   "headline_nl": "Lazio wint derby van Roma 2-1; Malen evenaart Van Basten-record",
+   "summary_nl": "Lazio heeft de derby tegen AS Roma met 2-1 gewonnen en blijft koploper in de Serie A. Donyell Malen scoorde in de wedstrijd en evenaart daarmee een record van Van Basten.",
    "rubriek": "Sport",
    "score": 2.6,
    "verified_at": "2026-12-13T12:42:48.570311+00:00",
@@ -151,6 +159,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132089503124783582"
+    }
+   ]
+  },
+  {
+   "id": "c14165",
+   "headline_nl": "Rusland plaatst nucleair kunnen Sarmat-raket officieel in operationele dienst",
+   "summary_nl": "President Poetin heeft bevestigd dat de nucleair geschikte Sarmat-interkontinentale raket na succesvolle tests in gevechtsstatus is geplaatst. De raket maakt nu officieel deel uit van het Russische arsenaal.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-13T13:44:21.399018+00:00",
+   "posted_at": "2026-12-13T10:35:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132061731492937877"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132104718176735557"
     }
    ]
   },
@@ -3127,33 +3154,6 @@
    ]
   },
   {
-   "id": "c13076",
-   "headline_nl": "Lipowitz start in Giro 2027 als co-kopman naast Hindley",
-   "summary_nl": "Florian Lipowitz rijdt volgens verslaggever Daniel Benson de Giro d'Italia 2027 als co-kopman, naast Hindley die er als klassementsrenner start. Pellizzari gaat ook mee.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-11T13:41:11.897561+00:00",
-   "posted_at": "2026-12-11T12:42:47+00:00",
-   "sources": [
-    {
-     "name": "Daniel Benson",
-     "url": "https://x.com/dnlbenson/status/2131370542674387125"
-    },
-    {
-     "name": "Daniel Benson",
-     "url": "https://x.com/dnlbenson/status/2131370155036876906"
-    },
-    {
-     "name": "Daniel Benson",
-     "url": "https://x.com/dnlbenson/status/2131369432052121987"
-    },
-    {
-     "name": "Daniel Benson",
-     "url": "https://x.com/dnlbenson/status/2131369318789087514"
-    }
-   ]
-  },
-  {
    "id": "c13070",
    "headline_nl": "Bill Gates bekritiseert Amerikaanse overheid om inmenging in Nvidia-kwestie",
    "summary_nl": "Bill Gates vindt het ongebruikelijk dat een Republikeinse regering bestuurders van bedrijven vertelt wat ze moeten doen. Hij reageerde in een interview met CNBC op de ophef rond Nvidia.",
@@ -3348,33 +3348,6 @@
    ]
   },
   {
-   "id": "c12788",
-   "headline_nl": "WK darts 2026/27 begint vandaag in Alexandra Palace",
-   "summary_nl": "Het wereldkampioenschap darts van seizoen 2026/27 start vandaag in Alexandra Palace in Londen. Het toernooi wordt georganiseerd door de PDC.",
-   "rubriek": "Sport",
-   "score": 4.8,
-   "verified_at": "2026-12-11T13:41:11.897561+00:00",
-   "posted_at": "2026-12-11T06:45:00+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2131279061968400445"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2131328150822944980"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2131350789012722103"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2131380078839775691"
-    }
-   ]
-  },
-  {
    "id": "c12776",
    "headline_nl": "Oranjevrouwen spelen WK 2027 tegen Japan in Maracanã; speelschema bekend",
    "summary_nl": "Het speelschema van het WK vrouwen 2027 is bekend. Oranje Leeuwinnen spelen in het iconische Maracanã-stadion tegen Japan, de twee andere poulewedstrijden vinden plaats in Fortaleza.",
@@ -3444,6 +3417,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2131553379201552800"
+    }
+   ]
+  },
+  {
+   "id": "c12728",
+   "headline_nl": "Texas koopt bijna 500 miljoen dollar aan goudstaven met geld uit reservefonds",
+   "summary_nl": "De Amerikaanse staat Texas heeft voor bijna een half miljard dollar goudstaven gekocht. Het geld komt uit de 'rainy day fund', de reserve die de staat kan aanspreken om begrotingstekorten op te vangen.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-11T15:47:15.782113+00:00",
+   "posted_at": "2026-12-11T05:05:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131253908756365543"
+    },
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2131413423384621430"
     }
    ]
   }
