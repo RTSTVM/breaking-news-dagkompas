@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:38:14.530724+00:00",
+ "generated": "2026-12-13T19:53:41.725685+00:00",
  "news": [
   {
    "id": "c14373",
@@ -48,6 +48,10 @@
     {
      "name": "Sporza",
      "url": "https://x.com/sporza/status/2132180603512750467"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132197168391803102"
     }
    ]
   },
@@ -71,6 +75,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132188855704948924"
+    }
+   ]
+  },
+  {
+   "id": "c14372",
+   "headline_nl": "Lindsey Vonn laat kankercellen uit ooglid verwijderen",
+   "summary_nl": "Oud-skiester Lindsey Vonn (42) heeft zich laten behandelen voor kankercellen in haar ooglid. Het verwijderen van de cellen is volgens de berichtgeving succesvol verlopen.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-13T19:53:41.725685+00:00",
+   "posted_at": "2026-12-13T18:16:53+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2132177955736424684"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132197162788307007"
     }
    ]
   },
@@ -3238,29 +3261,6 @@
     {
      "name": "Emanuel (Mannie) Fabian",
      "url": "https://x.com/manniefabian/status/2131678069341520186"
-    }
-   ]
-  },
-  {
-   "id": "c13200",
-   "headline_nl": "Storing bij Principal houdt negen dagen aan; 401(k)-klanten buitengesloten",
-   "summary_nl": "Een systeemstoring bij Principal Foundation, een van de grootste 401(k)-aanbieders van de VS, duurt inmiddels negen dagen. Klanten kunnen hierdoor nog steeds niet bij hun accounts.",
-   "rubriek": "Economie",
-   "score": 2.8,
-   "verified_at": "2026-12-11T19:41:08.678094+00:00",
-   "posted_at": "2026-12-11T14:53:56+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131402107437642048"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2131469628622717176"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131502832217919794"
     }
    ]
   },
