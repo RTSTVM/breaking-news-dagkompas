@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-13T03:03:57.637337+00:00",
+ "generated": "2026-12-13T03:19:02.023516+00:00",
  "news": [
+  {
+   "id": "c14014",
+   "headline_nl": "Hongkongse activistische belegger eist 2,7 miljard dollar van ex-Nidec-bestuurders",
+   "summary_nl": "Een Hongkongse activistische belegger heeft een rechtszaak van 2,7 miljard dollar aangespannen tegen voormalige bestuurders van Nidec. Het gaat om een bedrijfsgeschil zonder directe gevolgen voor Nederland.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-13T03:19:02.023516+00:00",
+   "posted_at": "2026-12-13T00:04:01+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2131902928600395819"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2131947351002710290"
+    }
+   ]
+  },
   {
    "id": "c14004",
    "headline_nl": "Canada en India ondertekenen handelsdeal die 95 procent van tarieven verlaagt",
@@ -3449,29 +3468,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2131406746916618633"
-    }
-   ]
-  },
-  {
-   "id": "c12794",
-   "headline_nl": "Changi-luchthaven onderzoekt diefstal van gegevens van 1,7 miljoen passagiers",
-   "summary_nl": "De exploitant van Singapore's Changi Airport heeft een onderzoek ingesteld naar de diefstal van persoonsgegevens van 1,7 miljoen reizigers. Ook paspoortgegevens zouden zijn buitgemaakt.",
-   "rubriek": "Tech",
-   "score": 4.15,
-   "verified_at": "2026-12-11T08:45:58.738808+00:00",
-   "posted_at": "2026-12-11T06:59:39+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2131282747935363255"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131305516441743530"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2131322367070609567"
     }
    ]
   }
