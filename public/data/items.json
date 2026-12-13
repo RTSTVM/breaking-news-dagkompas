@@ -1,4 +1,43 @@
 {
  "date": "2026-12-13",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c14004",
+   "headline_nl": "Canada en India ondertekenen handelsdeal die 95 procent van tarieven verlaagt",
+   "summary_nl": "Canada en India hebben een handelsakkoord ondertekend dat tarieven op 95 procent van de goederen verlaagt of afschaft. Het akkoord volgt op de ontmoeting tussen premier Modi en premier Carney in Ottawa, na een diplomatiek conflict.",
+   "rubriek": "Economie",
+   "score": 6.3,
+   "chosen_at": "2026-12-13T09:08:46.796926+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2131883057514774746",
+     "posted_at": "2026-12-12T22:45:04+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2131894392839458928",
+     "posted_at": "2026-12-12T23:30:06+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2131894926564532597",
+     "posted_at": "2026-12-12T23:32:13+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2131997447052292537",
+     "posted_at": "2026-12-13T06:19:36+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132021201237090360",
+     "posted_at": "2026-12-13T07:54:00+00:00"
+    }
+   ]
+  }
+ ]
 }
