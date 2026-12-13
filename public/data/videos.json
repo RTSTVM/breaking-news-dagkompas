@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-13T13:23:15.698559+00:00",
+ "generated": "2026-12-13T13:30:38.483677+00:00",
  "videos": [
+  {
+   "date": "2026-12-13",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c14135",
+   "headline_nl": "Israëlische soldaten worden vervolgd na wapensmokkel vanuit Syrië",
+   "rubriek": "Buitenland",
+   "duration_s": 36,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_3_133032.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_3_133032.jpg",
+   "produced_at": "2026-12-13T13:30:38.483540+00:00"
+  },
   {
    "date": "2026-12-13",
    "position": 2,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_3_094201.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_3_094201.jpg",
    "produced_at": "2026-12-01T09:42:06.698602+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c5035",
-   "headline_nl": "VS voert opnieuw aanval uit op vermeende drugsboot in Caribisch gebied: zes doden",
-   "rubriek": "Buitenland",
-   "duration_s": 33,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_2_093336.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_2_093336.jpg",
-   "produced_at": "2026-12-01T09:33:43.795829+00:00"
   }
  ],
  "show": {
