@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-13T09:24:03.605802+00:00",
+ "generated": "2026-12-13T09:39:18.758394+00:00",
  "news": [
+  {
+   "id": "c14133",
+   "headline_nl": "McLaren-protest na GP-hoorzitting afgewezen; Red Bull bracht zwaar geschut mee",
+   "summary_nl": "Het protest van McLaren is door de stewards afgewezen tijdens een hoorzitting. Red Bull had voor de zitting juridisch zwaar geschut meegenomen.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-13T09:39:18.758394+00:00",
+   "posted_at": "2026-12-13T09:14:00+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2132041337528631432"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132042605550580010"
+    }
+   ]
+  },
   {
    "id": "c14127",
    "headline_nl": "Jutta Leerdam ontvangt lieve woorden van oud-coach Kosta Poltavets",
@@ -147,6 +166,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2131991780753367385"
+    }
+   ]
+  },
+  {
+   "id": "c14019",
+   "headline_nl": "Joe Carnahan: AI was 'onmisbaar' bij schrijven Bad Boys 5",
+   "summary_nl": "Regisseur Joe Carnahan zegt dat AI in minder dan een maand van grote waarde was bij het schrijven van Bad Boys 5. Hij erkent tegelijk de risico's van de technologie.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-13T09:39:18.758394+00:00",
+   "posted_at": "2026-12-13T00:18:59+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2131906695031099795"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132043611306942649"
     }
    ]
   },
@@ -3288,52 +3326,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2131423466779803802"
-    }
-   ]
-  },
-  {
-   "id": "c12896",
-   "headline_nl": "Russische kruisraketten treffen Oekraïne; explosies gemeld in Cherkasy",
-   "summary_nl": "Rusland heeft in de ochtend opnieuw kruisraketten op Oekraïne afgevuurd, met explosies in de regio Cherkasy. Volgens meldingen doodde de aanval minstens vier mensen in het land.",
-   "rubriek": "Buitenland",
-   "score": 7.45,
-   "verified_at": "2026-12-11T09:32:18.482481+00:00",
-   "posted_at": "2026-12-11T09:12:08+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2131319265852846241"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2131316090399858765"
-    }
-   ]
-  },
-  {
-   "id": "c12888",
-   "headline_nl": "IEA temperd hoop op herstel olieaanbod in 2027 door tankeraanvallen",
-   "summary_nl": "Het Internationaal Energieagentschap verwacht een later herstel van het olieaanbod in 2027, mede door aanvallen op tankers. Die aanvallen bedreigen het herstel van de olieproductie.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-11T09:32:18.482481+00:00",
-   "posted_at": "2026-12-11T09:06:12+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131314596493300026"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2131316134859194439"
-    },
-    {
-     "name": "International Energy Agency",
-     "url": "https://x.com/IEA/status/2131322480052650474"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131384770491785629"
     }
    ]
   },
