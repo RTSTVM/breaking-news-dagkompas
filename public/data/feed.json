@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:33:35.434132+00:00",
+ "generated": "2026-12-13T16:48:36.323947+00:00",
  "news": [
   {
    "id": "c14292",
@@ -86,6 +86,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2132136599148171666"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132149366605422751"
     }
    ]
   },
@@ -396,13 +400,17 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132122127683797334"
+    },
+    {
+     "name": "Yaroslav Trofimov",
+     "url": "https://x.com/yarotrof/status/2132149423794962707"
     }
    ]
   },
   {
    "id": "c14192",
-   "headline_nl": "Groot containerschip vastgelopen in Westerschelde; sleepboten krijgen het niet los",
-   "summary_nl": "Een groot containerschip is vastgelopen op een ondiep gedeelte van de Westerschelde. Kleine sleepboten slaagden er tot nu toe niet in het schip los te krijgen.",
+   "headline_nl": "Vastgelopen containerschip in Westerschelde na uren losgetrokken",
+   "summary_nl": "Een groot containerschip dat in de Westerschelde was vastgelopen, is na uren weer losgetrokken. Het schip zat langere tijd vast en sleepboten probeerden het los te krijgen.",
    "rubriek": "Binnenland",
    "score": 6.45,
    "verified_at": "2026-12-13T11:56:53.921015+00:00",
@@ -419,6 +427,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132076193214087578"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2132150771009339602"
     }
    ]
   },
@@ -446,6 +458,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2132123455973724241"
+    }
+   ]
+  },
+  {
+   "id": "c14184",
+   "headline_nl": "Japanse premier Takaichi vertrekt naar G20-top in de VS",
+   "summary_nl": "Premier Takaichi is naar de Verenigde Staten vertrokken voor de G20-top. Ze wil daar overleggen met president Trump.",
+   "rubriek": "Buitenland",
+   "score": 4.9,
+   "verified_at": "2026-12-13T16:48:36.323947+00:00",
+   "posted_at": "2026-12-13T10:56:15+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2132067066752676128"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2132150687131635747"
     }
    ]
   },
@@ -2984,25 +3015,6 @@
    ]
   },
   {
-   "id": "c13229",
-   "headline_nl": "Karman Industries haalt 320 miljoen dollar op na omslag naar datacenterkoeling",
-   "summary_nl": "Het warmtepompbedrijf Karman Industries heeft een Series B-financiering van 320 miljoen dollar binnengehaald. Het bedrijf richt zich nu op koeling van datacenters.",
-   "rubriek": "Economie",
-   "score": 3.6,
-   "verified_at": "2026-12-11T16:34:08.209827+00:00",
-   "posted_at": "2026-12-11T15:30:11+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131411228023038141"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2131422024547307939"
-    }
-   ]
-  },
-  {
    "id": "c13225",
    "headline_nl": "Amerikaans Huis keurt vijfjarige landbouwwet goed; Senaat moet nog instemmen",
    "summary_nl": "Het Amerikaanse Huis van Afgevaardigden heeft een vijfjarige landbouwwet aangenomen, inclusief een voedselhulpbepaling die door Democraten werd gesteund. De Senaat moet de wet nog behandelen voor het jaareinde.",
@@ -3172,25 +3184,6 @@
    ]
   },
   {
-   "id": "c13032",
-   "headline_nl": "Amerikaanse Kamerleden willen dat EU digitaaltaks op techbedrijven schrapt",
-   "summary_nl": "Een bipartisane groep Amerikaanse Kamerleden vraagt Brussel het voorgestelde betaalde digitaaltaks voor digitale diensten in te trekken. Zij waarschuwen dat de belasting Amerikaanse bedrijven onevenredig zwaar treft.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-11T16:34:08.209827+00:00",
-   "posted_at": "2026-12-11T12:19:54+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2131363345034854876"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2131425844640030928"
-    }
-   ]
-  },
-  {
    "id": "c13018",
    "headline_nl": "Ferrari van bijna 300.000 euro belandt in sloot in Helmond",
    "summary_nl": "Een Ferrari van bijna 300.000 euro is in Helmond in een sloot beland. Over de oorzaak en eventuele gewonden is nog niets bekend.",
@@ -3248,25 +3241,6 @@
    ]
   },
   {
-   "id": "c12902",
-   "headline_nl": "Nissan investeert 1,4 miljard dollar in Amerikaanse fabrieken voor hybride suv's",
-   "summary_nl": "Nissan investeert 1,4 miljard dollar in productie in de Verenigde Staten. Het geld gaat naar nieuwe hybride suv's en trucks.",
-   "rubriek": "Economie",
-   "score": 4.35,
-   "verified_at": "2026-12-11T16:34:08.209827+00:00",
-   "posted_at": "2026-12-11T09:12:43+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131316236537454859"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2131423466779803802"
-    }
-   ]
-  },
-  {
    "id": "c12800",
    "headline_nl": "Brazilië plaatst eerste staatsobligaties in China voor 4,5 miljard yuan",
    "summary_nl": "Brazilië heeft donderdag zijn eerste staatsobligaties op de binnenlandse Chinese markt verkocht, goed voor 4,5 miljard yuan (ongeveer 674 miljoen dollar). De uitgifte maakt deel uit van de panda-obligaties van het land.",
@@ -3309,29 +3283,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2131444317608710637"
-    }
-   ]
-  },
-  {
-   "id": "c12754",
-   "headline_nl": "Storm in Gaza doodt vier mensen bij instortingen; baby overleden door kou",
-   "summary_nl": "In Gaza heeft een storm gebouwen doen instorten, waarbij vier mensen om het leven kwamen. Een baby is overleden aan de kou in de regen en het koude weer.",
-   "rubriek": "Buitenland",
-   "score": 5.4,
-   "verified_at": "2026-12-11T16:34:08.209827+00:00",
-   "posted_at": "2026-12-11T05:45:05+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2131263985886302695"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131423107151720516"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2131528219685773730"
     }
    ]
   },
