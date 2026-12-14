@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-14T00:14:16.618265+00:00",
+ "generated": "2026-12-14T00:29:32.338563+00:00",
  "news": [
+  {
+   "id": "c14486",
+   "headline_nl": "Japanse bedrijfsvertrouwen stijgt zevende kwartaal op rij",
+   "summary_nl": "Het vertrouwen onder Japanse industriële bedrijven is voor het zevende kwartaal op rij gestegen. Dit beeld wijst op een aanhoudend stabiele economische stemming in de Japanse maakindustrie.",
+   "rubriek": "Economie",
+   "score": 4.7,
+   "verified_at": "2026-12-14T00:29:32.338563+00:00",
+   "posted_at": "2026-12-13T23:58:13+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2132263857447952484"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132266833860329858"
+    }
+   ]
+  },
   {
    "id": "c14455",
    "headline_nl": "Voormalig Canadees premier Paul Martin overleden op 88-jarige leeftijd",
@@ -17,6 +36,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132255296978325959"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2132268094395470103"
     }
    ]
   },
@@ -3132,25 +3155,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2131574081703297062"
-    }
-   ]
-  },
-  {
-   "id": "c13516",
-   "headline_nl": "VS-onderzoek naar batterijen dreigt met nieuwe tarieven voor China en Azië",
-   "summary_nl": "De Amerikaanse overheid onderzoekt batterij-import, wat nieuwe heffingen kan betekenen voor Chinese en Aziatische leveranciers. Het onderzoek kan grote gevolgen hebben voor de handel.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-12T00:18:09.696603+00:00",
-   "posted_at": "2026-12-11T23:41:48+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2131534947626139833"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131538281183547643"
     }
    ]
   },
