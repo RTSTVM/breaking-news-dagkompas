@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T06:05:03.060633+00:00",
+ "generated": "2026-12-14T06:20:17.217258+00:00",
  "news": [
   {
    "id": "c14577",
@@ -93,6 +93,10 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132313399904084003"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2132355054178820360"
     }
    ]
   },
@@ -204,6 +208,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132326789242339506"
+    }
+   ]
+  },
+  {
+   "id": "c14491",
+   "headline_nl": "Nigeria na Oekraïne het dodelijkst land ter wereld volgens ACLED-data",
+   "summary_nl": "Volgens de non-profit ACLED, die wereldwijd conflicten monitort, is Nigeria na het oorlogsgebied Oekraïne het dodelijkste land ter wereld. Het gaat om een vergelijking van geweldsincidenten en slachtoffers.",
+   "rubriek": "Buitenland",
+   "score": 3.95,
+   "verified_at": "2026-12-14T06:20:17.217258+00:00",
+   "posted_at": "2026-12-14T00:20:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132269353387094522"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132357630987288609"
     }
    ]
   },
@@ -653,6 +676,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2132178011151897026"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132357632610451790"
     }
    ]
   },
@@ -3465,33 +3492,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132000094211764245"
-    }
-   ]
-  },
-  {
-   "id": "c13611",
-   "headline_nl": "Explosie munitiefabriek Belgrado: dodental loopt op naar 14, ruim 1.700 gewonden",
-   "summary_nl": "Bij een explosie in een explosievenfabriek in Belgrado zijn volgens de laatste cijfers 14 mensen omgekomen. Meer dan 1.700 mensen raakten gewond, en Servië heeft drie dagen nationale rouw afgekondigd terwijl onderzoek naar de oorzaak, mogelijk sabotage, loopt.",
-   "rubriek": "Buitenland",
-   "score": 6.85,
-   "verified_at": "2026-12-12T07:40:26.284830+00:00",
-   "posted_at": "2026-12-12T05:19:18+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2131619885625332078"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131651525550219595"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131655347672674809"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131658993034780885"
     }
    ]
   }
