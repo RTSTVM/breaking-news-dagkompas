@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-14T11:29:27.767515+00:00",
+ "generated": "2026-12-14T11:45:06.293156+00:00",
  "news": [
+  {
+   "id": "c14788",
+   "headline_nl": "Joost Luiten twijfelt aan terugkeer Tiger Woods naar de top",
+   "summary_nl": "Golfer Joost Luiten heeft twijfels over een terugkeer van Tiger Woods naar de top, maar sluit die niet uit. Hij vindt dat Woods een mooi slot verdient.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-14T11:45:06.293156+00:00",
+   "posted_at": "2026-12-14T11:17:10+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2132434720877093130"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132438717516190051"
+    }
+   ]
+  },
   {
    "id": "c14748",
    "headline_nl": "DigiD kampt met storing: gebruikers kunnen niet inloggen",
@@ -143,6 +162,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132405245548388401"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2132435621431927161"
     }
    ]
   },
@@ -782,6 +805,29 @@
    ]
   },
   {
+   "id": "c14496",
+   "headline_nl": "Topcommandant waarschuwt voor groeiende Russische dreiging en hybride oorlog tegen Nato",
+   "summary_nl": "Een hoge militaire commandant waarschuwt dat de Russische dreiging toeneemt, onder meer door escalatie van hybride oorlogvoering tegen Navo-landen. De Financial Times meldt dit in een eigen artikel.",
+   "rubriek": "Buitenland",
+   "score": 5.9,
+   "verified_at": "2026-12-14T11:45:06.293156+00:00",
+   "posted_at": "2026-12-14T00:36:26+00:00",
+   "sources": [
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2132273473028252096"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132293367245517178"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132436149041782898"
+    }
+   ]
+  },
+  {
    "id": "c14497",
    "headline_nl": "Xi belooft 'dynamisch evenwicht' in handel met EU en erkent onevenwichten",
    "summary_nl": "Xi Jinping heeft Europese leiders op de zijlijn van de G20-top verteld dat China zich inzet voor een 'dynamisch evenwicht' in de handel. Hij erkende daarbij handelsonevenwichten met de EU en beloofde Europese kansen door Chinese binnenlandse consumptie te stimuleren.",
@@ -924,6 +970,29 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132310895476764983"
+    }
+   ]
+  },
+  {
+   "id": "c14466",
+   "headline_nl": "Geen DOJ-zaak tegen Fed-bestuurder Lisa Cook, bleek bij hoorzitting",
+   "summary_nl": "Tijdens de hoorzitting over Lisa Cook bleek op het laatste moment dat het ministerie van Justitie geen zaak tegen haar heeft. Dat maakt het een stuk minder waarschijnlijk dat de kwestie lang blijft spelen.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-14T11:45:06.293156+00:00",
+   "posted_at": "2026-12-13T22:52:25+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132247298767741186"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132418220539728275"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132437982774734950"
     }
    ]
   },
@@ -3387,75 +3456,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2131818270504231157"
-    }
-   ]
-  },
-  {
-   "id": "c13884",
-   "headline_nl": "Eisenkot benoemt ambassadeur Ron Prosor tot nieuwe gezant in Washington",
-   "summary_nl": "De Israëlische premier Gadi Eisenkot heeft besloten de ambassadeur in Berlijn, Ron Prosor, naar Washington te sturen. Het bericht komt van verslaggever Barak Ravid.",
-   "rubriek": "Buitenland",
-   "score": 6.85,
-   "verified_at": "2026-12-12T17:54:59.224227+00:00",
-   "posted_at": "2026-12-12T17:12:59+00:00",
-   "sources": [
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/BarakRavid/status/2131799487115149435"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2131807564991992022"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/BarakRavid/status/2131827581158559931"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/BarakRavid/status/2131852290835296482"
-    }
-   ]
-  },
-  {
-   "id": "c13891",
-   "headline_nl": "Politie in Wenen doodt verdachte van steekincident na aanval op agent",
-   "summary_nl": "Bij een arrestatie in Wenen viel een verdachte van een steekincident een agent aan. De politie schoot de verdachte dood.",
-   "rubriek": "Buitenland",
-   "score": 5.25,
-   "verified_at": "2026-12-12T17:39:23.723988+00:00",
-   "posted_at": "2026-12-12T17:11:14+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131799049145651463"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131801880850489683"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131813109102673937"
-    }
-   ]
-  },
-  {
-   "id": "c13886",
-   "headline_nl": "Protesten in heel Duitsland vragen om grondwettelijke toetsing van AfD",
-   "summary_nl": "In meerdere Duitse steden zijn mensen de straat op gegaan om een grondwettelijke toets van de AfD te eisen. Het is nog onduidelijk hoe groot de demonstraties zijn.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-12T20:58:59.169364+00:00",
-   "posted_at": "2026-12-12T17:05:34+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2131797620225876299"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2131849134055235660"
     }
    ]
   }
