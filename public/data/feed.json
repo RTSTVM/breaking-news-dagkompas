@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:56:41.081243+00:00",
+ "generated": "2026-12-14T10:12:06.159442+00:00",
  "news": [
   {
    "id": "c14727",
@@ -63,6 +63,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132405245548388401"
+    }
+   ]
+  },
+  {
+   "id": "c14689",
+   "headline_nl": "Trump opent G20-top in Miami en nodigt Poetin uit: 'We concentreren ons op vrede'",
+   "summary_nl": "Trump heeft de G20-top in Miami geopend en heeft Poetin uitgenodigd om deel te nemen. Hij zegt dat de bijeenkomst zich richt op vrede.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-14T10:12:06.159442+00:00",
+   "posted_at": "2026-12-14T08:24:15+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2132391204750782499"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2132413611704541517"
     }
    ]
   },
@@ -331,6 +350,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132390142627180780"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2132411527860732299"
     }
    ]
   },
@@ -760,6 +783,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2132284679201992759"
+    }
+   ]
+  },
+  {
+   "id": "c14462",
+   "headline_nl": "Pochettino: Manchester United heeft genoeg kwaliteit om degradatie te ontlopen",
+   "summary_nl": "Trainer Mauricio Pochettino is ervan overtuigd dat Manchester United voldoende kwaliteit heeft om degradatie uit de Premier League te voorkomen. Hij zei dit in een uitspraak die door Voetbal International is gepubliceerd.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-14T10:12:06.159442+00:00",
+   "posted_at": "2026-12-13T22:42:49+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132244880772805091"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2132412027117162501"
     }
    ]
   },
@@ -3454,56 +3496,6 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2131776512106152386"
-    }
-   ]
-  },
-  {
-   "id": "c13822",
-   "headline_nl": "PSV doet nieuw bod van 3 miljoen euro op Kevin De Bruyne bij Napoli",
-   "summary_nl": "PSV heeft een nieuw bod uitgebracht voor Kevin De Bruyne, na een eerste bod van 2 miljoen euro dat werd afgewezen. Volgens Fabrizio Romano is de Belgische routinier vastbesloten om in januari te vertrekken.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-12T14:19:52.953276+00:00",
-   "posted_at": "2026-12-12T14:01:08+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131751207924338998"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2131754601401753882"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131751229021696271"
-    }
-   ]
-  },
-  {
-   "id": "c13808",
-   "headline_nl": "Ragne Wiklund wint 1000 meter; Angel Daleman zilver en Femke Kok brons",
-   "summary_nl": "Ragne Wiklund heeft de 1000 meter op het schaatstoernooi gewonnen. Angel Daleman pakte zilver en Femke Kok brons.",
-   "rubriek": "Sport",
-   "score": 4.6,
-   "verified_at": "2026-12-12T14:19:52.953276+00:00",
-   "posted_at": "2026-12-12T13:19:34+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2131740748793983003"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2131748723344498886"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131754158914961577"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2131756528826741152"
     }
    ]
   }

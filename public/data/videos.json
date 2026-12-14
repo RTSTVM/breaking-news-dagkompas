@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-14T10:02:18.470660+00:00",
+ "generated": "2026-12-14T10:08:55.100420+00:00",
  "videos": [
+  {
+   "date": "2026-12-14",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c14630",
+   "headline_nl": "Politie arresteert betogers die snelweg in Tel Aviv blokkeerden",
+   "rubriek": "Buitenland",
+   "duration_s": 34,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_5_100849.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_5_100849.jpg",
+   "produced_at": "2026-12-14T10:08:55.100277+00:00"
+  },
   {
    "date": "2026-12-14",
    "position": 4,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_5_132006.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_5_132006.jpg",
    "produced_at": "2026-12-02T13:20:13.245157+00:00"
-  },
-  {
-   "date": "2026-12-02",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c5936",
-   "headline_nl": "Lutnick weigert te verschijnen voor Senaatscommissie; senator dreigt met dagvaarding",
-   "rubriek": "Tech",
-   "duration_s": 38,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_4_091431.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_4_091431.jpg",
-   "produced_at": "2026-12-02T09:14:36.667536+00:00"
   }
  ],
  "show": {
