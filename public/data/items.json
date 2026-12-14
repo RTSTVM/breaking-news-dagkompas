@@ -51,6 +51,52 @@
      "posted_at": "2026-12-14T07:40:18+00:00"
     }
    ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c14687",
+   "headline_nl": "Belgische premier Bart De Wever treedt af na mislukte begrotingsonderhandelingen",
+   "summary_nl": "De Wever stapt op nadat de onderhandelingen over de begroting tussen de coalitiepartners zijn vastgelopen. Volgens een Belgische politicoloog is de ideologische kloof te groot geworden.",
+   "rubriek": "Buitenland",
+   "score": 7.4,
+   "chosen_at": "2026-12-14T09:41:14.174524+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132394061680259272",
+     "posted_at": "2026-12-14T08:35:36+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132405245548388401",
+     "posted_at": "2026-12-14T09:20:03+00:00"
+    }
+   ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c14727",
+   "headline_nl": "Fred Vasseur stapt op als teambaas van Ferrari na vier jaar",
+   "summary_nl": "Fred Vasseur vertrekt per direct als teambaas van Ferrari en noemt persoonlijke redenen. De selectieprocedure voor een opvolger start meteen, met het doel vóór het seizoen 2027 een nieuwe teambaas aan te stellen.",
+   "rubriek": "Sport",
+   "score": 6.25,
+   "chosen_at": "2026-12-14T09:41:14.174524+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Chris Medland",
+     "url": "https://x.com/ChrisMedlandF1/status/2132407047165559034",
+     "posted_at": "2026-12-14T09:27:12+00:00"
+    },
+    {
+     "name": "Erik van Haren",
+     "url": "https://x.com/ErikvHaren/status/2132405197922005316",
+     "posted_at": "2026-12-14T09:19:52+00:00"
+    }
+   ]
   }
  ]
 }
