@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-14T17:26:27.083471+00:00",
+ "generated": "2026-12-14T17:42:05.873701+00:00",
  "news": [
+  {
+   "id": "c15057",
+   "headline_nl": "Paul Feig maakt film van boek 'Pretend' voor Lionsgate",
+   "summary_nl": "Lionsgate heeft het boek 'Pretend' van Temple Fury binnengehaald, met Inde Navarrette en Paul Feig als makers van de verfilming. Christina Hodson schrijft het scenario.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-14T17:42:05.873701+00:00",
+   "posted_at": "2026-12-14T17:15:16+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132524839122727006"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132529638673199335"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132529210552103056"
+    }
+   ]
+  },
   {
    "id": "c15049",
    "headline_nl": "Google breidt nieuwe Gemini-agent uit naar VS, Canada, Australië en Zuid-Korea",
@@ -17,6 +40,10 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2132523277700456853"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132528580412231733"
     }
    ]
   },
@@ -40,6 +67,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2132521667167732069"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132526117462610150"
     }
    ]
   },
@@ -78,6 +109,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2132519311717662987"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132529124652560556"
     }
    ]
   },
@@ -1038,8 +1073,8 @@
   },
   {
    "id": "c14664",
-   "headline_nl": "Denemarken eist totaal verbod op EU-visa voor Russische toeristen",
-   "summary_nl": "Denemarken wil op de bijeenkomst van EU-buitenlandministers in Brussel een volledig verbod op visa voor Russische toeristen. Frankrijk, Italië en Spanje hebben zich tot nu toe tegen dit voorstel uitgesproken.",
+   "headline_nl": "Denemarken eist EU-visumverbod voor Russische toeristen; Italië noemt plan 'problematisch'",
+   "summary_nl": "Denemarken wil een totaal verbod op EU-visa voor Russische toeristen. Italiaans minister van Buitenlandse Zaken Tajani noemt het plan 'problematisch' en 'verkeerd'.",
    "rubriek": "Buitenland",
    "score": 5.55,
    "verified_at": "2026-12-14T10:58:34.618609+00:00",
@@ -1052,6 +1087,14 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2132423775807537477"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132529494850506976"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132527775680438711"
     }
    ]
   },
@@ -3349,33 +3392,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2132177181728002523"
-    }
-   ]
-  },
-  {
-   "id": "c14222",
-   "headline_nl": "FC Groningen wint 6-5 van Feyenoord in wedstrijd met elf doelpunten",
-   "summary_nl": "Feyenoord kwam na een 0-3-achterstand terug tot 3-3, maar verloor uiteindelijk met 6-5 bij FC Groningen. Het is een negatief record in de clubgeschiedenis van Feyenoord.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-13T13:28:50.747202+00:00",
-   "posted_at": "2026-12-13T12:20:03+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132090362541801620"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132088158212731167"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132100980921569424"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132106196454605122"
     }
    ]
   }
