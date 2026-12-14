@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:49:05.762998+00:00",
+ "generated": "2026-12-14T14:04:36.341797+00:00",
  "news": [
   {
    "id": "c14855",
@@ -59,6 +59,29 @@
     {
      "name": "OPEC",
      "url": "https://x.com/OPECSecretariat/status/2132461508567175341"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2132476097023402420"
+    }
+   ]
+  },
+  {
+   "id": "c14835",
+   "headline_nl": "Floor Bremer verlaat RTL Nieuws en wordt correspondent bij de NOS",
+   "summary_nl": "Politiek verslaggever Floor Bremer verlaat RTL Nieuws na zestien jaar en gaat aan de slag als correspondent bij de NOS. Haar overstap is bevestigd door beide omroepen.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.0,
+   "verified_at": "2026-12-14T14:04:36.341797+00:00",
+   "posted_at": "2026-12-14T12:31:22+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2132453391670587830"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132475236352192717"
     }
    ]
   },
@@ -473,8 +496,8 @@
   },
   {
    "id": "c14686",
-   "headline_nl": "Herdenkingen in VS voor Chinese chef Jacky Liang na dodelijke aanval in Brooklyn",
-   "summary_nl": "In San Francisco, New York en Washington worden waken gehouden voor de Chinese chef Liang Jie Cai, die op 4 december overleed na een aanval op een metroperron in Brooklyn. Twee jongens van 13 en 17 jaar zijn aangeklaagd voor moord en een meisje van 15 staat ook terecht.",
+   "headline_nl": "Terrence Howard excuseert zich na uitspraken over ouders van verdachten in zaak Jacky Liang",
+   "summary_nl": "Acteur Terrence Howard heeft excuses aangeboden nadat hij de ouders van de drie tieners die worden beschuldigd van de dood van chef Jacky Liang de schuld had gegeven. Liang kwam om het leven bij een confrontatie in de metro van New York.",
    "rubriek": "Buitenland",
    "score": 5.55,
    "verified_at": "2026-12-14T10:58:34.618609+00:00",
@@ -487,6 +510,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2132426703863734401"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132475767682384067"
     }
    ]
   },
@@ -3373,33 +3400,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2132256840960385392"
-    }
-   ]
-  },
-  {
-   "id": "c14041",
-   "headline_nl": "Burnham wil Putin confronteren als die virtueel deelneemt aan G20-top",
-   "summary_nl": "De Britse premier Burnham zegt Putin te willen confronteren over de oorlog in Oekraïne als die zich via video bij de G20-top in Miami aanmeldt. Burnham en EU-voorzitter Costa boycotten de videoschalte niet en blijven in de zaal om de Russische invasie aan te kaarten.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-13T05:35:42.262025+00:00",
-   "posted_at": "2026-12-13T03:10:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131949741244096625"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131982406932390156"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131989600419885284"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2131991780753367385"
     }
    ]
   }
