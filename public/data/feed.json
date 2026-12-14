@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-14T16:24:09.831393+00:00",
+ "generated": "2026-12-14T16:39:54.849015+00:00",
  "news": [
+  {
+   "id": "c14963",
+   "headline_nl": "Braziliaans Congres herschrijft fiscaal pakket van president Lula",
+   "summary_nl": "Het Braziliaanse Congres heeft de tweede fase van Lula's fiscale aanpassing in enkele dagen goedgekeurd. Parlementariërs hebben het pakket tijdens die behandeling in hun eigen voordeel herschreven.",
+   "rubriek": "Economie",
+   "score": 2.9,
+   "verified_at": "2026-12-14T16:39:54.849015+00:00",
+   "posted_at": "2026-12-14T15:31:50+00:00",
+   "sources": [
+    {
+     "name": "The Brazilian Report",
+     "url": "https://x.com/BrazilianReport/status/2132498807816405211"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132512199306367310"
+    }
+   ]
+  },
   {
    "id": "c14932",
    "headline_nl": "Vitesse houdt Alexander Büttner buiten selectie tot na de winterstop",
@@ -40,6 +59,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132486200988467256"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132512485877973414"
     }
    ]
   },
@@ -83,8 +106,8 @@
   },
   {
    "id": "c14880",
-   "headline_nl": "Rusland kondigt wapenstilstand aan rond Kerst en Nieuwjaar",
-   "summary_nl": "Het Russische defensieministerie bevestigt dat er een wapenstilstand gaat gelden tijdens de katholieke en orthodoxe kerstperiode. Het is nog onduidelijk of Oekraïne hier ook mee instemt en of de stilte in de praktijk zal standhouden.",
+   "headline_nl": "Rusland bevestigt kerst- en nieuwjaarswapenstilstand; Trump: Poetin akkoord",
+   "summary_nl": "Rusland heeft wapenstilstanden in Oekraïne rond Kerst en Nieuwjaar bevestigd. Trump zegt dat Poetin ook heeft ingestemd met een staakt-het-vuren tussen 24 en 26 december.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-14T15:21:55.211950+00:00",
@@ -97,6 +120,14 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2132490848080195689"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2132512630455624113"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2132512407977095616"
     }
    ]
   },
@@ -247,8 +278,8 @@
   },
   {
    "id": "c14825",
-   "headline_nl": "Oekraïne: levering van Patriot- en NASAMS-interceptors opnieuw vertraagd, zegt Zelensky",
-   "summary_nl": "Zelensky zegt dat de levering van interceptors tegen Russische raketten opnieuw wordt vertraagd, nu niet alleen voor Patriots maar ook voor NASAMS. Eerder meldde verslaggever Christopher Miller dat Patriot-interceptors in Washington bleven liggen.",
+   "headline_nl": "Zelensky: levering NASAMS- en Patriot-interceptors opnieuw vertraagd",
+   "summary_nl": "Zelensky zegt dat Oekraïne vertraging ondervindt bij levering van Patriot- en NASAMS-interceptors uit de VS. Volgens het defensieministerie kan de NASAMS-levering pas in januari plaatsvinden door softwareproblemen in de VS, wat Zelensky ongeloofwaardig vindt.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-14T13:18:02.026773+00:00",
@@ -3393,33 +3424,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132056703139020885"
-    }
-   ]
-  },
-  {
-   "id": "c14138",
-   "headline_nl": "Nederlandse handbalsters winnen overtuigend van Zweden op EK",
-   "summary_nl": "De Nederlandse handbalsters hebben op het EK overtuigend gewonnen van Zweden. Daarmee zetten ze een stap richting de halve finales, al wacht een zware klus in de volgende ronde.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-13T21:10:25.774619+00:00",
-   "posted_at": "2026-12-13T09:26:57+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132044593621311503"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132219921069154310"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2132219429882859798"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132240561809527042"
     }
    ]
   }
