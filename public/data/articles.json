@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:54:47.100556+00:00",
+ "generated": "2026-12-14T18:01:18.096452+00:00",
  "articles": [
   {
    "id": "c15057",
@@ -122,6 +122,34 @@
    "written_at": "2026-12-14T16:56:04.413127+00:00"
   },
   {
+   "id": "c14984",
+   "headline": "Datalek bij Trezor-logistiek partner: ook meer klantgegevens blootgesteld",
+   "rubriek": "Tech",
+   "lead": "Bij een datalek via logistiek partner Skladon zijn de gegevens van nog eens 114.133 klanten van hardwarewallet-maker Trezor blootgesteld. Het lek werd in november voor het eerst gemeld. Trezor maakte de uitbreiding maandag bekend.",
+   "body": "Skladon bevestigde op 9 en 13 december extra lekken, meldt Trezor. Het gaat om twee datasets met namen, telefoonnummers, e-mailadressen, bezorgadressen en bestelgegevens. De ene bevat gegevens van 10.169 klanten die tussen 8 november en 4 december bestelden. De andere bevat 103.964 oudere bestellingen, vooral uit 2021.\n\nDie oude gegevens had Skladon niet meer in herleidbare vorm mogen bewaren. \"Ons databeleid vereiste dat deze data werd verwijderd of geanonimiseerd\", aldus Trezor. Het bedrijf zegt teleurgesteld te zijn in de partner. Sommige klanten kregen volgens Trezor al gerichte phishingberichten per sms.\n\nDe herstelzinnen van wallets en de privésleutels zijn niet gelekt. Toch blijft het een risico als iemand weet waar je woont en dat je een hardwarewallet kocht. \"Trezor zal je nooit bellen of vragen om je wallet-back-up\", waarschuwt het bedrijf.\n\nEerder maakte Trezor al bekend dat hackers via dezelfde logistieke partner waarschijnlijk bij gegevens van ongeveer 27.000 bestellingen konden. Een totaaltelling van het aantal unieke getroffen personen heeft het bedrijf niet gegeven.\n\nDe nieuwe Anonymous Pickup-dienst beperkte de schade voor een deel van de klanten. Trezor informeerde 7.161 gebruikers van die dienst dat hun bestelgegevens zijn blootgesteld. Hun woonadres en telefoonnummer zaten er niet bij en de meesten hadden ook hun echte naam niet opgegeven.\n\nTrezor verkortte bovendien de bewaartermijn voor klantgegevens bij Skladon drastisch: van 90 dagen naar 24 uur na bezorging. Het onderzoek van Skladon loopt nog. Maandag begon Trezor alle nieuw geïdentificeerde getroffen klanten te informeren.",
+   "published_at": "2026-12-14T15:51:27+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2132503746081153188"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132532894975299827"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14984.jpg",
+    "credit": "Wu Blockchain (Colin Wu)",
+    "credit_url": "https://x.com/WuBlockchain/status/2132503746081153188",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T18:00:37.236441+00:00"
+  },
+  {
    "id": "c14974",
    "headline": "Vader van verongelukte Finlay Tarling wacht nog altijd op antwoorden",
    "rubriek": "Sport",
@@ -176,6 +204,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T16:40:43.078609+00:00"
+  },
+  {
+   "id": "c14969",
+   "headline": "Hooggerechtshof VS laat wetten Texas en Louisiana over Tien Geboden intact",
+   "rubriek": "Buitenland",
+   "lead": "Het Amerikaanse Hooggerechtshof laat de nieuwe wetten van Texas en Louisiana staan die openbare scholen verplichten de Tien Geboden in elk klaslokaal op te hangen. Het hof ging niet in op de grondwettelijke bezwaren.",
+   "body": "Het hof wees maandag de beroepen af die tegen de wetten waren ingesteld. Die kwamen van groepen gezinnen en van een lerares uit Louisiana. Daarmee blijven de regels in beide staten voorlopig van kracht.\n\nDe indieners vinden dat de verplichting in strijd is met het Eerste Amendement. Dat bepaalt dat kerk en staat gescheiden zijn. Volgens hen mogen openbare scholen daarom niet verplicht worden religieuze teksten in de klas te tonen.\n\nHet hof, waar conservatieve rechters in de meerderheid zijn, gaf geen uitleg bij de beslissing. Er waren ook geen afwijkende standpunten van rechters genoteerd. De inhoudelijke vraag of de wetten de Grondwet schenden, liet het hof dus liggen.",
+   "published_at": "2026-12-14T15:25:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132497102156534216"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132530488870895689"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8499546/pexels-photo-8499546.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "RDNE Stock project",
+    "credit_url": "https://www.pexels.com/@rdne",
+    "pexels_id": 8499546,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T18:00:43.310638+00:00"
   },
   {
    "id": "c14960",
@@ -432,6 +488,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T17:28:14.279821+00:00"
+  },
+  {
+   "id": "c14873",
+   "headline": "Brazilië verzet zich tegen door VS opgestelde slotverklaring van G20-top",
+   "rubriek": "Buitenland",
+   "lead": "President Lula van Brazilië is op de G20-top de felste criticus van de gezamenlijke slotverklaring die de Verenigde Staten hebben opgesteld. Brazilië maakt op twee punten bezwaar.",
+   "body": "Lula arriveerde bij Trump National Doral, de locatie van de top, als misschien wel de meest uitgesproken tegenstander van de Amerikaanse conceptverklaring. Brazilië verzet zich op twee fronten tegen de tekst.\n\nDe Braziliaanse president blijft tot woensdag. Een apart gesprek met de Amerikaanse president Donald Trump staat tot nu toe niet op de agenda.\n\nOp de top kwam bovendien een van de grootste conflicten in de wereldeconomie al snel naar buiten. Het meningsverschil werd daarmee in het openbaar uitgevochten, zo meldt Bloomberg.",
+   "published_at": "2026-12-14T13:43:19+00:00",
+   "sources": [
+    {
+     "name": "The Brazilian Report",
+     "url": "https://x.com/BrazilianReport/status/2132471499558678942"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132529812891685079"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14873.jpg",
+    "credit": "The Brazilian Report",
+    "credit_url": "https://x.com/BrazilianReport/status/2132471499558678942",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T18:00:59.746700+00:00"
   },
   {
    "id": "c14863",
@@ -1128,6 +1212,42 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T12:35:27.550868+00:00"
+  },
+  {
+   "id": "c14709",
+   "headline": "ECB presenteert vandaag ontwerp van toekomstige eurobiljetten",
+   "rubriek": "Economie",
+   "lead": "De Europese Centrale Bank heeft het ontwerp van de nieuwe eurobiljetten onthuld. Op het briefgeld staan vogels, rivieren en Europese gebouwen. De eerste biljetten komen naar verwachting begin 2030 in omloop.",
+   "body": "Het winnende ontwerp is van het Duitse duo Gisela Goppel en Florian Toperngpong uit Regensburg. ECB-president Christine Lagarde maakte de keuze maandag bekend in Frankfurt. Het is voor het eerst sinds 2002 dat de biljetten volledig opnieuw worden ontworpen.\n\nDe weg naar de keuze was lang. Ruim 1200 grafisch ontwerpers meldden zich aan voor de wedstrijd. Vijfentwintig van hen kregen de opdracht een ontwerp te maken binnen een van twee thema's: Europese cultuur, of rivieren en vogels. Een jury van eenentwintig mensen, onder wie neurowetenschappers, vormgevers en historici, koos er tien uit. Daarna konden Europeanen stemmen. Bijna 10 miljoen mensen deden dat. De ECB had het laatste woord en volgde het oordeel van de stemmers.\n\nHet Amsterdamse Studio Joost Grootens had een ontwerp ingediend binnen het thema Europese cultuur. De ECB koos uiteindelijk voor het Duitse ontwerp.\n\nOp het biljet van 20 euro, het meestgebruikte biljet, staan bijeneters in blauw en geel, de kleuren van de Europese vlag. Op de achterkant staat het gebouw van de ECB in Frankfurt. Het biljet van 100 euro toont een kluut op een wad, een vogel die in Nederland voorkomt. Op de achterkant staat het gebouw van de Europese Raad in Brussel. De vogels zijn met aquarelverf geschilderd en daarna ingescand. Volgens de ontwerpers bestaan de digitale collages uit wel tachtig lagen.\n\nDe nieuwe biljetten krijgen verbeterde echtheidskenmerken, waardoor ze moeilijker na te maken moeten zijn. Ook moeten ze de Europese identiteit en waarden beter uitdrukken. Lagarde zei dat het ontwerp rivieren, vogels en Europese instellingen samenbrengt om een verenigd Europa te vieren dat diversiteit en natuur respecteert.\n\nNu de keuze is gemaakt, kunnen de ontwikkeling en productie beginnen. Lagarde verwacht de eerste biljetten begin 2030. Een exacte datum is er niet. \"Als ze niet in 2030 verschijnen, dan is het 2031\", zei ze. Het gaat om zes biljetten: 5, 10, 20, 50, 100 en 200 euro. Het biljet van 500 euro wordt sinds 2019 niet meer uitgegeven.\n\nVolgens de ECB zijn er nu ruim 31 miljard eurobiljetten in omloop, met een totale waarde van ongeveer 1,6 biljoen euro. De huidige biljetten tonen een poort aan de voorkant en een brug aan de achterkant. Die bruggen bestonden oorspronkelijk niet, maar zijn later nagebouwd in Spijkenisse als de zogeheten Eurobruggen.",
+   "published_at": "2026-12-14T09:00:01+00:00",
+   "sources": [
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2132400203416371500"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2132509671667724480"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2132516649664160229"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2132531581113778650"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14709.jpg",
+    "credit": "Europese Centrale Bank",
+    "credit_url": "https://x.com/ecb/status/2132400203416371500",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T18:01:18.084705+00:00"
   },
   {
    "id": "c14699",
@@ -17590,122 +17710,6 @@
    },
    "version": 2,
    "written_at": "2026-12-09T11:42:31.647639+00:00"
-  },
-  {
-   "id": "c10958",
-   "headline": "Twintig jaar teeltverbod na aardappelwratziekte in Groningen en Drenthe",
-   "rubriek": "Binnenland",
-   "lead": "Bij vijf akkerbouwbedrijven in Groningen en Drenthe is aardappelwratziekte vastgesteld. Op de getroffen percelen mogen twintig jaar lang geen aardappelen en bieten meer worden geteeld.",
-   "body": "De ziekte werd de afgelopen maanden gevonden op de aardappeloogst van de bedrijven. Die liggen in de gemeenten Westerwolde, Aa en Hunze, Emmen en Coevorden. De besmetting kwam aan het licht bij het jaarlijkse onderzoek van de Nederlandse Voedsel- en Warenautoriteit (NVWA).\n\nDe ziekte wordt veroorzaakt door de schimmel Synchytrium endobioticum. Die kan een gewas in twee weken volledig aantasten. Op de aardappelen groeien zwarte, bloemkoolachtige wratten, en ook op stengels en bladeren zijn donkere vlekken te zien. De opbrengst daalt en besmette aardappelen mogen niet worden verhandeld. Voor dieren en mensen levert de schimmel geen gezondheidsrisico op.\n\nDe sporen van de schimmel overleven twintig tot vijftig jaar in de bodem. Daarom geldt het teeltverbod, om verspreiding te voorkomen. Volgens Brenda Timmerman van belangenorganisatie LTO is ook de teelt van bloembollen en andere vaste planten op de besmette plekken verboden. Na twintig jaar worden de bedrijven opnieuw onderzocht.\n\nTimmerman noemt de situatie verontrustend. De schimmel werd begin 1900 voor het eerst gevonden. Daarna was het lange tijd rustig, met af en toe een geval. De laatste jaren komt de ziekte weer vaker voor, ook eerder al in Emmen en in andere Groningse gemeenten.\n\nIn delen van Noordoost- en Zuidoost-Nederland moeten akkerbouwers aardappelrassen telen die resistent zijn tegen de ziekte. Dat is niet waterdicht, want de schimmel kent verschillende pathotypen. Volgens de NVWA kan een ras resistent zijn voor het ene pathotype en zeer vatbaar voor een ander.\n\nDe wratziekte is nu aangetroffen op de rassen Aveline, Avamond, BMC, Avarna en Festien. Nader onderzoek moet de komende maanden uitwijzen om welk pathotype het gaat.",
-   "published_at": "2026-12-09T10:57:10+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130617746052296846"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130618889738305925"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10958.jpg",
-    "credit": "NRC",
-    "credit_url": "https://www.nrc.nl/nieuws/2026/12/09/aardappelwratziekte-bij-vijf-akkerbouwbedrijven-in-groningen-en-drenthe-teeltverbod-voor-twintig-jaar-a4943398?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261209",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_3_112300.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_3_112300.jpg",
-    "duration_s": 31
-   },
-   "version": 2,
-   "written_at": "2026-12-09T11:11:31.925722+00:00"
-  },
-  {
-   "id": "c10969",
-   "headline": "KMI-panel: scheidsrechter John Brooks maakte duidelijke fout bij Arsenal-City",
-   "rubriek": "Sport",
-   "lead": "Het Key Match Incidents-panel van de Premier League oordeelt unaniem dat scheidsrechter John Brooks een duidelijke fout maakte door Manchester City geen strafschop te geven bij Arsenal. Het ging om een handsbal van Viktor Gyökeres.",
-   "body": "Het panel besliste met 5-0 in het voordeel van City. Volgens de panelleden maakte Gyökeres met zijn rechterarm zijn lichaam onnodig groter en blokkeerde hij zo een schot op doel. Daarom had er een penalty moeten volgen. Ook de VAR had volgens het panel moeten ingrijpen, omdat het om een duidelijke fout ging.\n\nDe handsbal viel in de blessuretijd van het duel van eind november. Arsenal hield daar een punt over aan de wedstrijd tegen nummer twee Manchester City. Na afloop was de woede bij City groot. De club eiste via een officieel statement een rectificatie. Manager Enzo Maresca was ook woest.\n\nDe Engelse scheidsrechtersorganisatie Pro Ref gaf City eerder al gelijk. Nu volgt dus ook het oordeel van het KMI-panel. Dat panel is in het leven geroepen om omstreden arbitrale beslissingen te beoordelen. Het bestaat uit drie voormalige spelers of trainers, één vertegenwoordiger van de Premier League en één van Pro Ref. Concrete gevolgen heeft het oordeel niet.\n\nHet panel keek ook naar een tweede moment. De 2-2 van Jurriën Timber had volgens de panelleden niet mogen tellen. Gabriel Magalhães maakte daarvoor een overtreding op City-doelman Gianluigi Donnarumma. Vier van de vijf panelleden vonden dat de scheidsrechter had moeten fluiten. Drie van de vijf vonden dat de VAR had moeten ingrijpen.\n\nVolgens het panel was er duidelijk contact tussen Gabriel en Donnarumma op de achterkant van het hoofd, voordat de bal de doelman bereikte.",
-   "published_at": "2026-12-09T10:48:45+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130615628428156962"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2130619795175277050"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10969.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/premier-league-panel-vindt-arsenal-zelfs-dubbel-bevoordeeld-tegen-man-city",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-09T11:27:01.373792+00:00"
-  },
-  {
-   "id": "c10949",
-   "headline": "Excelsior hervat training na virusuitbraak in de selectie",
-   "rubriek": "Sport",
-   "lead": "Excelsior pakt na een virusuitbraak in de selectie de trainingen weer op. De club hoopt zaterdag uit tegen PEC Zwolle te kunnen spelen.",
-   "body": "Het aantal zieken bij de Rotterdammers loopt terug. Dat meldt de club woensdag in een officieel statement. Steeds meer spelers kunnen hun gewone werkzaamheden weer oppakken. De trainingen gaan weer van start met de spelers die fit zijn. Voor spelers die nog niet hersteld zijn, blijft herstel leidend.\n\nZondag werd de wedstrijd tussen ADO Den Haag en Excelsior uitgesteld. Meerdere spelers en stafleden waren ziek geworden door het virus. Maandag sloot de club het stadion om verdere verspreiding te voorkomen.\n\nDe club spreekt van een positieve ontwikkeling. \"Hoewel de situatie nog niet volledig is genormaliseerd, bieden de huidige ontwikkelingen voldoende perspectief om onze activiteiten stapsgewijs weer op te starten\", schrijft Excelsior. Het stadion gaat donderdag weer open. De reguliere werkzaamheden binnen de club worden geleidelijk hervat.\n\nDe club blijft de situatie in de spelersgroep en de rest van de organisatie de komende dagen nauwlettend volgen. De blik is gericht op het uitduel met PEC Zwolle. \"De omstandigheden van de afgelopen periode hebben vanzelfsprekend invloed op onze voorbereiding. Maar binnen de mogelijkheden die er zijn, doen we er als club alles aan om de wedstrijd tegen PEC Zwolle te kunnen spelen.\"",
-   "published_at": "2026-12-09T10:46:24+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130615035613348218"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130618462775267465"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10949.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/voetbal/6419286/excelsior-hervat-training-na-virusuitbraak-en-hoopt-duel-met-pec-zwolle-te-halen.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-09T11:11:39.022568+00:00"
-  },
-  {
-   "id": "c10926",
-   "headline": "Cboe onderzoekt tokenisatie van aandelen en ETF's met Ondo Finance",
-   "rubriek": "Economie",
-   "lead": "Beursoperator Cboe Global Markets onderzoekt samen met techbedrijf Ondo Finance of aandelen en ETF's die aan de Cboe-beurs genoteerd staan, kunnen worden getokeniseerd voor beleggers buiten de Verenigde Staten.",
-   "body": "Cboe, de op twee na grootste beursoperator van de VS, en Ondo Finance hebben daarvoor een intentieovereenkomst (MOU) getekend. Het is de eerste stap van Cboe op het gebied van tokenisatie: het omzetten van traditionele beleggingen naar de blockchain.\n\nDe twee partijen kijken samen met uitgevers van aandelen en ETF's naar de mogelijkheden om deze producten te tokeniseren. Het gaat daarbij om bepaalde, in aanmerking komende beleggers buiten de VS.\n\nDe samenwerking beperkt zich niet tot de tokens zelf. Cboe en Ondo onderzoeken ook een handelsplatform in de VS voor getokeniseerde aandelen. Ook bekijken ze hoe marktdata en indices van Cboe kunnen worden gebruikt in getokeniseerde producten en in producten die aan een index zijn gekoppeld.\n\nDaarnaast willen de partijen nagaan hoe derivaten van Cboe kunnen helpen bij risicobeheer in getokeniseerde markten.\n\nCboe stelt dat het alleen activa tokeniseert als de uitgever daarmee instemt. Of en wanneer producten van start gaan, hangt volgens het bedrijf af van de vraag van klanten en van de wettelijke eisen.",
-   "published_at": "2026-12-09T10:04:20+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130614696348692804"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2130614032143200437"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10926.jpg",
-    "credit": "CoinDesk",
-    "credit_url": "https://x.com/CoinDesk/status/2130614032143200437",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-09T10:55:34.951484+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:42:05.873701+00:00",
+ "generated": "2026-12-14T17:57:30.044155+00:00",
  "news": [
   {
    "id": "c15057",
@@ -94,6 +94,25 @@
    ]
   },
   {
+   "id": "c14984",
+   "headline_nl": "Datalek bij Trezor-logistiek partner: ook meer klantgegevens blootgesteld",
+   "summary_nl": "Er blijken meer klantgegevens te zijn blootgesteld bij het datalek bij een logistiek partner van hardwarewallet-maker Trezor. Eerder werd al gemeld dat 114.000 klanten zijn getroffen.",
+   "rubriek": "Tech",
+   "score": 4.6,
+   "verified_at": "2026-12-14T17:57:30.044155+00:00",
+   "posted_at": "2026-12-14T15:51:27+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2132503746081153188"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132532894975299827"
+    }
+   ]
+  },
+  {
    "id": "c14974",
    "headline_nl": "Vader van verongelukte Finlay Tarling wacht nog altijd op antwoorden",
    "summary_nl": "De vader van wielrenner Finlay Tarling wacht nog steeds op antwoorden over het ongeluk waarbij zijn zoon omkwam. Hij noemt de situatie simpelweg onaanvaardbaar.",
@@ -132,6 +151,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132512199306367310"
+    }
+   ]
+  },
+  {
+   "id": "c14969",
+   "headline_nl": "Hooggerechtshof VS laat wetten Texas en Louisiana over Tien Geboden intact",
+   "summary_nl": "Het Amerikaanse Hooggerechtshof heeft nieuwe wetten van Texas en Louisiana laten staan die openbare scholen verplichten de Tien Geboden in elk klaslokaal op te hangen. Het hof ging niet in op de argumenten dat de wetten in strijd zijn met de Grondwet.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-14T17:57:30.044155+00:00",
+   "posted_at": "2026-12-14T15:25:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132497102156534216"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132530488870895689"
     }
    ]
   },
@@ -216,6 +254,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132478226815401995"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132532105632436331"
     }
    ]
   },
@@ -319,6 +361,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132524413622812985"
+    }
+   ]
+  },
+  {
+   "id": "c14873",
+   "headline_nl": "Brazilië verzet zich tegen door VS opgestelde slotverklaring van G20-top",
+   "summary_nl": "Brazilië is volgens The Brazilian Report de scherpste criticus van de door de VS opgestelde gezamenlijke verklaring op de G20-top. President Lula heeft op twee fronten bezwaar.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-14T17:57:30.044155+00:00",
+   "posted_at": "2026-12-14T13:43:19+00:00",
+   "sources": [
+    {
+     "name": "The Brazilian Report",
+     "url": "https://x.com/BrazilianReport/status/2132471499558678942"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132529812891685079"
     }
    ]
   },
@@ -831,6 +892,33 @@
    ]
   },
   {
+   "id": "c14709",
+   "headline_nl": "ECB presenteert vandaag ontwerp van toekomstige eurobiljetten",
+   "summary_nl": "De Europese Centrale Bank onthult om 17.30 uur CET het gekozen ontwerp voor de nieuwe eurobiljetten. Presidente Lagarde presenteert het live.",
+   "rubriek": "Economie",
+   "score": 4.4,
+   "verified_at": "2026-12-14T17:57:30.044155+00:00",
+   "posted_at": "2026-12-14T09:00:01+00:00",
+   "sources": [
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2132400203416371500"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2132509671667724480"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2132516649664160229"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2132531581113778650"
+    }
+   ]
+  },
+  {
    "id": "c14699",
    "headline_nl": "Feyenoord kent slechtste reeks in clubhistorie en de meeste tegengoals sinds 2011",
    "summary_nl": "Feyenoord heeft de slechtste reeks uit de clubgeschiedenis neergezet en incasseert zo veel doelpunten als sinds 2011 niet meer. Cijfers laten zien hoe zwaar de ploeg het momenteel heeft.",
@@ -928,8 +1016,8 @@
   },
   {
    "id": "c14689",
-   "headline_nl": "Trump opent G20-top in Miami en nodigt Poetin uit: 'We concentreren ons op vrede'",
-   "summary_nl": "Trump heeft de G20-top in Miami geopend en heeft Poetin uitgenodigd om deel te nemen. Hij zegt dat de bijeenkomst zich richt op vrede.",
+   "headline_nl": "Trump opent G20-top in Miami; Russische minister Lavrov ontbreekt op groepsfoto",
+   "summary_nl": "Trump ontvangt G20-leiders op zijn golfclub in Miami en nodigt Poetin uit om virtueel deel te nemen. Russisch minister van Buitenlandse Zaken Lavrov is niet aanwezig bij de groepsfoto, te midden van spanningen over Oekraïne.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-14T10:12:06.159442+00:00",
@@ -1175,6 +1263,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2132514135850049736"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132532348914733124"
     }
    ]
   },
@@ -3296,102 +3388,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132298294806110266"
-    }
-   ]
-  },
-  {
-   "id": "c14230",
-   "headline_nl": "Franse Groenen steunen Mélenchon voor presidentsverkiezingen",
-   "summary_nl": "De leden van de Franse Groenen hebben gestemd om de linkse leider Jean-Luc Mélenchon te steunen bij de presidentsverkiezingen van volgend jaar. Het besluit maakt de samenwerking op links in Frankrijk concreter.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-13T14:14:55.902203+00:00",
-   "posted_at": "2026-12-13T12:55:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132096960551067946"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2132114719754387946"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132143055436222690"
-    }
-   ]
-  },
-  {
-   "id": "c14223",
-   "headline_nl": "Israëlische minister van Buitenlandse Zaken belooft diplomatieke ommezwaai",
-   "summary_nl": "De Israëlische minister van Buitenlandse Zaken kondigt een diplomatieke herstart aan. Hij noemt de crisis in Gaza een 'tragedie'.",
-   "rubriek": "Buitenland",
-   "score": 5.6,
-   "verified_at": "2026-12-13T15:00:58.942126+00:00",
-   "posted_at": "2026-12-13T12:45:04+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132094454131564720"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132124671055151327"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132154882501075130"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2132185889673449477"
-    }
-   ]
-  },
-  {
-   "id": "c14217",
-   "headline_nl": "Vrouw van The Killers-gitarist springt met baby uit raam tijdens overval",
-   "summary_nl": "De vrouw van een gitarist van The Killers sprong met haar baby uit een raam tijdens een overval. Beide zijn gewond geraakt, aldus NU.nl.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.2,
-   "verified_at": "2026-12-13T12:58:19.063307+00:00",
-   "posted_at": "2026-12-13T12:25:26+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132089510762594713"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132091874399621226"
-    }
-   ]
-  },
-  {
-   "id": "c14215",
-   "headline_nl": "Israël richt onderzoekscommissie naar 7 oktober in met mandaat 2014–2026",
-   "summary_nl": "De onderzoekscommissie naar 7 oktober gaat de periode 2014 tot 2026 onderzoeken, inclusief beslissingen over gijzelaarsdeals. Ze moet binnen een jaar tussentijdse bevindingen publiceren.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-13T13:28:50.747202+00:00",
-   "posted_at": "2026-12-13T12:24:22+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2132089242746790341"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132101998564561246"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132106047284298150"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132177181728002523"
     }
    ]
   }
