@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-14T10:12:06.159442+00:00",
+ "generated": "2026-12-14T10:27:38.064549+00:00",
  "news": [
+  {
+   "id": "c14728",
+   "headline_nl": "Kallas: Zelensky had uitgenodigd moeten worden voor G20-top in Miami",
+   "summary_nl": "EU-buitenlandchef Kaja Kallas vindt dat de Oekraïense president Zelensky had moeten worden uitgenodigd voor de G20-top in Miami. Volgens haar zijn de verschillende veiligheidsdossiers onderling met elkaar verbonden.",
+   "rubriek": "Buitenland",
+   "score": 5.6,
+   "verified_at": "2026-12-14T10:27:38.064549+00:00",
+   "posted_at": "2026-12-14T09:35:03+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132409019675668979"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2132419152438604178"
+    }
+   ]
+  },
   {
    "id": "c14727",
    "headline_nl": "Fred Vasseur stapt op als teambaas van Ferrari; CEO Vigna neemt tijdelijk over",
@@ -25,6 +44,25 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2132408374859866529"
+    }
+   ]
+  },
+  {
+   "id": "c14710",
+   "headline_nl": "Frankie Valli (92) deelt gezondheidsupdate na ziekenhuisopname",
+   "summary_nl": "Zanger Frankie Valli is na een ziekenhuisopname in gesprek gegaan over zijn gezondheid. Hij is 92 jaar oud.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-14T10:27:38.064549+00:00",
+   "posted_at": "2026-12-14T09:08:27+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132402328158212254"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132416715661197759"
     }
    ]
   },
@@ -163,8 +201,8 @@
   },
   {
    "id": "c14627",
-   "headline_nl": "Groot-Brittannië: 'bijna zeker' dat Rusland achter cyberaanval op energiesector zit",
-   "summary_nl": "De Britse premier zegt dat het bijna zeker is dat Rusland achter de cyberaanval op de Britse energiesector in juni zit. De regering noemt Rusland daarmee met grote stelligheid als verantwoordelijke.",
+   "headline_nl": "Groot-Brittannië sanctioneert Russische FSB om cyberaanval op energiesector",
+   "summary_nl": "Groot-Brittannië heeft de Russische inlichtingendienst FSB gesanctioneerd en acht het 'bijna zeker' dat de dienst achter de cyberaanval op de energiesector in juni zit. Het gaat volgens de regering om de eerste bekende Russische staatscyberaanval van die aard tegen het Verenigd Koninkrijk.",
    "rubriek": "Buitenland",
    "score": 5.5,
    "verified_at": "2026-12-14T07:22:07.959905+00:00",
@@ -3446,56 +3484,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131814278873133085"
-    }
-   ]
-  },
-  {
-   "id": "c13832",
-   "headline_nl": "Max Verstappen is door persoonlijke omstandigheden afwezig bij FIA-gala in Shanghai",
-   "summary_nl": "Max Verstappen ontbreekt bij het FIA-gala in Shanghai vanwege persoonlijke omstandigheden. Het gala is de uitreiking van de FIA-prijzen voor het afgelopen seizoen.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-12-12T15:06:12.400558+00:00",
-   "posted_at": "2026-12-12T14:18:41+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2131755625533100213"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131763717125656811"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131783753303224442"
-    }
-   ]
-  },
-  {
-   "id": "c13825",
-   "headline_nl": "Kimi Antonelli ontvangt wereldkampioenstrofee op FIA Awards",
-   "summary_nl": "Kimi Antonelli heeft tijdens de FIA Awards de trofee voor de wereldkampioen in ontvangst genomen. Het is een ceremonieel moment na het seizoen.",
-   "rubriek": "Sport",
-   "score": 2.55,
-   "verified_at": "2026-12-12T16:07:19.649904+00:00",
-   "posted_at": "2026-12-12T14:07:25+00:00",
-   "sources": [
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2131752789650895118"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2131761592874287377"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2131766775985664037"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2131776512106152386"
     }
    ]
   }
