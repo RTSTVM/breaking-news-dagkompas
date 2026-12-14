@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-14T19:29:23.533397+00:00",
+ "generated": "2026-12-14T19:34:54.125579+00:00",
  "articles": [
+  {
+   "id": "c15152",
+   "headline": "WK darten: Kim Huybrechts speelt vanavond eerste ronde tegen Haruki Muramatsu",
+   "rubriek": "Sport",
+   "lead": "Kim Huybrechts trapt maandagavond het WK darten af met een eerste-rondeduel tegen Haruki Muramatsu. Ook de oud-wereldkampioenen Michael Smith en Rob Cross komen die avond in actie.",
+   "body": "De Belg Huybrechts mag als eerste aan de bak. Hij neemt het op tegen Muramatsu, die in 2023 Aziatisch kampioen van de PDC werd.\n\nHuybrechts is geen onbekende op het WK. Eerder bereikte hij op dit toernooi de kwartfinales.\n\nNa zijn partij volgen de wedstrijden van Smith en Cross. Beide spelers hebben in het verleden de wereldtitel gewonnen.",
+   "published_at": "2026-12-14T19:15:00+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2132555946719154471"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2132554968909459856"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15152.jpg",
+    "credit": "PDC Darts",
+    "credit_url": "https://x.com/OfficialPDC/status/2132554968909459856",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T19:34:36.398787+00:00"
+  },
   {
    "id": "c15106",
    "headline": "Poetin bekritiseert EU-sancties op G20-top en bedankt Trump",
@@ -88,6 +116,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T18:16:49.178508+00:00"
+  },
+  {
+   "id": "c15081",
+   "headline": "Colombia: zeker negentien doden door toenemend guerrillageweld",
+   "rubriek": "Buitenland",
+   "lead": "In Colombia zijn dit weekend minstens negentien mensen gedood bij een golf van geweld. Guerrillagroepen nemen volgens de berichtgeving wraak op het harde optreden van president Abelardo de la Espriella.",
+   "body": "Bij aanvallen met drones en vuurwapens kwamen zes militairen en dertien burgers om het leven. De guerrillagroepen reageren daarmee op de pogingen van de rechtse president om hen aan te pakken.\n\nOp zondag doodde een ontploffende drone zes militairen in Norte de Santander, een departement dat grenst aan Venezuela. Het leger wijst de guerrillabeweging ELN aan als dader van die aanval.\n\nDe la Espriella noemt zichzelf de 'Tijger'-president en is sinds augustus aan de macht. Hij liet invallen uitvoeren tegen guerrillagroepen, drugskartels en groepen met een paramilitaire achtergrond. Colombia kampt op dit moment met de ergste golf van geweld in tien jaar, en die neemt door het optreden van de president verder toe.",
+   "published_at": "2026-12-14T17:57:54+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132535566826901885"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2132555101168377951"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15081.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/AFP/status/2132555101168377951",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T19:34:44.908014+00:00"
   },
   {
    "id": "c15059",
@@ -208,6 +264,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T17:28:00.977830+00:00"
+  },
+  {
+   "id": "c15021",
+   "headline": "ClickHouse, gewaardeerd op 25 miljard dollar, overweegt beursgang in 2028",
+   "rubriek": "Tech",
+   "lead": "Techbedrijf ClickHouse, nu gewaardeerd op 25 miljard dollar, kijkt naar een beursgang die al in 2028 kan plaatsvinden. De startup haalde net 500 miljoen dollar op.",
+   "body": "ClickHouse bouwt databasetechnologie voor AI-agents en overweegt een beursgang op zijn vroegst in 2028. Het gaat om een overweging, niet om een genomen besluit.\n\nDe nieuwe financieringsronde, een Series E van 500 miljoen dollar, werd geleid door Growth Equity van Goldman Sachs Alternatives. De waardering komt daarmee op 25 miljard dollar. In januari lag die nog op 15 miljard dollar, toen de startup 400 miljoen dollar ophaalde in een Series D onder leiding van Dragoneer. In ongeveer een jaar tijd steeg de waardering dus flink.\n\nClickHouse levert een database en andere data-infrastructuur voor AI-agents. Het bedrijf biedt ook een beheerde Postgres-databaseservice, plus diensten voor observability en beveiliging. Volgens het bedrijf kan het systeem petabytes aan data opslaan. Gebruikers kunnen miljarden rijen per seconde doorzoeken en krijgen binnen milliseconden antwoord, ook als veel AI-agents tegelijk de database bevragen. Dat kan volgens ClickHouse tegen een fractie van de kosten van oudere databases en big-datasystemen.\n\nNa de financieringsronde van januari nam ClickHouse Langfuse over, een open-source platform waarmee je de prestaties van AI-agents volgt, bewaakt en beoordeelt.\n\nIn mei meldde ClickHouse een jaarlijks terugkerende omzet van 250 miljoen dollar en 4.000 klanten. Inmiddels zijn dat er volgens het bedrijf meer dan 5.000. Daaronder zitten grote namen als Cisco, Lovable, Meta, Ramp, Sierra, Tesla en Visa.",
+   "published_at": "2026-12-14T16:45:06+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132517248673689611"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2132557505649618963"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15021.webp",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T19:34:54.114018+00:00"
   },
   {
    "id": "c14977",
@@ -17606,102 +17690,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-09T14:17:29.596605+00:00"
-  },
-  {
-   "id": "c11071",
-   "headline": "CNBC lanceert nieuwe digitale abonnementen en AI-beleggingstools op 11 januari",
-   "rubriek": "Economie",
-   "lead": "CNBC lanceert op 11 januari twee nieuwe digitale abonnementen voor particuliere beleggers. Het duurdere pakket krijgt AI-gestuurde beleggingstools, waaronder een chatbot die vragen over de markt beantwoordt.",
-   "body": "De zakenzender wil zo minder afhankelijk worden van traditionele kabeltelevisie. Het standaardabonnement, gewoon CNBC genoemd, kost 14,99 dollar per maand of 149,99 dollar per jaar en vervangt CNBC+. CNBC Alpha vervangt CNBC Pro en kost 34,99 dollar per maand of 299,99 dollar per jaar. De prijzen blijven gelijk aan die van de voorgangers. Huidige abonnees die in aanmerking komen, stappen automatisch over.\n\nMet het standaardabonnement krijgen gebruikers toegang tot de wereldwijde livestream van CNBC, met terugkijkopties, hoofdstukindeling en transcripties van de uitzendingen. Ook artikelen, nieuwsbrieven, podcasts, een realtime datastroom met marktgegevens en live vragenrondes met CNBC-journalisten horen erbij. Over de precieze invulling van de betaalmuur zijn nog geen details bekend.\n\nAlpha bevat alles uit het standaardpakket en voegt daar een aanpasbaar dashboard voor de eigen portefeuille, aandelentips en diepgaandere beleggingsanalyses aan toe. Het pakket biedt ratings en rapporten over ongeveer 2.000 aandelen, de mogelijkheid om eigen aandelenscreens te bouwen en live vragenrondes met marktexperts. Daarnaast komt CNBC IQ, een reeks AI-onderzoekstools die put uit CNBC-berichtgeving, marktdata van LSEG, analyses van StockStory en andere betrouwbare bronnen. De bijbehorende chatbot is alleen voor Alpha-abonnees. Moederbedrijf Versant nam StockStory in april over.\n\nCNBC-president KC Sullivan noemt het standaardpakket bedoeld voor de 'geïnformeerde belegger' en Alpha voor de 'actieve belegger'. Over AI zegt hij dat die nieuwe mogelijkheden opent die drie of vijf jaar geleden er niet waren. Volgens hem leunt het product op wat CNBC sterk maakt: vertrouwen, toegang en bekende gezichten. Zakelijke abonnementen volgen snel na de start, zegt hij.\n\nVolgens Sullivan ligt de potentiële markt in de tientallen miljoenen. De betaalmuur kan ertoe leiden dat CNBC een deel van het bereik verliest, erkent hij, maar de leiding verwacht dat het uiteindelijk meer mensen overhaalt om te betalen. Versant-topman Deep Bagchee ziet een duidelijk verschil met Bloomberg. Dat bedrijf richt zich met zijn terminal vooral op zakelijke klanten, terwijl CNBC Alpha is bedoeld voor de particuliere belegger.\n\nHet standaardabonnement is bij de start in meer dan 160 landen verkrijgbaar. Alpha begint in ruim dertig markten en breidt later uit. Toegang loopt via CNBC.com en de iOS- en Android-apps. De Investing Club van Jim Cramer blijft een apart lidmaatschap, met in 2027 een nieuwe premiumvariant.\n\nVersant haalde in 2025 meer dan 80 procent van zijn omzet uit betaaltelevisie. Topman Mark Lazarus wil het aandeel van omzet buiten betaaltelevisie opvoeren naar bijna de helft. Zusterzender MS NOW begon in september al met een eigen abonnement voor kijkers.",
-   "published_at": "2026-12-09T13:00:10+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130649248332919157"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2130648710606672320"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2130648702914339040"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11071.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html?taid=6b19515ccd0c570001c498e9&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-09T13:30:52.110598+00:00"
-  },
-  {
-   "id": "c11060",
-   "headline": "Apollo maakt John Zito tot favoriet om Marc Rowan op te volgen als CEO",
-   "rubriek": "Economie",
-   "lead": "Vermogensbeheerder Apollo Global Management geeft meer duidelijkheid over de opvolging van topman Marc Rowan. John Zito krijgt een positie waarmee hij de belangrijkste kandidaat is voor de top.",
-   "body": "Apollo heeft John Zito in pole position gezet om Marc Rowan op te volgen als CEO. Rowan is nu de topman van het bedrijf.\n\nMet een nieuwe rol voor Zito maakt Apollo meer duidelijk over de opvolgingsplannen. Die positie bevestigt hem als serieuze kanshebber voor de hoogste functie binnen de vermogensbeheerder.",
-   "published_at": "2026-12-09T12:45:37+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130645037922894259"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2130708471557320719"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/7433853/pexels-photo-7433853.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Vlada Karpovich",
-    "credit_url": "https://www.pexels.com/@vlada-karpovich",
-    "pexels_id": 7433853,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-09T17:11:05.938294+00:00"
-  },
-  {
-   "id": "c11056",
-   "headline": "Match Act in Amerikaanse defensiebegroting vergroot risico's voor ASML",
-   "rubriek": "Tech",
-   "lead": "De Match Act is officieel opgenomen in de Amerikaanse defensiebegroting. Daarmee neemt de kans toe dat de export van ASML-chipmachines naar China aan banden wordt gelegd.",
-   "body": "Het Republikeinse Congreslid Mike Rogers publiceerde dinsdagavond het concept van de defensiebegroting, een document van ongeveer vierduizend pagina's. De Match Act zit er nu in. In Nederland leven grote zorgen over de wet. ASML haalt ongeveer 20 procent van zijn omzet uit China.\n\nDe wet had al steun van zowel Democraten als Republikeinen, dus de kans op goedkeuring was groot. Die kans is nu groter geworden. Het Amerikaanse defensiebudget wordt al decennialang vrijwel elk jaar in zijn geheel aangenomen.\n\nNederland wil de Amerikanen de komende weken alsnog overtuigen de wet niet aan te nemen. Minister Sjoerd Sjoerdsma van Buitenlandse Handel vertrok dinsdag naar de Verenigde Staten om te pleiten tegen de wet. Premier Jetten wil het onderwerp volgende week bij president Trump aankaarten tijdens de G20-top in Miami.\n\nASML zelf zei in de Tweede Kamer dat het eerste belang is dat de Match Act niet wordt aangenomen. Het bedrijf voegde eraan toe dat ook bij aanname nog niet vaststaat dat de wet daadwerkelijk wordt uitgevoerd.\n\nDe wet is op enkele punten afgezwakt. Een eerdere versie wilde zowel de levering als het onderhoud van chipmachines aan banden leggen. In de nieuwe versie blijft onderhoud aan machines die al aan China zijn verkocht toegestaan. ASML moet daarvoor wel een vergunning aanvragen.\n\nDe machines die ASML nu aan China verkoopt, zijn DUV-machines. Die zijn minder geavanceerd dan de nieuwste EUV-machines. Al in 2019 greep de Amerikaanse regering in om verkoop van EUV-machines aan China te voorkomen. Nederland stelde zich toen welwillend op tegenover de Amerikaanse bezwaren, waardoor er nooit EUV-machines naar China zijn geleverd.",
-   "published_at": "2026-12-09T12:42:10+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2130644172537233906"
-    },
-    {
-     "name": "Finbarr Bermingham",
-     "url": "https://x.com/fbermingham/status/2130663528902033625"
-    },
-    {
-     "name": "Roel Schreinemachers",
-     "url": "https://x.com/RoelSchrein/status/2130660978186735844"
-    },
-    {
-     "name": "Roel Schreinemachers",
-     "url": "https://x.com/RoelSchrein/status/2130660735709851960"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11056.jpg",
-    "credit": "NRC",
-    "credit_url": "https://www.nrc.nl/nieuws/2026/12/09/match-act-opgenomen-in-de-defensiebegroting-vs-wat-risicos-voor-asml-vergroot-a4943413?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261209",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-09T14:17:43.522206+00:00"
   }
  ]
 }
