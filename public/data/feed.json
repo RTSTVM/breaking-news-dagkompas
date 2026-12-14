@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:19:31.298504+00:00",
+ "generated": "2026-12-14T21:35:22.959928+00:00",
  "news": [
   {
    "id": "c15207",
@@ -775,6 +775,33 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132466509805203746"
+    }
+   ]
+  },
+  {
+   "id": "c14848",
+   "headline_nl": "AI-modellen misbruikt voor cyberaanvallen op Kyiv Independent en 117 andere organisaties",
+   "summary_nl": "Een forensisch onderzoek van Qurium Media Foundation toont aan dat hackers commercieel beschikbare AI-modellen gebruikten om hun veiligheidsmaatregelen te omzeilen. Qurium registreerde in oktober 2026 een stijging van 305 procent in cyberaanvalspogingen ten opzichte van dezelfde periode in 2025.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-14T21:35:22.959928+00:00",
+   "posted_at": "2026-12-14T13:12:22+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132463708571849025"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132585712642072732"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132585708149993827"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132585705176277208"
     }
    ]
   },
@@ -3393,33 +3420,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132170184353817064"
-    }
-   ]
-  },
-  {
-   "id": "c14308",
-   "headline_nl": "Martin Landaluce wint NextGen ATP-finale en verslaat Blanch",
-   "summary_nl": "De Spanjaard Martin Landaluce is kampioen van de NextGen ATP-finale. Hij won de finale van Blanch met 4-0, 4-3, 3-4, 4-2 en is de tweede Spanjaard die dit toernooi wint.",
-   "rubriek": "Sport",
-   "score": 3.0,
-   "verified_at": "2026-12-13T18:05:44.781015+00:00",
-   "posted_at": "2026-12-13T16:10:14+00:00",
-   "sources": [
-    {
-     "name": "Tennis TV",
-     "url": "https://x.com/TennisTV/status/2132146083073548704"
-    },
-    {
-     "name": "Tennis TV",
-     "url": "https://x.com/TennisTV/status/2132150153540677671"
-    },
-    {
-     "name": "Tennis TV",
-     "url": "https://x.com/TennisTV/status/2132156316965634225"
-    },
-    {
-     "name": "Tennis TV",
-     "url": "https://x.com/TennisTV/status/2132164112620614076"
     }
    ]
   }
