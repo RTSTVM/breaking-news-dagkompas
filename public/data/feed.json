@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:44:23.724298+00:00",
+ "generated": "2026-12-14T19:00:00.187310+00:00",
  "news": [
   {
    "id": "c15106",
@@ -292,6 +292,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132534847130186089"
+    }
+   ]
+  },
+  {
+   "id": "c14939",
+   "headline_nl": "ECB-raad heeft geen bezwaar tegen Hernández de Cos als nieuwe ECB-president",
+   "summary_nl": "De Governing Council van de ECB heeft geen bezwaar tegen de aanbeveling van de EU-Raad om Pablo Hernández de Cos tot ECB-president te benoemen. Ook Laurence Boone en Markus Brunnermeier worden voorgedragen voor de directie.",
+   "rubriek": "Economie",
+   "score": 6.15,
+   "verified_at": "2026-12-14T19:00:00.187310+00:00",
+   "posted_at": "2026-12-14T15:02:49+00:00",
+   "sources": [
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2132491506082517270"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132548701281309136"
     }
    ]
   },
@@ -865,6 +884,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132450548271984843"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132546190159798646"
     }
    ]
   },
@@ -1397,6 +1420,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132463659238424658"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132547384064217519"
     }
    ]
   },
@@ -3361,33 +3388,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132147299207799017"
-    }
-   ]
-  },
-  {
-   "id": "c14258",
-   "headline_nl": "Femke Kok wint ook tweede 500 meter in Stavanger; Daleman pakt WK-ticket",
-   "summary_nl": "Femke Kok heeft ook de tweede 500 meter in Stavanger gewonnen. Daleman heeft daarmee een ticket voor het WK gepakt.",
-   "rubriek": "Sport",
-   "score": 4.85,
-   "verified_at": "2026-12-13T14:45:32.579360+00:00",
-   "posted_at": "2026-12-13T14:03:01+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132114069024862543"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132122284177473785"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132123811633832375"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132130483689431101"
     }
    ]
   }
