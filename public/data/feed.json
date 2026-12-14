@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-14T02:31:41.299330+00:00",
+ "generated": "2026-12-14T02:46:54.177239+00:00",
  "news": [
+  {
+   "id": "c14510",
+   "headline_nl": "Aardbeving in noordwesten van China: 14 doden volgens staatsmedia",
+   "summary_nl": "Bij een aardbeving in het noordwesten van China zijn volgens staatsmedia veertien mensen omgekomen. Het aantal slachtoffers kan nog oplopen omdat de situatie zich nog ontwikkelt.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "verified_at": "2026-12-14T02:46:54.177239+00:00",
+   "posted_at": "2026-12-14T01:20:02+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2132284447315603532"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132302193479065660"
+    }
+   ]
+  },
   {
    "id": "c14497",
    "headline_nl": "Costa ontmoet Xi op G20-top en vraagt tastbare resultaten in EU-Chinese handel",
@@ -3320,33 +3339,6 @@
     {
      "name": "FT Europe",
      "url": "https://x.com/ftbrussels/status/2131728849582915587"
-    }
-   ]
-  },
-  {
-   "id": "c12608",
-   "headline_nl": "Lecornu omzeilt stemming over deel van begroting 2027 na overleven motie van wantrouwen",
-   "summary_nl": "Premier Lecornu overleeft de eerste motie van wantrouwen over de begroting 2027. Hij probeert nu een stemming over een deel van de hoofdbegroting in de Nationale Assemblee te omzeilen, in de verwachting dat Marine Le Pen geen onrust op de financiele markten wil riskeren.",
-   "rubriek": "Buitenland",
-   "score": 6.4,
-   "verified_at": "2026-12-12T02:35:42.944851+00:00",
-   "posted_at": "2026-12-11T00:10:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131179671202955271"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131266488795369573"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131374701121347873"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131479186896269730"
     }
    ]
   }
