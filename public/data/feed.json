@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:06:32.987869+00:00",
+ "generated": "2026-12-14T15:21:55.211950+00:00",
  "news": [
   {
    "id": "c14916",
@@ -40,6 +40,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132478226815401995"
+    }
+   ]
+  },
+  {
+   "id": "c14880",
+   "headline_nl": "Rusland kondigt wapenstilstand aan rond Kerst en Nieuwjaar",
+   "summary_nl": "Het Russische defensieministerie bevestigt dat er een wapenstilstand gaat gelden tijdens de katholieke en orthodoxe kerstperiode. Het is nog onduidelijk of Oekraïne hier ook mee instemt en of de stilte in de praktijk zal standhouden.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-14T15:21:55.211950+00:00",
+   "posted_at": "2026-12-14T14:00:56+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132475932728545663"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132490848080195689"
     }
    ]
   },
@@ -510,6 +529,25 @@
    ]
   },
   {
+   "id": "c14694",
+   "headline_nl": "VS hebben via Amerikaanse onderdelen invloed op ASML-activiteiten in China",
+   "summary_nl": "Een analyse van SCMP laat zien dat in ASML-machines gebruikte Amerikaanse componenten Washington de mogelijkheid geven om de chipmachineactiviteiten van het Nederlandse bedrijf in China te beïnvloeden. Dat geeft de VS extra hefboom in de exportcontroles.",
+   "rubriek": "Tech",
+   "score": 4.3,
+   "verified_at": "2026-12-14T15:21:55.211950+00:00",
+   "posted_at": "2026-12-14T08:40:31+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132395299188756717"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132489042948174244"
+    }
+   ]
+  },
+  {
    "id": "c14687",
    "headline_nl": "Belgische premier Bart De Wever treedt af na mislukte begrotingsonderhandelingen",
    "summary_nl": "De Wever stapt op nadat de onderhandelingen over de begroting tussen de coalitiepartners zijn vastgelopen. Volgens een Belgische politicoloog is de ideologische kloof te groot geworden.",
@@ -953,6 +991,29 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132466977365012817"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132490871039746530"
+    }
+   ]
+  },
+  {
+   "id": "c14606",
+   "headline_nl": "Angel Studios-film 'The Debut' wordt eerste nummer één aan de Amerikaanse box office",
+   "summary_nl": "De film The Debut van Angel Studios is de eerste Amerikaanse box-office-nummer-één van 2026. De film heeft ook het beste gemiddelde per bioscoopzaal van dit jaar.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-14T15:21:55.211950+00:00",
+   "posted_at": "2026-12-14T06:04:51+00:00",
+   "sources": [
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2132356122581639384"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132490082695393567"
     }
    ]
   },
@@ -3335,71 +3396,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2132011577624973768"
-    }
-   ]
-  },
-  {
-   "id": "c14088",
-   "headline_nl": "Gian van Veen maakt vandaag zijn debuut op WK darts",
-   "summary_nl": "Gian van Veen speelt vandaag zijn eerste wedstrijd op het WK darts. Het programma van het toernooi is inmiddels bekendgemaakt.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-13T07:22:08.811321+00:00",
-   "posted_at": "2026-12-13T07:01:18+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132009749881225308"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132007939917435367"
-    }
-   ]
-  },
-  {
-   "id": "c14080",
-   "headline_nl": "Duizenden betogen in Amerikaanse steden voor gerechtigheid na moord op Jacky Liang",
-   "summary_nl": "In meerdere grote Amerikaanse steden hebben duizenden mensen geprotesteerd tegen de moord op Jacky Liang Jiecai in New York. Ze riepen om gerechtigheid en zwaaiden met borden.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-13T11:56:53.921015+00:00",
-   "posted_at": "2026-12-13T06:15:08+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131996323851514099"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132077105995248091"
-    }
-   ]
-  },
-  {
-   "id": "c14068",
-   "headline_nl": "Ontsnapte tijger in India na week gevangen met hulp van geiten en olifanten",
-   "summary_nl": "Een tijger die in India was ontsnapt, is na een week zoeken gevangen. Hierbij werden geiten en olifanten ingezet om het dier te lokken en op te sporen.",
-   "rubriek": "Buitenland",
-   "score": 2.95,
-   "verified_at": "2026-12-13T06:06:22.194589+00:00",
-   "posted_at": "2026-12-13T05:19:49+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131982403300200627"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131993288118776200"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2132021176499425767"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132027271481372994"
     }
    ]
   }
