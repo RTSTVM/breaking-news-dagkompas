@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-14T17:57:30.044155+00:00",
+ "generated": "2026-12-14T18:13:08.288477+00:00",
  "news": [
+  {
+   "id": "c15091",
+   "headline_nl": "Universal benoemt Chelsey Sumney tot SVP Global Communications",
+   "summary_nl": "Filmstudio Universal heeft Chelsey Sumney aangesteld als senior vicepresident Global Communications. Zij komt van Warner Bros.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-14T18:13:08.288477+00:00",
+   "posted_at": "2026-12-14T18:00:13+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132536150615330937"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132537828685086843"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132536290499559573"
+    }
+   ]
+  },
   {
    "id": "c15057",
    "headline_nl": "Paul Feig maakt film van boek 'Pretend' voor Lionsgate",
@@ -21,6 +44,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2132529210552103056"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132534465994059858"
     }
    ]
   },
@@ -189,6 +216,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132516151020179615"
+    }
+   ]
+  },
+  {
+   "id": "c14957",
+   "headline_nl": "Stellantis wil negen fabrieken in Noord-Amerika stilleggen om voorraden te verlagen",
+   "summary_nl": "Autoconcern Stellantis plant de tijdelijke stillegging van negen fabrieken in Noord-Amerika. Het doel is de voorraden terug te brengen en de kosten te drukken.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-14T18:13:08.288477+00:00",
+   "posted_at": "2026-12-14T15:17:57+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132495316272251222"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132534847130186089"
     }
    ]
   },
@@ -521,6 +567,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132475236352192717"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132537668974133303"
     }
    ]
   },
@@ -571,6 +621,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132499616150987125"
+    }
+   ]
+  },
+  {
+   "id": "c14826",
+   "headline_nl": "Minister heeft bezwaar tegen verplichte ledendemocratie bij politieke partijen",
+   "summary_nl": "Een minister heeft bezwaar tegen het voorstel om ledendemocratie verplicht te stellen voor politieke partijen. Verdere details over het bezwaar en de vervolgstappen zijn nog niet bekend.",
+   "rubriek": "Binnenland",
+   "score": 4.55,
+   "verified_at": "2026-12-14T18:13:08.288477+00:00",
+   "posted_at": "2026-12-14T12:16:07+00:00",
+   "sources": [
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2132449553102328261"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132536070482854050"
     }
    ]
   },
@@ -725,8 +794,8 @@
   },
   {
    "id": "c14748",
-   "headline_nl": "DigiD kampt met storing: gebruikers kunnen niet inloggen",
-   "summary_nl": "DigiD heeft een storing waardoor gebruikers niet kunnen inloggen. Het is nog onduidelijk hoe lang de storing duurt en wat de oorzaak is.",
+   "headline_nl": "Twee DigiD-storingen op een dag, beide inmiddels verholpen",
+   "summary_nl": "DigiD kampte vandaag twee keer met een storing waardoor gebruikers niet konden inloggen. Beide storingen zijn inmiddels verholpen.",
    "rubriek": "Binnenland",
    "score": 7.05,
    "verified_at": "2026-12-14T10:58:34.618609+00:00",
@@ -743,13 +812,17 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132444755430682735"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132536058826879310"
     }
    ]
   },
   {
    "id": "c14734",
-   "headline_nl": "Burnham op G20: Poetin moet oorlog in Oekraïne 'nu' beëindigen",
-   "summary_nl": "De Britse premier Andy Burnham heeft tijdens de G20 opgeroepen tot een einde aan de oorlog en Poetin direct aangesproken. Hij zegt dat Groot-Brittannië geen escalatie zoekt, maar wel een einde aan de oorlog wil.",
+   "headline_nl": "Burnham zegt Poetin op G20 de les; Poetin verdedigt invasie in Oekraïne",
+   "summary_nl": "Britse premier Burnham heeft Poetin op de G20 direct aangesproken over de oorlog en opgeroepen die nu te beëindigen. Poetin reageerde door zijn invasie in Oekraïne te verdedigen.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-14T17:10:53.853431+00:00",
@@ -762,6 +835,10 @@
     {
      "name": "Kaitlan Collins",
      "url": "https://x.com/kaitlancollins/status/2132521163322528183"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2132537130417074652"
     }
    ]
   },
@@ -893,8 +970,8 @@
   },
   {
    "id": "c14709",
-   "headline_nl": "ECB presenteert vandaag ontwerp van toekomstige eurobiljetten",
-   "summary_nl": "De Europese Centrale Bank onthult om 17.30 uur CET het gekozen ontwerp voor de nieuwe eurobiljetten. Presidente Lagarde presenteert het live.",
+   "headline_nl": "ECB onthult ontwerp nieuwe eurobiljetten met vogels en rivieren",
+   "summary_nl": "De ECB heeft het ontwerp van de toekomstige eurobiljetten gepresenteerd. Vogels en rivieren zijn gekozen na een publieke stemming met bijna tien miljoen stemmen.",
    "rubriek": "Economie",
    "score": 4.4,
    "verified_at": "2026-12-14T17:57:30.044155+00:00",
@@ -3315,79 +3392,6 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/WielerFlits/status/2132121347958743339"
-    }
-   ]
-  },
-  {
-   "id": "c14244",
-   "headline_nl": "Lee Majors, ster van 'The Six Million Dollar Man', overleden op 87-jarige leeftijd",
-   "summary_nl": "Acteur Lee Majors, bekend van de tv-serie 'The Six Million Dollar Man', is op 87-jarige leeftijd overleden. Hij was vooral bekend om zijn rol als Steve Austin in die serie.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.95,
-   "verified_at": "2026-12-13T16:02:38.303692+00:00",
-   "posted_at": "2026-12-13T13:23:46+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2132104189472047307"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132141184445522228"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2132146298480398600"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132145285589618997"
-    }
-   ]
-  },
-  {
-   "id": "c14241",
-   "headline_nl": "Profwielrenner opnieuw slachtoffer van aanrijding tijdens training",
-   "summary_nl": "Een profwielrenner is tijdens een training aangereden door een automobilist. Hij waarschuwt dat wielrenners op de weg kwetsbaar zijn.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-13T13:59:38.233110+00:00",
-   "posted_at": "2026-12-13T13:11:19+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132101056670662789"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132109180420882898"
-    }
-   ]
-  },
-  {
-   "id": "c14228",
-   "headline_nl": "Markizeno vervangen als militair secretaris; Zamir gaat met hem over vervolgstappen",
-   "summary_nl": "Generaal-majoor Guy Markizeno is vervangen als militair secretaris van de premier, maar het leger zegt dat hij niet is ontslagen uit de IDF. IDF-chef Eyal Zamir gaat met Markizeno spreken over zijn volgende stappen.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-13T17:34:50.043943+00:00",
-   "posted_at": "2026-12-13T12:59:22+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2132098051820949951"
-    },
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2132121920212475917"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132162397871780061"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132298294806110266"
     }
    ]
   }
