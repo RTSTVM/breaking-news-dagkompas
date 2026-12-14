@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T06:51:12.865522+00:00",
+ "generated": "2026-12-14T07:06:44.100605+00:00",
  "news": [
   {
    "id": "c14608",
@@ -21,6 +21,29 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132364655498564072"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132369834809700831"
+    }
+   ]
+  },
+  {
+   "id": "c14611",
+   "headline_nl": "Toezichthouders verscherpen toezicht op hedgefondshandel in staatsobligaties",
+   "summary_nl": "Internationale toezichthouders kijken steeds kritischer naar de handel van hedgefondsen in staatsobligaties. Het gaat om een verdere aanscherping van het toezicht op deze markt.",
+   "rubriek": "Economie",
+   "score": 3.9,
+   "verified_at": "2026-12-14T07:06:44.100605+00:00",
+   "posted_at": "2026-12-14T06:14:18+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132358502047711521"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132367500176200123"
     }
    ]
   },
@@ -40,6 +63,10 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2132342693997298172"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132370046340964401"
     }
    ]
   },
@@ -78,6 +105,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132322197242834973"
+    }
+   ]
+  },
+  {
+   "id": "c14533",
+   "headline_nl": "Mourinho reageert met grap op vraag over Vinícius Júnior in kleedkamer",
+   "summary_nl": "Tijdens een persmoment gaf José Mourinho een humoristisch antwoord op een vraag over hoe Vinícius Júnior in de kleedkamer overkwam. Het gaat om een licht sportnieuwsitem zonder grote gevolgen.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-14T07:06:44.100605+00:00",
+   "posted_at": "2026-12-14T02:23:30+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2132300417480712703"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132366767468994881"
     }
    ]
   },
@@ -166,6 +212,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2132366474727608421"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2132370438680412305"
     }
    ]
   },
@@ -185,6 +235,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132315305225388172"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132370012077785265"
     }
    ]
   },
@@ -3446,52 +3500,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2131707061935464547"
-    }
-   ]
-  },
-  {
-   "id": "c13644",
-   "headline_nl": "Raalte: na ruim 40 uur hebben alle huishoudens weer stroom",
-   "summary_nl": "Na ruim veertig uur zonder stroom hebben alle huishoudens in Raalte weer elektriciteit. Eerder was alleen stroom beschikbaar voor noodzakelijke apparaten.",
-   "rubriek": "Binnenland",
-   "score": 4.5,
-   "verified_at": "2026-12-12T15:36:39.488313+00:00",
-   "posted_at": "2026-12-12T07:29:36+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131652673329840421"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131768191038718221"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131811131408670895"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2131872443216048564"
-    }
-   ]
-  },
-  {
-   "id": "c13648",
-   "headline_nl": "Conflict tussen Vitesse-trainer Rehm en Büttner: komt het weer goed?",
-   "summary_nl": "Bij Vitesse is er onenigheid tussen trainer Rüdiger Rehm en routinier Alexander Büttner. Voetbal International vraagt zich af of de relatie nog hersteld kan worden.",
-   "rubriek": "Sport",
-   "score": 2.55,
-   "verified_at": "2026-12-12T11:15:29.171173+00:00",
-   "posted_at": "2026-12-12T07:21:35+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131650657975201825"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131702233288888570"
     }
    ]
   }
