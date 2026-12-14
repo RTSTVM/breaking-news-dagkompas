@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T03:45:34.050295+00:00",
+ "generated": "2026-12-14T03:50:47.699369+00:00",
  "articles": [
   {
    "id": "c14523",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T03:35:15.831364+00:00"
+  },
+  {
+   "id": "c14513",
+   "headline": "IndiGo schrapt vluchten na wereldwijde storing van Microsoft-diensten",
+   "rubriek": "Tech",
+   "lead": "De Indiase luchtvaartmaatschappij IndiGo heeft maandag meer dan 250 vluchten geschrapt door een storing in de systemen. Die hangt samen met een wereldwijde uitval van Microsoft-diensten.",
+   "body": "IndiGo is de grootste luchtvaartmaatschappij van India. Volgens de website van het bedrijf gaat het om meer dan 250 geannuleerde vluchten op maandag. Het gaat om binnenlandse routes, onder meer van en naar New Delhi, Mumbai, Bengaluru, Kolkata en Hyderabad.\n\nHet Indiase ministerie van Burgerluchtvaart bevestigde op X dat een storing in Azure, de clouddienst van Microsoft, de systemen van IndiGo had geraakt. Dat leidde tot geannuleerde vluchten en aangepaste dienstregelingen. Het ministerie zegt de situatie dag en nacht te volgen. Het stemt af met IndiGo en de luchthavens om getroffen passagiers te helpen.\n\nIndiGo meldde maandag op X dat de systemen weer online zijn en dat de dienstverlening geleidelijk stabiliseert. Passagiers van geannuleerde vluchten krijgen hun geld volledig terug of mogen gratis omboeken op dezelfde route. De maatschappij adviseert reizigers om vóór vertrek naar het vliegveld de status van hun vlucht te controleren.\n\nMicrosoft zegt dat de storing zondag rond 17.30 uur UTC begon. Ze trof de opslaginfrastructuur van Azure en meerdere afhankelijke diensten in verschillende regio's. Volgens de statuspagina van het bedrijf wijst een eerste onderzoek op een mogelijke recente wijziging in software of configuratie. Aanwijzingen voor een cyberaanval zijn er niet.\n\nEen woordvoerder van Microsoft zegt dat de oorzaak is gevonden en dat de verspreiding is ingedamd. Het bedrijf werkt aan het herstel van de getroffen diensten en sommige klanten merken al verbetering. \"Dit is geen cyberaanval en klantgegevens lopen geen risico om verloren te gaan\", aldus de woordvoerder.",
+   "published_at": "2026-12-14T01:20:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132284453577687527"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132315305225388172"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14513.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html?taid=6b1f60ff98e58d00010630ec&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T03:50:47.689160+00:00"
   },
   {
    "id": "c14510",
@@ -17754,34 +17782,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-08T17:07:55.666940+00:00"
-  },
-  {
-   "id": "c10145",
-   "headline": "Nestlé onderzoekt cyberaanval na eis van 73 miljoen euro losgeld",
-   "rubriek": "Tech",
-   "lead": "Nestlé onderzoekt een cyberaanval waarvoor twee hackersgroepen de verantwoordelijkheid opeisen. De groep Emperador eist 80 miljoen dollar losgeld, omgerekend zo'n 73 miljoen euro. Het concern zegt dat de bedrijfsvoering gewoon doorgaat.",
-   "body": "Het Zwitserse voedingsbedrijf, moederbedrijf van onder meer Maggi, Nescafé en KitKat, laat weten te onderzoeken wat er precies is gebeurd. Een woordvoerder spreekt van \"aanwijzingen voor een cyberbeveiligingsincident\". Nestlé heeft externe cybersecurityexperts ingeschakeld om samen met de eigen teams de aard en omvang te bepalen. Volgens het bedrijf is er tot nu toe geen invloed op de operaties vastgesteld. Nestlé heeft niet bevestigd dat er data is gestolen en ook niet hoe het incident kon gebeuren.\n\nEmperador meldde zich zondagavond. De groep zet een klein deel van de vermeend gestolen data online en eist het losgeld in bitcoin of Monero. Volgens de hackers gaat het om 51 GB aan data met 360.000 bestanden. Ze noemen onder meer gebruikersgegevens uit Microsoft Entra ID, pasfoto's van medewerkers, betaallogs, financiële informatie, persoonsgegevens van klanten en SAP-gegevens. Ook zouden gegevens van externe partners en een overzicht van de IT-infrastructuur zijn buitgemaakt.\n\nDe hackers stellen een aftelklok van twintig dagen in. Betaalt Nestlé niet, dan dreigen ze de documenten rond 26 december openbaar te maken.\n\nOp maandag kwam een tweede groep, The CABAL, met een eigen claim. Die publiceerde een gecomprimeerd archief van 62 MB met 987.400 records uit de Microsoft Entra ID-map van Nestlé. Emperador noemt 987.909 records, bijna hetzelfde aantal. Steekproeven uit de data van beide groepen bevatten overeenkomende gebruikersrecords, met dezelfde accountnummers, namen, e-mailadressen, functies en afdelingen. Het gaat om accounts van medewerkers en van externe gasten. De dataset van The CABAL bevat ook kantoorlocaties, telefoonnummers, bedrijfsnamen en accountstatus.\n\nEmperador publiceerde daarnaast interne logs van 8 oktober 2026 die lijken te komen uit de betaalinfrastructuur NestPay. Die logs bevatten geen persoonsgegevens van klanten of creditcardgegevens.",
-   "published_at": "2026-12-08T15:11:26+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130319349156061342"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2130342051329823035"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10145.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/economie/6419202/hackers-dreigen-met-lekken-tenzij-nestle-binnen-3-weken-80-miljoen-dollar-betaalt.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-08T17:08:10.808756+00:00"
   }
  ]
 }

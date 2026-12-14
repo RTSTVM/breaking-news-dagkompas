@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T03:32:20.512492+00:00",
+ "generated": "2026-12-14T03:47:41.854871+00:00",
  "news": [
   {
    "id": "c14523",
@@ -21,9 +21,28 @@
    ]
   },
   {
+   "id": "c14513",
+   "headline_nl": "IndiGo schrapt vluchten na wereldwijde storing van Microsoft-diensten",
+   "summary_nl": "De Indiase luchtvaartmaatschappij IndiGo heeft meerdere vluchten geannuleerd door een storing in de systemen. Die storing hangt samen met een wereldwijde uitval van Microsoft-diensten.",
+   "rubriek": "Tech",
+   "score": 5.45,
+   "verified_at": "2026-12-14T03:47:41.854871+00:00",
+   "posted_at": "2026-12-14T01:20:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132284453577687527"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132315305225388172"
+    }
+   ]
+  },
+  {
    "id": "c14510",
-   "headline_nl": "Aardbeving in noordwesten van China: 14 doden volgens staatsmedia",
-   "summary_nl": "Bij een aardbeving in het noordwesten van China zijn volgens staatsmedia veertien mensen omgekomen. Het aantal slachtoffers kan nog oplopen omdat de situatie zich nog ontwikkelt.",
+   "headline_nl": "Aardbeving in noordwesten van China: dodental loopt op tot 39",
+   "summary_nl": "Het dodental door de aardbeving in het noordwesten van China is volgens staatsmedia opgelopen tot 39. President Xi Jinping heeft opgeroepen tot 'elke inspanning' om slachtoffers te redden.",
    "rubriek": "Buitenland",
    "score": 6.45,
    "verified_at": "2026-12-14T02:46:54.177239+00:00",
@@ -36,6 +55,14 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2132302193479065660"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132317707949502893"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132314923510169691"
     }
    ]
   },
