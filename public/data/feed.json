@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:24:02.380591+00:00",
+ "generated": "2026-12-14T08:39:03.278102+00:00",
  "news": [
   {
    "id": "c14627",
@@ -98,6 +98,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2132374562738180444"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2132390082585727053"
     }
    ]
   },
@@ -140,6 +144,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132370046340964401"
+    }
+   ]
+  },
+  {
+   "id": "c14574",
+   "headline_nl": "Nissan lanceert nieuwe versie van iconische Skyline om merk nieuw leven in te blazen",
+   "summary_nl": "Nissan wil oude liefhebbers van de Skyline terugwinnen met een nieuwe uitvoering van het beroemde model. De fabrikant hoopt het merk daarmee een nieuwe impuls te geven.",
+   "rubriek": "Economie",
+   "score": 2.55,
+   "verified_at": "2026-12-14T08:39:03.278102+00:00",
+   "posted_at": "2026-12-14T04:52:50+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2132337997123096707"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132390142627180780"
     }
    ]
   },
@@ -578,8 +601,8 @@
   },
   {
    "id": "c14457",
-   "headline_nl": "Ajax-trainer Michel reageert op voorval in Sint-Truiden",
-   "summary_nl": "Ajax-trainer Michel heeft met zijn vrouw gesproken over een voorval in Sint-Truiden. Volgens hem was het geen uiting van agressie, maar van afkeuring.",
+   "headline_nl": "Ajax-trainer Míchel excuseert zich voor boze handdruk na voorval in Sint-Truiden",
+   "summary_nl": "Ajax-trainer Míchel heeft alsnog excuses aangeboden voor zijn boze handdruk na het voorval in Sint-Truiden. Hij sprak eerst met zijn vrouw voordat hij zijn excuses maakte.",
    "rubriek": "Sport",
    "score": 3.6,
    "verified_at": "2026-12-13T23:28:31.854359+00:00",
@@ -596,6 +619,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132259726842896692"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132387099210879087"
     }
    ]
   },
@@ -3509,33 +3536,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2131705995139137690"
-    }
-   ]
-  },
-  {
-   "id": "c13681",
-   "headline_nl": "Red Bull houdt derde plaats; McLaren-zaak niet heropend na stewardsoordeel",
-   "summary_nl": "Red Bull behoudt de derde plaats in het constructeurskampioenschap. De stewards oordeelden dat nieuw materiaal van McLaren, 360-beelden, geen significant element is, waardoor de zaak niet wordt heropend.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-12T09:12:44.744027+00:00",
-   "posted_at": "2026-12-12T08:49:37+00:00",
-   "sources": [
-    {
-     "name": "Erik van Haren",
-     "url": "https://x.com/ErikvHaren/status/2131672813278736653"
-    },
-    {
-     "name": "Chris Medland",
-     "url": "https://x.com/ChrisMedlandF1/status/2131677289046016326"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2131679579882336635"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2131681223399317672"
     }
    ]
   }
