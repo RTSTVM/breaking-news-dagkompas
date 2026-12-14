@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:10:03.346981+00:00",
+ "generated": "2026-12-14T09:25:37.196859+00:00",
  "news": [
   {
    "id": "c14679",
@@ -17,6 +17,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2132396980118667366"
+    }
+   ]
+  },
+  {
+   "id": "c14661",
+   "headline_nl": "Indiase rechtbank wijst bezwaar Volkswagen tegen belastingaanslag van 1,2 miljard dollar af",
+   "summary_nl": "Een Indiase rechtbank heeft het verzoek van de lokale tak van Volkswagen afgewezen om een belastingaanslag van bijna 1,2 miljard dollar aan te vechten. Het is een tegenslag voor de autofabrikant in India.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-14T09:25:37.196859+00:00",
+   "posted_at": "2026-12-14T07:40:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132380080034701337"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2132399656231432505"
     }
    ]
   },
@@ -121,6 +140,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2132390082585727053"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132401594142523745"
     }
    ]
   },
@@ -3493,33 +3516,6 @@
     {
      "name": "The Brazilian Report",
      "url": "https://x.com/BrazilianReport/status/2131746465047326912"
-    }
-   ]
-  },
-  {
-   "id": "c13726",
-   "headline_nl": "Inter sluit Yann Bisseck uit selectie na auto-ongeluk in Milaan",
-   "summary_nl": "Inter laat verdediger Yann Bisseck niet meespelen tegen Torino na een auto-ongeluk vroeg in de ochtend. De club noemt het voorval in strijd met de waarden en principes die spelers moeten respecteren.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-12T11:46:08.503094+00:00",
-   "posted_at": "2026-12-12T10:26:40+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131697236950106395"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131711754228879774"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2131716402340061629"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2131739169923928348"
     }
    ]
   }
