@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T12:45:58.783795+00:00",
+ "generated": "2026-12-14T12:51:08.815101+00:00",
  "articles": [
   {
    "id": "c14803",
@@ -40,6 +40,34 @@
    },
    "version": 2,
    "written_at": "2026-12-14T12:19:24.194587+00:00"
+  },
+  {
+   "id": "c14795",
+   "headline": "Tram ontspoord in Amsterdam na botsing met bestelbusje",
+   "rubriek": "Binnenland",
+   "lead": "In Amsterdam is een tram ontspoord na een botsing met een bestelbusje. Van de gebeurtenis is een video verschenen.",
+   "body": "Een tram in Amsterdam is van de rails geraakt nadat hij tegen een bestelbusje botste. Dat melden meerdere media op maandag 14 december.\n\nOver de precieze plek van het ongeluk en de toedracht staat niets vast in de berichtgeving. Wel circuleert er beeldmateriaal van de ontspoorde tram.",
+   "published_at": "2026-12-14T11:24:06+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132436465195868192"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132446924712100162"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14795.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/333200/video/amsterdamse-tram-ontspoord-na-botsing-met-bestelbusje.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T12:51:08.803925+00:00"
   },
   {
    "id": "c14788",
@@ -17720,34 +17748,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-09T03:44:04.606180+00:00"
-  },
-  {
-   "id": "c10580",
-   "headline": "Dimon en Solomon naar AI-rondetafel met Trump-taskforce",
-   "rubriek": "Tech",
-   "lead": "Jamie Dimon van JPMorgan Chase en David Solomon van Goldman Sachs schuiven woensdag aan bij een rondetafel in het Witte Huis over AI en de beveiliging van kritieke infrastructuur. De bijeenkomst wordt georganiseerd door de AI-taskforce van president Trump.",
-   "body": "Het overleg moet de samenwerking tussen de overheid en bedrijven die kritieke infrastructuur beheren verdiepen. Ook wil het kabinet zoeken naar manieren om essentiële Amerikaanse systemen beter te beschermen, zegt een functionaris van de regering. De bijeenkomst is volgens hem al weken gepland. Hij wilde anoniem blijven, omdat de details nog niet officieel zijn aangekondigd.\n\nDe rondetafel wordt voorgezeten door Trumps Super Intelligence Task Force. Jay Clayton, directeur van de nationale inlichtingendienst, en Scott Kupor, directeur van het Office of Personnel Management, zijn de covoorzitters. Vicepresident J.D. Vance wordt ook verwacht.\n\nNaast Dimon en Solomon komen onder anderen Arvind Krishna van IBM, Raj Subramaniam van FedEx, Dan Letter van Prologis, Chris Womack van Southern Company, Martin Kropelnicki van California Water Service Group en Mark Costa van Eastman Chemical. Ook Ben Flatgard van de Alliance for Critical Infrastructure en Rebeca Romero Rainey van de Independent Community Bankers of America worden verwacht.\n\nAmerikaanse functionarissen maken zich steeds meer zorgen dat vooruitgang in AI aanvallers krachtiger middelen geeft om kritieke infrastructuur aan te vallen, zoals bankiersystemen, de gezondheidszorg en energienetwerken.\n\nAnthropic meldde vorige week dat nog niet uitgebrachte versies van Claude theoretische zwakke plekken in bepaalde cryptografische systemen hebben helpen vinden. Volgens het bedrijf en OpenAI vormen die bevindingen geen directe bedreiging voor het publiek en raken ze de post-quantumstandaarden van NIST niet. De NSA riep daarna beheerders van nationale veiligheidssystemen op sneller over te stappen op post-quantumcryptografie. Ook Amazon, Apple, Google, Microsoft, OpenAI en Anthropic pleitten daarvoor.\n\nVolgens Reuters overweegt de NSA beperkingen op cryptografieonderzoek met AI door AI-bedrijven. Anthropic en OpenAI zeggen de migratie van hun eigen systemen te versnellen. Uit een Reuters-peiling onder 16 bedrijven op het gebied van incidentrespons, technologie en verzekeringen blijkt bovendien dat veel van hen in oktober 30 tot 100 procent meer inbraken zagen dan een jaar eerder of in andere maanden van 2026.",
-   "published_at": "2026-12-09T01:10:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130469995075227764"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130544759517147645"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10580.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html?taid=6b18f00c50f73c00011d3675&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-09T06:17:55.068725+00:00"
   }
  ]
 }
