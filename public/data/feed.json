@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-14T03:17:05.769614+00:00",
+ "generated": "2026-12-14T03:32:20.512492+00:00",
  "news": [
+  {
+   "id": "c14523",
+   "headline_nl": "Trump verwacht dat Saudi-Arabië 'hopelijk snel' toetreedt tot Abrahamakkoorden",
+   "summary_nl": "Trump zegt te geloven dat Saudi-Arabië zich binnenkort bij de Abrahamakkoorden zal aansluiten. Het is een persoonlijke verwachting van de Amerikaanse president en nog geen officieel besluit.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-14T03:32:20.512492+00:00",
+   "posted_at": "2026-12-14T01:48:58+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2132291727239315576"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132313399904084003"
+    }
+   ]
+  },
   {
    "id": "c14510",
    "headline_nl": "Aardbeving in noordwesten van China: 14 doden volgens staatsmedia",
@@ -90,6 +109,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132271357467467848"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132310895476764983"
     }
    ]
   },
@@ -531,6 +554,25 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2132180595086336182"
+    }
+   ]
+  },
+  {
+   "id": "c14357",
+   "headline_nl": "Vietnamese luchtvaartmaatschappij bestelt tot twintig Boeing 777X's voor 19,5 miljard dollar",
+   "summary_nl": "Sun PhuQuoc Airways heeft een overeenkomst met Boeing getekend voor de aankoop van maximaal twintig 777X-toestellen. De order is volgens Bloomberg 19,5 miljard dollar waard.",
+   "rubriek": "Economie",
+   "score": 4.35,
+   "verified_at": "2026-12-14T03:32:20.512492+00:00",
+   "posted_at": "2026-12-13T17:40:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132168696311201953"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132313637100339697"
     }
    ]
   },
