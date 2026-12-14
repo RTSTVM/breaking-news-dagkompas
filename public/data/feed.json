@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-14T17:10:53.853431+00:00",
+ "generated": "2026-12-14T17:26:27.083471+00:00",
  "news": [
+  {
+   "id": "c15049",
+   "headline_nl": "Google breidt nieuwe Gemini-agent uit naar VS, Canada, Australië en Zuid-Korea",
+   "summary_nl": "Google maakt zijn vernieuwde Gemini AI-agent beschikbaar voor gebruikers in de Verenigde Staten, Canada, Australië en Zuid-Korea. De update moet Google beter positioneren tegenover concurrenten als Muse en Dots.",
+   "rubriek": "Tech",
+   "score": 4.6,
+   "verified_at": "2026-12-14T17:26:27.083471+00:00",
+   "posted_at": "2026-12-14T17:09:04+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132523574216806848"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2132523277700456853"
+    }
+   ]
+  },
+  {
+   "id": "c15055",
+   "headline_nl": "Eerste trailer van 'The Lord of the Rings: The Hunt for Gollum' verschenen",
+   "summary_nl": "De eerste trailer van de Lord of the Rings-film 'The Hunt for Gollum' is uit, met onder meer Kate Winslet en Anya Taylor-Joy. De film verschijnt in 2027.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.0,
+   "verified_at": "2026-12-14T17:26:27.083471+00:00",
+   "posted_at": "2026-12-14T17:02:40+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132522294321061943"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132521892443795910"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132521667167732069"
+    }
+   ]
+  },
   {
    "id": "c14977",
    "headline_nl": "DeepSeek upgradet topmodel met Nvidia- en Huawei-chips",
@@ -227,6 +269,25 @@
    ]
   },
   {
+   "id": "c14874",
+   "headline_nl": "Oracle presenteert kwartaalcijfers met sterke omzetgroei verwacht",
+   "summary_nl": "Oracle publiceert naar verwachting sterke omzetgroei in het laatste kwartaal, meldt Bloomberg. Analisten denken dat dit het aandeel niet automatisch zal opstuwen.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-14T17:26:27.083471+00:00",
+   "posted_at": "2026-12-14T13:45:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132471943810978186"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132524413622812985"
+    }
+   ]
+  },
+  {
    "id": "c14863",
    "headline_nl": "Nieuwe digitale Kijkwijzer voor gebruik van sociale media door kinderen",
    "summary_nl": "De Kijkwijzer krijgt een digitale variant die ouders helpt bij het gebruik van sociale media door kinderen. Het is een aanvulling op de bestaande leeftijdsclassificatie.",
@@ -307,6 +368,44 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2132476097023402420"
+    }
+   ]
+  },
+  {
+   "id": "c14853",
+   "headline_nl": "AI-hackers misbruiken Microsoft-lek om NASA en Amerikaanse overheid te infiltreren",
+   "summary_nl": "Hackers die AI inzetten, hebben een Microsoft-kwetsbaarheid misbruikt om in te breken bij NASA en andere Amerikaanse overheidsinstanties. Het lek raakt de beveiliging van overheidsdomeinen wereldwijd.",
+   "rubriek": "Tech",
+   "score": 6.4,
+   "verified_at": "2026-12-14T17:26:27.083471+00:00",
+   "posted_at": "2026-12-14T13:01:18+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132460926922002739"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132524643852464281"
+    }
+   ]
+  },
+  {
+   "id": "c14844",
+   "headline_nl": "AJ Bell: gegevens van klein aantal klanten na cyberaanval toegankelijk voor derde",
+   "summary_nl": "Beleggingsplatform AJ Bell meldt dat gegevens van een klein aantal klanten na een recente cyberaanval toegankelijk waren voor een niet-geautoriseerde derde partij. Het is het laatste Britse beleggingsbedrijf dat de afgelopen maand zo'n incident meldt.",
+   "rubriek": "Economie",
+   "score": 5.85,
+   "verified_at": "2026-12-14T17:26:27.083471+00:00",
+   "posted_at": "2026-12-14T12:43:03+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132456334498873536"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132524797242364011"
     }
    ]
   },
@@ -487,6 +586,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2132461444771803296"
+    }
+   ]
+  },
+  {
+   "id": "c14790",
+   "headline_nl": "Wereldwijde streamingomzet van 175 miljard dollar overtreft voor het eerst pay-tv",
+   "summary_nl": "De wereldwijde omzet van streamingdiensten heeft voor het eerst die van traditionele pay-tv overtroffen, blijkt uit cijfers van The Hollywood Reporter. Het is een keerpunt in de mediamarkt.",
+   "rubriek": "Economie",
+   "score": 3.9,
+   "verified_at": "2026-12-14T17:26:27.083471+00:00",
+   "posted_at": "2026-12-14T11:14:34+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132434065798410372"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132524448096104562"
     }
    ]
   },
@@ -900,6 +1018,25 @@
    ]
   },
   {
+   "id": "c14666",
+   "headline_nl": "'Storm' gekozen als kanji van 2026 in Japan",
+   "summary_nl": "In Japan is het kanji 'storm' gekozen om het jaar 2026 te markeren, mede door het uiteengaan van de groep Arashi en slecht weer. De keuze wordt jaarlijks bekendgemaakt.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-14T17:26:27.083471+00:00",
+   "posted_at": "2026-12-14T08:00:47+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2132385299657544125"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2132525430296977716"
+    }
+   ]
+  },
+  {
    "id": "c14664",
    "headline_nl": "Denemarken eist totaal verbod op EU-visa voor Russische toeristen",
    "summary_nl": "Denemarken wil op de bijeenkomst van EU-buitenlandministers in Brussel een volledig verbod op visa voor Russische toeristen. Frankrijk, Italië en Spanje hebben zich tot nu toe tegen dit voorstel uitgesproken.",
@@ -1060,6 +1197,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2132410736400097767"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132523774033432898"
     }
    ]
   },
@@ -3235,175 +3376,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2132106196454605122"
-    }
-   ]
-  },
-  {
-   "id": "c14194",
-   "headline_nl": "Lisnard pleit op campagnebijeenkomst in Lyon voor 'gezond verstand' bij Franse presidentsverkiezingen",
-   "summary_nl": "Voor duizenden aanhangers in Lyon presenteerde David Lisnard zich als onverbloemd conservatieve kandidaat voor de presidentsverkiezingen van volgend jaar. Hij kreeg op zondag de steun van een grote menigte.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-12-13T12:12:06.482552+00:00",
-   "posted_at": "2026-12-13T11:42:16+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132078646168858804"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132080849902354730"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132122127683797334"
-    },
-    {
-     "name": "Yaroslav Trofimov",
-     "url": "https://x.com/yarotrof/status/2132149423794962707"
-    }
-   ]
-  },
-  {
-   "id": "c14197",
-   "headline_nl": "Republikeinen winnen twee Louisiana-herkansingen, laatste Huisverkiezingen midterms",
-   "summary_nl": "De Republikeinen hebben twee herkansingen in Louisiana gewonnen, de laatste Huisverkiezingen van de midterms. Daarmee zijn de verkiezingen voor het Huis van Afgevaardigden nu volledig afgerond.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-13T21:26:01.677636+00:00",
-   "posted_at": "2026-12-13T11:33:36+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132076465776701776"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132224641456336904"
-    }
-   ]
-  },
-  {
-   "id": "c14192",
-   "headline_nl": "Vastgelopen containerschip in Westerschelde na uren losgetrokken",
-   "summary_nl": "Een groot containerschip dat in de Westerschelde was vastgelopen, is na uren weer losgetrokken. Het schip zat langere tijd vast en sleepboten probeerden het los te krijgen.",
-   "rubriek": "Binnenland",
-   "score": 6.45,
-   "verified_at": "2026-12-13T11:56:53.921015+00:00",
-   "posted_at": "2026-12-13T11:19:48+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132072995719987362"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132072992351879187"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132076193214087578"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2132150771009339602"
-    }
-   ]
-  },
-  {
-   "id": "c14189",
-   "headline_nl": "Bosz sprak met De Bruyne; De Bruyne kan voor 1,5 jaar tekenen bij PSV",
-   "summary_nl": "PSV-trainer Peter Bosz heeft al gesproken met Kevin De Bruyne over een wintertransfer. Volgens De Telegraaf kan De Bruyne voor anderhalf jaar bij PSV tekenen.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-13T12:42:48.570311+00:00",
-   "posted_at": "2026-12-13T11:04:50+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132069227834269788"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132089496850100732"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132089421717492067"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132123455973724241"
-    }
-   ]
-  },
-  {
-   "id": "c14184",
-   "headline_nl": "Japanse premier Takaichi vertrekt naar G20-top in de VS",
-   "summary_nl": "Premier Takaichi is naar de Verenigde Staten vertrokken voor de G20-top. Ze wil daar overleggen met president Trump.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-13T16:48:36.323947+00:00",
-   "posted_at": "2026-12-13T10:56:15+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2132067066752676128"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132150687131635747"
-    }
-   ]
-  },
-  {
-   "id": "c14172",
-   "headline_nl": "Aanvaller Milwaukee-moskee noemde volgens berichten Piers Morgan als inspiratie",
-   "summary_nl": "Volgens berichten noemt een vermeend manifest van de verdachte van de aanval op een moskee in Milwaukee presentator Piers Morgan als inspiratiebron. Morgan zegt in te gaan op die berichten.",
-   "rubriek": "Buitenland",
-   "score": 6.4,
-   "verified_at": "2026-12-13T15:31:50.068791+00:00",
-   "posted_at": "2026-12-13T10:42:15+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132063545445568949"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132134709773627637"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132179162622210428"
-    }
-   ]
-  },
-  {
-   "id": "c14169",
-   "headline_nl": "Lazio wint derby van Roma 2-1; Malen evenaart Van Basten-record",
-   "summary_nl": "Lazio heeft de derby tegen AS Roma met 2-1 gewonnen en blijft koploper in de Serie A. Donyell Malen scoorde in de wedstrijd en evenaart daarmee een record van Van Basten.",
-   "rubriek": "Sport",
-   "score": 2.6,
-   "verified_at": "2026-12-13T12:42:48.570311+00:00",
-   "posted_at": "2026-12-13T10:37:31+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132062353424626098"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132085606930944014"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132089514432541054"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132089503124783582"
     }
    ]
   }
