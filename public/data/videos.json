@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-13T14:57:03.045385+00:00",
+ "generated": "2026-12-14T00:50:45.033211+00:00",
  "videos": [
+  {
+   "date": "2026-12-14",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c14468",
+   "headline_nl": "BP verkoopt Noordzee-activiteiten aan Serica voor tot 3,6 miljard dollar",
+   "rubriek": "Economie",
+   "duration_s": 39,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_1_005040.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_1_005040.jpg",
+   "produced_at": "2026-12-14T00:50:45.033064+00:00"
+  },
   {
    "date": "2026-12-13",
    "position": 6,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_1_232856.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_1_232856.jpg",
    "produced_at": "2026-12-01T23:29:02.821237+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c5296",
-   "headline_nl": "Ford stopt autoproductie in Keulen, minstens 2.300 banen verdwijnen",
-   "rubriek": "Economie",
-   "duration_s": 27,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_6_104517.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-01/item_6_104517.jpg",
-   "produced_at": "2026-12-01T10:45:22.432212+00:00"
   }
  ],
  "show": {
