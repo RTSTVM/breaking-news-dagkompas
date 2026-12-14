@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:08:36.893012+00:00",
+ "generated": "2026-12-14T16:24:09.831393+00:00",
  "news": [
   {
    "id": "c14932",
@@ -59,6 +59,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132478226815401995"
+    }
+   ]
+  },
+  {
+   "id": "c14908",
+   "headline_nl": "Fed-bestuurder Musalem verwacht 'enkele' renteverhogingen om inflatie te bestrijden",
+   "summary_nl": "St. Louis Fed-president Musalem ziet nog 'een paar' renteverhogingen nodig om de inflatie te beteugelen. Zijn uitspraak is een signaal dat de Amerikaanse centrale bank nog niet klaar is met straffer monetair beleid.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-14T16:24:09.831393+00:00",
+   "posted_at": "2026-12-14T14:05:35+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132477102297317821"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132507167466873116"
     }
    ]
   },
@@ -571,6 +590,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2132462756037271577"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132505576680640552"
     }
    ]
   },
@@ -1087,6 +1110,25 @@
    ]
   },
   {
+   "id": "c14595",
+   "headline_nl": "Jetten: EU-leiders maken Poetin duidelijk dat ze Oekraïne steunen",
+   "summary_nl": "Premier Jetten zegt dat EU-leiders Poetin duidelijk willen maken dat zij achter Oekraïne staan. Het gaat om een gezamenlijke boodschap van de Europese leiders aan Rusland.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-14T16:24:09.831393+00:00",
+   "posted_at": "2026-12-14T06:03:00+00:00",
+   "sources": [
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2132355658439610398"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132508951837126668"
+    }
+   ]
+  },
+  {
    "id": "c14579",
    "headline_nl": "VS en Vietnam willen maandag handelsakkoord ondertekenen",
    "summary_nl": "De Verenigde Staten en Vietnam zijn van plan maandag een handelsakkoord te tekenen. Dat gebeurt enkele weken nadat Washington hogere heffingen tegen Vietnam dreigde in te voeren.",
@@ -1389,6 +1431,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2132393244973563946"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132506912122077300"
     }
    ]
   },
@@ -3374,44 +3420,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132240561809527042"
-    }
-   ]
-  },
-  {
-   "id": "c14141",
-   "headline_nl": "Protest in Japan: prinses mag niet op de troon, verre mannelijke verwanten wel",
-   "summary_nl": "In Japan protesteren mensen tegen de regel dat een prinses niet op de troon mag, terwijl verre mannelijke verwanten dat wel mogen. Het debat over de troonopvolging blijft zo op de agenda staan.",
-   "rubriek": "Buitenland",
-   "score": 3.9,
-   "verified_at": "2026-12-13T13:13:33.534110+00:00",
-   "posted_at": "2026-12-13T09:23:04+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132043615476076700"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132095147970371945"
-    }
-   ]
-  },
-  {
-   "id": "c14133",
-   "headline_nl": "McLaren-protest na GP-hoorzitting afgewezen; Red Bull bracht zwaar geschut mee",
-   "summary_nl": "Het protest van McLaren is door de stewards afgewezen tijdens een hoorzitting. Red Bull had voor de zitting juridisch zwaar geschut meegenomen.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-13T09:39:18.758394+00:00",
-   "posted_at": "2026-12-13T09:14:00+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132041337528631432"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132042605550580010"
     }
    ]
   }
