@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:52:40.677312+00:00",
+ "generated": "2026-12-14T07:57:56.169465+00:00",
  "articles": [
   {
    "id": "c14627",
@@ -684,6 +684,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-13T23:45:25.162569+00:00"
+  },
+  {
+   "id": "c14451",
+   "headline": "Russische minister Lavrov arriveert in Miami voor G20-top; Poetin neemt virtueel deel",
+   "rubriek": "Buitenland",
+   "lead": "De Russische minister van Buitenlandse Zaken Sergej Lavrov is in Miami aangekomen voor de G20-top. Hij leidt de Russische delegatie ter plaatse, president Poetin sluit via een videoverbinding aan.",
+   "body": "Lavrov landde op 13 december in Florida, een dag voordat hij de Russische delegatie op de top van de twintig grootste economieën aanvoert. Poetin komt niet zelf. Hij neemt virtueel deel. Hij was sinds 2019, toen de top in het Japanse Osaka plaatsvond, niet meer persoonlijk bij een G20-top.\n\nOekraïne is niet uitgenodigd, in geen enkele hoedanigheid. President Donald Trump nodigde Rusland wel uit. President Volodymyr Zelensky bekritiseert dat, omdat Rusland Oekraïense steden blijft aanvallen. Trump sloot een uitnodiging voor Zelensky herhaaldelijk uit. Zijn argument: Oekraïne is geen lid van de G20.\n\nDat argument stuit op verzet, want er komen leiders uit minstens veertien landen die geen lid zijn. Daaronder zitten Armenië, Azerbeidzjan, Finland, Ierland en Kazachstan. In Kiev en bij partnerlanden zorgt het besluit voor onbegrip. De Franse president Emmanuel Macron pleit ervoor Zelensky alsnog uit te nodigen. Volgens Macron kan zijn aanwezigheid helpen om een mogelijk bestand rond de feestdagen tussen Oekraïne en Rusland vast te leggen.\n\nDe top staat gepland op 14 en 15 december en vindt plaats in Trumps golfresort in Doral, Florida. Rusland vloog in 2014 uit de G8 na de illegale annexatie van de Krim, maar bleef lid van de G20.\n\nDe Telegraaf besteedt aandacht aan de outfit van Lavrov bij aankomst, die vragen oproept.",
+   "published_at": "2026-12-13T22:22:35+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132239788988043378"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132380142538289445"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14451.png",
+    "credit": "The Kyiv Independent",
+    "credit_url": "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T07:57:56.157964+00:00"
   },
   {
    "id": "c14457",
@@ -17726,34 +17754,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-08T20:00:34.349947+00:00"
-  },
-  {
-   "id": "c10323",
-   "headline": "Anthropic beperkt gebruik van Claude voor het kraken van cryptografie",
-   "rubriek": "Tech",
-   "lead": "Anthropic verbiedt het gebruik van zijn Claude-AI-modellen om cryptografie te kraken. Het bedrijf heeft die beperking opgenomen in zijn officiële gebruiksvoorwaarden.",
-   "body": "Gebruikers mogen Claude niet inzetten om versleuteling te breken. De regel is zojuist toegevoegd aan de Usage Policy van Anthropic, het document waarin het bedrijf vastlegt waarvoor zijn AI-modellen wel en niet gebruikt mogen worden.\n\nCryptografie beschermt data en communicatie, bijvoorbeeld bij betalingen en berichtendiensten. Met de nieuwe passage zet Anthropic een grens aan wat gebruikers met Claude mogen doen op dit terrein.\n\nHet nieuws kwam dinsdag naar buiten, kort nadat de aanpassing in de gebruiksvoorwaarden verscheen.",
-   "published_at": "2026-12-08T18:29:28+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130369182671778048"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2130369584549302702"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10323.jpg",
-    "credit": "Eleanor Terrett",
-    "credit_url": "https://x.com/EleanorTerrett/status/2130369584549302702",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-08T18:58:09.735705+00:00"
   }
  ]
 }
