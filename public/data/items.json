@@ -120,6 +120,39 @@
      "posted_at": "2026-12-14T09:41:52+00:00"
     }
    ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c14803",
+   "headline_nl": "Slachtoffer overleden na steekincident op mbo-school in Dordrecht; verdachte aangehouden",
+   "summary_nl": "Bij een steekincident op een mbo-school in Dordrecht is een persoon overleden. De politie heeft een verdachte aangehouden.",
+   "rubriek": "Binnenland",
+   "score": 7.7,
+   "chosen_at": "2026-12-14T12:16:12.601140+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Politie Eenheid Rotterdam",
+     "url": "https://x.com/POL_Rotterdam/status/2132443759917093220",
+     "posted_at": "2026-12-14T11:53:05+00:00"
+    },
+    {
+     "name": "Politie Eenheid Rotterdam",
+     "url": "https://x.com/POL_Rotterdam/status/2132443757303796083",
+     "posted_at": "2026-12-14T11:53:05+00:00"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2132445421872042464",
+     "posted_at": "2026-12-14T11:59:42+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132446919137853712",
+     "posted_at": "2026-12-14T12:05:39+00:00"
+    }
+   ]
   }
  ]
 }
