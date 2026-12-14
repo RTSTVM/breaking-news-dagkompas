@@ -1,4 +1,33 @@
 {
  "date": "2026-12-14",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c14468",
+   "headline_nl": "BP verkoopt Noordzee-activiteiten aan Serica voor tot 3,6 miljard dollar",
+   "summary_nl": "BP verkoopt zijn Britse Noordzee-activiteiten aan Serica Energy voor maximaal 3,6 miljard dollar, inclusief eventuele aanvullende betalingen. Hiermee verdwijnt de laatste grote energiereus met een zelfstandige eenheid in het verouderende Noordzeegebied.",
+   "rubriek": "Economie",
+   "score": 6.85,
+   "chosen_at": "2026-12-14T00:44:45.528543+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Javier Blas",
+     "url": "https://x.com/JavierBlas/status/2132248655738638633",
+     "posted_at": "2026-12-13T22:57:49+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132265573178314913",
+     "posted_at": "2026-12-14T00:05:02+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132271357467467848",
+     "posted_at": "2026-12-14T00:28:01+00:00"
+    }
+   ]
+  }
+ ]
 }
