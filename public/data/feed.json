@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T03:02:04.871971+00:00",
+ "generated": "2026-12-14T03:17:05.769614+00:00",
  "news": [
   {
    "id": "c14510",
@@ -251,6 +251,33 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132225454660563017"
+    }
+   ]
+  },
+  {
+   "id": "c14408",
+   "headline_nl": "G20-top in Florida haalt Trumps grootse ambities niet, meldt Bloomberg",
+   "summary_nl": "Volgens Bloomberg slaagt de G20-top in Florida er niet in de hoge verwachtingen van president Trump waar te maken. Hij wilde een historische bijeenkomst die zijn vastgoedimperium en de Aziatische economische top van China zou overschaduwen.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-14T03:17:05.769614+00:00",
+   "posted_at": "2026-12-13T20:15:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132207961640501604"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132207695771869220"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132224300182606246"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132308800896217125"
     }
    ]
   },
@@ -811,6 +838,25 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2132145038335631415"
+    }
+   ]
+  },
+  {
+   "id": "c14296",
+   "headline_nl": "Amodei: AI is 'onvoorspelbaar' en sector moet zich zorgen maken",
+   "summary_nl": "Anthropic-topman Dario Amodei noemt AI-technologie onvoorspelbaar en stelt dat leiders in de sector zich er diep zorgen over moeten maken. Hij uitte deze zorgen in een interview met CNBC.",
+   "rubriek": "Tech",
+   "score": 3.55,
+   "verified_at": "2026-12-14T03:17:05.769614+00:00",
+   "posted_at": "2026-12-13T15:49:17+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132140812989276434"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132307097257656472"
     }
    ]
   },

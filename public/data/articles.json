@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T03:14:36.609039+00:00",
+ "generated": "2026-12-14T03:19:57.815684+00:00",
  "articles": [
   {
    "id": "c14510",
@@ -324,6 +324,42 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-13T20:45:17.756361+00:00"
+  },
+  {
+   "id": "c14408",
+   "headline": "G20-top in Florida haalt Trumps grootse ambities niet, meldt Bloomberg",
+   "rubriek": "Buitenland",
+   "lead": "De G20-top in Florida dreigt de hoge verwachtingen van president Trump niet waar te maken. Hij wilde een historische bijeenkomst die zijn vastgoedimperium in de schijnwerpers zet.",
+   "body": "Terwijl wereldleiders naar Florida reizen, komt de lang geplande top van de Groep van 20 moeilijk van de grond. Trump mikte op een historisch evenement. Het moest zijn vastgoedimperium laten zien en het economische samenwerkingsforum van China in de Azië-Pacific-regio van vorige maand overtreffen.\n\nDie ambities blijken lastig te realiseren. De top wordt omschreven als een bijeenkomst die moeite heeft om aan de wensen van de Amerikaanse president te voldoen.\n\nOok over de uitkomst zijn er zorgen. Volgens de South China Morning Post dreigt het de eerste G20-top ooit te worden zonder gezamenlijke slotverklaring. China en landen uit het zogeheten Global South zouden zich niet naar de Verenigde Staten schikken.",
+   "published_at": "2026-12-13T20:15:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132207961640501604"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132207695771869220"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132224300182606246"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132308800896217125"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/6918507/pexels-photo-6918507.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "George Morina",
+    "credit_url": "https://www.pexels.com/@georgemorina",
+    "pexels_id": 6918507,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T03:19:48.212285+00:00"
   },
   {
    "id": "c14380",
@@ -1056,6 +1092,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-13T16:06:05.171852+00:00"
+  },
+  {
+   "id": "c14296",
+   "headline": "Amodei: AI is 'onvoorspelbaar' en sector moet zich zorgen maken",
+   "rubriek": "Tech",
+   "lead": "Anthropic-topman Dario Amodei waarschuwt dat AI een onvoorspelbare technologie is. Volgens hem onderschatten sommige leiders uit de chip- en softwarewereld dat, en moet de sector zich er diep zorgen over maken.",
+   "body": "Amodei zei dit in een interview met het CBS-programma 60 Minutes, dat zondagavond wordt uitgezonden. Het gaat om een opgenomen gesprek waarvan een voorproefje is gedeeld. \"Dit is een complexere en onvoorspelbaardere technologie\", zei hij. Hij probeert mensen uit de traditionele techwereld duidelijk te maken dat AI van een andere orde is.\n\nVolgens Amodei moeten techleiders als Jensen Huang van Nvidia en Mark Zuckerberg van Meta een houding van diepe bezorgdheid over veiligheid ontwikkelen. Ook moeten ze zich ervoor inzetten om dingen op de juiste manier te doen in de wereld van AI.\n\nAnthropic en andere AI-bedrijven staan de afgelopen maanden onder druk om veiligheidszorgen aan te pakken. Onderzoekers waarschuwen dat de technologie mogelijk catastrofale schade kan veroorzaken. Vorige week meldde Anthropic dat het zijn cyberbeveiliging heeft uitgebreid. Daarmee beperkt het bedrijf het gebruik van zijn Claude-modellen om breed gebruikte cryptografie in echte systemen te breken. Voor enkele modellen kwamen extra beveiligingen.\n\nOp 30 november publiceerde Amodei een essay met vijf principes die kunnen helpen bij toekomstige AI-wetgeving. Daarin staat onder meer dat alle commercieel uitgebrachte modellen een risicobeoordeling moeten krijgen. Ook pleit hij voor externe beoordelaars die binnen het bedrijf nagaan of veiligheidspraktijken en risicobeheersing toereikend zijn en werken zoals beschreven.\n\nOp de vraag of president Donald Trump de zorgen over AI-veiligheid volledig begrijpt, verwees Amodei naar een uitspraak van de president: \"super Intelligence is going to be really super.\" Amodei vond dat \"very right\" en voegde toe: \"Ik vind het een beetje te super.\"\n\nAnthropic heeft volgens Amodei geen modellen die het te gevaarlijk of te onvoorspelbaar vindt om uit te brengen. Het bedrijf blijft de risico's van steeds krachtigere AI-systemen beoordelen.",
+   "published_at": "2026-12-13T15:49:17+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132140812989276434"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132307097257656472"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14296.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html?taid=6b1ebe7d98e58d0001062c2a&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T03:19:57.802749+00:00"
   },
   {
    "id": "c14294",
@@ -17718,62 +17782,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-08T15:45:26.566855+00:00"
-  },
-  {
-   "id": "c10128",
-   "headline": "Kalshi en Wall Street bouwen sportindexen om risico's af te dekken",
-   "rubriek": "Economie",
-   "lead": "Voorspellingsplatform Kalshi en S&P Dow Jones Indices hebben hun eerste indices gelanceerd die op voorspellingsmarkten zijn gebaseerd. Ze volgen alle 30 NBA-teams. Wall Street ziet er een manier in om risico's af te dekken.",
-   "body": "Kalshi en S&P Dow Jones Indices hebben samen hun eerste indices op basis van voorspellingsmarkten op de markt gebracht. De indices volgen alle 30 teams uit de NBA, de Amerikaanse basketbalcompetitie.\n\nDe indices zijn gebouwd op realtimedata van zogeheten event contracts. Dat zijn contracten waarmee handelaren inzetten op de uitkomst van een gebeurtenis. De technische basis daarvoor komt van Databricks.\n\nKalshi en partijen op Wall Street stellen dat zulke sportindices helpen om risico's te beheren. Ze beweren dat hedgen, het afdekken van risico's, er met deze producten voor sportuitkomsten bij komt.\n\nDe bedrijven houden het niet bij basketbal. Ze willen uitbreiden naar andere takken van sport. Daarmee ontstaat volgens hen ruimte voor nieuwe financiële producten voor hedging en risicobeheer binnen voorspellingsmarkten.",
-   "published_at": "2026-12-08T14:55:16+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130315277199872027"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2130414618069897575"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10128.jpg",
-    "credit": "CoinDesk",
-    "credit_url": "https://x.com/CoinDesk/status/2130414618069897575",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-08T22:00:50.781801+00:00"
-  },
-  {
-   "id": "c10107",
-   "headline": "JA21 en SGP krijgen kritiek op wetsvoorstel tegen versterkte gebedsoproepen",
-   "rubriek": "Binnenland",
-   "lead": "Experts en betrokken organisaties zijn zeer kritisch over het wetsvoorstel van JA21 en SGP om versterkte gebedsoproepen te verbieden. Ze noemen het onder meer discriminatoir. Woensdag volgt een gesprek over de wet in de Tweede Kamer.",
-   "body": "De kritiek staat in stukken die experts en betrokkenen indienden voor dat gesprek. Het voorstel komt van Joost Eerdmans (JA21) en André Flach (SGP). Zij willen één landelijke lijn. Gemeenten kunnen nu al grenzen stellen aan geluidssterkte en duur van gebedsoproepen. Kerkklokken vallen volgens het tweetal buiten het verbod, omdat dat geluid niet versterkt is. Uitzonderingen voor bepaalde dagen of feesten moeten mogelijk blijven.\n\nEerder oordeelde de Raad van State al dat het verbod de vrijheid van godsdienst te zeer beperkt. Daarop pasten de indieners het voorstel aan, maar zij zetten het traject door.\n\nHoogleraar islamstudies Maurits Berger noemt de wet discriminatoir, racistisch en strijdig met grondwettelijke vrijheden. Volgens hem moet het voorstel zonder omhaal van tafel. Hij vindt het stuitend dat het serieus wordt behandeld. Paul van Sasse van IJsselt, bijzonder hoogleraar recht en religie, ziet geen noodzaak voor de wet. Hij spreekt van rechtsongelijkheid, omdat klokgelui versterkt mogelijk blijft, bijvoorbeeld met klankpanelen.\n\nDe Vereniging van Nederlandse Gemeenten (VNG) schrijft de Tweede Kamer dat een landelijk verbod niet nodig is. Gemeenten kunnen volgens de VNG nu al de duur, het geluidsniveau en de frequentie regelen. Omdat klokgelui buiten het verbod valt, raakt het voorstel vooral moskeeën. De VNG vindt het niet wenselijk om de vrijheid van godsdienst van een deel van de inwoners zo te beperken.\n\nHet Contactorgaan Moslims en Overheid (CMO) noemt het zorgelijk dat het verbod zich vooral op moslims richt, met het oog op godsdienstvrijheid, het discriminatieverbod en gelijke behandeling. Het CMO vraagt de Kamer het voorstel niet aan te nemen. Volgens het CMO klinken in tien gemeenten structureel versterkte gebedsoproepen. De organisatie ontvangt naar eigen zeggen slechts sporadisch signalen over klachten.\n\nFlach verdedigde het plan eerder. Volgens hem wil hij de islam gelijktrekken met andere religies. De islam is in zijn woorden de enige religie die gebruikmaakt van deze maas in de wet. Eerdmans sprak destijds van tientallen gemeenten die soms meermaals overlast ervaren. Volgens hem verhuizen mensen daardoor.\n\nIn Culemborg zorgde een versterkte gebedsoproep voor onrust onder bewoners. Het moskeebestuur verminderde de oproep na druk fors. De gemeente ziet daarom niets in een verbod, dat tot verdere polarisatie kan leiden. Duurzame oplossingen worden volgens de gemeente eerder gevonden in dialoog.",
-   "published_at": "2026-12-08T14:22:19+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130306986428285282"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2130355809288949952"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10107.jpg",
-    "credit": "De Telegraaf",
-    "credit_url": "https://www.telegraaf.nl/politiek/wetsvoorstel-ja21-en-sgp-gekraakt-verbod-op-versterkte-gebedsoproepen-zou-discriminatoir-zijn/165733875.html?utm_term=Autofeed&utm_medium=Social&utm_source=Twitter#Echobox=1796738849",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-08T17:50:59.204011+00:00"
   }
  ]
 }
