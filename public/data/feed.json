@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T04:18:13.330207+00:00",
+ "generated": "2026-12-14T04:33:26.393404+00:00",
  "news": [
   {
    "id": "c14543",
@@ -78,6 +78,25 @@
    ]
   },
   {
+   "id": "c14520",
+   "headline_nl": "Indiase luchtmacht helpt bij reddingswerk na explosie in kolenmijn West-Bengalen",
+   "summary_nl": "Na een explosie in een kolenmijn in West-Bengalen zijn naar schatting ruim 40 mijnwerkers ingesloten. De Indiase luchtmacht heeft zich bij de reddingsoperatie aangesloten.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "verified_at": "2026-12-14T04:33:26.393404+00:00",
+   "posted_at": "2026-12-14T01:40:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132289482497904818"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132326400250237370"
+    }
+   ]
+  },
+  {
    "id": "c14513",
    "headline_nl": "IndiGo schrapt vluchten na wereldwijde storing van Microsoft-diensten",
    "summary_nl": "De Indiase luchtvaartmaatschappij IndiGo heeft meerdere vluchten geannuleerd door een storing in de systemen. Die storing hangt samen met een wereldwijde uitval van Microsoft-diensten.",
@@ -143,6 +162,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132285703618789837"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132326789242339506"
     }
    ]
   },
@@ -3404,25 +3427,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2131658993034780885"
-    }
-   ]
-  },
-  {
-   "id": "c13589",
-   "headline_nl": "Britse economie stagneert nu autoverkopen minder steun geven; BoE weegt renteverhoging",
-   "summary_nl": "De Britse economie is stilgevallen nu de groei door autoverkopen wegvalt. De Bank of England overweegt daarom een renteverhoging.",
-   "rubriek": "Economie",
-   "score": 5.4,
-   "verified_at": "2026-12-12T04:22:43.739138+00:00",
-   "posted_at": "2026-12-12T03:33:01+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2131593138313830466"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131603732014022902"
     }
    ]
   },
