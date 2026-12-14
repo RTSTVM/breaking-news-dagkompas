@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-14T18:28:53.218956+00:00",
+ "generated": "2026-12-14T18:44:23.724298+00:00",
  "news": [
+  {
+   "id": "c15106",
+   "headline_nl": "Poetin bekritiseert EU-sancties op G20-top en bedankt Trump",
+   "summary_nl": "Tijdens de G20-top in Miami heeft Poetin de sancties van de EU tegen Rusland bekritiseerd, evenals het bredere gebruik van sancties wereldwijd. In zijn toespraak bedankte hij ook president Trump.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-14T18:44:23.724298+00:00",
+   "posted_at": "2026-12-14T18:26:47+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132542836931535211"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132545605075370058"
+    }
+   ]
+  },
+  {
+   "id": "c15102",
+   "headline_nl": "Italiaanse international Francesco Acerbi stopt direct met voetballen",
+   "summary_nl": "Verdediger Francesco Acerbi heeft per direct zijn profcarrière beëindigd. De Italiaan speelde onder meer voor Inter en is ook international geweest.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-12-14T18:44:23.724298+00:00",
+   "posted_at": "2026-12-14T18:13:37+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2132539521547772195"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132544888587612531"
+    }
+   ]
+  },
   {
    "id": "c15091",
    "headline_nl": "Universal benoemt Chelsey Sumney tot SVP Global Communications",
@@ -3350,44 +3388,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132130483689431101"
-    }
-   ]
-  },
-  {
-   "id": "c14251",
-   "headline_nl": "Burnham presenteert donderdag tienjarenplan, financiering blijft onzeker",
-   "summary_nl": "Het tienjarenplan van Andy Burnham wordt donderdag gepubliceerd. Premier en ministers zien het als middel tegen politieke onvrede, maar vragen over de financiering blijven bestaan.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-13T22:27:12.898881+00:00",
-   "posted_at": "2026-12-13T13:58:59+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2132113054284333290"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132236635508990221"
-    }
-   ]
-  },
-  {
-   "id": "c14257",
-   "headline_nl": "Ricardo Pepi scoort hattrick",
-   "summary_nl": "Spits Ricardo Pepi is trots op zijn hattrick. Het bericht geeft geen details over de wedstrijd.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-13T14:45:32.579360+00:00",
-   "posted_at": "2026-12-13T13:53:33+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132111688132411649"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132122289202192735"
     }
    ]
   }
