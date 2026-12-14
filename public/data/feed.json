@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:48:27.086792+00:00",
+ "generated": "2026-12-14T21:04:03.826583+00:00",
  "news": [
   {
    "id": "c15207",
@@ -453,6 +453,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132516151020179615"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132577009746452811"
     }
    ]
   },
@@ -1379,6 +1383,25 @@
    ]
   },
   {
+   "id": "c14691",
+   "headline_nl": "Eisenkot heeft eerste ontmoeting met Israëlische procureur-generaal",
+   "summary_nl": "Eisenkot heeft zijn eerste overleg gehad met de Israëlische procureur-generaal. Het gesprek vindt plaats in de context van het nieuwe beleid rond de oorlog en het onderzoek naar 7 oktober.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-14T21:04:03.826583+00:00",
+   "posted_at": "2026-12-14T08:40:23+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2132395265558778046"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132577638732472461"
+    }
+   ]
+  },
+  {
    "id": "c14687",
    "headline_nl": "Belgische premier Bart De Wever treedt af na mislukte begrotingsonderhandelingen",
    "summary_nl": "De Wever stapt op nadat de onderhandelingen over de begroting tussen de coalitiepartners zijn vastgelopen. Volgens een Belgische politicoloog is de ideologische kloof te groot geworden.",
@@ -1935,8 +1958,8 @@
   },
   {
    "id": "c14579",
-   "headline_nl": "VS en Vietnam willen maandag handelsakkoord ondertekenen",
-   "summary_nl": "De Verenigde Staten en Vietnam zijn van plan maandag een handelsakkoord te tekenen. Dat gebeurt enkele weken nadat Washington hogere heffingen tegen Vietnam dreigde in te voeren.",
+   "headline_nl": "VS en Vietnam ondertekenen handelsakkoord tijdens ceremonie met Tô Lâm",
+   "summary_nl": "President Trump heeft een bilaterale ondertekeningsceremonie gehouden met de Vietnamese leider Tô Lâm. Daarmee is het handelsakkoord tussen de VS en Vietnam formeel ondertekend.",
    "rubriek": "Economie",
    "score": 5.15,
    "verified_at": "2026-12-14T11:29:27.767515+00:00",
@@ -1949,6 +1972,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132431928523432300"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132578355174375577"
     }
    ]
   },
@@ -3377,29 +3404,6 @@
     {
      "name": "Tennis TV",
      "url": "https://x.com/TennisTV/status/2132164112620614076"
-    }
-   ]
-  },
-  {
-   "id": "c14309",
-   "headline_nl": "Live: teamsprint slot World Cup-weekend schaatsen in Stavanger",
-   "summary_nl": "Het laatste onderdeel van het World Cup-weekend in Stavanger, de teamsprint, is aan de gang. Het onderdeel is live te volgen.",
-   "rubriek": "Sport",
-   "score": 4.6,
-   "verified_at": "2026-12-13T17:03:57.052068+00:00",
-   "posted_at": "2026-12-13T16:02:38+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132144170005381480"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2132154041950150974"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132158641675403342"
     }
    ]
   }
