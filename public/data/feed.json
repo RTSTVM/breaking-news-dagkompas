@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-14T06:20:17.217258+00:00",
+ "generated": "2026-12-14T06:35:52.718919+00:00",
  "news": [
+  {
+   "id": "c14608",
+   "headline_nl": "Wereldwijde storing bij Meta treft Instagram, Facebook en WhatsApp",
+   "summary_nl": "Gebruikers van Meta-diensten in Azië, Europa en de VS kunnen door een storing niet verversen, berichten plaatsen of berichten versturen. Het gaat om tienduizenden gebruikers.",
+   "rubriek": "Tech",
+   "score": 6.85,
+   "verified_at": "2026-12-14T06:35:52.718919+00:00",
+   "posted_at": "2026-12-14T06:20:02+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132362248941146240"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132359945009918055"
+    }
+   ]
+  },
   {
    "id": "c14577",
    "headline_nl": "Japans parlement keurt tweejarige btw-verlaging op voedsel goed",
@@ -17,6 +36,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2132342693997298172"
+    }
+   ]
+  },
+  {
+   "id": "c14560",
+   "headline_nl": "Japanse zakenman keert terug uit China na celstraf wegens spionage",
+   "summary_nl": "Een Japanse zakenman is teruggekeerd naar Japan nadat hij zijn straf in China heeft uitgezeten voor spionage. Kyodo News meldt het bericht.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-14T06:35:52.718919+00:00",
+   "posted_at": "2026-12-14T04:01:44+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2132325138268045585"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132358688086085918"
     }
    ]
   },
@@ -74,6 +112,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132324712969633815"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132362206310281370"
     }
    ]
   },
@@ -3438,60 +3480,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2131664347596198121"
-    }
-   ]
-  },
-  {
-   "id": "c13624",
-   "headline_nl": "Concert Azealia Banks in New York geannuleerd na ophef over uitlatingen over Jacky Liang",
-   "summary_nl": "Het optreden van Azealia Banks in Sony Hall is geannuleerd nadat bijna dertig New Yorkse functionarissen haar uitspraken over de vermoorde chef Jacky Liang veroordeelden. Liang overleed op 4 december aan verwondingen na een aanval in Brooklyn.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-12T15:06:12.400558+00:00",
-   "posted_at": "2026-12-12T06:07:58+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131632131390816516"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131764422687506807"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131819045930369038"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2131817815887753463"
-    }
-   ]
-  },
-  {
-   "id": "c13615",
-   "headline_nl": "Iran breidt aanvallen uit om olie-export uit Golf te verstoren; tankers geraakt in Hormuz",
-   "summary_nl": "Iran heeft zijn aanvallen uitgebreid om de olie-export uit het Golfgebied te belemmeren, zo meldt de Financial Times. Eerder raakte al een tanker in de Straat van Hormuz.",
-   "rubriek": "Buitenland",
-   "score": 7.4,
-   "verified_at": "2026-12-12T14:35:28.492110+00:00",
-   "posted_at": "2026-12-12T05:31:13+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131622880706216167"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131755606574805091"
-    },
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/TheStudyofWar/status/2131854616396509642"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132000094211764245"
     }
    ]
   }
