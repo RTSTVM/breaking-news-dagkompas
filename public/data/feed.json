@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-14T01:15:21.226764+00:00",
+ "generated": "2026-12-14T01:30:34.260383+00:00",
  "news": [
+  {
+   "id": "c14497",
+   "headline_nl": "Costa ontmoet Xi op G20-top en vraagt tastbare resultaten in EU-Chinese handel",
+   "summary_nl": "Europees Raadsvoorzitter António Costa sprak op de marge van de G20-top met de Chinese president Xi Jinping. Hij roept op tot concrete resultaten op het gebied van markttoegang en een gelijk speelveld.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-14T01:30:34.260383+00:00",
+   "posted_at": "2026-12-14T00:25:24+00:00",
+   "sources": [
+    {
+     "name": "António Costa",
+     "url": "https://x.com/eucopresident/status/2132270696151535931"
+    },
+    {
+     "name": "António Costa",
+     "url": "https://x.com/eucopresident/status/2132274053906075692"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132285703618789837"
+    }
+   ]
+  },
   {
    "id": "c14486",
    "headline_nl": "Japans bedrijfsvertrouwen op hoogste niveau sinds 1991",
@@ -21,6 +44,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2132274624276701675"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2132285336323846527"
     }
    ]
   },
@@ -44,6 +71,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132271357467467848"
+    }
+   ]
+  },
+  {
+   "id": "c14472",
+   "headline_nl": "Crewlid van Broadway-musical Book of Mormon overleden aan hartaanval",
+   "summary_nl": "Een crewlid van de Broadway-productie van Book of Mormon is overleden aan een hartaanval, vlak voor de zaterdagmatinee. Deadline meldt het bericht.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-14T01:30:34.260383+00:00",
+   "posted_at": "2026-12-13T22:45:38+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132245591447281924"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132284679201992759"
     }
    ]
   },
