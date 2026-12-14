@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-14T08:54:35.720636+00:00",
+ "generated": "2026-12-14T09:10:03.346981+00:00",
  "news": [
+  {
+   "id": "c14679",
+   "headline_nl": "Twee nachten op rij explosies bij vrouwenopvang in Zoetermeer",
+   "summary_nl": "Bij een vrouwenopvang in Zoetermeer zijn twee nachten achter elkaar explosies geweest. Het is nog onduidelijk wat de oorzaak is en of er gewonden zijn gevallen.",
+   "rubriek": "Binnenland",
+   "score": 5.05,
+   "verified_at": "2026-12-14T09:10:03.346981+00:00",
+   "posted_at": "2026-12-14T08:15:59+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132389123696583009"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2132396980118667366"
+    }
+   ]
+  },
   {
    "id": "c14627",
    "headline_nl": "Groot-Brittannië: 'bijna zeker' dat Rusland achter cyberaanval op energiesector zit",
@@ -186,6 +205,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2132386633253105829"
+    }
+   ]
+  },
+  {
+   "id": "c14549",
+   "headline_nl": "Japanse politie kampt met tekort aan tolken terwijl de vraag groeit",
+   "summary_nl": "Japanse politiekorpsen hebben moeite om voldoende tolken in te schakelen, terwijl het aantal buitenlanders in het land toeneemt. Het probleem groeit mee met de vraag naar begeleiding bij onderzoeken en aanhoudingen.",
+   "rubriek": "Buitenland",
+   "score": 4.75,
+   "verified_at": "2026-12-14T09:10:03.346981+00:00",
+   "posted_at": "2026-12-14T03:28:42+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2132316823890907399"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132396974334951775"
     }
    ]
   },
@@ -1821,8 +1859,8 @@
   },
   {
    "id": "c14215",
-   "headline_nl": "Israël gaat onderzoek doen naar aanslagen van 7 oktober, Eisenkot geeft groen licht",
-   "summary_nl": "De regering-Eisenkot geeft toestemming voor een onderzoek naar de aanslagen van 7 oktober 2023. Eerder was de vraag naar een onderzoek politiek gevoelig.",
+   "headline_nl": "Israël start onderzoek naar 7 oktober; Eisenkot: onderzoek gaat terug tot 2014",
+   "summary_nl": "Eisenkot zegt dat het onderzoek naar de aanslagen van 7 oktober ook fouten van vóór 2014 zal onderzoeken, inclusief de periode waarin hij zelf IDF-chef was. Het onderzoek is daarmee breder opgezet dan eerder gemeld.",
    "rubriek": "Buitenland",
    "score": 5.2,
    "verified_at": "2026-12-13T13:28:50.747202+00:00",
@@ -3482,56 +3520,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2131739169923928348"
-    }
-   ]
-  },
-  {
-   "id": "c13708",
-   "headline_nl": "Puigdemont na negen jaar terug in Spanje",
-   "summary_nl": "Catalaans separatistenleider Carles Puigdemont is na negen jaar in ballingschap teruggekeerd naar Spanje. Het arrestatiebevel tegen hem is ingetrokken.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-12T11:15:29.171173+00:00",
-   "posted_at": "2026-12-12T10:08:41+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2131692710096449904"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131705996825202781"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131720573411541339"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2131729802721644756"
-    }
-   ]
-  },
-  {
-   "id": "c13714",
-   "headline_nl": "A2 bij Abcoude: auto staat weer droog, file loopt op naar 12 km",
-   "summary_nl": "De auto die bij Abcoude in het water lag, staat weer op het droge, maar de toerit richting Utrecht is nog niet open. De file op de A2 is inmiddels opgelopen tot 12 kilometer.",
-   "rubriek": "Binnenland",
-   "score": 4.9,
-   "verified_at": "2026-12-12T14:04:39.002562+00:00",
-   "posted_at": "2026-12-12T10:04:39+00:00",
-   "sources": [
-    {
-     "name": "Rijkswaterstaat Verkeersinformatie",
-     "url": "https://x.com/RWSverkeersinfo/status/2131691693552337174"
-    },
-    {
-     "name": "Rijkswaterstaat Verkeersinformatie",
-     "url": "https://x.com/RWSverkeersinfo/status/2131704314406076742"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131747409134854653"
     }
    ]
   }
