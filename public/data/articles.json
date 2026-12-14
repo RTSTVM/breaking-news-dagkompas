@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:45:03.850627+00:00",
+ "generated": "2026-12-14T19:50:24.532408+00:00",
  "articles": [
   {
    "id": "c15152",
@@ -28,6 +28,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T19:34:36.398787+00:00"
+  },
+  {
+   "id": "c15139",
+   "headline": "OpenAI presenteert Skydive, systeem om een Mac volledig met stem te bedienen",
+   "rubriek": "Tech",
+   "lead": "OpenAI heeft Skydive gelanceerd, een functie in de desktopapp van ChatGPT waarmee gebruikers hun computer met hun stem bedienen. Dat moet op het tempo van een mens of sneller.",
+   "body": "Skydive is vanaf vandaag beschikbaar. De functie laat de modellen van OpenAI digitale taken uitvoeren op commando van de gebruiker. Volgens het bedrijf werkt Skydive zeventien keer sneller dan de bestaande spraakfunctie van ChatGPT. Topman Sam Altman noemt het de volgende invoermethode na multi-touch.\n\nOpenAI-onderzoeker Hanson Wang zegt dat Skydive in de snelste stand 300 keer per minuut kan klikken. Dat is ongeveer 26 keer zo snel als het Terra-model in ChatGPT. Drie ingenieurs lieten het systeem maandag in een livedemo aan het werk zien. Ze gooiden opdrachten naar het model, dat een getallenspel speelde, een e-mail schreef en een visueel diagram maakte van hun uitleg over het product.\n\nOpenAI bood al producten voor computerbesturing door AI en voor spraak. Skydive combineert die met weinig vertraging en met een veiligheidssysteem dat het tempo bijhoudt. Daarvoor is een krachtig model nodig, zoals Astra, plus investeringen in de infrastructuur. Ryan Hileman, die aan product en techniek van Skydive werkt, zegt dat model, netwerk en app alle drie razendsnel moeten zijn. Is één onderdeel traag, dan vertraagt het hele systeem.\n\nSkydive is alleen beschikbaar voor Pro-gebruikers en verbruikt veel rekenkracht. Ari Weinstein, hoofd van het team voor frontier interfaces, noemt de functie nogal rekenintensief. Wie het abonnement van 100 dollar per maand heeft, kan Skydive 5 uur per week gebruiken voordat het tegoed op is. Bij het abonnement van 500 dollar per maand is dat 25 uur per week.\n\nVoor het systeem is een nieuw veiligheidsmodel gebouwd, omdat de interactie in realtime verloopt. De aanpak per opdracht die OpenAI bij andere toepassingen gebruikt, werkt hier niet. Een OpenAI-veiligheidsingenieur, alleen bekend als Tomer, legt uit dat het in twee stappen gaat. Eerst kijkt een sonde naar de interne activiteit van het model en signaleert mogelijk afwijkend gedrag. Een tweede redeneersysteem beoordeelt dat daarna. Het team maakte de sonde groter dan gebruikelijk en bracht de nauwkeurigheid omhoog, zonder dat die zijn realtime werking verloor. Ook de tweede stap is zo snel mogelijk gemaakt, zodat gebruikers niet lang hoeven te wachten bij bijvoorbeeld een betaling.\n\nVoor Hileman is er ook een persoonlijke kant. Hij heeft een aandoening die hevige pijn in zijn handen veroorzaakt, wat hem naar toegankelijke computertoepassingen dreef. OpenAI deelde een video van Danny Kurtzman en Steve Way, de acteurs en schrijvers achter de film The Good Bad Things uit 2024, die is gebaseerd op hun eigen ervaringen met spierdystrofie. Kurtzman bedient daarin videobewerkingssoftware met zijn stem en noemt dat een gift. Hileman: \"Ik denk dat we een compleet nieuw tijdperk ingaan waarin we sneller zijn dan toetsenbord en muis.\"",
+   "published_at": "2026-12-14T19:08:07+00:00",
+   "sources": [
+    {
+     "name": "Mark Gurman",
+     "url": "https://x.com/markgurman/status/2132553237920162272"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132554985346945036"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2132561030869897454"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15139.png",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T19:50:24.520661+00:00"
   },
   {
    "id": "c15106",
@@ -17662,34 +17694,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-09T13:46:12.619299+00:00"
-  },
-  {
-   "id": "c11070",
-   "headline": "ASML waarschuwt voor gevolgen van strengere VS-exportregels voor chipapparatuur",
-   "rubriek": "Tech",
-   "lead": "ASML waarschuwt dat de Amerikaanse plannen om de verkoop van chipapparatuur aan China aan banden te leggen bredere gevolgen krijgen. Het bedrijf is de meest waardevolle onderneming van Europa.",
-   "body": "De Amerikaanse overheid wil de verkoop van apparatuur voor het maken van chips aan China harder aanpakken. ASML stelt dat die inspanningen verder reiken dan alleen de handel met China. Het bedrijf spreekt van bredere neveneffecten.\n\nASML is de meest waardevolle onderneming van Europa. De waarschuwing komt daarom van een bedrijf dat zelf midden in de discussie over exportbeperkingen staat.\n\nOver de inhoud van het Amerikaanse beleid zegt ASML dat het volgens het bedrijf nooit alleen gaat om geavanceerde technologie en geavanceerde toepassingen.",
-   "published_at": "2026-12-09T13:10:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130651208096371120"
-    },
-    {
-     "name": "Roel Schreinemachers",
-     "url": "https://x.com/RoelSchrein/status/2130661429061578850"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/28752150/pexels-photo-28752150.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Connor Lucock",
-    "credit_url": "https://www.pexels.com/@connor-lucock-259838",
-    "pexels_id": 28752150,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-09T14:17:29.596605+00:00"
   }
  ]
 }

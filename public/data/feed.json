@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-14T19:31:15.402450+00:00",
+ "generated": "2026-12-14T19:46:40.137980+00:00",
  "news": [
   {
    "id": "c15152",
-   "headline_nl": "WK darten: Kim Huybrechts speelt vanavond eerste ronde tegen Haruki Muramatsu",
-   "summary_nl": "Belg Kim Huybrechts opent vanavond de avond op het WK darten met een eerste-rondeduel tegen Haruki Muramatsu. Oud-wereldkampioenen Michael Smith en Rob Cross zijn ook die avond in actie.",
+   "headline_nl": "Muramatsu leidt Huybrechts 2-0 in eerste ronde WK darten",
+   "summary_nl": "Haruki Muramatsu heeft in de eerste ronde van het WK darten de openingsset gewonnen en leidt nu met 2-0 van Kim Huybrechts. Hij won zes legs op rij.",
    "rubriek": "Sport",
    "score": 5.25,
    "verified_at": "2026-12-14T19:31:15.402450+00:00",
@@ -17,6 +17,37 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2132554968909459856"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2132561964807201119"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2132559316582285476"
+    }
+   ]
+  },
+  {
+   "id": "c15139",
+   "headline_nl": "OpenAI presenteert Skydive, systeem om een Mac volledig met stem te bedienen",
+   "summary_nl": "OpenAI lanceert Skydive, dat een Mac op menselijke of hogere snelheid met de stem kan besturen. Sam Altman noemt het de volgende invoermethode na multi-touch.",
+   "rubriek": "Tech",
+   "score": 5.35,
+   "verified_at": "2026-12-14T19:46:40.137980+00:00",
+   "posted_at": "2026-12-14T19:08:07+00:00",
+   "sources": [
+    {
+     "name": "Mark Gurman",
+     "url": "https://x.com/markgurman/status/2132553237920162272"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132554985346945036"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2132561030869897454"
     }
    ]
   },
@@ -521,6 +552,10 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/CoinDesk/status/2132517220504793405"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132560569165087202"
     }
    ]
   },
@@ -540,6 +575,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132524413622812985"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132561730081333441"
     }
    ]
   },
@@ -3353,29 +3392,6 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2132158971259805760"
-    }
-   ]
-  },
-  {
-   "id": "c14289",
-   "headline_nl": "Willem II en ADO Den Haag spelen 0-0 in degradatiekraker",
-   "summary_nl": "Willem II en ADO Den Haag hebben in de Eredivisie gelijkgespeeld zonder doelpunten. Spitsen Devin Haen en Yannick Eduardo kwamen niet tot scoren in de belangrijke wedstrijd.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-13T15:47:11.192049+00:00",
-   "posted_at": "2026-12-13T15:31:44+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132138134984933726"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132136397377015938"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132156070298849432"
     }
    ]
   }
