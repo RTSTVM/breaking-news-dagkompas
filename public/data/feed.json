@@ -1,10 +1,29 @@
 {
- "generated": "2026-12-14T19:46:40.137980+00:00",
+ "generated": "2026-12-14T20:02:14.371491+00:00",
  "news": [
   {
+   "id": "c15176",
+   "headline_nl": "Finse thriller 'Mystery Of The Autumn Killer' wint prijs op Les Arcs-festival",
+   "summary_nl": "Het Finse thrillerproject 'Mystery Of The Autumn Killer' van Mikko Myllylahti won de belangrijkste ontwikkelingsprijs in het Industry Village van het filmfestival Les Arcs. Het verhaal volgt een dichter, een uitgever en een rechercheur.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-14T20:02:14.371491+00:00",
+   "posted_at": "2026-12-14T20:00:00+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132566359498424746"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/Screendaily/status/2132566294457397364"
+    }
+   ]
+  },
+  {
    "id": "c15152",
-   "headline_nl": "Muramatsu leidt Huybrechts 2-0 in eerste ronde WK darten",
-   "summary_nl": "Haruki Muramatsu heeft in de eerste ronde van het WK darten de openingsset gewonnen en leidt nu met 2-0 van Kim Huybrechts. Hij won zes legs op rij.",
+   "headline_nl": "Muramatsu wint 3-0 van Huybrechts in eerste ronde WK darten",
+   "summary_nl": "De Japanner Haruki Muramatsu heeft de Belg Kim Huybrechts met 3-0 verslagen in de eerste ronde van het WK darten. Het is Muramatsu's eerste overwinning op het podium van Alexandra Palace.",
    "rubriek": "Sport",
    "score": 5.25,
    "verified_at": "2026-12-14T19:31:15.402450+00:00",
@@ -48,6 +67,33 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2132561030869897454"
+    }
+   ]
+  },
+  {
+   "id": "c15113",
+   "headline_nl": "Apple stelt AI-functies Siri Recap en Live Rewind voor Apple Watch onbepaald uit",
+   "summary_nl": "Apple stelt de AI-functies Siri Recap en Live Rewind voor de Apple Watch onbepaald uit na privacyrumoer. De functies stonden gepland voor de watchOS 27.3-update en blijven in beta zonder nieuwe releasedatum.",
+   "rubriek": "Tech",
+   "score": 4.0,
+   "verified_at": "2026-12-14T20:02:14.371491+00:00",
+   "posted_at": "2026-12-14T18:34:49+00:00",
+   "sources": [
+    {
+     "name": "Mark Gurman",
+     "url": "https://x.com/markgurman/status/2132544858003058984"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132553724904046742"
+    },
+    {
+     "name": "Mark Gurman",
+     "url": "https://x.com/markgurman/status/2132552999721406937"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132564796490789211"
     }
    ]
   },
@@ -3350,48 +3396,6 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2132145038335631415"
-    }
-   ]
-  },
-  {
-   "id": "c14296",
-   "headline_nl": "Amodei: AI is 'onvoorspelbaar' en sector moet zich zorgen maken",
-   "summary_nl": "Anthropic-topman Dario Amodei noemt AI-technologie onvoorspelbaar en stelt dat leiders in de sector zich er diep zorgen over moeten maken. Hij uitte deze zorgen in een interview met CNBC.",
-   "rubriek": "Tech",
-   "score": 3.55,
-   "verified_at": "2026-12-14T03:17:05.769614+00:00",
-   "posted_at": "2026-12-13T15:49:17+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132140812989276434"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132307097257656472"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132342084413575208"
-    }
-   ]
-  },
-  {
-   "id": "c14294",
-   "headline_nl": "EU-buitenlandchef bezoekt deze week Israël",
-   "summary_nl": "De hoogste diplomaat van de EU komt deze week naar Israël, ondanks dat de Israëlische regering haar boycotte. Het bezoek volgt op een periode van gespannen betrekkingen tussen Brussel en Jeruzalem.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-13T17:19:22.639334+00:00",
-   "posted_at": "2026-12-13T15:45:04+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132139749800358063"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2132158971259805760"
     }
    ]
   }
