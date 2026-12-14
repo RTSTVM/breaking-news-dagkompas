@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-14T09:21:02.226437+00:00",
+ "generated": "2026-12-14T10:02:18.470660+00:00",
  "videos": [
+  {
+   "date": "2026-12-14",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c14727",
+   "headline_nl": "Fred Vasseur stapt op als teambaas van Ferrari na vier jaar",
+   "rubriek": "Sport",
+   "duration_s": 39,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_4_100210.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_4_100210.jpg",
+   "produced_at": "2026-12-14T10:02:18.470563+00:00"
+  },
+  {
+   "date": "2026-12-14",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c14687",
+   "headline_nl": "Belgische premier Bart De Wever treedt af na mislukte begrotingsonderhandelingen",
+   "rubriek": "Buitenland",
+   "duration_s": 29,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_3_095739.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_3_095739.jpg",
+   "produced_at": "2026-12-14T09:57:45.876443+00:00"
+  },
   {
    "date": "2026-12-14",
    "position": 2,
@@ -696,30 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_4_091431.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_4_091431.jpg",
    "produced_at": "2026-12-02T09:14:36.667536+00:00"
-  },
-  {
-   "date": "2026-12-02",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c6034",
-   "headline_nl": "Amerikaans Huis keurt wet voor meer Epstein-dossiers goed, klap voor Trump",
-   "rubriek": "Buitenland",
-   "duration_s": 32,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_3_075015.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_3_075015.jpg",
-   "produced_at": "2026-12-02T07:50:21.673986+00:00"
-  },
-  {
-   "date": "2026-12-02",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c6028",
-   "headline_nl": "Warren Buffett overleden op 96-jarige leeftijd",
-   "rubriek": "Economie",
-   "duration_s": 34,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_2_021226.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_2_021226.jpg",
-   "produced_at": "2026-12-02T02:12:32.767236+00:00"
   }
  ],
  "show": {

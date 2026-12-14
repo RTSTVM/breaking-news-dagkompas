@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:57:04.333803+00:00",
+ "generated": "2026-12-14T10:02:36.807832+00:00",
  "articles": [
   {
    "id": "c14727",
@@ -81,7 +81,11 @@
     "pexels_id": 39382019,
     "origin": "pexels"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_3_095739.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_3_095739.jpg",
+    "duration_s": 29
+   },
    "version": 2,
    "written_at": "2026-12-14T09:46:18.281412+00:00"
   },
@@ -114,6 +118,34 @@
    "written_at": "2026-12-14T09:14:58.072308+00:00"
   },
   {
+   "id": "c14678",
+   "headline": "Britse toezichthouder blokkeert overname van Netomnia door Nexfibre",
+   "rubriek": "Economie",
+   "lead": "De Britse mededingingstoezichthouder blokkeert de overname van glasvezelbedrijf Netomnia door Nexfibre. De deal had een waarde van 2 miljard pond.",
+   "body": "De Britse toezichthouder heeft de voorgenomen overname van Netomnia door Nexfibre tegengehouden. Het gaat om een deal van 2 miljard pond, omgerekend een bedrag van ruim 2 miljard euro.\n\nHet besluit is een tegenslag voor de fusie van de twee breedbandbedrijven. Netomnia is actief in glasvezel, Nexfibre wilde het bedrijf overnemen.",
+   "published_at": "2026-12-14T08:10:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132387628041310632"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132410524797178048"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/4864249/pexels-photo-4864249.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Brett Sayles",
+    "credit_url": "https://www.pexels.com/@brett-sayles",
+    "pexels_id": 4864249,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T10:02:16.555384+00:00"
+  },
+  {
    "id": "c14661",
    "headline": "Indiase rechtbank wijst bezwaar Volkswagen tegen belastingaanslag van 1,2 miljard dollar af",
    "rubriek": "Economie",
@@ -142,6 +174,34 @@
    "written_at": "2026-12-14T09:30:37.456213+00:00"
   },
   {
+   "id": "c14641",
+   "headline": "Nederlandse activisten van Gazavloot doen aangifte van marteling door Israël",
+   "rubriek": "Buitenland",
+   "lead": "Zeven Nederlanders die meevoeren met de Global Sumud Flotilla hebben bij het Openbaar Ministerie aangifte gedaan tegen Israël. Ze beschuldigen Israëlische militairen van onder meer vrijheidsberoving en marteling.",
+   "body": "Volgens de Nederlandse tak van de organisatie, die een persbericht uitbracht, gaat het om aangiftes van vrijheidsberoving en marteling. Daarnaast zijn er aangiftes van aanranding en verkrachting. De aangifte richt zich ook tegen politieke en bestuurlijke leiders in Israël, onder wie oud-minister van Nationale Veiligheid Itamar Ben-Gvir. Hij plaatste op X een video waarin tientallen mensen met gebonden handen op de grond knielen.\n\nIn mei probeerden 422 opvarenden met een konvooi hulpgoederen de Israëlische blokkade van Gaza te doorbreken. Het Israëlische leger onderschepte de schepen in internationale wateren. Onder de opvarenden zaten meerdere Nederlanders. Een deel van de activisten werd enkele dagen in Israël vastgehouden en daarna het land uitgezet. Op sociale media gingen beelden rond waarop te zien is hoe activisten werden vernederd.\n\nDe Nederlanders zeggen onder meer te zijn geschopt, geslagen en met de dood te zijn bedreigd. Ze kregen te maken met extreme hitte en kou en met gebrek aan water en voedsel. Een van hen zou meerdere ribben hebben gebroken. Meerdere deelnemers zouden zenuwschade hebben opgelopen door te strakke handboeien. Volgens de organisatie moesten drie van hen na hun vrijlating aan een infuus wegens uitdroging. Ze zouden ook urenlang in pijnlijke posities hebben moeten zitten. De deelnemers hebben nog altijd last van letsel en trauma, schrijft de organisatie.\n\nPakt het Openbaar Ministerie de aangifte op, dan volgt een strafrechtelijk onderzoek. In onder meer Italië, Spanje, Polen en Frankrijk zijn al eerder strafrechtelijke onderzoeken gestart naar het vermeende misbruik van hun staatsburgers.",
+   "published_at": "2026-12-14T07:07:58+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132372004250476671"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132407791977398429"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14641.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/binnenland/6419778/nederlandse-activisten-van-gazavloot-doen-aangifte-van-marteling-door-israel.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T10:02:30.146822+00:00"
+  },
+  {
    "id": "c14627",
    "headline": "Rusland vermoedelijk achter cyberaanval op Britse energiesector in juni, zegt premier",
    "rubriek": "Buitenland",
@@ -168,6 +228,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T07:26:52.575852+00:00"
+  },
+  {
+   "id": "c14630",
+   "headline": "Politie arresteert betogers die snelweg in Tel Aviv blokkeerden",
+   "rubriek": "Buitenland",
+   "lead": "Israëlische politie heeft zaterdagavond betogers opgepakt die de belangrijkste snelweg van Tel Aviv blokkeerden. Ze protesteerden tegen de nieuwe regering van premier Gadi Eisenkot.",
+   "body": "Duizenden rechtse betogers sloten de snelweg af en kwamen oog in oog te staan met de oproerpolitie. Onder hen waren leden van de voormalige regering van Benjamin Netanyahu, die net hun post kwijt zijn.\n\nNetanyahu had eerder een \"meedogenloze strijd\" beloofd om zijn opvolger ten val te brengen. Eisenkot staat volgens de berichten meer in het politieke midden dan zijn voorganger.\n\nDe politie pakte mensen op die de weg bleven blokkeren. Hoeveel betogers zijn aangehouden, is niet gemeld.",
+   "published_at": "2026-12-14T07:00:44+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132370183943500094"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132410736400097767"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/6326493/pexels-photo-6326493.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Sunan Kasurjaga",
+    "credit_url": "https://www.pexels.com/@sunan-kasurjaga-3881692",
+    "pexels_id": 6326493,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T10:02:36.796955+00:00"
   },
   {
    "id": "c14617",
@@ -17660,96 +17748,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-08T22:17:08.063251+00:00"
-  },
-  {
-   "id": "c10434",
-   "headline": "Man United leidt bij Aston Villa 1-0 na treffer van Mount",
-   "rubriek": "Sport",
-   "lead": "Manchester United gaat bij Aston Villa op voorsprong. Mount maakt op Villa Park de 1-0 na een pass van Zirkzee.",
-   "body": "Mount rondde de aanval af met een schot vanaf de rand van het strafschopgebied. Hij liep door op een pass van Zirkzee en schoot de bal in de onderste hoek.\n\nEerder in de wedstrijd was United al dichtbij. Na een uitstekende steekpass terug van Zirkzee kreeg Bruno Fernandes een schietkans, maar de keeper hield zijn schot tegen.\n\nOok de tegenstander kwam gevaarlijk opzetten. Nusa trof de lat nadat Shaw een tackle had ingezet om de situatie te redden en Mazraoui direct daarna de bal verspeelde.\n\nVlak voor de treffer van Mount stond Zirkzee oog in oog met een kans bij de verre paal. Hij probeerde de bal terug te leggen op Cunha in plaats van zelf te scoren. Het was buitenspel.",
-   "published_at": "2026-12-08T20:26:16+00:00",
-   "sources": [
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2130400840657912025"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2130400665537278172"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2130400560515891651"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2130399292955476178"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10434.jpg",
-    "credit": "BBC Sport",
-    "credit_url": "https://x.com/BBCSport/status/2130401496852578656",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-08T20:48:16.924686+00:00"
-  },
-  {
-   "id": "c10419",
-   "headline": "Johnson twijfelt aan Nvidia-topman Huang: 'Er zijn nog vragen te beantwoorden'",
-   "rubriek": "Tech",
-   "lead": "Speaker Mike Johnson maakt zich zorgen om de nationale veiligheid na het verhoor van Nvidia-topman Jensen Huang in het Congres. Volgens Johnson zijn er nog vragen die beantwoord moeten worden.",
-   "body": "Johnson reageerde op de vraag of Huang het land mogelijk in gevaar heeft gebracht, op basis van zijn verklaring van vorige week. Hij zei blij te zijn dat Huang terugkomt voor een vervolg. 'We maken ons grote zorgen met het oog op de nationale veiligheid', aldus Johnson.\n\nHij erkende dat een deel van wat rondgaat op giswerk berust. 'Ik weet niet of alles al bewezen is, maar we horen dingen die ons grote zorgen baren.'\n\nJohnson noemde als zorg dat Nvidia-chips in handen zijn gekomen van 'de verkeerde mensen binnen de CCP', de Chinese Communistische Partij. 'Dat is een bedreiging voor iedereen', zei hij.\n\nOp de vraag of Huang verantwoordelijk moet worden gehouden, antwoordde Johnson dat eerst duidelijk moet worden wie verantwoordelijk is, als het inderdaad is gebeurd. Er moet volgens hem nog veel boven water komen.\n\nHuang krijgt inmiddels met meerdere onderzoeken te maken. Die komen van het Congres, federale instanties, twee staten en zijn eigen raad van bestuur.",
-   "published_at": "2026-12-08T20:23:24+00:00",
-   "sources": [
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2130397854766088397"
-    },
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2130494078584545300"
-    },
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2130667556033749504"
-    }
-   ],
-   "image": null,
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-09T14:33:55.566273+00:00"
-  },
-  {
-   "id": "c10425",
-   "headline": "Britse Lagerhuis keurt 3 miljard pond voor eerste fase Westminster-restauratie goed",
-   "rubriek": "Buitenland",
-   "lead": "Het Britse Lagerhuis heeft de eerste fase van de restauratie van het Westminster-complex goedgekeurd. Voor die fase is 3 miljard pond uitgetrokken.",
-   "body": "Parlementsleden stemden in met een plan van 3 miljard pond voor de eerste stap in de renovatie van het parlementsgebouw in Westminster. Het gebouw heeft ingrijpend onderhoud nodig.\n\nDe renovatie is al lang uitgesteld. Het hele project kan tientallen jaren duren en komt uit op bijna 40 miljard pond, omgerekend circa 52 miljard dollar.",
-   "published_at": "2026-12-08T20:09:28+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2130394351897309187"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130438537803665869"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/34328899/pexels-photo-34328899.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Tarik Deliomerovic",
-    "credit_url": "https://www.pexels.com/@tarik-deliomerovic-493485709",
-    "pexels_id": 34328899,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-08T23:18:33.663342+00:00"
   }
  ]
 }
