@@ -97,6 +97,29 @@
      "posted_at": "2026-12-14T09:19:52+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c14630",
+   "headline_nl": "Politie arresteert betogers die snelweg in Tel Aviv blokkeerden",
+   "summary_nl": "Israëlische politie heeft mensen opgepakt die de belangrijkste snelweg van Tel Aviv blokkeerden. Eerder waren duizenden rechtse betogers op de weg gegaan na een oproep van Netanyahu.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "chosen_at": "2026-12-14T09:56:41.081243+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132370183943500094",
+     "posted_at": "2026-12-14T07:00:44+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132410736400097767",
+     "posted_at": "2026-12-14T09:41:52+00:00"
+    }
+   ]
   }
  ]
 }
