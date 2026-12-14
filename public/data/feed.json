@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-14T04:03:02.463222+00:00",
+ "generated": "2026-12-14T04:18:13.330207+00:00",
  "news": [
+  {
+   "id": "c14543",
+   "headline_nl": "Woolworths: cyberaanval kost miljoenen aan omzet na offline halen van website en app",
+   "summary_nl": "De Australische supermarktketen Woolworths zegt dat een opvallende cyberaanval miljoenen dollars aan verkopen heeft gekost. Het bedrijf moest zijn website en app tijdelijk offline halen.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-14T04:18:13.330207+00:00",
+   "posted_at": "2026-12-14T03:02:06+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2132310133052957020"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132322197242834973"
+    }
+   ]
+  },
   {
    "id": "c14529",
    "headline_nl": "Ontwerpfix GE9X-motor voor 777X faalt validatietest; programma verder vertraagd",
@@ -17,6 +36,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132319681482473620"
+    }
+   ]
+  },
+  {
+   "id": "c14525",
+   "headline_nl": "Trump dreigt Defensiewet te vetoën en sluit nieuwe offensieve actie tegen Iran niet uit",
+   "summary_nl": "Trump zegt dat de VS 'offensief' tegen Iran kunnen gaan om de zaak af te maken en dreigt een defensiewet te vetoën die beperkingen oplegt aan militaire operaties tegen Teheran. Hij sprak dit uit in Doral, Florida, voor de G20-top.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-14T04:18:13.330207+00:00",
+   "posted_at": "2026-12-14T01:55:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132293254762684858"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132324712969633815"
     }
    ]
   },
@@ -105,6 +143,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132285703618789837"
+    }
+   ]
+  },
+  {
+   "id": "c14489",
+   "headline_nl": "Crypto in scherpe uitverkoop door angst dat AI blockchain-versleuteling breekt",
+   "summary_nl": "De crypto-markt kent een van de scherpste koersdalingen in jaren, mede door zorgen dat AI de versleuteling van blockchains kan doorbreken. Beleggers verkopen bitcoin en andere munten uit angst dat ze niet langer veilig zijn.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-14T04:18:13.330207+00:00",
+   "posted_at": "2026-12-14T00:00:18+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2132264380729274685"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2132324703754977588"
     }
    ]
   },
@@ -3427,33 +3484,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2131664125356872166"
-    }
-   ]
-  },
-  {
-   "id": "c13175",
-   "headline_nl": "EU-milieuministers bereiken geen akkoord over hervorming CO2-markt",
-   "summary_nl": "Een groep onder leiding van Polen en Italië vroeg om uitstel van de onderhandelingen uit zorg over gevolgen voor industrie en consumenten. De EU-landen kwamen daardoor niet tot een akkoord over de hervorming van de koolstofmarkt.",
-   "rubriek": "Economie",
-   "score": 4.5,
-   "verified_at": "2026-12-12T05:38:38.048570+00:00",
-   "posted_at": "2026-12-11T14:20:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131393582783246590"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131550862828867942"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2131619270295462223"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2131728849582915587"
     }
    ]
   }
