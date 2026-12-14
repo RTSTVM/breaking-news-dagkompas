@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-14T23:38:52.309883+00:00",
+ "generated": "2026-12-14T23:54:36.244777+00:00",
  "news": [
+  {
+   "id": "c15308",
+   "headline_nl": "Turkije stemt in met afstoten Russische S-400's; weg vrij voor F-35-levering",
+   "summary_nl": "Turkije heeft ingestemd met het afstoten van zijn Russische S-400-luchtverdedigingssystemen, zegt president Trump. Daarmee verdwijnt een belangrijk obstakel voor de levering van F-35-jachtvliegtuigen.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-14T23:54:36.244777+00:00",
+   "posted_at": "2026-12-14T23:23:56+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132617614211870749"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132620417936371826"
+    }
+   ]
+  },
   {
    "id": "c15303",
    "headline_nl": "Michael Smith wint 3-0 van Brody Klinge op WK darts",
@@ -48,6 +67,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132604772855459973"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132622716549185597"
     }
    ]
   },
@@ -358,6 +381,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132545605075370058"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132621619247870235"
     }
    ]
   },
@@ -377,6 +404,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132604086864220586"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132620541823422818"
     }
    ]
   },
@@ -3393,25 +3424,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2132217331849777175"
-    }
-   ]
-  },
-  {
-   "id": "c14364",
-   "headline_nl": "Italië wint WK onder 17 na finale tegen Spanje",
-   "summary_nl": "Italië is wereldkampioen onder 17 jaar geworden door in de finale Spanje te verslaan. Het toernooi is in Aziatische... ",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-13T20:24:27.078898+00:00",
-   "posted_at": "2026-12-13T17:54:47+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2132172396866191862"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132208177609412799"
     }
    ]
   }
