@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-14T04:00:56.717838+00:00",
+ "generated": "2026-12-14T04:06:12.092143+00:00",
  "articles": [
+  {
+   "id": "c14529",
+   "headline": "Ontwerpfix GE9X-motor voor 777X faalt validatietest; programma verder vertraagd",
+   "rubriek": "Economie",
+   "lead": "Een door GE Aerospace bedachte oplossing voor een dichtingsprobleem in de GE9X-motor heeft een validatietest niet doorstaan. Boeing meldt dat het een nieuwe tegenvaller is voor het al vertraagde 777X-programma.",
+   "body": "GE Aerospace heeft Boeing laten weten dat nieuwe testresultaten het ontwerp niet bevestigen dat de duurzaamheidskwestie bij de middelste dichting (mid-seal) van de GE9X moet verhelpen. Een woordvoerder van Boeing zegt dat het bedrijf de resultaten en de gevolgen voor het programma nu beter probeert te begrijpen.\n\nDe motorbouwer waarschuwde Boeing en de Amerikaanse luchtvaartautoriteit FAA vorige week voor de koerswijziging, volgens ingewijden die anoniem willen blijven. GE kwam tot die stap omdat de eerste aanpak van het slijtageprobleem niet presteerde zoals verwacht. Eerder had GE publiekelijk vertrouwen uitgesproken in de oplossing en rekende het bedrijf op certificering vóór het einde van dit jaar.\n\nHet 777X-programma loopt zeven jaar achter op schema. Door het nieuws is onzeker wanneer Boeing kan beginnen met de ETOPS-tests voor de 777-9. Die tests horen bij een belangrijke fase in het proces. Ook is onzeker of de certificering in 2027 rond komt. Volgens de ingewijden zet de stap extra spanning op de toch al moeizame relatie tussen Boeing en GE.\n\nBoeing benadrukt dat de certificeringsvluchten met de 777-9 gewoon doorgaan. Daarbij gelden de bestaande protocollen, waaronder regelmatige inspecties van de motoren.",
+   "published_at": "2026-12-14T01:59:16+00:00",
+   "sources": [
+    {
+     "name": "Jon Ostrower",
+     "url": "https://x.com/jonostrower/status/2132294318077727198"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132319681482473620"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14529.jpg",
+    "credit": "Jon Ostrower",
+    "credit_url": "https://theaircurrent.com/aircraft-development/boeing-777x-midseal-ge-ge9x-delay-plan-b-fix/?utm_source=x&utm_medium=social&utm_campaign=jon&utm_content=boeing-777x-midseal-ge-ge9x-delay-plan-b-fix",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-14T04:06:12.078253+00:00"
+  },
   {
    "id": "c14523",
    "headline": "Trump verwacht dat Saudi-Arabië 'hopelijk snel' toetreedt tot Abrahamakkoorden",
@@ -17754,34 +17782,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-08T16:31:47.418946+00:00"
-  },
-  {
-   "id": "c10144",
-   "headline": "Kabinet kiest Terneuzen als locatie voor nieuwe kerncentrales",
-   "rubriek": "Binnenland",
-   "lead": "Het kabinet kiest Terneuzen als locatie voor nieuwe kerncentrales. Op de Paulinapolder moet één grote of twee kleinere centrales komen. Eerder meldden ingewijden al dat het kabinet daarop mikte.",
-   "body": "Het kabinet moest kiezen uit drie plekken: twee locaties in Groningen en één in Zeeland. Netbeheerder TenneT concludeerde deze zomer dat dit de enige plekken zijn waar twee grootschalige kerncentrales gebouwd kunnen worden. De keuze is nu gevallen op de Paulinapolder bij Terneuzen.\n\nHet kabinet houdt wel een slag om de arm vanwege praktische uitdagingen. Zo zijn miljardeninvesteringen in het elektriciteitsnet nodig om de opgewekte stroom naar andere delen van het land te brengen.\n\nIn Groningen spelen die praktische uitdagingen een kleinere rol. TenneT noemde de Eemshaven zelfs de meest geschikte locatie. Toch viel die af: in de noordelijke provincie is geen draagvlak voor de bouw van kerncentrales. Bovendien hadden eerdere kabinetten beloofd dat er geen kerncentrales zouden komen.\n\nDe Eemshaven blijft voor de toekomst wel in beeld als locatie voor energieopwekking. In het coalitieakkoord is afgesproken dat er in Nederland nog meer kerncentrales moeten komen. Voorlopig ligt de focus op de bouw bij Terneuzen.",
-   "published_at": "2026-12-08T15:16:35+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130320643082055908"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130341968492286044"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c10144.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/politiek/6419218/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-08T17:07:55.666940+00:00"
   }
  ]
 }
