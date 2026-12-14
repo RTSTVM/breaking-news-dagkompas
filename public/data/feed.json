@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:33:33.715278+00:00",
+ "generated": "2026-12-14T13:49:05.762998+00:00",
  "news": [
   {
    "id": "c14855",
@@ -464,6 +464,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132426590747271497"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132471819999580187"
     }
    ]
   },
@@ -616,6 +620,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132463659238424658"
+    }
+   ]
+  },
+  {
+   "id": "c14635",
+   "headline_nl": "EU-buitenlandchef Kallas bezoekt Israël deze week ondanks boycot door Netanyahu",
+   "summary_nl": "De EU-buitenlandchef, door de regering-Netanyahu gemeden, bezoekt Israël later deze week. Het bezoek markeert een poging tot contact tussen Brussel en Jeruzalem.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-14T13:49:05.762998+00:00",
+   "posted_at": "2026-12-14T07:15:02+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132373786125099028"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2132470412475048427"
     }
    ]
   },
@@ -3377,25 +3400,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2131991780753367385"
-    }
-   ]
-  },
-  {
-   "id": "c14019",
-   "headline_nl": "Joe Carnahan: AI was 'onmisbaar' bij schrijven Bad Boys 5",
-   "summary_nl": "Regisseur Joe Carnahan zegt dat AI in minder dan een maand van grote waarde was bij het schrijven van Bad Boys 5. Hij erkent tegelijk de risico's van de technologie.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-13T09:39:18.758394+00:00",
-   "posted_at": "2026-12-13T00:18:59+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131906695031099795"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132043611306942649"
     }
    ]
   }
