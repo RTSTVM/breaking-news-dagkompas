@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-14T10:13:28.960712+00:00",
+ "generated": "2026-12-14T12:33:18.426449+00:00",
  "videos": [
+  {
+   "date": "2026-12-14",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c14803",
+   "headline_nl": "Slachtoffer overleden na steekincident op mbo-school in Dordrecht; verdachte aangehouden",
+   "rubriek": "Binnenland",
+   "duration_s": 34,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_6_123310.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_6_123310.jpg",
+   "produced_at": "2026-12-14T12:33:18.426285+00:00"
+  },
   {
    "date": "2026-12-14",
    "position": 5,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_6_132247.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_6_132247.jpg",
    "produced_at": "2026-12-02T13:22:55.705843+00:00"
-  },
-  {
-   "date": "2026-12-02",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c5933",
-   "headline_nl": "EU-marine entert voor het eerst Russisch schaduwvlootschip in de Arabische Zee",
-   "rubriek": "Buitenland",
-   "duration_s": 32,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_5_132006.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_5_132006.jpg",
-   "produced_at": "2026-12-02T13:20:13.245157+00:00"
   }
  ],
  "show": {
