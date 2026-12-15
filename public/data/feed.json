@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-15T07:11:25.462380+00:00",
+ "generated": "2026-12-15T07:16:41.183096+00:00",
  "news": [
+  {
+   "id": "c15492",
+   "headline_nl": "Explosie en brand in Hillegom: woning zwaar beschadigd",
+   "summary_nl": "Bij een explosie is in Hillegom brand uitgebroken in een woning. Het pand is zwaar beschadigd.",
+   "rubriek": "Binnenland",
+   "score": 4.85,
+   "verified_at": "2026-12-15T07:16:41.183096+00:00",
+   "posted_at": "2026-12-15T06:24:58+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132723571805847912"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2132734827518661043"
+    }
+   ]
+  },
   {
    "id": "c15460",
    "headline_nl": "Nvidia stopt levering van AI-chips aan China, ondanks dat ze aan Amerikaanse exportregels voldoen",
@@ -377,6 +396,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132638041818705945"
+    }
+   ]
+  },
+  {
+   "id": "c15316",
+   "headline_nl": "Box 3-plan koerst af op meerderheid in Eerste Kamer ondanks vragen",
+   "summary_nl": "Het nieuwe box 3-plan krijgt naar verwachting een meerderheid in de Eerste Kamer, ondanks een lange lijst met kritische vragen. Het plan moet de vermogensbelasting hervormen.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-15T07:16:41.183096+00:00",
+   "posted_at": "2026-12-14T23:03:32+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132612483399442923"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132735471360905277"
     }
    ]
   },
@@ -3374,60 +3412,6 @@
     {
      "name": "Wu Blockchain (Colin Wu)",
      "url": "https://x.com/WuBlockchain/status/2132324703754977588"
-    }
-   ]
-  },
-  {
-   "id": "c14486",
-   "headline_nl": "Japans bedrijfsvertrouwen op hoogste niveau sinds 1991",
-   "summary_nl": "Het bedrijfsvertrouwen van Japanse fabrikanten stijgt voor het zevende kwartaal op rij en bereikt het hoogste niveau sinds 1991. Dat blijkt uit de kwartaalenquête onder Japanse bedrijven.",
-   "rubriek": "Economie",
-   "score": 4.7,
-   "verified_at": "2026-12-14T00:29:32.338563+00:00",
-   "posted_at": "2026-12-13T23:58:13+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132263857447952484"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132266833860329858"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132274624276701675"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2132285336323846527"
-    }
-   ]
-  },
-  {
-   "id": "c14468",
-   "headline_nl": "BP verkoopt Noordzee-activiteiten aan Serica voor tot 3,6 miljard dollar",
-   "summary_nl": "BP verkoopt zijn Britse Noordzee-activiteiten aan Serica Energy voor maximaal 3,6 miljard dollar, inclusief eventuele aanvullende betalingen. Hiermee verdwijnt de laatste grote energiereus met een zelfstandige eenheid in het verouderende Noordzeegebied.",
-   "rubriek": "Economie",
-   "score": 6.85,
-   "verified_at": "2026-12-14T00:44:45.528543+00:00",
-   "posted_at": "2026-12-13T22:57:49+00:00",
-   "sources": [
-    {
-     "name": "Javier Blas",
-     "url": "https://x.com/JavierBlas/status/2132248655738638633"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132265573178314913"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132271357467467848"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132310895476764983"
     }
    ]
   }
