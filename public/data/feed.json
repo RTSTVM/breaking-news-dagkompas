@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-15T07:21:55.175481+00:00",
+ "generated": "2026-12-15T07:27:05.254718+00:00",
  "news": [
+  {
+   "id": "c15491",
+   "headline_nl": "Wereldleiders en techtopmannen op G20-diner van Trump in Mar-a-Lago",
+   "summary_nl": "Op maandag verzamelden wereldleiders en techbazen zich bij Mar-a-Lago voor een G20-diner van president Trump. Onder de gasten waren de Chinese president Xi Jinping en SpaceX-topman Elon Musk.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-15T07:27:05.254718+00:00",
+   "posted_at": "2026-12-15T06:26:31+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132723963683872782"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132737779649871901"
+    }
+   ]
+  },
   {
    "id": "c15492",
    "headline_nl": "Explosie en brand in Hillegom: woning zwaar beschadigd",
@@ -3393,25 +3412,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132362820389839070"
-    }
-   ]
-  },
-  {
-   "id": "c14489",
-   "headline_nl": "Crypto in scherpe uitverkoop door angst dat AI blockchain-versleuteling breekt",
-   "summary_nl": "De crypto-markt kent een van de scherpste koersdalingen in jaren, mede door zorgen dat AI de versleuteling van blockchains kan doorbreken. Beleggers verkopen bitcoin en andere munten uit angst dat ze niet langer veilig zijn.",
-   "rubriek": "Economie",
-   "score": 5.8,
-   "verified_at": "2026-12-14T04:18:13.330207+00:00",
-   "posted_at": "2026-12-14T00:00:18+00:00",
-   "sources": [
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2132264380729274685"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2132324703754977588"
     }
    ]
   }
