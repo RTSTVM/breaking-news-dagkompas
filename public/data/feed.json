@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-15T23:08:25.582184+00:00",
+ "generated": "2026-12-15T23:13:26.560948+00:00",
  "news": [
+  {
+   "id": "c16333",
+   "headline_nl": "Barcelona naar achtste finale Copa del Rey, João Cancelo in de hoofdrol",
+   "summary_nl": "Barcelona heeft dinsdagavond zonder grote problemen de achtste finale van de Copa del Rey bereikt. João Cancelo was de belangrijkste speler in de wedstrijd.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-15T23:13:26.560948+00:00",
+   "posted_at": "2026-12-15T21:55:43+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132957805342495180"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2132975916737577385"
+    }
+   ]
+  },
   {
    "id": "c16325",
    "headline_nl": "Delta-vlucht naar Atlanta meldt noodsituatie na drukverlies in cabine boven Florida",
@@ -91,8 +110,8 @@
   },
   {
    "id": "c16247",
-   "headline_nl": "Grenspolitie-agent aangeklaagd voor doodschieten van Amerikaan Alex Pretti in Minneapolis",
-   "summary_nl": "Een agent van de Amerikaanse grenspolitie is aangeklaagd voor moord op de Amerikaanse burger Alex Pretti in Minneapolis. De zaak staat in verband met het harde optreden van de regering-Trump.",
+   "headline_nl": "Grenspolitie-agent aangeklaagd voor moord op Alex Pretti in Minneapolis",
+   "summary_nl": "Justitie in Minnesota heeft een grenspolitie-agent aangeklaagd wegens tweedegraads moord na het doodschieten van Alex Pretti. De zaak speelt in Minneapolis.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-15T20:10:22.051628+00:00",
@@ -3381,33 +3400,6 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2132566294457397364"
-    }
-   ]
-  },
-  {
-   "id": "c15167",
-   "headline_nl": "Braziliaanse indianenleider Raoni begraven in zijn dorp; drie dagen nationale rouw",
-   "summary_nl": "Indianenleider Raoni Metuktire, die een halve eeuw vocht tegen illegale houtkap en goudzoekers in het Amazonewoud, wordt begraven in zijn dorp aan de Xingu-rivier. Brazilië houdt drie dagen nationale rouw.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-14T22:21:55.218808+00:00",
-   "posted_at": "2026-12-14T19:56:02+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132565295512625571"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132596978395549897"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132648618855166065"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132691859592106137"
     }
    ]
   }
