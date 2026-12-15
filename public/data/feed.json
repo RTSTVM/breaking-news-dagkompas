@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-15T09:21:54.874313+00:00",
+ "generated": "2026-12-15T09:27:08.746593+00:00",
  "news": [
+  {
+   "id": "c15585",
+   "headline_nl": "Kabinet trekt 10 miljoen euro uit voor verborgen energiearmoede",
+   "summary_nl": "Het kabinet stelt 10 miljoen euro beschikbaar om energiearmoede aan te pakken die vaak onzichtbaar blijft voor hulpverleners. Het geld is bedoeld voor huishoudens die moeite hebben hun energierekening te betalen.",
+   "rubriek": "Binnenland",
+   "score": 5.15,
+   "verified_at": "2026-12-15T09:27:08.746593+00:00",
+   "posted_at": "2026-12-15T08:40:36+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132757704066142547"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132768153922933047"
+    }
+   ]
+  },
   {
    "id": "c15556",
    "headline_nl": "RKC Waalwijk stelt Giovanni Franken aan als nieuwe hoofdtrainer",
@@ -67,6 +86,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132761357921493347"
+    }
+   ]
+  },
+  {
+   "id": "c15530",
+   "headline_nl": "Von der Leyen op G20: alleen Poetin staat vrede in Oekraïne in de weg",
+   "summary_nl": "EU-voorzitter Ursula von der Leyen zei op de G20-top in Florida dat één lid van de G20 vrede in Oekraïne blokkeert. Ze richtte zich rechtstreeks tot president Poetin en verweet hem de oorlog te zijn begonnen.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-15T09:27:08.746593+00:00",
+   "posted_at": "2026-12-15T07:23:51+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2132738392148295702"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132768852094468113"
     }
    ]
   },
@@ -3346,48 +3384,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132322197242834973"
-    }
-   ]
-  },
-  {
-   "id": "c14533",
-   "headline_nl": "Mourinho reageert met grap op vraag over Vinícius Júnior in kleedkamer",
-   "summary_nl": "Tijdens een persmoment gaf José Mourinho een humoristisch antwoord op een vraag over hoe Vinícius Júnior in de kleedkamer overkwam. Het gaat om een licht sportnieuwsitem zonder grote gevolgen.",
-   "rubriek": "Sport",
-   "score": 3.35,
-   "verified_at": "2026-12-14T07:06:44.100605+00:00",
-   "posted_at": "2026-12-14T02:23:30+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2132300417480712703"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132366767468994881"
-    }
-   ]
-  },
-  {
-   "id": "c14529",
-   "headline_nl": "Ontwerpfix GE9X-motor voor 777X faalt validatietest; programma verder vertraagd",
-   "summary_nl": "Boeing meldt dat een door GE Aerospace voorgestelde oplossing voor een dichtingsprobleem in de GE9X-motor de validatietest niet heeft doorstaan. Dit vormt een nieuwe tegenslag voor het toch al vertraagde 777X-programma.",
-   "rubriek": "Economie",
-   "score": 4.95,
-   "verified_at": "2026-12-14T04:03:02.463222+00:00",
-   "posted_at": "2026-12-14T01:59:16+00:00",
-   "sources": [
-    {
-     "name": "Jon Ostrower",
-     "url": "https://x.com/jonostrower/status/2132294318077727198"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132319681482473620"
-    },
-    {
-     "name": "Jon Ostrower",
-     "url": "https://x.com/jonostrower/status/2132498354420806081"
     }
    ]
   }
