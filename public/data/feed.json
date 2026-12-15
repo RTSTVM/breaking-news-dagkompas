@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T07:06:24.521984+00:00",
+ "generated": "2026-12-15T07:11:25.462380+00:00",
  "news": [
   {
    "id": "c15460",
@@ -174,6 +174,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132719579025510803"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132732705678741834"
     }
    ]
   },
@@ -304,6 +308,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2132651428674212123"
+    }
+   ]
+  },
+  {
+   "id": "c15322",
+   "headline_nl": "Vrouwen in Nepal herbouwen hun leven na verwoestende overstroming",
+   "summary_nl": "In Kathmandu werken vrouwen in een workshop aan knuffels om hun leven weer op te bouwen, nadat een overstroming in Nepal hun huizen en dierbaren wegvaagde. Het verhaal van AFP laat zien hoe getroffenen proberen verder te komen.",
+   "rubriek": "Buitenland",
+   "score": 2.5,
+   "verified_at": "2026-12-15T07:11:25.462380+00:00",
+   "posted_at": "2026-12-14T23:45:17+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2132622990848168082"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132732659650662532"
     }
    ]
   },
@@ -3405,33 +3428,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132310895476764983"
-    }
-   ]
-  },
-  {
-   "id": "c14466",
-   "headline_nl": "Geen DOJ-zaak tegen Fed-bestuurder Lisa Cook, bleek bij hoorzitting",
-   "summary_nl": "Tijdens de hoorzitting over Lisa Cook bleek op het laatste moment dat het ministerie van Justitie geen zaak tegen haar heeft. Dat maakt het een stuk minder waarschijnlijk dat de kwestie lang blijft spelen.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-14T11:45:06.293156+00:00",
-   "posted_at": "2026-12-13T22:52:25+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132247298767741186"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132418220539728275"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132437982774734950"
-    },
-    {
-     "name": "Nick Timiraos",
-     "url": "https://x.com/NickTimiraos/status/2132455735715930177"
     }
    ]
   }
