@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-15T17:36:25.252360+00:00",
+ "generated": "2026-12-15T17:42:05.235203+00:00",
  "news": [
+  {
+   "id": "c16089",
+   "headline_nl": "Trump-deposition in rechtszaak van 10 miljard dollar tegen BBC gepland voor volgende maand",
+   "summary_nl": "De getuigenverklaring van Donald Trump in zijn schadeclaim van 10 miljard dollar tegen de BBC staat gepland voor volgende maand. Deadline meldt de datum.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-15T17:42:05.235203+00:00",
+   "posted_at": "2026-12-15T17:29:49+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132890888124993544"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132892088442519675"
+    }
+   ]
+  },
   {
    "id": "c16029",
    "headline_nl": "Koning opent nieuwe trainingsfaciliteit van KLM",
@@ -128,6 +147,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2132888780277215727"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132892958806417863"
     }
    ]
   },
@@ -3385,29 +3408,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2132585705176277208"
-    }
-   ]
-  },
-  {
-   "id": "c14851",
-   "headline_nl": "Strategy haalt 365 miljoen dollar op met MSTR-verkoop en koopt 500 bitcoin",
-   "summary_nl": "Strategy verkocht van 7 tot en met 13 december 5,55 miljoen MSTR-aandelen voor 364,9 miljoen dollar. Het bedrijf gebruikte het geld voor inkoop van STRC-aandelen en voor 500 extra bitcoin, zodat het nu 853.500 bitcoin bezit.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-14T13:33:33.715278+00:00",
-   "posted_at": "2026-12-14T13:05:32+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2132461992040599924"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132468084505989154"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132641796874293249"
     }
    ]
   }
