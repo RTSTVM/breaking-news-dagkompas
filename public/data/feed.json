@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-15T12:45:41.353308+00:00",
+ "generated": "2026-12-15T12:50:42.339068+00:00",
  "news": [
+  {
+   "id": "c15755",
+   "headline_nl": "EU-lidstaten steunen Tesla-plan voor assisted driving in heel de EU",
+   "summary_nl": "De lidstaten van de Europese Unie hebben een voorstel gesteund waarmee Tesla zijn technologie voor geassisteerd rijden in de 27 landen kan uitrollen. Daarmee verdwijnt een belangrijke regelgevende hindernis.",
+   "rubriek": "Tech",
+   "score": 5.95,
+   "verified_at": "2026-12-15T12:50:42.339068+00:00",
+   "posted_at": "2026-12-15T11:50:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132805400604950677"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2132817639588172151"
+    }
+   ]
+  },
   {
    "id": "c15710",
    "headline_nl": "Buterin wil 160-bit beveiliging als langetermijnstandaard voor Ethereum",
@@ -3361,33 +3380,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132547384064217519"
-    }
-   ]
-  },
-  {
-   "id": "c14635",
-   "headline_nl": "EU-buitenlandchef Kallas bezoekt Israël deze week ondanks boycot door Netanyahu",
-   "summary_nl": "De EU-buitenlandchef, door de regering-Netanyahu gemeden, bezoekt Israël later deze week. Het bezoek markeert een poging tot contact tussen Brussel en Jeruzalem.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-14T13:49:05.762998+00:00",
-   "posted_at": "2026-12-14T07:15:02+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132373786125099028"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2132470412475048427"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132514135850049736"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132532348914733124"
     }
    ]
   }
