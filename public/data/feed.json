@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:19:18.131523+00:00",
+ "generated": "2026-12-15T08:24:19.059702+00:00",
  "news": [
   {
    "id": "c15556",
@@ -78,9 +78,28 @@
    ]
   },
   {
+   "id": "c15487",
+   "headline_nl": "Helft van kinderen van 7 tot 9 jaar gebruikt dagelijks sociale media",
+   "summary_nl": "Volgens NU.nl gebruikt de helft van de kinderen tussen 7 en 9 jaar dagelijks sociale media. Het bericht is alleen als link aangeleverd, dus de onderliggende onderzoeksgegevens zijn hier niet bekend.",
+   "rubriek": "Binnenland",
+   "score": 3.9,
+   "verified_at": "2026-12-15T08:24:19.059702+00:00",
+   "posted_at": "2026-12-15T06:20:51+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132722538304119003"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2132751402342695249"
+    }
+   ]
+  },
+  {
    "id": "c15467",
-   "headline_nl": "Nieuwe aardbeving in bergachtige regio; eerdere beving in 2023 eiste 150 levens",
-   "summary_nl": "In een bergachtig landelijk gebied is opnieuw een aardbeving gemeld. De laatste grote beving in dit gebied, in december 2023, kostte 150 mensen het leven.",
+   "headline_nl": "Aardbeving in Gansu (China): minstens 62 doden en 148 gewonden",
+   "summary_nl": "Bij een aardbeving van 5,8 in de noordwestelijke provincie Gansu zijn volgens South China Morning Post minstens 62 mensen omgekomen en 148 gewond. Reddingswerkers zoeken in de vriezende kou naar overlevenden.",
    "rubriek": "Buitenland",
    "score": 5.45,
    "verified_at": "2026-12-15T08:08:52.469452+00:00",
@@ -97,6 +116,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2132747679201685631"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132750878176420012"
     }
    ]
   },
@@ -3369,33 +3392,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2132384051436671253"
-    }
-   ]
-  },
-  {
-   "id": "c14510",
-   "headline_nl": "Aardbeving in noordwesten van China: zeker 62 doden en 129 gewonden",
-   "summary_nl": "Reddingswerkers zoeken in vrieskou naar overlevenden tussen ingestorte gebouwen na een aardbeving in een bergachtig gebied in noordwest-China. Het dodental is opgelopen naar minstens 62, met 129 gewonden.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-14T02:46:54.177239+00:00",
-   "posted_at": "2026-12-14T01:20:02+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2132284447315603532"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132302193479065660"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132317707949502893"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132314923510169691"
     }
    ]
   }
