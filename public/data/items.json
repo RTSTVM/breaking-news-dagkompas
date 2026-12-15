@@ -112,6 +112,87 @@
      "posted_at": "2026-12-15T10:22:13+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c15323",
+   "headline_nl": "Noord-Korea signaleert verschuiving in kernwapenbeleid na Japanse raketinzet",
+   "summary_nl": "Noord-Korea laat volgens Nikkei Asia doorschemeren dat het zijn nucleaire beleid wil aanpassen. Aanleiding is de inzet van Japanse raketten.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "chosen_at": "2026-12-15T13:01:16.303560+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2132623115498701150",
+     "posted_at": "2026-12-14T23:45:47+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132627696278466622",
+     "posted_at": "2026-12-15T00:03:59+00:00"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2132651428674212123",
+     "posted_at": "2026-12-15T01:38:18+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132804748440936869",
+     "posted_at": "2026-12-15T11:47:32+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c15305",
+   "headline_nl": "Marokko benoemt eerste ambassadeur in Israël, bijna zes jaar na Abraham-akkoorden",
+   "summary_nl": "Koning Mohammed VI heeft Zeineb Bentahila benoemd tot eerste Marokkaanse ambassadeur in Israël. Het is een belangrijke stap in het verdiepen van de diplomatieke betrekkingen tussen Rabat en Jeruzalem.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "chosen_at": "2026-12-15T13:01:16.303560+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2132611620232688047",
+     "posted_at": "2026-12-14T23:00:06+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132645594711593036",
+     "posted_at": "2026-12-15T01:15:07+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132663194480939013",
+     "posted_at": "2026-12-15T02:25:03+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132708565672767541",
+     "posted_at": "2026-12-15T05:25:20+00:00"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2132743713080447278",
+     "posted_at": "2026-12-15T07:45:00+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132781503914316131",
+     "posted_at": "2026-12-15T10:15:10+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132800410230399006",
+     "posted_at": "2026-12-15T11:30:17+00:00"
+    }
+   ]
   }
  ]
 }
