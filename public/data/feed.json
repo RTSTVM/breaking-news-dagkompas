@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:46:56.438688+00:00",
+ "generated": "2026-12-15T20:52:06.872379+00:00",
  "news": [
   {
    "id": "c16247",
@@ -75,6 +75,44 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132917902739410966"
+    }
+   ]
+  },
+  {
+   "id": "c16185",
+   "headline_nl": "Europese leiders confronteren Poetin op G20; Kallas zoekt herstel met Israël",
+   "summary_nl": "Europese leiders zetten Poetin op de G20-top onder druk over de oorlog in Oekraïne. EU-buitenlandchef Kallas werkt intussen aan een herstel van de betrekkingen met Israël.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-15T20:52:06.872379+00:00",
+   "posted_at": "2026-12-15T19:07:07+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132915374425514169"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2132940056427966636"
+    }
+   ]
+  },
+  {
+   "id": "c16170",
+   "headline_nl": "Nederland voert offensieve cyberaanvallen uit op Rusland",
+   "summary_nl": "NRC meldt dat Nederland offensieve cyberaanvallen uitvoert op Rusland. Het artikel is het eigen onderzoek van de krant.",
+   "rubriek": "Binnenland",
+   "score": 7.15,
+   "verified_at": "2026-12-15T20:52:06.872379+00:00",
+   "posted_at": "2026-12-15T18:57:08+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132912863459065922"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2132940726333796541"
     }
    ]
   },
@@ -1338,6 +1376,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132849448304717965"
+    }
+   ]
+  },
+  {
+   "id": "c15677",
+   "headline_nl": "G20-leiders debatteren dinsdag over risico's van snelle AI-ontwikkeling",
+   "summary_nl": "Op de tweede en laatste dag van de G20-top in Miami overleggen de leiders over de gevaren van snel versnellende AI-ontwikkeling. De top sluit af met een privédiner van gastheer Trump met de Chinese president Xi Jinping.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-15T20:52:06.872379+00:00",
+   "posted_at": "2026-12-15T10:24:22+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2132783819992244437"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132941298596303303"
     }
    ]
   },
@@ -3347,75 +3404,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2132534465994059858"
-    }
-   ]
-  },
-  {
-   "id": "c15049",
-   "headline_nl": "Google breidt nieuwe Gemini-agent uit naar VS, Canada, Australië en Zuid-Korea",
-   "summary_nl": "Google maakt zijn vernieuwde Gemini AI-agent beschikbaar voor gebruikers in de Verenigde Staten, Canada, Australië en Zuid-Korea. De update moet Google beter positioneren tegenover concurrenten als Muse en Dots.",
-   "rubriek": "Tech",
-   "score": 4.6,
-   "verified_at": "2026-12-14T17:26:27.083471+00:00",
-   "posted_at": "2026-12-14T17:09:04+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132523574216806848"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2132523277700456853"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132528580412231733"
-    }
-   ]
-  },
-  {
-   "id": "c15055",
-   "headline_nl": "Eerste trailer van 'The Lord of the Rings: The Hunt for Gollum' verschenen",
-   "summary_nl": "De eerste trailer van de Lord of the Rings-film 'The Hunt for Gollum' is uit, met onder meer Kate Winslet en Anya Taylor-Joy. De film verschijnt in 2027.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.0,
-   "verified_at": "2026-12-14T17:26:27.083471+00:00",
-   "posted_at": "2026-12-14T17:02:40+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2132522294321061943"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132521892443795910"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132521667167732069"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132526117462610150"
-    }
-   ]
-  },
-  {
-   "id": "c15021",
-   "headline_nl": "ClickHouse, gewaardeerd op 25 miljard dollar, overweegt beursgang in 2028",
-   "summary_nl": "Het softwarebedrijf ClickHouse, gewaardeerd op 25 miljard dollar, kijkt naar een beursgang die mogelijk in 2028 plaatsvindt. Het gaat om een overweging, geen besluit.",
-   "rubriek": "Tech",
-   "score": 3.35,
-   "verified_at": "2026-12-14T19:31:15.402450+00:00",
-   "posted_at": "2026-12-14T16:45:06+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132517248673689611"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2132557505649618963"
     }
    ]
   }
