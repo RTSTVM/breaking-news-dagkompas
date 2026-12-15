@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:16:52.999906+00:00",
+ "generated": "2026-12-15T11:22:09.006317+00:00",
  "news": [
   {
    "id": "c15710",
@@ -67,6 +67,25 @@
     {
      "name": "Emanuel (Mannie) Fabian",
      "url": "https://x.com/manniefabian/status/2132773575127965789"
+    }
+   ]
+  },
+  {
+   "id": "c15624",
+   "headline_nl": "AstraZeneca koopt biotechbedrijf Rhythm Pharmaceuticals voor tot 11,2 miljard dollar",
+   "summary_nl": "AstraZeneca neemt het Amerikaanse biotechbedrijf Rhythm Pharmaceuticals over voor maximaal 11,2 miljard dollar. Met de overname krijgt AstraZeneca experimentele medicijnen voor zeldzame ziekten.",
+   "rubriek": "Economie",
+   "score": 5.95,
+   "verified_at": "2026-12-15T11:22:09.006317+00:00",
+   "posted_at": "2026-12-15T09:20:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132767655740219802"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132795823339479065"
     }
    ]
   },
@@ -3357,25 +3376,6 @@
     {
      "name": "Finbarr Bermingham",
      "url": "https://x.com/fbermingham/status/2132374711640207764"
-    }
-   ]
-  },
-  {
-   "id": "c14621",
-   "headline_nl": "OpenAI's nieuwe Astra-model scoort goed en krijgt lof van vroege gebruikers",
-   "summary_nl": "Het nieuwe Astra-model van OpenAI behaalde sterke resultaten in benchmarks en kreeg lof van vroege gebruikers. Het herstelt zich daarmee van een teleurstellende lancering enkele weken eerder, waarna Sam Altman zich verontschuldigde.",
-   "rubriek": "Tech",
-   "score": 3.9,
-   "verified_at": "2026-12-14T12:31:42.573130+00:00",
-   "posted_at": "2026-12-14T06:35:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132363719392760294"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132450436623880580"
     }
    ]
   }
