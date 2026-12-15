@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:16:28.012957+00:00",
+ "generated": "2026-12-15T05:31:43.297341+00:00",
  "news": [
   {
    "id": "c15426",
@@ -316,6 +316,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132663194480939013"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132708565672767541"
     }
    ]
   },
@@ -528,8 +532,8 @@
   },
   {
    "id": "c15223",
-   "headline_nl": "Israël bevestigt luchtaanvallen op Hezbollah-opslagplaatsen in oostelijk Libanon",
-   "summary_nl": "Het Israëlische leger bevestigt luchtaanvallen op ondergrondse locaties in oostelijk Libanon die volgens het leger door Hezbollah werden gebruikt voor wapenopslag, waaronder een productielocatie voor raketten. Het leger zegt dat de aanvallen bedoeld zijn om het herstel van de capaciteiten van de organisatie te voorkomen.",
+   "headline_nl": "Israël raakt ondergrondse Hezbollah-infrastructuur in oostelijk Libanon",
+   "summary_nl": "Israël heeft naar eigen zeggen ondergrondse Hezbollah-infrastructuur in Libanon geraakt, na eerdere luchtaanvallen op opslagplaatsen. Israël spreekt van bewijs dat de bevolking wordt uitgebuit.",
    "rubriek": "Buitenland",
    "score": 6.85,
    "verified_at": "2026-12-15T03:29:19.632113+00:00",
@@ -546,6 +550,10 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132675786859569592"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132707207967895555"
     }
    ]
   },
@@ -922,6 +930,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132582752385970315"
+    }
+   ]
+  },
+  {
+   "id": "c15063",
+   "headline_nl": "Bank of Korea koopt 350 kilo goud en bouwt reserves voor het eerst in dertien jaar uit",
+   "summary_nl": "De Bank of Korea heeft 350 kilo binnenlands geproduceerd goud aangekocht. Daarmee komen de officiële goudreserves uit op 104,75 ton.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-15T05:31:43.297341+00:00",
+   "posted_at": "2026-12-14T17:22:03+00:00",
+   "sources": [
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/KitcoNewsNOW/status/2132526546162487693"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132706001954455764"
     }
    ]
   },
@@ -1416,6 +1443,10 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132539895457452318"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132706003556716993"
     }
    ]
   },
@@ -3401,25 +3432,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2132287408226091357"
-    }
-   ]
-  },
-  {
-   "id": "c14456",
-   "headline_nl": "Tv-comeback Matthijs van Nieuwkerk valt tegen: 369.000 kijkers voor Aretha-programma",
-   "summary_nl": "Ondanks promotie trok de tv-comeback van Matthijs van Nieuwkerk met 'A tribute to Aretha' slechts 369.000 kijkers. Dat valt tegen voor de zender.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-14T08:54:35.720636+00:00",
-   "posted_at": "2026-12-13T22:25:40+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132240566029087083"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132393489077875081"
     }
    ]
   }
