@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-15T00:40:49.764585+00:00",
+ "generated": "2026-12-15T00:56:11.358647+00:00",
  "news": [
+  {
+   "id": "c15347",
+   "headline_nl": "Trump laat G20-gasten via Florida Turnpike naar Mar-a-Lago rijden",
+   "summary_nl": "Voor een diner van de G20-leiders in Mar-a-Lago is het verkeer op de Florida Turnpike stilgelegd. Speaker Johnson zegt niet te weten of Trump inkomsten heeft van het gebruik van zijn golfresort Doral voor de top.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-15T00:56:11.358647+00:00",
+   "posted_at": "2026-12-15T00:40:07+00:00",
+   "sources": [
+    {
+     "name": "Manu Raju",
+     "url": "https://x.com/mkraju/status/2132639958817272182"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132636787755327603"
+    }
+   ]
+  },
   {
    "id": "c15323",
    "headline_nl": "Noord-Korea signaleert verschuiving in kernwapenbeleid na Japanse raketinzet",
@@ -36,6 +55,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132620417936371826"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132638041818705945"
     }
    ]
   },
@@ -3393,29 +3416,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132197168391803102"
-    }
-   ]
-  },
-  {
-   "id": "c14369",
-   "headline_nl": "VK wil NAVO defensie-uitgaven breder laten definiëren",
-   "summary_nl": "Het Verenigd Koninkrijk lobbyt bij de NAVO voor een ruimere definitie van defensie-uitgaven. Het voorstel kan bepalen welke uitgaven lidstaten als defensie mogen tellen.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-13T19:22:49.258804+00:00",
-   "posted_at": "2026-12-13T18:16:57+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132177972194926934"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2132189766917443586"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132188855704948924"
     }
    ]
   }
