@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:37:22.782700+00:00",
+ "generated": "2026-12-15T11:47:51.043577+00:00",
  "news": [
   {
    "id": "c15710",
@@ -44,6 +44,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2132786283693191618"
+    }
+   ]
+  },
+  {
+   "id": "c15649",
+   "headline_nl": "Indiaas hooggerechtshof wil onderzoeksrapport over Air India-crash in gesloten envelop",
+   "summary_nl": "Het hooggerechtshof van India heeft de regering gevraagd het onderzoeksrapport over de vliegramp met Air India van juni 2025 in een gesloten envelop in te dienen. Het onderzoek naar de crash blijft daarmee onder de radar van het publiek.",
+   "rubriek": "Buitenland",
+   "score": 4.15,
+   "verified_at": "2026-12-15T11:42:24.017690+00:00",
+   "posted_at": "2026-12-15T09:55:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132776458409918880"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2132800554120147104"
     }
    ]
   },
@@ -575,6 +594,25 @@
    ]
   },
   {
+   "id": "c15414",
+   "headline_nl": "Onderzoekers herstellen 410.000 private sleutels door fouten in digitale handtekeningen",
+   "summary_nl": "In een onderzoek naar ongeveer 10,7 miljard digitale handtekeningen zijn meer dan 410.000 privésleutels teruggevonden. De fouten in de nonce-generatie maken cryptovaluta ter waarde van ongeveer 6,6 miljoen dollar kwetsbaar.",
+   "rubriek": "Tech",
+   "score": 3.55,
+   "verified_at": "2026-12-15T11:42:24.017690+00:00",
+   "posted_at": "2026-12-15T03:46:54+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2132683795769987368"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132800339648627068"
+    }
+   ]
+  },
+  {
    "id": "c15403",
    "headline_nl": "Bitcoin zakt in Aziatische handel door renteverwachtingen en beveiligingszorgen",
    "summary_nl": "De bitcoinkoers daalde in de vroege Aziatische handel. Verwachte hogere rentes, een trager economische groei en zorgen over de beveiliging van digitale activa drukten de koers.",
@@ -617,6 +655,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2132792439609929930"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2132798842911199728"
     }
    ]
   },
@@ -969,6 +1011,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2132751857261191577"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2132803475733975176"
     }
    ]
   },
@@ -3330,52 +3376,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132523774033432898"
-    }
-   ]
-  },
-  {
-   "id": "c14616",
-   "headline_nl": "Gazacivielen: zeven Palestijnen gedood bij aanvallen op zondag",
-   "summary_nl": "De civiele defensie in Gaza meldt dat zeven Palestijnen zijn omgekomen bij aanvallen op zondag. Het is onduidelijk hoe de aanvallen precies verliepen.",
-   "rubriek": "Buitenland",
-   "score": 5.0,
-   "verified_at": "2026-12-14T14:20:22.875247+00:00",
-   "posted_at": "2026-12-14T06:39:43+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132364895429824587"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132479618116415979"
-    }
-   ]
-  },
-  {
-   "id": "c14617",
-   "headline_nl": "China haalt Duits bedrijf van exportverbodslijst na gesprek Xi en Merz in Miami",
-   "summary_nl": "China heeft een Duitse onderneming van de lijst met exportverboden gehaald. Dat gebeurt na een ontmoeting tussen Xi Jinping en Friedrich Merz in Miami.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-14T07:22:07.959905+00:00",
-   "posted_at": "2026-12-14T06:37:41+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132364384752292195"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132371268661924254"
-    },
-    {
-     "name": "Finbarr Bermingham",
-     "url": "https://x.com/fbermingham/status/2132374733551215071"
-    },
-    {
-     "name": "Finbarr Bermingham",
-     "url": "https://x.com/fbermingham/status/2132374711640207764"
     }
    ]
   }

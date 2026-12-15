@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:42:28.884420+00:00",
+ "generated": "2026-12-15T11:48:02.364327+00:00",
  "articles": [
   {
    "id": "c15710",
@@ -64,6 +64,34 @@
    },
    "version": 2,
    "written_at": "2026-12-15T10:31:30.946517+00:00"
+  },
+  {
+   "id": "c15649",
+   "headline": "Indiaas hooggerechtshof wil onderzoeksrapport over Air India-crash in gesloten envelop",
+   "rubriek": "Buitenland",
+   "lead": "Het hooggerechtshof van India wil het eindrapport over de Air India-crash van juni 2025 vertrouwelijk inzien. Het rapport moet in een gesloten envelop bij de rechters worden ingediend.",
+   "body": "Het hof vroeg het onderzoeksbureau dat de crash onderzoekt om het definitieve rapport vertrouwelijk in te leveren. De rechters willen de bevindingen eerst zelf bekijken. Daarna beslissen ze of het rapport openbaar wordt. Dat zei het hof dinsdag tijdens een zitting over meerdere verzoeken om een onafhankelijk onderzoek naar de ramp.\n\nAanleiding was de zorg van de advocaat van de vader van gezagvoerder Sabharwal. Hij vreesde dat het rapport zou uitlekken naar de media. De vader had zelf een verzoek ingediend om een onafhankelijk onderzoek naar alle mogelijke oorzaken van de crash.\n\nBij de ramp kwamen 260 mensen om. Alle inzittenden stierven, op één passagier na. In juli 2025 publiceerde het Indiase onderzoeksbureau AAIB een voorlopig rapport. Daarin stond dat de brandstofschakelaars kort na het opstijgen van de stand 'run' naar 'cut-off' waren gegaan. Waarom dat gebeurde, stelde het bureau niet vast. Ook liet het weten dat de cockpitopnames een piloot lieten vragen waarom de ander de brandstof had afgesloten, waarop de ander zei dat hij dat niet had gedaan. Wie wat zei, maakten de onderzoekers niet bekend. Ze koppelden geen van beide piloten aan het gesprek en stelden niet vast dat iemand opzettelijk handelde.\n\nNa het voorlopige rapport kwam de rol van de piloten in de schijnwerpers te staan. Volgens buitenlandse media verschoof de aandacht van de onderzoekers naar de gezagvoerder. Piloten­verenigingen in India en het AAIB reageerden fel en wezen de suggestie af dat hij de crash had veroorzaakt. Het hooggerechtshof zei eerder dat 'niemand hem kan beschuldigen' en dat het eerste rapport geen aanwijzing voor zijn schuld bevatte.\n\nInternationale regels vragen om openbaarheid. Volgens de VN-luchtvaartorganisatie ICAO mag een land een crash zelf onderzoeken, maar moet het eindrapport zo mogelijk binnen twaalf maanden openbaar zijn. Lukt dat niet, dan moet het land jaarlijks een tussentijdse verklaring publiceren over de voortgang en de veiligheidsrisico's die zijn gevonden.\n\nHet AAIB zei in juli 2026 dat een conceptversie van het eindrapport in oktober klaar zou zijn. Het bureau zat toen nog in de analysefase. Het noemde geen datum voor publicatie en deelde geen bevindingen.\n\nUit cijfers van de ICAO blijkt dat veel landen de regel niet halen. Van de dodelijke ongevallen met civiele vliegtuigen tussen 1990 en 2016 had in 2017 slechts 41 procent een openbaar eindrapport. Tussen 2017 en 2022 steeg dat aandeel naar 60 procent. In 2024 was 76 procent van de rapporten over onderzoeken uit die periode gepubliceerd.",
+   "published_at": "2026-12-15T09:55:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132776458409918880"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2132800554120147104"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15649.jpg",
+    "credit": "BBC News (World)",
+    "credit_url": "https://www.bbc.com/news/articles/cm8x0zjr92eeo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_ptr_name=twitter&at_campaign=Social_Flow&at_link_type=web_link&at_link_id=F80C2100-F87A-11F1-8F5D-90F75B2CF66A&at_format=link&at_campaign_type=owned&at_link_origin=BBCWorld&at_bbc_team=editorial&at_medium=social",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T11:47:52.337598+00:00"
   },
   {
    "id": "c15640",
@@ -784,6 +812,34 @@
    },
    "version": 2,
    "written_at": "2026-12-15T04:35:28.622461+00:00"
+  },
+  {
+   "id": "c15414",
+   "headline": "Onderzoekers herstellen 410.000 private sleutels door fouten in digitale handtekeningen",
+   "rubriek": "Tech",
+   "lead": "Onderzoekers hebben 410.566 privésleutels teruggehaald uit zo'n 10,7 miljard digitale handtekeningen. Door fouten bij het maken van zogeheten nonces stonden crypto's ter waarde van ongeveer 6,6 miljoen dollar open voor aanvallers.",
+   "body": "De onderzoekers analyseerden handtekeningen van Bitcoin, Ethereum, Solana en Cardano, plus handtekeningen uit internetbeveiligingsprotocollen. De sleutels kwamen boven water doordat nonces zwak waren of opnieuw werden gebruikt. Een nonce is een eenmalig getal dat bij elke digitale handtekening hoort. Het onderzoek staat in een paper voor de NDSS 2027-conferentie. Beveiligingsonderzoeker Juliano Rizzo wees op de studie.\n\nVeel van de teruggevonden sleutels zijn waardeloos voor aanvallers. Het gaat vooral om eenmalige Cardano-sleutels met een saldo van nul.\n\nDe waarde zit elders. De gekraakte blockchainsleutels beheerden op het moment van de datasnapshots samen ongeveer 6,6 miljoen dollar. Daarvan komt 98 procent van de blootgestelde waarde van slechts 678 Bitcoin Taproot-sleutels. Die sleutels beheren samen bijna 103 bitcoin.\n\nDe onderzoekers meldden ook kwetsbaarheden bij twee walletadressen die bij een grote cryptobeurs horen. Beide meldingen werden afgesloten als duplicaat. De betrokken tegoeden stonden ten tijde van het schrijven nog steeds in kwetsbare wallets.\n\nSommige kwetsbare softwareversies zijn nog niet geïdentificeerd.",
+   "published_at": "2026-12-15T03:46:54+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2132683795769987368"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132800339648627068"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15414.jpg",
+    "credit": "Wu Blockchain (Colin Wu)",
+    "credit_url": "https://x.com/WuBlockchain/status/2132683795769987368",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T11:48:02.345608+00:00"
   },
   {
    "id": "c15403",
@@ -17582,66 +17638,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T00:13:31.430000+00:00"
-  },
-  {
-   "id": "c11553",
-   "headline": "Verbod op aandelenhandel door Congresleden aangenomen; voorstel Luna haalt niet",
-   "rubriek": "Buitenland",
-   "lead": "Het Huis van Afgevaardigden heeft een verbod aangenomen op aandelenhandel door Congresleden, de president en de vicepresident. Een tweede, strenger voorstel van Republikein Anna Paulina Luna sneuvelde.",
-   "body": "Het voorstel van Bryan Steil, voorzitter van de commissie House Administration, kreeg een ruime tweepartijenmeerderheid: 296 stemmen voor en 126 tegen. Slechts één Republikein stemde tegen. tientallen Democraten stemden juist voor. Het verbod geldt voor het kopen van individuele aandelen tijdens het ambt. Bestaande aandelen hoeven niet te worden verkocht.\n\nDie laatste bepaling is een splijtpunt. Democraten vinden dat het voorstel niet ver genoeg gaat om corruptie in de overheid aan te pakken. Joe Morelle, de hoogste Democraat in de commissie, zei in de plenaire zaal dat de STOCK Act uit 2012 een goed begin was, maar dat de wet niet ver genoeg ging.\n\nHet voorstel van Luna haalde de vereiste tweederdemeerderheid niet. Haar plan ging verder dan dat van Steil. Het gold voor hooggeplaatste functionarissen in alle drie de staatsmachten, plus hun partners en afhankelijke gezinsleden. Ook zouden zij niet mogen meedoen aan voorspellingsmarkten. Verkopen van bestaande aandelen was toegestaan, mits er een ethische ontheffing was en vooraf openbaar werd gemeld. Morelle verzette zich tegen dat plan, omdat het volgens hem het bezit van individuele aandelen, andere effecten, grondstoffen of cryptovaluta niet zou beëindigen.\n\nBeide voorstellen kwamen in stemming via een versnelde procedure, de zogeheten suspension of the rules. Daarvoor is steun nodig van twee derde van de stemmende leden. Steil introduceerde zijn nieuwste versie vorige week vrijdag. Een eerdere variant met een omstreden bepaling over identificatie van kiezers kwam in juli door het Huis, maar werd in september geblokkeerd door Democraten in de Senaat. Een poging om het voorstel vorige week zonder die bepaling aan te nemen, werd teruggetrokken. Beide partijen vonden het te zwak.\n\nSteil zei eerder op de dag bij CNBC dat het Huis de Amerikanen kan laten zien dat Congresleden niet profiteren van voorkennis die ze in Washington opdoen. De Republikeinen willen de populaire ethische hervorming nog erdoor krijgen voordat ze in januari de macht in het Congres overdragen aan de Democraten. Die hebben beloofd om vergelijkbare wetgeving tot topprioriteit te maken.\n\nHet voorstel gaat nu naar de Senaat. Daar zijn dit jaar nog maar weinig vergaderdagen over, waardoor het waarschijnlijk geen wet wordt. Senator Josh Hawley zei dat hij een stemming afdwingt over zijn eigen wetsvoorstel. De senatoren Pete Ricketts en Todd Young dienden woensdag een Senaatsversie van het voorstel van Steil in.",
-   "published_at": "2026-12-09T22:12:27+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130787685509796128"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130797137596473430"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2130795395609461058"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11553.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html?taid=6b19d24acd0c570001c49e42&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-09T23:11:48.298025+00:00"
-  },
-  {
-   "id": "c11541",
-   "headline": "Borussia Dortmund wint 2-1 van Inter in Champions League",
-   "rubriek": "Sport",
-   "lead": "Borussia Dortmund heeft in de Champions League met 2-1 gewonnen van Inter. Na afloop gaat het vooral over de strafschop waarmee Dortmund op gelijke hoogte kwam.",
-   "body": "Bij die strafschop bokste Inter-doelman Josep Martinez de bal weg uit zijn eigen strafschopgebied. Hij raakte daarbij Maximilian Beier. Scheidsrechter Michael Oliver greep direct in en wees naar de stip.\n\nBij Inter was de woede groot. Verdediger Yann Bisseck zei voor de camera van Sky Sport Italia liever niets te zeggen. 'De beelden spreken voor zich', aldus Bisseck. 'Als je zo'n penalty tegenkrijgt, verandert dat de hele wedstrijd.'\n\nBij Dortmund denken ze er anders over. Trainer Niko Kovac vond de strafschop terecht en noemde de botsing 'levensgevaarlijk'. 'Als je het objectief bekijkt, is het alsof iemand met een bulldozer over je heen rijdt', zei hij. 'Het had ook heel anders kunnen aflopen.'\n\nDe Italiaanse media zijn kritisch. Corriere dello Sport gaf Oliver een 3 en sprak van een 'schandalige penalty'. Volgens de krant ging het om een normale botsing na een redding van Martinez. Ook de VAR kreeg een onvoldoende. Oud-scheidsrechter Gianpaolo Calvarese sluit zich daarbij aan: hij noemt het een reglementaire redding.\n\nHet Duitse SPORT1 beoordeelde ook de spelers. De Nederlander Joey Veerman krijgt een 3 op de Duitse schaal van 1 tot 6, waarop 1 het hoogste cijfer is. Volgens het medium haalde hij zijn normale niveau niet. Het mist de gebruikelijke rust aan de bal en de aanwezigheid om zijn stempel op het spel van Dortmund te drukken.",
-   "published_at": "2026-12-09T22:01:40+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2130784972877467981"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2130935901664739328"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11541.jpg",
-    "credit": "Fabrizio Romano",
-    "credit_url": "https://x.com/FabrizioRomano/status/2130784972877467981",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T08:11:14.407254+00:00"
   }
  ]
 }
