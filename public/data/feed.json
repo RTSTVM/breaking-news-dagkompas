@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T07:32:19.139680+00:00",
+ "generated": "2026-12-15T07:37:34.741729+00:00",
  "news": [
   {
    "id": "c15491",
@@ -55,6 +55,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2132731666212741549"
+    }
+   ]
+  },
+  {
+   "id": "c15447",
+   "headline_nl": "State Street onderzoekt overnames van onderdelen van UBS",
+   "summary_nl": "Bankier State Street verkent mogelijke deals voor bedrijfsonderdelen van UBS. Het gaat om een verkennende fase en er is nog geen akkoord.",
+   "rubriek": "Economie",
+   "score": 3.9,
+   "verified_at": "2026-12-15T07:37:34.741729+00:00",
+   "posted_at": "2026-12-15T05:19:36+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132707120650825853"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132741230760976444"
     }
    ]
   },
@@ -235,6 +254,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132661948651098622"
+    }
+   ]
+  },
+  {
+   "id": "c15349",
+   "headline_nl": "Takaichi geeft Xi een hand op G20 en richt speech op Chinese handelspraktijken",
+   "summary_nl": "De Japanse premier Takaichi zocht op de G20-top in Miami een handdruk met de Chinese president Xi. Daarna hield ze een toespraak die impliciet kritiek op de Chinese handelspraktijken bevatte.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-15T07:37:34.741729+00:00",
+   "posted_at": "2026-12-15T00:45:06+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132638041751593241"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132740294760436105"
     }
    ]
   },
@@ -3370,52 +3408,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132326789242339506"
-    }
-   ]
-  },
-  {
-   "id": "c14491",
-   "headline_nl": "Nigeria na Oekraïne het dodelijkst land ter wereld volgens ACLED-data",
-   "summary_nl": "Volgens de non-profit ACLED, die wereldwijd conflicten monitort, is Nigeria na het oorlogsgebied Oekraïne het dodelijkste land ter wereld. Het gaat om een vergelijking van geweldsincidenten en slachtoffers.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-14T06:20:17.217258+00:00",
-   "posted_at": "2026-12-14T00:20:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132269353387094522"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132357630987288609"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2132365435857150249"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132393596007440571"
-    }
-   ]
-  },
-  {
-   "id": "c14493",
-   "headline_nl": "Trump: VS en India dichter bij handelsakkoord na ruim een jaar onderhandelen",
-   "summary_nl": "President Trump zegt dat de Verenigde Staten en India dichter bij een handelsovereenkomst staan. De onderhandelingen lopen al meer dan een jaar.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-14T06:51:12.865522+00:00",
-   "posted_at": "2026-12-14T00:15:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132268097318814069"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132362820389839070"
     }
    ]
   }
