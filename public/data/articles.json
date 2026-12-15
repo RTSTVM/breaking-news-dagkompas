@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:00:58.673476+00:00",
+ "generated": "2026-12-15T20:06:46.398931+00:00",
  "articles": [
   {
    "id": "c16225",
@@ -436,6 +436,34 @@
    "written_at": "2026-12-15T16:36:06.690236+00:00"
   },
   {
+   "id": "c16008",
+   "headline": "Malawi start productie in eerste zeldzameaardenmijn Kangankunde",
+   "rubriek": "Economie",
+   "lead": "Malawi heeft de productie gestart in Kangankunde, het eerste zeldzameaardenmijn van het land. Het arme Afrikaanse land hoopt met de mijn zijn landbouwafhankelijke economie te diversifiëren.",
+   "body": "De mijn is een mijlpaal voor Malawi. Het land hangt sterk af van landbouw en wil zijn economie breder maken. Ook wil de regering de mijnbouwsector nieuw leven inblazen. Die sector is volgens het land zelf sterk achteruitgegaan.\n\nDe mijn vergt een investering van 150 miljoen dollar. Lindian Resources voert het project uit. Topman Robert Martin, executive chairman van het bedrijf, zegt dat de eerste lading monazietconcentraat voor het einde van het jaar wordt verscheept.",
+   "published_at": "2026-12-15T16:05:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132869573435134097"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2132929008652153222"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16008.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/AFP/status/2132929008652153222",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T20:06:10.110727+00:00"
+  },
+  {
    "id": "c15992",
    "headline": "VN-rapport: Russische indoctrinatie van Oekraïense kinderen is misdaad tegen de menselijkheid",
    "rubriek": "Buitenland",
@@ -742,6 +770,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T15:33:54.172478+00:00"
+  },
+  {
+   "id": "c15917",
+   "headline": "Trump-ministerie: triomfboog moet worden gebouwd, anders 'risico op schade en dood'",
+   "rubriek": "Buitenland",
+   "lead": "Het Amerikaanse ministerie van Justitie waarschuwt dat de publieke veiligheid in gevaar komt als de triomfboog van president Trump in Washington niet wordt gebouwd. Het spreekt van 'dramatische risico's van schade en dood'.",
+   "body": "Die waarschuwing staat in een stuk dat het ministerie naar het federale hof van beroep voor D.C. stuurde. Het project ligt stil na een uitspraak van een rechter in eerste aanleg. Justitie wil dat het hof die uitspraak opschort, zodat de bouw kan doorgaan.\n\nDe boog moet 250 voet hoog worden, zo'n 76 meter. De locatie is een rotonde tussen het Lincoln Memorial en de nationale militaire begraafplaats Arlington. In het stuk noemen de juristen de situatie 'een militair en nationaal veiligheidsnoodgeval'. Volgens hen is de boog 'hard nodig' om de hoofdstad en grote delen van de omgeving te beschermen, gezien moderne wapens. Zonder het bouwwerk zouden Arlington en het Pentagon 'volledig kwetsbaar voor een aanval' zijn.\n\nTrump presenteerde de boog vorig jaar. In september maakte hij bekend dat het project een militair complex wordt. Daar moeten grote aantallen drones en scherpschutters op het dak en het plein komen, plus een grote voorraad munitie voor scherpschutters. Het ministerie beschrijft de boog nu ook als toeristische trekpleister en als 'baken van vrijheid'.\n\nDe rechter die het project stillegde is Tanya Chutkan. Zij oordeelde dat het Congres de bouw van de boog moet goedkeuren. Een groep veteranen, het District of Columbia, Virginia en leden van de familie van John F. Kennedy hebben de bouw aangevochten. Veteranen vrezen voor de rust op Arlington. De Kennedy's stellen dat de boog het zicht vanaf het Lincoln Memorial op de eeuwige vlam blokkeert. Die lijn werd na de moord op de president in 1963 bewust zo aangelegd.\n\nOok over de schaduw van het bouwwerk en de ligging bij de aanvliegroute van Reagan National Airport werden eerder zorgen geuit. Justitie wuift de schaduwkritiek weg. Volgens het stuk valt er geen noemenswaardige schaduw over Arlington, omdat bomen rond het gebied die veroorzaken. De boog staat bovendien 'veel te ver weg' voor een schaduweffect.\n\nDe juristen noemen Chutkans uitspraak strijdig met honderd jaar geschiedenis en recht. Die moet volgens hen 'onmiddellijk' worden vernietigd. Het stuk gebruikt ook Trumps eigen taal. Het East Potomac Golf Course heet erin 'Trash Island'. Ook de plannen voor een golfbaan met achttien holes op die plek zijn door een federale rechter geblokkeerd.\n\nTrumps projecten in Washington worden deels betaald uit een schikking van 400 miljoen dollar die Justitie sloot met TikTok na klachten over de privacy van kinderen. Democraten kondigden aan die constructie te onderzoeken zodra zij de controle over het Congres krijgen.",
+   "published_at": "2026-12-15T14:49:39+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132850580360171928"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132927976375234828"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15917.jpg",
+    "credit": "Deadline",
+    "credit_url": "https://deadline.com/2026/12/trump-arch-doj-national-security-1237250577/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T20:06:46.385652+00:00"
   },
   {
    "id": "c15909",
@@ -17568,66 +17624,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T14:57:01.462521+00:00"
-  },
-  {
-   "id": "c12119",
-   "headline": "Time kiest Anthropic-topman Dario Amodei tot Person of the Year 2026",
-   "rubriek": "Tech",
-   "lead": "Time heeft Dario Amodei, oprichter en topman van AI-bedrijf Anthropic, uitgeroepen tot Person of the Year 2026. Het tijdschrift noemt hem de man die dit duizelingwekkende AI-moment meer dan wie ook vormgeeft.",
-   "body": "Hoofdredacteur Sam Jacobs maakte de keuze bekend in een column. \"Meer dan wie ook is Amodei de auteur van dit duizelingwekkende moment\", schrijft hij. Volgens Jacobs belichaamt Amodei als profeet van het AI-tijdperk ook de tegenstrijdigheden ervan.\n\nJacobs wijst op een opvallend contrast. Amodei is een miljardair uit de elite die zegt zijn mede-miljardairs te verafschuwen. In een interview met Time op 30 november noemde hij zijn branchegenoten een \"cabal\". Hij houdt van stellige uitspraken en soms alarmerende essays, schrijft Jacobs. Toch is zijn bedrijf in de AI-sector vaak als eerste, zowel met technische doorbraken als met zakelijke ambities.\n\nVoor het omslagverhaal sprak Time met meer dan veertig mensen. Die schetsen volgens het tijdschrift een complexe leider met gevoel voor geschiedenis en moraal. Amodei zelf zegt in het stuk door te willen gaan, ondanks de groeiende risico's. \"Ik denk dat we weten hoe we de volgende generatie van de technologie veilig kunnen bouwen als we onszelf aan hogere standaarden houden\", zegt hij. Daarna kijkt hij naar de generatie erna en vraagt hij zich af of die ook veilig te bouwen is.\n\nIn het tv-programma Today legde Jacobs uit waarom de keuze op Amodei viel. Het is volgens hem de grootste beslissing die de redactie elk jaar neemt. Er wonen acht miljard mensen op de planeet, zei hij, en er één kiezen is lastig. De prijs gaat vaak naar iemand die bekender is, zoals Taylor Swift of Donald Trump. Amodei is volgens Jacobs naar voren gekomen als de belangrijkste stem en leider in kunstmatige intelligentie, wat Time het belangrijkste verhaal van dit moment vindt.\n\nVorig jaar koos Time voor de \"Architects of AI\" als collectief, onder wie Amodei, Sam Altman, Elon Musk en Jensen Huang. Nu kiest het blad weer één persoon in plaats van een thema. In 2024 was dat Donald Trump, in 2023 Taylor Swift. Eerder deze week riep Time ook Nathan Fielder uit tot Entertainer of the Year en Jalen Brunson van de New York Knicks tot Athlete of the Year.",
-   "published_at": "2026-12-10T13:03:58+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2131012045827109121"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131046233565499826"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2131079128908497120"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12119.jpg",
-    "credit": "The Hollywood Reporter",
-    "credit_url": "https://www.hollywoodreporter.com/news/general-news/time-2026-person-of-the-year-anthropic-ceo-dario-amodei-1236773743/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T17:50:18.950553+00:00"
-  },
-  {
-   "id": "c12086",
-   "headline": "",
-   "rubriek": "Sport",
-   "lead": "De KNVB heeft AZ-trainer Leeroy Echteld een extra wedstrijd geschorst voor beledigingen aan het adres van scheidsrechter Serdar Gözübüyük. AZ-directeur Merijn Zeeman krijgt een boete van duizend euro.",
-   "body": "Echteld kreeg zaterdag tijdens de verloren wedstrijd twee gele kaarten en moest daardoor met rood van het veld. Die uitsluiting leverde hem automatisch een wedstrijd functie-ontzegging op. De aanklager betaald voetbal voegde daar nu een extra duel aan toe. De reden: Echteld sprak de arbitrage beledigend toe nadat hij zijn rode kaart had gekregen.\n\nAZ heeft het schikkingsvoorstel van de aanklager geaccepteerd. Echteld mist daardoor de competitiewedstrijd tegen NEC van zondag 13 december. Ook bij het duel in de KNVB Beker met HSV Hoek van woensdag 16 december zit hij niet op de bank.\n\nOok Zeeman is bestraft. De algemeen directeur zocht Gözübüyük na afloop op in de catacomben en in de hal van het AFAS Stadion. Hij was het niet eens met verschillende beslissingen van de scheidsrechter tijdens de wedstrijd.\n\nGözübüyük ervoer die benadering als intimiderend. Zeeman erkende dat en bood zijn excuses aan. De KNVB legde hem een onvoorwaardelijke boete van duizend euro op.",
-   "published_at": "2026-12-10T12:43:53+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131007343886221402"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131006992173179166"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12086.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/echteld-krijgt-extra-schorsing-zeeman-beboet-na-az-psv",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T13:08:23.852046+00:00"
   }
  ]
 }
