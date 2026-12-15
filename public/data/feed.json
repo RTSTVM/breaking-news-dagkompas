@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-15T21:49:47.332498+00:00",
+ "generated": "2026-12-15T21:55:10.064411+00:00",
  "news": [
+  {
+   "id": "c16325",
+   "headline_nl": "Delta-vlucht naar Atlanta meldt noodsituatie na drukverlies in cabine boven Florida",
+   "summary_nl": "Delta-vlucht DL2063 van Fort Lauderdale naar Atlanta heeft een noodsituatie gemeld na drukverlies in de cabine. Het toestel squawkt 7700 in de buurt van Jacksonville; over de verdere afloop is nog niets bekend.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "verified_at": "2026-12-15T21:55:10.064411+00:00",
+   "posted_at": "2026-12-15T21:45:23+00:00",
+   "sources": [
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/AirNavRadar/status/2132955205037633659"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/AirNavRadar/status/2132956781966155998"
+    },
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2132956620493619605"
+    }
+   ]
+  },
   {
    "id": "c16296",
    "headline_nl": "Huiswasbeer doodt baby'tje in Amerikaanse kinderopvang",
@@ -216,6 +239,10 @@
     {
      "name": "Nick Timiraos",
      "url": "https://x.com/NickTimiraos/status/2132902916914598300"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132956393153933474"
     }
    ]
   },
@@ -3381,33 +3408,6 @@
     {
      "name": "SBS News",
      "url": "https://x.com/SBSNews/status/2132626752551714933"
-    }
-   ]
-  },
-  {
-   "id": "c15098",
-   "headline_nl": "Fusie Trump Media met kernfusiebedrijf goedgekeurd",
-   "summary_nl": "De fusie van Trump Media met een bedrijf dat werkt aan kernfusie is goedgekeurd. Het is het laatste nieuws over de overname van het moederbedrijf van Truth Social.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-12-14T22:52:54.925783+00:00",
-   "posted_at": "2026-12-14T18:17:53+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132540594631155979"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132604086864220586"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132620541823422818"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132687127410258262"
     }
    ]
   }

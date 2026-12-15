@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-15T21:50:25.514422+00:00",
+ "generated": "2026-12-15T21:55:39.109096+00:00",
  "articles": [
+  {
+   "id": "c16325",
+   "headline": "Delta-vlucht naar Atlanta meldt noodsituatie na drukverlies in cabine boven Florida",
+   "rubriek": "Buitenland",
+   "lead": "Delta-vlucht DL2063 van Fort Lauderdale naar Atlanta heeft een noodsituatie gemeld. Aan boord is volgens meldingen de druk in de cabine weggevallen. Het toestel vloog boven Florida.",
+   "body": "Het toestel zond de code 7700 uit. Dat is de internationale code voor een algemene noodsituatie. Piloten gebruiken die om de luchtverkeersleiding te waarschuwen dat er een ernstig probleem is aan boord.\n\nHet gaat om een Boeing 757-200 met registratie N685DA. De vlucht vertrok vanaf Fort Lauderdale en moest naar Atlanta. Op het moment van de eerste melding vloog het toestel op 18.350 voet, ongeveer 5,6 kilometer hoogte.\n\nDe noodsituatie werd gemeld op het moment dat het toestel in de buurt van Jacksonville vloog. Als reden wordt drukverlies in de cabine genoemd.",
+   "published_at": "2026-12-15T21:45:23+00:00",
+   "sources": [
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/AirNavRadar/status/2132955205037633659"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/AirNavRadar/status/2132956781966155998"
+    },
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2132956620493619605"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16325.jpg",
+    "credit": "AirNav Radar",
+    "credit_url": "https://x.com/AirNavRadar/status/2132955205037633659",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T21:55:39.095928+00:00"
+  },
   {
    "id": "c16296",
    "headline": "Huiswasbeer doodt baby'tje in Amerikaanse kinderopvang",
@@ -17590,34 +17622,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T16:30:15.434531+00:00"
-  },
-  {
-   "id": "c12148",
-   "headline": "Oekraïne treft drone-fabriek in Taganrog; minstens veertien doden",
-   "rubriek": "Buitenland",
-   "lead": "Bij een Oekraïense aanval op de Russische stad Taganrog zijn minstens veertien mensen om het leven gekomen, melden de lokale autoriteiten. Oekraïne zegt een drone-fabriek te hebben getroffen.",
-   "body": "De aanval vond woensdag plaats. Gouverneur Yuri Slyusar van de regio Rostov meldt dat er veertien doden zijn en dat 69 mensen in het ziekenhuis liggen. Negen mensen worden nog vermist. Eerder sprak hij van negen doden en 78 gewonden. Volgens de Russische autoriteiten wordt het hele dag gezocht onder het puin van de plek van de aanslag. De regio heeft vrijdag uitgeroepen tot dag van rouw.\n\nHet Oekraïense leger zegt dat het doelwit de drone-fabriek Atlant-Aero was. Volgens de Oekraïense generale staf zijn productie- en opslagruimtes van het bedrijf geraakt. Daarbij brak brand uit, werden drie werkplaatsen verwoest en raakte een vierde beschadigd. Het bedrijf verzorgt volgens de generale staf de hele keten van de Russische Molniya-drones, van ontwerp tot productie en testen.\n\n\"Elke werkplaats die buiten gebruik raakt, betekent minder vijandelijke drones boven Oekraïense stellingen\", aldus de generale staf. Oekraïne richt zich al langer op Russische dronefabrieken. Atlant-Aero werd eerder op 19 april getroffen met Neptune-kruisraketten.\n\nDe Russische autoriteiten schetsen een ander beeld van de schade. Slyusar meldt dat de gevels en ramen van vier flatgebouwen beschadigd raakten, net als een schoolgebouw van het Mechanisch College van Taganrog en werkplaatsen van een fabriek voor commerciële apparatuur. Ook raakten volgens de autoriteiten meerdere woonhuizen, bedrijfspanden en voertuigen beschadigd. Of de dronefabriek zelf is geraakt, zei de gouverneur niet. Onafhankelijk is de schade niet vastgesteld.\n\nOekraïne ontkent dat het burgers target. De stad werd eerder dit jaar al getroffen, in juli en in november. Het is een van de dodelijkste Oekraïense aanvallen op Rusland sinds het begin van de grootschalige invasie in 2022. Bij beschietingen op de grensstad Belgorod kwamen eind 2023 25 mensen om, bij een aanval op Nizhnekamsk vorig jaar augustus 13.\n\nVolgens de VN zijn dit jaar in Oekraïne meer dan 3000 burgers gedood, het hoogste aantal sinds 2022.",
-   "published_at": "2026-12-10T14:13:21+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2131029506114683044"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2131108033958740285"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12148.jpg",
-    "credit": "The Kyiv Independent",
-    "credit_url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/?-v3%2F=",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T19:40:28.551616+00:00"
   }
  ]
 }
