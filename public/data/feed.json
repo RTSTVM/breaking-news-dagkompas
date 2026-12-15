@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:47:29.956770+00:00",
+ "generated": "2026-12-15T17:52:47.126204+00:00",
  "news": [
   {
    "id": "c16089",
@@ -844,6 +844,33 @@
    ]
   },
   {
+   "id": "c15713",
+   "headline_nl": "Liberman ontslaat militair secretaris zes maanden na diens benoeming",
+   "summary_nl": "Israëlische defensieminister Liberman heeft zijn militair secretaris ontslagen, zes maanden nadat die was benoemd. Eerder was al bekend dat hij Ibrahim wilde vervangen.",
+   "rubriek": "Buitenland",
+   "score": 4.75,
+   "verified_at": "2026-12-15T17:52:47.126204+00:00",
+   "posted_at": "2026-12-15T11:04:36+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2132794658120138879"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2132793942768803887"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2132854127650545820"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132894754383741084"
+    }
+   ]
+  },
+  {
    "id": "c15710",
    "headline_nl": "Buterin wil 160-bit beveiliging als langetermijnstandaard voor Ethereum",
    "summary_nl": "Vitalik Buterin stelt voor om de cryptografische standaard van Ethereum op de lange termijn van 128 naar 160 bit te brengen. Hij noemt het risico van AI-gedreven cryptanalyse als reden, met 25 tot 50 procent meer data- en rekenkosten als gevolg.",
@@ -959,6 +986,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2132786283693191618"
+    }
+   ]
+  },
+  {
+   "id": "c15670",
+   "headline_nl": "Merz op G20 tegen Lavrov: 'Niet de nazi's bestrijd je in Oekraïne'",
+   "summary_nl": "Bondskanselier Merz zegt tegen de Russische minister Lavrov op de G20-top dat Rusland niet tegen nazi's vecht in Oekraïne. Hij noemt de oorlog zinloos en vraagt hoeveel soldaten Moskou nog wil opofferen.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-15T17:52:47.126204+00:00",
+   "posted_at": "2026-12-15T10:09:37+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132780105919529113"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132895993364349321"
     }
    ]
   },
@@ -3362,48 +3408,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132706003556716993"
-    }
-   ]
-  },
-  {
-   "id": "c14863",
-   "headline_nl": "Nieuwe digitale Kijkwijzer voor gebruik van sociale media door kinderen",
-   "summary_nl": "De Kijkwijzer krijgt een digitale variant die ouders helpt bij het gebruik van sociale media door kinderen. Het is een aanvulling op de bestaande leeftijdsclassificatie.",
-   "rubriek": "Binnenland",
-   "score": 4.55,
-   "verified_at": "2026-12-14T16:08:36.893012+00:00",
-   "posted_at": "2026-12-14T13:17:33+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2132465014045094027"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132504935560253475"
-    }
-   ]
-  },
-  {
-   "id": "c14855",
-   "headline_nl": "Berlinale-filmmarkt presenteert nieuwe initiatieven en sprekers voor 2027",
-   "summary_nl": "De European Film Market in Berlijn heeft nieuwe initiatieven en sprekers aangekondigd voor de editie van 2027. Het gaat om een aankondiging binnen de filmsector.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.2,
-   "verified_at": "2026-12-14T13:33:33.715278+00:00",
-   "posted_at": "2026-12-14T13:12:39+00:00",
-   "sources": [
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2132463779921182923"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2132467049247162631"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132466509805203746"
     }
    ]
   }
