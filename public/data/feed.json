@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:36:18.853806+00:00",
+ "generated": "2026-12-15T14:41:43.371194+00:00",
  "news": [
   {
    "id": "c15886",
@@ -209,6 +209,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2132833592589860890"
+    }
+   ]
+  },
+  {
+   "id": "c15742",
+   "headline_nl": "EU verwelkomt nieuwe Israëlische regering; Lapid ontvangt Europese buitenlandchef",
+   "summary_nl": "De EU heeft de nieuwe Israëlische regering positief ontvangen. Israëlisch oppositie- en ministerpolitici ontmoetten daarbij de Europese buitenlandchef.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-15T14:41:43.371194+00:00",
+   "posted_at": "2026-12-15T11:45:17+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132804183405347136"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2132846489768464676"
     }
    ]
   },
@@ -3381,33 +3400,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132451100049514949"
-    }
-   ]
-  },
-  {
-   "id": "c14709",
-   "headline_nl": "ECB kiest ontwerp met vogels en rivieren voor nieuwe eurobiljetten",
-   "summary_nl": "De ECB heeft het ontwerp 'Rivers and birds' gekozen, dat bij een stemming onder bijna tien miljoen deelnemers de duidelijke favoriet was. De nieuwe biljetten worden naar verwachting rond 2030 in gebruik genomen.",
-   "rubriek": "Economie",
-   "score": 4.4,
-   "verified_at": "2026-12-14T17:57:30.044155+00:00",
-   "posted_at": "2026-12-14T09:00:01+00:00",
-   "sources": [
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2132400203416371500"
-    },
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2132509671667724480"
-    },
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2132516649664160229"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2132531581113778650"
     }
    ]
   }
