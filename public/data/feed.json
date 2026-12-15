@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:52:47.126204+00:00",
+ "generated": "2026-12-15T17:58:07.280543+00:00",
  "news": [
   {
    "id": "c16089",
@@ -78,6 +78,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2132883644230640077"
+    }
+   ]
+  },
+  {
+   "id": "c16019",
+   "headline_nl": "Strafhof-vicepresident roept EU op tot steun tegen Amerikaanse sancties",
+   "summary_nl": "Vicepresident van het Internationaal Strafhof, rechter Aitala, vraagt de Europese Commissie en Raad om concrete maatregelen om het hof te laten doorwerken. Hij roept de EU op het hof te steunen tegen de Amerikaanse sancties.",
+   "rubriek": "Buitenland",
+   "score": 5.35,
+   "verified_at": "2026-12-15T17:58:07.280543+00:00",
+   "posted_at": "2026-12-15T16:20:26+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2132873427459469598"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132897249533493656"
     }
    ]
   },
@@ -3385,29 +3404,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2132566974353768840"
-    }
-   ]
-  },
-  {
-   "id": "c14870",
-   "headline_nl": "Ministers willen naam 'War of Revival' voor de oorlog laten vervangen",
-   "summary_nl": "Volgens The Times of Israel vragen enkele Israëlische ministers om de naam 'War of Revival' te wijzigen. Die naam stamt uit het Netanyahu-tijdperk.",
-   "rubriek": "Buitenland",
-   "score": 3.2,
-   "verified_at": "2026-12-14T18:28:53.218956+00:00",
-   "posted_at": "2026-12-14T13:40:23+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2132470763122835621"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132539895457452318"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132706003556716993"
     }
    ]
   }
