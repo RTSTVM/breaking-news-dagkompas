@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T12:29:50.005294+00:00",
+ "generated": "2026-12-15T12:35:07.149182+00:00",
  "news": [
   {
    "id": "c15710",
@@ -227,6 +227,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2132781530330149089"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2132815442150383702"
     }
    ]
   },
@@ -246,6 +250,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132773364552925255"
+    }
+   ]
+  },
+  {
+   "id": "c15579",
+   "headline_nl": "Nederlandse topbestuurders maken zich grote zorgen over cyberaanvallen",
+   "summary_nl": "Nederlandse topbestuurders zijn ongerust over de toenemende cyberaanvallen op hun organisaties. De zorgen worden breed gedeeld binnen het bedrijfsleven.",
+   "rubriek": "Tech",
+   "score": 4.2,
+   "verified_at": "2026-12-15T12:35:07.149182+00:00",
+   "posted_at": "2026-12-15T08:25:17+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132753852231241947"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2132815201502380262"
     }
    ]
   },
@@ -3361,25 +3384,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132532348914733124"
-    }
-   ]
-  },
-  {
-   "id": "c14641",
-   "headline_nl": "Nederlandse activisten van Gazavloot doen aangifte van marteling door Israël",
-   "summary_nl": "Nederlandse activisten van Gazavloot hebben aangifte gedaan van marteling door Israël. Het gaat om beschuldigingen tegen Israëlische autoriteiten.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-14T09:56:41.081243+00:00",
-   "posted_at": "2026-12-14T07:07:58+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132372004250476671"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132407791977398429"
     }
    ]
   }
