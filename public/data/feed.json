@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:45:23.836214+00:00",
+ "generated": "2026-12-15T08:50:32.674031+00:00",
  "news": [
   {
    "id": "c15556",
@@ -44,6 +44,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132752546515063211"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2132758792357974090"
     }
    ]
   },
@@ -128,6 +132,29 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2132750878176420012"
+    }
+   ]
+  },
+  {
+   "id": "c15458",
+   "headline_nl": "Nvidia zegt tegen Amazon chipbetalingen tot een jaar te kunnen uitstellen",
+   "summary_nl": "Volgens de Financial Times heeft Nvidia aan Amazon laten weten dat het betalingen voor chips tot een jaar kan uitstellen. Het gaat om een financiële afspraak tussen twee grote techbedrijven.",
+   "rubriek": "Economie",
+   "score": 4.15,
+   "verified_at": "2026-12-15T08:50:32.674031+00:00",
+   "posted_at": "2026-12-15T05:33:04+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132710513389850725"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132739190248911311"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132758847013945723"
     }
    ]
   },
@@ -3365,33 +3392,6 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2132355054178820360"
-    }
-   ]
-  },
-  {
-   "id": "c14520",
-   "headline_nl": "Nog 57 mensen vermoedelijk in kolenmijn West-Bengalen na explosie",
-   "summary_nl": "Na de explosie in een kolenmijn in West-Bengalen zijn volgens een regionale minister nog 57 mensen binnen. Reddingswerkers, ook met hulp van de Indiase luchtmacht, zetten de zoektocht voort in een zeer moeilijke situatie.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-14T04:33:26.393404+00:00",
-   "posted_at": "2026-12-14T01:40:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132289482497904818"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132326400250237370"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2132366474727608421"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2132370438680412305"
     }
    ]
   }
