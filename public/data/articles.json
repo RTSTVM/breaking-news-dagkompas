@@ -1,6 +1,42 @@
 {
- "generated": "2026-12-15T15:59:31.365673+00:00",
+ "generated": "2026-12-15T16:05:10.736276+00:00",
  "articles": [
+  {
+   "id": "c15941",
+   "headline": "Alan Soutar wint van Alexander Merkx in eerste ronde WK darten",
+   "rubriek": "Sport",
+   "lead": "Alan Soutar heeft Alexander Merkx uitgeschakeld in de eerste ronde van het WK darten. De Schot gooide een gemiddelde van bijna 97 en trof zeven keer 180.",
+   "body": "Soutar was dinsdagmiddag in Londen te sterk voor Merkx. Hij liet zijn Nederlandse tegenstander weinig ruimte en won overtuigend. Merkx wilde die middag de Nederlandse eer hooghouden op het toernooi.\n\nOp weg naar de zege maakte Soutar het verschil met koelbloedig afmaken. Met een finish van 76 in twee pijlen vergrootte hij zijn voorsprong op Merkx.\n\nSoutar kijkt na zijn overwinning al vooruit naar de tweede ronde. Hij zou graag Gerwyn Price treffen. \"Ik zou graag over een paar dagen op dat podium tegen Gezzy spelen en hem gewoon een kans geven\", zegt hij.",
+   "published_at": "2026-12-15T15:08:23+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2132855293264503075"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2132859503351677137"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2132865792244883867"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2132867264948945370"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15941.jpg",
+    "credit": "PDC Darts",
+    "credit_url": "https://x.com/OfficialPDC/status/2132859503351677137",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T16:04:50.305522+00:00"
+  },
   {
    "id": "c15927",
    "headline": "Senaatscommissie verhoort toezichthouders over Basel III en GENIUS Act",
@@ -112,6 +148,28 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T14:31:36.414251+00:00"
+  },
+  {
+   "id": "c15854",
+   "headline": "Ledger ontdekt fout in willekeurige getallen die bitcoin-sleutels in gevaar brengt",
+   "rubriek": "Tech",
+   "lead": "Hardwarewallet-maker Ledger heeft de oorzaak gevonden van een lek dat de privésleutels van sommige bitcoin-Taproot-gebruikers blootstelde: een fout in de random-nummergenerator van Ledger OS. Ook zeven andere apps zijn getroffen.",
+   "body": "Ledger publiceerde op 15 december een technisch rapport. Een functie in Ledger OS die willekeurige getallen levert, bleek een bias te hebben: de zes laagste bits waren altijd hetzelfde. Daardoor kan een aanvaller met genoeg handtekeningen van hetzelfde adres de privésleutel herstellen.\n\nNaast Bitcoin Taproot zijn Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi en Solar getroffen. Deze apps gebruiken Schnorr-handtekeningen in de zogeheten random-nonce-modus. Een nonce is een eenmalige willekeurige waarde per handtekening. Is die deels voorspelbaar, dan lekt elke handtekening een beetje informatie over de privésleutel. Volgens Ledger zijn de Secret Recovery Phrases niet geraakt. Ook de hardwarematige generator van het apparaat en de blockchainprotocollen zelf zijn niet getroffen.\n\nHet probleem zat in de functie cx_bn_rng(). Voor een getal van 256 bit trok die 40 willekeurige bytes, maar het getal werd afgerond naar 64 bytes. De overige 24 bytes bleven nul. Daardoor eindigde elke uitkomst op dezelfde zes bits, 000001. Voor de meeste toepassingen maakte dat niets uit. Maar de apps met Schnorr-handtekeningen gebruikten de uitkomst direct als nonce, waardoor hun handtekeningen in sommige gevallen deels voorspelbaar waren.\n\nLedger loste de fout op met een update van Ledger OS en bijgewerkte apps op alle apparaten, ook de oudere Nano S. Die kwam op 11 december uit. Het getal wordt nu helemaal met willekeurige bytes gevuld. Ledger gaat bovendien elke Ledger OS-functie die willekeurige getallen levert regelmatig statistisch testen en de resultaten bij elke release publiceren. Een eerdere beveiligingsupdate van november, versie 2.6.0 van de Bitcoin-app, sloot volgens Ledger de route voor misbruik al. Het bedrijf benadrukt dat die update geen reactie op dit probleem was, maar al eerder was gepland.\n\nHet lek kwam vorige week naar buiten. Ontwikkelaar Robert Clarke zei mensen te helpen van wie de Taproot-adressen waren leeggehaald, en riep Ledger-gebruikers op hun geld te verplaatsen. Zijn melding kwam op de avond van 10 december binnen via het bugbountyprogramma van Ledger. De volgende middag had het bedrijf de oorzaak gevonden en verholpen. Galaxy Research schat dat er mogelijk zo'n 1.211 bitcoin op ongeveer 52.000 Taproot-adressen kwetsbaar is. Daarbij zijn adressen van alle apparaten en software meegeteld. Het bureau vond 22 adressen die op een manier zijn leeggehaald die bij de meldingen past.\n\nHoeveel er is gestolen, staat niet in het rapport. Ledger zegt samen te werken met toonaangevende bedrijven voor onderzoek op de blockchain en het volgen van geld, om de buit te monitoren en waar mogelijk te bevriezen.\n\nGebruikers die vanaf een Taproot-account (adressen die beginnen met bc1p) hebben verstuurd met een Bitcoin-app ouder dan versie 2.6.0, of een van de andere getroffen apps gebruiken, moeten Ledger OS en hun apps updaten en daarna hun geld verplaatsen. Ledger raadt een nieuwe herstelzin van 24 woorden aan. Minimaal moet het geld naar een ander account of een Native SegWit-adres (bc1q). Wie Ordinals, Inscriptions of Runes heeft, verplaatst die eerst met een wallet die Ordinals ondersteunt, om verlies te voorkomen.",
+   "published_at": "2026-12-15T13:50:57+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2132835807228789202"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132867151996305679"
+    }
+   ],
+   "image": null,
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T16:05:10.720861+00:00"
   },
   {
    "id": "c15847",
@@ -17564,66 +17622,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T09:59:42.221431+00:00"
-  },
-  {
-   "id": "c11800",
-   "headline": "Nipah-virus in Telangana: vijf doden en bijna 700 mensen in quarantaine",
-   "rubriek": "Buitenland",
-   "lead": "In de Indiase deelstaat Telangana zijn vijf mensen overleden aan het Nipah-virus. Bijna 700 mensen zitten in thuisquarantaine of in isolatie in het ziekenhuis, melden de autoriteiten.",
-   "body": "Volgens de deelstaatregering zitten 398 mensen in thuisquarantaine en 294 in ziekenhuisisolatie. Eén persoon die positief testte, wordt behandeld. Het is de eerste bekende Nipah-uitbraak in Telangana. De deelstaat is na West-Bengalen en Kerala de derde Indiase deelstaat met besmettingen onder mensen.\n\nDe bron van de uitbraak is officieel nog niet vastgesteld. De gezondheidscommissaris van Telangana zei tegen persbureaus dat het virus mogelijk is begonnen bij een bijeenkomst in het district Jagtial, vorige maand. Daar dronken mensen toddy, een drank van gefermenteerd palmsap. De autoriteiten vermoeden dat vleermuizen dat sap hebben besmet. De verkoop van toddy is in de deelstaat verboden.\n\nDe besmettingen beperken zich tot nu toe tot Jagtial en het naburige district Karimnagar. Gezondheidsdiensten sporen er contacten op en isoleren verdachte gevallen. Het gezondheidsbulletin van de deelstaat meldt daarnaast twee vermoedelijke sterfgevallen in Jagtial bij mensen met vergelijkbare klachten. Besmetting is daarbij niet vastgesteld.\n\nNipah is een zoönose: het virus gaat van dieren over op mensen, via besmet voedsel of nauw contact met een besmet persoon. Vleermuizen die fruit eten gelden als natuurlijke gastheer. Het virus komt vooral van vleermuizen of varkens op de mens, maar overdracht tussen mensen is ook gemeld, vooral bij zorgmedewerkers. Volgens de Wereldgezondheidsorganisatie (WHO) overlijdt 40 tot 75 procent van de besmette mensen. Er is geen behandeling of vaccin, al zijn er middelen in ontwikkeling. De WHO ziet Nipah als prioritaire ziekteverwekker vanwege het epidemische risico.\n\nDe uitbraak is groter dan de eerdere van dit jaar in India. In januari testten twee mensen positief in West-Bengalen en in juni was er één geval in Kerala. Klachten zijn onder meer zware hoofdpijn, ademhalingsproblemen en koorts met hersenzwelling, die tot verwardheid en toevallen kan leiden. Dat zegt Neetu Jain, hoofdarts van het PSRI-ziekenhuis in New Delhi. Zij noemt de situatie in Telangana ‘behoorlijk slecht’, maar de kans dat het virus zich naar andere delen van India verspreidt laag. Omdat het een zoönose is, is de kans kleiner dat het zich verspreidt zoals COVID-19, aldus Jain.\n\nDe Indiase regering stuurt een nationaal responsteam om de lokale autoriteiten te helpen. Minister van Volksgezondheid JP Nadda sprak eerder deze week met premier Revanth Reddy van Telangana en beloofde steun. Inwoners moeten rauw palmsap en toddy mijden, evenals fruit met bijtsporen van vleermuizen of andere dieren. De autoriteiten roepen ook op tot goede handhygiëne en tot afstand van mensen met symptomen. Ze vragen mensen op de officiële gezondheidsbulletins te vertrouwen en geen onbevestigde berichten op sociale media te delen.",
-   "published_at": "2026-12-10T07:11:43+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2130923399400604136"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2130965759928967403"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11800.jpg",
-    "credit": "BBC News (World)",
-    "credit_url": "https://www.bbc.com/news/articles/cm5y1zrpzre8o?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_ptr_name=twitter&at_campaign_type=owned&at_medium=social&at_link_id=F3752076-F468-11F1-A686-F743F16D4CDF&at_bbc_team=editorial&at_format=link&at_campaign=Social_Flow&at_link_origin=BBCWorld&at_link_type=web_link",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T10:15:09.755497+00:00"
-  },
-  {
-   "id": "c11798",
-   "headline": "Met Office: 2027 zeer waarschijnlijk warmste jaar ooit gemeten",
-   "rubriek": "Buitenland",
-   "lead": "Het Britse weerinstituut Met Office voorspelt dat 2027 zeer waarschijnlijk het warmste jaar ooit wordt dat wereldwijd is gemeten. Een krachtige El Niño speelt daarbij een rol.",
-   "body": "Volgens het Met Office, de nationale weerdienst van het Verenigd Koninkrijk, staat de aarde aan de vooravond van het heetste jaar uit de geregistreerde geschiedenis. Het instituut noemt een nieuw record voor 2027 \"very likely\", oftewel zeer waarschijnlijk.\n\nEen belangrijke factor is de El Niño die zich in de Stille Oceaan opbouwt. Dat krachtige klimaatpatroon versterkt de effecten van klimaatverandering, aldus de weerdienst.\n\nNick Dunstone, Science Fellow bij het Met Office, wijst naar de uitstoot van broeikasgassen. \"De wetenschap is ondubbelzinnig: de concentraties broeikasgassen in de atmosfeer blijven stijgen\", zegt hij. Volgens Dunstone drijven die concentraties de wereldwijde temperaturen op. Ze veroorzaken ook de regionale extremen die nu al te zien zijn.",
-   "published_at": "2026-12-10T07:06:43+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130922142011154579"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2130980954587979885"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2130998479975547103"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11798.jpg",
-    "credit": "AFP News Agency",
-    "credit_url": "https://x.com/AFP/status/2130922142011154579",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T12:36:57.967544+00:00"
   }
  ]
 }
