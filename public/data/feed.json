@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:54:32.564578+00:00",
+ "generated": "2026-12-15T19:59:44.305744+00:00",
  "news": [
   {
    "id": "c16225",
@@ -48,6 +48,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132917902739410966"
+    }
+   ]
+  },
+  {
+   "id": "c16158",
+   "headline_nl": "Italiaanse vertrekheffing geldt alleen bij verhuizen naar EU-belastingparadijzen zoals Rusland",
+   "summary_nl": "De heffing die Italië voorstelt geldt alleen voor mensen die naar rechtsgebieden op de EU-zwarte lijst van belastingparadijzen verhuizen, zoals Rusland. Verhuizingen naar andere landen vallen er niet onder.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-15T19:59:44.305744+00:00",
+   "posted_at": "2026-12-15T18:42:16+00:00",
+   "sources": [
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2132909122479649124"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132926194911695333"
     }
    ]
   },
@@ -3385,25 +3404,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132529124652560556"
-    }
-   ]
-  },
-  {
-   "id": "c14963",
-   "headline_nl": "Braziliaans Congres herschrijft fiscaal pakket van president Lula",
-   "summary_nl": "Het Braziliaanse Congres heeft de tweede fase van Lula's fiscale aanpassing in enkele dagen goedgekeurd. Parlementariërs hebben het pakket tijdens die behandeling in hun eigen voordeel herschreven.",
-   "rubriek": "Economie",
-   "score": 2.9,
-   "verified_at": "2026-12-14T16:39:54.849015+00:00",
-   "posted_at": "2026-12-14T15:31:50+00:00",
-   "sources": [
-    {
-     "name": "The Brazilian Report",
-     "url": "https://x.com/BrazilianReport/status/2132498807816405211"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132512199306367310"
     }
    ]
   }
