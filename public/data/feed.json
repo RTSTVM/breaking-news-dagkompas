@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:14:56.935109+00:00",
+ "generated": "2026-12-15T14:20:27.391921+00:00",
  "news": [
   {
    "id": "c15847",
@@ -1046,6 +1046,25 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2132788193204346963"
+    }
+   ]
+  },
+  {
+   "id": "c15388",
+   "headline_nl": "Japanse bendeleider ter dood veroordeeld voor 'Luffy'-overvallen vanuit cel",
+   "summary_nl": "Een Japanse misdaadbaas is ter dood veroordeeld omdat hij vanuit de gevangenis de overvallen van de 'Luffy'-groep zou hebben aangestuurd. De overvallen werden uitgevoerd terwijl hij in detentie zat.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-15T14:20:27.391921+00:00",
+   "posted_at": "2026-12-15T02:57:48+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2132671435692810550"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132841144488763879"
     }
    ]
   },
@@ -3393,29 +3412,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2132673635068383240"
-    }
-   ]
-  },
-  {
-   "id": "c14698",
-   "headline_nl": "Politie grijpt in bij ruzie tussen Getafe-trainer Bordalás en clubdirectielid",
-   "summary_nl": "De Baskische politie moest zondag ingrijpen bij een conflict tussen Getafe-trainer José Bordalás en een lid van de clubdirectie. De aanleiding van de ruzie is niet duidelijk gemaakt.",
-   "rubriek": "Sport",
-   "score": 3.35,
-   "verified_at": "2026-12-14T13:18:02.026773+00:00",
-   "posted_at": "2026-12-14T08:41:05+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132395439664054748"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2132462756037271577"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132505576680640552"
     }
    ]
   }
