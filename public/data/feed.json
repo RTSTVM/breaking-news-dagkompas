@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:01:13.549572+00:00",
+ "generated": "2026-12-15T05:16:28.012957+00:00",
  "news": [
   {
    "id": "c15426",
@@ -17,6 +17,29 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132690132792987709"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132703981948600501"
+    }
+   ]
+  },
+  {
+   "id": "c15391",
+   "headline_nl": "Venezolaanse interim-president pardonneert 1.200 mensen, onder wie politieke gevangenen",
+   "summary_nl": "Interim-president Delcy Rodríguez heeft 1.200 mensen gepardonneerd, waaronder politieke gevangenen. De pardonnering volgt op de politieke onrust in Venezuela.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-15T05:16:28.012957+00:00",
+   "posted_at": "2026-12-15T02:45:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132668235673714770"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2132702300376346788"
     }
    ]
   },
@@ -427,6 +450,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132648093011066928"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132704078421540911"
     }
    ]
   },
@@ -3393,25 +3420,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132393489077875081"
-    }
-   ]
-  },
-  {
-   "id": "c14451",
-   "headline_nl": "Russische minister Lavrov arriveert in Miami voor G20-top; Poetin neemt virtueel deel",
-   "summary_nl": "Lavrov leidt de Russische delegatie op de G20-top in Miami, terwijl president Poetin virtueel deelneemt. Oekraïne is niet uitgenodigd voor de top in welke hoedanigheid dan ook.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-14T07:53:11.231998+00:00",
-   "posted_at": "2026-12-13T22:22:35+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2132239788988043378"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132380142538289445"
     }
    ]
   }
