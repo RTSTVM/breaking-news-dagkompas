@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-15T10:41:44.108099+00:00",
+ "generated": "2026-12-15T13:11:35.140331+00:00",
  "videos": [
+  {
+   "date": "2026-12-15",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c15323",
+   "headline_nl": "Noord-Korea signaleert verschuiving in kernwapenbeleid na Japanse raketinzet",
+   "rubriek": "Buitenland",
+   "duration_s": 35,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_5_131123.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_5_131123.jpg",
+   "produced_at": "2026-12-15T13:11:35.140143+00:00"
+  },
   {
    "date": "2026-12-15",
    "position": 4,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_5_130318.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_5_130318.jpg",
    "produced_at": "2026-12-03T13:03:24.645356+00:00"
-  },
-  {
-   "date": "2026-12-03",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c7355",
-   "headline_nl": "Tachtigjarige contrabassist gedood bij Russische aanval op Nationale Opera in Kyiv",
-   "rubriek": "Buitenland",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_4_123451.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_4_123451.jpg",
-   "produced_at": "2026-12-03T12:34:56.689117+00:00"
   }
  ],
  "show": {
