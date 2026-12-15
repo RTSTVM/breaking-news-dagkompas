@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:47:24.706056+00:00",
+ "generated": "2026-12-15T22:52:40.283756+00:00",
  "news": [
   {
    "id": "c16325",
@@ -86,6 +86,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132969841329840494"
+    }
+   ]
+  },
+  {
+   "id": "c16236",
+   "headline_nl": "Trump en Xi willen praten over 'vangrails' voor AI-veiligheid",
+   "summary_nl": "Trump zegt dat hij en de Chinese president Xi zullen spreken over mogelijke AI-richtlijnen. Het signaal is dat de twee grootste AI-mogendheden de veiligheid van de technologie opnieuw willen aanpakken.",
+   "rubriek": "Tech",
+   "score": 6.55,
+   "verified_at": "2026-12-15T22:52:40.283756+00:00",
+   "posted_at": "2026-12-15T19:52:49+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132926874242158988"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132970786218807478"
     }
    ]
   },
@@ -3389,33 +3408,6 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2132559316582285476"
-    }
-   ]
-  },
-  {
-   "id": "c15139",
-   "headline_nl": "OpenAI presenteert Skydive, systeem om een Mac volledig met stem te bedienen",
-   "summary_nl": "OpenAI lanceert Skydive, dat een Mac op menselijke of hogere snelheid met de stem kan besturen. Sam Altman noemt het de volgende invoermethode na multi-touch.",
-   "rubriek": "Tech",
-   "score": 5.35,
-   "verified_at": "2026-12-14T19:46:40.137980+00:00",
-   "posted_at": "2026-12-14T19:08:07+00:00",
-   "sources": [
-    {
-     "name": "Mark Gurman",
-     "url": "https://x.com/markgurman/status/2132553237920162272"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132554985346945036"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2132561030869897454"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2132568438186934522"
     }
    ]
   }

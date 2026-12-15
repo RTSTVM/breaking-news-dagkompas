@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:52:14.233443+00:00",
+ "generated": "2026-12-15T22:57:26.739657+00:00",
  "articles": [
   {
    "id": "c16325",
@@ -116,6 +116,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T20:11:59.987117+00:00"
+  },
+  {
+   "id": "c16236",
+   "headline": "Trump en Xi willen praten over 'vangrails' voor AI-veiligheid",
+   "rubriek": "Tech",
+   "lead": "President Trump wil met de Chinese president Xi praten over 'vangrails' voor kunstmatige intelligentie. Volgens hem kan dat zelfs het belangrijkste gespreksonderwerp worden tijdens hun diner op dinsdag.",
+   "body": "Trump zei dat hij en Xi gaan bespreken welke richtlijnen er voor AI moeten komen. Het is een nieuw signaal dat de twee grootste AI-mogendheden de veiligheid van de technologie weer willen aanpakken.\n\nDe president sprak op een persconferentie aan het einde van de G20-top in Miami. Hij hield daar open dat Washington en Peking samen kunnen optrekken bij het opstellen van waarborgen voor AI. Eenzijdige beperkingen zouden volgens hem China juist een voordeel kunnen geven.\n\n\"Ik zeg je dat het misschien wel het belangrijkste onderwerp wordt: het woord 'guard rail'\", zei Trump.\n\nDe twee leiders ontmoeten elkaar later op dinsdag tijdens een diner. Het is hun vierde ontmoeting dit jaar.",
+   "published_at": "2026-12-15T19:52:49+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132926874242158988"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132970786218807478"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5474035/pexels-photo-5474035.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "cottonbro studio",
+    "credit_url": "https://www.pexels.com/@cottonbro",
+    "pexels_id": 5474035,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T22:57:26.725429+00:00"
   },
   {
    "id": "c16227",
@@ -17584,34 +17612,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T16:46:24.359012+00:00"
-  },
-  {
-   "id": "c12205",
-   "headline": "Trump: VS en China verlengen handelstruce",
-   "rubriek": "Economie",
-   "lead": "President Trump zegt dat de Verenigde Staten de handelstruce met China verlengen. De afspraak loopt volgende maand af. Trump bereidt zich voor op een ontmoeting met Xi Jinping.",
-   "body": "Trump maakte bekend dat de VS en China hun handelstruce gaan verlengen. De huidige afspraak verloopt volgende maand.\n\nDe president zegt dit terwijl hij zich voorbereidt op een bijeenkomst met de Chinese president Xi Jinping. Die ontmoeting vindt plaats tijdens de top van de G20 in Miami.",
-   "published_at": "2026-12-10T14:59:37+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131041149473230874"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131073977531462006"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/7519262/pexels-photo-7519262.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Ollie Craig",
-    "credit_url": "https://www.pexels.com/@olliecraig1",
-    "pexels_id": 7519262,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T17:34:19.010388+00:00"
   }
  ]
 }
