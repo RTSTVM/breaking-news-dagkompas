@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:58:31.431058+00:00",
+ "generated": "2026-12-15T12:03:43.981862+00:00",
  "news": [
   {
    "id": "c15710",
@@ -67,6 +67,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2132800554120147104"
+    }
+   ]
+  },
+  {
+   "id": "c15642",
+   "headline_nl": "Akkoord over minimaal twee dagen rust tussen voetbalwedstrijden voor spelers",
+   "summary_nl": "Er is een akkoord bereikt om spelers minstens twee volle dagen rust te geven tussen twee wedstrijden. Zo kunnen clubs die donderdag in Europa spelen zaterdag weer in de competitie aantreden.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-15T12:03:43.981862+00:00",
+   "posted_at": "2026-12-15T09:40:07+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132772685587390487"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132807039474659660"
     }
    ]
   },
@@ -3365,29 +3384,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132376575077191782"
-    }
-   ]
-  },
-  {
-   "id": "c14630",
-   "headline_nl": "Politie arresteert betogers die snelweg in Tel Aviv blokkeerden",
-   "summary_nl": "Israëlische politie heeft mensen opgepakt die de belangrijkste snelweg van Tel Aviv blokkeerden. Eerder waren duizenden rechtse betogers op de weg gegaan na een oproep van Netanyahu.",
-   "rubriek": "Buitenland",
-   "score": 6.4,
-   "verified_at": "2026-12-14T09:56:41.081243+00:00",
-   "posted_at": "2026-12-14T07:00:44+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132370183943500094"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132410736400097767"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132523774033432898"
     }
    ]
   }
