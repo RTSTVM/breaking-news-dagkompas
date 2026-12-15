@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-15T13:54:00.222864+00:00",
+ "generated": "2026-12-15T13:59:01.185725+00:00",
  "news": [
+  {
+   "id": "c15847",
+   "headline_nl": "Nieuwe trailer Narnia: The Magician's Nephew met Meryl Streep als Aslan",
+   "summary_nl": "De trailer van Narnia: The Magician's Nephew is verschenen, met Meryl Streep als Aslan en Emma Mackey als de Witte Heks. De film verschijnt later als vervolg op de eerdere Narnia-verfilmingen.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-15T13:59:01.185725+00:00",
+   "posted_at": "2026-12-15T13:42:47+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132833752976183631"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132836255951900914"
+    }
+   ]
+  },
   {
    "id": "c15844",
    "headline_nl": "Iraola: Van Dijk en Gravenberch nog niet beschikbaar voor Liverpool",
@@ -45,8 +64,8 @@
   },
   {
    "id": "c15829",
-   "headline_nl": "WK darts: Justin Hood leidt tegen Daniel Larsson in openingspartij",
-   "summary_nl": "Justin Hood heeft in zijn eerste ronde van het WK darts een ruime voorsprong op Daniel Larsson. Ook Dutch speler Merkx komt later op de dag in actie.",
+   "headline_nl": "Justin Hood wint van Daniel Larsson in eerste ronde WK darten",
+   "summary_nl": "Justin Hood heeft in de eerste ronde van het WK darten in Alexandra Palace een overwinning geboekt op Daniel Larsson. Hood hield stand na een opmars van Larsson in het midden van de wedstrijd.",
    "rubriek": "Sport",
    "score": 4.6,
    "verified_at": "2026-12-15T13:27:26.364750+00:00",
@@ -63,6 +82,10 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2132834765980229873"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2132834342665699725"
     }
    ]
   },
@@ -3377,29 +3400,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132505576680640552"
-    }
-   ]
-  },
-  {
-   "id": "c14694",
-   "headline_nl": "VS hebben via Amerikaanse onderdelen invloed op ASML-activiteiten in China",
-   "summary_nl": "Een analyse van SCMP laat zien dat in ASML-machines gebruikte Amerikaanse componenten Washington de mogelijkheid geven om de chipmachineactiviteiten van het Nederlandse bedrijf in China te beïnvloeden. Dat geeft de VS extra hefboom in de exportcontroles.",
-   "rubriek": "Tech",
-   "score": 4.3,
-   "verified_at": "2026-12-14T15:21:55.211950+00:00",
-   "posted_at": "2026-12-14T08:40:31+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132395299188756717"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132489042948174244"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132519313852543067"
     }
    ]
   }
