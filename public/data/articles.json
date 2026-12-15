@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:50:37.766497+00:00",
+ "generated": "2026-12-15T19:55:49.546989+00:00",
  "articles": [
   {
    "id": "c16225",
@@ -3646,6 +3646,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T03:49:14.914668+00:00"
+  },
+  {
+   "id": "c15197",
+   "headline": "Goldman Sachs verlaagt groeiverwachting VS na recente financiële onrust",
+   "rubriek": "Economie",
+   "lead": "Goldman Sachs heeft zijn verwachting voor de economische groei in de Verenigde Staten verlaagd. De bank deed dat ruim een maand nadat het de macro-outlook voor 2027 publiceerde.",
+   "body": "In de nieuwe raming verwerkt Goldman Sachs de recente onrust op de financiële markten. Die volatiliteit heeft volgens de bank het enthousiasme over kunstmatige intelligentie wat getemperd.\n\nDe eerdere macro-outlook voor 2027 verscheen nog maar iets meer dan een maand geleden. De groeiverwachting voor de Amerikaanse economie is sindsdien naar beneden bijgesteld.",
+   "published_at": "2026-12-14T20:30:16+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132573911959134372"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132925564298404282"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15197.jpg",
+    "credit": "Deadline",
+    "credit_url": "https://deadline.com/2026/12/johnny-depp-docuseries-netflix-1237251011/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T19:55:49.533901+00:00"
   },
   {
    "id": "c15198",
@@ -17610,34 +17638,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T12:52:36.254694+00:00"
-  },
-  {
-   "id": "c12069",
-   "headline": "Senator Lummis dient HOLD Act in over nieuwe munten bij bitcoin-ETF's",
-   "rubriek": "Tech",
-   "lead": "Senator Cynthia Lummis heeft de HOLD Act ingediend. Het wetsvoorstel verplicht bitcoin-ETF's om nieuwe munten uit een netwerkfork minstens 180 dagen te bewaren, zodat één grote partij niet eenzijdig beslist.",
-   "body": "De Republikeinse senator uit Wyoming diende woensdag de Hard Fork Oversight and Limited Disposition Act in. De wet geldt voor bestaande en nieuwe spot-crypto-ETP's die één enkele cryptomunt volgen. Het doel: voorkomen dat een grote vermogensbeheerder alleen bepaalt wat er met de munten van beleggers gebeurt als een blockchain in tweeën splitst.\n\nFondsen moeten nieuwe munten uit een fork minimaal 180 dagen aanhouden. Ze moeten vooraf bekendmaken welke objectieve regels ze gebruiken om te bepalen welke chain het referentienetwerk is. Ook moeten ze belangrijke forks melden bij de SEC. Houdt een afgesplitste munt 30 handelsdagen achter elkaar minstens 10 procent van de marktwaarde van het origineel, dan heeft het fonds toestemming van de SEC nodig om de munt te verkopen of los te laten.\n\nLummis noemt geen naam, maar het voorstel mikt duidelijk op BlackRock. Volgens het prospectus van de grootste spot-bitcoin-ETF, de iShares Bitcoin Trust (IBIT), mag de sponsor kiezen welk netwerk als bitcoin geldt. Het fonds kan dan blijvend afstand doen van de afgewezen munt. \"De zakelijke beslissing van één grote instelling mag niet de hele markt sturen\", aldus Lummis.\n\nDe senator koppelt het voorstel aan de dreiging van quantumcomputers. Ontwikkelaars werken aan quantumbestendige blockchains, na waarschuwingen dat vooruitgang in AI en quantumtechnologie ooit de cryptografie achter bitcoin-wallets kan kraken. Een Google-model schat dat een krachtig genoeg apparaat een bitcoinsleutel in ongeveer 21 seconden kan achterhalen. Een conflict over hoe die verdediging wordt opgewaardeerd, kan het netwerk volgens Lummis splijten. Fondshouders zitten dan vast aan de munt die hun sponsor kiest.\n\nDe tijd is krap. Lummis kondigde vorig jaar aan dat ze niet herkozen wil worden. Haar termijn loopt begin januari af, op 3 januari stopt ze. Kamerlid Harriet Hageman neemt haar zetel naar verwachting over. Een andere wetgever moet het voorstel dus opnieuw indienen als het niet op tijd wordt aangenomen. Ook ander cryptowetgeving staat stil: de Clarity Act over marktstructuur haalde het in de Senaat niet.\n\nAls de wet er komt, gaan de forkregels 180 dagen na inwerkingtreding gelden. De SEC moet binnen een jaar regels opstellen en daarover aan het Congres rapporteren.",
-   "published_at": "2026-12-10T12:33:08+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2131004287173919200"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2131095917910532503"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12069.jpg",
-    "credit": "CoinDesk",
-    "credit_url": "https://x.com/CoinDesk/status/2131004287173919200",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T18:53:27.377102+00:00"
   }
  ]
 }
