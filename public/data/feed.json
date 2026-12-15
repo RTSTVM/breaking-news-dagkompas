@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T16:33:22.502016+00:00",
+ "generated": "2026-12-15T16:38:48.207096+00:00",
  "news": [
   {
    "id": "c16013",
@@ -22,8 +22,8 @@
   },
   {
    "id": "c15966",
-   "headline_nl": "Lambiase mag van Red Bull Racing al in januari naar McLaren",
-   "summary_nl": "Red Bull Racing en McLaren zijn akkoord gegaan dat Gianpiero Lambiase een half jaar eerder dan gepland bij McLaren aan de slag gaat. Hij vertrekt daardoor eerder bij Red Bull dan de oorspronkelijke datum van juli 2027.",
+   "headline_nl": "Lambiase verlaat Red Bull Racing en wordt Chief Racing Officer bij McLaren per 1 juli 2027",
+   "summary_nl": "Gianpiero Lambiase, de race-engineer van Max Verstappen, heeft Red Bull Racing verlaten na ruim tien jaar. Hij begint op 1 juli 2027 officieel als Chief Racing Officer bij McLaren, zo bevestigt het team.",
    "rubriek": "Sport",
    "score": 3.6,
    "verified_at": "2026-12-15T16:22:53.023388+00:00",
@@ -40,6 +40,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132872081758986585"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2132877318469132517"
     }
    ]
   },
@@ -140,6 +144,25 @@
     {
      "name": "Kitco News",
      "url": "https://x.com/KitcoNewsNOW/status/2132842835393098196"
+    }
+   ]
+  },
+  {
+   "id": "c15877",
+   "headline_nl": "NYSE-marktdata nu live onchain via Chainlink",
+   "summary_nl": "Realtime marktdata van de NYSE is via Chainlink beschikbaar op de blockchain, voor aandelen en ETF's ter waarde van 30 biljoen dollar. Dit maakt prijsvorming en risicobeheer voor getokeniseerde aandelen mogelijk.",
+   "rubriek": "Tech",
+   "score": 4.0,
+   "verified_at": "2026-12-15T16:38:48.207096+00:00",
+   "posted_at": "2026-12-15T14:17:01+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2132842367065399611"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132876601490891060"
     }
    ]
   },
@@ -3393,25 +3416,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132446924712100162"
-    }
-   ]
-  },
-  {
-   "id": "c14788",
-   "headline_nl": "Joost Luiten twijfelt aan terugkeer Tiger Woods naar de top",
-   "summary_nl": "Golfer Joost Luiten heeft twijfels over een terugkeer van Tiger Woods naar de top, maar sluit die niet uit. Hij vindt dat Woods een mooi slot verdient.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-14T11:45:06.293156+00:00",
-   "posted_at": "2026-12-14T11:17:10+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132434720877093130"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132438717516190051"
     }
    ]
   }

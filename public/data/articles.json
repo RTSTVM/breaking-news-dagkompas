@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T16:36:06.703360+00:00",
+ "generated": "2026-12-15T16:41:18.866659+00:00",
  "articles": [
   {
    "id": "c16013",
@@ -180,6 +180,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T14:31:18.238110+00:00"
+  },
+  {
+   "id": "c15877",
+   "headline": "NYSE-marktdata nu live onchain via Chainlink",
+   "rubriek": "Tech",
+   "lead": "Realtime marktdata van de New York Stock Exchange (NYSE) is nu onchain beschikbaar via Chainlink DataLink. Het gaat om Amerikaanse aandelen en ETF's met een gezamenlijke waarde van meer dan 30 biljoen dollar.",
+   "body": "De data bestaat uit realtime koersen en handelsgegevens van de NYSE. Ze zijn toegankelijk op meer dan 70 blockchains. Volgens Chainlink gaat het om drie datafeeds.\n\nDe gegevens zijn bedoeld voor allerlei toepassingen rond getokeniseerde aandelen. Denk aan prijsbepaling en waardering, maar ook aan risicobeheer en workflows waarbij zekerheden worden gesteld. Het is de eerste keer dat deze gegevens onchain beschikbaar zijn.\n\nChainlink stelt dat de feeds kunnen dienen om getokeniseerde aandelen en ETF's van een prijs te voorzien. Ook kunnen ze de waarde bepalen van getokeniseerde aandelen die als onderpand worden ingezet.",
+   "published_at": "2026-12-15T14:17:01+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2132842367065399611"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132876601490891060"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15877.jpg",
+    "credit": "CoinDesk",
+    "credit_url": "https://x.com/CoinDesk/status/2132842367065399611",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T16:41:18.853104+00:00"
   },
   {
    "id": "c15874",
@@ -17590,34 +17618,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T12:36:48.377372+00:00"
-  },
-  {
-   "id": "c11828",
-   "headline": "Olivia Dean schikt copyrightzaak met uitgever van Bill Withers",
-   "rubriek": "Cultuur en leven",
-   "lead": "Zangeres Olivia Dean heeft een akkoord bereikt met de uitgever van Bill Withers. De zaak draaide om de beschuldiging dat haar nummer I've Seen It een melodie van Withers overneemt.",
-   "body": "Beide partijen zouden een schikking hebben getroffen in de copyrightzaak. De uitgever van Withers' muziek beschuldigde de 27-jarige Dean begin oktober van plagiaat.\n\nHet gaat om het nummer I've Seen It van Deans album The Art of Loving. Volgens de uitgever bevat het nummer een melodie uit Just the Two of Us, de hit van Withers uit 1981.\n\nIn de rechtbankpapieren die begin oktober werden ingediend, stelde de uitgever dat de twee nummers \"overduidelijk en onontkoombaar\" op elkaar lijken. Een musicoloog die de uitgever had ingeschakeld, zag \"aanzienlijke overeenkomsten\". Volgens die musicoloog is meerdere keren een \"kenmerkende, beschermbare melodie\" gekopieerd.\n\nThe Art of Loving verscheen vorig jaar. Op het album staan ook de hits Man I Need en So Easy (To Fall in Love). Dean won dit jaar bij de Grammy Awards de prijs voor beste nieuwe artiest.",
-   "published_at": "2026-12-10T07:37:35+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2130929907047768410"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2130952869889167497"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11828.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/muziek/6419392/olivia-dean-treft-schikking-met-uitgever-van-bill-withers-in-plagiaatzaak.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T09:28:11.077703+00:00"
   }
  ]
 }
