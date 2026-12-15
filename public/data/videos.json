@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-15T13:11:35.140331+00:00",
+ "generated": "2026-12-15T13:20:01.759545+00:00",
  "videos": [
+  {
+   "date": "2026-12-15",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c15305",
+   "headline_nl": "Marokko benoemt eerste ambassadeur in Israël, bijna zes jaar na Abraham-akkoorden",
+   "rubriek": "Buitenland",
+   "duration_s": 37,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_6_131954.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_6_131954.jpg",
+   "produced_at": "2026-12-15T13:20:01.759475+00:00"
+  },
   {
    "date": "2026-12-15",
    "position": 5,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_6_130701.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_6_130701.jpg",
    "produced_at": "2026-12-03T13:07:08.508429+00:00"
-  },
-  {
-   "date": "2026-12-03",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c6688",
-   "headline_nl": "Yen zakt door 161 per dollar door sterke Amerikaanse economie",
-   "rubriek": "Economie",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_5_130318.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_5_130318.jpg",
-   "produced_at": "2026-12-03T13:03:24.645356+00:00"
   }
  ],
  "show": {
