@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-15T09:16:49.889971+00:00",
+ "generated": "2026-12-15T09:44:13.780970+00:00",
  "videos": [
+  {
+   "date": "2026-12-15",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c15530",
+   "headline_nl": "Von der Leyen op G20: alleen Poetin staat vrede in Oekraïne in de weg",
+   "rubriek": "Buitenland",
+   "duration_s": 31,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_3_094345.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_3_094345.jpg",
+   "produced_at": "2026-12-15T09:44:13.780862+00:00"
+  },
   {
    "date": "2026-12-15",
    "position": 2,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_3_112913.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_3_112913.jpg",
    "produced_at": "2026-12-03T11:29:19.056665+00:00"
-  },
-  {
-   "date": "2026-12-03",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c7221",
-   "headline_nl": "Hack maakt cadeaukaarten van VVV, Bol en Hema niet bruikbaar",
-   "rubriek": "Tech",
-   "duration_s": 27,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_2_103611.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_2_103611.jpg",
-   "produced_at": "2026-12-03T10:36:17.795758+00:00"
   }
  ],
  "show": {
