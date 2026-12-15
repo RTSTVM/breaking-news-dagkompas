@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T01:57:05.096401+00:00",
+ "generated": "2026-12-15T02:12:36.204536+00:00",
  "news": [
   {
    "id": "c15347",
@@ -67,6 +67,29 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2132651428674212123"
+    }
+   ]
+  },
+  {
+   "id": "c15327",
+   "headline_nl": "Dionne Warwick kondigt einde aan van live optredens",
+   "summary_nl": "De 86-jarige zangeres zegt na een carrière van zes decennia te stoppen met live optreden. Ze sluit niet uit dat ze nog op een podium verschijnt om een prijs uit te reiken.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-15T02:12:36.204536+00:00",
+   "posted_at": "2026-12-14T23:39:39+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132621570136764632"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132631344777732122"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132656428963995679"
     }
    ]
   },
@@ -1309,8 +1332,8 @@
   },
   {
    "id": "c14837",
-   "headline_nl": "New Yorkse raadslid wil voorspellingsmarkten ondervragen over jonge handelaars",
-   "summary_nl": "Het New Yorkse gemeenteraadslid Shekar Krishnan gaat maandag onder ede Kalshi, Polymarket, Coinbase en Gemini ondervragen. Hij stelt dat jonge New Yorkers veel geld verliezen door een gebrek aan regelgeving.",
+   "headline_nl": "Hoorzitting New Yorkse raad: Kalshi, Polymarket en Coinbase verhoord over voorspellingsmarkten",
+   "summary_nl": "Vertegenwoordigers van Kalshi, Polymarket, Coinbase, Gemini en Novig hebben onder ede verklaard over hun marketingpraktijken tijdens een hoorzitting van de New Yorkse gemeenteraad. Raadsleden en consumentenorganisaties zien voorspellingsmarkten als gokken en niet als financiële dienstverlening.",
    "rubriek": "Tech",
    "score": 3.6,
    "verified_at": "2026-12-14T21:51:02.117034+00:00",
@@ -1323,6 +1346,10 @@
     {
      "name": "Eleanor Terrett",
      "url": "https://x.com/EleanorTerrett/status/2132588472989065439"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2132653471497060373"
     }
    ]
   },
@@ -3393,29 +3420,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2132308800896217125"
-    }
-   ]
-  },
-  {
-   "id": "c14380",
-   "headline_nl": "Aston Martin verbreekt per direct banden met Amerikaans drone-bedrijf Ondas",
-   "summary_nl": "Aston Martin stopt met onmiddellijke ingang de meerjarige samenwerking met Ondas, die nog geen maand eerder was aangekondigd. Het besluit volgt op berichtgeving van The Guardian over het drones-bedrijf dat Israëlische overheidsdrones maakt.",
-   "rubriek": "Sport",
-   "score": 5.25,
-   "verified_at": "2026-12-13T20:09:14.038808+00:00",
-   "posted_at": "2026-12-13T18:55:19+00:00",
-   "sources": [
-    {
-     "name": "Erik van Haren",
-     "url": "https://x.com/ErikvHaren/status/2132187627592057266"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132194466295361991"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132201831342199152"
     }
    ]
   }
