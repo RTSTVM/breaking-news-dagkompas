@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:50:46.932423+00:00",
+ "generated": "2026-12-15T18:56:06.800663+00:00",
  "news": [
   {
    "id": "c16135",
@@ -246,6 +246,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2132908353802412160"
+    }
+   ]
+  },
+  {
+   "id": "c15979",
+   "headline_nl": "SEC geeft WisdomTree groen licht voor tokenized ETF op 500 grote Amerikaanse bedrijven",
+   "summary_nl": "Medewerkers van de Amerikaanse toezichthouder SEC hebben een no-action letter afgegeven aan WisdomTree voor een getokeniseerde ETF. Beleggers kunnen de ETF als aandeel of als token houden, met dezelfde stemrechten en dividendrechten.",
+   "rubriek": "Economie",
+   "score": 5.35,
+   "verified_at": "2026-12-15T18:56:06.800663+00:00",
+   "posted_at": "2026-12-15T15:45:25+00:00",
+   "sources": [
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2132864614660559324"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2132866118578553058"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132910375356002391"
     }
    ]
   },
@@ -3369,25 +3392,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132548701281309136"
-    }
-   ]
-  },
-  {
-   "id": "c14932",
-   "headline_nl": "Vitesse houdt Alexander Büttner buiten selectie tot na de winterstop",
-   "summary_nl": "Vitesse heeft aanvoerder Alexander Büttner dit jaar niet opgenomen in de selectie. Hij is pas na de winterstop weer welkom.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-14T15:52:57.254507+00:00",
-   "posted_at": "2026-12-14T14:43:38+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2132486678279254421"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132497502750261739"
     }
    ]
   }
