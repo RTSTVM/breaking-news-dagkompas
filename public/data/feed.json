@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T12:09:03.564168+00:00",
+ "generated": "2026-12-15T12:14:04.521527+00:00",
  "news": [
   {
    "id": "c15710",
@@ -21,6 +21,29 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2132805875622457533"
+    }
+   ]
+  },
+  {
+   "id": "c15678",
+   "headline_nl": "Grote webwinkels verbeteren toegankelijkheid na eis van toezichthouder ACM",
+   "summary_nl": "Grote webwinkels moeten hun sites beter toegankelijk maken voor mensen met een beperking. De maatregelen volgen op een eis van toezichthouder ACM.",
+   "rubriek": "Economie",
+   "score": 3.9,
+   "verified_at": "2026-12-15T12:14:04.521527+00:00",
+   "posted_at": "2026-12-15T10:25:01+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132783993330254291"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132783981393285198"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132808678570864792"
     }
    ]
   },
@@ -3357,33 +3380,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2132407791977398429"
-    }
-   ]
-  },
-  {
-   "id": "c14627",
-   "headline_nl": "Groot-Brittannië sanctioneert Russische FSB om cyberaanval op energiesector; Kremlin wijst beschuldigingen af",
-   "summary_nl": "Groot-Brittannië heeft de Russische veiligheidsdienst FSB gesanctioneerd vanwege een cyberaanval op de energiesector in juni. De Kremlin noemt de beschuldigingen 'volstrekt ongegrond'.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-14T07:22:07.959905+00:00",
-   "posted_at": "2026-12-14T07:01:47+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2132370448797073565"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132373789996404804"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2132377805350457586"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132376575077191782"
     }
    ]
   }
