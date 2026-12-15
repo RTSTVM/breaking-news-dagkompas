@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-15T09:44:13.780970+00:00",
+ "generated": "2026-12-15T10:41:44.108099+00:00",
  "videos": [
+  {
+   "date": "2026-12-15",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c15676",
+   "headline_nl": "Van Bronckhorst stapt op als trainer van Feyenoord",
+   "rubriek": "Sport",
+   "duration_s": 29,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_4_103659.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_4_103659.jpg",
+   "produced_at": "2026-12-15T10:37:06.365697+00:00"
+  },
   {
    "date": "2026-12-15",
    "position": 3,
@@ -708,26 +720,14 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_4_123451.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_4_123451.jpg",
    "produced_at": "2026-12-03T12:34:56.689117+00:00"
-  },
-  {
-   "date": "2026-12-03",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c6945",
-   "headline_nl": "Negen Israëlische extremisten krijgen contactverbod na geweld op Westelijke Jordaanoever",
-   "rubriek": "Buitenland",
-   "duration_s": 36,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_3_112913.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_3_112913.jpg",
-   "produced_at": "2026-12-03T11:29:19.056665+00:00"
   }
  ],
  "show": {
   "date": "2026-12-15",
   "title": "Breaking News - de uitzending",
-  "duration_s": 235,
-  "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/uitzending_091526.mp4",
-  "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/uitzending_091526.jpg",
-  "produced_at": "2026-12-15T09:16:49.889911+00:00"
+  "duration_s": 227,
+  "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/uitzending_104132.mp4",
+  "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/uitzending_104132.jpg",
+  "produced_at": "2026-12-15T10:41:44.108041+00:00"
  }
 }
