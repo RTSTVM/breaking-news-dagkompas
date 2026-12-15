@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-15T09:05:26.694870+00:00",
+ "generated": "2026-12-15T09:10:18.304401+00:00",
  "videos": [
+  {
+   "date": "2026-12-15",
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c15426",
+   "headline_nl": "Sir Patrick Stewart overleden; Avengers: Doomsday opgedragen aan hem",
+   "rubriek": "Cultuur en leven",
+   "duration_s": 31,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_2_090915.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_2_090915.jpg",
+   "produced_at": "2026-12-15T09:10:18.304271+00:00"
+  },
   {
    "date": "2026-12-15",
    "position": 1,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_2_103611.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_2_103611.jpg",
    "produced_at": "2026-12-03T10:36:17.795758+00:00"
-  },
-  {
-   "date": "2026-12-03",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c6924",
-   "headline_nl": "NAVO-landen verdeeld over sterkere reactie op Rusland",
-   "rubriek": "Buitenland",
-   "duration_s": 31,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_1_103156.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_1_103156.jpg",
-   "produced_at": "2026-12-03T10:32:16.308186+00:00"
   }
  ],
  "show": {
