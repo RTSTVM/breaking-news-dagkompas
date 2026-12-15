@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:14:25.346327+00:00",
+ "generated": "2026-12-15T10:19:37.109916+00:00",
  "news": [
   {
    "id": "c15640",
@@ -82,6 +82,25 @@
    ]
   },
   {
+   "id": "c15584",
+   "headline_nl": "Thailand zet overheidsprogramma voor inruil van auto's in om pickupverkoop te herstellen",
+   "summary_nl": "Thailand, een van de grootste producenten van middelgrote pickups, past een overheidsregeling voor inruil van oude voertuigen toe om de tegenvallende binnenlandse verkoop te stimuleren. Het programma moet de autoindustrie in het land nieuw leven inblazen.",
+   "rubriek": "Economie",
+   "score": 3.2,
+   "verified_at": "2026-12-15T10:19:37.109916+00:00",
+   "posted_at": "2026-12-15T08:40:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132757586680135930"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2132781530330149089"
+    }
+   ]
+  },
+  {
    "id": "c15581",
    "headline_nl": "Leiders Duitsland, Finland en VK waarschuwen voor AI-catastrofe mogelijk binnen weken",
    "summary_nl": "De regeringsleiders van Duitsland, Finland en het Verenigd Koninkrijk hebben gewaarschuwd voor een dreigende catastrofe door kunstmatige intelligentie. Volgens hen zou die mogelijk binnen enkele weken kunnen plaatsvinden.",
@@ -97,6 +116,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132773364552925255"
+    }
+   ]
+  },
+  {
+   "id": "c15565",
+   "headline_nl": "Britse toezichthouder schrapt compensatieregeling autofinanciering van 9,1 miljard",
+   "summary_nl": "De Britse financiële toezichthouder laat de compensatieregeling van 9,1 miljard pond voor autofinanciering vallen. Financial Times meldt het nieuws vandaag.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-15T10:19:37.109916+00:00",
+   "posted_at": "2026-12-15T08:17:19+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132751845172846725"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132781500030480532"
     }
    ]
   },
@@ -3326,52 +3364,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132490082695393567"
-    }
-   ]
-  },
-  {
-   "id": "c14595",
-   "headline_nl": "Jetten: EU-leiders maken Poetin duidelijk dat ze Oekraïne steunen",
-   "summary_nl": "Premier Jetten zegt dat EU-leiders Poetin duidelijk willen maken dat zij achter Oekraïne staan. Het gaat om een gezamenlijke boodschap van de Europese leiders aan Rusland.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-14T16:24:09.831393+00:00",
-   "posted_at": "2026-12-14T06:03:00+00:00",
-   "sources": [
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2132355658439610398"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132508951837126668"
-    }
-   ]
-  },
-  {
-   "id": "c14579",
-   "headline_nl": "VS sluiten handelsakkoorden met Vietnam en India; Vietnam schaft bijna alle heffingen af",
-   "summary_nl": "Tijdens de G20-top in Miami hebben de VS handelsakkoorden getekend met Vietnam en India. Volgens president Trump schaft Vietnam vrijwel alle heffingen op Amerikaanse export af en koopt het grote hoeveelheden vliegtuigen, landbouwproducten en defensiematerieel.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-14T11:29:27.767515+00:00",
-   "posted_at": "2026-12-14T05:20:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132344843934298480"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132431928523432300"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132578355174375577"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132589192387379221"
     }
    ]
   }
