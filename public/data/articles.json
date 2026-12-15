@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:47:04.452346+00:00",
+ "generated": "2026-12-15T14:52:18.852721+00:00",
  "articles": [
   {
    "id": "c15886",
@@ -348,6 +348,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T13:32:23.919918+00:00"
+  },
+  {
+   "id": "c15734",
+   "headline": "Rick Nieman stopt na elf jaar bij WNL op Zondag; opvolger aangekondigd",
+   "rubriek": "Cultuur en leven",
+   "lead": "Rick Nieman stopt aan het einde van dit seizoen als presentator van WNL op Zondag. Hij presenteert het programma sinds 2015. Hagens volgt hem op.",
+   "body": "Nieman maakte de afgelopen elf jaar ruim vierhonderd uitzendingen. Daarin sprak hij met politici, ondernemers, wetenschappers en andere gasten over een veranderende wereld. Zijn laatste uitzending is op 6 juni 2027.\n\nHij noemt het elke zondag \"een feest\" om in de studio te staan, maar wil nog veel meer doen. Nieman denkt aan boeken schrijven, lezingen geven, congressen leiden en reportages maken. \"Ik kijk uit naar mijn nieuwe leven om meer tijd te besteden aan andere projecten\", laat hij weten in een persbericht van omroep WNL.\n\nHagens (34) neemt het stokje over. Hij presenteert nu nog het WNL-programma Stand van Nederland: Aangehaakt. Nieman heeft het volste vertrouwen in zijn opvolger. \"Dat heeft hij tijdens zijn invalbeurten wel laten zien.\"\n\nHagens spreekt zelf van een \"enorme eer\". \"Het zijn grote schoenen om te vullen\", zegt hij. \"Ik ga mijn stinkende best doen zoveel mogelijk van hem te leren om WNL Op Zondag nog beter te maken dan het al is.\"\n\nNieman schreef eerder dit jaar een boek samen met zijn echtgenote, voormalig NOS-presentator Sacha de Boer.",
+   "published_at": "2026-12-15T11:25:12+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132799129247973595"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132848475100299771"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15734.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/media/6419926/rick-nieman-vertrekt-bij-wnl-op-zondag-kijk-uit-naar-mijn-nieuwe-leven.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T14:52:18.833472+00:00"
   },
   {
    "id": "c15710",
@@ -17600,46 +17628,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T09:12:47.229432+00:00"
-  },
-  {
-   "id": "c11758",
-   "headline": "Bank of Japan verhoogt naar verwachting volgende week rente naar 1,5 procent",
-   "rubriek": "Economie",
-   "lead": "De Bank of Japan verhoogt volgende week naar verwachting de beleidsrente van 1,25 naar 1,5 procent. Dat zou het hoogste niveau sinds 1995 zijn en de derde renteverhoging dit jaar.",
-   "body": "De Japanse centrale bank besluit tijdens haar beleidsvergadering volgende week over een verhoging van de rente met 0,25 procentpunt. Het gaat om de rente op onderpandvrije overnight-leningen. Die staat nu op 1,25 procent en moet naar 1,5 procent.\n\nDe bank wil na deze stap doorgaan met verhogen in 2027. Een zwakkere yen kan de inflatie aanjagen, en dat is een van de zorgen achter dat plan.\n\nOok bij analisten leeft de verwachting dat de rente volgende week omhoog gaat. Zij rekenen bovendien op een nieuwe verhoging in maart. Daarnaast stellen ze hun prognoses bij voor hoe hoog de rente tijdens de huidige reeks verhogingen uiteindelijk komt.",
-   "published_at": "2026-12-10T06:04:33+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130906494702850248"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2130931334289707511"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2131011068218544521"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131194786514092186"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11758.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1.5-next-week",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_5_132908.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_5_132908.jpg",
-    "duration_s": 33
-   },
-   "version": 2,
-   "written_at": "2026-12-11T01:38:51.576174+00:00"
   }
  ]
 }
