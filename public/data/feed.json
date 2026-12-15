@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:45:28.222625+00:00",
+ "generated": "2026-12-15T18:50:46.932423+00:00",
  "news": [
   {
    "id": "c16135",
@@ -17,6 +17,25 @@
     {
      "name": "Nick Timiraos",
      "url": "https://x.com/NickTimiraos/status/2132902916914598300"
+    }
+   ]
+  },
+  {
+   "id": "c16128",
+   "headline_nl": "Kredietzorgen rond techreuzen verminderen na kwartaalcijfers Oracle",
+   "summary_nl": "De angst over de enorme leningen die techbedrijven aangaan voor AI-investeringen is afgenomen na het kwartaalrapport van Oracle, meldt Bloomberg. Beleggers twijfelden of de uitgaven zich zullen terugverdienen.",
+   "rubriek": "Economie",
+   "score": 3.9,
+   "verified_at": "2026-12-15T18:50:46.932423+00:00",
+   "posted_at": "2026-12-15T18:10:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132901039913234699"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132909082109526242"
     }
    ]
   },
@@ -748,6 +767,25 @@
    ]
   },
   {
+   "id": "c15805",
+   "headline_nl": "Wayne Rooney uit kritiek op spelers van Manchester United",
+   "summary_nl": "Oud-international Wayne Rooney noemt de spelers van Manchester United 'grote kleuters' en bestempelt Bruno Fernandes als een 'lastpost'. De uitlatingen zorgen voor opschudding rond de club.",
+   "rubriek": "Sport",
+   "score": 3.75,
+   "verified_at": "2026-12-15T18:50:46.932423+00:00",
+   "posted_at": "2026-12-15T12:55:54+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132821956344913925"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2132910081893146782"
+    }
+   ]
+  },
+  {
    "id": "c15798",
    "headline_nl": "Lidl-Trek maakt Grand Tour-plannen bekend met Skjelmose, Gall, Gee-West en Ayuso",
    "summary_nl": "Lidl-Trek heeft bekendgemaakt welke renners het in de Giro, de Tour en de Vuelta inzet. Mattias Skjelmose en Felix Gall rijden de Giro, Gee-West en Ayuso de Tour, en Gall en Ayuso de Vuelta.",
@@ -947,6 +985,10 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2132819411006304398"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132909918646657521"
     }
    ]
   },
@@ -3346,56 +3388,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2132497502750261739"
-    }
-   ]
-  },
-  {
-   "id": "c14916",
-   "headline_nl": "Avengers: Doomsday en Dune: Part Three breken AMC-voorverkoopsrecord van 100 miljoen dollar",
-   "summary_nl": "De voorverkoop van Avengers: Doomsday en Dune: Part Three bij AMC-bioscopen is goed voor meer dan 100 miljoen dollar. Dat is een nieuw record voor de keten.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.2,
-   "verified_at": "2026-12-14T15:06:32.987869+00:00",
-   "posted_at": "2026-12-14T14:15:30+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132479600194437409"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2132487834242334914"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132486200988467256"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132512485877973414"
-    }
-   ]
-  },
-  {
-   "id": "c14902",
-   "headline_nl": "Burnham wil andere G20-leiders overtuigen om Emiraatse diplomaat VN-topfunctie te blokkeren",
-   "summary_nl": "De Britse premier Burnham wil tijdens het Britse G20-voorzitterschap steun zoeken om een Emiraatse diplomaat te weren als VN-secretaris-generaal. Het proces zit volgens Bloomberg vast.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-14T14:20:22.875247+00:00",
-   "posted_at": "2026-12-14T14:06:24+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2132477309621825773"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132478226815401995"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132532105632436331"
     }
    ]
   }
