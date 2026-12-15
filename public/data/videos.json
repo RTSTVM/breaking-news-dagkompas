@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-14T12:42:41.942336+00:00",
+ "generated": "2026-12-15T09:05:26.694870+00:00",
  "videos": [
+  {
+   "date": "2026-12-15",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c15274",
+   "headline_nl": "Rechter gooit tweede zaak tegen James Comey van tafel",
+   "rubriek": "Buitenland",
+   "duration_s": 28,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_1_090517.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_1_090517.jpg",
+   "produced_at": "2026-12-15T09:05:26.694702+00:00"
+  },
   {
    "date": "2026-12-14",
    "position": 6,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_1_103156.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_1_103156.jpg",
    "produced_at": "2026-12-03T10:32:16.308186+00:00"
-  },
-  {
-   "date": "2026-12-02",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c5985",
-   "headline_nl": "Poolse straaljagers onderscheppen Russisch verkenningsvliegtuig boven de Oostzee",
-   "rubriek": "Buitenland",
-   "duration_s": 37,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_6_132247.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-02/item_6_132247.jpg",
-   "produced_at": "2026-12-02T13:22:55.705843+00:00"
   }
  ],
  "show": {
