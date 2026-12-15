@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:45:07.543861+00:00",
+ "generated": "2026-12-15T21:50:25.514422+00:00",
  "articles": [
   {
    "id": "c16296",
@@ -56,6 +56,42 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T20:11:59.987117+00:00"
+  },
+  {
+   "id": "c16227",
+   "headline": "Russische raketten treffen Kiev tijdens gevangenenruil: zeven doden, twaalf gewonden",
+   "rubriek": "Buitenland",
+   "lead": "Russische ballistische raketten hebben dinsdagavond Kiev getroffen. Er vielen minstens zeven doden en twaalf gewonden, onder wie vier kinderen. Op hetzelfde moment liep aan de grens met Belarus een gevangenenruil tussen Oekraïne en Rusland.",
+   "body": "De luchtmacht waarschuwde rond 21.19 uur lokale tijd voor een raketlancering vanuit Rusland. Kort daarna klonken zware explosies in het centrum van de stad, onder meer in het district Podilskyi. Burgemeester Vitali Klitsjko riep inwoners op om dekking te zoeken.\n\nVolgens Klitsjko overleed een van de zeven slachtoffers later in het ziekenhuis. Negen gewonden, onder wie drie kinderen, liggen in het ziekenhuis. Brokstukken kwamen terecht op kiosken, auto's en een weg in het district Obolonskyi. In Podilskyi vloog een niet-bewoond gebouw in brand.\n\nDe aanval trof ook kritieke infrastructuur. In Obolonskyi en Podilskyi kan de verwarming uitvallen, zei Klitsjko. Later meldde hij dat een verwarmingsleiding is beschadigd en lekt.\n\nAan de grens met Belarus vond intussen het eerste deel van de gevangenenruil plaats. Rusland en Oekraïne zeggen allebei dat ze vijfhonderd mensen hebben vrijgelaten. Volgens president Volodymyr Zelensky is het de grootste ruil sinds het begin van de grootschalige Russische invasie in 2022. De tweede dag staat voor woensdag gepland. De tweedaagse ruil is slechts de eerste fase van een grotere uitwisseling.\n\nZelensky veroordeelde de aanval en bracht die in verband met de ruil. De Amerikaanse gezanten Steve Witkoff en Jared Kushner waren onderweg naar de grens met Belarus om bij de uitwisseling aanwezig te zijn. \"Het is direct duidelijk dat de Russen zelfs op zulke momenten alles doen om te zorgen dat de vrede niet dichterbij komt\", zei hij. Ook in Dnipro sloeg volgens Zelensky een raket in bij een winkelcentrum, waarbij een vrouw om het leven kwam.\n\nOekraïne en Rusland zouden de komende weken meerdere bestanden rond de feestdagen houden, onder meer met Kerst, Nieuwjaar en het orthodoxe Kerstfeest.",
+   "published_at": "2026-12-15T19:38:21+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132923233322086682"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132954656535879911"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132954614395756985"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132955142899024006"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16227.jpg",
+    "credit": "The Kyiv Independent",
+    "credit_url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T21:50:25.502660+00:00"
   },
   {
    "id": "c16225",
@@ -17582,34 +17618,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T19:40:28.551616+00:00"
-  },
-  {
-   "id": "c12162",
-   "headline": "Coinbase zet deadlines voor quantumbestendige bewaring van bitcoin",
-   "rubriek": "Tech",
-   "lead": "Coinbase wil op 19 januari 2027 al het bitcoin dat het in bewaring heeft, bestand maken tegen quantumaanvallen. Uiterlijk eind 2027 moeten alle activa die het bedrijf beheert volgen.",
-   "body": "Coinbase heeft harde deadlines gesteld voor quantumbestendige bewaring. Alle bitcoin die het bedrijf beheert, moet op 19 januari 2027 bestand zijn tegen quantumaanvallen. Eind februari 2027 moet 85 procent van alle activa in bewaring zover zijn. Eind 2027 moet dat voor 100 procent gelden.\n\nHet bedrijf bereikt dit voor bitcoin met gehashte wallets voor eenmalig gebruik. Coinbase benadrukt dat dit niet neerkomt op volledige post-quantumcryptografie.\n\nKlanten hoeven zelf niets te doen.",
-   "published_at": "2026-12-10T14:12:20+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2131029250446655573"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2131056348293198013"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12162.jpg",
-    "credit": "CoinDesk",
-    "credit_url": "https://x.com/CoinDesk/status/2131029250446655573",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T16:30:26.158465+00:00"
   }
  ]
 }

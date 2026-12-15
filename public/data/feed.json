@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:44:28.047092+00:00",
+ "generated": "2026-12-15T21:49:47.332498+00:00",
  "news": [
   {
    "id": "c16296",
@@ -40,6 +40,33 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2132934319622779062"
+    }
+   ]
+  },
+  {
+   "id": "c16227",
+   "headline_nl": "Russische raketten treffen Kiev tijdens gevangenenruil: zeven doden, twaalf gewonden",
+   "summary_nl": "Ballistische raketten troffen Kiev, beschadigden kritieke infrastructuur en doodden minstens zeven mensen. Twaalf mensen raakten gewond, onder wie vier kinderen, terwijl bij de grens met Belarus een gevangenenruil tussen Oekraïne en Rusland bezig was.",
+   "rubriek": "Buitenland",
+   "score": 7.45,
+   "verified_at": "2026-12-15T21:49:47.332498+00:00",
+   "posted_at": "2026-12-15T19:38:21+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132923233322086682"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132954656535879911"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132954614395756985"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132955142899024006"
     }
    ]
   },
@@ -3381,25 +3408,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132687127410258262"
-    }
-   ]
-  },
-  {
-   "id": "c15102",
-   "headline_nl": "Italiaanse international Francesco Acerbi stopt direct met voetballen",
-   "summary_nl": "Verdediger Francesco Acerbi heeft per direct zijn profcarrière beëindigd. De Italiaan speelde onder meer voor Inter en is ook international geweest.",
-   "rubriek": "Sport",
-   "score": 4.35,
-   "verified_at": "2026-12-14T18:44:23.724298+00:00",
-   "posted_at": "2026-12-14T18:13:37+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2132539521547772195"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132544888587612531"
     }
    ]
   }
