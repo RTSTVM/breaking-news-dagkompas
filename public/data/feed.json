@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:40:11.921409+00:00",
+ "generated": "2026-12-15T08:45:23.836214+00:00",
  "news": [
   {
    "id": "c15556",
@@ -166,6 +166,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132741230760976444"
+    }
+   ]
+  },
+  {
+   "id": "c15434",
+   "headline_nl": "Japanse minister erkent problemen bij melding dood militair tijdens training",
+   "summary_nl": "Defensieminister Koizumi zegt dat er 'issues' waren bij hoe hem werd gemeld dat een officier van de Landmacht overleed. Hij had anders gereageerd als hij had geweten dat de man om het leven kwam tijdens een brute 'privétraining'.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-15T08:45:23.836214+00:00",
+   "posted_at": "2026-12-15T04:44:00+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2132698164989726780"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2132757723800334788"
     }
    ]
   },
@@ -3373,29 +3392,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2132370438680412305"
-    }
-   ]
-  },
-  {
-   "id": "c14521",
-   "headline_nl": "Ivanka Trump wijst aanbod af als VN-ambassadeur na overweging door Trump",
-   "summary_nl": "Trump heeft zijn dochter Ivanka genoemd als mogelijke nieuwe Amerikaanse ambassadeur bij de Verenigde Naties. Zij wees het aanbod snel af via sociale media.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-14T08:54:35.720636+00:00",
-   "posted_at": "2026-12-14T01:30:05+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132286975927300165"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132393244973563946"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132506912122077300"
     }
    ]
   }
