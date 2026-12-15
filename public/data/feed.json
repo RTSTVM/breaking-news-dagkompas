@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-15T13:38:06.322764+00:00",
+ "generated": "2026-12-15T13:48:43.318095+00:00",
  "news": [
+  {
+   "id": "c15844",
+   "headline_nl": "Iraola: Van Dijk en Gravenberch nog niet beschikbaar voor Liverpool",
+   "summary_nl": "Trainer Andoni Iraola bevestigt dat Virgil van Dijk en Ryan Gravenberch nog niet inzetbaar zijn. Over Van Dijk zegt hij dat zijn belasting gemanaged wordt en dat hij tijd nodig heeft.",
+   "rubriek": "Sport",
+   "score": 3.55,
+   "verified_at": "2026-12-15T13:48:43.318095+00:00",
+   "posted_at": "2026-12-15T13:37:28+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2132832416712839422"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2132834703531004109"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2132834444117512336"
+    }
+   ]
+  },
+  {
+   "id": "c15826",
+   "headline_nl": "Weiteveen: dader dubbele moord krijgt in hoger beroep 30 jaar cel",
+   "summary_nl": "In het hoger beroep over de dubbele moord in Weiteveen is geen levenslang opgelegd, maar 30 jaar cel. Het vonnis is daarmee lager dan in eerste aanleg.",
+   "rubriek": "Binnenland",
+   "score": 4.95,
+   "verified_at": "2026-12-15T13:43:24.062802+00:00",
+   "posted_at": "2026-12-15T13:21:26+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132828380164698615"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2132833314855616700"
+    }
+   ]
+  },
   {
    "id": "c15829",
    "headline_nl": "WK darts: Justin Hood leidt tegen Daniel Larsson in openingspartij",
@@ -17,6 +59,10 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2132827956737192129"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2132834765980229873"
     }
    ]
   },
@@ -64,8 +110,8 @@
   },
   {
    "id": "c15755",
-   "headline_nl": "EU-lidstaten steunen Tesla-plan voor assisted driving in heel de EU",
-   "summary_nl": "De lidstaten van de Europese Unie hebben een voorstel gesteund waarmee Tesla zijn technologie voor geassisteerd rijden in de 27 landen kan uitrollen. Daarmee verdwijnt een belangrijke regelgevende hindernis.",
+   "headline_nl": "Tesla krijgt EU-goedkeuring voor assisted driving in heel de EU",
+   "summary_nl": "Tesla heeft EU-goedkeuring gekregen voor zijn rij-assistent, waardoor de functie in heel Europa mag worden ingezet. De EU-lidstaten hadden eerder al steun uitgesproken voor het plan.",
    "rubriek": "Tech",
    "score": 5.95,
    "verified_at": "2026-12-15T12:50:42.339068+00:00",
@@ -82,6 +128,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132828368265502893"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132833592589860890"
     }
    ]
   },
@@ -365,6 +415,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132769258073383224"
+    }
+   ]
+  },
+  {
+   "id": "c15596",
+   "headline_nl": "Trump en Xi ontmoeten elkaar voor vierde keer dit jaar",
+   "summary_nl": "De Amerikaanse president Trump en de Chinese president Xi komen opnieuw samen, voor de vierde keer in 2026. Er staat veel op het spel in de handelsrelatie tussen de twee grootmachten.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-15T13:43:24.062802+00:00",
+   "posted_at": "2026-12-15T08:51:01+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2132760327049592950"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132832872880881942"
     }
    ]
   },
@@ -3331,79 +3400,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132519313852543067"
-    }
-   ]
-  },
-  {
-   "id": "c14691",
-   "headline_nl": "Eisenkot heeft eerste ontmoeting met Israëlische procureur-generaal",
-   "summary_nl": "Eisenkot heeft zijn eerste overleg gehad met de Israëlische procureur-generaal. Het gesprek vindt plaats in de context van het nieuwe beleid rond de oorlog en het onderzoek naar 7 oktober.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-14T21:04:03.826583+00:00",
-   "posted_at": "2026-12-14T08:40:23+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2132395265558778046"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132577638732472461"
-    }
-   ]
-  },
-  {
-   "id": "c14687",
-   "headline_nl": "Belgische premier Bart De Wever treedt af na mislukte begrotingsonderhandelingen",
-   "summary_nl": "De Wever stapt op nadat de onderhandelingen over de begroting tussen de coalitiepartners zijn vastgelopen. Volgens een Belgische politicoloog is de ideologische kloof te groot geworden.",
-   "rubriek": "Buitenland",
-   "score": 7.4,
-   "verified_at": "2026-12-14T09:41:14.174524+00:00",
-   "posted_at": "2026-12-14T08:35:36+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132394061680259272"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132405245548388401"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2132435621431927161"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2132500251948744992"
-    }
-   ]
-  },
-  {
-   "id": "c14689",
-   "headline_nl": "Trump opent G20-top in Miami; Russische minister Lavrov ontbreekt op groepsfoto",
-   "summary_nl": "Trump ontvangt G20-leiders op zijn golfclub in Miami en nodigt Poetin uit om virtueel deel te nemen. Russisch minister van Buitenlandse Zaken Lavrov is niet aanwezig bij de groepsfoto, te midden van spanningen over Oekraïne.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-14T10:12:06.159442+00:00",
-   "posted_at": "2026-12-14T08:24:15+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2132391204750782499"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2132413611704541517"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132426590747271497"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132471819999580187"
     }
    ]
   }
