@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:56:08.072678+00:00",
+ "generated": "2026-12-15T11:01:21.166337+00:00",
  "news": [
   {
    "id": "c15676",
@@ -315,6 +315,25 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2132751402342695249"
+    }
+   ]
+  },
+  {
+   "id": "c15469",
+   "headline_nl": "Burnham bevestigt steun aan Oekraïne na kritiek van Johnson op Britse koers",
+   "summary_nl": "Premier Burnham heeft bevestigd dat het Verenigd Koninkrijk zich blijft inzetten voor Kyiv. Dat volgt op een uitspraak van Boris Johnson over een 'catastrofale' koerswijziging in het beleid.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-15T11:01:21.166337+00:00",
+   "posted_at": "2026-12-15T05:53:17+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2132715599478362358"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2132791806442066273"
     }
    ]
   },
@@ -3365,25 +3384,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132401594142523745"
-    }
-   ]
-  },
-  {
-   "id": "c14611",
-   "headline_nl": "Toezichthouders verscherpen toezicht op hedgefondshandel in staatsobligaties",
-   "summary_nl": "Internationale toezichthouders kijken steeds kritischer naar de handel van hedgefondsen in staatsobligaties. Het gaat om een verdere aanscherping van het toezicht op deze markt.",
-   "rubriek": "Economie",
-   "score": 3.9,
-   "verified_at": "2026-12-14T07:06:44.100605+00:00",
-   "posted_at": "2026-12-14T06:14:18+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132358502047711521"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132367500176200123"
     }
    ]
   }
