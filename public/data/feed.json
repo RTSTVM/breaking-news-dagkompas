@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:42:05.235203+00:00",
+ "generated": "2026-12-15T17:47:29.956770+00:00",
  "news": [
   {
    "id": "c16089",
@@ -17,6 +17,29 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2132892088442519675"
+    }
+   ]
+  },
+  {
+   "id": "c16074",
+   "headline_nl": "FDA keurt voor het eerst test goed die meerdere soorten kanker kan opsporen",
+   "summary_nl": "De Amerikaanse toezichthouder FDA heeft de Galleri-test van Grail goedgekeurd, een bloedtest die meerdere soorten kanker tegelijk moet opsporen. Het is de eerste keer dat de FDA zo'n multikankertest goedkeurt.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-15T17:47:29.956770+00:00",
+   "posted_at": "2026-12-15T17:11:31+00:00",
+   "sources": [
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2132886282904690871"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2132892148735332703"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132894453287252113"
     }
    ]
   },
@@ -3381,33 +3404,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132466509805203746"
-    }
-   ]
-  },
-  {
-   "id": "c14848",
-   "headline_nl": "AI-modellen misbruikt voor cyberaanvallen op Kyiv Independent en 117 andere organisaties",
-   "summary_nl": "Een forensisch onderzoek van Qurium Media Foundation toont aan dat hackers commercieel beschikbare AI-modellen gebruikten om hun veiligheidsmaatregelen te omzeilen. Qurium registreerde in oktober 2026 een stijging van 305 procent in cyberaanvalspogingen ten opzichte van dezelfde periode in 2025.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-14T21:35:22.959928+00:00",
-   "posted_at": "2026-12-14T13:12:22+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132463708571849025"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2132585712642072732"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2132585708149993827"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2132585705176277208"
     }
    ]
   }

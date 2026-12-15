@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:44:52.197123+00:00",
+ "generated": "2026-12-15T17:50:06.350390+00:00",
  "articles": [
   {
    "id": "c16089",
@@ -28,6 +28,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T17:44:52.185608+00:00"
+  },
+  {
+   "id": "c16074",
+   "headline": "FDA keurt voor het eerst test goed die meerdere soorten kanker kan opsporen",
+   "rubriek": "Tech",
+   "lead": "De Amerikaanse toezichthouder FDA heeft de Galleri-test van Grail goedgekeurd. Het is de eerste keer dat de FDA een bloedtest toelaat die op meerdere soorten kanker tegelijk screent.",
+   "body": "Galleri speurt met één bloedafname naar signalen van ongeveer vijftig soorten kanker, meldt het bedrijf zelf. De test is bedoeld voor volwassenen van 50 jaar en ouder. Hij analyseert moleculaire biomarkers die tumoren afgeven aan het bloed.\n\nDe goedkeuring is een langverwachte mijlpaal voor ontwikkelaars van zogeheten multi-cancer early detection-tests (MCED), een nieuwe technologie die tot nu toe weinig wordt gebruikt. Het besluit geeft dit vakgebied formele erkenning door de toezichthouder.\n\nDe test leverde in een belangrijke studie gemengde resultaten op. Toch kreeg Galleri de steun van een adviescommissie van de FDA. Die beoordeling viel grotendeels positief uit.\n\nOver de test blijft discussie bestaan. Die gaat om de vraag of het voordeel van het vroeg vinden van sommige kankersoorten opweegt tegen het risico op valspositieve uitslagen. Ook is er de vraag of sommige patiënten ten onrechte gerustgesteld worden.\n\nGrail benadrukt dat mensen die Galleri gebruiken de aanbevolen screening op andere kankersoorten niet moeten overslaan. Het gaat dan bijvoorbeeld om darmkanker, melanoom en longkanker.\n\nVolgens het bericht van CNBC zorgt de goedkeuring ook voor bredere verspreiding, gebruik door artsen en reguliere vergoeding door zorgverzekeraars.",
+   "published_at": "2026-12-15T17:11:31+00:00",
+   "sources": [
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2132886282904690871"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2132892148735332703"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132894453287252113"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16074.jpg",
+    "credit": "STAT",
+    "credit_url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=twitter_organic&utm_source=twitter&utm_medium=social",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-15T17:50:06.336478+00:00"
   },
   {
    "id": "c16029",
@@ -17590,34 +17622,6 @@
    },
    "version": 2,
    "written_at": "2026-12-10T11:01:40.131445+00:00"
-  },
-  {
-   "id": "c11946",
-   "headline": "Wall Street lager; Dow verliest 1.000 punten door AI-zorgen en havikke Fed",
-   "rubriek": "Economie",
-   "lead": "De Dow Jones is woensdag met 1.000 punten gedaald. Beleggers maken zich zorgen over de miljardeninvesteringen in AI en over de koers van de Amerikaanse centrale bank, de Fed.",
-   "body": "De uitverkoop op Wall Street werd gedurende de dag heviger. De Dow Jones verloor ruim 1.000 punten. Twee thema's drukken op de stemming: de zorgen over de enorme uitgaven aan de uitbouw van AI en de angst voor hogere rente.\n\nAl eerder op de dag wezen de futures op een lagere opening. Die gaven toen al aan dat AI-zorgen en een havikse Fed op het sentiment wogen. Een havikse Fed is een centrale bank die geneigd is de rente hoog te houden of te verhogen.\n\nHet verlies op de Dow groeide daarna uit tot meer dan duizend punten.",
-   "published_at": "2026-12-10T10:04:54+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2130966982425989455"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131050870515040379"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c11946.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://x.com/CNBC/status/2131050870515040379",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T15:43:46.233689+00:00"
   }
  ]
 }
