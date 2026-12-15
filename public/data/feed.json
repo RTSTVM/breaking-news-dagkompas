@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-15T20:04:56.264579+00:00",
+ "generated": "2026-12-15T20:10:22.051628+00:00",
  "news": [
+  {
+   "id": "c16247",
+   "headline_nl": "Grenspolitie-agent aangeklaagd voor doodschieten van Amerikaan Alex Pretti in Minneapolis",
+   "summary_nl": "Een agent van de Amerikaanse grenspolitie is aangeklaagd voor moord op de Amerikaanse burger Alex Pretti in Minneapolis. De zaak staat in verband met het harde optreden van de regering-Trump.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-15T20:10:22.051628+00:00",
+   "posted_at": "2026-12-15T20:03:41+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132929922465403196"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132929610429898903"
+    }
+   ]
+  },
   {
    "id": "c16225",
    "headline_nl": "Archie Self (17) dreigt op WK darten Cristo Reyes uit te schakelen",
@@ -3389,25 +3408,6 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2132557505649618963"
-    }
-   ]
-  },
-  {
-   "id": "c14977",
-   "headline_nl": "DeepSeek upgradet topmodel met Nvidia- en Huawei-chips",
-   "summary_nl": "Het Chinese AI-bedrijf DeepSeek heeft zijn meest geavanceerde model bijgewerkt en heeft daarbij chips van Nvidia en Huawei gebruikt. Daarbij is Amerikaanse technologie gebruikt die de VS probeert te beperken.",
-   "rubriek": "Tech",
-   "score": 5.35,
-   "verified_at": "2026-12-14T16:55:24.708938+00:00",
-   "posted_at": "2026-12-14T15:55:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132504650196586927"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132513591299559635"
     }
    ]
   }
