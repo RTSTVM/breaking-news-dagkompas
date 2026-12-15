@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:09:33.025471+00:00",
+ "generated": "2026-12-15T14:14:56.935109+00:00",
  "news": [
   {
    "id": "c15847",
@@ -774,6 +774,10 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2132751402342695249"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2132840387316220381"
     }
    ]
   },
@@ -1358,8 +1362,8 @@
   },
   {
    "id": "c15325",
-   "headline_nl": "Amerikaanse groothandelsprijzen dalen 0,1 procent in november",
-   "summary_nl": "De producentenprijzen in de VS zijn in november met 0,1 procent gedaald, zo meldt het Bureau of Labor Statistics. Goederen daalden met 1,4 procent, terwijl diensten met 0,5 procent stegen.",
+   "headline_nl": "Amerikaanse groothandelsprijzen dalen 0,1% in november; kernindex stijgt stevig",
+   "summary_nl": "De totale groothandelsprijzen in de Verenigde Staten zijn in november met 0,1 procent gedaald. De onderliggende kernindicator steeg juist flink, wat wijst op aanhoudende inflatiedruk.",
    "rubriek": "Economie",
    "score": 4.2,
    "verified_at": "2026-12-15T09:53:23.472627+00:00",
@@ -1376,6 +1380,10 @@
     {
      "name": "BLS (Bureau of Labor Statistics)",
      "url": "https://x.com/BLS_gov/status/2132830670846394525"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132840631982571937"
     }
    ]
   },
