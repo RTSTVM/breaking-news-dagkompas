@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T03:44:34.282692+00:00",
+ "generated": "2026-12-15T04:00:00.020796+00:00",
  "news": [
   {
    "id": "c15380",
@@ -17,6 +17,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2132667210443215158"
+    }
+   ]
+  },
+  {
+   "id": "c15371",
+   "headline_nl": "Chinese economie blijft zwak in november; huizenprijzen dalen verder",
+   "summary_nl": "Belangrijke Chinese economische indicatoren zijn in november teleurstellend uitgevallen. Daarnaast zijn de huizenprijzen verder gedaald, wat de al jarenlange vastgoedcrisis verergert en het consumentenvertrouwen verder onder druk zet.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-15T04:00:00.020796+00:00",
+   "posted_at": "2026-12-15T02:09:47+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2132659354004308340"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132683335428104204"
     }
    ]
   },
@@ -3385,29 +3404,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132387099210879087"
-    }
-   ]
-  },
-  {
-   "id": "c14458",
-   "headline_nl": "Gary Anderson wint eerste ronde WK darts van Nederlander; haalt uit naar analisten",
-   "summary_nl": "Gary Anderson heeft zijn eerste ronde op het WK darts eenvoudig gewonnen van een Nederlander. Na afloop haalde hij uit naar analisten: 'Ik luister naar ze en schud mijn hoofd'.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-14T07:22:07.959905+00:00",
-   "posted_at": "2026-12-13T22:19:42+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2132239064195584278"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2132250842203894170"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132373432046080184"
     }
    ]
   }
