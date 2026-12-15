@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-15T11:01:21.166337+00:00",
+ "generated": "2026-12-15T11:06:33.876333+00:00",
  "news": [
+  {
+   "id": "c15710",
+   "headline_nl": "Buterin wil 160-bit beveiliging als langetermijnstandaard voor Ethereum",
+   "summary_nl": "Vitalik Buterin stelt voor om de cryptografische standaard van Ethereum op de lange termijn van 128 naar 160 bit te brengen. Hij noemt het risico van AI-gedreven cryptanalyse als reden, met 25 tot 50 procent meer data- en rekenkosten als gevolg.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-15T11:06:33.876333+00:00",
+   "posted_at": "2026-12-15T11:00:02+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2132793288184730074"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2132792794733580606"
+    }
+   ]
+  },
   {
    "id": "c15676",
    "headline_nl": "Van Bronckhorst stapt op als trainer van Feyenoord",
@@ -319,6 +338,25 @@
    ]
   },
   {
+   "id": "c15483",
+   "headline_nl": "Knesset schrapt wet die procureur-generaal verzwakte, na woelige stemming",
+   "summary_nl": "De Knesset heeft een door Netanyahu's regering ingevoerde wet ingetrokken die de positie van de procureur-generaal verzwakte. De stemming verliep gespannen.",
+   "rubriek": "Buitenland",
+   "score": 5.95,
+   "verified_at": "2026-12-15T11:06:33.876333+00:00",
+   "posted_at": "2026-12-15T06:15:09+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2132721104091296192"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2132792824026267847"
+    }
+   ]
+  },
+  {
    "id": "c15469",
    "headline_nl": "Burnham bevestigt steun aan Oekraïne na kritiek van Johnson op Britse koers",
    "summary_nl": "Premier Burnham heeft bevestigd dat het Verenigd Koninkrijk zich blijft inzetten voor Kyiv. Dat volgt op een uitspraak van Boris Johnson over een 'catastrofale' koerswijziging in het beleid.",
@@ -552,6 +590,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2132702300376346788"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132792439609929930"
     }
    ]
   },
@@ -3330,60 +3372,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2132450436623880580"
-    }
-   ]
-  },
-  {
-   "id": "c14608",
-   "headline_nl": "Wereldwijde storing bij Meta treft Instagram, Facebook en WhatsApp",
-   "summary_nl": "Gebruikers van Meta-diensten in Azië, Europa en de VS kunnen door een storing niet verversen, berichten plaatsen of berichten versturen. Het gaat om tienduizenden gebruikers.",
-   "rubriek": "Tech",
-   "score": 6.85,
-   "verified_at": "2026-12-14T06:35:52.718919+00:00",
-   "posted_at": "2026-12-14T06:20:02+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132362248941146240"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132359945009918055"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132364655498564072"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132369834809700831"
-    }
-   ]
-  },
-  {
-   "id": "c14612",
-   "headline_nl": "Europese gasprijs zakt naar laagste niveau sinds eind september",
-   "summary_nl": "De Europese gasprijs daalde op de handelsdag tot 5 procent en kwam uit op 70,78 euro per megawattuur. Dat is het laagste niveau sinds eind september.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-14T07:22:07.959905+00:00",
-   "posted_at": "2026-12-14T06:17:15+00:00",
-   "sources": [
-    {
-     "name": "Stephen Stapczynski",
-     "url": "https://x.com/SStapczynski/status/2132359244527890498"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132374562738180444"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2132390082585727053"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132401594142523745"
     }
    ]
   }
