@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:00:27.803660+00:00",
+ "generated": "2026-12-15T22:11:01.742233+00:00",
  "news": [
   {
    "id": "c16325",
@@ -182,6 +182,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2132940056427966636"
+    }
+   ]
+  },
+  {
+   "id": "c16176",
+   "headline_nl": "Senator Cruz steunt wijzigingen in Amerikaanse college-sportwet; tijd dringt",
+   "summary_nl": "Senator Ted Cruz zegt achter de wijzigingen te staan die het Huis van Afgevaardigden aanbrengt in de college-sportwet. Senaatsleider Thune waarschuwt dat de tijd dringt, omdat één senator de wet al kan vertragen.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-15T22:05:44.767237+00:00",
+   "posted_at": "2026-12-15T19:01:58+00:00",
+   "sources": [
+    {
+     "name": "Manu Raju",
+     "url": "https://x.com/mkraju/status/2132914078561775773"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/JakeSherman/status/2132959330437611525"
     }
    ]
   },
@@ -3373,33 +3392,6 @@
     {
      "name": "Manu Raju",
      "url": "https://x.com/mkraju/status/2132603970258448710"
-    }
-   ]
-  },
-  {
-   "id": "c15113",
-   "headline_nl": "Apple stelt AI-functies Siri Recap en Live Rewind voor Apple Watch onbepaald uit",
-   "summary_nl": "Apple stelt de AI-functies Siri Recap en Live Rewind voor de Apple Watch onbepaald uit na privacyrumoer. De functies stonden gepland voor de watchOS 27.3-update en blijven in beta zonder nieuwe releasedatum.",
-   "rubriek": "Tech",
-   "score": 4.0,
-   "verified_at": "2026-12-14T20:02:14.371491+00:00",
-   "posted_at": "2026-12-14T18:34:49+00:00",
-   "sources": [
-    {
-     "name": "Mark Gurman",
-     "url": "https://x.com/markgurman/status/2132544858003058984"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132553724904046742"
-    },
-    {
-     "name": "Mark Gurman",
-     "url": "https://x.com/markgurman/status/2132552999721406937"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132564796490789211"
     }
    ]
   }
