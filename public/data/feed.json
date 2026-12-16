@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T20:48:50.646745+00:00",
+ "generated": "2026-12-16T20:54:15.072139+00:00",
  "news": [
+  {
+   "id": "c17315",
+   "headline_nl": "Lutnick richt pijlen op critici voor hoorzitting over Nvidia-chips in China",
+   "summary_nl": "Handelsminister Lutnick uit forse kritiek op zijn critici vlak voor een hoorzitting in de Amerikaanse Senaat. Hij wordt daar naar verwachting ondervraagd over hoe geavanceerde Nvidia-chips onder zijn toezicht bij China zijn terechtgekomen.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-16T20:54:15.072139+00:00",
+   "posted_at": "2026-12-16T20:40:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133301158231838984"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133302719175688683"
+    }
+   ]
+  },
   {
    "id": "c17309",
    "headline_nl": "Jimmy Kimmel Live krijgt nog één seizoen bij ABC; zomerpresentatoren geschrapt",
@@ -246,6 +265,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2133291367011135809"
+    }
+   ]
+  },
+  {
+   "id": "c17126",
+   "headline_nl": "Altria en Japan Tobacco verhogen bod op Imperial Brands naar 36,4 miljard dollar",
+   "summary_nl": "Altria en Japan Tobacco hebben hun overnamebod op de Britse tabaksgroep Imperial verhoogd naar 36,4 miljard dollar, na twee eerdere afwijzingen. Het bod staat nog niet vast en de onderhandelingen lopen.",
+   "rubriek": "Economie",
+   "score": 4.9,
+   "verified_at": "2026-12-16T20:54:15.072139+00:00",
+   "posted_at": "2026-12-16T16:51:50+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133243715447570862"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133302418288828743"
     }
    ]
   },
@@ -552,6 +590,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133289596846854503"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133302555581055452"
     }
    ]
   },
@@ -1130,6 +1172,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133236357749157959"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2133303439295725642"
     }
    ]
   },
@@ -3318,44 +3364,6 @@
     {
      "name": "Jake Sherman",
      "url": "https://x.com/JakeSherman/status/2132961661006827789"
-    }
-   ]
-  },
-  {
-   "id": "c16170",
-   "headline_nl": "Nederland voert offensieve cyberaanvallen uit op Rusland",
-   "summary_nl": "NRC meldt dat Nederland offensieve cyberaanvallen uitvoert op Rusland. Het artikel is het eigen onderzoek van de krant.",
-   "rubriek": "Binnenland",
-   "score": 7.15,
-   "verified_at": "2026-12-15T20:52:06.872379+00:00",
-   "posted_at": "2026-12-15T18:57:08+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132912863459065922"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2132940726333796541"
-    }
-   ]
-  },
-  {
-   "id": "c16158",
-   "headline_nl": "Italiaanse vertrekheffing geldt alleen bij verhuizen naar EU-belastingparadijzen zoals Rusland",
-   "summary_nl": "De heffing die Italië voorstelt geldt alleen voor mensen die naar rechtsgebieden op de EU-zwarte lijst van belastingparadijzen verhuizen, zoals Rusland. Verhuizingen naar andere landen vallen er niet onder.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-15T19:59:44.305744+00:00",
-   "posted_at": "2026-12-15T18:42:16+00:00",
-   "sources": [
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2132909122479649124"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132926194911695333"
     }
    ]
   }
