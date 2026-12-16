@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-16T13:35:15.851502+00:00",
+ "generated": "2026-12-16T13:40:08.714561+00:00",
  "videos": [
+  {
+   "date": "2026-12-16",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c16371",
+   "headline_nl": "Amerikaanse wetgevers twijfelen aan onafhankelijkheid TikTok van ByteDance",
+   "rubriek": "Tech",
+   "duration_s": 36,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_6_133949.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_6_133949.jpg",
+   "produced_at": "2026-12-16T13:40:08.714192+00:00"
+  },
   {
    "date": "2026-12-16",
    "position": 5,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_6_143435.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_6_143435.jpg",
    "produced_at": "2026-12-04T14:34:41.522301+00:00"
-  },
-  {
-   "date": "2026-12-04",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c8423",
-   "headline_nl": "Man uit Arkel krijgt twaalf jaar cel voor leidersrol bij IS in Syrië",
-   "rubriek": "Binnenland",
-   "duration_s": 22,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_5_134636.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_5_134636.jpg",
-   "produced_at": "2026-12-04T13:46:40.974303+00:00"
   }
  ],
  "show": {
