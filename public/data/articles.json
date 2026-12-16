@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-16T22:21:47.956508+00:00",
+ "generated": "2026-12-16T22:27:09.657375+00:00",
  "articles": [
+  {
+   "id": "c17369",
+   "headline": "SEC: uitlenen van crypto via smartcontracts geen effectenaanbod onder voorwaarden",
+   "rubriek": "Economie",
+   "lead": "De Amerikaanse toezichthouder SEC laat weten dat het uitlenen van crypto via smartcontracts onder voorwaarden geen aanbod of verkoop van effecten is. Dan mag niemand de rendementen materieel kunnen beïnvloeden.",
+   "body": "Het standpunt komt van de Division of Corporation Finance van de SEC. Volgens de ambtenaren van die afdeling gaat het om permissionless uitleenpools, waarin crypto-activa worden uitgeleend die zelf geen effecten zijn. Voor zulke activiteiten is dan geen registratie als effectenaanbod nodig.\n\nDe voorwaarde is dat de smartcontracts onveranderlijk zijn, of dat niemand de bevoegdheid heeft om in te grijpen op een manier die de opbrengst voor uitleners materieel raakt. Het gaat dan bijvoorbeeld om het aanpassen van de rentepercentages, het wijzigen van de activa die mogen worden uitgeleend of als onderpand dienen, en het veranderen van de loan-to-value-verhoudingen.\n\nTechnische upgrades, het herstellen van bugs en wijzigingen aan oracles hebben in het algemeen geen materieel effect op de rendementen. Die ingrepen zijn dus op zichzelf geen reden om de pool als effectenaanbod te zien.\n\nDe kernvraag is volgens de SEC-medewerkers waar het rendement vandaan komt: uit vooraf geprogrammeerde smartcontracts, of uit de inspanningen van anderen die de pool beheren.\n\nPools waarbij partijen ruimere beheerrechten hebben, gelden niet automatisch als investeringscontract. Dat een partij de opbrengst kan beïnvloeden, maakt de constructie dus niet vanzelf een effect. Zulke gevallen beoordeelt de SEC per geval aan de hand van de Howey-test.",
+   "published_at": "2026-12-16T22:02:20+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2133321855872458956"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2133325918860894589"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17369.jpg",
+    "credit": "Wu Blockchain (Colin Wu)",
+    "credit_url": "https://x.com/WuBlockchain/status/2133321855872458956",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T22:27:00.925597+00:00"
+  },
   {
    "id": "c17366",
    "headline": "Zelensky zoekt steun van Europese bondgenoten in Brussel na uitsluiting van G20",
@@ -516,6 +544,42 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T19:02:45.434938+00:00"
+  },
+  {
+   "id": "c17214",
+   "headline": "Duitse Bondsdag-commissie keurt defensieaankopen van 20,7 miljard euro goed",
+   "rubriek": "Buitenland",
+   "lead": "De begrotingscommissie van de Duitse Bondsdag heeft vijftien aankoopvoorstellen goedgekeurd met een totale waarde van ongeveer 20,7 miljard euro. Het geld gaat naar defensieprojecten voor de Bundeswehr.",
+   "body": "Het gaat om vijftien voorstellen van elk 25 miljoen euro of meer. Samen zijn ze ongeveer 20,7 miljard euro waard, in dollars circa 22,5 miljard. Volgens de Duitse vertegenwoordiging bij de NAVO maakt het besluit de weg vrij voor aankoopprogramma's die de inzetbaarheid van de Bundeswehr verder moeten versterken.\n\nMet het geld wil Duitsland onder meer capaciteiten in de ruimte ontwikkelen. Ook komen er wapens waarmee vanuit de lucht diep in vijandelijk gebied precies kan worden toegeslagen. Verder breidt de Bundeswehr haar voorraad groot materieel uit en komen er investeringen in vroegwaarschuwingssystemen en de bescherming van infrastructuur.\n\nOnder de goedgekeurde contracten zit een raketcontract met het Israëlische bedrijf Elbit Systems. Dat is volgens Bloomberg de grootste defensiedeal die Israël ooit heeft gesloten.\n\nDe commissie keurde dit jaar in totaal 93 voorstellen goed. Die vertegenwoordigen samen grote defensieaankopen ter waarde van ongeveer 60,5 miljard euro.",
+   "published_at": "2026-12-16T18:28:15+00:00",
+   "sources": [
+    {
+     "name": "Germany at NATO",
+     "url": "https://x.com/GermanyNATO/status/2133268096714698805"
+    },
+    {
+     "name": "Germany at NATO",
+     "url": "https://x.com/GermanyNATO/status/2133267982302282233"
+    },
+    {
+     "name": "Germany at NATO",
+     "url": "https://x.com/GermanyNATO/status/2133268652497494361"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133325071909330946"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17214.jpg",
+    "credit": "Germany at NATO",
+    "credit_url": "https://x.com/GermanyNATO/status/2133267982302282233",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T22:27:09.643860+00:00"
   },
   {
    "id": "c17193",
@@ -17444,66 +17508,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T17:27:00.697962+00:00"
-  },
-  {
-   "id": "c13275",
-   "headline": "Fed-bestuurder Goolsbee maakt zich zorgen dat inflatie 'erger wordt'",
-   "rubriek": "Economie",
-   "lead": "Austan Goolsbee, president van de Chicago Fed, maakt zich zorgen over de Amerikaanse inflatie. Volgens hem is de voortgang in het allerbeste geval gestopt en verslechteren meerdere maatstaven. Hij ziet ook het risico dat de Fed te laat is met renteverhogingen.",
-   "body": "Goolsbee sprak vrijdag op een symposium van de Chicago Fed. \"In het beste geval is de voortgang op inflatie tot stilstand gekomen\", zei hij. Volgens hem wordt het op meerdere terreinen erger, ook in gebieden die hij \"bijna verontrustend\" noemde, zoals diensten. Dat zijn prijzen die niet snel verdwijnen.\n\nTwee dagen eerder verhoogde de Fed de beleidsrente met een kwart procentpunt naar een bandbreedte van 4 tot 4,25 procent. Het besluit van de centrale bank was unaniem. Het is de tweede renteverhoging sinds september. Goolsbee heeft nu geen stem in het comité, maar krijgt die in 2027. Hij zegt de verhoging te steunen. De arbeidsmarkt is stabiel, het probleem is de inflatie, en de Fed moet wettelijk de prijsstabiliteit herstellen.\n\nHij wees vooral naar diensten en naar producten die samenhangen met de uitbouw van kunstmatige intelligentie. De inflatie voor elektronica ligt volgens hem op 15 procent, tegen min 4 procent een jaar geleden. De consumentenprijzen over november, die donderdag verschenen, lieten een stijging van 25,4 procent zien voor computersoftware en accessoires. Goolsbee noemt de vraag naar computerchips als drijvende kracht. Consumentenelektronica draagt nu meer bij aan de kerninflatie dan de olieprijsschok op het hoogtepunt. Hij vreest dat inflatie door aanbodschokken verandert in inflatie door vraag.\n\nOok Fed-gouverneur Christopher Waller pleitte vrijdag voor waakzaamheid en meer renteverhogingen. Voor de vergadering wilde hij nog een verhoging van een half procentpunt. Het comité gaf aan dat de rente in 2027 twee tot drie keer omhoog moet. Dat noemde hij een zeer strenge boodschap, precies wat hij wilde zien. Daarom vond hij een kwartpunt in december genoeg. Een kwartpunt in december en een in januari komt volgens hem neer op een half punt in december.\n\nAcht van de achttien vergaderdeelnemers wezen op de mogelijkheid van een derde verhoging. Volgens de futuresprijzen van CME Group is er 73,5 procent kans op een renteverhoging tijdens de vergadering van 26 en 27 januari.\n\nNatalie Harp, een medewerker van president Donald Trump, mailde Waller en andere gouverneurs met de eis de rente te verlagen. Dat haalde niets uit. Waller zei de mail te hebben gelezen en verwijderd, omdat er niets nieuws in stond. Trump dringt er al herhaaldelijk bij de centrale bank op aan het beleid te versoepelen.",
-   "published_at": "2026-12-11T16:25:50+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131425235652038698"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131558426949915123"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c13275.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html?taid=6b1c240edc617b000152cede&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-12T01:40:07.274759+00:00"
-  },
-  {
-   "id": "c13287",
-   "headline": "Femke Kok snelste op 500 meter in Stavanger; Daleman en Schulting op podium",
-   "rubriek": "Sport",
-   "lead": "Femke Kok heeft de eerste 500 meter van de wereldbeker in Stavanger gewonnen. Angel Daleman werd tweede, Suzanne Schulting derde. Daarmee stond er opnieuw een Nederlands drietal op het podium.",
-   "body": "De 26-jarige Kok reed in de Noorse kustplaats naar 37,58 seconden. Daleman finishte in 37,81 en Schulting in 37,97. Het is de zesde keer op rij dat deze drie schaatsters samen het wereldbekerpodium op de 500 meter vormen.\n\nDaleman begon het seizoen sterk. De negentienjarige schaatsster uit Leiderdorp versloeg Kok bij de eerste vier internationale races op de 500 meter. Vorige week in Heerenveen sloeg de olympisch kampioene terug. Daar was Kok 0,12 seconden sneller dan Daleman, nu was het verschil 0,23 seconden.\n\nAchter het Nederlandse trio werd Jenna Larter uit Canada vierde in een nieuw persoonlijk record van 38,04. De Japanse Kurumi Inagawa werd vijfde in 38,14. Amber Duizendstraal eindigde als twaalfde in 38,41.\n\nBij de mannen was Jordan Stolz een klasse apart. De Amerikaan zette een nieuw baanrecord neer van 34,42 seconden. Het was zijn vierde wereldbekerzege op rij op de 500 meter. De wedstrijd in Peking had hij overgeslagen.\n\nSebaz Diniz werd tweede in 34,74. De 24-jarige schaatser uit Eibergen herstelde zich daarmee van Heerenveen, waar hij bij de start viel. Stefan Westenbroek werd tiende in 34,90. Johan Talsma (35,30) en Merijn Scheperkamp (35,52) eindigden in de achterhoede. Jenning de Boo herstelt van een gebroken sleutelbeen en hoopt op 27 en 28 december mee te doen aan het NK sprint.\n\nLater op de dag staat de 1.500 meter voor vrouwen en mannen op het programma. De tweede 500 meters worden zondag verreden.",
-   "published_at": "2026-12-11T16:17:53+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2131423233421332487"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2131432123768655882"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131437822900863117"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c13287.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/schaatsen/6419578/femke-kok-ruim-sneller-dan-angel-daleman-op-eerste-500-meter-in-stavanger.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T17:27:09.670518+00:00"
   }
  ]
 }
