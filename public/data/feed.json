@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T10:38:51.761026+00:00",
+ "generated": "2026-12-16T10:43:52.756692+00:00",
  "news": [
+  {
+   "id": "c16756",
+   "headline_nl": "Man beklimt 's nachts Python-achtbaan in de Efteling",
+   "summary_nl": "Een man is 's nachts de Python-achtbaan in de Efteling opgeklommen, wat is vastgelegd op video. Het park heeft de veiligheid van de attractie in beeld.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-16T10:43:52.756692+00:00",
+   "posted_at": "2026-12-16T10:12:41+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133143268699373947"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133149227693797565"
+    }
+   ]
+  },
   {
    "id": "c16760",
    "headline_nl": "Arsenal verlengt contract van Jurriën Timber",
@@ -1762,6 +1781,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2132997121217290374"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133147661028962720"
     }
    ]
   },
@@ -3317,25 +3340,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2132859235042038013"
-    }
-   ]
-  },
-  {
-   "id": "c15579",
-   "headline_nl": "Nederlandse topbestuurders maken zich grote zorgen over cyberaanvallen",
-   "summary_nl": "Nederlandse topbestuurders zijn ongerust over de toenemende cyberaanvallen op hun organisaties. De zorgen worden breed gedeeld binnen het bedrijfsleven.",
-   "rubriek": "Tech",
-   "score": 4.2,
-   "verified_at": "2026-12-15T12:35:07.149182+00:00",
-   "posted_at": "2026-12-15T08:25:17+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132753852231241947"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2132815201502380262"
     }
    ]
   }
