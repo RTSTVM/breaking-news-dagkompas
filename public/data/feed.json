@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:21:57.719284+00:00",
+ "generated": "2026-12-16T18:27:23.355998+00:00",
  "news": [
   {
    "id": "c17171",
@@ -396,6 +396,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133263427971735931"
+    }
+   ]
+  },
+  {
+   "id": "c16968",
+   "headline_nl": "Amerikaanse industriële productie daalt 0,1% in november",
+   "summary_nl": "De industriële productie in de Verenigde Staten is in november met 0,1 procent gedaald. De productie in de industrie daalde met 0,2 procent en de bezettingsgraad kwam uit op 76,7 procent.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-16T18:27:23.355998+00:00",
+   "posted_at": "2026-12-16T14:18:04+00:00",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://x.com/federalreserve/status/2133205021260956149"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133265948022862233"
     }
    ]
   },
@@ -1197,8 +1216,8 @@
   },
   {
    "id": "c16648",
-   "headline_nl": "Mika Godts start in de finale van de Intercontinental Cup",
-   "summary_nl": "De Belgische middenvelder Mika Godts wordt aan de aftrap van de finale van de Intercontinental Cup verwacht. Het zou voor de 21-jarige de eerste prijs in zijn carrière kunnen worden.",
+   "headline_nl": "Vitinha uitgeroepen tot speler van het toernooi op Intercontinental Cup",
+   "summary_nl": "Portugees middenvelder Vitinha is door FIFA gekozen tot Man of the Match en speler van het toernooi op de Intercontinental Cup. Daarmee is de finale van het toernooi achter de rug.",
    "rubriek": "Sport",
    "score": 4.85,
    "verified_at": "2026-12-16T18:00:56.774571+00:00",
@@ -1215,6 +1234,10 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2133260220319023511"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2133265343300899290"
     }
    ]
   },
@@ -3309,33 +3332,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2132923697434628195"
-    }
-   ]
-  },
-  {
-   "id": "c15979",
-   "headline_nl": "SEC geeft WisdomTree groen licht voor tokenized ETF op 500 grote Amerikaanse bedrijven",
-   "summary_nl": "Medewerkers van de Amerikaanse toezichthouder SEC hebben een no-action letter afgegeven aan WisdomTree voor een getokeniseerde ETF. Beleggers kunnen de ETF als aandeel of als token houden, met dezelfde stemrechten en dividendrechten.",
-   "rubriek": "Economie",
-   "score": 5.35,
-   "verified_at": "2026-12-15T18:56:06.800663+00:00",
-   "posted_at": "2026-12-15T15:45:25+00:00",
-   "sources": [
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2132864614660559324"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2132866118578553058"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132910375356002391"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132960934637273162"
     }
    ]
   }
