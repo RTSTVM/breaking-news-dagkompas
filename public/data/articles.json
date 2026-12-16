@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:42:11.558882+00:00",
+ "generated": "2026-12-16T11:47:24.669043+00:00",
  "articles": [
   {
    "id": "c16756",
@@ -700,6 +700,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T06:36:41.662673+00:00"
+  },
+  {
+   "id": "c16519",
+   "headline": "GGD's door het hele land schrappen soa-testafspraken na mogelijk datalek",
+   "rubriek": "Binnenland",
+   "lead": "GGD's door het hele land halen hun afspraaksystemen offline na een melding van KPN over een mogelijk datalek. Soa-tests gaan op veel plekken niet door. Of er gegevens zijn ingezien, is onderwerp van onderzoek.",
+   "body": "In 13 regio's in 9 provincies zijn maatregelen genomen. GGD Fryslân begon: alle soa-tests die woensdag op de planning stonden, zijn afgezegd. Op de website riep de dienst mensen op niet naar de GGD te komen, ook niet als ze geen bericht hadden gekregen. In andere regio's is het tijdelijk niet mogelijk om een afspraak te maken.\n\nAanleiding is een melding van KPN. Volgens de GGD Fryslân is mogelijk iemand zonder toestemming in een deel van het systeem geweest. Met dat systeem plant de dienst afspraken en verwerkt ze testuitslagen. Om persoonlijke gegevens zoals testuitslagen te beschermen, is het uit voorzorg uitgezet.\n\nDe GGD onderzoekt het mogelijke lek. Of iemand zonder toestemming bij persoonlijke gegevens is gekomen, weet de dienst nog niet. Een woordvoerder van de GGD zegt tegen de NOS dat er vooralsnog geen aanwijzingen zijn dat digitale inbrekers medische gegevens hebben ingezien. Het onderzoek loopt nog.\n\nVolgens het Algemeen Dagblad kun je op dit moment geen afspraak voor een soa-test inplannen bij de GGD's van Groningen, Drenthe, Twente, Noord- en Oost-Gelderland, Gelderland-Midden, Gelderland-Zuid, Hollands Midden, Zeeland, West-Brabant, Hart voor Brabant (Midden-Brabant en Brabant-Noord), Brabant-Zuidoost en Limburg-Noord.\n\nDe stop komt een dag na het nieuws dat slechts een derde van de jongeren altijd een condoom gebruikt bij een nieuwe sekspartner, terwijl het aantal soa's in Nederland toeneemt. Bijna een kwart gebruikt nooit een condoom. Hoe lang het duurt voordat de systemen weer beschikbaar zijn, is niet bekend.",
+   "published_at": "2026-12-16T04:44:43+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2133060730358579366"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2133136288337559634"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133165019869171725"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16519.jpg",
+    "credit": "NRC",
+    "credit_url": "https://www.nrc.nl/nieuws/2026/12/16/ggden-verspreid-door-het-land-offline-geen-soatest-mogelijk-a4943937?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261216",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T11:47:24.657676+00:00"
   },
   {
    "id": "c16521",
@@ -17496,34 +17528,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T10:08:06.543692+00:00"
-  },
-  {
-   "id": "c12649",
-   "headline": "Andrew Garfield op de rode loper bij première van 'Artificial' in Los Angeles",
-   "rubriek": "Cultuur en leven",
-   "lead": "Acteur Andrew Garfield is aangekomen bij de première van de film 'Artificial' in Los Angeles. Hij liep de rode loper op voor de vertoning van de film.",
-   "body": "Andrew Garfield was donderdagavond onder de aanwezigen bij de Los Angelesse première van 'Artificial'. De acteur arriveerde bij de locatie waar de film in première ging.\n\nFotografen legden zijn aankomst vast. Meer details over de première zelf zijn in de meldingen niet te vinden.",
-   "published_at": "2026-12-11T02:09:09+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2131209867730071970"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2131209641908674932"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/8422953/pexels-photo-8422953.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Joanjo Puertos",
-    "credit_url": "https://www.pexels.com/@joanjo-puertos-25432923",
-    "pexels_id": 8422953,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T02:24:34.786379+00:00"
   }
  ]
 }

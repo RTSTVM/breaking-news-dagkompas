@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:41:16.013465+00:00",
+ "generated": "2026-12-16T11:46:26.378819+00:00",
  "news": [
   {
    "id": "c16756",
@@ -525,6 +525,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133153946449367179"
+    }
+   ]
+  },
+  {
+   "id": "c16519",
+   "headline_nl": "GGD's door het hele land schrappen soa-testafspraken na mogelijk datalek",
+   "summary_nl": "Na GGD Friesland schrappen ook andere ggd's in het land soa-testafspraken vanwege een mogelijk datalek. De oorzaak en omvang van het incident zijn nog niet bekend.",
+   "rubriek": "Binnenland",
+   "score": 6.45,
+   "verified_at": "2026-12-16T11:46:26.378819+00:00",
+   "posted_at": "2026-12-16T04:44:43+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2133060730358579366"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2133136288337559634"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133165019869171725"
     }
    ]
   },
@@ -1475,6 +1498,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2133162774427484386"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133165198672334890"
     }
    ]
   },
@@ -3341,25 +3368,6 @@
     {
      "name": "STAT",
      "url": "https://x.com/statnews/status/2132829089056637370"
-    }
-   ]
-  },
-  {
-   "id": "c15619",
-   "headline_nl": "Ringo Meerveld speelt dit seizoen niet meer mee",
-   "summary_nl": "Voetbal-international Ringo Meerveld komt dit seizoen niet meer in actie. Hij kampt met een blessure die zijn seizoen voortijdig beëindigt.",
-   "rubriek": "Sport",
-   "score": 4.35,
-   "verified_at": "2026-12-15T09:48:04.116586+00:00",
-   "posted_at": "2026-12-15T09:17:15+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132766927743320200"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2132772986822521110"
     }
    ]
   }
