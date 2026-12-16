@@ -23,6 +23,39 @@
      "posted_at": "2026-12-16T02:30:01+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c16468",
+   "headline_nl": "Trump en Xi dineren privé na afloop G20-top, AI op de agenda",
+   "summary_nl": "Trump en de Chinese president Xi zitten na afloop van de G20-top in Miami samen aan een privédiner. Volgens de South China Morning Post stond kunstmatige intelligentie hoog op de agenda.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "chosen_at": "2026-12-16T09:04:35.308215+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133028608637902900",
+     "posted_at": "2026-12-16T02:37:04+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133038182467789188",
+     "posted_at": "2026-12-16T03:15:07+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133052001970016495",
+     "posted_at": "2026-12-16T04:10:02+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133074702570852746",
+     "posted_at": "2026-12-16T05:40:14+00:00"
+    }
+   ]
   }
  ]
 }
