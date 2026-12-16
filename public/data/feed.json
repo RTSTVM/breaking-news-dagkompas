@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:49:05.204985+00:00",
+ "generated": "2026-12-16T10:54:13.469132+00:00",
  "news": [
   {
    "id": "c16756",
@@ -36,6 +36,14 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2133145289439797402"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133152526782304416"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2133152480582320314"
     }
    ]
   },
@@ -326,6 +334,25 @@
    ]
   },
   {
+   "id": "c16555",
+   "headline_nl": "Vijf doden in Kenia na eten van vlees van met miltvuur besmet nijlpaard",
+   "summary_nl": "In Kenia zijn vijf mensen overleden nadat ze vlees hadden gegeten van een nijlpaard dat besmet was met miltvuur. Volgens de BBC gaat het om een zaak die de lokale gezondheidsautoriteiten zorgen baart.",
+   "rubriek": "Buitenland",
+   "score": 3.95,
+   "verified_at": "2026-12-16T10:54:13.469132+00:00",
+   "posted_at": "2026-12-16T05:44:11+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133075698990370994"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133151623497077080"
+    }
+   ]
+  },
+  {
    "id": "c16556",
    "headline_nl": "Okinawa vraagt Japan vast te houden aan niet-nucleair beleid vóór defensie-evaluatie",
    "summary_nl": "Het bestuur van Okinawa roept Tokio op het niet-nucleaire beleid te behouden voordat de Japanse defensiebeoordeling wordt afgerond. Het eiland kent een grote Amerikaanse militaire aanwezigheid en is daardoor gevoelig voor besluiten over defensie.",
@@ -444,6 +471,29 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133103447993987490"
+    }
+   ]
+  },
+  {
+   "id": "c16521",
+   "headline_nl": "Ondanks grote natuurbranden daalt de wereldwijde uitstoot tot laagste niveau in 24 jaar",
+   "summary_nl": "Hoewel er grote natuurbranden woeden, is de uitstoot van broeikasgassen het laagst in 24 jaar. Een verklaring hiervoor wordt in het artikel gezocht.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-16T10:54:13.469132+00:00",
+   "posted_at": "2026-12-16T04:44:27+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2133060664805769703"
+    },
+    {
+     "name": "Copernicus ECMWF",
+     "url": "https://x.com/CopernicusECMWF/status/2133152012238045593"
+    },
+    {
+     "name": "Copernicus ECMWF",
+     "url": "https://x.com/CopernicusECMWF/status/2133151980826538051"
     }
    ]
   },
@@ -3294,52 +3344,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132768153922933047"
-    }
-   ]
-  },
-  {
-   "id": "c15584",
-   "headline_nl": "Thailand zet overheidsprogramma voor inruil van auto's in om pickupverkoop te herstellen",
-   "summary_nl": "Thailand, een van de grootste producenten van middelgrote pickups, past een overheidsregeling voor inruil van oude voertuigen toe om de tegenvallende binnenlandse verkoop te stimuleren. Het programma moet de autoindustrie in het land nieuw leven inblazen.",
-   "rubriek": "Economie",
-   "score": 3.2,
-   "verified_at": "2026-12-15T10:19:37.109916+00:00",
-   "posted_at": "2026-12-15T08:40:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132757586680135930"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132781530330149089"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132815442150383702"
-    }
-   ]
-  },
-  {
-   "id": "c15581",
-   "headline_nl": "Leiders Duitsland, Finland en VK waarschuwen voor AI-catastrofe mogelijk binnen weken",
-   "summary_nl": "De regeringsleiders van Duitsland, Finland en het Verenigd Koninkrijk hebben gewaarschuwd voor een dreigende catastrofe door kunstmatige intelligentie. Volgens hen zou die mogelijk binnen enkele weken kunnen plaatsvinden.",
-   "rubriek": "Tech",
-   "score": 5.15,
-   "verified_at": "2026-12-15T09:48:04.116586+00:00",
-   "posted_at": "2026-12-15T08:36:39+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2132756713174437958"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132773364552925255"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132859235042038013"
     }
    ]
   }
