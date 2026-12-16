@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-16T11:54:23.670488+00:00",
+ "generated": "2026-12-16T13:21:41.019261+00:00",
  "videos": [
+  {
+   "date": "2026-12-16",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c16389",
+   "headline_nl": "Pennsylvania doet mee met federaal schoolkeuzeprogramma van Trump",
+   "rubriek": "Buitenland",
+   "duration_s": 34,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_4_132133.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_4_132133.jpg",
+   "produced_at": "2026-12-16T13:21:41.019119+00:00"
+  },
   {
    "date": "2026-12-16",
    "position": 3,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_4_131424.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_4_131424.jpg",
    "produced_at": "2026-12-04T13:14:30.379692+00:00"
-  },
-  {
-   "date": "2026-12-04",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c8298",
-   "headline_nl": "KLM schrapt bijna 50 verre vluchten in kerstvakantie door tekort aan toestellen",
-   "rubriek": "Economie",
-   "duration_s": 31,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_3_122121.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_3_122121.jpg",
-   "produced_at": "2026-12-04T12:21:25.446102+00:00"
   }
  ],
  "show": {
