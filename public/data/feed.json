@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:59:11.105709+00:00",
+ "generated": "2026-12-16T02:04:17.099392+00:00",
  "news": [
   {
    "id": "c16435",
@@ -357,6 +357,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132969841329840494"
+    }
+   ]
+  },
+  {
+   "id": "c16238",
+   "headline_nl": "Belarus organiseert gevangenenruil Oekraïne-Rusland; Amerikaanse gezant op 16 december aanwezig",
+   "summary_nl": "Belarus zal de overdracht van Oekraïense en Russische gevangenen op zijn grondgebied organiseren, zo meldt een Amerikaanse functionaris. Trumps gezant voor Belarus sluit zich op 16 december aan bij Witkoff en Kushner.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-16T02:04:17.099392+00:00",
+   "posted_at": "2026-12-15T19:55:59+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132927670723752343"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2133018504546656446"
     }
    ]
   },
@@ -3337,33 +3356,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2132708565672767541"
-    }
-   ]
-  },
-  {
-   "id": "c15303",
-   "headline_nl": "Michael Smith wint 3-0 van Brody Klinge op WK darts",
-   "summary_nl": "Michael Smith won de eerste ronde van het WK darts overtuigend met 3-0 van Brody Klinge, met een gemiddelde van 105,98. Hij speelt in de tweede ronde tegen Gary Anderson.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-14T23:08:29.095429+00:00",
-   "posted_at": "2026-12-14T22:43:09+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2132609682023784513"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2132609481842544926"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2132608172213010471"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2132607351748190429"
     }
    ]
   }
