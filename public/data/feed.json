@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:20:06.226429+00:00",
+ "generated": "2026-12-16T23:25:15.789285+00:00",
  "news": [
   {
    "id": "c17370",
@@ -265,6 +265,25 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2133303358702395698"
+    }
+   ]
+  },
+  {
+   "id": "c17300",
+   "headline_nl": "Nieuwe Amerikaanse ICBM kost 185 miljard dollar en komt pas begin jaren 2030",
+   "summary_nl": "De kosten van het nieuwe Amerikaanse intercontinentale ballistische raketprogramma zijn opnieuw gestegen tot 185 miljard dollar. De luchtmacht meldt bovendien dat het systeem vijf jaar later dan gepland pas in de vroege tot midden jaren 2030 operationeel wordt.",
+   "rubriek": "Buitenland",
+   "score": 5.3,
+   "verified_at": "2026-12-16T23:25:15.789285+00:00",
+   "posted_at": "2026-12-16T20:22:03+00:00",
+   "sources": [
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/BreakingDefense/status/2133296619063738697"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133340159059832996"
     }
    ]
   },
@@ -584,8 +603,8 @@
   },
   {
    "id": "c17156",
-   "headline_nl": "EU-top in december start in verkleinde versie na regeringswissel in Spanje",
-   "summary_nl": "De Europese top in december begint in een beperktere opzet, nadat de regeringswissel in Spanje de onderhandelingen over de volgende EU-begroting heeft doorkruist. Een liveblog volgt de bijeenkomst.",
+   "headline_nl": "EU-leiders bespreken steun voor Oekraïne en leggen ECB-benoemingen vast",
+   "summary_nl": "De EU-leiders hebben op de top gesproken over steun aan Oekraïne en de voortgang van de agenda voor één Europese markt. Ook zijn de benoemingen voor de Europese Centrale Bank definitief gemaakt.",
    "rubriek": "Buitenland",
    "score": 5.8,
    "verified_at": "2026-12-16T18:00:56.774571+00:00",
@@ -602,6 +621,10 @@
     {
      "name": "António Costa",
      "url": "https://x.com/eucopresident/status/2133332611661451543"
+    },
+    {
+     "name": "EU Council",
+     "url": "https://x.com/EUCouncil/status/2133340884376674311"
     }
    ]
   },
@@ -2843,8 +2866,8 @@
   },
   {
    "id": "c16466",
-   "headline_nl": "Nvidia-topman Huang bekent in Congres meer buitenechtelijke relaties met buitenlanders",
-   "summary_nl": "Nvidia-topman Jensen Huang heeft tijdens een besloten verhoor met Amerikaanse wetgevers toegegeven meer relaties met buitenlandse onderdanen te hebben gehad, meldt de New York Times. Het verhoor vond vorige week plaats.",
+   "headline_nl": "Nvidia-topman Huang bekent in Congres buitenechtelijke relaties; New York onderzoekt bestuur",
+   "summary_nl": "Nvidia-topman Jensen Huang heeft in het Congres meer buitenechtelijke relaties met buitenlanders toegegeven. De Amerikaanse staatsadvocaat van New York start een onderzoek naar wat het bestuur van Nvidia wist over een vrouw die er mogelijk voor Chinese inlichtingendiensten werkte.",
    "rubriek": "Tech",
    "score": 3.95,
    "verified_at": "2026-12-16T04:23:25.459746+00:00",
@@ -3309,33 +3332,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133033148946518461"
-    }
-   ]
-  },
-  {
-   "id": "c16362",
-   "headline_nl": "Tien arrestaties na racistisch geweld tegen Arabische automobilisten in noorden Israël",
-   "summary_nl": "In het noorden van Israël blokkeerden relschoppers wegen en richtten ze zich op Arabische automobilisten, meldt The Times of Israel. Tien mensen zijn gearresteerd, en minister Golan noemt het 'joods terrorisme'.",
-   "rubriek": "Buitenland",
-   "score": 4.8,
-   "verified_at": "2026-12-16T14:17:41.407878+00:00",
-   "posted_at": "2026-12-15T22:52:24+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2132972066986930642"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2132973001327226979"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2133095763706331554"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2133108910454374879"
     }
    ]
   }
