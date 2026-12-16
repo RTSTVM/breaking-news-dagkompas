@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:38:08.298243+00:00",
+ "generated": "2026-12-16T06:43:23.927628+00:00",
  "news": [
   {
    "id": "c16578",
@@ -223,6 +223,25 @@
    ]
   },
   {
+   "id": "c16470",
+   "headline_nl": "Aziatische beurzen dalen door zorgen over AI en inflatie",
+   "summary_nl": "Aandelenbeurzen in Azië zijn lager geopend na zorgen over de AI-hausse en inflatie. Beleggers reageren op de nieuwste signalen uit de markt.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-16T06:43:23.927628+00:00",
+   "posted_at": "2026-12-16T02:33:07+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2133027615749402798"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133089490558165184"
+    }
+   ]
+  },
+  {
    "id": "c16467",
    "headline_nl": "Robert Downey Jr. krijgt ster op Walk of Fame; cast Avengers: Doomsday aanwezig",
    "summary_nl": "Robert Downey Jr. heeft een ster op de Hollywood Walk of Fame gekregen. Bij de ceremonie waren ook acteurs en regisseurs uit de cast van Avengers: Doomsday aanwezig.",
@@ -387,6 +406,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133054539309764781"
+    }
+   ]
+  },
+  {
+   "id": "c16421",
+   "headline_nl": "Brits kabinet bevestigt huishoudheffing voor BBC na schrappen 'Netflix-belasting'",
+   "summary_nl": "De Britse premier heeft bevestigd dat de BBC gefinancierd wordt via een heffing per huishouden, nadat het plan voor een 'Netflix-belasting' is geschrapt. Elk huishouden betaalt daarmee een vaste bijdrage van 150 pond.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-16T06:43:23.927628+00:00",
+   "posted_at": "2026-12-16T00:33:46+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2132997576404173139"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133089226124398821"
     }
    ]
   },
@@ -3282,52 +3320,6 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2132724360318427625"
-    }
-   ]
-  },
-  {
-   "id": "c15426",
-   "headline_nl": "Sir Patrick Stewart overleden; Avengers: Doomsday opgedragen aan hem",
-   "summary_nl": "Acteur Sir Patrick Stewart is overleden. De makers van Avengers: Doomsday hebben de film op de wereldpremière opgedragen aan hem.",
-   "rubriek": "Cultuur en leven",
-   "score": 6.15,
-   "verified_at": "2026-12-15T04:30:34.719016+00:00",
-   "posted_at": "2026-12-15T04:12:05+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132690489883185297"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132690132792987709"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132703981948600501"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2132729673239126353"
-    }
-   ]
-  },
-  {
-   "id": "c15414",
-   "headline_nl": "Onderzoekers herstellen 410.000 private sleutels door fouten in digitale handtekeningen",
-   "summary_nl": "In een onderzoek naar ongeveer 10,7 miljard digitale handtekeningen zijn meer dan 410.000 privésleutels teruggevonden. De fouten in de nonce-generatie maken cryptovaluta ter waarde van ongeveer 6,6 miljoen dollar kwetsbaar.",
-   "rubriek": "Tech",
-   "score": 3.55,
-   "verified_at": "2026-12-15T11:42:24.017690+00:00",
-   "posted_at": "2026-12-15T03:46:54+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2132683795769987368"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132800339648627068"
     }
    ]
   }
