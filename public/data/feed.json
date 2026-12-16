@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T05:41:02.872855+00:00",
+ "generated": "2026-12-16T05:46:09.957542+00:00",
  "news": [
   {
    "id": "c16529",
@@ -36,6 +36,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2133060534304190530"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133075175176306932"
     }
    ]
   },
@@ -78,6 +82,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2133052001970016495"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133074702570852746"
     }
    ]
   },
@@ -170,6 +178,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2133049509693292653"
+    }
+   ]
+  },
+  {
+   "id": "c16441",
+   "headline_nl": "Takaichi bespreekt met Trump herziening Japanse veiligheidsdocumenten in Miami",
+   "summary_nl": "De Japanse premier Sanae Takaichi sprak dinsdagmiddag in Miami met de Amerikaanse president Donald Trump. Volgens het Japanse ministerie van Buitenlandse Zaken lichtte zij hem in over de plannen om de belangrijkste nationale veiligheidsdocumenten van Japan te herzien.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-16T05:46:09.957542+00:00",
+   "posted_at": "2026-12-16T01:25:58+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2133010713673343449"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133074602536702047"
     }
    ]
   },
@@ -3325,25 +3352,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2132830558132580716"
-    }
-   ]
-  },
-  {
-   "id": "c15349",
-   "headline_nl": "Takaichi geeft Xi een hand op G20 en richt speech op Chinese handelspraktijken",
-   "summary_nl": "De Japanse premier Takaichi zocht op de G20-top in Miami een handdruk met de Chinese president Xi. Daarna hield ze een toespraak die impliciet kritiek op de Chinese handelspraktijken bevatte.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-15T07:37:34.741729+00:00",
-   "posted_at": "2026-12-15T00:45:06+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132638041751593241"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132740294760436105"
     }
    ]
   }
