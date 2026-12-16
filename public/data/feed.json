@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T12:27:59.408547+00:00",
+ "generated": "2026-12-16T12:33:15.532886+00:00",
  "news": [
+  {
+   "id": "c16848",
+   "headline_nl": "Minister wijst asielplekken toe: tekort verdeeld over vijftig gemeenten",
+   "summary_nl": "De minister heeft asielopvangplekken toegewezen en het tekort verdeeld over vijftig gemeenten die te weinig plekken aanboden. Daarmee moeten die gemeenten alsnog aan de slag.",
+   "rubriek": "Binnenland",
+   "score": 4.5,
+   "verified_at": "2026-12-16T12:33:15.532886+00:00",
+   "posted_at": "2026-12-16T12:06:59+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133172031348719676"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133176349271417208"
+    }
+   ]
+  },
   {
    "id": "c16842",
    "headline_nl": "Boodschappen in Nederland duurder dan in Duitsland, maar goedkoper dan in België",
@@ -36,6 +55,29 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133171791283544246"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2133176992363081765"
+    }
+   ]
+  },
+  {
+   "id": "c16791",
+   "headline_nl": "Le Pen hoort later of verduistering-zaak tot na presidentsverkiezing kan",
+   "summary_nl": "Marine Le Pen wacht op een beslissing over of het definitieve besluit in haar verduisteringszaak tot na de Franse presidentsverkiezingen kan worden uitgesteld. De uitspraak wordt later verwacht.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-16T12:33:15.532886+00:00",
+   "posted_at": "2026-12-16T11:00:19+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133155255118336059"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133177185402048689"
     }
    ]
   },
@@ -3310,52 +3352,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2133075901600424412"
-    }
-   ]
-  },
-  {
-   "id": "c15676",
-   "headline_nl": "Van Bronckhorst stapt op als trainer van Feyenoord",
-   "summary_nl": "Giovanni van Bronckhorst heeft na een nacht bedenktijd besloten op te stappen als trainer van Feyenoord. Het besluit betekent dat de club op zoek moet naar een nieuwe hoofdtrainer.",
-   "rubriek": "Sport",
-   "score": 6.2,
-   "verified_at": "2026-12-15T10:30:04.431417+00:00",
-   "posted_at": "2026-12-15T10:21:09+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2132783011577954535"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132783999231623437"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132783278310522983"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132786283693191618"
-    }
-   ]
-  },
-  {
-   "id": "c15670",
-   "headline_nl": "Merz op G20 tegen Lavrov: 'Niet de nazi's bestrijd je in Oekraïne'",
-   "summary_nl": "Bondskanselier Merz zegt tegen de Russische minister Lavrov op de G20-top dat Rusland niet tegen nazi's vecht in Oekraïne. Hij noemt de oorlog zinloos en vraagt hoeveel soldaten Moskou nog wil opofferen.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-15T17:52:47.126204+00:00",
-   "posted_at": "2026-12-15T10:09:37+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132780105919529113"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132895993364349321"
     }
    ]
   }
