@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:54:30.591572+00:00",
+ "generated": "2026-12-16T19:59:48.189434+00:00",
  "articles": [
   {
    "id": "c17277",
@@ -524,6 +524,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T16:40:52.008061+00:00"
+  },
+  {
+   "id": "c17042",
+   "headline": "Samsung verhoogt investering in Texas naar 133 miljard dollar en bouwt drie chipfabrieken",
+   "rubriek": "Tech",
+   "lead": "Samsung verhoogt zijn investering in Texas naar maximaal 133 miljard dollar. Het Zuid-Koreaanse bedrijf bouwt drie extra chipfabrieken voor geavanceerde chips, bovenop de twee die al in Taylor in aanbouw zijn.",
+   "body": "De nieuwe fabrieken maken chips op het 2-nanometerniveau of beter, maakte Samsung woensdag bekend. Eerder had het bedrijf in de VS meer dan 37 miljard dollar toegezegd. Het nieuwe bedrag is dus een flinke uitbreiding.\n\nVijf jaar geleden kondigde Samsung de eerste twee fabrieken in Taylor aan. Het was de eerste keer dat het bedrijf geavanceerde chips op Amerikaanse bodem ging maken. Fab 1 draait inmiddels. Fab 2 is in aanbouw en moet in 2030 beginnen met produceren. Ook gaat Samsung in Taylor de basischips (base dies) maken voor HBM, het snelle geheugen waaraan wereldwijd een tekort is.\n\n\"Met deze investering openen we een nieuw hoofdstuk,\" zei Young Hyun Jun, vicevoorzitter en topman van de chipdivisie. Volgens hem helpt Samsung Amerikaanse klanten zo geavanceerde technologie sneller op de markt te brengen en wordt de Amerikaanse chip-toeleveringsketen sterker.\n\nSamsung is een van de drie bedrijven ter wereld die de allergeavanceerdste chips kunnen maken. De Texaanse fabrieken kunnen een alternatief bieden voor TSMC, waar AI-bedrijven als Nvidia en AMD strijden om productiecapaciteit. Tesla is de belangrijkste klant, met een deal van 16,5 miljard dollar die loopt tot 2033. Tesla is de enige klant die officieel bekend is. Koreaanse media melden dat ook AMD en Nvidia er chips afnemen.\n\nTexas groeit ook door andere projecten uit tot chiphub. TSMC bouwt in Brazos County een complex van 22,6 miljard dollar, dat in de eerste fase meer dan 2.000 banen oplevert, bevestigde gouverneur Greg Abbott. Texas Instruments werkt aan een project van 60 miljard dollar met vijf fabrieken. Elon Musks Terafab in Grimes County kost maximaal 119 miljard dollar. Intel helpt daar mee aan ontwerp, productie en verpakking van chips.\n\nSamsung heeft in Texas genoeg grond voor elf chipfabrieken, zei Michael Jones van Samsung Austin Semiconductor op 1 december. \"Er komen zeker nog meer aankondigingen,\" aldus Jones. In 2022 sprak Samsung in een aanvraag voor belastingvoordelen al over maximaal 192 miljard dollar over twintig jaar.\n\nHet grootste probleem blijft personeel. De VS kampen tot 2030 met een tekort van maximaal 157.000 geschoolde werknemers. Volgens een Koreaanse mediabron proberen TSMC en Terafab Samsung-medewerkers te lokken met salarissen van 200.000 dollar en aandelenopties. Samsung heeft 4.900 mensen in dienst in Austin en Taylor. Minister van Handel Howard Lutnick zegt dat de investering duizenden Amerikaanse banen oplevert.",
+   "published_at": "2026-12-16T15:22:37+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133221266773458964"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133288565073154364"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17042.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html?taid=6b22acbdc837fb0001d57ac6&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T19:59:48.179178+00:00"
   },
   {
    "id": "c17028",
@@ -17496,34 +17524,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T13:42:03.433580+00:00"
-  },
-  {
-   "id": "c13070",
-   "headline": "Bill Gates bekritiseert Amerikaanse overheid om inmenging in Nvidia-kwestie",
-   "rubriek": "Tech",
-   "lead": "Bill Gates noemt het ingrijpen van de Amerikaanse regering in de ophef rond Nvidia 'heel ongebruikelijk'. De Microsoft-oprichter richt zich op de oproep van president Trump om Jensen Huang terug te halen als topman van de chipmaker.",
-   "body": "Gates reageerde in een interview met Andrew Ross Sorkin van CNBC. Hij ging daarin in op de commotie rond Nvidia. 'Ik vind het heel ongebruikelijk dat een Republikeinse regering raden van bestuur vertelt wat ze moeten doen', zei hij.\n\nZijn kritiek gaat over de druk van Trump om Huang weer als ceo van Nvidia aan te stellen. Gates omschreef die inmenging als 'very unusual'.",
-   "published_at": "2026-12-11T12:42:30+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2131369028971089929"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131436362465210799"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c13070.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/video/2026/12/11/this-is-not-doom-marketing-microsoft-founder-bill-gates-on-cyber-risks.html?taid=282b0147-0e59-437c-9380-0ee08e1eee37&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T17:27:23.560486+00:00"
   }
  ]
 }
