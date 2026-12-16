@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:02:38.131239+00:00",
+ "generated": "2026-12-16T17:07:39.147119+00:00",
  "news": [
   {
    "id": "c17109",
@@ -205,6 +205,25 @@
    ]
   },
   {
+   "id": "c16999",
+   "headline_nl": "Raad van toezicht Volkswagen keurt fabriek van 4 miljard dollar in VS voor Audi goed",
+   "summary_nl": "De raad van toezicht van Volkswagen heeft unaniem ingestemd met een fabriek van 4 miljard dollar in de Verenigde Staten voor het merk Audi. Het bedrijf investeert zo verder in de Amerikaanse productie.",
+   "rubriek": "Economie",
+   "score": 4.95,
+   "verified_at": "2026-12-16T17:07:39.147119+00:00",
+   "posted_at": "2026-12-16T14:45:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133211835394363452"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133246145501790325"
+    }
+   ]
+  },
+  {
    "id": "c16996",
    "headline_nl": "Visma | Lease a Bike kondigt nieuwe ploegnaam aan voor 2027",
    "summary_nl": "Wielerploeg Visma | Lease a Bike heeft een nieuwe ploegnaam aangekondigd voor het seizoen 2027. De naam wordt in 2027 gebruikt in het peloton.",
@@ -382,8 +401,8 @@
   },
   {
    "id": "c16929",
-   "headline_nl": "BBC moet hoofdkantoor uit Londen verhuizen en salarissen beperken",
-   "summary_nl": "Als onderdeel van een nieuwe financieringsafspraak moet de BBC haar hoofdkantoor uit Londen verplaatsen. Daarnaast moet de omroep haar salarissen beperken.",
+   "headline_nl": "BBC-witboek: hoofdkantoor verlaat Londen, huishoudheffing levert weinig op",
+   "summary_nl": "Het witboek over de toekomst van de BBC laat zien dat de huishoudheffing weinig extra oplevert. Ook moet het hoofdkantoor uit Londen verhuizen en wordt iPlayer getransformeerd.",
    "rubriek": "Buitenland",
    "score": 4.55,
    "verified_at": "2026-12-16T14:39:40.727490+00:00",
@@ -400,6 +419,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133230410490360212"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133245893927444717"
     }
    ]
   },
@@ -3333,33 +3356,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2132867264948945370"
-    }
-   ]
-  },
-  {
-   "id": "c15927",
-   "headline_nl": "Senaatscommissie verhoort toezichthouders over Basel III en GENIUS Act",
-   "summary_nl": "Vandaag worden topfunctionarissen van de Amerikaanse toezichthouders gehoord door de Senaatscommissie voor banken. Naar verwachting komen de nieuwe Basel III-kapitaalregels en de uitvoering van de GENIUS Act aan bod, evenals de trustvergunning van World Liberty.",
-   "rubriek": "Economie",
-   "score": 4.8,
-   "verified_at": "2026-12-15T15:29:33.038096+00:00",
-   "posted_at": "2026-12-15T15:00:01+00:00",
-   "sources": [
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2132853191247052951"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132859010361806887"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2132872307643130119"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2132875754761326800"
     }
    ]
   }
