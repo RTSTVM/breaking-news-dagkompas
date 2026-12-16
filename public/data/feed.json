@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T16:25:21.570701+00:00",
+ "generated": "2026-12-16T16:30:22.584205+00:00",
  "news": [
+  {
+   "id": "c17084",
+   "headline_nl": "Ramp haalt 3 miljard dollar op bij waardering van 78 miljard dollar",
+   "summary_nl": "Het financiële platform Ramp haalt een nieuwe financieringsronde op van 3 miljard dollar bij een waardering van 78 miljard dollar. Het is de derde ronde van dit jaar.",
+   "rubriek": "Economie",
+   "score": 2.9,
+   "verified_at": "2026-12-16T16:30:22.584205+00:00",
+   "posted_at": "2026-12-16T15:59:04+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2133230437359096050"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133236994721378734"
+    }
+   ]
+  },
   {
    "id": "c17051",
    "headline_nl": "Jeffrey Gouweleeuw beëindigt zaterdag zijn profcarrière bij FC Augsburg",
@@ -438,6 +457,25 @@
     {
      "name": "Daniel Benson",
      "url": "https://x.com/dnlbenson/status/2133189941694021900"
+    }
+   ]
+  },
+  {
+   "id": "c16866",
+   "headline_nl": "Vier Amerikaanse staatsadvocaten dagvaarden grote AI-bedrijven om veiligheidszorgen",
+   "summary_nl": "Vier staten in de VS hebben leidende AI-bedrijven aangeklaagd vanwege zorgen over de veiligheid van hun technologie. De zaak zet de discussie over regulering van AI verder aan.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-16T16:30:22.584205+00:00",
+   "posted_at": "2026-12-16T12:29:27+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133177685379531087"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133236357749157959"
     }
    ]
   },
@@ -3310,52 +3348,6 @@
     {
      "name": "Kitco News",
      "url": "https://x.com/KitcoNewsNOW/status/2132842835393098196"
-    }
-   ]
-  },
-  {
-   "id": "c15877",
-   "headline_nl": "NYSE-marktdata nu live onchain via Chainlink",
-   "summary_nl": "Realtime marktdata van de NYSE is via Chainlink beschikbaar op de blockchain, voor aandelen en ETF's ter waarde van 30 biljoen dollar. Dit maakt prijsvorming en risicobeheer voor getokeniseerde aandelen mogelijk.",
-   "rubriek": "Tech",
-   "score": 4.0,
-   "verified_at": "2026-12-15T16:38:48.207096+00:00",
-   "posted_at": "2026-12-15T14:17:01+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2132842367065399611"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132876601490891060"
-    }
-   ]
-  },
-  {
-   "id": "c15873",
-   "headline_nl": "Huis van Afgevaardigden verwerpt regel voor defensiewet met 212-216 stemmen",
-   "summary_nl": "Republikeinen stemden de regel voor de NDAA-defensiewet na 49 minuten stemmen weg. Het is de achtste mislukte regel in dit Congres, wat wijst op grote verdeeldheid binnen de partij.",
-   "rubriek": "Buitenland",
-   "score": 4.6,
-   "verified_at": "2026-12-15T21:28:56.795829+00:00",
-   "posted_at": "2026-12-15T14:16:26+00:00",
-   "sources": [
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2132842458128024029"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2132842222169043112"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2132860928815505426"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2132863910860689456"
     }
    ]
   }
