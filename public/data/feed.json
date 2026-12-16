@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:35:55.575838+00:00",
+ "generated": "2026-12-16T09:41:13.620915+00:00",
  "news": [
   {
    "id": "c16661",
@@ -675,6 +675,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133103700763693447"
+    }
+   ]
+  },
+  {
+   "id": "c16436",
+   "headline_nl": "Verzekeraar Allstate getroffen door AI-gedreven cyberaanvallen",
+   "summary_nl": "Allstate is vorige maand getroffen door cyberaanvallen die met kunstmatige intelligentie zijn aangestuurd. Het is het laatste incident in een reeks datalekken die onrust veroorzaakt bij Amerikaanse verzekeraars.",
+   "rubriek": "Tech",
+   "score": 5.2,
+   "verified_at": "2026-12-16T09:41:13.620915+00:00",
+   "posted_at": "2026-12-16T01:10:08+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133006730720075806"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2133134085736353898"
     }
    ]
   },
@@ -3329,25 +3348,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2132827626397982834"
-    }
-   ]
-  },
-  {
-   "id": "c15543",
-   "headline_nl": "Britse loongroei vertraagt in het najaar",
-   "summary_nl": "De loongroei in het Verenigd Koninkrijk is in het najaar verder afgezwakt. Het cijfer wijst op een verdere afkoeling van de Britse arbeidsmarkt.",
-   "rubriek": "Economie",
-   "score": 4.95,
-   "verified_at": "2026-12-15T09:00:49.921083+00:00",
-   "posted_at": "2026-12-15T07:48:00+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132744466888892735"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132761357921493347"
     }
    ]
   }
