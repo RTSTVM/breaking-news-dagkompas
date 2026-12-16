@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T13:46:39.526984+00:00",
+ "generated": "2026-12-16T13:51:47.251604+00:00",
  "news": [
   {
    "id": "c16895",
@@ -17,6 +17,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133195721079665090"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133196738894696496"
     }
    ]
   },
@@ -643,6 +647,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2133077234185335171"
+    }
+   ]
+  },
+  {
+   "id": "c16536",
+   "headline_nl": "Topman Citadel Securities roept op tot gerechtigheid na moord op Chinese chef",
+   "summary_nl": "De CEO van Citadel Securities sluit zich aan bij oproepen tot gerechtigheid voor een vermoorde Chinese chef. Het bericht is afkomstig van de South China Morning Post.",
+   "rubriek": "Buitenland",
+   "score": 3.2,
+   "verified_at": "2026-12-16T13:51:47.251604+00:00",
+   "posted_at": "2026-12-16T05:06:22+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133066182190301202"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133196785304633504"
     }
    ]
   },
@@ -2962,8 +2985,8 @@
   },
   {
    "id": "c15823",
-   "headline_nl": "Oekraïne en Rusland ruilen duizenden gevangenen in grootste ruil sinds begin oorlog",
-   "summary_nl": "Oekraïne en Rusland hebben een ruil van duizenden krijgsgevangenen doorgevoerd, de grootste sinds het begin van de oorlog. Eerder die dag werden al 500 Oekraïense gevangenen vrijgelaten.",
+   "headline_nl": "Oekraïne en Rusland ruilen 502 gevangenen per kant op tweede dag grootste ruil",
+   "summary_nl": "Op de tweede dag van de grootste gevangenenruil sinds het begin van de oorlog heeft Oekraïne 502 krijgsgevangenen teruggehaald. Het Russische defensieministerie bevestigt dat evenveel mensen naar Rusland zijn teruggekeerd.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-15T15:18:43.302475+00:00",
@@ -3329,29 +3352,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132894754383741084"
-    }
-   ]
-  },
-  {
-   "id": "c15710",
-   "headline_nl": "Buterin wil 160-bit beveiliging als langetermijnstandaard voor Ethereum",
-   "summary_nl": "Vitalik Buterin stelt voor om de cryptografische standaard van Ethereum op de lange termijn van 128 naar 160 bit te brengen. Hij noemt het risico van AI-gedreven cryptanalyse als reden, met 25 tot 50 procent meer data- en rekenkosten als gevolg.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-12-15T11:06:33.876333+00:00",
-   "posted_at": "2026-12-15T11:00:02+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2132793288184730074"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132792794733580606"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132805875622457533"
     }
    ]
   }
