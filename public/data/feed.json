@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:19:33.965340+00:00",
+ "generated": "2026-12-16T02:24:42.386763+00:00",
  "news": [
   {
    "id": "c16435",
@@ -17,6 +17,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133013018451611885"
+    }
+   ]
+  },
+  {
+   "id": "c16419",
+   "headline_nl": "Trump: Putin wil vredesdeal, Zelensky niet, stelt hij na afsluiting G20-top",
+   "summary_nl": "Trump zegt dat Poetin klaar is voor een vredesakkoord om de oorlog in Oekraïne te beëindigen, maar dat president Zelensky dat niet is. Hij deed die uitspraken bij de afsluiting van de G20-top.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-16T02:24:42.386763+00:00",
+   "posted_at": "2026-12-16T00:33:36+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132997645388149225"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132997538093416558"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133023096432886066"
     }
    ]
   },
@@ -1851,8 +1874,8 @@
   },
   {
    "id": "c15752",
-   "headline_nl": "La Bola Negra leidt Spaanse Goya-nominaties met twintig nominaties",
-   "summary_nl": "De film La Bola Negra krijgt de meeste nominaties voor de Goya-prijzen, twintig in totaal. Daarmee evenaart de Spaanse Oscarkandidaat een record.",
+   "headline_nl": "La Bola Negra door naar eerste selectie Oscars na twintig Goya-nominaties",
+   "summary_nl": "De Spaanse film La Bola Negra leidde de Goya-nominaties met twintig nominaties, een evenaring van het record. De film heeft nu ook de eerste selectie van de Hollywood Academy voor de Oscars gehaald.",
    "rubriek": "Cultuur en leven",
    "score": 2.95,
    "verified_at": "2026-12-15T12:56:02.373299+00:00",
@@ -3321,33 +3344,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132638041818705945"
-    }
-   ]
-  },
-  {
-   "id": "c15316",
-   "headline_nl": "Eerste Kamer stemt met ruime meerderheid in met belastingplan na chaos in Tweede Kamer",
-   "summary_nl": "De Eerste Kamer heeft het belastingplan met een ruime meerderheid aangenomen, ondanks eerdere chaos in de Tweede Kamer. Het plan, waaronder het Box 3-onderdeel, gaat nu verder zonder dat de meerderheid in gevaar komt.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-15T07:16:41.183096+00:00",
-   "posted_at": "2026-12-14T23:03:32+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132612483399442923"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132735471360905277"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132831062233330159"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132920930653348196"
     }
    ]
   }
