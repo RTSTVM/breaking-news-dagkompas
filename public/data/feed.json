@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T19:46:14.378018+00:00",
+ "generated": "2026-12-16T19:51:18.737535+00:00",
  "news": [
+  {
+   "id": "c17277",
+   "headline_nl": "Democraten in VS presenteren AI-prioriteiten voor het nieuwe Congres",
+   "summary_nl": "Hakeem Jeffries, de aankomende Democratische Huisvoorzitter, schetste zijn prioriteiten om kunstmatige intelligentie in te tomen. Het Democratische Huis presenteerde ook een AI-grondrechtenvoorstel, met bescherming tegen bots die content zonder toestemming verzamelen.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-16T19:51:18.737535+00:00",
+   "posted_at": "2026-12-16T19:41:44+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133286475231813955"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133287068155686937"
+    }
+   ]
+  },
   {
    "id": "c17266",
    "headline_nl": "Adam Scott voice-acteert droid-sidekick in Star Wars: Starfighter",
@@ -261,6 +280,10 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/BBCSport/status/2133240524610093143"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133287294354559281"
     }
    ]
   },
@@ -1284,8 +1307,8 @@
   },
   {
    "id": "c16659",
-   "headline_nl": "KNVB-beker: Feyenoord speelt bij GVVV, Read mogelijk aanvoerder",
-   "summary_nl": "Feyenoord speelt in de tweede ronde van de KNVB-beker bij GVVV en wil de crisis bezweren. Givairo Read zou volgens de liveblog als aanvoerder fungeren.",
+   "headline_nl": "Feyenoord wint bij amateurclub GVVV en boekt eerste zege in twee maanden",
+   "summary_nl": "Feyenoord heeft in de KNVB-beker afgerekend met amateurclub GVVV en is doorgegaan. Het is de eerste zege van de club in twee maanden, na een moeizame start tegen de lagere divisieclub.",
    "rubriek": "Sport",
    "score": 4.2,
    "verified_at": "2026-12-16T08:27:57.384109+00:00",
@@ -3317,25 +3340,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133147661028962720"
-    }
-   ]
-  },
-  {
-   "id": "c16029",
-   "headline_nl": "Koning opent nieuwe trainingsfaciliteit van KLM",
-   "summary_nl": "Koning Willem-Alexander heeft een nieuwe trainingsfaciliteit van KLM geopend, waar hij zelf ook gaat oefenen. Hij zei al zes keer te zijn geland.",
-   "rubriek": "Binnenland",
-   "score": 3.95,
-   "verified_at": "2026-12-15T17:36:25.252360+00:00",
-   "posted_at": "2026-12-15T16:28:58+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132875573923832028"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132889419644273108"
     }
    ]
   }
