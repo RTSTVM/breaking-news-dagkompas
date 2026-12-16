@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T05:51:26.852013+00:00",
+ "generated": "2026-12-16T05:56:27.840845+00:00",
  "news": [
+  {
+   "id": "c16546",
+   "headline_nl": "Zacht decemberweer houdt aan, zon blijft grotendeels uit",
+   "summary_nl": "Het zachte decemberweer zet door in Nederland. De zon laat zich echter nauwelijks of niet zien.",
+   "rubriek": "Binnenland",
+   "score": 2.95,
+   "verified_at": "2026-12-16T05:56:27.840845+00:00",
+   "posted_at": "2026-12-16T05:17:57+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133069094140170426"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2133077234185335171"
+    }
+   ]
+  },
   {
    "id": "c16529",
    "headline_nl": "Staatssecretaris start onderzoek naar risico's van AI-teddyberen voor kinderen",
@@ -2364,6 +2383,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132941298596303303"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133075901600424412"
     }
    ]
   },
@@ -3329,29 +3352,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132820878974959737"
-    }
-   ]
-  },
-  {
-   "id": "c15363",
-   "headline_nl": "Verkiezingsoverwinning in Sarawak versterkt bondgenoot van Anwar",
-   "summary_nl": "Een overwinning in Sarawak geeft een bondgenoot van de Maleisische premier Anwar extra momentum. Dat is van belang richting de volgende algemene verkiezingen in Maleisië.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-15T02:43:19.245357+00:00",
-   "posted_at": "2026-12-15T01:29:16+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132649158339096771"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132661948651098622"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132830558132580716"
     }
    ]
   }
