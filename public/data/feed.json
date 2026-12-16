@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T03:16:32.582592+00:00",
+ "generated": "2026-12-16T03:21:33.614744+00:00",
  "news": [
+  {
+   "id": "c16468",
+   "headline_nl": "Trump en Xi dineren privé na afloop G20-top, AI op de agenda",
+   "summary_nl": "Trump en de Chinese president Xi zitten na afloop van de G20-top in Miami samen aan een privédiner. Volgens de South China Morning Post stond kunstmatige intelligentie hoog op de agenda.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-16T03:21:33.614744+00:00",
+   "posted_at": "2026-12-16T02:37:04+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133028608637902900"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133038182467789188"
+    }
+   ]
+  },
   {
    "id": "c16450",
    "headline_nl": "Nieuw-Zeeland brengt doodslagaanklachten uit over Pike River-mijnramp",
@@ -3309,25 +3328,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132840631982571937"
-    }
-   ]
-  },
-  {
-   "id": "c15322",
-   "headline_nl": "Vrouwen in Nepal herbouwen hun leven na verwoestende overstroming",
-   "summary_nl": "In Kathmandu werken vrouwen in een workshop aan knuffels om hun leven weer op te bouwen, nadat een overstroming in Nepal hun huizen en dierbaren wegvaagde. Het verhaal van AFP laat zien hoe getroffenen proberen verder te komen.",
-   "rubriek": "Buitenland",
-   "score": 2.5,
-   "verified_at": "2026-12-15T07:11:25.462380+00:00",
-   "posted_at": "2026-12-14T23:45:17+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132622990848168082"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132732659650662532"
     }
    ]
   }
