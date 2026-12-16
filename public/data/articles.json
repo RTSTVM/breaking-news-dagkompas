@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:04:16.926133+00:00",
+ "generated": "2026-12-16T18:09:44.860296+00:00",
  "articles": [
   {
    "id": "c17172",
@@ -90,6 +90,34 @@
    "written_at": "2026-12-16T16:46:13.913227+00:00"
   },
   {
+   "id": "c17091",
+   "headline": "Google lanceert zijn krachtigste AI-model voor cyberbeveiliging",
+   "rubriek": "Tech",
+   "lead": "Google heeft Gemini Titanium gelanceerd, zijn krachtigste AI-model voor cyberbeveiliging. Het model is niet vrij beschikbaar: alleen een kleine groep goedgekeurde partners krijgt directe toegang.",
+   "body": "Titanium moet kwetsbaarheden in software opsporen, testen of ze te misbruiken zijn en patches schrijven om ze te verhelpen. Directe toegang loopt via Fairwind Beacon, een nieuwe laag binnen Googles programma voor cyberverdediging met strengere controles op wie meedoet. Bredere toegang voor bedrijven komt via producten die op het model draaien, zoals Red Agent van Wiz, een AI-testtool die nu in besloten preview zit. Prijzen maakte Google niet bekend.\n\nWiz is het beveiligingsbedrijf dat Google voor 32 miljard dollar kocht. De overname, de grootste uit de geschiedenis van Google, werd in maart afgerond. Via Wiz kan Google geld verdienen aan zijn AI-investeringen.\n\nRaluca Ada Popa, die bij Google DeepMind de beveiliging van Gemini leidt, wijst op het verschil tussen aanvallers en verdedigers. Tegenstanders gebruiken volgens haar agents om complexe aanvallen aan elkaar te koppelen. Verdedigers moeten elk gat dichten, aanvallers hoeven er maar één te vinden.\n\nOver de testresultaten meldt Google dat Wiz meer dan 400 uur een kritieke codebase scande met Gemini 4 Neon, het nieuwste algemene model, tot er geen nieuwe fouten meer opdoken. Titanium vond binnen 10 uur extra kwetsbaarheden in dezelfde code. In een aparte test van 48 uur ontdekten vijf externe onderzoekers meer dan 100 eerder onbekende kritieke kwetsbaarheden in opensourcesoftware, webframeworks en andere systemen. Het beveiligingsteam van Chrome vond met Titanium 140 onbekende kwetsbaarheden in de code van Chromium.\n\nDe eerste testers zien twee kanten. Hacktron AI noemt de offensieve mogelijkheden van het model opmerkelijk. Dan Lorenc, ceo van Chainguard, noemde Titanium het beste model dat zijn bedrijf had geprobeerd, maar voegde toe dat er nu veel meer bugs te herstellen zijn in alles wat ze scanden.\n\nGoogle houdt een deel van de sterkste hackingmogelijkheden bewust uit de Gemini-modellen voor het grote publiek. Volgens Popa zijn er voorlopig geen plannen om Titanium als regulier Gemini-model uit te brengen. Ook Anthropic en OpenAI beperken hun krachtigste cybermodellen tot geselecteerde partners. Eerder deze maand blokkeerden beide bedrijven bovendien dat hun topmodellen gebruikers helpen bij het doorlichten van veelgebruikte versleuteling. Meer dan 300 cryptografieonderzoekers, onder wie Martin Hellman en Bruce Schneier, vragen die beperkingen in een open brief op te heffen.\n\nIn de VS ligt sinds maandag een wetsvoorstel in de Senaat dat de regering de bevoegdheid geeft de uitrol van de krachtigste AI-modellen tijdelijk stop te zetten om redenen van nationale veiligheid. Een woordvoerder van Google zegt dat versies van de Gemini 4-modellen zijn aangeboden aan het Britse AI Security Institute en het Amerikaanse Center for AI Standards and Innovation.",
+   "published_at": "2026-12-16T16:06:00+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133232182487351579"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133260881635016715"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17091.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html?taid=6b22b6e8194b74000107ac78&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T18:09:35.316748+00:00"
+  },
+  {
    "id": "c17084",
    "headline": "Ramp haalt 3 miljard dollar op bij waardering van 78 miljard dollar",
    "rubriek": "Economie",
@@ -116,6 +144,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T16:35:21.005316+00:00"
+  },
+  {
+   "id": "c17079",
+   "headline": "Griepgolf komt deze winter vroeg: relatief veel mensen met klachten",
+   "rubriek": "Binnenland",
+   "lead": "De griepgolf is dit jaar vroeg begonnen. Het RIVM meldt dat steeds meer mensen met klachten naar de huisarts gaan. Ook corona en het RS-virus zorgen voor extra besmettingen.",
+   "body": "Het aantal mensen dat met griep bij de huisarts komt, nam de afgelopen weken toe. Dat meldt het RIVM woensdag. Van de onderzochte monsters was 20 procent positief voor het griepvirus. Meestal zie je zulke aantallen pas na de feestdagen, zegt een woordvoerder van het instituut. Vorige winter werd het niveau van de afgelopen weken pas in februari bereikt.\n\nUit cijfers van het Nivel, dat gegevens van huisartsenpraktijken registreert, blijkt dat 215 op de 100.000 mensen die vorige week een huisarts bezochten, een acute luchtweginfectie hadden. De week ervoor waren dat er 207 op de 100.000, en twee weken geleden 174 op de 100.000. Mensen melden vooral hoesten, keelpijn, verkoudheid en koorts.\n\nNaast griep liggen ook andere virussen hoog. Er is een piek in het aantal coronabesmettingen. Die blijkt uit monsters van huisartspatiënten en uit de hoeveelheid coronavirusdeeltjes in het rioolwater. Ook het RS-virus komt vaker voor. Dat virus is vooral gevaarlijk voor kinderen tot twee jaar en voor ouderen.\n\nEen luchtweginfectie verloopt vaak mild, maar het RIVM waarschuwt voor waakzaamheid. Er liggen meer mensen met een luchtweginfectie op de ic. De sterftecijfers, vooral onder 65-plussers, laten een stijgende lijn zien. Een griepgolf duurde de afgelopen tien jaar gemiddeld dertien weken.\n\nHet RIVM roept mensen met een luchtweginfectie op contact te vermijden met mensen die ernstig ziek kunnen worden, zoals mensen met een kwetsbare gezondheid. Is contact toch nodig, bijvoorbeeld bij mantelzorg, dan adviseert het instituut een mondkapje te dragen, afstand te houden en in de elleboog te niezen.\n\nHet RIVM maakte onlangs bekend na de jaarwisseling te stoppen met het rioolwateronderzoek naar corona, om kosten te besparen. Volgens het instituut is dat onderzoek niet meer nodig, omdat corona ook op andere manieren te volgen is, bijvoorbeeld met de Infectieradar. Die gebruikt enquêtes in combinatie met andere data. Ook wijst het RIVM erop dat inmiddels veel mensen zijn gevaccineerd tegen corona of het virus al meerdere keren hebben gehad.",
+   "published_at": "2026-12-16T15:58:58+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133230414101717196"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133260935783440667"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17079.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/gezondheid/6420098/griepgolf-komt-deze-winter-vroeg-relatief-veel-mensen-met-klachten.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T18:09:44.851881+00:00"
   },
   {
    "id": "c17085",
@@ -17480,62 +17536,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T12:12:39.173918+00:00"
-  },
-  {
-   "id": "c12998",
-   "headline": "OM legt slechts één boete op voor racistische berichten over Oranje-voetballers",
-   "rubriek": "Sport",
-   "lead": "Het Openbaar Ministerie heeft na de racistische reacties op Oranje-voetballers maar één boete opgelegd, van 350 euro. Achttien andere mogelijk strafbare berichten blijven zonder gevolg.",
-   "body": "Het OM had nog achttien mogelijk strafbare berichten in beeld. Die kwamen van anonieme accounts. Om de mensen erachter te vinden, had het OM de hulp van de socialemediabedrijven nodig. Die bedrijven gaven de gegevens van de accounts niet vrij. Daardoor kunnen deze mensen niet worden bestraft.\n\nHet OM noemt dat betreurenswaardig. \"Het is betreurenswaardig dat de platforms zelf niet voldoende optreden tegen racistische uitingen en ook geen gehoor geven aan onze verzoeken om gegevens te verstrekken\", zegt Willem Nijkerk, hoofd van het Landelijke Expertisecentrum Discriminatie van het OM.\n\nDe KNVB deed op 3 juli aangifte tegen online racistische en beledigende reacties aan het adres van Justin Kluivert, Quinten Timber en Crysencio Summerville. Zij misten in de penaltyserie in de zestiende finales van het WK hun strafschop. Oranje werd daardoor uitgeschakeld door Marokko.\n\nDe voetbalbond reageerde destijds vol afkeer op de berichten. \"Wij vinden dit verschrikkelijk. Voetbal brengt miljoenen verschillende mensen samen en discriminatie doet het tegenovergestelde. Dat staat dus haaks op alles waar het voetbal voor staat\", aldus de KNVB.\n\nDe beperkte uitkomst van het onderzoek leidt tot kritiek. De Telegraaf spreekt van een aanfluiting.",
-   "published_at": "2026-12-11T11:20:17+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131348341594186144"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131363345152319961"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12998.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/voetbal/6419538/slechts-een-boete-van-350-euro-voor-racistische-reacties-richting-oranjespelers.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T12:44:13.811975+00:00"
-  },
-  {
-   "id": "c12966",
-   "headline": "EU-Raad akkoord over nieuwe tabaksbelastingregels",
-   "rubriek": "Economie",
-   "lead": "De EU-lidstaten hebben afgesproken om nieuwe minimumregels voor tabaksaccijns in te voeren. Vanaf 2028 komt er ook een Europese accijns op vapes, met als doel een tabaksvrije generatie in 2040.",
-   "body": "De EU-Raad ging vandaag akkoord met nieuwe regels voor tabaksbelasting. Ze moeten het tabaksgebruik terugdringen, nieuwe nicotineproducten aanpakken en de illegale handel bestrijden. Tabak blijft volgens de Raad een grote uitdaging voor de volksgezondheid in de EU.\n\nVanaf 2028 gelden in de hele Unie dezelfde minimumtarieven. Ook de minimumaccijns op andere tabaksproducten gaat omhoog. De huidige tarieven stammen uit 2011.\n\nVoor Nederland verandert er vooral iets voor vapes. Daarop zit nu alleen 21 procent btw. Het kabinet wilde de accijns liefst Europees regelen. Lukte dat niet, dan zou Nederland in 2029 zelf accijns invoeren. De belasting komt er dus een jaar eerder.\n\nVoor sigaretten hoeft Nederland de accijns niet te verhogen. Die ligt al boven de nieuwe ondergrens. Een pakje kost hier gemiddeld 13,50 euro.\n\nEurocommissaris Wopke Hoekstra spreekt van een \"heel belangrijke stap\" voor de volksgezondheid. Jaarlijks overlijden 535.000 mensen in Europa aan de gevolgen van tabaksgebruik. Volgens Hoekstra lokt de tabaksindustrie jongeren bewust naar vapes.\n\nLidstaten mogen een hogere accijns heffen dan het afgesproken minimum. \"Meer is uiteindelijk effectiever\", zegt Hoekstra.\n\nDe Ierse minister van Financiën Simon Harris noemt het doel eenvoudig: \"De gezondheid van onze burgers, en in het bijzonder die van onze jongeren, beter beschermen en Europa helpen toe te werken naar een tabaksvrije generatie.\"",
-   "published_at": "2026-12-11T11:02:21+00:00",
-   "sources": [
-    {
-     "name": "EU Council",
-     "url": "https://x.com/EUCouncil/status/2131343828808556916"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131348054615740738"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12966.jpg",
-    "credit": "EU Council",
-    "credit_url": "https://x.com/EUCouncil/status/2131343828808556916",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T11:25:51.435808+00:00"
   }
  ]
 }

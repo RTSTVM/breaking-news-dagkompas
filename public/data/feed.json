@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:00:56.774571+00:00",
+ "generated": "2026-12-16T18:06:20.978056+00:00",
  "news": [
   {
    "id": "c17172",
@@ -67,6 +67,25 @@
    ]
   },
   {
+   "id": "c17091",
+   "headline_nl": "Google lanceert zijn krachtigste AI-model voor cyberbeveiliging",
+   "summary_nl": "Google heeft zijn meest krachtige AI-model voor cyberbeveiliging uitgebracht. Andere AI-laboratoria wegen tegelijk de risico's van hacking af.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2026-12-16T18:06:20.978056+00:00",
+   "posted_at": "2026-12-16T16:06:00+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133232182487351579"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133260881635016715"
+    }
+   ]
+  },
+  {
    "id": "c17084",
    "headline_nl": "Ramp haalt 3 miljard dollar op bij waardering van 78 miljard dollar",
    "summary_nl": "Het financiële platform Ramp haalt een nieuwe financieringsronde op van 3 miljard dollar bij een waardering van 78 miljard dollar. Het is de derde ronde van dit jaar.",
@@ -82,6 +101,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133236994721378734"
+    }
+   ]
+  },
+  {
+   "id": "c17079",
+   "headline_nl": "Griepgolf komt deze winter vroeg: relatief veel mensen met klachten",
+   "summary_nl": "Er worden deze winter al vroeg relatief veel mensen met griepklachten gemeld. Het RIVM en huisartsen zien een vroeger seizoen dan gebruikelijk.",
+   "rubriek": "Binnenland",
+   "score": 5.15,
+   "verified_at": "2026-12-16T18:06:20.978056+00:00",
+   "posted_at": "2026-12-16T15:58:58+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133230414101717196"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133260935783440667"
     }
    ]
   },
@@ -139,6 +177,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2133234927546109989"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133261015798141295"
     }
    ]
   },
@@ -3298,56 +3340,6 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/SkySportsNews/status/2132877318469132517"
-    }
-   ]
-  },
-  {
-   "id": "c15963",
-   "headline_nl": "Eindhovense gemeenteraad stemt met ruime meerderheid in met uitbreiding Philips Stadion",
-   "summary_nl": "De gemeenteraad van Eindhoven heeft met een ruime meerderheid ingestemd met de uitbreiding van het Philips Stadion naar 55.000 plaatsen. Trainer Bosz reageerde eerder op het besluit.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-15T17:36:25.252360+00:00",
-   "posted_at": "2026-12-15T15:32:08+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132861271493996957"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132888780277215727"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132892958806417863"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132920932402450839"
-    }
-   ]
-  },
-  {
-   "id": "c15962",
-   "headline_nl": "Strategy geeft toe te veel STRC-preferente aandelen te hebben uitgegeven",
-   "summary_nl": "Bitcoinbedrijf Strategy erkent dat het op het hoogtepunt te veel STRC-preferente aandelen heeft uitgegeven en daarvoor 3,7 miljard dollar heeft teruggekocht. De koers van MSTR zakte naar een nieuw meerjarig dieptepunt van 57,37 dollar.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-15T18:24:12.941086+00:00",
-   "posted_at": "2026-12-15T15:25:07+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2132859507789156560"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132902825571054061"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2133064581685694730"
     }
    ]
   }
