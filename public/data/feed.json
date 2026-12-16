@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:20:19.863433+00:00",
+ "generated": "2026-12-16T09:25:32.712016+00:00",
  "news": [
   {
    "id": "c16661",
@@ -40,6 +40,25 @@
    ]
   },
   {
+   "id": "c16657",
+   "headline_nl": "Aantal hulpaanvragen voor basisbehoeften op basisscholen verdubbeld",
+   "summary_nl": "Basisscholen zien in een jaar tijd het aantal hulpaanvragen voor basisbehoeften van leerlingen verdubbelen. Gezinnen vallen volgens betrokkenen regelmatig tussen wal en schip.",
+   "rubriek": "Binnenland",
+   "score": 4.15,
+   "verified_at": "2026-12-16T09:25:32.712016+00:00",
+   "posted_at": "2026-12-16T08:02:58+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133110623319843237"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133129453752451519"
+    }
+   ]
+  },
+  {
    "id": "c16650",
    "headline_nl": "Ongehoord Nederland uit het publieke bestel gezet",
    "summary_nl": "Ongehoord Nederland is uit het publieke omroepbestel gezet, meldt RTL Nieuws. Het besluit verandert de positie van de omroep in het publieke bestel definitief.",
@@ -59,6 +78,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133118518669275191"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133129461834948860"
     }
    ]
   },
@@ -120,6 +143,10 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2133114404396773470"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133130166805430323"
     }
    ]
   },
@@ -349,6 +376,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133103405849522282"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133130042678890816"
     }
    ]
   },
@@ -3313,25 +3344,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2132819468577546331"
-    }
-   ]
-  },
-  {
-   "id": "c15523",
-   "headline_nl": "Kagame bevordert Rwandese functionaris die door EU met sancties is getroffen",
-   "summary_nl": "De Rwandese president Kagame heeft een official gepromoveerd die de EU eerder met sancties trof vanwege de Congolese mineralenhandel. Bloomberg ziet de stap als politieke tegenzet richting Brussel.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-12-15T13:22:11.617584+00:00",
-   "posted_at": "2026-12-15T07:15:08+00:00",
-   "sources": [
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/NationAfrica/status/2132736196078121229"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132826801520976031"
     }
    ]
   }
