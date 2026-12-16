@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:23:16.292141+00:00",
+ "generated": "2026-12-16T19:28:30.040349+00:00",
  "articles": [
   {
    "id": "c17224",
@@ -1140,6 +1140,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T13:10:34.029081+00:00"
+  },
+  {
+   "id": "c16885",
+   "headline": "Israëlisch-opgerichte datasecurityfirma Cyera gewaardeerd op 20 miljard dollar",
+   "rubriek": "Tech",
+   "lead": "Datasecuritybedrijf Cyera, opgericht door Israëliërs, is na een nieuwe financieringsronde van 1 miljard dollar 20 miljard dollar waard. Het bedrijf maakte de ronde woensdag bekend.",
+   "body": "Cyera verkoopt software waarmee bedrijven het gedrag van AI-agents in de gaten houden en goedkeuren. Dat zijn AI-systemen die zelfstandig taken uitvoeren op het internet. Er leven zorgen over de vraag of die systemen wel voldoende te controleren zijn. Daar richt Cyera zich op.\n\nDe waardering ligt fors hoger dan eerder. In juni van dit jaar stond de teller nog op 12 miljard dollar. De nieuwe ronde werd geleid door Cyberstarts, een Israëlische durfkapitalist die zich richt op jonge cyberbedrijven. Ook Goldman Sachs, Accel, Sequoia en Blackstone deden mee, naast andere investeerders.\n\nHet bedrijf is in 2021 opgericht en zit in New York. Het platform heet Omni en moet in realtime agentacties volgen en goedkeuren. Volgens Cyera bepaalt het systeem of een agent mag handelen op een bepaald stuk data. Een nieuwe toevoeging, Agent Guardian, geeft bedrijven inzicht in wat agents doen en laat hen tijdens het draaien ingrijpen.\n\nDe oprichters komen uit Unit 8200, de Israëlische eenheid voor signaalinlichtingen. Die is grofweg te vergelijken met de Amerikaanse NSA. Afgelopen zomer had Cyera nog een ontwikkelcentrum in Israël.\n\nCyera wil met het nieuwe geld zijn wereldwijde verkoopstrategie versterken en verder internationaal groeien.",
+   "published_at": "2026-12-16T12:53:11+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2133183658400084070"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2133280770483536302"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16885.jpg",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T19:28:30.028159+00:00"
   },
   {
    "id": "c16866",
@@ -17508,38 +17536,6 @@
    },
    "version": 2,
    "written_at": "2026-12-11T12:59:44.918644+00:00"
-  },
-  {
-   "id": "c13057",
-   "headline": "Meerderheid geplande datacenters in Texas heeft nog geen klanten",
-   "rubriek": "Tech",
-   "lead": "Twee derde van de geplande datacenters in Texas die stroom willen aansluiten, heeft nog geen klant. Dat roept vragen op over de financiële haalbaarheid van projecten die de AI-hausse moeten dragen.",
-   "body": "Van de voorgenomen datacenters die in Texas een aansluiting op het stroomnet aanvragen, heeft 67 procent nog geen afnemer binnengehaald. Het gaat om projecten die centraal staan in de razendsnelle uitbouw van kunstmatige intelligentie.\n\nDe cijfers komen van de netbeheerder van Texas. Zonder vaste klant is het onzeker of de plannen ook echt worden gebouwd en terugverdiend.\n\nDe uitkomst voedt de zorgen over het tempo van de AI-uitbouw. Investeerders pompen enorme bedragen in datacapaciteit, maar een groot deel van de aangevraagde stroomcapaciteit in Texas staat dus op papier nog los van concrete vraag.",
-   "published_at": "2026-12-11T12:28:01+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131365387367313561"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131426587455238209"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131440135912722705"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c13057.jpg",
-    "credit": "Financial Times",
-    "credit_url": "https://x.com/FT/status/2131426587455238209",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T17:42:55.082797+00:00"
   }
  ]
 }
