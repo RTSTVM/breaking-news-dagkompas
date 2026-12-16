@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T13:51:47.251604+00:00",
+ "generated": "2026-12-16T14:02:18.344165+00:00",
  "news": [
   {
    "id": "c16895",
@@ -21,6 +21,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133196738894696496"
+    }
+   ]
+  },
+  {
+   "id": "c16901",
+   "headline_nl": "Micky Adriaansens wint verkiezing en wordt VVD-lijsttrekker in de Eerste Kamer",
+   "summary_nl": "Micky Adriaansens heeft de spannende verkiezing gewonnen en wordt daarmee lijsttrekker van de VVD in de Eerste Kamer. Zij volgt daarmee een nieuwe leidende rol binnen de partij in de senaat.",
+   "rubriek": "Binnenland",
+   "score": 5.8,
+   "verified_at": "2026-12-16T13:57:05.906969+00:00",
+   "posted_at": "2026-12-16T13:01:25+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133185730159468893"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133198272474812616"
     }
    ]
   },
@@ -67,6 +86,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133176349271417208"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133198573315432897"
     }
    ]
   },
@@ -109,6 +132,29 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2133176992363081765"
+    }
+   ]
+  },
+  {
+   "id": "c16805",
+   "headline_nl": "Asiana Airlines vliegt laatste vlucht onder eigen roepnaam na 38 jaar",
+   "summary_nl": "Een vlucht OZ1073 van Asiana Airlines is vertrokken van Tokio-Narita naar Seoul-Incheon als een van de laatste onder de eigen roepnaam. Na 38 jaar verdwijnen de roepnaam en vluchtnummers omdat de maatschappij opgaat in Korean Air.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-16T13:57:05.906969+00:00",
+   "posted_at": "2026-12-16T11:18:55+00:00",
+   "sources": [
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2133159936880500755"
+    },
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2133176090231181662"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/AirNavRadar/status/2133198672095834387"
     }
    ]
   },
@@ -3306,52 +3352,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2132884934524092769"
-    }
-   ]
-  },
-  {
-   "id": "c15734",
-   "headline_nl": "Rick Nieman stopt na elf jaar bij WNL op Zondag; opvolger aangekondigd",
-   "summary_nl": "Presentator Rick Nieman vertrekt na elf jaar bij WNL op Zondag. De Telegraaf meldt ook wie hem opvolgt.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.55,
-   "verified_at": "2026-12-15T14:47:12.209507+00:00",
-   "posted_at": "2026-12-15T11:25:12+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132799129247973595"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132848475100299771"
-    }
-   ]
-  },
-  {
-   "id": "c15713",
-   "headline_nl": "Liberman ontslaat militair secretaris zes maanden na diens benoeming",
-   "summary_nl": "Israëlische defensieminister Liberman heeft zijn militair secretaris ontslagen, zes maanden nadat die was benoemd. Eerder was al bekend dat hij Ibrahim wilde vervangen.",
-   "rubriek": "Buitenland",
-   "score": 4.75,
-   "verified_at": "2026-12-15T17:52:47.126204+00:00",
-   "posted_at": "2026-12-15T11:04:36+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2132794658120138879"
-    },
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2132793942768803887"
-    },
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2132854127650545820"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132894754383741084"
     }
    ]
   }
