@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T13:41:22.541693+00:00",
+ "generated": "2026-12-16T13:46:39.526984+00:00",
  "news": [
+  {
+   "id": "c16895",
+   "headline_nl": "Gegevens van 148.000 klanten VodafoneZiggo gelekt na cyberaanval",
+   "summary_nl": "Bij een cyberaanval zijn gegevens van ongeveer 148.000 klanten van VodafoneZiggo buitgemaakt. Het bedrijf heeft de lek bevestigd.",
+   "rubriek": "Tech",
+   "score": 6.4,
+   "verified_at": "2026-12-16T13:46:39.526984+00:00",
+   "posted_at": "2026-12-16T13:01:29+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133185746492170609"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133195721079665090"
+    }
+   ]
+  },
   {
    "id": "c16890",
    "headline_nl": "Arnaud De Lie rijdt niet in Giro of Tour, start in Tour Down Under",
@@ -3333,25 +3352,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2132805875622457533"
-    }
-   ]
-  },
-  {
-   "id": "c15698",
-   "headline_nl": "Frankrijk boet Meta 275 miljoen euro om misbruik van dominante positie advertentiemarkt",
-   "summary_nl": "De Franse toezichthouder heeft Meta een boete van 275 miljoen euro opgelegd. Meta zou zijn machtspositie op de advertentiemarkt hebben misbruikt.",
-   "rubriek": "Tech",
-   "score": 5.95,
-   "verified_at": "2026-12-15T12:56:02.373299+00:00",
-   "posted_at": "2026-12-15T10:50:11+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132790316038013215"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132820758090977478"
     }
    ]
   }
