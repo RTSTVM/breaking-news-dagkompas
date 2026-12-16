@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T07:41:03.376867+00:00",
+ "generated": "2026-12-16T07:46:04.390219+00:00",
  "news": [
+  {
+   "id": "c16638",
+   "headline_nl": "Amerikaanse staatsobligatierentes vlak voor cijfers detailhandel",
+   "summary_nl": "De rentes op Amerikaanse staatsobligaties bleven vrijwel gelijk voordat de cijfers over de detailhandel verschijnen. Beleggers kochten obligaties nu aandelen wegvielen en zorgen over inflatie en techbedrijven domineren.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-16T07:46:04.390219+00:00",
+   "posted_at": "2026-12-16T07:34:49+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133104887604838710"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2133103540771959292"
+    }
+   ]
+  },
   {
    "id": "c16588",
    "headline_nl": "Felle brand in Leeuwarden: vier mensen naar ziekenhuis, 30 bewoners geëvacueerd",
@@ -173,6 +192,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133086002046484598"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133103447993987490"
     }
    ]
   },
@@ -200,6 +223,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133096321443598586"
+    }
+   ]
+  },
+  {
+   "id": "c16494",
+   "headline_nl": "Indonesische centrale bank verhoogt rente voor vijfde keer dit jaar",
+   "summary_nl": "De Indonesische centrale bank heeft de rente voor de vijfde keer dit jaar verhoogd om de zwakke roepiah te steunen. Het besluit volgt op een daling van de munt die zorgen baart over inflatie en kapitaalstromen.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-16T07:46:04.390219+00:00",
+   "posted_at": "2026-12-16T03:30:15+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133041990350540974"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133103405849522282"
     }
    ]
   },
@@ -437,6 +479,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133098314061013028"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133103700763693447"
     }
    ]
   },
@@ -3294,56 +3340,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132758847013945723"
-    }
-   ]
-  },
-  {
-   "id": "c15460",
-   "headline_nl": "Nvidia stopt levering van AI-chips aan China, ondanks dat ze aan Amerikaanse exportregels voldoen",
-   "summary_nl": "Nvidia heeft de verzending van AI-chips naar China stilgelegd, ook al voldoen die aan de Amerikaanse exportregels. Dat melden bronnen tegenover CNBC.",
-   "rubriek": "Tech",
-   "score": 4.75,
-   "verified_at": "2026-12-15T07:01:09.343278+00:00",
-   "posted_at": "2026-12-15T05:30:02+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132709748420096294"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132731666212741549"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132805431399759911"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2132856475370271087"
-    }
-   ]
-  },
-  {
-   "id": "c15445",
-   "headline_nl": "VN bereiden tijdelijke secretaris-generaal voor na verkiezingsimpasse",
-   "summary_nl": "De Verenigde Naties bereiden zich voor op een tijdelijke secretaris-generaal, omdat de verkiezing van een opvolger van Guterres vastzit. De opvolging is daardoor mogelijk niet op 31 december geregeld.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-15T21:23:38.618459+00:00",
-   "posted_at": "2026-12-15T05:25:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132708512136413218"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132839875258823155"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132948374382923924"
     }
    ]
   }
