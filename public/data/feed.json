@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:18:16.721067+00:00",
+ "generated": "2026-12-16T04:23:25.459746+00:00",
  "news": [
   {
    "id": "c16468",
@@ -40,6 +40,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2133048778626150625"
+    }
+   ]
+  },
+  {
+   "id": "c16466",
+   "headline_nl": "Nvidia-topman Huang bekent in Congres meer buitenechtelijke relaties met buitenlanders",
+   "summary_nl": "Nvidia-topman Jensen Huang heeft tijdens een besloten verhoor met Amerikaanse wetgevers toegegeven meer relaties met buitenlandse onderdanen te hebben gehad, meldt de New York Times. Het verhoor vond vorige week plaats.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-16T04:23:25.459746+00:00",
+   "posted_at": "2026-12-16T02:29:32+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133026712493682948"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133054392576213145"
     }
    ]
   },
@@ -105,6 +124,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133013018451611885"
+    }
+   ]
+  },
+  {
+   "id": "c16430",
+   "headline_nl": "Xi biedt aan met andere G20-landen AI-veiligheidsmaatregelen te verbeteren",
+   "summary_nl": "De Chinese president Xi Jinping heeft op de G20-top aangeboden samen te werken met andere landen om wereldwijde waarborgen rond kunstmatige intelligentie te verbeteren. Het voorstel komt terwijl de G20-leiders debatteren over de risico's van snelle AI-ontwikkeling.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-16T04:23:25.459746+00:00",
+   "posted_at": "2026-12-16T00:54:45+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133002857339289622"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133054539309764781"
     }
    ]
   },
@@ -3282,56 +3320,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2132774127874298092"
-    }
-   ]
-  },
-  {
-   "id": "c15343",
-   "headline_nl": "24 Amerikaanse staten klagen CFTC aan om nieuwe regels voor voorspellingsmarkten",
-   "summary_nl": "Een tweepartijencoalitie van 24 staten heeft de toezichthouder CFTC aangeklaagd. Zij willen voorkomen dat nieuwe regels de federale toezichthouder meer macht geven over sportweddenschappen.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-15T02:43:19.245357+00:00",
-   "posted_at": "2026-12-15T00:22:07+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132632258020245766"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132660689697153241"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132785236815515666"
-    }
-   ]
-  },
-  {
-   "id": "c15334",
-   "headline_nl": "Lakers beschuldigen Charter van diefstal na dreigende sluiting SportsNet",
-   "summary_nl": "De Lakers noemen de dreigende sluiting van Spectrum SportsNet door Charter 'diefstal'. De club zoekt intussen naar een nieuwe tv-zender voor de uitzendingen.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-15T03:29:19.632113+00:00",
-   "posted_at": "2026-12-14T23:52:41+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2132624851869618540"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132656833202729464"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132676365916737908"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2132823046851301722"
     }
    ]
   }
