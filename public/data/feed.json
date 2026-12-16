@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:27:54.490638+00:00",
+ "generated": "2026-12-16T06:32:55.494491+00:00",
  "news": [
   {
    "id": "c16578",
@@ -131,6 +131,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133070014995378383"
+    }
+   ]
+  },
+  {
+   "id": "c16523",
+   "headline_nl": "Trump zegt tegen Xi dat VS bereid is meer chips aan China te leveren",
+   "summary_nl": "Volgens Xinhua zei Trump tijdens het diner in Miami tegen Xi dat de Verenigde Staten bereid zijn meer chips naar China te exporteren. Het bericht is niet door een onafhankelijke bron bevestigd.",
+   "rubriek": "Tech",
+   "score": 5.9,
+   "verified_at": "2026-12-16T06:32:55.494491+00:00",
+   "posted_at": "2026-12-16T04:47:28+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133072868992757865"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133086002046484598"
     }
    ]
   },
@@ -3305,29 +3324,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2132800339648627068"
-    }
-   ]
-  },
-  {
-   "id": "c15403",
-   "headline_nl": "Bitcoin zakt in Aziatische handel door renteverwachtingen en beveiligingszorgen",
-   "summary_nl": "De bitcoinkoers daalde in de vroege Aziatische handel. Verwachte hogere rentes, een trager economische groei en zorgen over de beveiliging van digitale activa drukten de koers.",
-   "rubriek": "Economie",
-   "score": 4.6,
-   "verified_at": "2026-12-15T09:00:49.921083+00:00",
-   "posted_at": "2026-12-15T03:35:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132680812185244108"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132760634102092109"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132788193204346963"
     }
    ]
   }
