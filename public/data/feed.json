@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T20:17:42.113630+00:00",
+ "generated": "2026-12-16T20:22:53.693104+00:00",
  "news": [
   {
    "id": "c17277",
@@ -1042,6 +1042,25 @@
    ]
   },
   {
+   "id": "c16868",
+   "headline_nl": "Amerikaanse militair zegt in rechtszaak dat weddenschappen op Maduro-operatie legaal leken",
+   "summary_nl": "Een Amerikaanse militair heeft tijdens een rechtszaak verklaard dat hij dacht dat weddenschappen op de Maduro-operatie legaal waren. Het bericht van BBC News geeft geen verdere details over de zaak.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-16T20:22:53.693104+00:00",
+   "posted_at": "2026-12-16T12:38:51+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133180049838780734"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133294866540982332"
+    }
+   ]
+  },
+  {
    "id": "c16866",
    "headline_nl": "Vier Amerikaanse staatsadvocaten dagvaarden grote AI-bedrijven om veiligheidszorgen",
    "summary_nl": "Vier staten in de VS hebben leidende AI-bedrijven aangeklaagd vanwege zorgen over de veiligheid van hun technologie. De zaak zet de discussie over regulering van AI verder aan.",
@@ -1677,6 +1696,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2133291634343522663"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133295607108206632"
     }
    ]
   },
@@ -3317,25 +3340,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132906262241391087"
-    }
-   ]
-  },
-  {
-   "id": "c16109",
-   "headline_nl": "Puck Pieterse slaat WK veldrijden over en kiest voor een korte veldritwinter",
-   "summary_nl": "Wielrenster Puck Pieterse heeft haar veldrijdseizoen verkort en rijdt het WK veldrijden niet. Ze kiest voor een korter programma in de winter.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-12-15T19:33:10.558348+00:00",
-   "posted_at": "2026-12-15T17:45:05+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2132894730316898327"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132920938496720943"
     }
    ]
   }
