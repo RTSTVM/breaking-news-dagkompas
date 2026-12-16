@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-16T01:42:54.317786+00:00",
+ "generated": "2026-12-16T01:48:03.437886+00:00",
  "articles": [
+  {
+   "id": "c16435",
+   "headline": "Nieuwe golf cyberaanvallen treft Australië, ook verzekeraar NIB getroffen",
+   "rubriek": "Tech",
+   "lead": "Een nieuwe golf cyberaanvallen treft Australië. Ook een webdienst van zorgverzekeraar NIB is geraakt. Premier Albanese wijst 'criminele elementen' aan als drijvende kracht erachter.",
+   "body": "De hacks breiden een aanval op de digitale infrastructuur van Australië verder uit. Behalve de webdienst van verzekeraar NIB zijn er meer doelwitten geraakt.\n\nEerder legden de aanvallen al supermarktketen Woolworths plat. Bedrijven in het hele land staan sindsdien op scherp en zijn gewaarschuwd.\n\nPremier Anthony Albanese zegt dat 'criminele elementen' achter de reeks cyberaanvallen zitten.",
+   "published_at": "2026-12-16T01:12:19+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133007279989629194"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133013018451611885"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5380607/pexels-photo-5380607.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Tima Miroshnichenko",
+    "credit_url": "https://www.pexels.com/@tima-miroshnichenko",
+    "pexels_id": 5380607,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T01:48:03.417992+00:00"
+  },
   {
    "id": "c16413",
    "headline": "Timothy Busfield opnieuw aangeklaagd wegens kindermisbruik na geseponeerde zaak",
@@ -17576,34 +17604,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T17:18:06.691778+00:00"
-  },
-  {
-   "id": "c12311",
-   "headline": "Levi Rigters wil revanche na MMA-debuut tegen Britse tegenstander",
-   "rubriek": "Sport",
-   "lead": "Levi Rigters weet wie zijn tweede MMA-tegenstander wordt. De ex-kickbokser neemt het op 16 januari in Amsterdam op tegen de Brit Douglas Saunders.",
-   "body": "Het duel vindt plaats tijdens Levels Fight League 26 in de Gashouder in Amsterdam. Het evenement staat gepland voor 16 januari 2027.\n\nSaunders is 24 jaar en staat te boek als een veelbelovend talent. De Brit debuteerde in maart van dit jaar als prof. Dat debuut eindigde in een nederlaag: in de eerste ronde verloor hij op technische knock-out van Muhammed Davis.\n\nRigters maakte afgelopen september indruk bij zijn MMA-debuut. Luis Carlos de Brito ging na 45 seconden knock-out. De 31-jarige Rigters was jarenlang kickbokser. In 2024 vocht hij om de wereldtitel met Rico Verhoeven, maar hij verloor.\n\nOok in een andere tak van de vechtsport stond Rigters onlangs in de ring. Afgelopen maand maakte hij zijn debuut als bokser tijdens Boxing Gladiators.",
-   "published_at": "2026-12-10T16:37:52+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2131065874224124256"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2131071724292554808"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12311.jpg",
-    "credit": "AD Sportwereld",
-    "credit_url": "https://www.ad.nl/vechtsport/levi-rigters-na-succesvol-mma-debuut-nu-tegenover-brit-die-aast-op-revanche~a0c14148e/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T17:18:12.437626+00:00"
   }
  ]
 }

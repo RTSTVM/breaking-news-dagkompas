@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T01:38:25.044106+00:00",
+ "generated": "2026-12-16T01:43:42.599241+00:00",
  "news": [
+  {
+   "id": "c16435",
+   "headline_nl": "Nieuwe golf cyberaanvallen treft Australië, ook verzekeraar NIB getroffen",
+   "summary_nl": "Een nieuwe golf hacks treft Australië en breidt de aanval op de digitale infrastructuur uit, waaronder een webdienst van verzekeraar NIB. Eerder werden onder meer supermarktketen Woolworths lamgelegd en zijn bedrijven landelijk gewaarschuwd.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "verified_at": "2026-12-16T01:43:42.599241+00:00",
+   "posted_at": "2026-12-16T01:12:19+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133007279989629194"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133013018451611885"
+    }
+   ]
+  },
   {
    "id": "c16413",
    "headline_nl": "Timothy Busfield opnieuw aangeklaagd wegens kindermisbruik na geseponeerde zaak",
@@ -3353,29 +3372,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132622716549185597"
-    }
-   ]
-  },
-  {
-   "id": "c15276",
-   "headline_nl": "OCC opent aanvragen voor stablecoin-uitgevers onder GENIUS Act; deadline over vijf weken",
-   "summary_nl": "De Amerikaanse toezichthouder OCC heeft het aanvraagvenster geopend voor bedrijven zonder banklicentie die stablecoins willen uitgeven onder de GENIUS Act. Bestaande uitgevers kunnen een ontheffing vragen om na 18 januari door te gaan terwijl hun aanvraag wordt beoordeeld.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-15T09:48:04.116586+00:00",
-   "posted_at": "2026-12-14T22:11:01+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132599265306309093"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2132773415232975359"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2132790310036025418"
     }
    ]
   }
