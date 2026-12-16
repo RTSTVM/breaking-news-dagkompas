@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-16T07:23:23.167291+00:00",
+ "generated": "2026-12-16T07:28:32.321562+00:00",
  "articles": [
+  {
+   "id": "c16588",
+   "headline": "Felle brand in Leeuwarden: vier mensen naar ziekenhuis, 30 bewoners geëvacueerd",
+   "rubriek": "Binnenland",
+   "lead": "Bij een felle brand in de binnenstad van Leeuwarden zijn vier mensen gewond geraakt door het inademen van rook. Ze zijn naar het ziekenhuis gebracht. Zo'n dertig bewoners moesten hun woning uit.",
+   "body": "De brand brak rond 04.00 uur vanochtend uit aan de Oosterkade. Het vuur begon in een appartement op de eerste verdieping. Toen de brandweer aankwam, sloegen de vlammen al uit het pand.\n\nVier mensen ademden rook in en moesten voor behandeling naar het ziekenhuis. Voor de zekerheid stonden er vier ambulances bij de brand.\n\nZo'n dertig bewoners zijn geëvacueerd. Zij zijn opgevangen in een hotel.\n\nVolgens de regionale omroep is bij de brand ook een kat omgekomen.",
+   "published_at": "2026-12-16T06:32:23+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133087825784447185"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2133099628413452452"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/11696066/pexels-photo-11696066.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Przemysław Cyruliński",
+    "credit_url": "https://www.pexels.com/@przemyslaw-cyrulinski-207740890",
+    "pexels_id": 11696066,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T07:28:32.308506+00:00"
+  },
   {
    "id": "c16578",
    "headline": "Imane Khelif wint eerste profduel sinds Olympische Spelen van 2024",
@@ -17540,34 +17568,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T01:38:38.199239+00:00"
-  },
-  {
-   "id": "c12508",
-   "headline": "Satya Nadella investeert persoonlijk in AI-agentstartup Runlayer",
-   "rubriek": "Tech",
-   "lead": "Microsoft-topman Satya Nadella heeft persoonlijk geïnvesteerd in Runlayer, een startup die AI-agents beveiligt en beheert. De ronde van 90 miljoen dollar waardeert het bedrijf op 850 miljoen dollar.",
-   "body": "Runlayer haalde een Series B op van 90 miljoen dollar, onder leiding van Iconiq. Naast Nadella deden ook Mustafa Suleyman, AI-chef van Microsoft, en Jeff Weiner mee. Weiner is oud-CEO van LinkedIn en inmiddels oprichter van een eigen durfkapitaalbedrijf. Het totale opgehaalde kapitaal komt volgens Runlayer op 132 miljoen dollar. Opvallend is dat de software van Runlayer concurreert met Agent 365, het eigen product van Microsoft voor het beheren van AI-agents.\n\nDe ronde kwam volgens het bedrijf in minder dan een week rond. Het was een zogeheten preemptive ronde, waarbij investeerders het bedrijf vroegtijdig een aanbod doen. Het is al de derde financieringsronde van Runlayer in een jaar tijd.\n\nRunlayer bouwt voort op de MCP-server (Model Context Protocol). Via die standaard openen bedrijven hun apps en data voor AI-agents. Runlayer voegt daar een laag van beveiliging en toezicht aan toe. Agents krijgen een eigen identiteit en beperkte rechten, en hun handelingen worden vastgelegd. De software moet ook ongewenste acties en andere beveiligingsrisico's tegenhouden. Daarnaast spoort ze agents op die medewerkers zelf hebben ingevoerd. Bedrijven krijgen bovendien een catalogus met goedgekeurde tools en vaardigheden, waaronder meer dan 18.000 MCP-koppelingen.\n\nRunlayer kwam in november 2025 uit stealth, met steun van Khosla. Oprichter en CEO is Andrew Berman, die eerder babyfoonmaker Nanit oprichtte, en Vowel, een startup voor AI-videovergaderen die in 2024 naar Zapier ging. Het bedrijf noemt klanten als AppLovin, Baseten, Decagon, Gusto, Klaviyo, Lemonade en PagerDuty, en Fortune 500-bedrijven als Hertz.\n\nIconiq schrijft in een blog dat Runlayer in praktijktests is verkozen boven enkele van de grootste namen in beveiliging. Beveiligings- en IT-topmannen met wie de investeerder sprak, noemden het volgens Iconiq het platform bij uitstek in deze categorie.\n\nRunlayer had onlangs een openbaar conflict met Rippling, een potentiële klant. Die tekende geen contract, maar bouwde een eigen concurrerend product. Runlayer spande een rechtszaak aan en Rippling diende een tegenvordering in. Beide partijen trokken hun zaak uiteindelijk in, om langdurige en dure procedures te vermijden.",
-   "published_at": "2026-12-10T21:00:13+00:00",
-   "sources": [
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2131131899011608665"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2131154261052400109"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12508.jpg",
-    "credit": "TechCrunch",
-    "credit_url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/?utm_medium=organic_social&utm_source=TWITTER",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T22:48:01.563040+00:00"
   }
  ]
 }
