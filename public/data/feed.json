@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T00:41:31.367221+00:00",
+ "generated": "2026-12-16T00:46:54.566824+00:00",
  "news": [
   {
    "id": "c16413",
@@ -36,6 +36,33 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132990543017779446"
+    }
+   ]
+  },
+  {
+   "id": "c16403",
+   "headline_nl": "Sony stelt Fred Astaire-biopic met Tom Holland uit naar najaar 2027",
+   "summary_nl": "Sony schuift de biopic over Fred Astaire met Tom Holland op naar het najaar van 2027, vanwege schemaconflicten bij het studio. Holland zou de film ook produceren en de dansnummers zelf uitvoeren.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-16T00:46:54.566824+00:00",
+   "posted_at": "2026-12-15T23:53:00+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132988205905645765"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132987317275218259"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2133000361421971610"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2132999210429567198"
     }
    ]
   },
@@ -3341,25 +3368,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2132664443557511343"
-    }
-   ]
-  },
-  {
-   "id": "c15255",
-   "headline_nl": "",
-   "summary_nl": "Wall Street verloor zijn vroege winst door zorgen over techbedrijven en het Fed-vooruitzicht, terwijl olieprijzen ook terugvielen. Beleggers kochten staatsobligaties als risicodekking.",
-   "rubriek": "Economie",
-   "score": 5.2,
-   "verified_at": "2026-12-14T21:51:02.117034+00:00",
-   "posted_at": "2026-12-14T21:28:56+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132590211489997302"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2132588676450295894"
     }
    ]
   }
