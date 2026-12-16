@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:51:42.315952+00:00",
+ "generated": "2026-12-16T16:57:09.774992+00:00",
  "articles": [
   {
    "id": "c17109",
@@ -146,6 +146,42 @@
    "written_at": "2026-12-16T16:24:58.915590+00:00"
   },
   {
+   "id": "c17027",
+   "headline": "Israëlische granaat treft VN-faciliteit in Syrië; dodental opgelopen tot drie",
+   "rubriek": "Buitenland",
+   "lead": "Een Israëlische artilleriegranaat heeft in het zuiden van Syrië een post van de VN-vredesmacht UNDOF getroffen. Het Israëlische leger meldt drie doden. Het gaat naar eigen zeggen om een vergissing.",
+   "body": "De granaat werd afgevuurd tijdens militaire activiteiten in de bufferzone en week af van zijn koers. Het leger spreekt van een onbedoelde treffer. De getroffen post werd bemand door Nepalese soldaten van UNDOF, de VN-macht die toezicht houdt op de bufferzone tussen Israël en Syrië.\n\nHet dodental liep op. Eerst meldde het leger op basis van voorlopige informatie twee doden en ongeveer vijftien gewonden. Later sprak het over drie doden. VN-chef António Guterres zegt dat twee Nepalese vredeshandhavers zijn omgekomen en twaalf anderen gewond zijn geraakt. Volgens hem gebeurde het bij de Hermon.\n\nHet Israëlische leger stuurde veel militairen naar het gebied om te helpen bij het evacueren van gewonden. Het ziekenhuis Ziv in Safed meldt dat het tot nu toe één zwaargewonde heeft opgevangen. Het leger zegt de gewonden medische hulp en evacuatie te hebben aangeboden en in contact te staan met de betrokken functionarissen.\n\nHet leger zegt het incident te betreuren. De omstandigheden worden volgens de legerleiding direct en grondig onderzocht, en er zullen lessen uit worden getrokken. Stafchef Eyal Zamir kreeg een update en gelastte een zo snel mogelijk onderzoek. Ook droeg hij op alle mogelijke hulp ter plaatse te bieden.\n\nDe Israëlische regering zegt excuses te hebben aangeboden aan Nepal. De Syrische regering noemt de beschieting een flagrante aanval en veroordeelt die in de sterkst mogelijke bewoordingen.\n\nIsraëlische troepen bezetten de bufferzone sinds de val van het regime van Bashar al-Assad, twee jaar geleden. Ze trokken ook de omliggende gebieden binnen en bezetten de top van de Hermon. UNDOF patrouilleert sinds 1974 in de zone. De macht bestaat nu uit soldaten uit Nepal, India, Fiji en Uruguay.",
+   "published_at": "2026-12-16T15:34:23+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2133225385605095502"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2133224227276800492"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2133231874319479293"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2133241560833659055"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17027.jpg",
+    "credit": "BBC News (World)",
+    "credit_url": "https://www.bbc.com/news/articles/c6j9mkke711no?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_campaign=Social_Flow&at_bbc_team=editorial&at_link_id=7F88BE5E-F970-11F1-9900-E6303CF8C82D&at_campaign_type=owned&at_format=link&at_medium=social&at_link_type=web_link&at_link_origin=BBCWorld&at_ptr_name=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T16:57:01.994223+00:00"
+  },
+  {
    "id": "c17054",
    "headline": "Givairo Read is voorlopig aanvoerder van Feyenoord",
    "rubriek": "Sport",
@@ -260,6 +296,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T15:11:13.115669+00:00"
+  },
+  {
+   "id": "c16989",
+   "headline": "Initia-netwerk gestopt na exploit; aanvaller stal circa 3,5 miljoen USDC",
+   "rubriek": "Tech",
+   "lead": "Het Initia-netwerk ligt stil na een exploit waarbij een aanvaller circa 3,5 miljoen USDC buitmaakte. Ook meerdere rollups zijn stopgezet. Een kwetsbaarheid in MoveVM lijkt de oorzaak.",
+   "body": "De L1-chain van Initia stopte op 16 december om 12:56:45 UTC met het produceren van blokken. Het laatste blok kreeg hoogte 24.692.814. Daarna schortte het project ook meerdere rollups op. Initia maakte dit bekend via X.\n\nUit een eerste onderzoek blijkt dat een aanvaller misbruik maakte van een kwetsbaarheid in MoveVM, de virtuele machine van het netwerk. Daardoor kon hij zich voordoen als elk willekeurig onchain-adres. Het gaat om ongeveer 3,5 miljoen USDC die is gestolen.\n\nVolgens Initia deed de aanvaller zich voor als het governance-adres. Zo hief hij de limieten op uitgaande transacties op de getroffen USDC-route op. Vervolgens stuurde hij het geld naar Ethereum en zette het om in DAI.\n\nDe twee grootste Zuid-Koreaanse cryptobeurzen, Upbit en Bithumb, schortten de opnames van INIT op. Bithumb deed dat om 13:52 UTC vanwege de stilstand van het netwerk. De beurs hervat de opnames zodra het netwerk weer stabiel is. Het handelen in INIT zelf loopt gewoon door.",
+   "published_at": "2026-12-16T14:35:13+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2133209335836910017"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2133212077020110942"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133241995988467981"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16989.jpg",
+    "credit": "Wu Blockchain (Colin Wu)",
+    "credit_url": "https://x.com/WuBlockchain/status/2133209335836910017",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T16:57:09.766128+00:00"
   },
   {
    "id": "c16979",
@@ -17476,70 +17544,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T10:23:49.017423+00:00"
-  },
-  {
-   "id": "c12908",
-   "headline": "Autoexplosie in centrum van Kiev doodt vier mensen",
-   "rubriek": "Buitenland",
-   "lead": "Bij een autoexplosie in het centrum van Kiev zijn vrijdag vier mensen omgekomen. Burgemeester Vitali Klitsjko meldt dat een andere persoon gewond raakte. Volgens hem staat de ontploffing los van de Russische aanval op de stad.",
-   "body": "De explosie vond overdag plaats aan de Velyka Zhytomyrska-straat in het district Sjevtsjenkivskyi. Twee auto's vatten vuur. Op beelden zijn volgens het bronmateriaal slachtoffers op straat te zien.\n\nDe politie van Kiev meldde eerst dat er voorlopig mensen waren omgekomen, zonder te zeggen hoeveel. Even later maakte Klitsjko bekend dat het om vier doden gaat. Eén andere persoon raakte gewond.\n\n\"Een auto is ontploft in het centrum van de hoofdstad. Dit incident staat los van de Russische aanval op de stad\", schreef Klitsjko op Telegram.\n\nPolitieagenten, hulpverleners en andere diensten werken ter plaatse. De politie laat weten dat de omstandigheden van het incident worden onderzocht.\n\nDe explosie volgt op een nacht met Russische aanvallen op de hoofdstad. Volgens de stadsautoriteiten werd daarbij vitale infrastructuur rond Kiev geraakt en kwamen vier mensen om het leven in de regio.",
-   "published_at": "2026-12-11T09:36:52+00:00",
-   "sources": [
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/ChristopherJM/status/2131322313291251966"
-    },
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/ChristopherJM/status/2131325894526410947"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2131327841811755169"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12908.jpg",
-    "credit": "The Kyiv Independent",
-    "credit_url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T10:23:58.087827+00:00"
-  },
-  {
-   "id": "c12903",
-   "headline": "Aapje Punch, wereldberoemd geworden, overleden in Japanse dierentuin",
-   "rubriek": "Cultuur en leven",
-   "lead": "Het verstoten aapje Punch, dat dankzij zijn knuffel wereldberoemd werd, is overleden. Hij stierf vrijdag in de dierenkliniek van de dierentuin in het Japanse Ichikawa.",
-   "body": "Punch overleed vrijdag even na het middaguur, lokale tijd. De dierentuin maakte het nieuws bekend op X. De doodsoorzaak noemde de dierentuin niet; die wordt later bekendgemaakt.\n\nEerder deze week meldde de dierentuin al dat Punch een darmontsteking had, vermoedelijk door een parasiet. Het aapje had dunne ontlasting en kreeg medicatie. Af en toe ging het beter. Dan nam hij een hapje van zijn favoriete appel, maar hij miste eetlust en de dierentuin maakte zich zorgen. Donderdag werden röntgenfoto's gemaakt. Daarop waren geen duidelijke afwijkingen te zien.\n\nPunch is een Japanse makaak. Hij werd in de zomer van 2025 geboren in de Ichikawa City Zoo. Zijn moeder verstootte hem direct na de geboorte, waardoor het jong alleen achterbleef in het apenverblijf. Ook werd hij door andere apen belaagd en aangevallen. Een toeschouwer sloeg alarm en verzorgers grepen in. Ze hielpen hem de spierkracht op te bouwen die jonge makaken normaal krijgen door zich aan hun moeder vast te klampen.\n\nAls vervanger kreeg Punch een oranje pluchen orang-oetan van IKEA, die groter was dan hijzelf. Hij sleepte de knuffel overal mee naartoe. Video's daarvan gingen dit jaar de wereld over en leverden memes op. Zelfs het Witte Huis raakte onder de indruk van zijn verhaal. De vraag naar de IKEA-knuffel nam explosief toe.\n\nDe knuffel moest Punch een veilig gevoel geven. In de weken nadat hij een internetsensatie werd, zocht hij steeds vaker de groep volwassen apen op. Daar werd hij geknuffeld en gevlooid. Soms klom hij op de rug van een andere aap. De knuffel liet hij steeds vaker links liggen.",
-   "published_at": "2026-12-11T09:17:02+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131317323352928587"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131325877086761268"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131325821889421589"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12903.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/dieren/6419514/verstoten-aapje-punch-dat-wereldwijd-bekend-werd-overleden-in-japanse-dierentuin.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T10:07:55.485769+00:00"
   }
  ]
 }

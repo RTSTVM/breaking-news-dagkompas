@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:46:22.319477+00:00",
+ "generated": "2026-12-16T16:51:48.479639+00:00",
  "news": [
   {
    "id": "c17109",
@@ -105,6 +105,33 @@
    ]
   },
   {
+   "id": "c17027",
+   "headline_nl": "Israëlische granaat treft VN-faciliteit in Syrië; dodental opgelopen tot drie",
+   "summary_nl": "Het Israëlische leger bevestigt dat een artilleriegranaat in de bufferzone 'per ongeluk' een VN-locatie in zuidelijk Syrië trof. Het dodental is inmiddels opgelopen tot drie.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-16T16:51:48.479639+00:00",
+   "posted_at": "2026-12-16T15:34:23+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2133225385605095502"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2133224227276800492"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2133231874319479293"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2133241560833659055"
+    }
+   ]
+  },
+  {
    "id": "c17054",
    "headline_nl": "Givairo Read is voorlopig aanvoerder van Feyenoord",
    "summary_nl": "Verdediger Givairo Read draagt voorlopig de aanvoerdersband bij Feyenoord. Het is nog niet bekend of die rol definitief wordt.",
@@ -189,6 +216,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133215969967259808"
+    }
+   ]
+  },
+  {
+   "id": "c16989",
+   "headline_nl": "Initia-netwerk gestopt na exploit; aanvaller stal circa 3,5 miljoen USDC",
+   "summary_nl": "Het Initia-netwerk en meerdere rollups zijn stilgelegd na een exploit waarbij circa 3,5 miljoen USDC is gestolen. Initia zegt dat de aanvaller zich voordeed als het governance-adres en het geld naar Ethereum stuurde; een fout in MoveVM lijkt de oorzaak.",
+   "rubriek": "Tech",
+   "score": 4.65,
+   "verified_at": "2026-12-16T16:51:48.479639+00:00",
+   "posted_at": "2026-12-16T14:35:13+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2133209335836910017"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2133212077020110942"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133241995988467981"
     }
    ]
   },
@@ -3306,56 +3356,6 @@
     {
      "name": "Eleanor Terrett",
      "url": "https://x.com/EleanorTerrett/status/2132875754761326800"
-    }
-   ]
-  },
-  {
-   "id": "c15918",
-   "headline_nl": "Trump geeft persconferentie na afsluiting G20-top in Miami",
-   "summary_nl": "De G20-top in Miami is afgesloten en Trump sprak de pers toe over de uitkomsten. Hij deed dat op de slotdag van de top.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-15T22:00:27.803660+00:00",
-   "posted_at": "2026-12-15T14:52:18+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132851247564968177"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132958138638938130"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132963618853634494"
-    },
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2133011520326180994"
-    }
-   ]
-  },
-  {
-   "id": "c15917",
-   "headline_nl": "Trump-ministerie: triomfboog moet worden gebouwd, anders 'risico op schade en dood'",
-   "summary_nl": "Het Amerikaanse ministerie van Justitie stelt dat de triomfboog in Washington moet worden afgebouwd. Volgens het ministerie dreigen anders 'dramatische risico's van schade en dood'.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-15T20:04:56.264579+00:00",
-   "posted_at": "2026-12-15T14:49:39+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132850580360171928"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132927976375234828"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132943546495672406"
     }
    ]
   }
