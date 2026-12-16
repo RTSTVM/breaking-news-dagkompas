@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:09:26.734078+00:00",
+ "generated": "2026-12-16T02:14:27.718549+00:00",
  "news": [
   {
    "id": "c16435",
@@ -736,6 +736,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2132894453287252113"
+    }
+   ]
+  },
+  {
+   "id": "c16063",
+   "headline_nl": "Hezbollah-aanhangers protesteren in Libanon na besluit om leden voor veiligheidsrechtbank te brengen",
+   "summary_nl": "Aanhangers van Hezbollah zijn de straat op gegaan uit protest tegen het besluit van de regering-Aoun om leden van de groepering voor de nationale veiligheidsrechtbank te brengen. De zaak betreft een poging in oktober om explosieven naar strijders van de Shia-groepering te smokkelen.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-16T02:14:27.718549+00:00",
+   "posted_at": "2026-12-15T17:02:38+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2132884047160389728"
+    },
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/TheStudyofWar/status/2133019852658954254"
     }
    ]
   },
@@ -3329,33 +3348,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2132920930653348196"
-    }
-   ]
-  },
-  {
-   "id": "c15305",
-   "headline_nl": "Marokko benoemt eerste ambassadeur in Israël, bijna zes jaar na Abraham-akkoorden",
-   "summary_nl": "Koning Mohammed VI heeft Zeineb Bentahila benoemd tot eerste Marokkaanse ambassadeur in Israël. Het is een belangrijke stap in het verdiepen van de diplomatieke betrekkingen tussen Rabat en Jeruzalem.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-15T01:41:45.628739+00:00",
-   "posted_at": "2026-12-14T23:00:06+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2132611620232688047"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132645594711593036"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132663194480939013"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132708565672767541"
     }
    ]
   }
