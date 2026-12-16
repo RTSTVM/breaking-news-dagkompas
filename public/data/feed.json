@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:34:25.254660+00:00",
+ "generated": "2026-12-16T14:45:04.391423+00:00",
  "news": [
   {
    "id": "c16970",
@@ -17,6 +17,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133208069450445295"
+    }
+   ]
+  },
+  {
+   "id": "c16963",
+   "headline_nl": "Electronic Arts gaat fuseren met Saudische Savvy Games tot groot gamingmerk",
+   "summary_nl": "Electronic Arts gaat samensmelten met Savvy Games, dat wordt gesteund door Saudi-Arabië, zo meldt The Hollywood Reporter. De fusie moet een groot gamingmerk opleveren.",
+   "rubriek": "Tech",
+   "score": 4.9,
+   "verified_at": "2026-12-16T14:39:40.727490+00:00",
+   "posted_at": "2026-12-16T14:12:34+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2133203636348166191"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133208465242042695"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2133209426937122952"
     }
    ]
   },
@@ -55,6 +78,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133205486606434413"
+    }
+   ]
+  },
+  {
+   "id": "c16929",
+   "headline_nl": "BBC moet hoofdkantoor uit Londen verhuizen en salarissen beperken",
+   "summary_nl": "Als onderdeel van een nieuwe financieringsafspraak moet de BBC haar hoofdkantoor uit Londen verplaatsen. Daarnaast moet de omroep haar salarissen beperken.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-16T14:39:40.727490+00:00",
+   "posted_at": "2026-12-16T13:28:07+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133192447929053230"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133209870862008677"
     }
    ]
   },
@@ -120,6 +162,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133198272474812616"
+    }
+   ]
+  },
+  {
+   "id": "c16905",
+   "headline_nl": "Bioscopen verwachten recordweekend met Avengers: Doomsday en Dune: Part Three",
+   "summary_nl": "Bioscopen bereiden zich voor op mogelijk het grootste kassaweekend ooit, met de release van Avengers: Doomsday en Dune: Part Three op 18 december. Er wordt een opbrengst van 600 miljoen dollar verwacht.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.2,
+   "verified_at": "2026-12-16T14:39:40.727490+00:00",
+   "posted_at": "2026-12-16T13:00:07+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2133185405478490255"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2133209865967509518"
     }
    ]
   },
@@ -3283,75 +3344,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132886781372559384"
-    }
-   ]
-  },
-  {
-   "id": "c15782",
-   "headline_nl": "Nederland en drie bondgenoten bestellen voor miljarden aan Patriots",
-   "summary_nl": "Nederland en drie bondgenoten hebben een bestelling geplaatst voor Patriot-luchtverdedigingssystemen van miljarden euro's. Het gaat om wat sommigen als 'Duitse' Patriots aanduiden.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-15T16:06:42.410176+00:00",
-   "posted_at": "2026-12-15T12:23:46+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132813866161574273"
-    },
-    {
-     "name": "Breaking Defense",
-     "url": "https://x.com/BreakingDefense/status/2132868548334690430"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132928724706136327"
-    }
-   ]
-  },
-  {
-   "id": "c15773",
-   "headline_nl": "Pfizer verwacht 5 miljard dollar klap door aflopende octrooien en geeft zwakke prognose 2027",
-   "summary_nl": "Farmaceut Pfizer presenteerde een voorzichtige prognose voor 2027. Het bedrijf rekent op een tegenvaller van 5 miljard dollar door het aflopen van octrooien op belangrijke medicijnen.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-15T15:34:59.374316+00:00",
-   "posted_at": "2026-12-15T12:17:36+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132812314931769487"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132860794731646980"
-    }
-   ]
-  },
-  {
-   "id": "c15776",
-   "headline_nl": "BP presenteert nieuwe financiële strategie; aandeleninkoop mogelijk pas eind 2027",
-   "summary_nl": "Oliebedrijf BP kondigde zijn nieuwe financiële strategie aan, waarin aandeleninkopen pas later worden gepland. Die komen mogelijk eind 2027 of begin 2028 en alleen als de olieprijs boven 70 dollar per vat blijft.",
-   "rubriek": "Economie",
-   "score": 5.95,
-   "verified_at": "2026-12-15T13:32:57.742733+00:00",
-   "posted_at": "2026-12-15T12:16:35+00:00",
-   "sources": [
-    {
-     "name": "Javier Blas",
-     "url": "https://x.com/JavierBlas/status/2132812057947124061"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132828861566013640"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132843149907128804"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132879654310523218"
     }
    ]
   }
