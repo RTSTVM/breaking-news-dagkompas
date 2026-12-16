@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:58:12.381815+00:00",
+ "generated": "2026-12-16T02:03:23.231345+00:00",
  "articles": [
   {
    "id": "c16435",
@@ -232,6 +232,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T00:09:18.421851+00:00"
+  },
+  {
+   "id": "c16348",
+   "headline": "Xi en Takaichi wisselen op G20 90 seconden van gedachten",
+   "rubriek": "Buitenland",
+   "lead": "De Chinese president Xi Jinping en de Japanse premier Sanae Takaichi hebben tijdens de G20-top in Miami zo'n 90 seconden met elkaar gesproken. Het is hun langste gesprek sinds de relatie tussen beide landen verslechterde.",
+   "body": "Het gesprek vond plaats aan de zijlijn van de top in Miami en duurde ongeveer anderhalve minuut. Het lijkt het langste publieke contact tussen de twee leiders sinds de ruzie in november vorig jaar uitbrak. Toen verslechterden de betrekkingen na opmerkingen van Takaichi over Taiwan.\n\nTakaichi vertelde dinsdagmiddag aan de pers over het korte gesprek van die ochtend. Ze vroeg Xi of Japan hulp kon bieden na de aardbeving in de Chinese provincie Gansu. Daarbij kwamen minstens 61 mensen om het leven.\n\nXi bedankte Japan volgens Takaichi voor het condoleance en sprak met haar over de aanpak van de ramp.",
+   "published_at": "2026-12-15T22:24:35+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132965066156974150"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133018048931987775"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/7875996/pexels-photo-7875996.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "kaboompics",
+    "credit_url": "https://www.pexels.com/@karola-g",
+    "pexels_id": 7875996,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T02:03:23.215480+00:00"
   },
   {
    "id": "c16333",
@@ -17576,34 +17604,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T18:22:12.063600+00:00"
-  },
-  {
-   "id": "c12305",
-   "headline": "NYSE zet tokenized aandelen op via Clear Street; lancering vóór jaareinde gepland",
-   "rubriek": "Economie",
-   "lead": "De NYSE heeft Clear Street gekozen als clearingbroker voor een gepland handelsplatform voor tokenized aandelen. Het platform moet nog voor het einde van het jaar live gaan, als toezichthouders akkoord geven.",
-   "body": "Clear Street gaat de clearing en bewaring (custody) verzorgen voor een alternatief handelssysteem (ATS) dat gelieerd is aan de NYSE. Op dat platform worden aandelen als tokens verhandeld. Ook stablecoins zijn erbij betrokken.\n\nHet systeem combineert de bestaande technologie van de NYSE voor het matchen van orders met de clearing- en bewaarcapaciteiten van Clear Street. Het draait op een grootboek dat gebaseerd is op de Avalanche-blockchain. Daardoor kan de afwikkeling direct en onchain plaatsvinden, en wel atomair en 24 uur per dag, zeven dagen per week.\n\nHet platform moet ook mogelijk maken dat beleggers fracties van aandelen kopen. Handelen, stortingen en opnames zijn volgens de plannen de klok rond mogelijk.\n\nDe NYSE mikt op een lancering vóór het einde van het jaar. Het platform wacht nog wel op goedkeuring van de regelgevers. De keuze voor Clear Street is een volgende stap richting de start van het systeem.",
-   "published_at": "2026-12-10T16:40:00+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2131066410445025501"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2131070862321164333"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/7947742/pexels-photo-7947742.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "RDNE Stock project",
-    "credit_url": "https://www.pexels.com/@rdne",
-    "pexels_id": 7947742,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T17:18:06.691778+00:00"
   }
  ]
 }
