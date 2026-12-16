@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:30:40.772581+00:00",
+ "generated": "2026-12-16T11:35:52.893245+00:00",
  "news": [
   {
    "id": "c16756",
@@ -101,6 +101,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133136340661227872"
+    }
+   ]
+  },
+  {
+   "id": "c16689",
+   "headline_nl": "Oekraïne wil met Europese partners raketafweersysteem bouwen",
+   "summary_nl": "Oekraïne zoekt samenwerking met Europese partners voor een raketafweersysteem ter bescherming tegen Rusland. Het project loopt echter vast op de moeizame samenwerking tussen Europese wapenfabrikanten.",
+   "rubriek": "Buitenland",
+   "score": 3.9,
+   "verified_at": "2026-12-16T11:35:52.893245+00:00",
+   "posted_at": "2026-12-16T08:58:03+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2133124486933217487"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133162110720856300"
     }
    ]
   },
@@ -1452,6 +1471,10 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/BarakRavid/status/2133018504546656446"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133162774427484386"
     }
    ]
   },
@@ -3337,25 +3360,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2132772986822521110"
-    }
-   ]
-  },
-  {
-   "id": "c15609",
-   "headline_nl": "Jake Paul prijst Jutta Leerdam: haar gouden race zien was mooiste ervaring van zijn leven",
-   "summary_nl": "Bokser Jake Paul heeft zich lovend uitgelaten over Jutta Leerdam en Nederland. Volgens hem was het zien winnen van haar goud de mooiste ervaring uit zijn leven.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-15T09:37:29.373896+00:00",
-   "posted_at": "2026-12-15T09:02:13+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2132763145856749575"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132769258073383224"
     }
    ]
   }
