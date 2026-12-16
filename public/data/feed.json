@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:46:04.390219+00:00",
+ "generated": "2026-12-16T07:51:25.427762+00:00",
  "news": [
   {
    "id": "c16638",
@@ -372,6 +372,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133066397643108549"
+    }
+   ]
+  },
+  {
+   "id": "c16457",
+   "headline_nl": "Modi reist naar Brussel om handelsakkoord met EU te tekenen",
+   "summary_nl": "De Indiase premier Modi is in Brussel om een handelsverdrag met de Europese Unie te ondertekenen, nadat hij eerder handelsdeals met de VS en Canada sloot. Het akkoord moet de handel tussen India en de EU verder versterken.",
+   "rubriek": "Economie",
+   "score": 5.5,
+   "verified_at": "2026-12-16T07:51:25.427762+00:00",
+   "posted_at": "2026-12-16T02:01:30+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133019658307436867"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133105595733381142"
     }
    ]
   },
@@ -950,6 +969,25 @@
     {
      "name": "Institute for the Study of War",
      "url": "https://x.com/TheStudyofWar/status/2133026832525979930"
+    }
+   ]
+  },
+  {
+   "id": "c16263",
+   "headline_nl": "Kagame reageert fel op EU-sancties tegen Rwandese mijnbouwminister",
+   "summary_nl": "De EU sanctioneerde een hoge Rwandese mijnbouwfunctionaris vanwege de smokkel van Congolese mineralen. President Kagame reageert hier fel op en verwijt de EU de sancties ten onrechte op te leggen.",
+   "rubriek": "Buitenland",
+   "score": 5.95,
+   "verified_at": "2026-12-16T07:51:25.427762+00:00",
+   "posted_at": "2026-12-15T20:30:01+00:00",
+   "sources": [
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2132936234544820524"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133105158728900716"
     }
    ]
   },
@@ -3290,56 +3328,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132816982122606937"
-    }
-   ]
-  },
-  {
-   "id": "c15467",
-   "headline_nl": "Aardbeving in Gansu (China): minstens 62 doden en 148 gewonden",
-   "summary_nl": "Bij een aardbeving van 5,8 in de noordwestelijke provincie Gansu zijn volgens South China Morning Post minstens 62 mensen omgekomen en 148 gewond. Reddingswerkers zoeken in de vriezende kou naar overlevenden.",
-   "rubriek": "Buitenland",
-   "score": 5.45,
-   "verified_at": "2026-12-15T08:08:52.469452+00:00",
-   "posted_at": "2026-12-15T05:48:34+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132714412100268051"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2132747956059357602"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132747679201685631"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132750878176420012"
-    }
-   ]
-  },
-  {
-   "id": "c15458",
-   "headline_nl": "Nvidia zegt tegen Amazon chipbetalingen tot een jaar te kunnen uitstellen",
-   "summary_nl": "Volgens de Financial Times heeft Nvidia aan Amazon laten weten dat het betalingen voor chips tot een jaar kan uitstellen. Het gaat om een financiële afspraak tussen twee grote techbedrijven.",
-   "rubriek": "Economie",
-   "score": 4.15,
-   "verified_at": "2026-12-15T08:50:32.674031+00:00",
-   "posted_at": "2026-12-15T05:33:04+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132710513389850725"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132739190248911311"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132758847013945723"
     }
    ]
   }
