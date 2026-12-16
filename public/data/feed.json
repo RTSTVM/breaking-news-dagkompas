@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:04:48.514402+00:00",
+ "generated": "2026-12-16T21:10:11.255887+00:00",
  "news": [
   {
    "id": "c17315",
@@ -128,6 +128,25 @@
     {
      "name": "Jake Sherman",
      "url": "https://x.com/JakeSherman/status/2133291253164908915"
+    }
+   ]
+  },
+  {
+   "id": "c17230",
+   "headline_nl": "Stellantis-aandeel daalt 9% nadat betalingen aan leveranciers worden uitgesteld",
+   "summary_nl": "Het aandeel Stellantis keldert ruim 9 procent nadat betalingen aan leveranciers zijn uitgesteld na productiestops. Leveranciers krijgen hun jaarlijkse betalingen mogelijk pas in 2027.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-16T21:10:11.255887+00:00",
+   "posted_at": "2026-12-16T18:45:11+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133272242913997258"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133307125757796749"
     }
    ]
   },
@@ -3357,25 +3376,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2132917902739410966"
-    }
-   ]
-  },
-  {
-   "id": "c16185",
-   "headline_nl": "Europese leiders confronteren Poetin op G20; Kallas zoekt herstel met Israël",
-   "summary_nl": "Europese leiders zetten Poetin op de G20-top onder druk over de oorlog in Oekraïne. EU-buitenlandchef Kallas werkt intussen aan een herstel van de betrekkingen met Israël.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-15T20:52:06.872379+00:00",
-   "posted_at": "2026-12-15T19:07:07+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132915374425514169"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132940056427966636"
     }
    ]
   }
