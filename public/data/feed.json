@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:30:54.574652+00:00",
+ "generated": "2026-12-16T09:35:55.575838+00:00",
  "news": [
   {
    "id": "c16661",
@@ -101,6 +101,25 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2133103540771959292"
+    }
+   ]
+  },
+  {
+   "id": "c16619",
+   "headline_nl": "Inflatie in november onverwacht stabiel op 3,6 procent",
+   "summary_nl": "De inflatie is in november onverwacht gelijk gebleven op 3,6 procent, terwijl economen een daling of stijging verwachtten. De cijfers zijn van invloed op de verwachtingen rond het rentebeleid.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-16T09:35:55.575838+00:00",
+   "posted_at": "2026-12-16T07:14:18+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133098373724942423"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133131297258184895"
     }
    ]
   },
@@ -752,6 +771,25 @@
    ]
   },
   {
+   "id": "c16415",
+   "headline_nl": "Trump: Zelensky moet opstappen omdat Oekraïne geen verkiezingen houdt",
+   "summary_nl": "Trump suggereerde dat Zelensky zijn voorstel om af te treden moet uitvoeren, omdat er in Oekraïne geen verkiezingen zijn gehouden. Een verslaggever vroeg of Poetin hetzelfde zou moeten doen, gezien de verkiezingen in Rusland.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "verified_at": "2026-12-16T09:35:55.575838+00:00",
+   "posted_at": "2026-12-16T00:28:38+00:00",
+   "sources": [
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2132996285334491195"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133131191825903950"
+    }
+   ]
+  },
+  {
    "id": "c16413",
    "headline_nl": "Timothy Busfield opnieuw aangeklaagd wegens kindermisbruik na geseponeerde zaak",
    "summary_nl": "Tegen acteur Timothy Busfield zijn opnieuw aanklachten ingediend wegens seksueel misbruik van kinderen, nadat de eerdere zaak was geseponeerd. Het is nog onduidelijk hoe de rechtszaak verder verloopt.",
@@ -1044,8 +1082,8 @@
   },
   {
    "id": "c16311",
-   "headline_nl": "Dow en Nasdaq verliezen winst van 2026 door tech- en inflatiezorgen",
-   "summary_nl": "De Dow Jones en Nasdaq hebben hun koerswinsten van 2026 kwijtgeraakt door zorgen over technologiewaarden en inflatie. Beleggers reageren nerveus op de recente marktontwikkelingen.",
+   "headline_nl": "Dow sluit onder beginstand 2026 na daling van 786 punten; tech weegt zwaar",
+   "summary_nl": "De Dow Jones sloot dinsdag op 47.713,51 punten, onder de eindstand van 2025, na een daling van 786 punten. Nvidia, Apple en Microsoft drukten de markt, terwijl Oracle juist steeg na zijn cijfers.",
    "rubriek": "Economie",
    "score": 5.2,
    "verified_at": "2026-12-15T23:18:36.727702+00:00",
@@ -1062,6 +1100,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133083488035250632"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133131173639373191"
     }
    ]
   },
@@ -3306,44 +3348,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132761357921493347"
-    }
-   ]
-  },
-  {
-   "id": "c15530",
-   "headline_nl": "Von der Leyen op G20: alleen Poetin staat vrede in Oekraïne in de weg",
-   "summary_nl": "EU-voorzitter Ursula von der Leyen zei op de G20-top in Florida dat één lid van de G20 vrede in Oekraïne blokkeert. Ze richtte zich rechtstreeks tot president Poetin en verweet hem de oorlog te zijn begonnen.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-15T09:27:08.746593+00:00",
-   "posted_at": "2026-12-15T07:23:51+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132738392148295702"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132768852094468113"
-    }
-   ]
-  },
-  {
-   "id": "c15528",
-   "headline_nl": "120 deelnemers lopen marathon door IKEA-vestiging in Londen",
-   "summary_nl": "Een marathon van 120 deelnemers vond plaats door een IKEA-vestiging in Londen. Er is een video van het evenement.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-15T12:56:02.373299+00:00",
-   "posted_at": "2026-12-15T07:21:24+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132737772846800977"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132819468577546331"
     }
    ]
   }
