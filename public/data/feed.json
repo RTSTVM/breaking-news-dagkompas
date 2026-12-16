@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:40:56.368248+00:00",
+ "generated": "2026-12-16T16:46:22.319477+00:00",
  "news": [
   {
    "id": "c17109",
@@ -21,6 +21,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2133239465401532867"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133240939443290236"
     }
    ]
   },
@@ -40,6 +44,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133236994721378734"
+    }
+   ]
+  },
+  {
+   "id": "c17085",
+   "headline_nl": "FIFA reikt dit jaar geen vredesprijs uit; prijs wordt opnieuw ontworpen",
+   "summary_nl": "De FIFA-Raad besloot de vredesprijs dit jaar niet uit te reiken en de prijs te herzien, een jaar na de omstreden toekenning aan Trump. Er komt een nieuw voorstel met duidelijke criteria die sportieve impact belonen.",
+   "rubriek": "Sport",
+   "score": 2.55,
+   "verified_at": "2026-12-16T16:46:22.319477+00:00",
+   "posted_at": "2026-12-16T15:55:34+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133229555863470476"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/BBCSport/status/2133240524610093143"
     }
    ]
   },
@@ -445,6 +468,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2133209865967509518"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2133240946791751771"
     }
    ]
   },
@@ -1015,6 +1042,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133185734941049089"
+    }
+   ]
+  },
+  {
+   "id": "c16623",
+   "headline_nl": "Zuid-Koreaanse president Lee: dochter van Meloni is K-popfan",
+   "summary_nl": "President Lee Jae Myung reageerde op X dat de dochter van Italiaans premier Meloni een K-popfan is. Dit volgt op de brief die zij aan hem schreef.",
+   "rubriek": "Buitenland",
+   "score": 4.0,
+   "verified_at": "2026-12-16T16:46:22.319477+00:00",
+   "posted_at": "2026-12-16T07:16:26+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133098911585681453"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133241207404835296"
     }
    ]
   },
@@ -3310,44 +3356,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2132943546495672406"
-    }
-   ]
-  },
-  {
-   "id": "c15907",
-   "headline_nl": "Altman en Brockman van OpenAI proberen Amerikaanse AI-regelgeving te beïnvloeden",
-   "summary_nl": "CNBC meldt dat OpenAI-topmannen Sam Altman en Greg Brockman invloed proberen uit te oefenen op de Amerikaanse AI-regelgeving in Washington. Het gaat om een lobbyinspanning richting de Amerikaanse politiek.",
-   "rubriek": "Tech",
-   "score": 5.15,
-   "verified_at": "2026-12-16T00:15:48.843677+00:00",
-   "posted_at": "2026-12-15T14:36:12+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132847196508717111"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132991640021172355"
-    }
-   ]
-  },
-  {
-   "id": "c15909",
-   "headline_nl": "Belgische autoriteiten bevestigen huiszoekingen bij woningen gelinkt aan Congolese president",
-   "summary_nl": "België bevestigt dat er huiszoekingen zijn gedaan bij woningen die verband houden met de Congolese president. Eerder werden in een villa goud, diamanten en miljoenen aan contant geld aangetroffen.",
-   "rubriek": "Buitenland",
-   "score": 4.8,
-   "verified_at": "2026-12-15T16:59:49.098651+00:00",
-   "posted_at": "2026-12-15T14:32:12+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132846189422715025"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2132880972181819894"
     }
    ]
   }
