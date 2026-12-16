@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:59:24.856000+00:00",
+ "generated": "2026-12-16T11:04:35.664010+00:00",
  "news": [
   {
    "id": "c16756",
@@ -1111,6 +1111,25 @@
    ]
   },
   {
+   "id": "c16383",
+   "headline_nl": "Centraal-Amerikaanse landen steunen herverkiezing van FIFA-voorzitter Infantino",
+   "summary_nl": "Ook landen uit Centraal-Amerika hebben zich achter een nieuwe termijn van FIFA-voorzitter Gianni Infantino geschaard. Het steunbetuigingen volgen op eerdere steun uit andere regio's.",
+   "rubriek": "Sport",
+   "score": 3.55,
+   "verified_at": "2026-12-16T11:04:35.664010+00:00",
+   "posted_at": "2026-12-15T23:24:49+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2132980226086867354"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133154576677400852"
+    }
+   ]
+  },
+  {
    "id": "c16371",
    "headline_nl": "Amerikaanse wetgevers twijfelen aan onafhankelijkheid TikTok van ByteDance",
    "summary_nl": "Leden van het Amerikaanse Congres stellen vragen over hoe onafhankelijk TikTok van het Chinese moederbedrijf ByteDance opereert. Het platform blijft onder verscherpt toezicht in de VS.",
@@ -1195,6 +1214,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2133088067770871900"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2133155222696440241"
     }
    ]
   },
@@ -3321,33 +3344,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2132769258073383224"
-    }
-   ]
-  },
-  {
-   "id": "c15596",
-   "headline_nl": "Trump en Xi ontmoeten elkaar in Florida, voor de vierde keer dit jaar",
-   "summary_nl": "Trump en Xi hebben dinsdag in Florida gesproken, volgens Chinese staatsmedia. Trump zei vooraf dat ze ook de vangrails rond AI-ontwikkeling willen bespreken.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-15T13:43:24.062802+00:00",
-   "posted_at": "2026-12-15T08:51:01+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2132760327049592950"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132832872880881942"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132993811651715471"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2133011064405246393"
     }
    ]
   }
