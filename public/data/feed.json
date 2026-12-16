@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:14:37.059250+00:00",
+ "generated": "2026-12-16T07:19:56.791271+00:00",
  "news": [
   {
    "id": "c16578",
@@ -204,6 +204,25 @@
    ]
   },
   {
+   "id": "c16475",
+   "headline_nl": "Russisch bedrijf gebruikte AI om buitenlandse rekruten te lokken voor oorlog in Oekraïne",
+   "summary_nl": "Een Moskous softwarebedrijf zou via AI en sociale media buitenlanders hebben misleid om mee te vechten in Rusland's oorlog tegen Oekraïne. Anthropic, OpenAI en Meta melden dit in een gezamenlijke verklaring van 15 december.",
+   "rubriek": "Tech",
+   "score": 5.15,
+   "verified_at": "2026-12-16T07:19:56.791271+00:00",
+   "posted_at": "2026-12-16T02:45:06+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133030628505346220"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133097989442789555"
+    }
+   ]
+  },
+  {
    "id": "c16468",
    "headline_nl": "Trump en Xi dineren privé na afloop G20-top, AI op de agenda",
    "summary_nl": "Trump en de Chinese president Xi zitten na afloop van de G20-top in Miami samen aan een privédiner. Volgens de South China Morning Post stond kunstmatige intelligentie hoog op de agenda.",
@@ -395,6 +414,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133013018451611885"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133098314061013028"
     }
    ]
   },
@@ -433,6 +456,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2133089226124398821"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133097994341818792"
     }
    ]
   },
@@ -460,6 +487,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133062850436321575"
+    }
+   ]
+  },
+  {
+   "id": "c16416",
+   "headline_nl": "EU-handelscommissaris Šefčovič: EU is klaar als handelspartners toeslaan",
+   "summary_nl": "EU-handelscommissaris Šefčovič waarschuwt dat de EU klaarstaat om te reageren als er handelspartners aanvallen. Hij verscherpt daarmee de toon in het handelsconflict.",
+   "rubriek": "Economie",
+   "score": 4.75,
+   "verified_at": "2026-12-16T07:19:56.791271+00:00",
+   "posted_at": "2026-12-16T00:31:17+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2132996953478730170"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2133097649217679398"
     }
    ]
   },
@@ -958,6 +1004,33 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2132929062754459708"
+    }
+   ]
+  },
+  {
+   "id": "c16197",
+   "headline_nl": "Johnny Depp maakt vierdelige documentairereeks voor Netflix",
+   "summary_nl": "Johnny Depp zal meewerken aan een documentairereeks in vier delen voor Netflix, meldt The Hollywood Reporter. Over de inhoud van de serie is nog weinig bekend.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-16T07:19:56.791271+00:00",
+   "posted_at": "2026-12-15T19:18:16+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132918178414268628"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2132924002821664859"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132924096698782203"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2132955794656420183"
     }
    ]
   },
@@ -3267,67 +3340,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2132784520193577225"
-    }
-   ]
-  },
-  {
-   "id": "c15447",
-   "headline_nl": "State Street onderzoekt overnames van onderdelen van UBS",
-   "summary_nl": "Bankier State Street verkent mogelijke deals voor bedrijfsonderdelen van UBS. Het gaat om een verkennende fase en er is nog geen akkoord.",
-   "rubriek": "Economie",
-   "score": 3.9,
-   "verified_at": "2026-12-15T07:37:34.741729+00:00",
-   "posted_at": "2026-12-15T05:19:36+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132707120650825853"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132741230760976444"
-    }
-   ]
-  },
-  {
-   "id": "c15434",
-   "headline_nl": "Japanse minister ontkent doofpot rond dood militair tijdens training",
-   "summary_nl": "De Japanse minister van Defensie wijst beschuldigingen van een verhullingspoging rond de dood van een officier tijdens een training van de hand. Eerder had hij erkend dat er problemen waren bij de melding van het overlijden.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-15T08:45:23.836214+00:00",
-   "posted_at": "2026-12-15T04:44:00+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2132698164989726780"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132757723800334788"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132785545277575549"
-    }
-   ]
-  },
-  {
-   "id": "c15420",
-   "headline_nl": "Internationale schaatsbond: gastlanden vervangen als ze Russische schaatsers weigeren",
-   "summary_nl": "De International Skating Union zegt dat wedstrijden worden overgenomen door andere gastlanden als overheden Russische schaatsers de toegang weigeren. De bond is een van de federaties die de beperkingen voor Russische atleten na de invasie in Oekraïne heeft versoepeld.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-12-15T06:35:10.187647+00:00",
-   "posted_at": "2026-12-15T04:18:49+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132691825970295269"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2132724360318427625"
     }
    ]
   }
