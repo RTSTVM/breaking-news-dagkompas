@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:54:17.958298+00:00",
+ "generated": "2026-12-16T22:59:31.915177+00:00",
  "news": [
   {
    "id": "c17370",
@@ -747,6 +747,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133260935783440667"
+    }
+   ]
+  },
+  {
+   "id": "c17083",
+   "headline_nl": "Robinhood vraagt Amerikaanse banklicentie voor bewaring van crypto",
+   "summary_nl": "Robinhood heeft een nationale trustbanklicentie aangevraagd bij de Amerikaanse toezichthouder OCC. Die moet het bedrijf in staat stellen crypto-activa van klanten te bewaren.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-16T22:59:31.915177+00:00",
+   "posted_at": "2026-12-16T15:56:22+00:00",
+   "sources": [
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2133229756179009579"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133335119507156992"
     }
    ]
   },
@@ -3317,33 +3336,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133061006330904590"
-    }
-   ]
-  },
-  {
-   "id": "c16333",
-   "headline_nl": "Barcelona door naar achtste finale Copa del Rey; Cancelo krijgt rode kaart",
-   "summary_nl": "Barcelona heeft zich geplaatst voor de achtste finale van de Copa del Rey, met João Cancelo in de hoofdrol. Tijdens de wedstrijd kreeg Cancelo een opvallende rode kaart.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-15T23:13:26.560948+00:00",
-   "posted_at": "2026-12-15T21:55:43+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132957805342495180"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2132975916737577385"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133088067770871900"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2133155222696440241"
     }
    ]
   }
