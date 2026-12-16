@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:22:21.427898+00:00",
+ "generated": "2026-12-16T01:27:31.747682+00:00",
  "articles": [
   {
    "id": "c16413",
@@ -92,6 +92,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T00:51:54.105034+00:00"
+  },
+  {
+   "id": "c16389",
+   "headline": "Pennsylvania doet mee met federaal schoolkeuzeprogramma van Trump",
+   "rubriek": "Buitenland",
+   "lead": "Josh Shapiro, de Democratische gouverneur van Pennsylvania, laat zijn staat meedoen aan een federaal schoolkeuzeprogramma dat president Trump steunt. Daarmee gaat hij in tegen de lerarenbonden en de leiding van zijn eigen partij.",
+   "body": "Shapiro kiest ervoor Pennsylvania aan te laten sluiten bij het programma. Het is een federale belastingkrediet-regeling die ouders meer keuze moet geven in het onderwijs van hun kinderen. Trump is een uitgesproken voorstander van het plan.\n\nMet zijn besluit wijkt Shapiro af van de lijn van de lerarenbonden. Ook een deel van de partijleiding van de Democraten denkt er anders over dan hij.\n\nDe regeling kan volgens berichtgeving ook voordeel opleveren voor joodse scholen. Dat maakt het besluit extra opvallend voor de gouverneur, die zich als Democraat nu schaart achter een programma van de Republikeinse president.",
+   "published_at": "2026-12-15T23:35:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132982818540081192"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2133007998347817344"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/29659894/pexels-photo-29659894.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "This And No Internet 25",
+    "credit_url": "https://www.pexels.com/@this-and-no-internet-25-288559",
+    "pexels_id": 29659894,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T01:27:31.732289+00:00"
   },
   {
    "id": "c16388",
@@ -17580,34 +17608,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T17:01:59.961336+00:00"
-  },
-  {
-   "id": "c12310",
-   "headline": "Congres wil Chinese bedrijven verbieden geavanceerde AI-chips te huren in VS-datacenters",
-   "rubriek": "Tech",
-   "lead": "Het Amerikaanse Congres wil Chinese bedrijven verbieden geavanceerde AI-chips te huren in datacenters in de VS. Het verbod zit in de jaarlijkse defensiewet. China dreigt met tegenmaatregelen.",
-   "body": "Het Congres werkt via een bepaling in de jaarlijkse defensiewet aan een stop op het huren van geavanceerde AI-chips door Chinese bedrijven. Het gaat om chips in datacenters op Amerikaanse bodem.\n\nEen topman uit de cloudsector waarschuwt voor de gevolgen. Volgens hem kan de maatregel leiden tot aanzienlijke verstoring bij sommige Amerikaanse cloudaanbieders.\n\nChina reageert scherp op de plannen. Het land waarschuwt dat het tegenmaatregelen neemt als de VS doorzet met wetgeving die de toegang van Chinese partijen tot geavanceerde chips en kunstmatige intelligentie verder beperkt.",
-   "published_at": "2026-12-10T16:30:08+00:00",
-   "sources": [
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2131063928582983736"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131080265531330811"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12310.jpg",
-    "credit": "The Information",
-    "credit_url": "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-10T18:05:40.144466+00:00"
   }
  ]
 }

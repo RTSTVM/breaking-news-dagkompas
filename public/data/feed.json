@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:17:48.792831+00:00",
+ "generated": "2026-12-16T01:22:58.148100+00:00",
  "news": [
   {
    "id": "c16413",
@@ -67,6 +67,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2132999210429567198"
+    }
+   ]
+  },
+  {
+   "id": "c16389",
+   "headline_nl": "Pennsylvania doet mee met federaal schoolkeuzeprogramma van Trump",
+   "summary_nl": "Gouverneur Josh Shapiro van Pennsylvania laat zijn staat deelnemen aan een federaal schoolkeuzeprogramma dat Trump steunt. Hij gaat daarmee in tegen de lerarenbonden en de eigen partijleiding.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "verified_at": "2026-12-16T01:22:58.148100+00:00",
+   "posted_at": "2026-12-15T23:35:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132982818540081192"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2133007998347817344"
     }
    ]
   },
@@ -3353,25 +3372,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2132658979020873907"
-    }
-   ]
-  },
-  {
-   "id": "c15275",
-   "headline_nl": "Burnham ontmoet Xi Jinping en wil einde aan koude relaties met China",
-   "summary_nl": "De Britse premier Burnham ontmoet de Chinese president Xi Jinping en wil een einde maken aan de periode van koude betrekkingen tussen beide landen. Het gesprek vindt plaats tijdens de G20-top.",
-   "rubriek": "Buitenland",
-   "score": 4.95,
-   "verified_at": "2026-12-15T02:43:19.245357+00:00",
-   "posted_at": "2026-12-14T21:55:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132595244801659273"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132664443557511343"
     }
    ]
   }
