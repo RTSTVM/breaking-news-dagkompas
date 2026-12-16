@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T12:48:47.836543+00:00",
+ "generated": "2026-12-16T12:54:07.640588+00:00",
  "news": [
   {
    "id": "c16848",
@@ -78,6 +78,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2133177185402048689"
+    }
+   ]
+  },
+  {
+   "id": "c16782",
+   "headline_nl": "Indiaas autoonderdelenbedrijf Motherson koopt Japanse en Filipijnse bedrijven",
+   "summary_nl": "Het Indiase Motherson neemt Japanse en Filipijnse autoonderdelenbedrijven over. Het bericht komt van Nikkei Asia.",
+   "rubriek": "Economie",
+   "score": 4.35,
+   "verified_at": "2026-12-16T12:54:07.640588+00:00",
+   "posted_at": "2026-12-16T10:54:15+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133153729490657611"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133182889202217305"
     }
    ]
   },
@@ -3329,29 +3348,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2132849448304717965"
-    }
-   ]
-  },
-  {
-   "id": "c15677",
-   "headline_nl": "G20-leiders debatteren dinsdag over risico's van snelle AI-ontwikkeling",
-   "summary_nl": "Op de tweede en laatste dag van de G20-top in Miami overleggen de leiders over de gevaren van snel versnellende AI-ontwikkeling. De top sluit af met een privédiner van gastheer Trump met de Chinese president Xi Jinping.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-15T20:52:06.872379+00:00",
-   "posted_at": "2026-12-15T10:24:22+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132783819992244437"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132941298596303303"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2133075901600424412"
     }
    ]
   }
