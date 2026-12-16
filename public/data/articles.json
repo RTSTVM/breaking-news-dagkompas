@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:20:26.756043+00:00",
+ "generated": "2026-12-16T08:25:37.699266+00:00",
  "articles": [
   {
    "id": "c16638",
@@ -56,6 +56,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T07:28:32.308506+00:00"
+  },
+  {
+   "id": "c16587",
+   "headline": "Burnham waarschuwt voor AI-cyberaanval die geldopnames kan blokkeren",
+   "rubriek": "Tech",
+   "lead": "Een cyberaanval met hulp van kunstmatige intelligentie kan ervoor zorgen dat mensen geen geld meer kunnen opnemen. Die waarschuwing geeft de Britse premier Andy Burnham.",
+   "body": "Volgens Burnham vormen banken een mogelijk doelwit van aanvallen waarbij AI wordt ingezet. Het gevolg zou zijn dat mensen niet meer bij hun geld op de rekening kunnen.\n\nBurnham spreekt over een dreiging die nog kan komen. Hij zegt niet dat zo'n aanval al heeft plaatsgevonden.",
+   "published_at": "2026-12-16T06:29:18+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133087051499122824"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133113692195586090"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/11363562/pexels-photo-11363562.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Towfiqu barbhuiya",
+    "credit_url": "https://www.pexels.com/@towfiqu-barbhuiya-3440682",
+    "pexels_id": 11363562,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-16T08:25:37.685776+00:00"
   },
   {
    "id": "c16578",
@@ -17528,34 +17556,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-10T22:32:09.162465+00:00"
-  },
-  {
-   "id": "c12524",
-   "headline": "Slagzwaard van Napoleon voor 3,4 miljoen dollar geveild, maar mag Frankrijk niet verlaten",
-   "rubriek": "Cultuur en leven",
-   "lead": "Een sabel die Napoleon Bonaparte droeg op weg naar het keizerschap, is in Parijs geveild voor 3,155 miljoen euro, zo'n 3,4 miljoen dollar. Het wapen mag Frankrijk niet verlaten.",
-   "body": "De sabel ging donderdag onder de hamer bij veilinghuis Sotheby's. Een particuliere verzamelaar kocht het wapen. Wie dat is, is niet bekendgemaakt. Marine de Cenival, expert bij Sotheby's, noemt het voorwerp tot op de dag van vandaag de waardevolste sabel die ooit op een veiling in Frankrijk is verkocht.\n\nHet wapen is sinds 1978 een historisch monument. In Frankrijk gelden strenge regels voor cultureel erfgoed. Historische monumenten mogen het land in de regel niet uit. Alleen voor bijvoorbeeld buitenlandse tentoonstellingen kunnen vergunningen worden aangevraagd.\n\nNapoleon droeg de gebogen sabel, versierd met goud, in 1800 bij de Slag bij Marengo in het Noord-Italiaanse Piëmont. Hij was toen eerste consul. Zijn leger trok terug voor de Oostenrijkers, tot versterking onder generaal Louis Desaix arriveerde. De overwinning hielp hem zijn greep op Frankrijk te verstevigen, enkele maanden nadat hij de macht had gegrepen met een staatsgreep.\n\nEen jaar na zijn kroning tot keizer in 1804 schonk Napoleon de sabel aan zijn broer Jérôme. Tot 2007 bleef het wapen in de familie Bonaparte.\n\nIn dat jaar kocht de Franse gravin Viviane de Witt het op een veiling voor 4,8 miljoen euro. Ze deed dat voor haar man Jérôme, een verre nazaat van Jérôme Bonaparte. Dat bedrag is nog altijd het hoogste dat ooit is betaald voor iets wat van Napoleon was. De nieuwe prijs ligt ruim een derde lager. De Witt verkocht de sabel naar eigen zeggen omdat hij het verdient getoond te worden.\n\nIn mei 2025 werd in Parijs al eens een ander zwaard dat Napoleon droeg geveild, voor 4,7 miljoen euro.",
-   "published_at": "2026-12-10T21:30:34+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2131139536616915265"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2131303072525648112"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c12524.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/cultuur-overig/6419506/napoleons-sabel-is-voor-miljoenen-geveild-maar-mag-frankrijk-niet-verlaten.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T08:35:01.678637+00:00"
   }
  ]
 }
