@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:02:44.585525+00:00",
+ "generated": "2026-12-16T04:07:51.006681+00:00",
  "news": [
   {
    "id": "c16468",
@@ -59,6 +59,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133039454692515945"
+    }
+   ]
+  },
+  {
+   "id": "c16448",
+   "headline_nl": "Trump zegt met Xi over beschuldigingen tegen Nvidia-topman Jensen Huang te hebben gesproken",
+   "summary_nl": "Trump meldt dat hij met de Chinese president Xi heeft gesproken over beschuldigingen tegen Nvidia-topman Jensen Huang. Over de aard van die beschuldigingen geeft het bericht geen details.",
+   "rubriek": "Tech",
+   "score": 5.2,
+   "verified_at": "2026-12-16T04:07:51.006681+00:00",
+   "posted_at": "2026-12-16T01:29:58+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133011721618956693"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133049586944016686"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133049509693292653"
     }
    ]
   },
@@ -3305,33 +3328,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2132823046851301722"
-    }
-   ]
-  },
-  {
-   "id": "c15323",
-   "headline_nl": "Noord-Korea signaleert verschuiving in kernwapenbeleid na Japanse raketinzet",
-   "summary_nl": "Noord-Korea laat volgens Nikkei Asia doorschemeren dat het zijn nucleaire beleid wil aanpassen. Aanleiding is de inzet van Japanse raketten.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-15T00:10:04.208543+00:00",
-   "posted_at": "2026-12-14T23:45:47+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132623115498701150"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132627696278466622"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2132651428674212123"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132804748440936869"
     }
    ]
   }
