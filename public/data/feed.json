@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:54:13.469132+00:00",
+ "generated": "2026-12-16T10:59:24.856000+00:00",
  "news": [
   {
    "id": "c16756",
@@ -223,6 +223,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133131297258184895"
+    }
+   ]
+  },
+  {
+   "id": "c16617",
+   "headline_nl": "Hongarije en Slowakije houden vast aan Russisch gas ondanks naderend EU-verbod",
+   "summary_nl": "Volgens een rapport van CREA is het aandeel Russisch gas in de gecombineerde import van Hongarije en Slowakije gestegen tot 64 procent, van 61 procent in 2022. Dat gebeurt terwijl de EU een verbod op Russisch gas voorbereidt.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-16T10:59:24.856000+00:00",
+   "posted_at": "2026-12-16T07:12:39+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133097959499632744"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133153699165859920"
     }
    ]
   },
@@ -471,6 +490,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133103447993987490"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133153946449367179"
     }
    ]
   },
@@ -3325,25 +3348,6 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2133011064405246393"
-    }
-   ]
-  },
-  {
-   "id": "c15585",
-   "headline_nl": "Kabinet trekt 10 miljoen euro uit voor verborgen energiearmoede",
-   "summary_nl": "Het kabinet stelt 10 miljoen euro beschikbaar om energiearmoede aan te pakken die vaak onzichtbaar blijft voor hulpverleners. Het geld is bedoeld voor huishoudens die moeite hebben hun energierekening te betalen.",
-   "rubriek": "Binnenland",
-   "score": 5.15,
-   "verified_at": "2026-12-15T09:27:08.746593+00:00",
-   "posted_at": "2026-12-15T08:40:36+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132757704066142547"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132768153922933047"
     }
    ]
   }
