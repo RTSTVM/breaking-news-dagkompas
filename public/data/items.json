@@ -84,6 +84,105 @@
      "posted_at": "2026-12-16T11:39:07+00:00"
     }
    ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c16389",
+   "headline_nl": "Pennsylvania doet mee met federaal schoolkeuzeprogramma van Trump",
+   "summary_nl": "Gouverneur Josh Shapiro van Pennsylvania laat zijn staat deelnemen aan een federaal schoolkeuzeprogramma dat Trump steunt. Hij gaat daarmee in tegen de lerarenbonden en de eigen partijleiding.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "chosen_at": "2026-12-16T13:04:25.150123+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2132982818540081192",
+     "posted_at": "2026-12-15T23:35:07+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2133007998347817344",
+     "posted_at": "2026-12-16T01:15:10+00:00"
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c16419",
+   "headline_nl": "Trump: Putin wil vredesdeal, Zelensky niet, stelt hij na afsluiting G20-top",
+   "summary_nl": "Trump zegt dat Poetin klaar is voor een vredesakkoord om de oorlog in Oekraïne te beëindigen, maar dat president Zelensky dat niet is. Hij deed die uitspraken bij de afsluiting van de G20-top.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "chosen_at": "2026-12-16T13:04:25.150123+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132997645388149225",
+     "posted_at": "2026-12-16T00:34:02+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2132997538093416558",
+     "posted_at": "2026-12-16T00:33:36+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133023096432886066",
+     "posted_at": "2026-12-16T02:15:10+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133062850436321575",
+     "posted_at": "2026-12-16T04:53:08+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133065606710669519",
+     "posted_at": "2026-12-16T05:04:05+00:00"
+    },
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/ChristopherJM/status/2133095223802622247",
+     "posted_at": "2026-12-16T07:01:47+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133094812639277475",
+     "posted_at": "2026-12-16T07:00:08+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133129460106875051",
+     "posted_at": "2026-12-16T09:17:49+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c16371",
+   "headline_nl": "Amerikaanse wetgevers twijfelen aan onafhankelijkheid TikTok van ByteDance",
+   "summary_nl": "Leden van het Amerikaanse Congres stellen vragen over hoe onafhankelijk TikTok van het Chinese moederbedrijf ByteDance opereert. Het platform blijft onder verscherpt toezicht in de VS.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "chosen_at": "2026-12-16T13:04:25.150123+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132973630602846416",
+     "posted_at": "2026-12-15T22:58:36+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133033148946518461",
+     "posted_at": "2026-12-16T02:55:07+00:00"
+    }
+   ]
   }
  ]
 }
