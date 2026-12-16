@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:30:22.584205+00:00",
+ "generated": "2026-12-16T16:35:37.391837+00:00",
  "news": [
   {
    "id": "c17084",
@@ -55,6 +55,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2133234927546109989"
+    }
+   ]
+  },
+  {
+   "id": "c17054",
+   "headline_nl": "Givairo Read is voorlopig aanvoerder van Feyenoord",
+   "summary_nl": "Verdediger Givairo Read draagt voorlopig de aanvoerdersband bij Feyenoord. Het is nog niet bekend of die rol definitief wordt.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-12-16T16:35:37.391837+00:00",
+   "posted_at": "2026-12-16T15:31:00+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133223374151205122"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133238526535754181"
     }
    ]
   },
@@ -3329,25 +3348,6 @@
     {
      "name": "Manu Raju",
      "url": "https://x.com/mkraju/status/2132888226301899235"
-    }
-   ]
-  },
-  {
-   "id": "c15886",
-   "headline_nl": "",
-   "summary_nl": "De Empire State-index voor de industrie in New York steeg in december naar 15,9, sterker dan verwacht door meer orders en werkgelegenheid. Goud daalde hierop tot onder 3.700 dollar per ounce, al bleven inflatiezorgen aanwezig.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-15T14:25:50.619741+00:00",
-   "posted_at": "2026-12-15T14:18:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132842643684041171"
-    },
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/KitcoNewsNOW/status/2132842835393098196"
     }
    ]
   }
