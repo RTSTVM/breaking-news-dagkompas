@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:52:00.142512+00:00",
+ "generated": "2026-12-16T15:58:30.279409+00:00",
  "news": [
   {
    "id": "c17028",
@@ -136,6 +136,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2133209426937122952"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133228188775956948"
     }
    ]
   },
@@ -950,6 +954,25 @@
    ]
   },
   {
+   "id": "c16577",
+   "headline_nl": "Ex-Goldman Sachs-bankier krijgt tien jaar cel voor omkoping in Ghana",
+   "summary_nl": "Een voormalige bankier van Goldman Sachs is veroordeeld tot tien jaar gevangenisstraf. Hij betaalde meer dan één miljoen dollar aan steekpenningen aan Ghanese overheidsfunctionarissen.",
+   "rubriek": "Economie",
+   "score": 4.3,
+   "verified_at": "2026-12-16T15:58:30.279409+00:00",
+   "posted_at": "2026-12-16T06:10:07+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133082224022999320"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133227617314578744"
+    }
+   ]
+  },
+  {
    "id": "c16571",
    "headline_nl": "Prognose: Nederlandse bevolking blijft groeien tot 2070",
    "summary_nl": "De Telegraaf meldt dat de bevolkingsgroei in Nederland oploopt en geeft aan hoeveel inwoners het land in 2070 naar verwachting telt. Het betreft een langetermijnprognose en geen acute ontwikkeling.",
@@ -1399,8 +1422,8 @@
   },
   {
    "id": "c16457",
-   "headline_nl": "India krijgt EU-garanties over CO2-regels bij handelsakkoord; Modi reist naar Brussel",
-   "summary_nl": "India heeft bij het handelsakkoord met de EU garanties en fondsen veiliggesteld rond de Europese CO2-regels. Premier Modi reist naar Brussel om het akkoord te tekenen.",
+   "headline_nl": "EU en India tekenen historisch vrijhandelsakkoord voor 2 miljard mensen",
+   "summary_nl": "De EU en India hebben een vrijhandelsakkoord ondertekend, dat een markt van twee miljard mensen creëert. Het akkoord moet jaarlijks miljarden euro's aan heffingen besparen.",
    "rubriek": "Economie",
    "score": 5.5,
    "verified_at": "2026-12-16T07:51:25.427762+00:00",
@@ -3321,29 +3344,6 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2132881642356121879"
-    }
-   ]
-  },
-  {
-   "id": "c15844",
-   "headline_nl": "Iraola: Van Dijk en Gravenberch nog niet beschikbaar voor Liverpool",
-   "summary_nl": "Trainer Andoni Iraola bevestigt dat Virgil van Dijk en Ryan Gravenberch nog niet inzetbaar zijn. Over Van Dijk zegt hij dat zijn belasting gemanaged wordt en dat hij tijd nodig heeft.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-15T13:48:43.318095+00:00",
-   "posted_at": "2026-12-15T13:37:28+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2132832416712839422"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2132834703531004109"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2132834444117512336"
     }
    ]
   }
