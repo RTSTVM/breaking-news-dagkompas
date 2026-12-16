@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:22:58.148100+00:00",
+ "generated": "2026-12-16T01:28:11.908029+00:00",
  "news": [
   {
    "id": "c16413",
@@ -67,6 +67,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2132999210429567198"
+    }
+   ]
+  },
+  {
+   "id": "c16392",
+   "headline_nl": "Lula overweegt bezoek aan China na gesprekken met Xi in Miami",
+   "summary_nl": "De Braziliaanse president Lula laat doorschemeren dat hij China wil bezoeken, samen met zakenleiders. Het idee kwam naar voren na zijn gesprek met de Chinese president Xi op de G20-top in Miami.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-16T01:28:11.908029+00:00",
+   "posted_at": "2026-12-15T23:41:58+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2132984543632335199"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133010501118386276"
     }
    ]
   },
@@ -3349,29 +3368,6 @@
     {
      "name": "Eleanor Terrett",
      "url": "https://x.com/EleanorTerrett/status/2132790310036025418"
-    }
-   ]
-  },
-  {
-   "id": "c15274",
-   "headline_nl": "Rechter gooit tweede zaak tegen James Comey van tafel",
-   "summary_nl": "Een Amerikaanse rechter heeft een tweede strafzaak tegen voormalig FBI-directeur James Comey afgewezen. Het is de tweede keer dat een rechter de zaak tegen hem onderuit haalt.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-14T23:38:52.309883+00:00",
-   "posted_at": "2026-12-14T22:02:59+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132597245656637845"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132616645071769755"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2132658979020873907"
     }
    ]
   }
