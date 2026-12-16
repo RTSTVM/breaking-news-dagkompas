@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T23:30:31.757189+00:00",
+ "generated": "2026-12-16T23:35:41.334474+00:00",
  "news": [
+  {
+   "id": "c17383",
+   "headline_nl": "Argentijnse economie in technische recessie in derde kwartaal, tegenslag voor Milei",
+   "summary_nl": "De Argentijnse economie is in het derde kwartaal van 2026 in een technische recessie beland, een klap voor president Milei. Recentere signalen wijzen wel op herstel van de groei aan het eind van het jaar.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-16T23:35:41.334474+00:00",
+   "posted_at": "2026-12-16T22:45:06+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133332617399275858"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133343919228555632"
+    }
+   ]
+  },
   {
    "id": "c17379",
    "headline_nl": "Ana Cabrera, ex-anker van CNN en MS NOW, gaat werken voor NBC-zender in Denver",
@@ -1015,6 +1034,33 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2133316376320217392"
+    }
+   ]
+  },
+  {
+   "id": "c17021",
+   "headline_nl": "Beschuldigde oplichter die contact met Iran vormde, sprak met Vance en Bessent",
+   "summary_nl": "Een beschuldigde oplichter die als doorgeefluik naar Iran zou hebben gefungeerd, heeft volgens Axios gesprekken gehad met vicepresident Vance en minister Bessent. Het gaat om contacten rond de Amerikaans-Iraanse onderhandelingen.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "verified_at": "2026-12-16T23:35:41.334474+00:00",
+   "posted_at": "2026-12-16T15:07:08+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133217368125943916"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133249705375080625"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133279820586906054"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2133344179535421775"
     }
    ]
   },
@@ -3290,48 +3336,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2133007998347817344"
-    }
-   ]
-  },
-  {
-   "id": "c16388",
-   "headline_nl": "Nederlandse huishoudens gebruiken weinig van hun eigen zonnestroom",
-   "summary_nl": "Huishoudens met zonnepanelen gebruiken slechts een klein deel van de opgewekte stroom zelf en leveren de rest aan het stroomnet. Dat maakt het net steeds belangrijker voor de energietransitie.",
-   "rubriek": "Economie",
-   "score": 3.9,
-   "verified_at": "2026-12-16T00:25:55.482771+00:00",
-   "posted_at": "2026-12-15T23:33:08+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132982318851658235"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132993957437059202"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2133060631364567249"
-    }
-   ]
-  },
-  {
-   "id": "c16383",
-   "headline_nl": "Centraal-Amerikaanse landen steunen herverkiezing van FIFA-voorzitter Infantino",
-   "summary_nl": "Ook landen uit Centraal-Amerika hebben zich achter een nieuwe termijn van FIFA-voorzitter Gianni Infantino geschaard. Het steunbetuigingen volgen op eerdere steun uit andere regio's.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-16T11:04:35.664010+00:00",
-   "posted_at": "2026-12-15T23:24:49+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132980226086867354"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133154576677400852"
     }
    ]
   }
