@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-15T13:29:28.675737+00:00",
+ "generated": "2026-12-16T02:45:58.537609+00:00",
  "videos": [
+  {
+   "date": "2026-12-16",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c16276",
+   "headline_nl": "Putin verwacht Donbas tegen juni te veroveren en pas dan te onderhandelen",
+   "rubriek": "Buitenland",
+   "duration_s": 35,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_1_024552.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_1_024552.jpg",
+   "produced_at": "2026-12-16T02:45:58.537432+00:00"
+  },
   {
    "date": "2026-12-15",
    "position": 6,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_1_082454.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-04/item_1_082454.jpg",
    "produced_at": "2026-12-04T08:25:00.347762+00:00"
-  },
-  {
-   "date": "2026-12-03",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c7141",
-   "headline_nl": "Safran koopt nachtzichtbrillenmaker Theon International voor 4 miljard dollar",
-   "rubriek": "Economie",
-   "duration_s": 39,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_6_130701.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-03/item_6_130701.jpg",
-   "produced_at": "2026-12-03T13:07:08.508429+00:00"
   }
  ],
  "show": {
