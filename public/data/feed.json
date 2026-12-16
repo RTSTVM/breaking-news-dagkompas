@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:23:02.592210+00:00",
+ "generated": "2026-12-16T22:28:19.862850+00:00",
  "news": [
   {
    "id": "c17369",
@@ -93,6 +93,10 @@
     {
      "name": "EU Council",
      "url": "https://x.com/EUCouncil/status/2133319562078851266"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133327689947955455"
     }
    ]
   },
@@ -177,6 +181,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2133319831797526565"
+    }
+   ]
+  },
+  {
+   "id": "c17322",
+   "headline_nl": "Reserveringsdienst Resy offline na beveiligingsincident",
+   "summary_nl": "De restaurantreserveringsdienst Resy is na een beveiligingsincident tijdelijk offline gehaald. Wat er precies is gebeurd en welke gegevens mogelijk zijn getroffen, is nog niet duidelijk.",
+   "rubriek": "Tech",
+   "score": 4.85,
+   "verified_at": "2026-12-16T22:28:19.862850+00:00",
+   "posted_at": "2026-12-16T20:46:18+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2133302723315433526"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133327565997699551"
     }
    ]
   },
@@ -3203,8 +3226,8 @@
   },
   {
    "id": "c16362",
-   "headline_nl": "Golan overlegt met politiechef na racistisch geweld; Eisenkot belooft maatregelen",
-   "summary_nl": "Minister Golan overlegt met de politiechef na racistisch geweld tegen Palestijnen bij een anti-regeringsbetoging. Premier Eisenkot belooft maatregelen.",
+   "headline_nl": "Tien arrestaties na racistisch geweld tegen Arabische automobilisten in noorden Israël",
+   "summary_nl": "In het noorden van Israël blokkeerden relschoppers wegen en richtten ze zich op Arabische automobilisten, meldt The Times of Israel. Tien mensen zijn gearresteerd, en minister Golan noemt het 'joods terrorisme'.",
    "rubriek": "Buitenland",
    "score": 4.8,
    "verified_at": "2026-12-16T14:17:41.407878+00:00",
@@ -3321,33 +3344,6 @@
     {
      "name": "Flightradar24",
      "url": "https://x.com/flightradar24/status/2132956620493619605"
-    }
-   ]
-  },
-  {
-   "id": "c16318",
-   "headline_nl": "Joe Hunt verslaat Jonny Clayton in beslissende set op WK darten",
-   "summary_nl": "Joe Hunt won de eerste ronde van het WK darten van Jonny Clayton, de vijfde geplaatste speler, in een spannende beslissende set. Clayton is daarmee de hoogst geplaatste speler die tot nu toe op het toernooi uitvalt.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-15T22:57:49.854558+00:00",
-   "posted_at": "2026-12-15T21:39:34+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2132953738327539794"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2132957684215255230"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2132962842227699966"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2132964197650546887"
     }
    ]
   }
