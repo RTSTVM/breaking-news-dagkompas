@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-16T20:43:49.601456+00:00",
+ "generated": "2026-12-16T20:48:50.646745+00:00",
  "news": [
+  {
+   "id": "c17309",
+   "headline_nl": "Jimmy Kimmel Live krijgt nog één seizoen bij ABC; zomerpresentatoren geschrapt",
+   "summary_nl": "Jimmy Kimmel Live is bij ABC met nog één seizoen verlengd. Tegelijk worden de zomerpresentatoren geschrapt.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-16T20:48:50.646745+00:00",
+   "posted_at": "2026-12-16T20:30:10+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133298662268960782"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2133301172991897723"
+    }
+   ]
+  },
   {
    "id": "c17277",
    "headline_nl": "Democraten in VS presenteren AI-prioriteiten voor het nieuwe Congres",
@@ -116,6 +135,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2133291714991595916"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133300927922839647"
     }
    ]
   },
@@ -3333,29 +3356,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2132926194911695333"
-    }
-   ]
-  },
-  {
-   "id": "c16135",
-   "headline_nl": "New Yorkse Fed-chef Williams verwacht meer renteverhogingen, wijst op rol van AI",
-   "summary_nl": "Fed-president John Williams verwacht volgend jaar meer renteverhogingen, een koerswijziging ten opzichte van zijn toon in november. Hij noemt AI een factor die de inflatie beïnvloedt.",
-   "rubriek": "Economie",
-   "score": 6.55,
-   "verified_at": "2026-12-15T18:24:12.941086+00:00",
-   "posted_at": "2026-12-15T18:17:37+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132903661239943230"
-    },
-    {
-     "name": "Nick Timiraos",
-     "url": "https://x.com/NickTimiraos/status/2132902916914598300"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132956393153933474"
     }
    ]
   }
