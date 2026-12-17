@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:31:13.420647+00:00",
+ "generated": "2026-12-17T21:36:23.793563+00:00",
  "news": [
   {
    "id": "c18322",
@@ -216,6 +216,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133633836458127612"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2133675938814603760"
     }
    ]
   },
@@ -1352,6 +1356,29 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/WielerFlits/status/2133531100538425426"
+    }
+   ]
+  },
+  {
+   "id": "c17801",
+   "headline_nl": "New York City keurt bezorgwet goed die Amazon-pakketnetwerk raakt",
+   "summary_nl": "De New York City Council heeft een bezorgwet aangenomen die Amazon moet dwingen de controle over duizenden bezorgmedewerkers bij zijn bezorgpartners op te geven. Amazon had maandenlang tegen de wet gevochten.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-17T21:36:23.793563+00:00",
+   "posted_at": "2026-12-17T11:03:08+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133518350680469547"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133676798432985194"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133675357555265890"
     }
    ]
   },
@@ -3289,29 +3316,6 @@
     {
      "name": "BleepingComputer",
      "url": "https://x.com/BleepinComputer/status/2133375342161051826"
-    }
-   ]
-  },
-  {
-   "id": "c17193",
-   "headline_nl": "Gudelj (35) keert terug naar de ArenA voor Conference League-duel Ajax-Getafe",
-   "summary_nl": "Getafe-speler Nemanja Gudelj (35) speelt binnenkort in de ArenA tegen Ajax in de Conference League. Hij zegt dat zijn lichaam hem dankbaar is voor zijn fitheid.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-16T19:40:56.715059+00:00",
-   "posted_at": "2026-12-16T17:47:04+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133257617979916633"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133284729285742939"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133442863060996529"
     }
    ]
   }
