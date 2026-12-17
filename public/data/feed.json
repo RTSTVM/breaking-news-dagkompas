@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:47:19.056877+00:00",
+ "generated": "2026-12-17T12:52:20.107699+00:00",
  "news": [
   {
    "id": "c17880",
@@ -545,6 +545,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133536350989074890"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133544003152773129"
     }
    ]
   },
@@ -610,6 +614,33 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133501743929475447"
+    }
+   ]
+  },
+  {
+   "id": "c17583",
+   "headline_nl": "Liberman benoemt Ayelet Shaked tot directeur-generaal van Israëlisch defensieministerie",
+   "summary_nl": "Israëlische defensieminister Avigdor Liberman heeft oud-minister Ayelet Shaked benoemd tot de volgende directeur-generaal van het ministerie. Shaked wordt de eerste vrouw in deze functie.",
+   "rubriek": "Buitenland",
+   "score": 4.6,
+   "verified_at": "2026-12-17T12:52:20.107699+00:00",
+   "posted_at": "2026-12-17T05:52:20+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2133440137434636499"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2133460710067781949"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2133487840960897236"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2133544011914789115"
     }
    ]
   },
@@ -3329,33 +3360,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133215971905093734"
-    }
-   ]
-  },
-  {
-   "id": "c16756",
-   "headline_nl": "Efteling doet aangifte tegen TikTokker die Python-achtbaan 's nachts beklom",
-   "summary_nl": "De Efteling heeft aangifte gedaan tegen een TikTokker die 's nachts de Python-achtbaan beklom. Het park noemt de actie onverantwoord.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.95,
-   "verified_at": "2026-12-16T10:43:52.756692+00:00",
-   "posted_at": "2026-12-16T10:12:41+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133143268699373947"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133149227693797565"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133172024465903691"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2133256328173027661"
     }
    ]
   }
