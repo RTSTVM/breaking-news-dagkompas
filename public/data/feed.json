@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:34:16.473291+00:00",
+ "generated": "2026-12-17T01:39:26.177963+00:00",
  "news": [
   {
    "id": "c17447",
@@ -234,6 +234,10 @@
     {
      "name": "Europese Centrale Bank",
      "url": "https://x.com/ecb/status/2133327689947955455"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133375384951386228"
     }
    ]
   },
@@ -406,6 +410,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133340159059832996"
+    }
+   ]
+  },
+  {
+   "id": "c17302",
+   "headline_nl": "Iran valt koopvaardijschepen in Midden-Oosten breed aan",
+   "summary_nl": "Iran heeft een brede aanval op koopvaardijschepen in het Midden-Oosten gelanceerd. Ondanks de aanvallen blijven de olietransporten uit de regio grotendeels op peil.",
+   "rubriek": "Buitenland",
+   "score": 7.4,
+   "verified_at": "2026-12-17T01:39:26.177963+00:00",
+   "posted_at": "2026-12-16T20:20:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133296124916117913"
+    },
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/TheStudyofWar/status/2133375537032683528"
     }
    ]
   },
@@ -628,6 +651,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133347707255185537"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/BleepinComputer/status/2133375342161051826"
     }
    ]
   },
@@ -3317,29 +3344,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133062850436321575"
-    }
-   ]
-  },
-  {
-   "id": "c16416",
-   "headline_nl": "EU-handelscommissaris Šefčovič: EU is klaar als handelspartners toeslaan",
-   "summary_nl": "EU-handelscommissaris Šefčovič waarschuwt dat de EU klaarstaat om te reageren als er handelspartners aanvallen. Hij verscherpt daarmee de toon in het handelsconflict.",
-   "rubriek": "Economie",
-   "score": 4.75,
-   "verified_at": "2026-12-16T07:19:56.791271+00:00",
-   "posted_at": "2026-12-16T00:31:17+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132996953478730170"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2133097649217679398"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133185386998649289"
     }
    ]
   }
