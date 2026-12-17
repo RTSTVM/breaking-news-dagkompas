@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-17T00:42:34.348124+00:00",
+ "generated": "2026-12-17T00:47:45.770123+00:00",
  "news": [
   {
    "id": "c17407",
-   "headline_nl": "Amerikaanse Senaat keurt verbod op Chinese auto's tot minstens 2042 goed",
-   "summary_nl": "De Amerikaanse Senaat heeft een verbod goedgekeurd op Chinese auto's in de Verenigde Staten, dat tot minstens 2042 moet gelden. Het besluit raakt vooral Chinese autofabrikanten die de Amerikaanse markt willen betreden.",
+   "headline_nl": "Senaat keurt verbod op Chinese auto's goed; Huis moet nog definitief stemmen",
+   "summary_nl": "De Amerikaanse Senaat heeft unaniem ingestemd met een wet die import, verkoop en productie van Chinese voertuigen in de VS verbiedt tot minstens 2042. Na een aanpassing van het Chinese eigendomsplafond gaat het wetsvoorstel terug naar het Huis van Afgevaardigden voor een definitieve stemming.",
    "rubriek": "Economie",
    "score": 5.95,
    "verified_at": "2026-12-17T00:06:30.907273+00:00",
@@ -1869,6 +1869,29 @@
    ]
   },
   {
+   "id": "c16814",
+   "headline_nl": "Burnham kondigt bezuinigingen aan in tienjarenplan voor Groot-Brittannië",
+   "summary_nl": "Premier Andy Burnham heeft aangekondigd dat het tienjarenplan van de regering bezuinigingen op de overheidsuitgaven gaat voorstellen. Het plan wordt gepresenteerd samen met minister van Financiën John Healey.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-17T00:47:45.770123+00:00",
+   "posted_at": "2026-12-16T11:28:20+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133162304560611517"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133190359895151009"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133361558310801785"
+    }
+   ]
+  },
+  {
    "id": "c16805",
    "headline_nl": "Korean Air neemt Asiana Airlines over; Asiana vliegt laatste vlucht onder eigen naam",
    "summary_nl": "Korean Air heeft Asiana Airlines opgenomen en vormt zo een grote luchtvaartgroep in de Aziatisch-Pacifische regio. Asiana vloog daarmee na 38 jaar voor het laatst onder de eigen roepnaam.",
@@ -3313,29 +3336,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2133006376956023142"
-    }
-   ]
-  },
-  {
-   "id": "c16407",
-   "headline_nl": "Japanse export groeit in november minder dan verwacht; importen stijgen harder",
-   "summary_nl": "De Japanse exportgroei kwam in november ver onder de verwachtingen uit, terwijl de importen hoger uitvielen dan geraamd. Japan boekt daarmee al zeven maanden op rij een handelstekort.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-16T00:10:36.696973+00:00",
-   "posted_at": "2026-12-16T00:05:49+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132990785716896020"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132990543017779446"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133048251955700173"
     }
    ]
   }
