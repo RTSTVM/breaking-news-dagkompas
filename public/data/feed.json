@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-17T16:08:59.748783+00:00",
+ "generated": "2026-12-17T16:14:00.800500+00:00",
  "news": [
+  {
+   "id": "c18023",
+   "headline_nl": "Ambtenaar krijgt negen jaar cel voor delen van gegevens uit gemeentesystemen",
+   "summary_nl": "Ambtenaar Jim B. is veroordeeld tot negen jaar gevangenisstraf voor het delen van gegevens uit gemeentelijke systemen. Het gaat om een zware schending van privacy en vertrouwen door een overheidsmedewerker.",
+   "rubriek": "Binnenland",
+   "score": 3.95,
+   "verified_at": "2026-12-17T16:14:00.800500+00:00",
+   "posted_at": "2026-12-17T15:09:09+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133580264697724935"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133593830314164713"
+    }
+   ]
+  },
   {
    "id": "c18006",
    "headline_nl": "Twee verdachten van 17 jaar opgepakt na dodelijke steekpartij op mbo-school in Dordrecht",
@@ -143,6 +162,33 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133564003095814331"
+    }
+   ]
+  },
+  {
+   "id": "c17951",
+   "headline_nl": "ECB publiceert nieuwe groei- en inflatieprojecties met scenario's voor Midden-Oosten",
+   "summary_nl": "De ECB presenteert de basisscenario's voor economische groei en inflatie in het eurogebied. Vanwege de geopolitieke onzekerheid in het Midden-Oosten zijn daarnaast drie extra scenario's opgesteld.",
+   "rubriek": "Economie",
+   "score": 6.55,
+   "verified_at": "2026-12-17T16:14:00.800500+00:00",
+   "posted_at": "2026-12-17T13:49:06+00:00",
+   "sources": [
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133560328281530807"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133560117706600739"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133582104697114910"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133581661866746052"
     }
    ]
   },
@@ -3302,52 +3348,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133228188775956948"
-    }
-   ]
-  },
-  {
-   "id": "c16959",
-   "headline_nl": "Sportbonden geschokt door onzekerheid over sportprogramma van Spelen 2032",
-   "summary_nl": "Nederlandse sportbonden reageren geschokt en overvallen op de onzekerheid rond het sportprogramma van de Spelen van 2032 in Brisbane. Het gaat om de vraag welke sporten er meedoen.",
-   "rubriek": "Sport",
-   "score": 4.15,
-   "verified_at": "2026-12-16T15:52:00.142512+00:00",
-   "posted_at": "2026-12-16T14:04:35+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133201624902275315"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133225886476292276"
-    }
-   ]
-  },
-  {
-   "id": "c16946",
-   "headline_nl": "Celine Dion krijgt nieuwe documentaire bij Amazon",
-   "summary_nl": "Amazon werkt aan een nieuwe documentaire over Celine Dion. Het is al de tweede project van de zangeres bij het streamingplatform.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.55,
-   "verified_at": "2026-12-16T14:17:41.407878+00:00",
-   "posted_at": "2026-12-16T14:00:19+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133200554381934702"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2133201366021755034"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133230426265116894"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2133272467699605608"
     }
    ]
   }
