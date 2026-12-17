@@ -92,6 +92,29 @@
      "posted_at": "2026-12-17T11:07:56+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c17596",
+   "headline_nl": "Bank of England houdt rente ongewijzigd op 4 procent",
+   "summary_nl": "De Bank of England laat de rente op 4 procent staan en wacht op duidelijker zicht op de inflatiedruk in de Britse economie. Het besluit werd vandaag bekendgemaakt.",
+   "rubriek": "Economie",
+   "score": 7.05,
+   "chosen_at": "2026-12-17T12:15:41.126561+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133444334557024635",
+     "posted_at": "2026-12-17T06:09:01+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133534019136495929",
+     "posted_at": "2026-12-17T12:05:23+00:00"
+    }
+   ]
   }
  ]
 }
