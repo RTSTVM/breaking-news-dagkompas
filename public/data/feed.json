@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:20:54.519144+00:00",
+ "generated": "2026-12-17T15:26:12.575041+00:00",
  "news": [
   {
    "id": "c18006",
@@ -177,6 +177,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133552105474383967"
+    }
+   ]
+  },
+  {
+   "id": "c17890",
+   "headline_nl": "EU keurt 22e sanctiepakket tegen Rusland goed",
+   "summary_nl": "De Raad van de EU heeft het 22e sanctiepakket tegen Rusland formeel aangenomen. De EU wil daarmee de druk opvoeren om een einde te maken aan de oorlog in Oekraïne en om serieuze vredesonderhandelingen af te dwingen.",
+   "rubriek": "Buitenland",
+   "score": 7.15,
+   "verified_at": "2026-12-17T15:26:12.575041+00:00",
+   "posted_at": "2026-12-17T12:48:49+00:00",
+   "sources": [
+    {
+     "name": "EU Council",
+     "url": "https://x.com/EUCouncil/status/2133544946325914068"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2133583143471129016"
     }
    ]
   },
@@ -1292,8 +1311,8 @@
   },
   {
    "id": "c17543",
-   "headline_nl": "Congres wil Trump-veto op Epstein-dossiers terugdraaien",
-   "summary_nl": "Wetgevers in de VS willen het veto van Trump op een wet over de vrijgave van meer Epstein-dossiers ongedaan maken. Of de poging slaagt, is nog onduidelijk.",
+   "headline_nl": "Huis stemt over terugdraaien Trump-veto op vrijgave Epstein-dossiers",
+   "summary_nl": "Het Amerikaanse Huis van Afgevaardigden stemt over het terugdraaien van het veto van Trump tegen de wet over vrijgave van de Epstein-dossiers. Tot nu toe is er één nee-stem uitgebracht, van Tennessee-Republikein Andy Ogles.",
    "rubriek": "Buitenland",
    "score": 6.55,
    "verified_at": "2026-12-17T07:35:57.217252+00:00",
@@ -3325,25 +3344,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2133263790275723596"
-    }
-   ]
-  },
-  {
-   "id": "c16927",
-   "headline_nl": "Roemeense F-16's schieten weerballonnen uit Oekraïne neer",
-   "summary_nl": "Roemeense F-16's hebben weerballonnen die vanuit Oekraïne het luchtruim binnenvlogen neergehaald. Het gaat om meerdere ballonnen, niet alleen om de eerder gemelde.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-16T14:23:33.431339+00:00",
-   "posted_at": "2026-12-16T13:30:20+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133193006320693606"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133205486606434413"
     }
    ]
   }
