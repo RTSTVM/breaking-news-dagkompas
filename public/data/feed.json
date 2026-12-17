@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:44:15.621219+00:00",
+ "generated": "2026-12-17T09:49:29.764069+00:00",
  "news": [
   {
    "id": "c17697",
@@ -178,6 +178,25 @@
    ]
   },
   {
+   "id": "c17589",
+   "headline_nl": "Amerikaanse aandelenfutures stijgen voor tweede sessie op nieuwe AI-deals",
+   "summary_nl": "Amerikaanse aandelenfutures zetten hun winst voort voor een tweede sessie. Een reeks AI-deals heeft de risicobereidheid van beleggers aangewakkerd en techaandelen doen herstel.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-17T09:49:29.764069+00:00",
+   "posted_at": "2026-12-17T06:03:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133442826964799786"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2133498242767761501"
+    }
+   ]
+  },
+  {
    "id": "c17592",
    "headline_nl": "Wereldwijde kolenvraag stijgt in 2026 licht door verstoringen bij Hormuz",
    "summary_nl": "Het Internationaal Energieagentschap verwacht dat de wereldwijde kolenvraag in 2026 licht stijgt. Verstoringen van energiestromen door de Straat van Hormuz hebben de gasprijzen opgedreven.",
@@ -286,8 +305,8 @@
   },
   {
    "id": "c17543",
-   "headline_nl": "Huis VS stemt over Trump-veto op vrijgave Epstein-files",
-   "summary_nl": "Het Huis van Afgevaardigden stemt over het wetsvoorstel voor vrijgave van de Epstein-files, nadat president Trump het veto erop heeft uitgesproken. Het Congres kan dat veto mogelijk overrulen.",
+   "headline_nl": "Trump zet veto uit op wet die vrijgave van meer Epstein-dossiers verplicht",
+   "summary_nl": "President Trump heeft zijn veto uitgesproken tegen een wet die de Amerikaanse overheid zou verplichten meer dossiers over Jeffrey Epstein vrij te geven. Het Huis van Afgevaardigden moet nog stemmen over het veto.",
    "rubriek": "Buitenland",
    "score": 6.55,
    "verified_at": "2026-12-17T07:35:57.217252+00:00",
@@ -668,8 +687,8 @@
   },
   {
    "id": "c17398",
-   "headline_nl": "Eerste stemming in Filipijnse Senaat gaat tegen vicepresident Sara Duterte",
-   "summary_nl": "De Filipijnse Senaat heeft bij de eerste stemming over de afzetting van vicepresident Sara Duterte een uitslag gehaald die tegen haar uitvalt. Het proces over haar politieke toekomst loopt nog door.",
+   "headline_nl": "Filipijnse Senaat stemt voor afzetting van vicepresident Sara Duterte",
+   "summary_nl": "De Filipijnse Senaat heeft voor de afzetting van vicepresident Sara Duterte gestemd, nadat een eerdere stemming tegen was uitgevallen. Het proces tegen Duterte gaat verder.",
    "rubriek": "Buitenland",
    "score": 5.85,
    "verified_at": "2026-12-17T00:37:21.568225+00:00",
@@ -3329,25 +3348,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2133295607108206632"
-    }
-   ]
-  },
-  {
-   "id": "c16588",
-   "headline_nl": "Felle brand in Leeuwarden: vier mensen naar ziekenhuis, 30 bewoners geëvacueerd",
-   "summary_nl": "Bij een felle brand in Leeuwarden hebben vier mensen rook ingeademd en zijn zij naar het ziekenhuis gebracht. Dertig bewoners zijn uit hun woningen geëvacueerd.",
-   "rubriek": "Binnenland",
-   "score": 6.1,
-   "verified_at": "2026-12-16T07:25:26.426508+00:00",
-   "posted_at": "2026-12-16T06:32:23+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133087825784447185"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2133099628413452452"
     }
    ]
   }
