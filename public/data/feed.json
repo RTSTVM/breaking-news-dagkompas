@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:26:19.997109+00:00",
+ "generated": "2026-12-17T10:31:36.264991+00:00",
  "news": [
   {
    "id": "c17697",
@@ -75,6 +75,25 @@
    ]
   },
   {
+   "id": "c17642",
+   "headline_nl": "Beijing bevestigt verdere verlenging van handelsbestand met VS",
+   "summary_nl": "China heeft bevestigd dat het handelsbestand met de Verenigde Staten verder wordt verlengd. Het akkoord houdt de handelsspanningen tussen de twee grootmachten voorlopig in bedwang.",
+   "rubriek": "Economie",
+   "score": 5.5,
+   "verified_at": "2026-12-17T10:31:36.264991+00:00",
+   "posted_at": "2026-12-17T07:32:31+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133465347940581480"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133509018559582239"
+    }
+   ]
+  },
+  {
    "id": "c17646",
    "headline_nl": "Waakhond: 500 datalekken door cyberaanvallen in één week",
    "summary_nl": "De Nederlandse waakhond ziet door de inzet van AI een sterke toename van datalekken. In één week zijn ruim 500 datalekken door cyberaanvallen gemeld.",
@@ -136,6 +155,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2133501739378893256"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2133508876469256435"
     }
    ]
   },
@@ -816,6 +839,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133482738766213335"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2133508930265633084"
     }
    ]
   },
@@ -3333,29 +3360,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2133269694295773580"
-    }
-   ]
-  },
-  {
-   "id": "c16622",
-   "headline_nl": "Diederik ontkent aantijgingen van ex Anouk: 'spookverhalen'",
-   "summary_nl": "Anouk uit De Bondgenoten heeft aangifte gedaan tegen haar ex Diederik wegens mishandeling. Diederik ontkent de aantijgingen en spreekt van spookverhalen.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.0,
-   "verified_at": "2026-12-16T12:27:59.408547+00:00",
-   "posted_at": "2026-12-16T07:16:27+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133098915146715303"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133175787024974126"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133185734941049089"
     }
    ]
   }
