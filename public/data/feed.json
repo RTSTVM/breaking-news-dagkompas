@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:31:34.519402+00:00",
+ "generated": "2026-12-17T12:36:46.082548+00:00",
  "news": [
   {
    "id": "c17861",
@@ -17,6 +17,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133537951984279591"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133541452957257783"
     }
    ]
   },
@@ -55,6 +59,10 @@
     {
      "name": "Screen International",
      "url": "https://x.com/Screendaily/status/2133533297225425166"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133540658199568879"
     }
    ]
   },
@@ -74,6 +82,25 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2133539974360481822"
+    }
+   ]
+  },
+  {
+   "id": "c17837",
+   "headline_nl": "Drievoudig wereldkampioen Óscar Freire gearresteerd na aanval op ex-vrouw",
+   "summary_nl": "De Spaanse oud-wielrenner Óscar Freire (50) is gearresteerd nadat hij in haar woning zijn ex-vrouw en een andere persoon zou hebben aangevallen.",
+   "rubriek": "Sport",
+   "score": 5.2,
+   "verified_at": "2026-12-17T12:36:46.082548+00:00",
+   "posted_at": "2026-12-17T11:41:48+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2133528080320700482"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2133541520116761020"
     }
    ]
   },
@@ -3329,25 +3356,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2133152480582320314"
-    }
-   ]
-  },
-  {
-   "id": "c16749",
-   "headline_nl": "Rotterdam International Film Festival maakt line-up 2027 bekend",
-   "summary_nl": "Het Rotterdam International Film Festival heeft het programma voor de editie van 2027 bekendgemaakt. Deadline meldt de aankondiging van de line-up.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.55,
-   "verified_at": "2026-12-16T10:17:52.701733+00:00",
-   "posted_at": "2026-12-16T10:01:44+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133140510592348354"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2133142475996897644"
     }
    ]
   }
