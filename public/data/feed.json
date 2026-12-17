@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-17T20:02:39.581523+00:00",
+ "generated": "2026-12-17T20:07:40.646014+00:00",
  "news": [
+  {
+   "id": "c18322",
+   "headline_nl": "Mary Steenburgen headlinet CBS-comedypilot 'Hilda! (In Lights)'",
+   "summary_nl": "Mary Steenburgen is gekozen als hoofdrolspeelster van de single-camera comedypilot 'Hilda! (In Lights)' bij CBS. Komedieregisseur Beth McCarthy-Miller zal de pilot regisseren.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-17T20:07:40.646014+00:00",
+   "posted_at": "2026-12-17T19:45:35+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133650731119095853"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133649829415043325"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2133653734702108972"
+    }
+   ]
+  },
   {
    "id": "c18211",
    "headline_nl": "Anthropic voegt spraakfuncties en live vertaling toe aan Claude",
@@ -3309,25 +3332,6 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2133322544975433974"
-    }
-   ]
-  },
-  {
-   "id": "c17084",
-   "headline_nl": "Ramp haalt 3 miljard dollar op bij waardering van 78 miljard dollar",
-   "summary_nl": "Het financiële platform Ramp haalt een nieuwe financieringsronde op van 3 miljard dollar bij een waardering van 78 miljard dollar. Het is de derde ronde van dit jaar.",
-   "rubriek": "Economie",
-   "score": 2.9,
-   "verified_at": "2026-12-16T16:30:22.584205+00:00",
-   "posted_at": "2026-12-16T15:59:04+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2133230437359096050"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133236994721378734"
     }
    ]
   }
