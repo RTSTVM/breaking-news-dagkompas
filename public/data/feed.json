@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:20:44.172581+00:00",
+ "generated": "2026-12-17T08:25:59.256431+00:00",
  "news": [
   {
    "id": "c17625",
@@ -36,6 +36,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133458906407903578"
+    }
+   ]
+  },
+  {
+   "id": "c17616",
+   "headline_nl": "Jorginho voor vier maanden geschorst wegens doping",
+   "summary_nl": "Oud-international Jorginho is voor vier maanden geschorst vanwege doping. Hij ontloopt daarmee een jarenlange straf.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-12-17T08:25:59.256431+00:00",
+   "posted_at": "2026-12-17T06:29:48+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133449564032045531"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2133476544358342991"
     }
    ]
   },
@@ -670,6 +689,10 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2133401740103815236"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133476669021212902"
     }
    ]
   },
@@ -3309,25 +3332,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2133109013026050503"
-    }
-   ]
-  },
-  {
-   "id": "c16529",
-   "headline_nl": "Staatssecretaris start onderzoek naar risico's van AI-teddyberen voor kinderen",
-   "summary_nl": "Staatssecretaris Aerdts kondigt een onderzoek aan naar AI-teddyberen. Zij wil precies weten welke risico's kinderen lopen bij het gebruik van deze speelgoedbeertjes.",
-   "rubriek": "Tech",
-   "score": 4.95,
-   "verified_at": "2026-12-16T05:25:28.822992+00:00",
-   "posted_at": "2026-12-16T05:03:08+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133065365768847468"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133070014995378383"
     }
    ]
   }
