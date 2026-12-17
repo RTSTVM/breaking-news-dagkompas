@@ -46,6 +46,29 @@
      "posted_at": "2026-12-17T03:19:46+00:00"
     }
    ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c17625",
+   "headline_nl": "Werkloosheid stijgt tot hoogste niveau sinds voorjaar 2021",
+   "summary_nl": "De werkloosheid is opgelopen tot het hoogste niveau sinds het voorjaar van 2021. Dat laat de nieuwste cijfers zien.",
+   "rubriek": "Economie",
+   "score": 6.15,
+   "chosen_at": "2026-12-17T09:02:33.486737+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133457959778750794",
+     "posted_at": "2026-12-17T07:03:10+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133458895720923155",
+     "posted_at": "2026-12-17T07:06:53+00:00"
+    }
+   ]
   }
  ]
 }
