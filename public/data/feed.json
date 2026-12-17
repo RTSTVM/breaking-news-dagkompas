@@ -1,10 +1,29 @@
 {
- "generated": "2026-12-17T15:10:05.985462+00:00",
+ "generated": "2026-12-17T15:20:54.519144+00:00",
  "news": [
   {
+   "id": "c18006",
+   "headline_nl": "Twee verdachten van 17 jaar opgepakt na dodelijke steekpartij op mbo-school in Dordrecht",
+   "summary_nl": "Na een dodelijke steekpartij op een mbo-school in Dordrecht zijn twee verdachten van 17 jaar opgepakt. Minderjarigen kunnen volgens de Nederlandse wet maximaal twee jaar gevangenisstraf krijgen, wat een maatschappelijke discussie over de strafmaat oproept.",
+   "rubriek": "Binnenland",
+   "score": 4.75,
+   "verified_at": "2026-12-17T15:20:54.519144+00:00",
+   "posted_at": "2026-12-17T14:52:44+00:00",
+   "sources": [
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2133576130368090383"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133582659615924299"
+    }
+   ]
+  },
+  {
    "id": "c18002",
-   "headline_nl": "WK darts: Van Duijvenbode speelt eerste ronde tegen debutant Van Staden",
-   "summary_nl": "Dirk van Duijvenbode begint aan zijn eerste ronde op het WK darts tegen de Zuid-Afrikaanse debutant Rudie van Staden. Stef Kosters verloor eerder zijn partij van Suljovic.",
+   "headline_nl": "WK darts: Van Duijvenbode en Van Staden gelijk in eerste ronde",
+   "summary_nl": "In de eerste ronde van het WK darts heeft debutant Rudie van Staden de stand gelijkgetrokken tegen Dirk van Duijvenbode. Van Duijvenbode miste zeven setdarts.",
    "rubriek": "Sport",
    "score": 4.85,
    "verified_at": "2026-12-17T14:43:57.108890+00:00",
@@ -17,6 +36,52 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2133572117903908970"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2133579442156937462"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2133582436231516520"
+    }
+   ]
+  },
+  {
+   "id": "c17985",
+   "headline_nl": "Nederlandse varkenshouders lijden zwaar verlies; ook melkvee- en fruitinkomens dalen",
+   "summary_nl": "Nederlandse varkenshouders kampen dit jaar met forse verliezen. Ook het inkomen van melkveehouders daalt en dat van fruittelers keldert.",
+   "rubriek": "Economie",
+   "score": 4.15,
+   "verified_at": "2026-12-17T15:15:23.987508+00:00",
+   "posted_at": "2026-12-17T14:27:40+00:00",
+   "sources": [
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2133569825461178452"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133580106924732731"
+    }
+   ]
+  },
+  {
+   "id": "c17977",
+   "headline_nl": "ADO-technisch directeur Mark Wotte stapt terug vanwege Parkinson",
+   "summary_nl": "ADO Den Haag meldt dat Mark Wotte, die de ziekte van Parkinson heeft, een stap terugdoet als technisch directeur. Steven Gunn neemt de taken van hem over, terwijl Wotte technisch adviseur wordt.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-17T15:15:23.987508+00:00",
+   "posted_at": "2026-12-17T14:18:18+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133567468702490697"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133580112108949557"
     }
    ]
   },
@@ -885,6 +950,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133549594604695587"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133582656998666616"
     }
    ]
   },
@@ -2053,8 +2122,8 @@
   },
   {
    "id": "c17315",
-   "headline_nl": "Lutnick: deel van Nvidia-chips van Megaspeed is naar China omgeleid",
-   "summary_nl": "Handelsminister Lutnick heeft tegenover senator Crapo gezegd dat een deel van de Nvidia-chips die Megaspeed kocht naar China is omgeleid. Hij verwacht dat Alice Huang en Kang Wei binnenkort worden aangeklaagd.",
+   "headline_nl": "Lutnick verwacht snel aanklacht tegen Alice Huang in Nvidia-chipzaak",
+   "summary_nl": "Handelsminister Lutnick verwacht dat voormalig Megaspeed-topvrouw Alice Huang heel snel wordt aangeklaagd. Zij speelde een centrale rol in het Nvidia-schandaal rond chips die naar China zijn omgeleid.",
    "rubriek": "Tech",
    "score": 5.55,
    "verified_at": "2026-12-16T20:54:15.072139+00:00",
@@ -3275,75 +3344,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133205486606434413"
-    }
-   ]
-  },
-  {
-   "id": "c16929",
-   "headline_nl": "BBC-witboek: hoofdkantoor verlaat Londen, huishoudheffing levert weinig op",
-   "summary_nl": "Het witboek over de toekomst van de BBC laat zien dat de huishoudheffing weinig extra oplevert. Ook moet het hoofdkantoor uit Londen verhuizen en wordt iPlayer getransformeerd.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-16T14:39:40.727490+00:00",
-   "posted_at": "2026-12-16T13:28:07+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133192447929053230"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133209870862008677"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133230410490360212"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133245893927444717"
-    }
-   ]
-  },
-  {
-   "id": "c16921",
-   "headline_nl": "Zuid-Amerika kan in 2030 mogelijk acht van de tien landen naar het WK sturen",
-   "summary_nl": "Voetbal International meldt dat Zuid-Amerika bij het WK van 2030 mogelijk acht van de tien plaatsen krijgt. Het gaat om een mogelijke verdeling, nog geen besluit.",
-   "rubriek": "Sport",
-   "score": 2.55,
-   "verified_at": "2026-12-16T16:03:48.674098+00:00",
-   "posted_at": "2026-12-16T13:26:16+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133191983401189712"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/SkySportsNews/status/2133230093908472024"
-    }
-   ]
-  },
-  {
-   "id": "c16920",
-   "headline_nl": "Erasmusschutter Fouad L. in hoger beroep veroordeeld tot 30 jaar cel en tbs",
-   "summary_nl": "Het hof heeft Fouad L., die een Erasmusschutter doodde, in hoger beroep veroordeeld tot 30 jaar cel met tbs. Het vonnis is vandaag bekendgemaakt door NRC.",
-   "rubriek": "Binnenland",
-   "score": 5.95,
-   "verified_at": "2026-12-16T14:17:41.407878+00:00",
-   "posted_at": "2026-12-16T13:21:08+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133190692033695767"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133201620024365140"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133201604257972622"
     }
    ]
   }
