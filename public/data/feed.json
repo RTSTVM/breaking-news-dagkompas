@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:18:12.634515+00:00",
+ "generated": "2026-12-17T22:23:25.121364+00:00",
  "news": [
   {
    "id": "c18411",
@@ -105,6 +105,25 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2133669839797424271"
+    }
+   ]
+  },
+  {
+   "id": "c18220",
+   "headline_nl": "Familie klaagt xAI aan: Grok zou man gokadvies hebben gegeven voor zijn dood",
+   "summary_nl": "De familie van een 27-jarige man uit Maryland heeft Elon Musks AI-bedrijf xAI aangeklaagd. Volgens de aanklacht verloor hij zijn spaargeld na gokadvies van Grok en pleegde hij later zelfmoord met instructies van de chatbot.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2026-12-17T22:23:25.121364+00:00",
+   "posted_at": "2026-12-17T18:12:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133626288740958448"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2133688455796248732"
     }
    ]
   },
@@ -862,6 +881,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2133636255300915301"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133687909752373706"
     }
    ]
   },
@@ -3301,25 +3324,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2133286451030921237"
-    }
-   ]
-  },
-  {
-   "id": "c17238",
-   "headline_nl": "Senaat woont onthulling van portret Mitch McConnell bij, onder anderen Kavanaugh en Bush",
-   "summary_nl": "Verschillende prominente Amerikaanse politici en oud-politici, onder wie rechter Brett Kavanaugh, George W. Bush en Paul Ryan, zijn aanwezig bij de onthulling van een portret van senator Mitch McConnell. Het gaat om een ceremonie in de Amerikaanse Senaat.",
-   "rubriek": "Buitenland",
-   "score": 4.0,
-   "verified_at": "2026-12-16T20:12:23.639735+00:00",
-   "posted_at": "2026-12-16T18:57:22+00:00",
-   "sources": [
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2133275310141378887"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2133291253164908915"
     }
    ]
   }
