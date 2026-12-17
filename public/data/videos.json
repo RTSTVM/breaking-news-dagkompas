@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-17T03:49:31.783858+00:00",
+ "generated": "2026-12-17T09:12:18.538234+00:00",
  "videos": [
+  {
+   "date": "2026-12-17",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c17625",
+   "headline_nl": "Werkloosheid stijgt tot hoogste niveau sinds voorjaar 2021",
+   "rubriek": "Economie",
+   "duration_s": 30,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_3_091211.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_3_091211.jpg",
+   "produced_at": "2026-12-17T09:12:18.538081+00:00"
+  },
   {
    "date": "2026-12-17",
    "position": 2,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_3_130823.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_3_130823.jpg",
    "produced_at": "2026-12-07T13:08:30.189897+00:00"
-  },
-  {
-   "date": "2026-12-07",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c9035",
-   "headline_nl": "Tesla en SpaceX stoppen onderhandelingen over fusie",
-   "rubriek": "Economie",
-   "duration_s": 33,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_2_122847.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_2_122847.jpg",
-   "produced_at": "2026-12-07T12:28:52.882755+00:00"
   }
  ],
  "show": {

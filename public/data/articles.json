@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:11:45.446019+00:00",
+ "generated": "2026-12-17T09:16:54.247852+00:00",
  "articles": [
   {
    "id": "c17697",
@@ -121,7 +121,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_3_091211.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_3_091211.jpg",
+    "duration_s": 30
+   },
    "version": 2,
    "written_at": "2026-12-17T07:39:33.477579+00:00"
   },
@@ -532,6 +536,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T08:08:16.892863+00:00"
+  },
+  {
+   "id": "c17484",
+   "headline": "Opnieuw explosie in Schiedam; agenten inspecteren schade",
+   "rubriek": "Binnenland",
+   "lead": "In Schiedam is binnen korte tijd opnieuw een explosie gemeld. Agenten inspecteren de schade, nadat eerder al een explosie plaatsvond aan de Broersvest.",
+   "body": "Aan de Broersvest in Schiedam vond een explosie plaats. Brandweer en politie gingen ter plaatse en doen onderzoek.\n\nDaarna volgde een tweede explosie in de stad, kort na de eerste. Op beelden is te zien dat agenten de schade bekijken.",
+   "published_at": "2026-12-17T02:27:47+00:00",
+   "sources": [
+    {
+     "name": "Politie Eenheid Rotterdam",
+     "url": "https://x.com/POL_Rotterdam/status/2133388657658671476"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133487808928977402"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17484.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/333301/video/agenten-inspecteren-schade-na-tweede-explosie-in-korte-tijd-in-schiedam.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-17T09:16:54.233038+00:00"
   },
   {
    "id": "c17473",
@@ -17486,34 +17518,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-12T13:51:04.218050+00:00"
-  },
-  {
-   "id": "c13726",
-   "headline": "Yann Bisseck betrokken bij auto-ongeluk in Milaan",
-   "rubriek": "Sport",
-   "lead": "Inter-verdediger Yann Bisseck is in de nacht van vrijdag op zaterdag betrokken geraakt bij een auto-ongeluk in Milaan. Het ongeluk gebeurde rond vier uur 's nachts.",
-   "body": "Volgens Italiaanse media verloor de Duitser, die eerder voor Roda JC speelde, de controle over zijn auto door een te hoge snelheid. Hij raakte van de weg en reed een lantaarnpaal omver. Hulpdiensten kwamen ter plaatse.\n\nHet zou gaan om een Lamborghini met een waarde van ongeveer drie ton.\n\nOf Bisseck zondag speelt in het competitieduel met Torino, is onzeker. Trainer Cristian Chivu wacht af hoe de verdediger er na het ongeluk voor staat. Bisseck maakte naar verwachting deel uit van de Inter-achterhoede.",
-   "published_at": "2026-12-12T10:26:40+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131697236950106395"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2131711754228879774"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c13726.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/inter-verdediger-bisseck-betrokken-bij-auto-ongeluk-met-lamborghini",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-12T11:48:33.457794+00:00"
   }
  ]
 }
