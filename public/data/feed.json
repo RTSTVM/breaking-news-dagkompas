@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:08:32.409952+00:00",
+ "generated": "2026-12-17T01:13:33.462381+00:00",
  "news": [
   {
    "id": "c17407",
@@ -74,6 +74,29 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2133342773168230458"
+    }
+   ]
+  },
+  {
+   "id": "c17372",
+   "headline_nl": "Argentinië schrapt voorverkiezingen voor de verkiezingen van 2027",
+   "summary_nl": "De Argentijnse regering heeft de voorverkiezingen voor 2027 geannuleerd, meldt de Financial Times. De FT ziet dit als een steun voor president Milei.",
+   "rubriek": "Buitenland",
+   "score": 5.95,
+   "verified_at": "2026-12-17T01:13:33.462381+00:00",
+   "posted_at": "2026-12-16T22:14:42+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133324967089410496"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133363689713484114"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133367833874600388"
     }
    ]
   },
@@ -3317,29 +3340,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2133131191825903950"
-    }
-   ]
-  },
-  {
-   "id": "c16413",
-   "headline_nl": "Timothy Busfield opnieuw aangeklaagd wegens kindermisbruik na geseponeerde zaak",
-   "summary_nl": "Tegen acteur Timothy Busfield zijn opnieuw aanklachten ingediend wegens seksueel misbruik van kinderen, nadat de eerdere zaak was geseponeerd. Het is nog onduidelijk hoe de rechtszaak verder verloopt.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.2,
-   "verified_at": "2026-12-16T00:36:13.588477+00:00",
-   "posted_at": "2026-12-16T00:23:21+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132994956566605865"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2132996175183913458"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133006376956023142"
     }
    ]
   }
