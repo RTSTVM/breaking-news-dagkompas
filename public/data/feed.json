@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T23:30:44.046883+00:00",
+ "generated": "2026-12-17T23:35:58.938674+00:00",
  "news": [
   {
    "id": "c18434",
@@ -182,6 +182,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2133653734702108972"
+    }
+   ]
+  },
+  {
+   "id": "c18309",
+   "headline_nl": "Premier De Wever: nieuwe verkiezingen in België mogelijk na regeringsval",
+   "summary_nl": "Na de val van de Belgische regering zegt premier De Wever voorzichtig dat nieuwe verkiezingen zich opdringen. Het politieke vervolg is nog onduidelijk.",
+   "rubriek": "Binnenland",
+   "score": 7.75,
+   "verified_at": "2026-12-17T23:35:58.938674+00:00",
+   "posted_at": "2026-12-17T19:36:10+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133647458781495387"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133707013896949902"
     }
    ]
   },
@@ -3305,33 +3324,6 @@
     {
      "name": "Maggie Haberman",
      "url": "https://x.com/maggieNYT/status/2133398370630734037"
-    }
-   ]
-  },
-  {
-   "id": "c17309",
-   "headline_nl": "Jimmy Kimmel Live blijft tot minstens mei 2028 bij ABC",
-   "summary_nl": "Disney heeft een deal met Jimmy Kimmel gesloten, waardoor zijn talkshow tot minstens mei 2028 op ABC blijft, een jaar langer dan eerder gepland. Dat meldt Bloomberg op basis van een bron die bekend is met de zaak.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.95,
-   "verified_at": "2026-12-16T20:48:50.646745+00:00",
-   "posted_at": "2026-12-16T20:30:10+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133298662268960782"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2133301172991897723"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133304627877560674"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2133303358702395698"
     }
    ]
   }
