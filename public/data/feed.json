@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:15:25.773025+00:00",
+ "generated": "2026-12-17T08:20:44.172581+00:00",
  "news": [
   {
    "id": "c17625",
@@ -284,6 +284,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133393009660006542"
+    }
+   ]
+  },
+  {
+   "id": "c17434",
+   "headline_nl": "Hooggerechtshof VS gaat staatsverbod op grote wapenmagazijnen beoordelen",
+   "summary_nl": "Het Amerikaanse Hooggerechtshof heeft besloten te onderzoeken of een staatsverbod op wapenmagazijnen met grote capaciteit toelaatbaar is. Het is nog onduidelijk wanneer de zaak wordt behandeld en wat de uitkomst wordt.",
+   "rubriek": "Buitenland",
+   "score": 5.3,
+   "verified_at": "2026-12-17T08:20:44.172581+00:00",
+   "posted_at": "2026-12-17T00:43:10+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133362332638028007"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133474535156457680"
     }
    ]
   },
@@ -3309,33 +3328,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133070014995378383"
-    }
-   ]
-  },
-  {
-   "id": "c16523",
-   "headline_nl": "Trump zegt tegen Xi dat VS bereid is meer chips aan China te leveren",
-   "summary_nl": "Volgens Xinhua zei Trump tijdens het diner in Miami tegen Xi dat de Verenigde Staten bereid zijn meer chips naar China te exporteren. Het bericht is niet door een onafhankelijke bron bevestigd.",
-   "rubriek": "Tech",
-   "score": 5.9,
-   "verified_at": "2026-12-16T06:32:55.494491+00:00",
-   "posted_at": "2026-12-16T04:47:28+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133072868992757865"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133086002046484598"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133103447993987490"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133153946449367179"
     }
    ]
   }
