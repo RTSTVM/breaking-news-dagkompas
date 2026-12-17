@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-17T18:10:45.500928+00:00",
+ "generated": "2026-12-17T18:16:10.794271+00:00",
  "news": [
+  {
+   "id": "c18211",
+   "headline_nl": "Anthropic voegt spraakfuncties en live vertaling toe aan Claude",
+   "summary_nl": "Anthropic heeft nieuwe spraakfuncties voor zijn AI-assistent Claude aangekondigd. Claude kan nu ook live een gesprek met een ander persoon vertalen.",
+   "rubriek": "Tech",
+   "score": 4.35,
+   "verified_at": "2026-12-17T18:16:10.794271+00:00",
+   "posted_at": "2026-12-17T18:05:42+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133624692497940972"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2133625545397076045"
+    }
+   ]
+  },
   {
    "id": "c18187",
    "headline_nl": "Excelsior '31 reageert razendsnel op NEC in KNVB-bekerduel",
@@ -3281,25 +3300,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133292337161781714"
-    }
-   ]
-  },
-  {
-   "id": "c17042",
-   "headline_nl": "Samsung verhoogt investering in Texas naar 133 miljard dollar en bouwt drie chipfabrieken",
-   "summary_nl": "Samsung verhoogt zijn investering in Texas naar 133 miljard dollar. Het bedrijf bouwt er drie extra chipfabrieken, wat de Amerikaanse chipproductie verder moet versterken.",
-   "rubriek": "Tech",
-   "score": 4.9,
-   "verified_at": "2026-12-16T19:56:48.115841+00:00",
-   "posted_at": "2026-12-16T15:22:37+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133221266773458964"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133288565073154364"
     }
    ]
   }

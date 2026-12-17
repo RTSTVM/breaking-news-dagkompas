@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-17T18:14:19.974819+00:00",
+ "generated": "2026-12-17T18:19:38.669524+00:00",
  "articles": [
+  {
+   "id": "c18211",
+   "headline": "Anthropic voegt spraakfuncties en live vertaling toe aan Claude",
+   "rubriek": "Tech",
+   "lead": "Anthropic geeft zijn AI-assistent Claude nieuwe spraakfuncties. Gebruikers kunnen taken uitbesteden via de stem, dicteren in bijna elke app en live een gesprek met iemand anders laten vertalen.",
+   "body": "Anthropic kondigde donderdag de uitbreiding aan. De spraakmodus van Claude diende tot nu toe vooral om te praten. Nu kunnen gebruikers de assistent ook opdrachten geven, bijvoorbeeld een presentatie bouwen, een spreadsheet bijwerken of een document schrijven. Ze kunnen gewoon doorpraten terwijl Claude aan het werk is.\n\nNieuw is ook Quick Write, een functie in bètaversie. Gebruikers klikken op de plek waar ze willen schrijven en houden een sneltoets ingedrukt. Daarna spreken ze hun tekst in, in vrijwel elke app of website op een computer. Je kunt ook een opdracht inspreken, zoals 'Zeg dat donderdag prima is, maar of we om 2 uur kunnen afspreken'. Claude maakt daar dan een antwoord van in een passende toon. Dat antwoord kun je laten aanpassen of inkorten.\n\nVolgens Anthropic maakt Claude voor deze functie geen schermafbeeldingen. De assistent vraagt toestemming als hij de tekst op het scherm moet zien, tenzij je dat voor een app of website altijd toestaat. Er wordt geen audio opgeslagen en de gegevens dienen niet om modellen te trainen.\n\nDe spraakmodus werkt nu in 50 talen, tegen 15 eerder. Dicteren kan in 60 talen. Met Live Translate houden twee mensen via een telefoon een gesprek en vertaalt Claude heen en weer. Dat werkt op Android en iOS en is in bèta beschikbaar voor Pro-, Max- en Ultra-abonnees.\n\nDe dicteerfunctie is er voor gratis gebruikers en voor Pro, Max en Ultra. Taken via spraak werken bij Pro, Max, Ultra en Team. Gebruikers met een Team- of Enterprise-abonnement hebben nog geen toegang tot Quick Write.\n\nDe aankondiging komt kort na Skydive van concurrent OpenAI, een interface waarmee je een computer met je stem bestuurt. OpenAI-president Greg Brockman zei in juli tegen verslaggevers dat spraak 'de interface van de toekomst' wordt. Ook Google en Meta brachten onlangs nieuwe spraakmodellen uit.",
+   "published_at": "2026-12-17T18:05:42+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133624692497940972"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2133625545397076045"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c18211.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html?taid=6b24247637a46f00014889ef&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-17T18:19:38.655693+00:00"
+  },
   {
    "id": "c18187",
    "headline": "Excelsior '31 reageert razendsnel op NEC in KNVB-bekerduel",
@@ -17408,38 +17436,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-13T13:31:13.697542+00:00"
-  },
-  {
-   "id": "c14222",
-   "headline": "Feyenoord speelt uit tegen FC Groningen; Hadj Moussa en Zechiël weer inzetbaar",
-   "rubriek": "Sport",
-   "lead": "Feyenoord-trainer Giovanni van Bronckhorst kan tegen FC Groningen weer beschikken over Anis Hadj Moussa en Gjivai Zechiël. Beiden staan in de basis, net als Gijs Smal, die voor het eerst dit seizoen start.",
-   "body": "Feyenoord wil in Groningen een negatieve reeks doorbreken. De Rotterdammers wonnen al tien duels op rij niet. Nooit eerder bleef de club elf wedstrijden zonder overwinning.\n\nHadj Moussa miste het laatste duel met Viking FK, maar is weer fit genoeg om te starten. Zechiël keerde al terug als invaller in het Champions League-duel en begint nu in de basis. Door zijn terugkeer kan Luciano Valente, die eerder voor FC Groningen speelde, weer op zijn plek als 'valse' linksbuiten.\n\nOok achterin schuift Van Bronckhorst. Thijs Kraaijeveld ontbreekt in de basis. De centrumverdediger maakte doordeweeks in de Champions League een slechte beurt tegen Viking FK. Net als in Noorwegen neemt Tsuyoshi Watanabe zijn plek in. Givairo Read en Mika Mármol blijven staan.\n\nSmal vervangt op links Javi López. De Nederlandse linksback miste de openingsfase van het seizoen met een enkelblessure. Vorige week tegen Willem II maakte hij al zijn rentree als invaller.\n\nFeyenoord begint met Kastenmeier; Read, Watanabe, Mármol, Smal; Vanhoutte, Targhalline, Zechiël; Hadj Moussa, Ferri en Valente. FC Groningen start met Vaessen; Schreuders, Blokzijl, Hateboer, Prins; Land, De Jonge; Ondrejka, Van Bergen, Clement en Willumsson.",
-   "published_at": "2026-12-13T12:20:03+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132090362541801620"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132088158212731167"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132100980921569424"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14222.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/vi-live-fc-groningen-tegen-feyenoord-in-de-eredivisie",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-13T13:31:21.587812+00:00"
   }
  ]
 }
