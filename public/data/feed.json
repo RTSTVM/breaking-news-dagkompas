@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T20:39:24.563948+00:00",
+ "generated": "2026-12-17T20:44:25.669499+00:00",
  "news": [
   {
    "id": "c18322",
@@ -1923,6 +1923,29 @@
    ]
   },
   {
+   "id": "c17563",
+   "headline_nl": "Bevolkingsgroei op zwakste niveau sinds minstens 1947",
+   "summary_nl": "De bevolkingsgroei is op het laagste niveau sinds minstens 1947. Bloomberg meldt het cijfer in een nieuwsoverzicht.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-17T20:44:25.669499+00:00",
+   "posted_at": "2026-12-17T05:21:01+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133432255980707945"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133587029560578235"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133661836071383544"
+    }
+   ]
+  },
+  {
    "id": "c17551",
    "headline_nl": "ExxonMobil en partners keuren LNG-project van 14 miljard dollar in Papoea-Nieuw-Guinea goed",
    "summary_nl": "ExxonMobil en zijn partners hebben na jaren van vertraging een LNG-project van 14 miljard dollar goedgekeurd. Het project moet de export naar Aziatische kopers vergroten.",
@@ -3297,33 +3320,6 @@
     {
      "name": "EU Council",
      "url": "https://x.com/EUCouncil/status/2133340884376674311"
-    }
-   ]
-  },
-  {
-   "id": "c17158",
-   "headline_nl": "Hon Hai ontslaat medewerkers van dochter na vermeende verkoop gestolen Nvidia-chips aan China",
-   "summary_nl": "Hon Hai heeft alle medewerkers ontslagen van een dochteronderneming die wordt gelinkt aan de vermeende verkoop van gestolen Nvidia-chips aan China. Het geval versterkt de zorgen over smokkel van krachtige AI-chips.",
-   "rubriek": "Tech",
-   "score": 5.15,
-   "verified_at": "2026-12-16T20:12:23.639735+00:00",
-   "posted_at": "2026-12-16T17:07:12+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133247585494188100"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2133291367011135809"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2133435123689312598"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133533422731534517"
     }
    ]
   }
