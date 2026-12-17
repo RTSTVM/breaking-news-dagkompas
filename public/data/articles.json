@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:00:04.805476+00:00",
+ "generated": "2026-12-17T11:05:14.754607+00:00",
  "articles": [
   {
    "id": "c17697",
@@ -64,6 +64,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T09:00:21.099161+00:00"
+  },
+  {
+   "id": "c17673",
+   "headline": "Kolonisten steken vrachtwagen in brand en proberen moskee te verbranden op Westoever",
+   "rubriek": "Buitenland",
+   "lead": "Israëlische kolonisten hebben in de nacht naar donderdag een vrachtwagen in brand gestoken in een Palestijns dorp op de Westoever. Ze probeerden ook een moskee in brand te steken.",
+   "body": "De daders lieten graffiti achter met het woord \"Revenge\" (wraak). Dat zeggen veiligheidsbronnen. Het gaat om een Palestijns dorp op de Westoever.\n\nDe brandstichting en de poging de moskee in brand te steken vonden plaats in de nacht naar donderdag. De meldingen komen uit berichtgeving over het voorval, waarbij veiligheidsbronnen de toedracht beschrijven.",
+   "published_at": "2026-12-17T08:07:27+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/TimesofIsrael/status/2133474137960292797"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2133515880059339256"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/11696057/pexels-photo-11696057.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Przemysław Cyruliński",
+    "credit_url": "https://www.pexels.com/@przemyslaw-cyrulinski-207740890",
+    "pexels_id": 11696057,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-17T11:05:14.739214+00:00"
   },
   {
    "id": "c17662",
@@ -17472,42 +17500,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-12T16:41:50.150076+00:00"
-  },
-  {
-   "id": "c13825",
-   "headline": "Kimi Antonelli ontvangt wereldkampioenstrofee op FIA Awards",
-   "rubriek": "Sport",
-   "lead": "Kimi Antonelli heeft tijdens de FIA Awards 2026 de trofee voor de wereldkampioen in de Formule 1 in ontvangst genomen. De Mercedes-coureur sloot daarmee zijn seizoen feestelijk af.",
-   "body": "Op het podium van de FIA Awards tilde Antonelli de trofee van het wereldkampioenschap voor coureurs omhoog. Het was het ceremoniële slot van een seizoen waarin hij de titel won.\n\nDe Formule 1 noemt het jaar van de Mercedes-rijder op zijn kanalen een geweldig seizoen. Antonelli kreeg de beker uitgereikt namens de FIA, de internationale autosportbond.\n\nOp het podium sprak hij de woorden: \"This is just the beginning.\" Daarmee liet hij weten dat hij zijn kampioenschap ziet als het begin van meer.",
-   "published_at": "2026-12-12T14:07:25+00:00",
-   "sources": [
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2131752789650895118"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2131761592874287377"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://x.com/F1/status/2131766775985664037"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2131776512106152386"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c13825.jpg",
-    "credit": "Formula 1",
-    "credit_url": "https://x.com/F1/status/2131761592874287377",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-12T16:10:43.818547+00:00"
   }
  ]
 }
