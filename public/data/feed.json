@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:14:00.800500+00:00",
+ "generated": "2026-12-17T16:19:25.611783+00:00",
  "news": [
   {
    "id": "c18023",
@@ -22,8 +22,8 @@
   },
   {
    "id": "c18006",
-   "headline_nl": "Twee verdachten van 17 jaar opgepakt na dodelijke steekpartij op mbo-school in Dordrecht",
-   "summary_nl": "Na een dodelijke steekpartij op een mbo-school in Dordrecht zijn twee verdachten van 17 jaar opgepakt. Minderjarigen kunnen volgens de Nederlandse wet maximaal twee jaar gevangenisstraf krijgen, wat een maatschappelijke discussie over de strafmaat oproept.",
+   "headline_nl": "Verdachte doodsteek Dordrecht langer vast; tweede 17-jarige verdachte weer vrij",
+   "summary_nl": "De 17-jarige verdachte van de dodelijke steekpartij op een mbo-school in Dordrecht blijft langer in voorarrest. De tweede verdachte, eveneens 17 jaar, is inmiddels weer vrij.",
    "rubriek": "Binnenland",
    "score": 4.75,
    "verified_at": "2026-12-17T15:20:54.519144+00:00",
@@ -40,6 +40,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133584797091893515"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133595360337572042"
     }
    ]
   },
@@ -162,6 +166,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133564003095814331"
+    }
+   ]
+  },
+  {
+   "id": "c17954",
+   "headline_nl": "NTSB: Learjet daalde voor crash in Florida met meer dan 50.000 voet per minuut",
+   "summary_nl": "Uit het voorlopige rapport van de NTSB blijkt dat het toestel vlak voor de crash in Greenacres met een zeer hoge daalsnelheid en een bankhoek van 60 graden naar beneden vloog. De piloten meldden eerder ijsvorming en matige turbulentie op 35.000 voet.",
+   "rubriek": "Buitenland",
+   "score": 5.45,
+   "verified_at": "2026-12-17T16:19:25.611783+00:00",
+   "posted_at": "2026-12-17T13:55:07+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133561632710127960"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/AirNavRadar/status/2133596181863248335"
     }
    ]
   },
@@ -3321,33 +3344,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/FabrizioRomano/status/2133204522344583503"
-    }
-   ]
-  },
-  {
-   "id": "c16963",
-   "headline_nl": "Electronic Arts gaat fuseren met Saudische Savvy Games tot groot gamingmerk",
-   "summary_nl": "Electronic Arts gaat samensmelten met Savvy Games, dat wordt gesteund door Saudi-Arabië, zo meldt The Hollywood Reporter. De fusie moet een groot gamingmerk opleveren.",
-   "rubriek": "Tech",
-   "score": 4.9,
-   "verified_at": "2026-12-16T14:39:40.727490+00:00",
-   "posted_at": "2026-12-16T14:12:34+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2133203636348166191"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133208465242042695"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2133209426937122952"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133228188775956948"
     }
    ]
   }
