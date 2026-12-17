@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:32:07.598969+00:00",
+ "generated": "2026-12-17T00:37:21.568225+00:00",
  "news": [
   {
    "id": "c17407",
@@ -17,6 +17,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2133351261529391409"
+    }
+   ]
+  },
+  {
+   "id": "c17398",
+   "headline_nl": "Filipijnse vicepresident Duterte staat aan eind van impeachmentproces",
+   "summary_nl": "Het impeachmentproces tegen vicepresident Sara Duterte van de Filipijnen loopt op zijn einde. Het is nog onduidelijk of zij haar ambt kan behouden.",
+   "rubriek": "Buitenland",
+   "score": 5.85,
+   "verified_at": "2026-12-17T00:37:21.568225+00:00",
+   "posted_at": "2026-12-16T23:04:12+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133337426273730983"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133359123416662406"
     }
    ]
   },
@@ -295,6 +314,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2133302719175688683"
+    },
+    {
+     "name": "Manu Raju",
+     "url": "https://x.com/mkraju/status/2133359215368638499"
     }
    ]
   },
@@ -3313,33 +3336,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133048251955700173"
-    }
-   ]
-  },
-  {
-   "id": "c16403",
-   "headline_nl": "Sony stelt Fred Astaire-biopic met Tom Holland uit naar najaar 2027",
-   "summary_nl": "Sony schuift de biopic over Fred Astaire met Tom Holland op naar het najaar van 2027, vanwege schemaconflicten bij het studio. Holland zou de film ook produceren en de dansnummers zelf uitvoeren.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-16T00:46:54.566824+00:00",
-   "posted_at": "2026-12-15T23:53:00+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132988205905645765"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132987317275218259"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2133000361421971610"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132999210429567198"
     }
    ]
   }
