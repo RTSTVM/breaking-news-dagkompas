@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-17T14:38:43.177151+00:00",
+ "generated": "2026-12-17T14:43:57.108890+00:00",
  "news": [
+  {
+   "id": "c18002",
+   "headline_nl": "WK darts: Van Duijvenbode speelt eerste ronde tegen debutant Van Staden",
+   "summary_nl": "Dirk van Duijvenbode begint aan zijn eerste ronde op het WK darts tegen de Zuid-Afrikaanse debutant Rudie van Staden. Stef Kosters verloor eerder zijn partij van Suljovic.",
+   "rubriek": "Sport",
+   "score": 4.85,
+   "verified_at": "2026-12-17T14:43:57.108890+00:00",
+   "posted_at": "2026-12-17T14:36:47+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2133573526577971359"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2133572117903908970"
+    }
+   ]
+  },
   {
    "id": "c17970",
    "headline_nl": "Alistair Overeem vecht op kerstavond in Dubai tegen Errol Zimmerman",
@@ -2034,8 +2053,8 @@
   },
   {
    "id": "c17315",
-   "headline_nl": "Lutnick onder vuur in hoorzitting; Alice Huang naar verwachting snel aangeklaagd",
-   "summary_nl": "Handelsminister Lutnick zegt te verwachten dat Alice Huang en haar man Kang Wei binnenkort worden aangeklaagd. Hij belooft ook zijn communicatie met Jensen Huang en Nvidia openbaar te maken, na aandringen van senator Tim Scott.",
+   "headline_nl": "Lutnick: Alice Huang en Kang Wei naar verwachting binnenkort aangeklaagd",
+   "summary_nl": "Handelsminister Lutnick verklaarde in de Senaat dat hij verwacht dat Alice Huang, de Megaspeed-manager in het Nvidia-schandaal, 'zeer binnenkort' wordt aangeklaagd. Ook Kang Wei, die als haar partner wordt beschreven, zou volgens hem worden aangeklaagd.",
    "rubriek": "Tech",
    "score": 5.55,
    "verified_at": "2026-12-16T20:54:15.072139+00:00",
@@ -3325,25 +3344,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133201604257972622"
-    }
-   ]
-  },
-  {
-   "id": "c16914",
-   "headline_nl": "Israël past beleid voor Palestijnse gevangenen 'zo snel mogelijk' aan, belooft Golan",
-   "summary_nl": "De Israëlische minister Golan kondigt aan dat het beleid voor Palestijnse gevangenen zo snel mogelijk wordt bijgesteld. Mensenrechtenschendingen zullen volgens hem worden aangepakt.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-16T21:25:38.410069+00:00",
-   "posted_at": "2026-12-16T13:20:34+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2133190549918388541"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2133309957651005613"
     }
    ]
   }
