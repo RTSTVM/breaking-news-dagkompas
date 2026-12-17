@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:40:03.664807+00:00",
+ "generated": "2026-12-17T13:45:20.188738+00:00",
  "news": [
   {
    "id": "c17912",
@@ -889,6 +889,29 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133501743929475447"
+    }
+   ]
+  },
+  {
+   "id": "c17586",
+   "headline_nl": "G20-top in Miami is afgelopen",
+   "summary_nl": "De G20-top in Miami is afgelopen, meldt de South China Morning Post. De top stond eerder vooral in het teken van de uitsluiting van Zuid-Afrika en de kritiek van Lula op Trump.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-17T13:45:20.188738+00:00",
+   "posted_at": "2026-12-17T05:54:01+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133440560094461997"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133451129656594766"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133556872313790671"
     }
    ]
   },
@@ -3313,25 +3336,6 @@
     {
      "name": "Daniel Benson",
      "url": "https://x.com/dnlbenson/status/2133189941694021900"
-    }
-   ]
-  },
-  {
-   "id": "c16885",
-   "headline_nl": "Israëlisch-opgerichte datasecurityfirma Cyera gewaardeerd op 20 miljard dollar",
-   "summary_nl": "Het Israëlisch opgerichte bedrijf Cyera, dat datasecurity levert, is na de laatste financieringsronde 20 miljard dollar waard. Het bedrijf behoort daarmee tot de waardevolste techstartups.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-12-16T19:25:22.849103+00:00",
-   "posted_at": "2026-12-16T12:53:11+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2133183658400084070"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2133280770483536302"
     }
    ]
   }

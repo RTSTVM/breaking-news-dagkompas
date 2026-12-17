@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:42:35.680262+00:00",
+ "generated": "2026-12-17T13:47:46.715855+00:00",
  "articles": [
   {
    "id": "c17912",
@@ -1188,6 +1188,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T10:03:46.880576+00:00"
+  },
+  {
+   "id": "c17586",
+   "headline": "G20-top in Miami is afgelopen",
+   "rubriek": "Buitenland",
+   "lead": "De G20-top in Miami is afgelopen. Gastheer Donald Trump wilde er zijn wereldwijde invloed tonen, maar de Braziliaanse president Lula kreeg er een podium om zijn macht in de Amerika's uit te dagen.",
+   "body": "Trump organiseerde de top om zijn internationale gewicht te laten zien. Volgens Bloomberg pakte dat anders uit. Lula gebruikte de bijeenkomst om de macht van de Amerikaanse president op het Amerikaanse continent ter discussie te stellen.\n\nOok over energie ging het gesprek hard. Enkele wereldleiders gingen in de besprekingen in tegen kritiek op schone energie. Brazilië betreurde dat het onderwerp klimaatverandering te weinig aandacht kreeg.\n\nEerder stond de top vooral in het teken van de uitsluiting van Zuid-Afrika en de kritiek van Lula op Trump.",
+   "published_at": "2026-12-17T05:54:01+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133440560094461997"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133451129656594766"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133556872313790671"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/6950018/pexels-photo-6950018.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Werner Pfennig",
+    "credit_url": "https://www.pexels.com/@werner-pfennig",
+    "pexels_id": 6950018,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-17T13:47:46.702271+00:00"
   },
   {
    "id": "c17583",
@@ -17440,42 +17472,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-13T03:23:02.288866+00:00"
-  },
-  {
-   "id": "c14004",
-   "headline": "Canada en India ondertekenen handelsdeal die 95 procent van tarieven verlaagt",
-   "rubriek": "Economie",
-   "lead": "Canada en India hebben een handelsakkoord ondertekend dat de tarieven op 95 procent van de goederen verlaagt of schrapt. De deal volgt op een ontmoeting tussen beide regeringsleiders in Ottawa.",
-   "body": "De Indiase premier Narendra Modi sprak zaterdag in Ottawa met zijn Canadese collega Mark Carney. Beide landen zetten daarna hun handtekening onder het akkoord. Volgens de twee leiders zijn de onderhandelingen over de handelsdeal afgerond.\n\nHet akkoord verlaagt of schrapt de importheffingen op 95 procent van de goederen.\n\nDe deal markeert een nieuwe fase in de relatie tussen Canada en India. De twee landen hadden jarenlang te maken met spanningen en een diplomatieke breuk. Met het akkoord zetten ze de betrekkingen opnieuw op een warmer spoor.",
-   "published_at": "2026-12-12T22:45:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2131883057514774746"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2131894392839458928"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2131894926564532597"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14004.jpg",
-    "credit": "AFP News Agency",
-    "credit_url": "https://x.com/AFP/status/2131894392839458928",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_1_092456.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_1_092456.jpg",
-    "duration_s": 34
-   },
-   "version": 2,
-   "written_at": "2026-12-12T23:49:41.215649+00:00"
   }
  ]
 }
