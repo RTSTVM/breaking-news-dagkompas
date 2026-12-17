@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:27:03.655790+00:00",
+ "generated": "2026-12-17T15:32:17.898369+00:00",
  "articles": [
   {
    "id": "c18006",
@@ -252,6 +252,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T13:20:45.482387+00:00"
+  },
+  {
+   "id": "c17890",
+   "headline": "EU keurt 22e sanctiepakket tegen Rusland goed",
+   "rubriek": "Buitenland",
+   "lead": "De Raad van de EU heeft het 22e sanctiepakket tegen Rusland formeel aangenomen. Brussel wil de druk op Moskou opvoeren om de oorlog in Oekraïne te beëindigen en serieuze vredesonderhandelingen af te dwingen.",
+   "body": "De EU noemt de oorlog tegen Oekraïne een brute agressieoorlog. Met het nieuwe pakket wil de Unie haar vastberadenheid onderstrepen. Rusland moet de oorlog stoppen en meewerken aan echte onderhandelingen over vrede.\n\nHet pakket heeft ook gevolgen voor de cryptosector. Cryptoplatform KuCoin bevestigt dat het pakket een transactieverbod voor het platform bevat. KuCoin Global, dat opereert onder de naam Peken Global Limited, heeft daarover een verklaring uitgegeven.\n\nKuCoin is het niet eens met het besluit. Het platform ontkent de beschuldiging dat het de EU-sancties tegen Rusland \"aanzienlijk heeft gefrustreerd\". Volgens het bedrijf is identiteitsverificatie (KYC) sinds 31 augustus 2023 verplicht voor alle gebruikers. Het zegt daarnaast uit eigen beweging stortingen en opnames te controleren aan de hand van de EU-sanctielijsten, met maandelijkse onafhankelijke tests.\n\nKuCoin kondigde op 29 oktober 2026 aan zich terug te trekken uit Rusland en Belarus. Het bedrijf zegt vier keer uitgebreid materiaal en bewijs te hebben ingediend. Volgens KuCoin kreeg het nooit de kans om zijn zaak toe te lichten en hoorde het ook niet welk bewijs er tegen het platform bestond.\n\nKuCoin wil de Raad van de EU vragen het besluit te heroverwegen. Ook gaat het bedrijf juridische mogelijkheden bekijken.",
+   "published_at": "2026-12-17T12:48:49+00:00",
+   "sources": [
+    {
+     "name": "EU Council",
+     "url": "https://x.com/EUCouncil/status/2133544946325914068"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2133583143471129016"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17890.png",
+    "credit": "Wu Blockchain (Colin Wu)",
+    "credit_url": "https://x.com/WuBlockchain/status/2133583143471129016",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-17T15:32:17.885027+00:00"
   },
   {
    "id": "c17888",
@@ -17436,34 +17464,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-13T17:54:40.466185+00:00"
-  },
-  {
-   "id": "c14092",
-   "headline": "Vermoedelijke sabotage op nieuwe treinverbinding naar Duitsland",
-   "rubriek": "Binnenland",
-   "lead": "Op de nieuwe treinverbinding tussen Coevorden en Duitsland is vermoedelijk gesaboteerd. Onbekende daders manipuleerden technische installaties langs het spoor, meldt de politie. Daardoor raakte het treinverkeer verstoord.",
-   "body": "Volgens de politie kwamen de daders tussen donderdag en zaterdag illegaal binnen in drie technische kasten langs het spoor. Daar zouden ze onder meer het radioverkeer hebben verstoord. Ook op locaties in Emlichheim en Neuenhaus sloegen ze toe.\n\nDe politie ziet aanwijzingen dat de daders doelgericht te werk gingen en technische kennis hadden.\n\nJoachim Berends, bestuurslid van vervoerder Bentheimer Eisenbahn, zegt dat wie dit doet verstand moet hebben van spoorbeveiliging. Ook moet die persoon een sleutel hebben van de huisjes waarin de apparatuur staat, aldus Berends.\n\nDe verbinding tussen Coevorden en Bad Bentheim werd vrijdag ingeluid. Zaterdag konden passagiers voor 1 euro een ritje maken. Zondag zou de reguliere dienstregeling beginnen. Een aantal ritten verliep zaterdag chaotisch: treinen liepen vertraging op en zaten overvol.",
-   "published_at": "2026-12-13T07:15:52+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132011606645105015"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132059307185205271"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14092.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/binnenland/6419709/sabotage-langs-spoor-van-nieuwe-treinverbinding-tussen-coevorden-en-duitsland.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-13T10:42:13.526684+00:00"
   }
  ]
 }
