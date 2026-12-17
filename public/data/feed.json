@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-17T17:50:07.350748+00:00",
+ "generated": "2026-12-17T17:55:15.736589+00:00",
  "news": [
+  {
+   "id": "c18187",
+   "headline_nl": "Excelsior '31 reageert razendsnel op NEC in KNVB-bekerduel",
+   "summary_nl": "In het bekerduel tussen Excelsior '31 en NEC reageerde de stuntploeg snel op een treffer van de Eredivisionist. NEC speelt zonder Tadic en Linssen, en het duel is nog gaande.",
+   "rubriek": "Sport",
+   "score": 3.85,
+   "verified_at": "2026-12-17T17:55:15.736589+00:00",
+   "posted_at": "2026-12-17T17:29:43+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133615637817708617"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133621096184271107"
+    }
+   ]
+  },
   {
    "id": "c18163",
    "headline_nl": "Sundance kiest 'Saturn Return' van Greg Kwedar als closingfilm 2027",
@@ -64,8 +83,8 @@
   },
   {
    "id": "c18112",
-   "headline_nl": "Republikeinse senator Tillis ziet inconsistenties in Lutnick-verklaringen en wil nieuw leiderschap",
-   "summary_nl": "Senator Thom Tillis zegt dat er 'inconsistenties' zitten in de verklaringen van handelsminister Lutnick en dat die niet volledig zijn geweest. Hij vindt dat het Handelsdepartement een nieuwe leiding nodig heeft.",
+   "headline_nl": "Tillis: Lutnick-verklaring wordt aangepast en er komen 30 extra vragen",
+   "summary_nl": "Senator Tillis zegt dat er een tijdlijn en ongeveer dertig aanvullende vragen komen, omdat delen van Lutnicks getuigenis niet kloppen en worden aangepast. Hij gelooft niet dat Lutnick volledige antwoorden geeft.",
    "rubriek": "Economie",
    "score": 4.6,
    "verified_at": "2026-12-17T16:56:37.802156+00:00",
@@ -3281,33 +3300,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133288565073154364"
-    }
-   ]
-  },
-  {
-   "id": "c17028",
-   "headline_nl": "Zelensky in Parijs: België en Canada sluiten zich aan bij anti-raketcoalitie Freyja",
-   "summary_nl": "Tijdens een bezoek aan Parijs kondigden Macron en Zelensky aan dat België en Canada toetreden tot de anti-ballistischeraketcoalitie Freyja. Zelensky meldde tevens dat de VS de levering van anti-raketinterceptors stopzetten.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-16T15:52:00.142512+00:00",
-   "posted_at": "2026-12-16T15:16:52+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2133225376369295850"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133219818434449688"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133221895432532429"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2133244334896038344"
     }
    ]
   }
