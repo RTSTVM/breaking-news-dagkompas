@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T17:13:07.416862+00:00",
+ "generated": "2026-12-17T17:18:30.864268+00:00",
  "news": [
   {
    "id": "c18163",
@@ -44,9 +44,28 @@
    ]
   },
   {
+   "id": "c18152",
+   "headline_nl": "Datalek: paspoortkopieën mogelijk in verkeerde handen",
+   "summary_nl": "Bij een datalek bij een website zijn mogelijk kopieën van paspoorten in verkeerde handen gekomen. Het onderzoek naar de omvang van het lek loopt nog.",
+   "rubriek": "Tech",
+   "score": 5.45,
+   "verified_at": "2026-12-17T17:18:30.864268+00:00",
+   "posted_at": "2026-12-17T16:54:15+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133606712112218490"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2133610892931772871"
+    }
+   ]
+  },
+  {
    "id": "c18112",
-   "headline_nl": "Lutnick onder vuur in Senaat; ook Republikein Banks is niet tevreden",
-   "summary_nl": "Handelsminister Lutnick kreeg in de Senaat kritiek van zowel Democraten als Republikeinen, waaronder senator Jim Banks, die zegt meer zorgen te hebben dan eerder. De discussie gaat over de Nvidia-chipzaak en de rol van Lutnick daarin.",
+   "headline_nl": "Republikeinse senator Tillis ziet inconsistenties in Lutnick-verklaringen en wil nieuw leiderschap",
+   "summary_nl": "Senator Thom Tillis zegt dat er 'inconsistenties' zitten in de verklaringen van handelsminister Lutnick en dat die niet volledig zijn geweest. Hij vindt dat het Handelsdepartement een nieuwe leiding nodig heeft.",
    "rubriek": "Economie",
    "score": 4.6,
    "verified_at": "2026-12-17T16:56:37.802156+00:00",
@@ -3305,33 +3324,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2133302555581055452"
-    }
-   ]
-  },
-  {
-   "id": "c17004",
-   "headline_nl": "Kevin Doets wint van Dawid Herberg en gaat door naar tweede ronde WK darts",
-   "summary_nl": "Kevin Doets heeft Dawid Herberg met 3-0 verslagen in de eerste ronde van het WK darts. Hij bereikt daarmee de tweede ronde, ook al was zijn dubbelspelprestatie matig.",
-   "rubriek": "Sport",
-   "score": 4.6,
-   "verified_at": "2026-12-16T15:05:55.984730+00:00",
-   "posted_at": "2026-12-16T14:52:21+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2133213648948478159"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133215963872940231"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2133217240891715919"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2133220882474492352"
     }
    ]
   }
