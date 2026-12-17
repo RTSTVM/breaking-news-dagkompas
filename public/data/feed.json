@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T17:18:30.864268+00:00",
+ "generated": "2026-12-17T17:23:53.991353+00:00",
  "news": [
   {
    "id": "c18163",
@@ -437,6 +437,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133552105474383967"
+    }
+   ]
+  },
+  {
+   "id": "c17903",
+   "headline_nl": "Kraken-moederbedrijf Payward lanceert xPO voor tokenisatie van privébedrijven",
+   "summary_nl": "Payward, het moederbedrijf van cryptobeurs Kraken, lanceert een platform waarmee privébedrijven geld kunnen ophalen via tokenisatie zonder naar de beurs te gaan. Drie bedrijven staan klaar voor emissies in januari, samen goed voor meer dan 1 miljard dollar.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-17T17:23:53.991353+00:00",
+   "posted_at": "2026-12-17T13:04:38+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2133548926846267764"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133612326355951677"
     }
    ]
   },
@@ -3297,33 +3316,6 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/BarakRavid/status/2133344179535421775"
-    }
-   ]
-  },
-  {
-   "id": "c17019",
-   "headline_nl": "Israël staakt artillerievuur in Syrië na dodelijke aanval op VN-vredeshandhavers",
-   "summary_nl": "Israël heeft het artillerievuur in Syrië stilgelegd nadat vier VN-vredeshandhavers zijn gedood. Het onderzoek naar de aanval loopt nog.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-16T19:09:23.575136+00:00",
-   "posted_at": "2026-12-16T15:04:02+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2133216589369528592"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2133276262491988444"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133289596846854503"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133302555581055452"
     }
    ]
   }
