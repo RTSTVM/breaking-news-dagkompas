@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:13:16.178258+00:00",
+ "generated": "2026-12-17T09:18:28.144229+00:00",
  "news": [
   {
    "id": "c17697",
@@ -220,6 +220,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133450721617989881"
+    }
+   ]
+  },
+  {
+   "id": "c17553",
+   "headline_nl": "Hackers bemachtigen gegevens van 14 miljoen mensen bij grote Australische retailer",
+   "summary_nl": "Binnen een week kregen hackers toegang tot gegevens van meer dan 14 miljoen mensen en verloor het grootste retailbedrijf van Australië miljarden aan beurswaarde. De cyberaanval wordt gezien als een waarschuwing voor andere landen.",
+   "rubriek": "Tech",
+   "score": 4.8,
+   "verified_at": "2026-12-17T09:18:28.144229+00:00",
+   "posted_at": "2026-12-17T05:00:07+00:00",
+   "sources": [
+    {
+     "name": "SBS News",
+     "url": "https://x.com/SBSNews/status/2133426995933466700"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133491216675172768"
     }
    ]
   },
@@ -3325,29 +3344,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133215958328127990"
-    }
-   ]
-  },
-  {
-   "id": "c16578",
-   "headline_nl": "Imane Khelif wint eerste profduel sinds Olympische Spelen van 2024",
-   "summary_nl": "De Algerijnse bokster Imane Khelif heeft haar eerste boksduel gewonnen sinds haar olympisch goud in 2024. Het is haar eerste profduel na de Spelen.",
-   "rubriek": "Sport",
-   "score": 5.0,
-   "verified_at": "2026-12-16T06:22:40.076817+00:00",
-   "posted_at": "2026-12-16T06:17:07+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133084348416958603"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133083984716234970"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2133096117529129171"
     }
    ]
   }
