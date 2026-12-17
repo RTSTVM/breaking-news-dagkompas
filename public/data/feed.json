@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:36:05.109207+00:00",
+ "generated": "2026-12-17T19:46:45.167558+00:00",
  "news": [
   {
    "id": "c18211",
@@ -22,8 +22,8 @@
   },
   {
    "id": "c18187",
-   "headline_nl": "Excelsior '31 reageert razendsnel op NEC in KNVB-bekerduel",
-   "summary_nl": "In het bekerduel tussen Excelsior '31 en NEC reageerde de stuntploeg snel op een treffer van de Eredivisionist. NEC speelt zonder Tadic en Linssen, en het duel is nog gaande.",
+   "headline_nl": "NEC plaatst zich na overwinning op Excelsior '31 voor KNVB-bekerachtste finale",
+   "summary_nl": "NEC heeft Excelsior '31 verslagen in de KNVB-beker en is door naar de achtste finale. Clement Bischoff maakte met een individuele actie het verschil; in de volgende ronde wacht SC Heerenveen.",
    "rubriek": "Sport",
    "score": 3.85,
    "verified_at": "2026-12-17T17:55:15.736589+00:00",
@@ -36,6 +36,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133621096184271107"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133647292993581139"
     }
    ]
   },
@@ -250,6 +254,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133593830314164713"
+    }
+   ]
+  },
+  {
+   "id": "c18021",
+   "headline_nl": "Jannik Sinner wint Fans' Favourite-award van ATP 2026",
+   "summary_nl": "Tennisser Jannik Sinner heeft de Fans' Favourite-award van de ATP voor 2026 gewonnen, gekozen door het publiek. De prijs werd bekendgemaakt tijdens de ATP Awards.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-17T19:41:25.272517+00:00",
+   "posted_at": "2026-12-17T15:02:46+00:00",
+   "sources": [
+    {
+     "name": "ATP Tour",
+     "url": "https://x.com/atptour/status/2133578655963976140"
+    },
+    {
+     "name": "ATP Tour",
+     "url": "https://x.com/atptour/status/2133586310627828117"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2133647562435707141"
     }
    ]
   },
@@ -793,6 +820,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133567430240645587"
+    }
+   ]
+  },
+  {
+   "id": "c17856",
+   "headline_nl": "Getafe-coach door eigen club gehaat vóór duel met Ajax",
+   "summary_nl": "Voor het Conference League-duel met Ajax is de coach van Getafe ook bij zijn eigen club omstreden. Het verhaal rond de trainer krijgt daarmee extra aandacht voor de ontmoeting in Amsterdam.",
+   "rubriek": "Sport",
+   "score": 3.8,
+   "verified_at": "2026-12-17T19:41:25.272517+00:00",
+   "posted_at": "2026-12-17T12:05:54+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133534146416795827"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133647571671306371"
     }
    ]
   },
@@ -3282,48 +3328,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133260935783440667"
-    }
-   ]
-  },
-  {
-   "id": "c17083",
-   "headline_nl": "Robinhood vraagt Amerikaanse banklicentie voor bewaring van crypto",
-   "summary_nl": "Robinhood heeft een nationale trustbanklicentie aangevraagd bij de Amerikaanse toezichthouder OCC. Die moet het bedrijf in staat stellen crypto-activa van klanten te bewaren.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-16T22:59:31.915177+00:00",
-   "posted_at": "2026-12-16T15:56:22+00:00",
-   "sources": [
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2133229756179009579"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133335119507156992"
-    }
-   ]
-  },
-  {
-   "id": "c17085",
-   "headline_nl": "FIFA reikt dit jaar geen vredesprijs uit; prijs wordt opnieuw ontworpen",
-   "summary_nl": "De FIFA-Raad besloot de vredesprijs dit jaar niet uit te reiken en de prijs te herzien, een jaar na de omstreden toekenning aan Trump. Er komt een nieuw voorstel met duidelijke criteria die sportieve impact belonen.",
-   "rubriek": "Sport",
-   "score": 2.55,
-   "verified_at": "2026-12-16T16:46:22.319477+00:00",
-   "posted_at": "2026-12-16T15:55:34+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133229555863470476"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2133240524610093143"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2133287294354559281"
     }
    ]
   }
