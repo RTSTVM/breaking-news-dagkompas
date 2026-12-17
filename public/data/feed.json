@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-17T00:01:22.881565+00:00",
+ "generated": "2026-12-17T00:06:30.907273+00:00",
  "news": [
+  {
+   "id": "c17407",
+   "headline_nl": "Amerikaanse Senaat keurt verbod op Chinese auto's tot minstens 2042 goed",
+   "summary_nl": "De Amerikaanse Senaat heeft een verbod goedgekeurd op Chinese auto's in de Verenigde Staten, dat tot minstens 2042 moet gelden. Het besluit raakt vooral Chinese autofabrikanten die de Amerikaanse markt willen betreden.",
+   "rubriek": "Economie",
+   "score": 5.95,
+   "verified_at": "2026-12-17T00:06:30.907273+00:00",
+   "posted_at": "2026-12-16T23:36:19+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133345507892429168"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133351261529391409"
+    }
+   ]
+  },
   {
    "id": "c17383",
    "headline_nl": "Argentijnse economie in technische recessie in derde kwartaal, tegenslag voor Milei",
@@ -1934,6 +1953,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133182889202217305"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133352233894895707"
     }
    ]
   },
@@ -3317,25 +3340,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2132999210429567198"
-    }
-   ]
-  },
-  {
-   "id": "c16392",
-   "headline_nl": "Lula overweegt bezoek aan China na gesprekken met Xi in Miami",
-   "summary_nl": "De Braziliaanse president Lula laat doorschemeren dat hij China wil bezoeken, samen met zakenleiders. Het idee kwam naar voren na zijn gesprek met de Chinese president Xi op de G20-top in Miami.",
-   "rubriek": "Buitenland",
-   "score": 4.95,
-   "verified_at": "2026-12-16T01:28:11.908029+00:00",
-   "posted_at": "2026-12-15T23:41:58+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132984543632335199"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133010501118386276"
     }
    ]
   }
