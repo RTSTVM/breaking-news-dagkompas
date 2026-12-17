@@ -1,6 +1,63 @@
 {
- "generated": "2026-12-17T16:51:16.583154+00:00",
+ "generated": "2026-12-17T16:56:37.802156+00:00",
  "news": [
+  {
+   "id": "c18112",
+   "headline_nl": "Lutnick onder vuur in Senaat; ook Republikein Banks is niet tevreden",
+   "summary_nl": "Handelsminister Lutnick kreeg in de Senaat kritiek van zowel Democraten als Republikeinen, waaronder senator Jim Banks, die zegt meer zorgen te hebben dan eerder. De discussie gaat over de Nvidia-chipzaak en de rol van Lutnick daarin.",
+   "rubriek": "Economie",
+   "score": 4.6,
+   "verified_at": "2026-12-17T16:56:37.802156+00:00",
+   "posted_at": "2026-12-17T16:31:54+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133601090213937510"
+    },
+    {
+     "name": "Manu Raju",
+     "url": "https://x.com/mkraju/status/2133605799310336321"
+    }
+   ]
+  },
+  {
+   "id": "c18107",
+   "headline_nl": "Lutnick en Bessent botsen over blacklisting Megaspeed na Nvidia-chipsmokkel",
+   "summary_nl": "Handelsminister Lutnick zegt dat Bessent ten onrechte naar zijn departement wijst omdat Megaspeed niet op een zwarte lijst is gezet. Het bedrijf zou geavanceerde Nvidia-chips illegaal naar China hebben gesmokkeld.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-17T16:56:37.802156+00:00",
+   "posted_at": "2026-12-17T16:27:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133599862524424522"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133606005225214112"
+    }
+   ]
+  },
+  {
+   "id": "c18064",
+   "headline_nl": "Schwab verwacht Thinkorswim donderdag weer online na storing van ruim 24 uur",
+   "summary_nl": "Charles Schwab verwacht het handelsplatform Thinkorswim als vroegst donderdag weer volledig te herstellen. De storing duurt inmiddels meer dan 24 uur en werd veroorzaakt door verdachte activiteit tijdens een beveiligingsonderzoek.",
+   "rubriek": "Tech",
+   "score": 4.6,
+   "verified_at": "2026-12-17T16:56:37.802156+00:00",
+   "posted_at": "2026-12-17T15:45:20+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133589371207012411"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133605147745858008"
+    }
+   ]
+  },
   {
    "id": "c18023",
    "headline_nl": "Ambtenaar krijgt negen jaar cel voor delen van gegevens uit gemeentesystemen",
@@ -2279,8 +2336,8 @@
   },
   {
    "id": "c17315",
-   "headline_nl": "Lutnick verwacht snel aanklacht tegen Alice Huang in Nvidia-chipzaak",
-   "summary_nl": "Handelsminister Lutnick verwacht dat voormalig Megaspeed-topvrouw Alice Huang heel snel wordt aangeklaagd. Zij speelde een centrale rol in het Nvidia-schandaal rond chips die naar China zijn omgeleid.",
+   "headline_nl": "Lutnick: Nvidia-topman Jensen Huang hoeft volgens hem niet te worden aangeklaagd",
+   "summary_nl": "Handelsminister Lutnick zegt in de Senaat dat Nvidia-topman Jensen Huang volgens hem niet aangeklaagd moet worden in de chipzaak. Eerder verwachtte hij snel een aanklacht tegen Alice Huang.",
    "rubriek": "Tech",
    "score": 5.55,
    "verified_at": "2026-12-16T20:54:15.072139+00:00",
@@ -3267,79 +3324,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2133241995988467981"
-    }
-   ]
-  },
-  {
-   "id": "c16976",
-   "headline_nl": "Kleinzoon van Holocaustoverlevende blijft weg van Auschwitz-herdenking vanwege Le Pen",
-   "summary_nl": "De kleinzoon van een Holocaustoverlevende komt niet naar de herdenking in Auschwitz, omdat de partij van Marine Le Pen daar aanwezig is. Rassemblement National heeft een oproep om het eerbetoon te mijden genegeerd.",
-   "rubriek": "Buitenland",
-   "score": 4.8,
-   "verified_at": "2026-12-16T23:20:06.226429+00:00",
-   "posted_at": "2026-12-16T14:24:31+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2133206643500339644"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2133340171181408339"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133503586701115596"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2133559106556272665"
-    }
-   ]
-  },
-  {
-   "id": "c16979",
-   "headline_nl": "Apple sluit deal van 8,5 miljard dollar met Micron voor geheugenchips",
-   "summary_nl": "Apple heeft een overeenkomst van 8,5 miljard dollar gesloten met chipfabrikant Micron voor geheugen. De deal past in de strijd om voldoende geheugenchips voor AI-toepassingen.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-16T15:52:00.142512+00:00",
-   "posted_at": "2026-12-16T14:24:20+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133206598415679889"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133209525612159048"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2133218766129373514"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133263427971735931"
-    }
-   ]
-  },
-  {
-   "id": "c16968",
-   "headline_nl": "Amerikaanse industriële productie daalt 0,1% in november",
-   "summary_nl": "De industriële productie in de Verenigde Staten is in november met 0,1 procent gedaald. De productie in de industrie daalde met 0,2 procent en de bezettingsgraad kwam uit op 76,7 procent.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-16T18:27:23.355998+00:00",
-   "posted_at": "2026-12-16T14:18:04+00:00",
-   "sources": [
-    {
-     "name": "Federal Reserve",
-     "url": "https://x.com/federalreserve/status/2133205021260956149"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133265948022862233"
     }
    ]
   }
