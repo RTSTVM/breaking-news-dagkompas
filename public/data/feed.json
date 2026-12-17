@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T20:28:59.734323+00:00",
+ "generated": "2026-12-17T20:34:10.295725+00:00",
  "news": [
   {
    "id": "c18322",
@@ -40,6 +40,25 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/TechCrunch/status/2133625545397076045"
+    }
+   ]
+  },
+  {
+   "id": "c18201",
+   "headline_nl": "IKEA plant ruim 200 kleinere winkels in twee jaar, vooral in Europa",
+   "summary_nl": "IKEA wil de komende twee jaar meer dan 200 kleinere winkels openen, met een sterke focus op Europa. De uitbreiding van 1,2 miljard euro zou tot 9.000 banen kunnen opleveren.",
+   "rubriek": "Economie",
+   "score": 5.3,
+   "verified_at": "2026-12-17T20:34:10.295725+00:00",
+   "posted_at": "2026-12-17T17:58:33+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133622893032472950"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133661032220401715"
     }
    ]
   },
@@ -3305,33 +3324,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133533422731534517"
-    }
-   ]
-  },
-  {
-   "id": "c17126",
-   "headline_nl": "Imperial wijst derde bod van Altria en Japan Tobacco af",
-   "summary_nl": "Imperial Brands heeft een derde overnamebod van Altria en Japan Tobacco afgewezen. Het concern vindt het bod te laag.",
-   "rubriek": "Economie",
-   "score": 4.9,
-   "verified_at": "2026-12-16T20:54:15.072139+00:00",
-   "posted_at": "2026-12-16T16:51:50+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133243715447570862"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133302418288828743"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133465980395282557"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133496432413831542"
     }
    ]
   }
