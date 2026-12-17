@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:46:45.167558+00:00",
+ "generated": "2026-12-17T19:51:56.832681+00:00",
  "news": [
   {
    "id": "c18211",
@@ -143,6 +143,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133633836458127612"
+    }
+   ]
+  },
+  {
+   "id": "c18120",
+   "headline_nl": "Liberman ordert ontruiming illegale nederzettingen na geweld van kolonisten",
+   "summary_nl": "Israëlisch defensieminister Liberman heeft met veiligheidsdiensten en justitie bijeengezeten over geweld van kolonisten op de Westoever. Hij gaf opdracht illegale buitenposten te ontruimen en administratieve detentiebevelen tegen Joodse terreurverdachten voor te bereiden.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-17T19:51:56.832681+00:00",
+   "posted_at": "2026-12-17T16:34:54+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2133601845050294495"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2133649699320049780"
     }
    ]
   },
@@ -2708,8 +2727,8 @@
   },
   {
    "id": "c17315",
-   "headline_nl": "Lutnick open voor onderzoek naar Huang na Megaspeed-chipsmokkel",
-   "summary_nl": "Handelsminister Lutnick staat tijdens een verhoor in de Senaat open voor een onderzoek naar de rol van Nvidia-topman Jensen Huang in het Megaspeed-schandaal. Hij noemt het opmerkelijk dat de machtige topman betrokken is bij de CEO van een bedrijf dat illegaal chips smokkelt.",
+   "headline_nl": "Lutnick: Nvidia-topman Huang moet niet vervolgd worden en is geen veiligheidsrisico",
+   "summary_nl": "De Amerikaanse handelsminister Lutnick zegt dat Nvidia-topman Jensen Huang niet vervolgd moet worden en geen bedreiging vormt voor de nationale veiligheid. Eerder zei hij nog open te staan voor een onderzoek naar Huang na de Megaspeed-chipsmokkel.",
    "rubriek": "Tech",
    "score": 5.55,
    "verified_at": "2026-12-16T20:54:15.072139+00:00",
@@ -3309,25 +3328,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133236994721378734"
-    }
-   ]
-  },
-  {
-   "id": "c17079",
-   "headline_nl": "Griepgolf komt deze winter vroeg: relatief veel mensen met klachten",
-   "summary_nl": "Er worden deze winter al vroeg relatief veel mensen met griepklachten gemeld. Het RIVM en huisartsen zien een vroeger seizoen dan gebruikelijk.",
-   "rubriek": "Binnenland",
-   "score": 5.15,
-   "verified_at": "2026-12-16T18:06:20.978056+00:00",
-   "posted_at": "2026-12-16T15:58:58+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133230414101717196"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133260935783440667"
     }
    ]
   }
