@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:17:03.305374+00:00",
+ "generated": "2026-12-17T14:22:33.526749+00:00",
  "news": [
   {
    "id": "c17960",
@@ -277,6 +277,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2133555390168093095"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2133566653409452330"
     }
    ]
   },
@@ -644,6 +648,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133492500228710570"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133566382025367622"
     }
    ]
   },
@@ -1004,6 +1012,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2133544011914789115"
+    }
+   ]
+  },
+  {
+   "id": "c17577",
+   "headline_nl": "Optimum vraagt faillissementsbescherming aan via Chapter 11",
+   "summary_nl": "Het kabelbedrijf Optimum, onder controle van Patrick Drahi, is naar Chapter 11 gestapt. Met de bescherming tegen schuldeisers wordt geprobeerd de schuldherstructurering van ruim 25 miljard dollar door te voeren.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-17T14:22:33.526749+00:00",
+   "posted_at": "2026-12-17T05:38:00+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133436527623475590"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2133566258914427059"
     }
    ]
   },
@@ -1386,6 +1413,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133487807268004331"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2133566609939894433"
     }
    ]
   },
@@ -3313,25 +3344,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2133268282656563251"
-    }
-   ]
-  },
-  {
-   "id": "c16901",
-   "headline_nl": "Micky Adriaansens wint verkiezing en wordt VVD-lijsttrekker in de Eerste Kamer",
-   "summary_nl": "Micky Adriaansens heeft de spannende verkiezing gewonnen en wordt daarmee lijsttrekker van de VVD in de Eerste Kamer. Zij volgt daarmee een nieuwe leidende rol binnen de partij in de senaat.",
-   "rubriek": "Binnenland",
-   "score": 5.8,
-   "verified_at": "2026-12-16T13:57:05.906969+00:00",
-   "posted_at": "2026-12-16T13:01:25+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133185730159468893"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133198272474812616"
     }
    ]
   }
