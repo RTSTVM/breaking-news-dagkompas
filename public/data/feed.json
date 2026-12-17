@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T20:49:36.127670+00:00",
+ "generated": "2026-12-17T20:54:46.802888+00:00",
  "news": [
   {
    "id": "c18322",
@@ -82,6 +82,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2133647292993581139"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133665950691954788"
     }
    ]
   },
@@ -338,6 +342,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133605147745858008"
+    }
+   ]
+  },
+  {
+   "id": "c18051",
+   "headline_nl": "Franse Assemblee keurt unaniem wetswijziging goed na EHRM-uitspraak tegen Frankrijk",
+   "summary_nl": "De lagere kamer van het Franse parlement heeft unaniem ingestemd met een wetswijziging. De wijziging volgt op een uitspraak van het Europees Hof voor de Rechten van de Mens uit 2025 tegen Frankrijk.",
+   "rubriek": "Buitenland",
+   "score": 4.15,
+   "verified_at": "2026-12-17T20:54:46.802888+00:00",
+   "posted_at": "2026-12-17T15:37:11+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133587319743815999"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133666068790935954"
     }
    ]
   },
@@ -3297,33 +3320,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133296085162475777"
-    }
-   ]
-  },
-  {
-   "id": "c17156",
-   "headline_nl": "EU-leiders bespreken steun voor Oekraïne en leggen ECB-benoemingen vast",
-   "summary_nl": "De EU-leiders hebben op de top gesproken over steun aan Oekraïne en de voortgang van de agenda voor één Europese markt. Ook zijn de benoemingen voor de Europese Centrale Bank definitief gemaakt.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-16T18:00:56.774571+00:00",
-   "posted_at": "2026-12-16T17:08:59+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133248032175268129"
-    },
-    {
-     "name": "EU Council",
-     "url": "https://x.com/EUCouncil/status/2133259856643596784"
-    },
-    {
-     "name": "António Costa",
-     "url": "https://x.com/eucopresident/status/2133332611661451543"
-    },
-    {
-     "name": "EU Council",
-     "url": "https://x.com/EUCouncil/status/2133340884376674311"
     }
    ]
   }
