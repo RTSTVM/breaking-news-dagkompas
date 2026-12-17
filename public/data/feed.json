@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:42:56.570790+00:00",
+ "generated": "2026-12-17T18:47:57.642167+00:00",
  "news": [
   {
    "id": "c18211",
@@ -97,6 +97,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/RTLnieuws/status/2133610892931772871"
+    }
+   ]
+  },
+  {
+   "id": "c18122",
+   "headline_nl": "Nasdaq stijgt sterk nu beleggers terugkeren naar AI-aandelen",
+   "summary_nl": "De Nasdaq steeg sterk in de jaarafsluitende rally, doordat handelaren weer de koers zetten op AI-aandelen. Beleggers verschuiven daarmee opnieuw hun posities naar techfondsen.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-17T18:47:57.642167+00:00",
+   "posted_at": "2026-12-17T16:37:15+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133602433683091907"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133633836458127612"
     }
    ]
   },
@@ -3289,29 +3308,6 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2133241560833659055"
-    }
-   ]
-  },
-  {
-   "id": "c17054",
-   "headline_nl": "Givairo Read is voorlopig aanvoerder van Feyenoord",
-   "summary_nl": "Verdediger Givairo Read draagt voorlopig de aanvoerdersband bij Feyenoord. Het is nog niet bekend of die rol definitief wordt.",
-   "rubriek": "Sport",
-   "score": 4.35,
-   "verified_at": "2026-12-16T16:35:37.391837+00:00",
-   "posted_at": "2026-12-16T15:31:00+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133223374151205122"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133238526535754181"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2133336482668773695"
     }
    ]
   }
