@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:05:16.795885+00:00",
+ "generated": "2026-12-17T21:10:32.902272+00:00",
  "news": [
   {
    "id": "c18322",
@@ -21,6 +21,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2133653734702108972"
+    }
+   ]
+  },
+  {
+   "id": "c18227",
+   "headline_nl": "Volkswagen bouwt nieuwe Audi in EV-startup Scout Motors' fabriek in VS",
+   "summary_nl": "Volkswagen laat een nieuw Audi-voertuig produceren in de Amerikaanse fabriek van de elektrische startup Scout Motors. Het is een onderdeel van de uitbreiding van de productie van Volkswagen-groep in de VS.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-17T21:10:32.902272+00:00",
+   "posted_at": "2026-12-17T18:22:08+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133628829646115171"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/TechCrunch/status/2133669839797424271"
     }
    ]
   },
@@ -3297,29 +3316,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133260365135790357"
-    }
-   ]
-  },
-  {
-   "id": "c17163",
-   "headline_nl": "VS verhogen lening aan geothermiebedrijf Fervo naar 5 miljard dollar",
-   "summary_nl": "De Amerikaanse overheid breidt de lening aan geothermiestartup Fervo uit naar 5 miljard dollar. Het geld is bestemd voor een centrale die stroom levert aan Google, en het bedrijf heeft banden met de minister van Energie.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-16T18:32:34.059691+00:00",
-   "posted_at": "2026-12-16T17:19:05+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2133250573646409994"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133267192653234471"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133296085162475777"
     }
    ]
   }
