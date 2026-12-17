@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:10:24.720851+00:00",
+ "generated": "2026-12-17T08:15:25.773025+00:00",
  "news": [
   {
    "id": "c17625",
@@ -227,6 +227,25 @@
    ]
   },
   {
+   "id": "c17473",
+   "headline_nl": "Stijgende zeetemperaturen dreigen ongekende koraalbleking bij Queensland-rif",
+   "summary_nl": "Hogere zeetemperaturen kunnen volgens SBS News zorgen voor koraalbleking op een schaal die nog nooit is gezien bij het beroemde rif voor de kust van Queensland. Het gaat om een waarschuwing en nog geen vastgestelde gebeurtenis.",
+   "rubriek": "Buitenland",
+   "score": 2.95,
+   "verified_at": "2026-12-17T08:15:25.773025+00:00",
+   "posted_at": "2026-12-17T02:00:07+00:00",
+   "sources": [
+    {
+     "name": "SBS News",
+     "url": "https://x.com/SBSNews/status/2133381698125500462"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133474509294358893"
+    }
+   ]
+  },
+  {
    "id": "c17459",
    "headline_nl": "Vier actieve en één gepensioneerde Japanse zelfverdedigingsmacht-leden opgepakt na dood",
    "summary_nl": "De Japanse politie heeft één gepensioneerd en vier actieve leden van de Grondzelfverdedigingsmacht aangehouden. Het gaat om de dood van een collega na 'privétraining' in september in centraal Japan.",
@@ -366,8 +385,8 @@
   },
   {
    "id": "c17398",
-   "headline_nl": "Filipijnse Senaat begint met stemming over afzetting van vicepresident Sara Duterte",
-   "summary_nl": "De Filipijnse Senaat is begonnen met de stemming over de afzetting van vicepresident Sara Duterte. Het besluit wordt eerder dan verwacht genomen.",
+   "headline_nl": "Eerste stemming in Filipijnse Senaat gaat tegen vicepresident Sara Duterte",
+   "summary_nl": "De Filipijnse Senaat heeft bij de eerste stemming over de afzetting van vicepresident Sara Duterte een uitslag gehaald die tegen haar uitvalt. Het proces over haar politieke toekomst loopt nog door.",
    "rubriek": "Buitenland",
    "score": 5.85,
    "verified_at": "2026-12-17T00:37:21.568225+00:00",
@@ -2398,6 +2417,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133361558310801785"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2133473659826110929"
     }
    ]
   },
@@ -3313,29 +3336,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133153946449367179"
-    }
-   ]
-  },
-  {
-   "id": "c16519",
-   "headline_nl": "GGD's door het hele land schrappen soa-testafspraken na mogelijk datalek",
-   "summary_nl": "Na GGD Friesland schrappen ook andere ggd's in het land soa-testafspraken vanwege een mogelijk datalek. De oorzaak en omvang van het incident zijn nog niet bekend.",
-   "rubriek": "Binnenland",
-   "score": 6.45,
-   "verified_at": "2026-12-16T11:46:26.378819+00:00",
-   "posted_at": "2026-12-16T04:44:43+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2133060730358579366"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2133136288337559634"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133165019869171725"
     }
    ]
   }
