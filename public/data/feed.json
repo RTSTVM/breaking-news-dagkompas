@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:33:44.975768+00:00",
+ "generated": "2026-12-17T22:38:58.446958+00:00",
  "news": [
   {
    "id": "c18411",
@@ -423,6 +423,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133629565830316308"
+    }
+   ]
+  },
+  {
+   "id": "c18106",
+   "headline_nl": "Veroordeelde zakenman bleek geheim kanaal tussen VS en Iran",
+   "summary_nl": "Een zakenman die van fraude is beschuldigd, trad op als geheim contactpersoon tussen de Verenigde Staten en Iran. Hij ontmoette volgens verslaggever Barak Ravid vicepresident Vance en minister van Financiën Bessent.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-17T22:38:58.446958+00:00",
+   "posted_at": "2026-12-17T16:23:54+00:00",
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/BarakRavid/status/2133599077061267594"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133692149984076270"
     }
    ]
   },
@@ -2311,8 +2330,8 @@
   },
   {
    "id": "c17543",
-   "headline_nl": "Congres kantelt Trump-veto: wet over Epstein-dossiers wordt van kracht",
-   "summary_nl": "Het Amerikaanse Congres heeft het veto van president Trump op de wet over de Epstein-dossiers ongedaan gemaakt. Na goedkeuring door de Senaat heeft ook het Huis van Afgevaardigden het veto verworpen.",
+   "headline_nl": "Congres kantelt Trump-veto; Epstein-dossierwet van kracht, slachtoffers klagen DOJ aan",
+   "summary_nl": "Het Congres heeft het veto van president Trump op de wet over de Epstein-dossiers overruled, waardoor de wet van kracht wordt. Enkele uren later hebben Epstein-slachtoffers het Amerikaanse ministerie van Justitie aangeklaagd.",
    "rubriek": "Buitenland",
    "score": 6.55,
    "verified_at": "2026-12-17T07:35:57.217252+00:00",
@@ -3305,25 +3324,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133364061723070857"
-    }
-   ]
-  },
-  {
-   "id": "c17266",
-   "headline_nl": "Adam Scott voice-acteert droid-sidekick in Star Wars: Starfighter",
-   "summary_nl": "Adam Scott wordt de stem van de belangrijkste droid-sidekick in de nieuwe Star Wars-film Starfighter van Shawn Levy, naast Ryan Gosling. Dit meldt Deadline.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-16T19:46:14.378018+00:00",
-   "posted_at": "2026-12-16T19:16:23+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133280094076703174"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2133286451030921237"
     }
    ]
   }
