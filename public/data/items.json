@@ -1,4 +1,28 @@
 {
  "date": "2026-12-17",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c17447",
+   "headline_nl": "EU-leiders willen laatste twee toetredingsclusters Oekraïne en Moldavië voor eind jaar openen",
+   "summary_nl": "De EU-leiders hebben afgesproken de laatste twee onderhandelingsclusters voor het EU-lidmaatschap van Oekraïne en Moldavië voor het einde van het jaar te openen. Eerder konden deze clusters niet worden geopend door bezwaren van enkele lidstaten.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "chosen_at": "2026-12-17T01:23:55.491240+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133369618710364239",
+     "posted_at": "2026-12-17T01:12:07+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133370957070774747",
+     "posted_at": "2026-12-17T01:17:26+00:00"
+    }
+   ]
+  }
+ ]
 }
