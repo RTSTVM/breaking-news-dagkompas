@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:08:51.619504+00:00",
+ "generated": "2026-12-17T10:14:14.152121+00:00",
  "articles": [
   {
    "id": "c17697",
@@ -124,6 +124,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T09:10:54.495984+00:00"
+  },
+  {
+   "id": "c17636",
+   "headline": "ECB beslist vandaag over de rente",
+   "rubriek": "Economie",
+   "lead": "De Europese Centrale Bank maakt vandaag haar nieuwste rentebesluit bekend. ECB-president Christine Lagarde licht de beslissing daarna toe op een persconferentie.",
+   "body": "De Governing Council van de ECB publiceert vandaag om 14.15 uur Nederlandse tijd haar besluiten over de rente en over andere beleidsinstrumenten. Financiële media kondigden het besluit al in de ochtend aan als de grote gebeurtenis van de dag.\n\nOm 15.00 uur geeft Lagarde uitleg bij de beslissingen. Ze gaat dan uitgebreid in op de redenen achter het nieuwste monetaire beleid. De persconferentie is live te volgen via de ECB.\n\nOm 15.45 uur publiceert de centrale bank ook haar projecties. Daarin voorspelt ze hoe de economie van het eurogebied en de wereldeconomie zich naar verwachting ontwikkelen.\n\nWie de persconferentie wil beluisteren, kan terecht bij een audiostream met zo min mogelijk vertraging. De ECB meldt dat er een technisch probleem is waardoor die stream niet werkt in de browser Firefox.",
+   "published_at": "2026-12-17T07:15:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133460950506230171"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133502558425829821"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17636.jpg",
+    "credit": "Europese Centrale Bank",
+    "credit_url": "https://x.com/ecb/status/2133502558425829821",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-17T10:14:08.903500+00:00"
   },
   {
    "id": "c17634",
@@ -17494,34 +17522,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-12T14:22:03.019470+00:00"
-  },
-  {
-   "id": "c13783",
-   "headline": "Israëlische troepen schieten 63-jarige man neer op Westelijke Jordaanoever; kolonisten vallen aan",
-   "rubriek": "Buitenland",
-   "lead": "Een 63-jarige Palestijnse man is naar verluidt neergeschoten op de Westelijke Jordaanoever. Berichten verschillen over wie schoot: Israëlische militairen of kolonisten. Ook zouden kolonisten hem hebben aangevallen.",
-   "body": "De man werd volgens eerste berichten door Israëlische militairen neergeschoten en daarna aangevallen door kolonisten. Het gaat om een 63-jarige Palestijn.\n\nNaar verluidt gebeurde het incident bij Nablus, in het noorden van de Westelijke Jordaanoever. Volgens een andere lezing zouden kolonisten zelf op de man hebben geschoten.",
-   "published_at": "2026-12-12T12:45:05+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2131732067482214485"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2131847488206475666"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/38233822/pexels-photo-38233822.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Calvin Avancena",
-    "credit_url": "https://www.pexels.com/@calvin-avancena-2162436454",
-    "pexels_id": 38233822,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-12T20:44:15.340636+00:00"
   }
  ]
 }
