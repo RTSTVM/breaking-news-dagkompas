@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:27:58.186963+00:00",
+ "generated": "2026-12-17T14:33:14.934803+00:00",
  "news": [
   {
    "id": "c17960",
@@ -36,6 +36,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133564001690767550"
+    }
+   ]
+  },
+  {
+   "id": "c17913",
+   "headline_nl": "Netanyahu veroordeelt geweld van aanhangers tegen Arabieren",
+   "summary_nl": "Israëlische premier Netanyahu heeft het geweld van zijn aanhangers tegen Arabieren veroordeeld. Hij uitte ook kritiek op links en de media.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-17T14:33:14.934803+00:00",
+   "posted_at": "2026-12-17T13:15:07+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2133551564216303690"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133569661811691734"
     }
    ]
   },
@@ -285,6 +304,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2133566653409452330"
+    }
+   ]
+  },
+  {
+   "id": "c17839",
+   "headline_nl": "Haaland vermomd als Kerstman ontmoet jonge fan van Manchester United",
+   "summary_nl": "Erling Haaland is voor het tweede jaar op rij undercover gegaan als Kerstman. Volgens Voetbal International leidde dat tot een vermakelijk gesprek met een jonge United-supporter.",
+   "rubriek": "Sport",
+   "score": 2.55,
+   "verified_at": "2026-12-17T14:33:14.934803+00:00",
+   "posted_at": "2026-12-17T11:51:54+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133530625625706806"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133569343606734984"
     }
    ]
   },
@@ -1977,8 +2015,8 @@
   },
   {
    "id": "c17315",
-   "headline_nl": "Lutnick onder vuur in hoorzitting over Nvidia-chipverkoop aan China",
-   "summary_nl": "Handelsminister Lutnick wordt in het Congres ondervraagd over de verkoop van Nvidia-chips aan China. Live-updates volgen de hoorzitting.",
+   "headline_nl": "Lutnick onder vuur in hoorzitting; Alice Huang naar verwachting snel aangeklaagd",
+   "summary_nl": "Handelsminister Lutnick zegt te verwachten dat Alice Huang en haar man Kang Wei binnenkort worden aangeklaagd. Hij belooft ook zijn communicatie met Jensen Huang en Nvidia openbaar te maken, na aandringen van senator Tim Scott.",
    "rubriek": "Tech",
    "score": 5.55,
    "verified_at": "2026-12-16T20:54:15.072139+00:00",
@@ -3306,48 +3344,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133215960098087205"
-    }
-   ]
-  },
-  {
-   "id": "c16895",
-   "headline_nl": "Gegevens van 148.000 klanten VodafoneZiggo gelekt na cyberaanval",
-   "summary_nl": "Bij een cyberaanval zijn gegevens van ongeveer 148.000 klanten van VodafoneZiggo buitgemaakt. Het bedrijf heeft de lek bevestigd.",
-   "rubriek": "Tech",
-   "score": 6.4,
-   "verified_at": "2026-12-16T13:46:39.526984+00:00",
-   "posted_at": "2026-12-16T13:01:29+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133185746492170609"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133195721079665090"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133196738894696496"
-    }
-   ]
-  },
-  {
-   "id": "c16897",
-   "headline_nl": "FIFA wijst verzoek om onafhankelijk onderzoek naar omstreden WK-plan af",
-   "summary_nl": "De wereldvoetbalbond FIFA heeft een verzoek om een onafhankelijk onderzoek naar een omstreden plan rond het WK afgewezen. Het plan leidde eerder al tot kritiek.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-16T18:32:34.059691+00:00",
-   "posted_at": "2026-12-16T13:01:28+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133185741081493946"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133268282656563251"
     }
    ]
   }
