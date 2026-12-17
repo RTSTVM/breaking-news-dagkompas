@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-17T22:02:12.408468+00:00",
+ "generated": "2026-12-17T22:07:23.805755+00:00",
  "news": [
+  {
+   "id": "c18411",
+   "headline_nl": "Netflix krijgt exclusieve streamingrechten voor WK voetbal 2030 en 2034",
+   "summary_nl": "Netflix en FIFA hebben de exclusieve streamingrechten voor de WK's voetbal van 2030 en 2034 bevestigd, voor mannen en vrouwen. Netflix belooft gratis toegang tot het WK 2030 via watch parties.",
+   "rubriek": "Sport",
+   "score": 5.3,
+   "verified_at": "2026-12-17T22:07:23.805755+00:00",
+   "posted_at": "2026-12-17T22:00:09+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2133683696632999957"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133684678943216121"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2133684191112139085"
+    }
+   ]
+  },
   {
    "id": "c18386",
    "headline_nl": "James Taylor verliest huis bij brand in Massachusetts",
@@ -86,6 +109,25 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2133679881992962194"
+    }
+   ]
+  },
+  {
+   "id": "c18207",
+   "headline_nl": "Coinbase's Base schakelt Aave, Uniswap en 31 anderen in tegen quantumdreiging",
+   "summary_nl": "Het netwerk Base van Coinbase werkt samen met Aave, Uniswap en 31 andere projecten om zich voor te bereiden op quantumcomputers. Doel is de cryptografie van het netwerk toekomstbestendig te maken.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-17T22:07:23.805755+00:00",
+   "posted_at": "2026-12-17T18:02:36+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2133623913078820873"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133683657189548251"
     }
    ]
   },
@@ -1070,8 +1112,8 @@
   },
   {
    "id": "c17856",
-   "headline_nl": "Ajax leidt tegen Getafe na treffer van Bouwman; Arokodare eerder met rode kaart",
-   "summary_nl": "Aaron Bouwman heeft Ajax in de Conference League-wedstrijd tegen Getafe op voorsprong gezet. Spits Arokodare kreeg eerder in het duel een rode kaart na een klap tegen een Getafe-verdediger.",
+   "headline_nl": "Ajax verliest van Getafe na vroege rode kaart Arokodare en moet tussenronde spelen",
+   "summary_nl": "Ajax verloor donderdagavond van Getafe in de Conference League, na een vroege rode kaart voor Tolu Arokodare. Hierdoor moet de club zich via de tussenronde alsnog plaatsen voor de volgende ronde.",
    "rubriek": "Sport",
    "score": 3.8,
    "verified_at": "2026-12-17T19:41:25.272517+00:00",
@@ -3274,48 +3316,6 @@
     {
      "name": "Roel Schreinemachers",
      "url": "https://x.com/RoelSchrein/status/2133321854232514679"
-    }
-   ]
-  },
-  {
-   "id": "c17230",
-   "headline_nl": "Stellantis-aandeel daalt 9% nadat betalingen aan leveranciers worden uitgesteld",
-   "summary_nl": "Het aandeel Stellantis keldert ruim 9 procent nadat betalingen aan leveranciers zijn uitgesteld na productiestops. Leveranciers krijgen hun jaarlijkse betalingen mogelijk pas in 2027.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-16T21:10:11.255887+00:00",
-   "posted_at": "2026-12-16T18:45:11+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133272242913997258"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133307125757796749"
-    }
-   ]
-  },
-  {
-   "id": "c17224",
-   "headline_nl": "Pirro bekritiseert JPMorgan en Capital One om debanking van Trump, ziet geen overtreding",
-   "summary_nl": "Pirro uitte scherpe kritiek op JPMorgan Chase en Capital One omdat die Trump hebben gedebankt. Zij stelt tegelijkertijd dat er geen wetten zijn overtreden.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-16T18:58:56.994211+00:00",
-   "posted_at": "2026-12-16T18:39:38+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133270847087427745"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133273226616643841"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2133319868552290514"
     }
    ]
   }
