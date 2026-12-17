@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-17T13:13:37.926366+00:00",
+ "generated": "2026-12-17T13:19:01.094112+00:00",
  "news": [
+  {
+   "id": "c17912",
+   "headline_nl": "Khloé Kardashians bedrijf moet 9 miljoen dollar betalen aan ex-werknemer met kanker",
+   "summary_nl": "Het bedrijf van Khloé Kardashian moet 9 miljoen dollar betalen aan een voormalige werkneemster die kanker heeft. Het bericht volgt op een eerdere rechtszaak over haar ontslag.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-17T13:19:01.094112+00:00",
+   "posted_at": "2026-12-17T13:07:18+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133549599310671882"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133552105474383967"
+    }
+   ]
+  },
   {
    "id": "c17888",
    "headline_nl": "Debutant Kosters op achterstand op WK-darts; Van Duijvenbode volgt later",
@@ -21,6 +40,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133549601185480735"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2133551608982053282"
     }
    ]
   },
@@ -504,8 +527,8 @@
   },
   {
    "id": "c17636",
-   "headline_nl": "ECB beslist vandaag over de rente",
-   "summary_nl": "De Europese Centrale Bank besluit vandaag over de rente en de markten kijken scherp mee. Het besluit is van belang voor hypotheken, leningen en de Europese economie.",
+   "headline_nl": "ECB verhoogt belangrijke rentetarieven met 0,25 procentpunt",
+   "summary_nl": "De Europese Centrale Bank heeft de belangrijkste rentetarieven met 0,25 procentpunt verhoogd. Het besluit is vandaag gepubliceerd.",
    "rubriek": "Economie",
    "score": 7.0,
    "verified_at": "2026-12-17T10:10:17.240921+00:00",
@@ -518,6 +541,10 @@
     {
      "name": "Europese Centrale Bank",
      "url": "https://x.com/ecb/status/2133502558425829821"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133551793011302596"
     }
    ]
   },
@@ -3321,33 +3348,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133201608003498429"
-    }
-   ]
-  },
-  {
-   "id": "c16814",
-   "headline_nl": "Burnham kondigt bezuinigingen aan in tienjarenplan voor Groot-Brittannië",
-   "summary_nl": "Premier Andy Burnham heeft aangekondigd dat het tienjarenplan van de regering bezuinigingen op de overheidsuitgaven gaat voorstellen. Het plan wordt gepresenteerd samen met minister van Financiën John Healey.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-17T00:47:45.770123+00:00",
-   "posted_at": "2026-12-16T11:28:20+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133162304560611517"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133190359895151009"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133361558310801785"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2133473659826110929"
     }
    ]
   }
