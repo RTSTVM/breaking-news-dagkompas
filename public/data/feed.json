@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:54:51.778274+00:00",
+ "generated": "2026-12-17T12:00:04.134740+00:00",
  "news": [
   {
    "id": "c17806",
@@ -48,6 +48,33 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133522730850853247"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2133531100538425426"
+    }
+   ]
+  },
+  {
+   "id": "c17780",
+   "headline_nl": "Moderna en Merck werken aan gepersonaliseerd kankervaccin",
+   "summary_nl": "Moderna en Merck bereiden een persoonlijk kankervaccin voor dat per patiënt wordt gemaakt. Dit vraagt om een ander productieproces dan gebruikelijke geneesmiddelen.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.9,
+   "verified_at": "2026-12-17T12:00:04.134740+00:00",
+   "posted_at": "2026-12-17T10:33:01+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133510772168728913"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133531912006189377"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133530388475592760"
     }
    ]
   },
@@ -3329,25 +3356,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133230420082708911"
-    }
-   ]
-  },
-  {
-   "id": "c16657",
-   "headline_nl": "Aantal hulpaanvragen voor basisbehoeften op basisscholen verdubbeld",
-   "summary_nl": "Basisscholen zien in een jaar tijd het aantal hulpaanvragen voor basisbehoeften van leerlingen verdubbelen. Gezinnen vallen volgens betrokkenen regelmatig tussen wal en schip.",
-   "rubriek": "Binnenland",
-   "score": 4.15,
-   "verified_at": "2026-12-16T09:25:32.712016+00:00",
-   "posted_at": "2026-12-16T08:02:58+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133110623319843237"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133129453752451519"
     }
    ]
   }
