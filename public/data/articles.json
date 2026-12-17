@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:50:26.057720+00:00",
+ "generated": "2026-12-17T18:55:36.854257+00:00",
  "articles": [
   {
    "id": "c18211",
@@ -84,6 +84,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T17:11:39.600778+00:00"
+  },
+  {
+   "id": "c18160",
+   "headline": "Nvidia's plan om chips te verhuren kan omzetgroei fors drukken",
+   "rubriek": "Tech",
+   "lead": "Nvidia overweegt om een deel van zijn chips te verhuren in plaats van te verkopen. Daardoor kan de gemelde omzetgroei lager uitvallen: 65 procent in plaats van de gerapporteerde 103 procent in het afgelopen kwartaal.",
+   "body": "Die cijfers komen van een analyse van Anita Ramaswamy. Zij rekende met een huurperiode van vijf jaar, of een economische levensduur van vijf jaar. Op die basis zou de omzet van Nvidia in het oktoberkwartaal 65 procent hoger zijn uitgekomen dan een jaar eerder. Het bedrijf meldde zelf een groei van 103 procent.\n\nHet verschil laat zien wat een verhuurmodel doet met de boekhouding. Bij verkoop komt de opbrengst in één keer binnen. Bij verhuur loopt die over de jaren uit.\n\nNvidia is inmiddels begonnen met het voorstellen van prijsafspraken en andere details van een nieuw businessmodel. Het bedrijf houdt daarbij zelf de eigendom van datacenterservers buiten de Verenigde Staten. De opbrengsten deelt Nvidia met cloudaanbieders.",
+   "published_at": "2026-12-17T17:00:40+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2133608327309353331"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133635349381333028"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/17489160/pexels-photo-17489160.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "panumas nikhomkhai",
+    "credit_url": "https://www.pexels.com/@cookiecutter",
+    "pexels_id": 17489160,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-17T18:55:36.839852+00:00"
   },
   {
    "id": "c18165",
@@ -17402,34 +17430,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-13T14:17:37.362594+00:00"
-  },
-  {
-   "id": "c14223",
-   "headline": "Israëlische minister van Buitenlandse Zaken belooft diplomatieke ommezwaai",
-   "rubriek": "Buitenland",
-   "lead": "Israëls nieuwe minister van Buitenlandse Zaken belooft een diplomatieke herstart. Hij noemt de crisis in Gaza een 'tragedie' en zegt het lijden van Palestijnen niet als 'wapen' te willen gebruiken.",
-   "body": "De nieuwe Israëlische minister van Buitenlandse Zaken kondigde zondag een koerswijziging aan in de internationale betrekkingen van zijn land. Hij noemt de crisis in Gaza een 'tragedie'.\n\nZijn voorganger aan het hoofd van de regering, de afgezette premier Benjamin Netanyahu, voerde volgens de minister een 'catastrofaal' beleid op het diplomatieke vlak. Dat wil hij nu omdraaien.\n\nDe minister beloofde bovendien het lijden van de Palestijnen niet als 'wapen' te behandelen.",
-   "published_at": "2026-12-13T12:45:04+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132094454131564720"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132124671055151327"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14223.jpg",
-    "credit": "AFP News Agency",
-    "credit_url": "https://x.com/AFP/status/2132124671055151327",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-13T15:04:12.730267+00:00"
   }
  ]
 }
