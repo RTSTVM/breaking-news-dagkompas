@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-17T12:27:00.449141+00:00",
+ "generated": "2026-12-17T13:15:06.860801+00:00",
  "videos": [
+  {
+   "date": "2026-12-17",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c17021",
+   "headline_nl": "Beschuldigde oplichter die contact met Iran vormde, sprak met Vance en Bessent",
+   "rubriek": "Buitenland",
+   "duration_s": 34,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_6_131033.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_6_131033.jpg",
+   "produced_at": "2026-12-17T13:10:42.489665+00:00"
+  },
   {
    "date": "2026-12-17",
    "position": 5,
@@ -708,26 +720,14 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_6_131701.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_6_131701.jpg",
    "produced_at": "2026-12-07T13:17:06.948722+00:00"
-  },
-  {
-   "date": "2026-12-07",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c9024",
-   "headline_nl": "Accenture ontslaat topman Amerika John Walsh vanwege relatie met medewerker",
-   "rubriek": "Economie",
-   "duration_s": 24,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_5_131331.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_5_131331.jpg",
-   "produced_at": "2026-12-07T13:13:38.198451+00:00"
   }
  ],
  "show": {
   "date": "2026-12-17",
   "title": "Breaking News - de uitzending",
-  "duration_s": 248,
-  "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/uitzending_113156.mp4",
-  "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/uitzending_113156.jpg",
-  "produced_at": "2026-12-17T11:32:08.974030+00:00"
+  "duration_s": 239,
+  "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/uitzending_131448.mp4",
+  "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/uitzending_131448.jpg",
+  "produced_at": "2026-12-17T13:15:06.860739+00:00"
  }
 }
