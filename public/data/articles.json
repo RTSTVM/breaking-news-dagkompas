@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:49:28.839257+00:00",
+ "generated": "2026-12-17T02:54:40.581656+00:00",
  "articles": [
   {
    "id": "c17447",
@@ -32,6 +32,34 @@
    },
    "version": 2,
    "written_at": "2026-12-17T01:28:03.748725+00:00"
+  },
+  {
+   "id": "c17411",
+   "headline": "Woolworths waarschuwt voor lege schappen na enorme hackaanval",
+   "rubriek": "Tech",
+   "lead": "Woolworths, de grootste supermarktketen van Australië, waarschuwt voor meer lege schappen na een grote cyberaanval. Online diensten en logistieke systemen liggen nog altijd plat, net een week voor Kerstmis.",
+   "body": "Het bedrijf legde zijn online diensten eerder deze maand stil. Het gaat mogelijk om een van de grootste datalekken in de geschiedenis van Australië.\n\nDe gevolgen reiken tot buiten de winkels. Belangrijke systemen voor de logistiek zijn offline. Daardoor zitten boeren in heel Australië met stapels onverkochte voorraad, terwijl het kerstweekend dichterbij komt.\n\nDe hackers kregen in iets meer dan een week toegang tot de gegevens van meer dan 14 miljoen mensen. Ook de beurswaarde van Woolworths kreeg een klap: er verdween 4 miljard dollar van de waarde van de grootste retailer van het land.",
+   "published_at": "2026-12-16T23:55:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133350218787594340"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133393481380843992"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17411.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/AFP/status/2133393481380843992",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-17T02:54:40.574328+00:00"
   },
   {
    "id": "c17407",
@@ -17464,42 +17492,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-12T08:28:23.957561+00:00"
-  },
-  {
-   "id": "c13462",
-   "headline": "Littler wint openingspartij WK darts van Kist",
-   "rubriek": "Sport",
-   "lead": "Regerend wereldkampioen Luke Littler is goed begonnen aan zijn titelverdediging op het WK darts. In de openingspartij versloeg hij Christian Kist, de oud-winnaar van het Lakeside-toernooi.",
-   "body": "Littler won zijn eerste partij in Alexandra Palace en maakte daarmee een sterke start. Hij is de regerend kampioen en won de titel al twee keer op rij. Nu wil hij voor een derde opeenvolgende wereldtitel gaan.\n\nDe partij tegen Kist liep vanaf het begin in het voordeel van Littler. In de tweede set gooide hij een gemiddelde van 116 en nam hij een 2-0 voorsprong. Kist, die eerder wereldkampioen werd bij de Lakeside, kreeg daar weinig tegenover te stellen.\n\nOver de hele partij kwam Littler uit op een gemiddelde van 102. Daarmee won hij vlot en zonder grote problemen de eerste ronde.",
-   "published_at": "2026-12-11T21:14:25+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2131497858134376735"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2131503322368512439"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/BBCSport/status/2131507591553724817"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2131507423223382030"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c13462.jpg",
-    "credit": "PDC Darts",
-    "credit_url": "https://x.com/OfficialPDC/status/2131497858134376735",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T22:05:17.782255+00:00"
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-17T02:46:27.393575+00:00",
+ "generated": "2026-12-17T02:51:42.383104+00:00",
  "news": [
   {
    "id": "c17447",
-   "headline_nl": "EU-leiders willen laatste twee toetredingsclusters Oekraïne en Moldavië voor eind jaar openen",
-   "summary_nl": "De EU-leiders hebben afgesproken de laatste twee onderhandelingsclusters voor het EU-lidmaatschap van Oekraïne en Moldavië voor het einde van het jaar te openen. Eerder konden deze clusters niet worden geopend door bezwaren van enkele lidstaten.",
+   "headline_nl": "EU-leiders besluiten alle resterende toetredingsonderhandelingen met Oekraïne te openen",
+   "summary_nl": "De EU-leiders hebben ingestemd met het openen van alle resterende toetredingsonderhandelingen met Oekraïne, waarmee verzet van enkele lidstaten is doorbroken. Hiermee komt Oekraïne een stap dichterbij toetreding tot de Unie.",
    "rubriek": "Buitenland",
    "score": 6.55,
    "verified_at": "2026-12-17T01:23:55.491240+00:00",
@@ -17,6 +17,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2133370957070774747"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133393009660006542"
+    }
+   ]
+  },
+  {
+   "id": "c17411",
+   "headline_nl": "Woolworths waarschuwt voor lege schappen na enorme hackaanval",
+   "summary_nl": "Australische supermarktketen Woolworths waarschuwt voor meer lege schappen nu de online diensten en logistieke systemen door de cyberaanval nog offline zijn. Boeren zitten met onverkochte voorraad, net een week voor Kerstmis.",
+   "rubriek": "Tech",
+   "score": 6.35,
+   "verified_at": "2026-12-17T02:51:42.383104+00:00",
+   "posted_at": "2026-12-16T23:55:02+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133350218787594340"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133393481380843992"
     }
    ]
   },
@@ -3321,33 +3344,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133100526292160573"
-    }
-   ]
-  },
-  {
-   "id": "c16419",
-   "headline_nl": "Trump: Putin wil vredesdeal, Zelensky niet, stelt hij na afsluiting G20-top",
-   "summary_nl": "Trump zegt dat Poetin klaar is voor een vredesakkoord om de oorlog in Oekraïne te beëindigen, maar dat president Zelensky dat niet is. Hij deed die uitspraken bij de afsluiting van de G20-top.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-16T02:24:42.386763+00:00",
-   "posted_at": "2026-12-16T00:33:36+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2132997645388149225"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2132997538093416558"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2133023096432886066"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133062850436321575"
     }
    ]
   }
