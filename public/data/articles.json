@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:55:16.813637+00:00",
+ "generated": "2026-12-17T00:00:35.741488+00:00",
  "articles": [
   {
    "id": "c17383",
@@ -720,6 +720,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T22:27:09.643860+00:00"
+  },
+  {
+   "id": "c17213",
+   "headline": "Amerikaans justitieministerie: hack trof verouderd systeem zonder grote storing",
+   "rubriek": "Tech",
+   "lead": "Het Amerikaanse ministerie van Justitie bevestigt dat een van zijn verouderde systemen is geraakt door een recent cyberincident. Een significante verstoring van de dienstverlening was er volgens het ministerie niet.",
+   "body": "Het ministerie spreekt van een 'legacy'-systeem. Dat is een ouder systeem dat nog in gebruik is. Volgens het departement bleven de diensten grotendeels gewoon draaien.\n\nEerder deze week meldde Forbes, op basis van bevindingen van het Israëlische beveiligingsbedrijf Gambit Security en een anonieme bron, dat de aanval het noodmeldingssysteem van het ministerie trof. Onderzoekers kwamen het incident op het spoor nadat de hackers per ongeluk hun eigen logbestanden blootlegden. Daaruit zou blijken dat de aanvallers bij databases kwamen met telefoonnummers en sms-berichten van overheidsmedewerkers. De dienst draaide op de overheidscloud van Amazon Web Services en is offline gehaald.\n\nEen woordvoerder van het ministerie zei dat het departement de gevolgen van de Microsoft-kwetsbaarheid blijft beoordelen. Er worden direct stappen gezet om het lek te dichten, zonder dat de werkzaamheden stilvallen. Of de hackers daadwerkelijk gegevens hebben buitgemaakt, bevestigde het ministerie niet.\n\nHet gaat om NemesIIS, een kritieke kwetsbaarheid in Internet Information Services (IIS) van Microsoft. Die software draait op veel websites en webapplicaties. Microsoft bracht op 8 december een beveiligingsupdate uit. Maandag werd de kwetsbaarheid al misbruikt tegen onder meer NASA, het ministerie van Energie en het Amerikaanse octrooibureau, plus tientallen andere overheidsorganisaties. Ook Etherscan, de verkenner voor de Ethereum-blockchain, bevestigde dat aanvallers misbruik maakten van recent bekendgemaakte Microsoft-lekken op enkele van zijn servers.\n\nVolgens de onderzoekers gebruikten de aanvallers Artex, een vrij beschikbaar raamwerk dat AI-agenten beveiligingstaken laat uitvoeren die anders veel menselijk werk vragen. Beveiligingsbedrijf CrowdStrike zag vorige week een campagne tegen zo'n 290 organisaties in bijna 60 landen. Waarschijnlijk deed één persoon een groot deel van het werk. SOCRadar telde 532 gehackte servers in 56 landen, met aanwijzingen voor diepere inbraken bij 23 organisaties.\n\nMicrosoft meldde dinsdag dat het een zichzelf verspreidende worm had gezien die NemesIIS misbruikt. Die kan zonder tussenkomst van een aanvaller van kwetsbare server naar kwetsbare server springen. Bij organisaties die al zijn gehackt, haalt het installeren van de update de toegang van de aanvallers niet automatisch weg. Op 5 december waarschuwde de FBI al voor hackcampagnes met AI-hulp tegen vitale infrastructuur, overheidsinstanties en wetshandhavers.",
+   "published_at": "2026-12-16T18:20:45+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133266092436906037"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133347707255185537"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17213.jpg",
+    "credit": "Decrypt",
+    "credit_url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw?utm_source=twitter&utm_medium=social&utm_campaign=auto",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-17T00:00:35.730442+00:00"
   },
   {
    "id": "c17193",
@@ -17468,38 +17496,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-11T22:20:48.876192+00:00"
-  },
-  {
-   "id": "c13394",
-   "headline": "Heracles wint tweede periodetitel; NAC plaatst zich voor play-offs",
-   "rubriek": "Sport",
-   "lead": "Heracles heeft ook de tweede periodetitel in de Keuken Kampioen Divisie te pakken. De koploper won vrijdagavond met 4-0 van FC Volendam. NAC Breda is door de tweede plek in de periode zeker van de play-offs.",
-   "body": "In Almelo zette Maurice Wrusch Heracles na 17 minuten op voorsprong met een harde linkse knal van zo'n 25 meter. Damon Mirani verdubbelde de score en na iets meer dan een halfuur maakte Chafik Abbas er 3-0 van. In de tweede helft deed Heracles het rustiger aan. Volendam kon voor geen spanning meer zorgen. Tien minuten voor tijd liep David Tomic de bal in een leeg doel.\n\nDe eerste periodetitel had Heracles op 9 oktober al binnengehaald. In de tweede periode pakte de ploeg van de 29-jarige trainer Vincent Heilmann zeven zeges en twee gelijke spelen. Na 19 wedstrijden staat Heracles op 48 punten, twaalf meer dan NAC. Het doelsaldo is 63-21. Het record in de divisie staat op naam van SC Cambuur: 109-36 in het seizoen 2020/2021.\n\nNAC won met 1-2 bij Jong AZ. Moussa Soumano opende kort voor rust op aangeven van Mohamed Nassoh. Vijf minuten na rust maakte Jannes Van Hecke met een omhaal de 0-2. Kiani Inge deed nog iets terug voor Jong AZ, maar daar bleef het bij. NAC werd tweede in de tweede periode, drie punten achter Heracles. Omdat de periodekampioen al een ticket had, gaat het play-offticket naar de Bredanaars. Zij mikken nog wel op directe promotie.\n\nAlmere City won met 6-2 van VVV-Venlo. De Limburgers kwamen via Edhy Zuliani nog op voorsprong. Marley Dors en Ferdy Druijf draaiden de wedstrijd voor rust om. Na de pauze scoorden Emanuel Poku, Dors, Olivier de Nijs en Jamie Jacobs. Alex Schalk maakte de eretreffer voor VVV. Almere neemt de derde plaats over. De club staat drie punten achter NAC en veertien achter Heracles. In totaal vielen er die avond 39 goals in tien wedstrijden.\n\nVitesse won met 4-0 van Helmond Sport en zette daarmee een einde aan een reeks van vijf nederlagen. Voor trainer Rüdiger Rehm was de zege welkom. Donderdag werd bekend dat aanvoerder en assistent-trainer Alexander Büttner na een discussie met hem buiten de selectie was gelaten. De fans steunden Büttner met een spandoek en gezang in de 28ste minuut, het minuut van zijn rugnummer. Vitesse stond bij rust met 3-0 voor, onder meer na goals van Naoufal Bannis en Eduard Probst. Komende woensdag speelt de club in de KNVB-beker uit bij PSV.",
-   "published_at": "2026-12-11T18:46:07+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2131460537846210869"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2131493909759156696"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2131496085436682527"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c13394.jpg",
-    "credit": "AD Sportwereld",
-    "credit_url": "https://x.com/ADSportwereld/status/2131460537846210869",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-11T21:34:25.337056+00:00"
   }
  ]
 }

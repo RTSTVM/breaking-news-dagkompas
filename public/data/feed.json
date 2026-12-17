@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:51:04.798217+00:00",
+ "generated": "2026-12-16T23:56:13.413905+00:00",
  "news": [
   {
    "id": "c17383",
@@ -521,6 +521,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133325071909330946"
+    }
+   ]
+  },
+  {
+   "id": "c17213",
+   "headline_nl": "Amerikaans justitieministerie: hack trof verouderd systeem zonder grote storing",
+   "summary_nl": "Het ministerie van Justitie bevestigt dat een van zijn verouderde systemen getroffen werd door een recent cyberincident. Volgens het ministerie is er geen significante dienstverstoring geweest.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "verified_at": "2026-12-16T23:56:13.413905+00:00",
+   "posted_at": "2026-12-16T18:20:45+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133266092436906037"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133347707255185537"
     }
    ]
   },
@@ -3317,25 +3336,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133010501118386276"
-    }
-   ]
-  },
-  {
-   "id": "c16389",
-   "headline_nl": "Pennsylvania doet mee met federaal schoolkeuzeprogramma van Trump",
-   "summary_nl": "Gouverneur Josh Shapiro van Pennsylvania laat zijn staat deelnemen aan een federaal schoolkeuzeprogramma dat Trump steunt. Hij gaat daarmee in tegen de lerarenbonden en de eigen partijleiding.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-16T01:22:58.148100+00:00",
-   "posted_at": "2026-12-15T23:35:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132982818540081192"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2133007998347817344"
     }
    ]
   }
