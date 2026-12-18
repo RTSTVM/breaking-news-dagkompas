@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:46:33.055448+00:00",
+ "generated": "2026-12-18T10:51:48.619107+00:00",
  "news": [
   {
    "id": "c18771",
@@ -55,6 +55,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133872429889921095"
+    }
+   ]
+  },
+  {
+   "id": "c18749",
+   "headline_nl": "Brentolie rond 90 dollar terwijl Iraanse tankeraanvallen zich verspreiden",
+   "summary_nl": "De olieprijs blijft rond 90 dollar per vat, nu aanvallen op tankers zich buiten de Straat van Hormuz uitbreiden. De onrust in de scheepvaart in het Midden-Oosten drukt op de markten.",
+   "rubriek": "Economie",
+   "score": 6.8,
+   "verified_at": "2026-12-18T10:51:48.619107+00:00",
+   "posted_at": "2026-12-18T10:03:12+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133865656453915109"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133876198207881372"
     }
    ]
   },
@@ -3317,25 +3336,6 @@
     {
      "name": "SBS News",
      "url": "https://x.com/SBSNews/status/2133434525136863360"
-    }
-   ]
-  },
-  {
-   "id": "c17499",
-   "headline_nl": "Canadese premier Carney krijgt boete van 69 dollar om niet-gemelde vriendschap",
-   "summary_nl": "De Canadese ethicswaakhond heeft premier Mark Carney beboet omdat hij zijn vriendschap met de topman van Telesat niet had gemeld. Telesat is het grootste satellietbedrijf van Canada en heeft steun en contracten van de overheid gekregen.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-17T04:09:04.919519+00:00",
-   "posted_at": "2026-12-17T03:05:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133398032557236598"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2133412741289238588"
     }
    ]
   }
