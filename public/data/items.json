@@ -1,4 +1,63 @@
 {
  "date": "2026-12-18",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c18521",
+   "headline_nl": "Krimbrug weer open voor treinverkeer na Oekraïense aanval",
+   "summary_nl": "Na een Oekraïense aanval op de Krimbrug lag het treinverkeer enkele uren stil. Volgens het Russische ministerie van Transport is het spoorverkeer over de brug om 12.40 uur uur weer hervat.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "chosen_at": "2026-12-18T11:17:39.006316+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133746956828611057",
+     "posted_at": "2026-12-18T02:11:32+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133746955247288696",
+     "posted_at": "2026-12-18T02:11:31+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133795176803860895",
+     "posted_at": "2026-12-18T05:23:08+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133795174748676161",
+     "posted_at": "2026-12-18T05:23:08+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133818811069464634",
+     "posted_at": "2026-12-18T06:57:03+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133834198561480993",
+     "posted_at": "2026-12-18T07:58:12+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133846017573372033",
+     "posted_at": "2026-12-18T08:45:10+00:00"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2133852016959000934",
+     "posted_at": "2026-12-18T09:09:00+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133882925007401218",
+     "posted_at": "2026-12-18T11:11:49+00:00"
+    }
+   ]
+  }
+ ]
 }

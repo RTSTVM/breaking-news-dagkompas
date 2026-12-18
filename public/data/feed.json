@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:12:35.287017+00:00",
+ "generated": "2026-12-18T11:17:39.006316+00:00",
  "news": [
   {
    "id": "c18771",
@@ -60,8 +60,8 @@
   },
   {
    "id": "c18749",
-   "headline_nl": "Brentolie rond 90 dollar terwijl Iraanse tankeraanvallen zich verspreiden",
-   "summary_nl": "De olieprijs blijft rond 90 dollar per vat, nu aanvallen op tankers zich buiten de Straat van Hormuz uitbreiden. De onrust in de scheepvaart in het Midden-Oosten drukt op de markten.",
+   "headline_nl": "Iraanse aanvallen en mijnen treffen schepen in Golf; Brent rond 90 dollar",
+   "summary_nl": "Schepen zouden op mijnen zijn gevaren op een route die Teheran als onrechtmatig bestempelt, wat de VS betwisten. Bij Basra zijn ook drones ingezet, meldt Irak, terwijl de olieprijs rond 90 dollar blijft.",
    "rubriek": "Economie",
    "score": 6.8,
    "verified_at": "2026-12-18T10:51:48.619107+00:00",
@@ -74,6 +74,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133876198207881372"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133883785825698102"
     }
    ]
   },
@@ -116,6 +120,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133874623422845095"
+    }
+   ]
+  },
+  {
+   "id": "c18721",
+   "headline_nl": "Vingegaard: Paul Seixas 'meer dan welkom'; zaakwaarnemer reageert op UAE-gerucht",
+   "summary_nl": "Jonas Vingegaard zegt dat wielrenner Paul Seixas meer dan welkom is in zijn team. Zaakwaarnemer Joona Laukka reageert op het laatste gerucht over een overstap naar UAE.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-18T11:17:39.006316+00:00",
+   "posted_at": "2026-12-18T09:00:03+00:00",
+   "sources": [
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2133849765246882013"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2133882476397281366"
     }
    ]
   },
@@ -354,8 +377,8 @@
   },
   {
    "id": "c18521",
-   "headline_nl": "Krimbrug opnieuw geraakt; treinverkeer op brug stilgelegd",
-   "summary_nl": "Oekraïne heeft de Krimbrug opnieuw aangevallen, bevestigt de door Moskou aangestelde leider van de Krim, Aksjonov. Het treinverkeer over de brug is daarop stilgelegd.",
+   "headline_nl": "Krimbrug weer open voor treinverkeer na Oekraïense aanval",
+   "summary_nl": "Na een Oekraïense aanval op de Krimbrug lag het treinverkeer enkele uren stil. Volgens het Russische ministerie van Transport is het spoorverkeer over de brug om 12.40 uur uur weer hervat.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-18T07:03:56.488703+00:00",
@@ -3313,29 +3336,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133547805494980844"
-    }
-   ]
-  },
-  {
-   "id": "c17503",
-   "headline_nl": "Werkloosheid in Australië daalt onverwacht in november",
-   "summary_nl": "De werkloosheid in Australië is in november onverwacht gedaald, wat wijst op een veerkrachtige arbeidsmarkt ondanks vijf renteverhogingen van de centrale bank dit jaar. Het cijfer is gepubliceerd door Bloomberg.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-17T07:35:57.217252+00:00",
-   "posted_at": "2026-12-17T03:10:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133399295508254864"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133428480373104915"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://x.com/SBSNews/status/2133434525136863360"
     }
    ]
   }
