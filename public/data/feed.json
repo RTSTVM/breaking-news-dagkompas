@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:11:42.850216+00:00",
+ "generated": "2026-12-18T20:17:07.918061+00:00",
  "news": [
   {
    "id": "c19106",
@@ -399,6 +399,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2134015284130246847"
+    }
+   ]
+  },
+  {
+   "id": "c18966",
+   "headline_nl": "Liveblog WK darts: Peter Wright en Michael van Gerwen in actie",
+   "summary_nl": "Op het WK darts speelt Peter Wright in de middag en Michael van Gerwen vanavond. Het liveblog volgt de wedstrijden.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-12-18T20:17:07.918061+00:00",
+   "posted_at": "2026-12-18T14:28:45+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2133932483129360424"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2134018887586853283"
     }
    ]
   },
@@ -3289,25 +3308,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133569343606734984"
-    }
-   ]
-  },
-  {
-   "id": "c17836",
-   "headline_nl": "Saibari traint weer bij Bayern; terugkeer in selectie op zijn vroegst eind januari",
-   "summary_nl": "Ismael Saibari is terug op het trainingsveld bij Bayern München na zijn enkeloperatie. Coach Vincent Kompany verwacht hem op zijn vroegst eind januari weer in de selectie.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-17T13:29:22.982055+00:00",
-   "posted_at": "2026-12-17T11:42:28+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2133528249292460186"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133552617301151814"
     }
    ]
   }
