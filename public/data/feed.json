@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:25:14.520835+00:00",
+ "generated": "2026-12-18T19:30:15.628972+00:00",
  "news": [
   {
    "id": "c19106",
@@ -239,6 +239,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2133963439093461150"
+    }
+   ]
+  },
+  {
+   "id": "c19017",
+   "headline_nl": "Houten kerk in Oekraïne brandt af na Russische aanval",
+   "summary_nl": "Een houten kerk in Oekraïne is in vlammen opgegaan na een Russische aanval. Beelden van de brand zijn verspreid door NU.nl.",
+   "rubriek": "Buitenland",
+   "score": 4.6,
+   "verified_at": "2026-12-18T19:30:15.628972+00:00",
+   "posted_at": "2026-12-18T15:56:59+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133954688017924337"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2134006362384560128"
     }
    ]
   },
@@ -3285,29 +3304,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2133565024887005621"
-    }
-   ]
-  },
-  {
-   "id": "c17829",
-   "headline_nl": "Micron-omzet meer dan verviervoudigd, maar vooruitblik valt tegen beleggers",
-   "summary_nl": "Micron heeft de verwachtingen op de kwartaalcijfers overtroffen, met een omzet die meer dan verviervoudigd is. De omzetprognose voor komend kwartaal overtuigde beleggers echter niet, mede gezien de hoge verwachtingen rond het aandeel.",
-   "rubriek": "Economie",
-   "score": 4.45,
-   "verified_at": "2026-12-17T21:20:50.284672+00:00",
-   "posted_at": "2026-12-17T11:39:01+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133527381868503228"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133671584086814872"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133671129696846120"
     }
    ]
   }
