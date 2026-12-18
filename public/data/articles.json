@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:19:58.041642+00:00",
+ "generated": "2026-12-18T16:25:10.434756+00:00",
  "articles": [
   {
    "id": "c19013",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-18T16:19:20.531822+00:00"
+  },
+  {
+   "id": "c18982",
+   "headline": "Alcaraz wint ATP-prijs voor sportiviteit",
+   "rubriek": "Sport",
+   "lead": "Carlos Alcaraz heeft de Stefan Edberg Sportsmanship Award van de ATP gewonnen. De tennisser kreeg de prijs tijdens de ATP Awards.",
+   "body": "De Spanjaard won de onderscheiding voor sportiviteit. De ATP Tour sprak op social media van een prijs die 'well deserved' is.\n\nVoor Alcaraz is het niet de eerste keer. Hij pakt de ATP Sportsmanship Award opnieuw, zo meldt een tweede bericht.",
+   "published_at": "2026-12-18T15:02:58+00:00",
+   "sources": [
+    {
+     "name": "ATP Tour",
+     "url": "https://x.com/atptour/status/2133941097449599273"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2133951788319453428"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c18982.jpg",
+    "credit": "ATP Tour",
+    "credit_url": "https://x.com/atptour/status/2133941097449599273",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-18T16:25:10.420978+00:00"
   },
   {
    "id": "c18983",
@@ -17402,38 +17430,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T07:26:52.575852+00:00"
-  },
-  {
-   "id": "c14630",
-   "headline": "Politie arresteert betogers die snelweg in Tel Aviv blokkeerden",
-   "rubriek": "Buitenland",
-   "lead": "Israëlische politie heeft zaterdagavond betogers opgepakt die de belangrijkste snelweg van Tel Aviv blokkeerden. Ze protesteerden tegen de nieuwe regering van premier Gadi Eisenkot.",
-   "body": "Duizenden rechtse betogers sloten de snelweg af en kwamen oog in oog te staan met de oproerpolitie. Onder hen waren leden van de voormalige regering van Benjamin Netanyahu, die net hun post kwijt zijn.\n\nNetanyahu had eerder een \"meedogenloze strijd\" beloofd om zijn opvolger ten val te brengen. Eisenkot staat volgens de berichten meer in het politieke midden dan zijn voorganger.\n\nDe politie pakte mensen op die de weg bleven blokkeren. Hoeveel betogers zijn aangehouden, is niet gemeld.",
-   "published_at": "2026-12-14T07:00:44+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132370183943500094"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132410736400097767"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/6326493/pexels-photo-6326493.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Sunan Kasurjaga",
-    "credit_url": "https://www.pexels.com/@sunan-kasurjaga-3881692",
-    "pexels_id": 6326493,
-    "origin": "pexels"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_5_100849.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_5_100849.jpg",
-    "duration_s": 34
-   },
-   "version": 2,
-   "written_at": "2026-12-14T10:02:36.796955+00:00"
   }
  ]
 }
