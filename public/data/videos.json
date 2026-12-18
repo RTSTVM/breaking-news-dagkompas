@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-18T12:16:31.398634+00:00",
+ "generated": "2026-12-18T13:16:14.162867+00:00",
  "videos": [
+  {
+   "date": "2026-12-18",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c18618",
+   "headline_nl": "Sara Duterte accepteert afzetting als Filipijns vicepresident",
+   "rubriek": "Buitenland",
+   "duration_s": 32,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_3_131608.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_3_131608.jpg",
+   "produced_at": "2026-12-18T13:16:14.162710+00:00"
+  },
   {
    "date": "2026-12-18",
    "position": 2,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_3_132200.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_3_132200.jpg",
    "produced_at": "2026-12-08T13:22:06.464918+00:00"
-  },
-  {
-   "date": "2026-12-08",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c9542",
-   "headline_nl": "VK: leeftijdscontrole via paspoort of creditcard bij socialemediaverbod onder 16",
-   "rubriek": "Buitenland",
-   "duration_s": 38,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_2_131726.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_2_131726.jpg",
-   "produced_at": "2026-12-08T13:17:33.286816+00:00"
   }
  ],
  "show": {
