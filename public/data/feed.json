@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-18T17:41:18.712410+00:00",
+ "generated": "2026-12-18T17:46:19.802744+00:00",
  "news": [
+  {
+   "id": "c19065",
+   "headline_nl": "Netflix stopt met derde seizoen van sitcom Leanne; CBS in beeld voor overname",
+   "summary_nl": "Netflix zet geen derde seizoen van de sitcom Leanne met Leanne Morgan voort. Studio Warner Bros. Television zou proberen de serie onder te brengen bij CBS.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-18T17:46:19.802744+00:00",
+   "posted_at": "2026-12-18T17:00:10+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133972541542982037"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133970591581683835"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133973563627504091"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2133979870388748691"
+    }
+   ]
+  },
   {
    "id": "c19053",
    "headline_nl": "Henry Coates verslaat Peter Wright 3-1 op WK darts en gaat door naar ronde twee",
@@ -876,6 +903,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2133831624353608141"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133978943950553340"
     }
    ]
   },
@@ -3281,29 +3312,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133600441464226029"
-    }
-   ]
-  },
-  {
-   "id": "c17750",
-   "headline_nl": "Olieprijs stijgt 3% nu Iran de aanvallen op tankers in het Midden-Oosten opvoert",
-   "summary_nl": "De olieprijs is met ruim 3 procent gestegen nadat Iran de aanvallen op tankers in het Midden-Oosten heeft opgevoerd. Het risico voor de scheepvaart in de regio neemt daarmee verder toe.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-17T13:40:03.664807+00:00",
-   "posted_at": "2026-12-17T09:54:32+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2133501088816931156"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133555284555571466"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133597566767890678"
     }
    ]
   }
