@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-18T14:08:45.852338+00:00",
+ "generated": "2026-12-18T14:14:25.100996+00:00",
  "news": [
+  {
+   "id": "c18927",
+   "headline_nl": "Amateurvoetbal gaat dit weekend door; KNVB biedt noodformulieren aan",
+   "summary_nl": "Het amateurvoetbal kan dit weekend doorgaan. Als de digitale wedstrijdsystemen niet op tijd werken, biedt de KNVB noodwedstrijdformulieren aan.",
+   "rubriek": "Sport",
+   "score": 4.45,
+   "verified_at": "2026-12-18T14:14:25.100996+00:00",
+   "posted_at": "2026-12-18T13:54:06+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133923763850985880"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2133926963337162948"
+    }
+   ]
+  },
   {
    "id": "c18913",
    "headline_nl": "Pogacar-ploeg: plan voor rest van het seizoen volgt later vandaag",
@@ -331,6 +350,25 @@
    ]
   },
   {
+   "id": "c18706",
+   "headline_nl": "Duitse Bondsraad stemt voor onderzoek naar mogelijk verbod op AfD",
+   "summary_nl": "De Duitse Bondsraad heeft ingestemd met een onderzoek naar een mogelijk verbod op de snelgroeiende AfD. Of het verbod er komt, is nog onduidelijk.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-18T14:14:25.100996+00:00",
+   "posted_at": "2026-12-18T08:41:19+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133845051616698372"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133926212854534281"
+    }
+   ]
+  },
+  {
    "id": "c18699",
    "headline_nl": "TU Delft: onderzoeksdata gestolen bij gerichte hack, vermoedelijk door ander land",
    "summary_nl": "TU Delft meldt dat onderzoeksdata is buitgemaakt bij een gerichte hack. Volgens de universiteit is een ander land vermoedelijk de dader.",
@@ -591,6 +629,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133892820012278011"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133926600559481128"
     }
    ]
   },
@@ -3318,48 +3360,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133479065113727208"
-    }
-   ]
-  },
-  {
-   "id": "c17593",
-   "headline_nl": "Gemeentelijke woonlasten stijgen opnieuw sterk",
-   "summary_nl": "De gemeentelijke woonlasten stijgen weer flink, tot onvrede van burgers. Kritiek is er vooral op het ontbreken van duidelijkheid over waar het geld naartoe gaat.",
-   "rubriek": "Binnenland",
-   "score": 3.55,
-   "verified_at": "2026-12-17T10:00:00.565056+00:00",
-   "posted_at": "2026-12-17T06:01:16+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133442382674768073"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133501743929475447"
-    }
-   ]
-  },
-  {
-   "id": "c17586",
-   "headline_nl": "G20-top in Miami is afgelopen",
-   "summary_nl": "De G20-top in Miami is afgelopen, meldt de South China Morning Post. De top stond eerder vooral in het teken van de uitsluiting van Zuid-Afrika en de kritiek van Lula op Trump.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-17T13:45:20.188738+00:00",
-   "posted_at": "2026-12-17T05:54:01+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133440560094461997"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133451129656594766"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2133556872313790671"
     }
    ]
   }
