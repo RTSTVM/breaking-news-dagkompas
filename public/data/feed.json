@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:05:28.772457+00:00",
+ "generated": "2026-12-18T17:10:29.872162+00:00",
  "news": [
   {
    "id": "c19053",
@@ -402,6 +402,29 @@
    ]
   },
   {
+   "id": "c18830",
+   "headline_nl": "Belgische en Franse justitie neemt duizenden vervalste kunstwerken in beslag",
+   "summary_nl": "Justitie in België en Frankrijk heeft duizenden vervalste kunstwerken in beslag genomen, waaronder werken die aan Picasso worden toegeschreven. Een deskundige concludeerde dat vrijwel alle onderzochte stukken vals zijn, en justitie onderzoekt een internationaal netwerk.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-18T17:10:29.872162+00:00",
+   "posted_at": "2026-12-18T11:58:25+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133894652931526840"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133969901022826829"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133969828897571060"
+    }
+   ]
+  },
+  {
    "id": "c18771",
    "headline_nl": "DNB verhoogt groeiverwachting Nederlandse economie door sterkere export",
    "summary_nl": "De Nederlandsche Bank schat de economische groei in Nederland hoger in dan eerder, dankzij een gestegen export. De inflatie blijft echter hardnekkig.",
@@ -555,6 +578,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133896595389206639"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133971365808009697"
     }
    ]
   },
@@ -3273,33 +3300,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2133597566767890678"
-    }
-   ]
-  },
-  {
-   "id": "c17745",
-   "headline_nl": "Dune: Part Three stijgt naar ruim 19 miljoen dollar in Amerikaanse previews",
-   "summary_nl": "Volgens de bijgewerkte boxofficecijfers van Deadline haalt Dune: Part Three inmiddels ruim 19 miljoen dollar aan Amerikaanse previews. Eerder werd een opbrengst van ruim 17 miljoen dollar gemeld.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.0,
-   "verified_at": "2026-12-17T13:34:43.293202+00:00",
-   "posted_at": "2026-12-17T09:46:55+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133499172955557981"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133519740022771928"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133553877358199091"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2133638462217535588"
     }
    ]
   }
