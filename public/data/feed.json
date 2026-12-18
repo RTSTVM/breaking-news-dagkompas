@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-18T14:40:25.270818+00:00",
+ "generated": "2026-12-18T14:45:57.198084+00:00",
  "news": [
+  {
+   "id": "c18935",
+   "headline_nl": "New York Fed-topman Williams: rente waarschijnlijk verder omhoog nodig",
+   "summary_nl": "New York Fed-president John Williams zegt dat de rente waarschijnlijk verder moet stijgen door sterke Amerikaanse vraag die de inflatie aanwakkert. Zijn uitspraak kan de verwachtingen voor het Fed-beleid beïnvloeden.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-18T14:45:57.198084+00:00",
+   "posted_at": "2026-12-18T14:12:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133928281619431636"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133935187398373561"
+    }
+   ]
+  },
   {
    "id": "c18927",
    "headline_nl": "Amateurvoetbal gaat dit weekend door; KNVB biedt noodformulieren aan",
@@ -411,6 +430,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2133833658301821436"
+    }
+   ]
+  },
+  {
+   "id": "c18668",
+   "headline_nl": "Man krijgt taakstraf voor plassen op bezoekers concert Morgan Wallen",
+   "summary_nl": "Een man is veroordeeld tot een taakstraf voor het plassen over bezoekers van een concert van Morgan Wallen. Hij had dit eerder bekend.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-18T14:45:57.198084+00:00",
+   "posted_at": "2026-12-18T07:52:13+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133832694786068731"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133935970495963429"
     }
    ]
   },
@@ -3318,52 +3356,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133544003152773129"
-    }
-   ]
-  },
-  {
-   "id": "c17589",
-   "headline_nl": "Amerikaanse aandelenfutures stijgen voor tweede sessie op nieuwe AI-deals",
-   "summary_nl": "Amerikaanse aandelenfutures zetten hun winst voort voor een tweede sessie. Een reeks AI-deals heeft de risicobereidheid van beleggers aangewakkerd en techaandelen doen herstel.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-17T09:49:29.764069+00:00",
-   "posted_at": "2026-12-17T06:03:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133442826964799786"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2133498242767761501"
-    }
-   ]
-  },
-  {
-   "id": "c17592",
-   "headline_nl": "Wereldwijde kolenvraag stijgt in 2026 licht door verstoringen bij Hormuz",
-   "summary_nl": "Het Internationaal Energieagentschap verwacht dat de wereldwijde kolenvraag in 2026 licht stijgt. Verstoringen van energiestromen door de Straat van Hormuz hebben de gasprijzen opgedreven.",
-   "rubriek": "Economie",
-   "score": 3.9,
-   "verified_at": "2026-12-17T07:35:57.217252+00:00",
-   "posted_at": "2026-12-17T06:02:19+00:00",
-   "sources": [
-    {
-     "name": "International Energy Agency",
-     "url": "https://x.com/IEA/status/2133442649122132062"
-    },
-    {
-     "name": "Stephen Stapczynski",
-     "url": "https://x.com/SStapczynski/status/2133448486687588571"
-    },
-    {
-     "name": "Javier Blas",
-     "url": "https://x.com/JavierBlas/status/2133465430261932287"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133479065113727208"
     }
    ]
   }
