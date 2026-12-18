@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-18T02:36:03.217256+00:00",
+ "generated": "2026-12-18T02:41:20.576530+00:00",
  "news": [
+  {
+   "id": "c18476",
+   "headline_nl": "VS: Trump-citaat over Taiwan dat China hem toeschrijft is onjuist",
+   "summary_nl": "De Amerikaanse regering stelt dat een uitspraak van Trump over Taiwan, die China aan hem toeschrijft, niet klopt. Het gaat om een kwestie in de spanningen tussen de VS en China.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-18T02:41:20.576530+00:00",
+   "posted_at": "2026-12-18T00:13:05+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133717148614685071"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133752824316232153"
+    }
+   ]
+  },
   {
    "id": "c18437",
    "headline_nl": "The Gilded Age haalt serierecord van 5,4 miljoen kijkers",
@@ -3309,25 +3328,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2133457129042297226"
-    }
-   ]
-  },
-  {
-   "id": "c17330",
-   "headline_nl": "Amerikaanse staatsobligaties dalen door tegenstrijdige signalen over de economie",
-   "summary_nl": "Amerikaanse staatsobligaties zijn overwegend gedaald, vooral de langere looptijden, waardoor de rentecurve verder steiler wordt. Beleggers wegen tegenstrijdige signalen over de economie af.",
-   "rubriek": "Economie",
-   "score": 4.35,
-   "verified_at": "2026-12-17T07:35:57.217252+00:00",
-   "posted_at": "2026-12-16T21:05:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133307437264343292"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2133460865500237970"
     }
    ]
   }
