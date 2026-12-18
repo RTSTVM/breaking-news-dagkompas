@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-18T13:29:19.230944+00:00",
+ "generated": "2026-12-18T13:32:10.792205+00:00",
  "videos": [
+  {
+   "date": "2026-12-18",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c18699",
+   "headline_nl": "Onderzoeksgegevens TU Delft buitgemaakt door buitenlandse hackers",
+   "rubriek": "Tech",
+   "duration_s": 27,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_6_133204.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_6_133204.jpg",
+   "produced_at": "2026-12-18T13:32:10.792047+00:00"
+  },
   {
    "date": "2026-12-18",
    "position": 5,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_6_133258.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_6_133258.jpg",
    "produced_at": "2026-12-08T13:33:05.071045+00:00"
-  },
-  {
-   "date": "2026-12-08",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c9647",
-   "headline_nl": "Trump: Zelensky 'nooit overwogen' voor uitnodiging G20-top in Miami",
-   "rubriek": "Buitenland",
-   "duration_s": 33,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_5_132752.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_5_132752.jpg",
-   "produced_at": "2026-12-08T13:27:57.592101+00:00"
   }
  ],
  "show": {
