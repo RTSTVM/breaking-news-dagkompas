@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:14:32.895673+00:00",
+ "generated": "2026-12-18T19:19:49.442208+00:00",
  "news": [
   {
    "id": "c19106",
@@ -21,6 +21,10 @@
     {
      "name": "Christopher Miller",
      "url": "https://x.com/ChristopherJM/status/2133997740648444219"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2134003466078970326"
     }
    ]
   },
@@ -40,6 +44,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133993980547170346"
+    }
+   ]
+  },
+  {
+   "id": "c19094",
+   "headline_nl": "El Niño treft Zuid-Amerika: tienduizenden ontheemd, tientallen doden",
+   "summary_nl": "De extreme weersverschijnselen van El Niño hebben in Zuid-Amerika tienduizenden mensen ontheemd en tientallen doden geëist. De gevolgen zijn nog niet volledig in beeld.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-18T19:19:49.442208+00:00",
+   "posted_at": "2026-12-18T17:58:29+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133985264418615434"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2134004521340690892"
     }
    ]
   },
@@ -3285,25 +3308,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2133671129696846120"
-    }
-   ]
-  },
-  {
-   "id": "c17822",
-   "headline_nl": "Tour de France Femmes start in 2028 weer in Frankrijk na twee jaar elders",
-   "summary_nl": "De Tour de France Femmes keert in 2028 terug naar Frankrijk na twee jaar buiten het land. De start van de vrouwenwedstrijd is daarmee vastgelegd.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-17T13:02:54.550367+00:00",
-   "posted_at": "2026-12-17T11:13:14+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2133520893632446731"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2133546294425895055"
     }
    ]
   }
