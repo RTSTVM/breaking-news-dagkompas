@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:43:30.424403+00:00",
+ "generated": "2026-12-18T11:48:39.435519+00:00",
  "news": [
   {
    "id": "c18771",
@@ -21,6 +21,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133886002670252439"
+    }
+   ]
+  },
+  {
+   "id": "c18768",
+   "headline_nl": "Pochettino: Manchester United moet mogelijk geld uitgeven om degradatie te voorkomen",
+   "summary_nl": "Manchester United-coach Pochettino sprak over de transferperiode in januari en de vraag of de club moet investeren om degradatie te vermijden. Hij zei dat hij over sommige spelers ja en over andere nee zou zeggen.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-18T11:48:39.435519+00:00",
+   "posted_at": "2026-12-18T10:24:52+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2133871749930352668"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2133871109820879039"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2133890267774373923"
     }
    ]
   },
@@ -162,6 +185,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2133882476397281366"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/WielerFlits/status/2133891166106165728"
     }
    ]
   },
@@ -326,6 +353,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133784995810451491"
+    }
+   ]
+  },
+  {
+   "id": "c18545",
+   "headline_nl": "Luigi Mangione kan levenslang krijgen bij strafoplegging vrijdag",
+   "summary_nl": "Luigi Mangione staat op vrijdag voor de strafoplegging en riskeert een levenslange gevangenisstraf. De BBC meldt dat de rechter op die dag de straf bepaalt.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-18T11:48:39.435519+00:00",
+   "posted_at": "2026-12-18T03:16:11+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133763225699144186"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133890532359221356"
     }
    ]
   },
@@ -3286,52 +3332,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2133542873995894830"
-    }
-   ]
-  },
-  {
-   "id": "c17543",
-   "headline_nl": "Congres kantelt Trump-veto; Epstein-dossierwet van kracht, slachtoffers klagen DOJ aan",
-   "summary_nl": "Het Congres heeft het veto van president Trump op de wet over de Epstein-dossiers overruled, waardoor de wet van kracht wordt. Enkele uren later hebben Epstein-slachtoffers het Amerikaanse ministerie van Justitie aangeklaagd.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-17T07:35:57.217252+00:00",
-   "posted_at": "2026-12-17T04:46:03+00:00",
-   "sources": [
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2133423454162427953"
-    },
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2133427166020870415"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2133429731273887755"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133429172978495700"
-    }
-   ]
-  },
-  {
-   "id": "c17527",
-   "headline_nl": "Nederlanders geven minder uit bij Chinese webshops",
-   "summary_nl": "Nederlandse consumenten besteden minder geld bij Chinese webshops dan voorheen. Het bericht van NRC gaat over deze daling in de uitgaven.",
-   "rubriek": "Economie",
-   "score": 4.15,
-   "verified_at": "2026-12-17T07:35:57.217252+00:00",
-   "posted_at": "2026-12-17T04:03:07+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133412650654617864"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133428839195754829"
     }
    ]
   }
