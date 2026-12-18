@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-18T10:20:32.545565+00:00",
+ "generated": "2026-12-18T10:25:33.652303+00:00",
  "news": [
+  {
+   "id": "c18724",
+   "headline_nl": "Baggerbedrijf Boskalis verhuist van Nederland naar Luxemburg",
+   "summary_nl": "Het baggerbedrijf Boskalis verplaatst zijn zetel van Nederland naar Luxemburg. Het nieuws is vandaag bekendgemaakt.",
+   "rubriek": "Economie",
+   "score": 5.9,
+   "verified_at": "2026-12-18T10:25:33.652303+00:00",
+   "posted_at": "2026-12-18T09:18:57+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133854521625399782"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133869434297053635"
+    }
+   ]
+  },
+  {
+   "id": "c18699",
+   "headline_nl": "Onderzoeksgegevens TU Delft buitgemaakt door buitenlandse hackers",
+   "summary_nl": "Hackers uit een ander land hebben onderzoeksgegevens van de TU Delft buitgemaakt. Het is nog onduidelijk welke gegevens precies zijn meegenomen.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "verified_at": "2026-12-18T10:25:33.652303+00:00",
+   "posted_at": "2026-12-18T08:21:27+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133840048843874619"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133869471496315094"
+    }
+   ]
+  },
   {
    "id": "c18663",
    "headline_nl": "China zet AI in tegen fraude en deepfakes, terwijl oplichters dezelfde techniek gebruiken",
@@ -3290,52 +3328,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2133474509294358893"
-    }
-   ]
-  },
-  {
-   "id": "c17459",
-   "headline_nl": "Vier actieve en één gepensioneerde Japanse zelfverdedigingsmacht-leden opgepakt na dood",
-   "summary_nl": "De Japanse politie heeft één gepensioneerd en vier actieve leden van de Grondzelfverdedigingsmacht aangehouden. Het gaat om de dood van een collega na 'privétraining' in september in centraal Japan.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-17T07:35:57.217252+00:00",
-   "posted_at": "2026-12-17T01:35:29+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2133375498432712928"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133432601276792973"
-    }
-   ]
-  },
-  {
-   "id": "c17447",
-   "headline_nl": "EU-leiders besluiten alle resterende toetredingsonderhandelingen met Oekraïne te openen",
-   "summary_nl": "De EU-leiders hebben ingestemd met het openen van alle resterende toetredingsonderhandelingen met Oekraïne, waarmee verzet van enkele lidstaten is doorbroken. Hiermee komt Oekraïne een stap dichterbij toetreding tot de Unie.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-17T01:23:55.491240+00:00",
-   "posted_at": "2026-12-17T01:12:07+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2133369618710364239"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133370957070774747"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133393009660006542"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2133563568062644473"
     }
    ]
   }
