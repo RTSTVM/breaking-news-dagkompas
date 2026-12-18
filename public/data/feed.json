@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-18T18:38:12.855720+00:00",
+ "generated": "2026-12-18T18:43:35.662664+00:00",
  "news": [
+  {
+   "id": "c19103",
+   "headline_nl": "Aandelen Perella Weinberg kelderen na bericht over vertrek twee topbankers naar rivaal",
+   "summary_nl": "Het aandeel van investeringsbank Perella Weinberg Partners is vrijdag sterk gedaald nadat werd gemeld dat twee van de topbankers naar een concurrent vertrekken. Het bedrijf verliest hiermee belangrijke krachten.",
+   "rubriek": "Economie",
+   "score": 4.6,
+   "verified_at": "2026-12-18T18:43:35.662664+00:00",
+   "posted_at": "2026-12-18T18:18:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133990191060689140"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133993980547170346"
+    }
+   ]
+  },
   {
    "id": "c19082",
    "headline_nl": "KNVB informeert betrokkenen na datalek bij ICT-leverancier",
@@ -3285,25 +3304,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2133553226284933221"
-    }
-   ]
-  },
-  {
-   "id": "c17813",
-   "headline_nl": "WK darts: Kosters, Van Duijvenbode en Wattimena treden aan",
-   "summary_nl": "Op het WK darts spelen debutant Stef Kosters, Dirk van Duijvenbode en Jermaine Wattimena vandaag in de middagsessie. De wedstrijden zijn live te volgen.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-17T20:28:59.734323+00:00",
-   "posted_at": "2026-12-17T11:07:02+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2133519334244831519"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2133659584774688941"
     }
    ]
   }
