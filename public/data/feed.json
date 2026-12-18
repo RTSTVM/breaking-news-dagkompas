@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-18T23:02:58.622009+00:00",
+ "generated": "2026-12-18T23:08:14.211148+00:00",
  "news": [
+  {
+   "id": "c19265",
+   "headline_nl": "Amerikaanse militair veroordeeld om weddenschap op Maduro-arrestatie op Polymarket",
+   "summary_nl": "Een Amerikaanse militair is schuldig bevonden aan handel op de voorspellingsmarkt Polymarket, waarbij hij inzette op de arrestatie van Maduro. De zaak draait om het gebruik van voorkennis bij weddenschappen op politieke gebeurtenissen.",
+   "rubriek": "Buitenland",
+   "score": 5.35,
+   "verified_at": "2026-12-18T23:08:14.211148+00:00",
+   "posted_at": "2026-12-18T22:52:59+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2134059377933865322"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134061272693870715"
+    }
+   ]
+  },
   {
    "id": "c19238",
    "headline_nl": "OH Leuven verliest voor het eerst onder Dirk Kuijt na nipte nederlaag",
@@ -3301,33 +3320,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133548616279011731"
-    }
-   ]
-  },
-  {
-   "id": "c17855",
-   "headline_nl": "Speciale politieteams krijgen luchtdrukwapen voor jaarwisseling",
-   "summary_nl": "Speciale politieteams krijgen tijdens de jaarwisseling een nieuw luchtdrukwapen. Het wapen moet de inzet tijdens de drukke en onrustige oudejaarsnacht veiliger maken.",
-   "rubriek": "Binnenland",
-   "score": 4.4,
-   "verified_at": "2026-12-17T12:31:34.519402+00:00",
-   "posted_at": "2026-12-17T12:05:54+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133534147939377422"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133539497748976093"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2133560421621940511"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133567430240645587"
     }
    ]
   }
