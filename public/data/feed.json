@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T15:27:42.424615+00:00",
+ "generated": "2026-12-18T15:32:43.531557+00:00",
  "news": [
   {
    "id": "c18935",
@@ -476,6 +476,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133920018098160041"
+    }
+   ]
+  },
+  {
+   "id": "c18681",
+   "headline_nl": "Frankrijk zet zaterdag 70.000 agenten in om rellen en plunderingen te voorkomen",
+   "summary_nl": "De Franse autoriteiten zetten zaterdag 70.000 politieagenten op straat om rellen en plunderingen te voorkomen. Het besluit volgt op zorgen over onrust in het land.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-18T15:32:43.531557+00:00",
+   "posted_at": "2026-12-18T08:03:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133835419364078001"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133946388291461341"
     }
    ]
   },
@@ -3329,25 +3348,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133582656998666616"
-    }
-   ]
-  },
-  {
-   "id": "c17620",
-   "headline_nl": "Ziekteverzuim op weg naar recordjaar; november hoogste aantal meldingen in 20 jaar",
-   "summary_nl": "In november zijn zoveel werknemers ziek gemeld als in twintig jaar niet, en het ziekteverzuim stevent af op een recordjaar. Dit legt extra druk op werkgevers en de zorg.",
-   "rubriek": "Binnenland",
-   "score": 5.9,
-   "verified_at": "2026-12-17T07:35:57.217252+00:00",
-   "posted_at": "2026-12-17T06:42:40+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133452804907753859"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133458906407903578"
     }
    ]
   }

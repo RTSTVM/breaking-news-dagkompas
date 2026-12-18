@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T15:28:05.529623+00:00",
+ "generated": "2026-12-18T15:33:19.904164+00:00",
  "articles": [
   {
    "id": "c18935",
@@ -648,6 +648,34 @@
    },
    "version": 2,
    "written_at": "2026-12-18T10:28:45.583408+00:00"
+  },
+  {
+   "id": "c18681",
+   "headline": "Frankrijk zet zaterdag 70.000 agenten in om rellen en plunderingen te voorkomen",
+   "rubriek": "Buitenland",
+   "lead": "Frankrijk zet zaterdag opnieuw zo'n 70.000 agenten en gendarmes in om rellen en plunderingen te voorkomen tijdens een nieuwe landelijke betogingsdag tegen de stijgende kosten van levensonderhoud.",
+   "body": "President Emmanuel Macron riep vrijdag een defensie- en nationale veiligheidsraad bijeen in het Élysée. De autoriteiten vrezen een herhaling van de onrust van 17 oktober.\n\nBinnenlandminister Laurent Nuñez zei donderdag dat hij zich zorgen maakt over 'verontrustende oproepen' met een 'opstandige toon' op sociale media. 'We zullen absoluut onverzettelijk zijn', zei hij. 'We richten ons op risicogroepen.' Al op dinsdag noemde hij zaterdag in een bericht aan de prefecten een dag met een hoog risico.\n\nIn de stadscentra en in de buurt van winkelcentra zijn demonstraties verboden. De veiligheidsmaatregelen blijven ook zondag van kracht. Het laatste weekend voor kerst is voor veel winkeliers cruciaal, omdat zij in deze periode een flink deel van hun jaaromzet draaien.\n\nDe geweldsuitbarstingen van 17 en 18 oktober, aan de rand van optochten tegen de hoge kosten van levensonderhoud, veroorzaakten volgens een Franse verzekeraarsorganisatie meer dan 200 miljoen euro aan schade.\n\nSindsdien kondigde de regering een reeks maatregelen aan om tegemoet te komen aan de zorgen van de betogers, vooral van jongeren. Zo gaat er 2 miljard euro extra naar onderwijs in Frankrijk. Die maatregelen hangen nog af van goedkeuring van de staatsbegroting. Premier Sébastien Lecornu lijkt die weddenschap te gaan winnen. Vanwege het verzet van linkse fracties in het parlement besloot hij de begroting zonder stemming door te drukken.",
+   "published_at": "2026-12-18T08:03:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133835419364078001"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133946388291461341"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c18681.jpg",
+    "credit": "Euronews",
+    "credit_url": "https://x.com/euronews/status/2133946388291461341",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-18T15:33:19.891308+00:00"
   },
   {
    "id": "c18663",
@@ -17406,34 +17434,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T06:40:08.125749+00:00"
-  },
-  {
-   "id": "c14612",
-   "headline": "Europese gasprijs zakt naar laagste niveau sinds eind september",
-   "rubriek": "Economie",
-   "lead": "De Europese gasprijs zakt verder. Op maandagochtend stond de prijs op de Amsterdamse gasbeurs op ongeveer 71 euro per megawattuur, het laagste niveau sinds eind september.",
-   "body": "Tijdens de handel daalde de prijs op het laagste punt met 5 procent tot 70,78 euro per megawattuur. Het milde decemberweer en extra leveringen van vloeibaar gas (lng) uit de Verenigde Staten dragen bij aan die daling.\n\nDe afgelopen maanden steeg de gasprijs juist flink. Dat kwam door de Iran-oorlog, waardoor minder olie door de Straat van Hormuz wordt vervoerd. Eind oktober piekte de prijs op 104 euro. Voor het eerst sinds 2020 kwam gas daarmee weer boven de 100 euro uit. Vergeleken met een jaar geleden is gas nog altijd ongeveer 33 euro per megawattuur duurder.\n\nHet zachte weer helpt ook de Nederlandse gasvoorraad. Door de verstoringen op de wereldmarkt waren de gasbergingen voor dit winterseizoen minder goed gevuld dan in andere jaren. De koude novembermaand zorgde er bovendien voor dat de voorraad snel slonk. Nu is de opslag voor 49,9 procent gevuld. Vorig jaar rond deze tijd was dat 57,8 procent. Nederland eindigde die winter met nog maar 4,5 procent gas in opslag.\n\nTerwijl de gasprijs daalde, stegen de elektriciteitsprijzen de laatste weken. Er was te weinig wind en zon, waardoor wind- en zonneparken amper aan de vraag naar stroom konden voldoen. In Nederland, Duitsland, Frankrijk en België schoot de inkoopprijs voor stroom vorige week even omhoog naar 15.000 euro per megawattuur. Dat is gelijk aan het Europese prijsplafond. Normaal ligt die prijs tussen de 175 en 250 euro.",
-   "published_at": "2026-12-14T06:17:15+00:00",
-   "sources": [
-    {
-     "name": "Stephen Stapczynski",
-     "url": "https://x.com/SStapczynski/status/2132359244527890498"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132374562738180444"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14612.jpg",
-    "credit": "NRC",
-    "credit_url": "https://www.nrc.nl/nieuws/2026/12/14/daling-van-gasprijzen-zet-door-dankzij-milde-decembermaand-a4943725?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261214",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T07:27:07.439999+00:00"
   }
  ]
 }
