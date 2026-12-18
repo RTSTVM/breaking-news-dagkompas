@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:58:42.714900+00:00",
+ "generated": "2026-12-18T07:03:56.488703+00:00",
  "news": [
   {
    "id": "c18584",
@@ -90,6 +90,33 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133789208057700662"
+    }
+   ]
+  },
+  {
+   "id": "c18521",
+   "headline_nl": "Oekraïne zou Krimbrug opnieuw aanvallen; treinverkeer op brug stilgelegd",
+   "summary_nl": "Volgens Telegram-kanalen en The Kyiv Independent heeft Oekraïne de Krimbrug opnieuw aangevallen, weken nadat een aanval een deel van de brug deed instorten. Een lokale spoorwegexploitant meldt dat het forensverkeer tussen Kerch en Taman tijdelijk is stilgelegd.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-18T07:03:56.488703+00:00",
+   "posted_at": "2026-12-18T02:11:31+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133746956828611057"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133746955247288696"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133795176803860895"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133795174748676161"
     }
    ]
   },
@@ -3317,25 +3344,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2133333402912981337"
-    }
-   ]
-  },
-  {
-   "id": "c17369",
-   "headline_nl": "SEC: uitlenen van crypto via smartcontracts geen effectenaanbod onder voorwaarden",
-   "summary_nl": "De Amerikaanse toezichthouder SEC stelt dat permissionless uitlenen van crypto-activa via onveranderlijke smartcontracts niet geldt als aanbod of verkoop van effecten. Dat geldt alleen als niemand de rendementen materieel kan beïnvloeden.",
-   "rubriek": "Economie",
-   "score": 4.35,
-   "verified_at": "2026-12-16T22:23:02.592210+00:00",
-   "posted_at": "2026-12-16T22:02:20+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2133321855872458956"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2133325918860894589"
     }
    ]
   }
