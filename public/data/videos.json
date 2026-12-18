@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-17T13:15:06.860801+00:00",
+ "generated": "2026-12-18T11:30:50.190710+00:00",
  "videos": [
+  {
+   "date": "2026-12-18",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c18521",
+   "headline_nl": "Krimbrug weer open voor treinverkeer na Oekraïense aanval",
+   "rubriek": "Buitenland",
+   "duration_s": 35,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_1_113043.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_1_113043.jpg",
+   "produced_at": "2026-12-18T11:30:50.190540+00:00"
+  },
   {
    "date": "2026-12-17",
    "position": 6,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_1_130445.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_1_130445.jpg",
    "produced_at": "2026-12-08T13:04:52.171095+00:00"
-  },
-  {
-   "date": "2026-12-07",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c8934",
-   "headline_nl": "Eurozone-economie groeit in derde kwartaal met 0,4 procent",
-   "rubriek": "Economie",
-   "duration_s": 32,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_6_131701.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-07/item_6_131701.jpg",
-   "produced_at": "2026-12-07T13:17:06.948722+00:00"
   }
  ],
  "show": {
