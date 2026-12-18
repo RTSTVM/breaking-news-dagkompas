@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:32:33.632717+00:00",
+ "generated": "2026-12-18T06:37:46.500727+00:00",
  "news": [
   {
    "id": "c18584",
@@ -293,6 +293,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2133697635286687982"
+    }
+   ]
+  },
+  {
+   "id": "c18393",
+   "headline_nl": "Meta wil Muse for Enterprise in eerste helft 2027 lanceren",
+   "summary_nl": "Meta wil volgens een interne memo in de eerste helft van 2027 Muse for Enterprise lanceren. Het bedrijf bouwt een verkoopteam en werkt met Accenture, Deloitte en IBM aan verkoop van zijn AI-producten aan grote bedrijven.",
+   "rubriek": "Tech",
+   "score": 4.35,
+   "verified_at": "2026-12-18T06:37:46.500727+00:00",
+   "posted_at": "2026-12-17T21:30:06+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2133676131924500583"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133812072546791585"
     }
    ]
   },
@@ -3309,29 +3328,6 @@
     {
      "name": "Eleanor Terrett",
      "url": "https://x.com/EleanorTerrett/status/2133325918860894589"
-    }
-   ]
-  },
-  {
-   "id": "c17366",
-   "headline_nl": "Zelensky zoekt steun van Europese bondgenoten in Brussel na uitsluiting van G20",
-   "summary_nl": "Zelensky is niet uitgenodigd voor de G20-top en zoekt daarom steun bij Europese partners in Brussel. Het gaat om een diplomatieke zet in het overleg over vrede en steun voor Oekraïne.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-16T22:17:59.370838+00:00",
-   "posted_at": "2026-12-16T22:00:38+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133321430007779643"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2133323762397233466"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/POLITICOEurope/status/2133470097079488663"
     }
    ]
   }

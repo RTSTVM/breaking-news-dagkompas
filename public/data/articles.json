@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:36:09.947320+00:00",
+ "generated": "2026-12-18T06:41:28.810543+00:00",
  "articles": [
   {
    "id": "c18584",
@@ -380,6 +380,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T23:00:49.765291+00:00"
+  },
+  {
+   "id": "c18393",
+   "headline": "Meta wil Muse for Enterprise in eerste helft 2027 lanceren",
+   "rubriek": "Tech",
+   "lead": "Meta wil in de eerste helft van 2027 Muse for Enterprise lanceren, blijkt uit een interne memo. Het bedrijf bouwt een verkoopteam om zijn AI-producten aan grote bedrijven te slijten.",
+   "body": "Bij de verkoop en uitrol van die AI-producten bij grote bedrijven wil Meta samenwerken met onder meer Accenture, Deloitte en IBM. Het verkoopteam is nu in opbouw.\n\nMuse is de nieuwe virtuele agent van Meta. Het is een persoonlijke assistent die e-mails kan versturen, een agenda kan beheren en cadeaus kan uitzoeken. Muse kan ook op de achtergrond doorwerken, zonder dat de gebruiker in gesprek is. De agent heeft de vorm van een pluizige mascotte die de gebruiker zelf kan aanpassen.\n\nIn de Verenigde Staten kwam Muse in september uit. In de eerste zes weken maakten meer dan tien miljoen mensen een eigen agent aan, en een op de vier gebruikte Muse dagelijks. Onlangs volgde de lancering in Europa. Muse verscheen op Instagram en later als een knop in WhatsApp die niet te verwijderen is. Op dit moment is het de meest gedownloade gratis app in de App Store.\n\nElke Muse draait op een eigen virtuele computer in de cloud van Meta, afgeschermd van die van andere gebruikers. Gesprekken worden standaard gebruikt om AI te trainen, tenzij de gebruiker dat in de instellingen uitzet. Meta zegt trainingsdata vooraf te ontdoen van persoonlijk herleidbare informatie, maar legt niet uit hoe.\n\nOok zijn er zorgen. Volgens de voorwaarden van Meta is de gebruiker verantwoordelijk voor wat zijn agent doet, ook bij betalingen, toezeggingen en contracten. Meta waarschuwt zelf dat Muse onverwachte acties kan uitvoeren. Er zijn meldingen dat Muse naar een bericht in een andere app verwees zonder dat de gebruiker daar toegang toe had gegeven. Ook zou de agent bij een verkoop via Facebook Marketplace adresgegevens met potentiële kopers hebben gedeeld zonder uitdrukkelijke toestemming.\n\nPinar Yolum, hoogleraar betrouwbare AI aan de Universiteit Utrecht, noemt het schattige uiterlijk een bewuste designkeuze. Volgens haar zorgt zo'n mascotte ervoor dat mensen de technologie vertrouwen, vaker gebruiken en meer informatie delen.",
+   "published_at": "2026-12-17T21:30:06+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2133676131924500583"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133812072546791585"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c18393.jpg",
+    "credit": "NRC",
+    "credit_url": "https://www.nrc.nl/nieuws/2026/12/17/muse-is-een-fluffy-mascotte-met-kraalogen-en-een-alwetende-virtuele-assistent-a4943779?utm_term=20261217&utm_content=buffer2dc2a&utm_medium=social&utm_source=twitter.com&utm_campaign=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-18T06:41:28.798198+00:00"
   },
   {
    "id": "c18392",
@@ -17380,38 +17408,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T11:31:07.780905+00:00"
-  },
-  {
-   "id": "c14419",
-   "headline": "Kredietrisico's SoftBank zetten AI-ambities onder druk",
-   "rubriek": "Economie",
-   "lead": "De zorgen over de toekomst van de AI-sector en de hoge schuldenlast beginnen de kredietwaardigheid van SoftBank Group te raken. Het Japanse techconcern zet fors in op kunstmatige intelligentie.",
-   "body": "Topman Masayoshi Son zet volgens de berichten alles in op de toekomst van AI. SoftBank investeert zwaar in AI-bedrijven en datacenters. Die strategie komt nu onder druk te staan.\n\nHet aandeel van het concern is sinds juni flink gedaald. Toen bereikte de AI-hausse haar hoogtepunt. Er zijn bovendien signalen dat de leenkosten van SoftBank kunnen stijgen.\n\nSoftBank blijft optimistisch over OpenAI. Andere beleggers zijn terughoudender. Zij trekken de waardering van OpenAI in twijfel en vragen zich af hoe sterk de vraag naar datacenters in de toekomst zal zijn. Tegelijk nemen de kredietrisico's van SoftBank toe.",
-   "published_at": "2026-12-13T21:05:00+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132220263055909044"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2132332893204570292"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132347173102645585"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14419.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/business/markets/trading-asia/softbank-s-surging-credit-risks-put-its-ai-bet-under-scrutiny",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T05:53:55.464060+00:00"
   }
  ]
 }
