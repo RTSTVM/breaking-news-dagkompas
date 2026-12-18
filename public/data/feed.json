@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-18T13:53:24.144129+00:00",
+ "generated": "2026-12-18T13:58:25.313177+00:00",
  "news": [
+  {
+   "id": "c18874",
+   "headline_nl": "Peter Bosz geeft medische update over selectie voor duel met PEC Zwolle",
+   "summary_nl": "Trainer Peter Bosz heeft vrijdag een medische update gegeven over zijn spelerskern in aanloop naar het duel met PEC Zwolle. Het gaat om de fitheid van zijn selectie.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-18T13:58:25.313177+00:00",
+   "posted_at": "2026-12-18T12:59:26+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133910008383394019"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/ADSportwereld/status/2133921605688697216"
+    }
+   ]
+  },
   {
    "id": "c18771",
    "headline_nl": "DNB verhoogt groeiverwachting Nederlandse economie door sterkere export",
@@ -263,8 +282,8 @@
   },
   {
    "id": "c18699",
-   "headline_nl": "Onderzoeksgegevens TU Delft buitgemaakt door buitenlandse hackers",
-   "summary_nl": "Hackers uit een ander land hebben onderzoeksgegevens van de TU Delft buitgemaakt. Het is nog onduidelijk welke gegevens precies zijn meegenomen.",
+   "headline_nl": "TU Delft: onderzoeksdata gestolen bij gerichte hack, vermoedelijk door ander land",
+   "summary_nl": "TU Delft meldt dat onderzoeksdata is buitgemaakt bij een gerichte hack. Volgens de universiteit is een ander land vermoedelijk de dader.",
    "rubriek": "Tech",
    "score": 5.8,
    "verified_at": "2026-12-18T10:25:33.652303+00:00",
@@ -277,6 +296,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133869471496315094"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133920018098160041"
     }
    ]
   },
@@ -3341,29 +3364,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2133744085366145332"
-    }
-   ]
-  },
-  {
-   "id": "c17573",
-   "headline_nl": "Crunchyroll onthult titel van Makoto Shinkai's volgende animefilm",
-   "summary_nl": "Streamingdienst Crunchyroll heeft de titel van de volgende animefilm van Makoto Shinkai bekendgemaakt. The Hollywood Reporter meldt het nieuws.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-17T09:07:42.999120+00:00",
-   "posted_at": "2026-12-17T05:24:45+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/THR/status/2133433192707465518"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133434555889778707"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2133487113320669254"
     }
    ]
   }
