@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:08:38.372597+00:00",
+ "generated": "2026-12-18T09:13:39.460700+00:00",
  "news": [
   {
    "id": "c18663",
@@ -17,6 +17,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2133833658301821436"
+    }
+   ]
+  },
+  {
+   "id": "c18657",
+   "headline_nl": "Japan herziet zijn defensiestrategie: vijf belangrijke punten",
+   "summary_nl": "Japan past zijn defensiestrategie aan, zo meldt Nikkei Asia in een overzicht van de belangrijkste wijzigingen. Het plan heeft gevolgen voor de veiligheid in de Indo-Pacifische regio.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "verified_at": "2026-12-18T09:13:39.460700+00:00",
+   "posted_at": "2026-12-18T07:46:56+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133831364541657151"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133851434290471327"
     }
    ]
   },
@@ -3329,29 +3348,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133460589523403087"
-    }
-   ]
-  },
-  {
-   "id": "c17411",
-   "headline_nl": "Woolworths: online diensten weken offline, tekorten in winkels blijven aanhouden",
-   "summary_nl": "Topvrouw Amanda Bardwell van Woolworths zegt dat het weken gaat duren om de online diensten te herstellen na de verlammende cyberaanval. Zij waarschuwt ook dat de producttekorten in de komende dagen aanhouden.",
-   "rubriek": "Tech",
-   "score": 6.35,
-   "verified_at": "2026-12-17T02:51:42.383104+00:00",
-   "posted_at": "2026-12-16T23:55:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133350218787594340"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2133393481380843992"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133398787468959859"
     }
    ]
   }
