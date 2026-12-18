@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-18T13:16:14.162867+00:00",
+ "generated": "2026-12-18T13:29:19.230944+00:00",
  "videos": [
+  {
+   "date": "2026-12-18",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c18462",
+   "headline_nl": "Ajax eindigt als zeventiende in competitiefase Conference League",
+   "rubriek": "Sport",
+   "duration_s": 29,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_5_132913.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_5_132913.jpg",
+   "produced_at": "2026-12-18T13:29:19.230779+00:00"
+  },
+  {
+   "date": "2026-12-18",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c18657",
+   "headline_nl": "Japan herziet defensiestrategie; China waarschuwt Tokio voor kernwapens",
+   "rubriek": "Buitenland",
+   "duration_s": 36,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_4_132542.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_4_132542.jpg",
+   "produced_at": "2026-12-18T13:25:50.224160+00:00"
+  },
   {
    "date": "2026-12-18",
    "position": 3,
@@ -696,30 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_5_132752.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_5_132752.jpg",
    "produced_at": "2026-12-08T13:27:57.592101+00:00"
-  },
-  {
-   "date": "2026-12-08",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c9477",
-   "headline_nl": "Nvidia-jurist: 'Ik weet niet wat Jensen dacht' over meenemen apparaten naar China",
-   "rubriek": "Tech",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_4_132427.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_4_132427.jpg",
-   "produced_at": "2026-12-08T13:24:35.317487+00:00"
-  },
-  {
-   "date": "2026-12-08",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c9185",
-   "headline_nl": "Nederland steunt Oekraïne met 380 miljoen dollar militaire hulp via NAVO-lijst",
-   "rubriek": "Buitenland",
-   "duration_s": 36,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_3_132200.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_3_132200.jpg",
-   "produced_at": "2026-12-08T13:22:06.464918+00:00"
   }
  ],
  "show": {
