@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T07:29:44.804160+00:00",
+ "generated": "2026-12-18T07:34:53.999617+00:00",
  "news": [
   {
    "id": "c18618",
@@ -205,6 +205,29 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2133752824316232153"
+    }
+   ]
+  },
+  {
+   "id": "c18456",
+   "headline_nl": "Aer Lingus schort staking rond Kerst op",
+   "summary_nl": "De vakbonden hebben de geplande staking bij Aer Lingus rond de feestdagen opgeschort. Reizigers hoeven daardoor niet meer rekening te houden met grote verstoringen rond Kerst.",
+   "rubriek": "Buitenland",
+   "score": 4.05,
+   "verified_at": "2026-12-18T07:34:53.999617+00:00",
+   "posted_at": "2026-12-17T23:30:00+00:00",
+   "sources": [
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2133706305311588781"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2133776770319192434"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/BBCWorld/status/2133826592480674020"
     }
    ]
   },
@@ -3325,29 +3348,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2133342773168230458"
-    }
-   ]
-  },
-  {
-   "id": "c17372",
-   "headline_nl": "Argentinië schrapt voorverkiezingen voor de verkiezingen van 2027",
-   "summary_nl": "De Argentijnse regering heeft de voorverkiezingen voor 2027 geannuleerd, meldt de Financial Times. De FT ziet dit als een steun voor president Milei.",
-   "rubriek": "Buitenland",
-   "score": 5.95,
-   "verified_at": "2026-12-17T01:13:33.462381+00:00",
-   "posted_at": "2026-12-16T22:14:42+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133324967089410496"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133363689713484114"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133367833874600388"
     }
    ]
   }
