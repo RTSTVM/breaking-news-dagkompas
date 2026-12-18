@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:50:37.677013+00:00",
+ "generated": "2026-12-18T12:55:38.761904+00:00",
  "news": [
   {
    "id": "c18771",
@@ -227,6 +227,10 @@
     {
      "name": "EU Council",
      "url": "https://x.com/EUCouncil/status/2133891482839089632"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2133904683110662330"
     }
    ]
   },
@@ -288,6 +292,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2133833658301821436"
+    }
+   ]
+  },
+  {
+   "id": "c18664",
+   "headline_nl": "Nepalese minister reist naar Syrië en Israël na dood VN-vredeshandhavers",
+   "summary_nl": "De Nepalese minister van Buitenlandse Zaken reist naar Syrië en Israël, terwijl in Nepal protesten zijn over het doden van VN-vredeshandhavers. Demonstranten eisen gerechtigheid bij de Israëlische ambassade.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-18T12:55:38.761904+00:00",
+   "posted_at": "2026-12-18T07:51:03+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133832398156841343"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2133906410102534510"
     }
    ]
   },
@@ -3325,33 +3348,6 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2133487113320669254"
-    }
-   ]
-  },
-  {
-   "id": "c17563",
-   "headline_nl": "Bevolkingsgroei op zwakste niveau sinds minstens 1947",
-   "summary_nl": "De bevolkingsgroei is op het laagste niveau sinds minstens 1947. Bloomberg meldt het cijfer in een nieuwsoverzicht.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-17T20:44:25.669499+00:00",
-   "posted_at": "2026-12-17T05:21:01+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133432255980707945"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133587029560578235"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2133661836071383544"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133724579168419970"
     }
    ]
   }
