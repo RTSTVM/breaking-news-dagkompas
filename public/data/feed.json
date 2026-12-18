@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:17:07.918061+00:00",
+ "generated": "2026-12-18T20:22:26.545729+00:00",
  "news": [
   {
    "id": "c19106",
@@ -163,6 +163,10 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2133968791935586769"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2134020649353957862"
     }
    ]
   },
@@ -647,6 +651,25 @@
    ]
   },
   {
+   "id": "c18832",
+   "headline_nl": "Zelensky ziet charmeren van Witte Huis als tijdverspilling, meldt POLITICO",
+   "summary_nl": "Na de gunstige behandeling van Rusland door Trump op de G20-top zou Zelensky hebben geconcludeerd dat proberen het Witte Huis te winnen zinloos is. EU-functionarissen vrezen dat de betrekkingen tussen Oekraïne en de VS op een muur botsen.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-18T20:22:26.545729+00:00",
+   "posted_at": "2026-12-18T12:01:11+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/POLITICOEurope/status/2133895346069623002"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/RTLnieuws/status/2134019399103500439"
+    }
+   ]
+  },
+  {
    "id": "c18834",
    "headline_nl": "Minstens 15 vrouwen en kinderen omgekomen na botsing bootje met rotsen bij Lampedusa",
    "summary_nl": "Bij Lampedusa zijn minstens vijftien vrouwen en kinderen om het leven gekomen na de botsing van een migrantenbootje met rotsen voor de kust. Het bootje voer richting het Italiaanse eiland.",
@@ -723,6 +746,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/KyivIndependent/status/2133995789752115406"
+    }
+   ]
+  },
+  {
+   "id": "c18789",
+   "headline_nl": "Rijkswaterstaat stopt met extra verkeersinformatieservice voor media en publiek",
+   "summary_nl": "Rijkswaterstaat laat het contract voor een extra verkeersinformatievoorziening aan media en publiek niet verlengen. De dienst had volgens de organisatie geen toegevoegde waarde.",
+   "rubriek": "Binnenland",
+   "score": 3.95,
+   "verified_at": "2026-12-18T20:22:26.545729+00:00",
+   "posted_at": "2026-12-18T10:44:04+00:00",
+   "sources": [
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/RWSverkeersinfo/status/2133875940853751949"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2134020070925860881"
     }
    ]
   },
@@ -3262,52 +3304,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133549611008602560"
-    }
-   ]
-  },
-  {
-   "id": "c17842",
-   "headline_nl": "Israël keurt plannen voor 3.028 woningen in Westoever goed, eerste onder Eisenkot",
-   "summary_nl": "Israëlische autoriteiten hebben plannen goedgekeurd voor 3.028 woningen in Westoeverse nederzettingen, de eerste goedkeuringen onder regering-Eisenkot. Defensieminister Lieberman verwelkomde de plannen en zei dat Israël de nederzettingen wil versterken.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-17T13:40:03.664807+00:00",
-   "posted_at": "2026-12-17T11:56:02+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2133531663225209039"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2133555390168093095"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2133566653409452330"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133614472258294123"
-    }
-   ]
-  },
-  {
-   "id": "c17839",
-   "headline_nl": "Haaland vermomd als Kerstman ontmoet jonge fan van Manchester United",
-   "summary_nl": "Erling Haaland is voor het tweede jaar op rij undercover gegaan als Kerstman. Volgens Voetbal International leidde dat tot een vermakelijk gesprek met een jonge United-supporter.",
-   "rubriek": "Sport",
-   "score": 2.55,
-   "verified_at": "2026-12-17T14:33:14.934803+00:00",
-   "posted_at": "2026-12-17T11:51:54+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133530625625706806"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133569343606734984"
     }
    ]
   }
