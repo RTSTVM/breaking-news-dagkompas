@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T18:43:35.662664+00:00",
+ "generated": "2026-12-18T18:48:46.443496+00:00",
  "news": [
   {
    "id": "c19103",
@@ -597,6 +597,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133969828897571060"
+    }
+   ]
+  },
+  {
+   "id": "c18801",
+   "headline_nl": "EU-troepen beklimmen olietanker in Golf van Aden met mogelijke link naar Russische schaduwvloot",
+   "summary_nl": "Europese troepen hebben een olietanker in de Golf van Aden geënterd die verdacht wordt van banden met Russiës schaduwvloot. Het schip wordt gecontroleerd op sancties.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-18T18:48:46.443496+00:00",
+   "posted_at": "2026-12-18T11:12:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133882987385156037"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2133995789752115406"
     }
    ]
   },
@@ -3285,25 +3304,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/THR/status/2133527319755346024"
-    }
-   ]
-  },
-  {
-   "id": "c17811",
-   "headline_nl": "Ruim 90 kilo cocaïne gevonden in nepuien in Spanje",
-   "summary_nl": "Autoriteiten in Spanje hebben ruim 90 kilo cocaïne aangetroffen die verborgen zat in nepuien. Een video van de vondst is gepubliceerd.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-17T13:29:22.982055+00:00",
-   "posted_at": "2026-12-17T11:07:54+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133519550045892848"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133553226284933221"
     }
    ]
   }
