@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:59:54.091445+00:00",
+ "generated": "2026-12-18T10:04:55.186202+00:00",
  "news": [
   {
    "id": "c18663",
@@ -82,6 +82,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133839950369972313"
+    }
+   ]
+  },
+  {
+   "id": "c18601",
+   "headline_nl": "Melvin Boel wordt hoofdcoach van Pohang Steelers in Zuid-Korea",
+   "summary_nl": "De Belgische trainer Melvin Boel heeft een akkoord bereikt om hoofdcoach te worden van Pohang Steelers. De club speelt momenteel in de Champions League Elite van de AFC.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-18T10:04:55.186202+00:00",
+   "posted_at": "2026-12-18T06:02:00+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2133804955911991579"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133863958792593646"
     }
    ]
   },
@@ -289,6 +308,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2133860413729046731"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133863860276752442"
     }
    ]
   },
@@ -3313,25 +3336,6 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/POLITICOEurope/status/2133563568062644473"
-    }
-   ]
-  },
-  {
-   "id": "c17434",
-   "headline_nl": "Hooggerechtshof VS gaat staatsverbod op grote wapenmagazijnen beoordelen",
-   "summary_nl": "Het Amerikaanse Hooggerechtshof heeft besloten te onderzoeken of een staatsverbod op wapenmagazijnen met grote capaciteit toelaatbaar is. Het is nog onduidelijk wanneer de zaak wordt behandeld en wat de uitkomst wordt.",
-   "rubriek": "Buitenland",
-   "score": 5.3,
-   "verified_at": "2026-12-17T08:20:44.172581+00:00",
-   "posted_at": "2026-12-17T00:43:10+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2133362332638028007"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133474535156457680"
     }
    ]
   }
