@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:06:09.165402+00:00",
+ "generated": "2026-12-18T08:11:29.760851+00:00",
  "news": [
   {
    "id": "c18663",
@@ -55,6 +55,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2133821484359405799"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2133835337830891549"
     }
    ]
   },
@@ -97,6 +101,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133784995810451491"
+    }
+   ]
+  },
+  {
+   "id": "c18537",
+   "headline_nl": "Aanslag Bondi Beach was niet te voorkomen, ondanks fouten van politie",
+   "summary_nl": "Ondanks fouten van de politie was de aanslag op Bondi Beach niet te voorkomen. Eerder werd gewezen op een gebrekkige vergunningsprocedure die de aanval mogelijk heeft geholpen.",
+   "rubriek": "Buitenland",
+   "score": 4.35,
+   "verified_at": "2026-12-18T08:11:29.760851+00:00",
+   "posted_at": "2026-12-18T02:49:17+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133756457120399795"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133835910558953498"
     }
    ]
   },
@@ -408,6 +431,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/SCMPNews/status/2133697635286687982"
+    }
+   ]
+  },
+  {
+   "id": "c18397",
+   "headline_nl": "Real Madrid wint met 3-1 van Avila",
+   "summary_nl": "Real Madrid heeft de wedstrijd tegen Avila met 3-1 gewonnen. Denzel Dumfries, de Nederlandse verdediger van Real, speelde mee in het duel.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-12-18T08:11:29.760851+00:00",
+   "posted_at": "2026-12-17T21:52:15+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2133681705278161255"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133836513066512848"
     }
    ]
   },
@@ -3310,52 +3352,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133445074050597006"
-    }
-   ]
-  },
-  {
-   "id": "c17405",
-   "headline_nl": "Dochter van Angelina Jolie en Brad Pitt vraagt om privacy: 'Roem is niet wat ik wil'",
-   "summary_nl": "Een dochter van Angelina Jolie en Brad Pitt roept op tot privacy en zegt niet bekend te willen worden. Het bericht verscheen op TheWrap.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-17T07:35:57.217252+00:00",
-   "posted_at": "2026-12-16T23:25:00+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2133342659339280808"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133458901282549926"
-    }
-   ]
-  },
-  {
-   "id": "c17398",
-   "headline_nl": "Filipijnse Senaat veroordeelt vicepresident Sara Duterte en zet haar af",
-   "summary_nl": "De Filipijnse Senaat heeft vicepresident Sara Duterte schuldig bevonden en haar uit haar ambt gezet. Het is de uitkomst van het afzettingsproces tegen haar.",
-   "rubriek": "Buitenland",
-   "score": 5.85,
-   "verified_at": "2026-12-17T00:37:21.568225+00:00",
-   "posted_at": "2026-12-16T23:04:12+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2133337426273730983"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133359123416662406"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133396862182830180"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133419388850032820"
     }
    ]
   }
