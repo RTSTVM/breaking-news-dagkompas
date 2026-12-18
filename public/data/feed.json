@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-18T18:17:29.744983+00:00",
+ "generated": "2026-12-18T18:22:41.583500+00:00",
  "news": [
+  {
+   "id": "c19070",
+   "headline_nl": "China annuleert vertoningen van Dune: Part Three na uitspraak kostuumontwerper",
+   "summary_nl": "China heeft vertoningen van Dune: Part Three geschrapt nadat de kostuumontwerper de Dalai Lama als inspiratiebron noemde. Het bericht van The Hollywood Reporter is gebaseerd op eigen informatie.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-18T18:22:41.583500+00:00",
+   "posted_at": "2026-12-18T17:07:45+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2133972497066549578"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/THR/status/2133979458738512176"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/DEADLINE/status/2133988046345519159"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/TheWrap/status/2133990187357118952"
+    }
+   ]
+  },
   {
    "id": "c19065",
    "headline_nl": "Netflix stopt met derde seizoen van sitcom Leanne; CBS in beeld voor overname",
@@ -48,6 +75,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2133968791935586769"
+    }
+   ]
+  },
+  {
+   "id": "c19059",
+   "headline_nl": "Europese Commissie wil Japan, Zuid-Korea en Canada laten profiteren van 'Made in EU'-autoregels",
+   "summary_nl": "De Europese Commissie pleit ervoor dat Japan, Zuid-Korea en Canada mogen meeprofiteren van de nieuwe 'Made in EU'-regels voor auto's. Voorwaarde is dat zij aansluiten bij het steeds steviger Europese beleid richting China.",
+   "rubriek": "Economie",
+   "score": 3.9,
+   "verified_at": "2026-12-18T18:22:41.583500+00:00",
+   "posted_at": "2026-12-18T16:45:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133966793328730312"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133988723595321551"
     }
    ]
   },
@@ -204,6 +250,25 @@
     {
      "name": "Daniel Benson",
      "url": "https://x.com/dnlbenson/status/2133952119216484845"
+    }
+   ]
+  },
+  {
+   "id": "c18972",
+   "headline_nl": "Familie neemt afscheid van Jacky Liang Jiecai",
+   "summary_nl": "De familie van Jacky Liang Jiecai bereidt zich voor op een afscheid. De South China Morning Post doet hier verslag van.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.55,
+   "verified_at": "2026-12-18T18:22:41.583500+00:00",
+   "posted_at": "2026-12-18T14:47:27+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133937189843276281"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133989442901737625"
     }
    ]
   },
@@ -3251,67 +3316,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133679983344099361"
-    }
-   ]
-  },
-  {
-   "id": "c17780",
-   "headline_nl": "Moderna en Merck werken aan gepersonaliseerd kankervaccin",
-   "summary_nl": "Moderna en Merck bereiden een persoonlijk kankervaccin voor dat per patiënt wordt gemaakt. Dit vraagt om een ander productieproces dan gebruikelijke geneesmiddelen.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.9,
-   "verified_at": "2026-12-17T12:00:04.134740+00:00",
-   "posted_at": "2026-12-17T10:33:01+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133510772168728913"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133531912006189377"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133530388475592760"
-    }
-   ]
-  },
-  {
-   "id": "c17778",
-   "headline_nl": "Ethereum-onderzoeker Drake: Tornado Cash-gebruikers moeten geld binnen dagen opnemen",
-   "summary_nl": "Ethereum-onderzoeker Justin Drake waarschuwt voor een 'veel verwoestendere' aanval op de cryptografie van elliptische krommen. Hij adviseert gebruikers van Tornado Cash hun geld binnen enkele dagen op te nemen, in plaats van binnen weken zoals eerder geadviseerd.",
-   "rubriek": "Tech",
-   "score": 6.45,
-   "verified_at": "2026-12-17T11:13:12.680365+00:00",
-   "posted_at": "2026-12-17T10:25:11+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2133508801290506701"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2133519469095919813"
-    }
-   ]
-  },
-  {
-   "id": "c17774",
-   "headline_nl": "Geslachtsaanduiding verdwijnt van Nederlands identiteitsbewijs",
-   "summary_nl": "Op Nederlandse identiteitsbewijzen wordt de geslachtsaanduiding geschrapt. Daarmee verdwijnt de vermelding man of vrouw uit het ID-bewijs.",
-   "rubriek": "Binnenland",
-   "score": 4.9,
-   "verified_at": "2026-12-17T11:13:12.680365+00:00",
-   "posted_at": "2026-12-17T10:16:59+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2133506736749150597"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133519553057395172"
     }
    ]
   }
