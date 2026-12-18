@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:33:09.426485+00:00",
+ "generated": "2026-12-18T11:38:10.530536+00:00",
  "news": [
   {
    "id": "c18771",
@@ -17,6 +17,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133873311796834398"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133886002670252439"
     }
    ]
   },
@@ -97,6 +101,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2133873069437448235"
+    }
+   ]
+  },
+  {
+   "id": "c18744",
+   "headline_nl": "Maresca: Manchester City heeft nog niet over januari-transfers gesproken",
+   "summary_nl": "Trainer Enzo Maresca van Manchester City zegt dat de club nog niet heeft gesproken over de plannen voor januari. Hij liet ook weten of het zomerbeleid, waarbij vertrekkende spelers worden vervangen, gehandhaafd blijft.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-18T11:38:10.530536+00:00",
+   "posted_at": "2026-12-18T09:50:01+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/SkySportsNews/status/2133862339690578155"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2133888219087282314"
     }
    ]
   },
@@ -3309,33 +3332,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2133428839195754829"
-    }
-   ]
-  },
-  {
-   "id": "c17511",
-   "headline_nl": "Centrale bank Filipijnen verhoogt rente voor vijfde keer op rij",
-   "summary_nl": "De centrale bank van de Filipijnen heeft de rente verhoogd, voor de vijfde keer op rij. Dit gebeurt terwijl de economie verder vertraagt.",
-   "rubriek": "Economie",
-   "score": 4.8,
-   "verified_at": "2026-12-17T07:35:57.217252+00:00",
-   "posted_at": "2026-12-17T03:25:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133403066049192331"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133453554882838963"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133478310009074076"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133547805494980844"
     }
    ]
   }
