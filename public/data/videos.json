@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-18T11:30:50.190710+00:00",
+ "generated": "2026-12-18T12:07:30.599843+00:00",
  "videos": [
+  {
+   "date": "2026-12-18",
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c18717",
+   "headline_nl": "Oekraïne opent alle zes EU-onderhandelingsclusters; focus verschuift naar rechtsstaat",
+   "rubriek": "Buitenland",
+   "duration_s": 39,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_2_120726.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_2_120726.jpg",
+   "produced_at": "2026-12-18T12:07:30.599700+00:00"
+  },
   {
    "date": "2026-12-18",
    "position": 1,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_2_131726.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_2_131726.jpg",
    "produced_at": "2026-12-08T13:17:33.286816+00:00"
-  },
-  {
-   "date": "2026-12-08",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c9709",
-   "headline_nl": "EU legt woensdag pakket met handelsmaatregelen tegen China voor, inclusief 'kill switch'",
-   "rubriek": "Economie",
-   "duration_s": 33,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_1_130445.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-08/item_1_130445.jpg",
-   "produced_at": "2026-12-08T13:04:52.171095+00:00"
   }
  ],
  "show": {
