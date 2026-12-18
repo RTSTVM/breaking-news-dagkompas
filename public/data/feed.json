@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:27:18.955544+00:00",
+ "generated": "2026-12-18T08:32:20.019488+00:00",
  "news": [
   {
    "id": "c18663",
@@ -59,6 +59,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/NikkeiAsia/status/2133835337830891549"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133839950369972313"
     }
    ]
   },
@@ -358,6 +362,29 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2133704345547886754"
+    }
+   ]
+  },
+  {
+   "id": "c18422",
+   "headline_nl": "Raymond Smith schakelt Gerwyn Price uit op WK darts",
+   "summary_nl": "Raymond Smith heeft op het WK darts Gerwyn Price uitgeschakeld en zo een van de grootste verrassingen van het toernooi bezorgd. Het gaat om een wedstrijd zonder Nederlandse of Belgische deelnemers.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-18T08:32:20.019488+00:00",
+   "posted_at": "2026-12-17T22:22:14+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2133689252340957467"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2133696626766045186"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133840854406038005"
     }
    ]
   },
@@ -3325,33 +3352,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133398787468959859"
-    }
-   ]
-  },
-  {
-   "id": "c17407",
-   "headline_nl": "Congres keurt verbod op Chinese auto's in VS goed; wet gaat naar Trump",
-   "summary_nl": "Het Amerikaanse Congres heeft een wet aangenomen die Chinese auto's in de VS verbiedt tot minstens 2042. De wet gaat nu naar president Trump voor ondertekening.",
-   "rubriek": "Economie",
-   "score": 5.95,
-   "verified_at": "2026-12-17T00:06:30.907273+00:00",
-   "posted_at": "2026-12-16T23:36:19+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2133345507892429168"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133351261529391409"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133384198253576585"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133445074050597006"
     }
    ]
   }
