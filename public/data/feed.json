@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:53:40.242141+00:00",
+ "generated": "2026-12-18T20:58:41.331919+00:00",
  "news": [
   {
    "id": "c19106",
@@ -712,6 +712,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133969828897571060"
+    }
+   ]
+  },
+  {
+   "id": "c18827",
+   "headline_nl": "Pochettino wil betrokken zijn bij transferbeslissingen van Manchester United",
+   "summary_nl": "Trainer Mauricio Pochettino zegt dat hij mee wil beslissen over de transfers van Manchester United in januari. Hij stelt dat hij anders niet weet wat hij bij de club doet.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-18T20:58:41.331919+00:00",
+   "posted_at": "2026-12-18T11:52:00+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2133893036048318829"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2134027302422171833"
     }
    ]
   },
@@ -3285,33 +3304,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2133540658199568879"
-    }
-   ]
-  },
-  {
-   "id": "c17850",
-   "headline_nl": "Vingegaard, Van Aert en Brennan naar Tour de France 2027 met Lease a Bike",
-   "summary_nl": "Jonas Vingegaard, Wout van Aert en Matthew Brennan rijden volgend jaar de Tour de France voor Lease a Bike. Het team heeft de deelname aangekondigd.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-17T12:31:34.519402+00:00",
-   "posted_at": "2026-12-17T12:00:01+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2133532664892215539"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2133539974360481822"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2133542579434082579"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133549611008602560"
     }
    ]
   }
