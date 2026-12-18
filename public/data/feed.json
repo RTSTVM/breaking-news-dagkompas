@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:09:33.053807+00:00",
+ "generated": "2026-12-18T12:14:34.115370+00:00",
  "news": [
   {
    "id": "c18771",
@@ -128,6 +128,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2133883785825698102"
+    }
+   ]
+  },
+  {
+   "id": "c18754",
+   "headline_nl": "Advocaat-generaal: Shell hoeft geen verplicht klimaatdoel op te leggen",
+   "summary_nl": "Er is advies aan de Hoge Raad gegeven dat Shell niet verplicht hoeft te worden een klimaatdoel op te nemen. De uitspraak van de Hoge Raad moet nog volgen.",
+   "rubriek": "Binnenland",
+   "score": 4.9,
+   "verified_at": "2026-12-18T12:14:34.115370+00:00",
+   "posted_at": "2026-12-18T10:03:10+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133865649763930247"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2133896595389206639"
     }
    ]
   },
@@ -274,8 +293,8 @@
   },
   {
    "id": "c18657",
-   "headline_nl": "Japan herziet zijn defensiestrategie: vijf belangrijke punten",
-   "summary_nl": "Japan past zijn defensiestrategie aan, zo meldt Nikkei Asia in een overzicht van de belangrijkste wijzigingen. Het plan heeft gevolgen voor de veiligheid in de Indo-Pacifische regio.",
+   "headline_nl": "Japan herziet defensiestrategie; China waarschuwt Tokio voor kernwapens",
+   "summary_nl": "Japan heeft zijn defensiestrategie herzien en benadrukt sterkere afschrikking. China waarschuwt Tokio nu om niet met kernwapens te spelen.",
    "rubriek": "Buitenland",
    "score": 5.5,
    "verified_at": "2026-12-18T09:13:39.460700+00:00",
@@ -288,6 +307,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2133851434290471327"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/SCMPNews/status/2133895537170735558"
     }
    ]
   },
@@ -307,6 +330,29 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/ADSportwereld/status/2133831624353608141"
+    }
+   ]
+  },
+  {
+   "id": "c18636",
+   "headline_nl": "Lutnick verhoord in Senaat over relatie met Nvidia-topman Huang en chipsmokkel naar China",
+   "summary_nl": "Handelsminister Howard Lutnick heeft ruim drie uur in de Senaat getuigd over zijn contacten met Nvidia-topman Jensen Huang. Senatoren vroegen ook wat hij wist over de doorsluis van geavanceerde AI-chips naar China.",
+   "rubriek": "Tech",
+   "score": 5.95,
+   "verified_at": "2026-12-18T12:14:34.115370+00:00",
+   "posted_at": "2026-12-18T07:00:04+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133819570880151893"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133897028862104002"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133896573788565781"
     }
    ]
   },
@@ -667,6 +713,14 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/WSJmarkets/status/2133862136086421963"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133896477600592297"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133894704143945730"
     }
    ]
   },
@@ -3294,44 +3348,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2133724579168419970"
-    }
-   ]
-  },
-  {
-   "id": "c17551",
-   "headline_nl": "ExxonMobil en partners keuren LNG-project van 14 miljard dollar in Papoea-Nieuw-Guinea goed",
-   "summary_nl": "ExxonMobil en zijn partners hebben na jaren van vertraging een LNG-project van 14 miljard dollar goedgekeurd. Het project moet de export naar Aziatische kopers vergroten.",
-   "rubriek": "Economie",
-   "score": 4.65,
-   "verified_at": "2026-12-17T07:35:57.217252+00:00",
-   "posted_at": "2026-12-17T05:03:01+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133427725494890851"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133450721617989881"
-    }
-   ]
-  },
-  {
-   "id": "c17552",
-   "headline_nl": "Revolut brengt creditcards naar thuismarkt Verenigd Koninkrijk",
-   "summary_nl": "De Britse neobank Revolut introduceert creditcards in zijn thuismarkt. Daarmee wil het bedrijf zijn consumentenkredietaanbod uitbreiden.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-17T10:10:17.240921+00:00",
-   "posted_at": "2026-12-17T05:00:11+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133427012584853629"
-    },
-    {
-     "name": "Revolut",
-     "url": "https://x.com/Revolut/status/2133503104154800498"
     }
    ]
   }
