@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T00:02:00.675082+00:00",
+ "generated": "2026-12-18T00:07:04.896981+00:00",
  "news": [
   {
    "id": "c18437",
@@ -698,6 +698,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133605147745858008"
+    }
+   ]
+  },
+  {
+   "id": "c18059",
+   "headline_nl": "Vitalik Buterin opper 'Ethereum 3.0' voor quantum- en AI-veilig netwerk",
+   "summary_nl": "Ethereum-oprichter Vitalik Buterin stelt een 'Ethereum 3.0' voor, vergelijkbaar met de overstap naar proof of stake in 2022. Hij is er zeer zeker van dat Ethereum snel bestand wordt tegen quantum- en AI-risico's.",
+   "rubriek": "Tech",
+   "score": 4.0,
+   "verified_at": "2026-12-18T00:07:04.896981+00:00",
+   "posted_at": "2026-12-17T15:40:14+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133588087452131538"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/WuBlockchain/status/2133713862452977822"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133713603442471135"
     }
    ]
   },
@@ -3301,25 +3324,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133327565997699551"
-    }
-   ]
-  },
-  {
-   "id": "c17316",
-   "headline_nl": "Hulshoff wil seizoen niet afmaken als hoofdtrainer van Feyenoord",
-   "summary_nl": "Interim-trainer Sipke Hulshoff laat weten dat hij niet van plan is het seizoen als hoofdtrainer van Feyenoord af te maken. Daarmee wordt de toekomst van de Rotterdamse club op de bank opnieuw onzeker.",
-   "rubriek": "Sport",
-   "score": 5.8,
-   "verified_at": "2026-12-17T08:05:05.541500+00:00",
-   "posted_at": "2026-12-16T20:43:15+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133301956030390420"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2133473294535848344"
     }
    ]
   }
