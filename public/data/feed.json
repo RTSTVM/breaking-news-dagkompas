@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-18T21:40:29.819197+00:00",
+ "generated": "2026-12-18T21:45:30.926334+00:00",
  "news": [
+  {
+   "id": "c19232",
+   "headline_nl": "Wall Street sluit week af met stevig herstel, onzekerheid over 2027 blijft",
+   "summary_nl": "De Amerikaanse aandelenmarkten eindigen de week op een hoog niveau na een krachtig herstel. Beleggers blijven onzeker over hoe ze in 2027 rendement kunnen halen.",
+   "rubriek": "Economie",
+   "score": 4.35,
+   "verified_at": "2026-12-18T21:45:30.926334+00:00",
+   "posted_at": "2026-12-18T21:33:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134039264954363909"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/WSJmarkets/status/2134040129735930034"
+    }
+   ]
+  },
   {
    "id": "c19207",
    "headline_nl": "Telstar wint simpel van Willem II dankzij Brouwer en Mendes",
@@ -195,8 +214,8 @@
   },
   {
    "id": "c19059",
-   "headline_nl": "Europese Commissie wil Japan, Zuid-Korea en Canada laten profiteren van 'Made in EU'-autoregels",
-   "summary_nl": "De Europese Commissie pleit ervoor dat Japan, Zuid-Korea en Canada mogen meeprofiteren van de nieuwe 'Made in EU'-regels voor auto's. Voorwaarde is dat zij aansluiten bij het steeds steviger Europese beleid richting China.",
+   "headline_nl": "EU-lidstaten lopen vast over uitsluiting Japan en Zuid-Korea van autosubsidies",
+   "summary_nl": "De EU zit vast over de vraag of Japan en Zuid-Korea worden uitgesloten van subsidies voor onderdelen van elektrische auto's. Over de 'Made in EU'-regels is nog geen akkoord tussen de lidstaten.",
    "rubriek": "Economie",
    "score": 3.9,
    "verified_at": "2026-12-18T18:22:41.583500+00:00",
@@ -209,6 +228,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2133988723595321551"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2134040104373002697"
     }
    ]
   },
@@ -435,8 +458,8 @@
   },
   {
    "id": "c18966",
-   "headline_nl": "Liveblog WK darts: Peter Wright en Michael van Gerwen in actie",
-   "summary_nl": "Op het WK darts speelt Peter Wright in de middag en Michael van Gerwen vanavond. Het liveblog volgt de wedstrijden.",
+   "headline_nl": "Van Gerwen wint eerste set tegen Marques op WK darts; 149-uitgang in tweede set",
+   "summary_nl": "Michael van Gerwen wint de openingsset van zijn WK-partij tegen Jose Marques na een sterke start van Marques. In de volgende set gooit Van Gerwen een 149-uitgang en bouwt hij zijn voorsprong uit.",
    "rubriek": "Sport",
    "score": 4.35,
    "verified_at": "2026-12-18T20:17:07.918061+00:00",
@@ -449,6 +472,14 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/NUnl/status/2134018887586853283"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2134040932727001385"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2134038268131852710"
     }
    ]
   },
@@ -3297,25 +3328,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2133663790889845185"
-    }
-   ]
-  },
-  {
-   "id": "c17847",
-   "headline_nl": "Miljoenenvilla verwoest door grote brand in Arizona",
-   "summary_nl": "Een luxe villa in Arizona is volledig verwoest door een grote brand. Er zijn volgens de berichtgeving geen meldingen van slachtoffers.",
-   "rubriek": "Buitenland",
-   "score": 3.6,
-   "verified_at": "2026-12-17T13:13:37.926366+00:00",
-   "posted_at": "2026-12-17T12:03:39+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133533581825687974"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133549597653897710"
     }
    ]
   }
