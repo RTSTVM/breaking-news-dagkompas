@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:17:39.213157+00:00",
+ "generated": "2026-12-19T15:22:40.341243+00:00",
  "news": [
   {
    "id": "c19403",
@@ -3149,33 +3149,6 @@
    ]
   },
   {
-   "id": "c18006",
-   "headline_nl": "Verdachte doodsteek Dordrecht langer vast; tweede 17-jarige verdachte weer vrij",
-   "summary_nl": "De 17-jarige verdachte van de dodelijke steekpartij op een mbo-school in Dordrecht blijft langer in voorarrest. De tweede verdachte, eveneens 17 jaar, is inmiddels weer vrij.",
-   "rubriek": "Binnenland",
-   "score": 4.75,
-   "verified_at": "2026-12-17T15:20:54.519144+00:00",
-   "posted_at": "2026-12-17T14:52:44+00:00",
-   "sources": [
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2133576130368090383"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133582659615924299"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133584797091893515"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133595360337572042"
-    }
-   ]
-  },
-  {
    "id": "c17988",
    "headline_nl": "Emegha weken uit de roulatie; definitieve diagnose blessure nog niet bekend",
    "summary_nl": "Xabi Alonso meldt dat Emmanuel Emegha een eerste test heeft ondergaan en dat een definitieve diagnose nog moet volgen. Hij zal naar verwachting enkele weken niet kunnen spelen.",
@@ -3344,6 +3317,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133601440954216526"
+    }
+   ]
+  },
+  {
+   "id": "c17903",
+   "headline_nl": "Kraken-moederbedrijf Payward lanceert xPO voor tokenisatie van privébedrijven",
+   "summary_nl": "Payward, het moederbedrijf van cryptobeurs Kraken, lanceert een platform waarmee privébedrijven geld kunnen ophalen via tokenisatie zonder naar de beurs te gaan. Drie bedrijven staan klaar voor emissies in januari, samen goed voor meer dan 1 miljard dollar.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-17T17:23:53.991353+00:00",
+   "posted_at": "2026-12-17T13:04:38+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/CoinDesk/status/2133548926846267764"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/DecryptMedia/status/2133612326355951677"
     }
    ]
   }
