@@ -79,6 +79,95 @@
      "posted_at": "2026-12-19T08:10:00+00:00"
     }
    ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c19279",
+   "headline_nl": "SEC schrapt regels 611 en 610(e) van Regulation NMS",
+   "summary_nl": "De Amerikaanse toezichthouder SEC heeft de regels 611 en 610(e) van Regulation NMS ingetrokken. Volgens de SEC verlaagt dit de regeldruk en de kosten voor marktpartijen en moet het de concurrentie vergroten.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "chosen_at": "2026-12-19T13:02:08.613616+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "U.S. Securities and Exchange Commission",
+     "url": "https://x.com/SECGov/status/2134064321005240773",
+     "posted_at": "2026-12-18T23:12:37+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134068742711587222",
+     "posted_at": "2026-12-18T23:30:11+00:00"
+    },
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/EleanorTerrett/status/2134068765331529796",
+     "posted_at": "2026-12-18T23:30:17+00:00"
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c19088",
+   "headline_nl": "VS zetten Megaspeed Indonesia en tientallen andere entiteiten op zwarte lijst",
+   "summary_nl": "Het Amerikaanse ministerie van Handel heeft Megaspeed Indonesia en tientallen andere entiteiten op een zwarte lijst gezet. De maatregel volgt op een Senaatshoorzitting met minister Lutnick.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "chosen_at": "2026-12-19T13:02:08.613616+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133984642948636711",
+     "posted_at": "2026-12-18T17:56:01+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133983835914170383",
+     "posted_at": "2026-12-18T17:52:48+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2134080035501785285",
+     "posted_at": "2026-12-19T00:15:04+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2134094360153100703",
+     "posted_at": "2026-12-19T01:11:59+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c19246",
+   "headline_nl": "Trump overweegt ontmoeting met Kim Jong Un en dreigt met troepenterugtrekking Zuid-Korea",
+   "summary_nl": "President Trump zegt dat hij volgend jaar mogelijk met de Noord-Koreaanse leider Kim Jong Un wil spreken en wil het contact met het land herstellen. Hij suggereert tegelijk dat Amerikaanse troepen Zuid-Korea kunnen verlaten als de twee landen geen 'eerlijke' deal sluiten.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "chosen_at": "2026-12-19T13:02:08.613616+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134049082809159990",
+     "posted_at": "2026-12-18T22:12:04+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134063423675609355",
+     "posted_at": "2026-12-18T23:09:03+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2134132319296356763",
+     "posted_at": "2026-12-19T03:42:49+00:00"
+    }
+   ]
   }
  ]
 }
