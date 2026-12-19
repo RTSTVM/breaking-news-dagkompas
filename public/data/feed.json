@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:12:51.640688+00:00",
+ "generated": "2026-12-19T16:17:52.766579+00:00",
  "news": [
   {
    "id": "c19403",
@@ -3103,25 +3103,6 @@
    ]
   },
   {
-   "id": "c18023",
-   "headline_nl": "Ambtenaar krijgt negen jaar cel voor delen van gegevens uit gemeentesystemen",
-   "summary_nl": "Ambtenaar Jim B. is veroordeeld tot negen jaar gevangenisstraf voor het delen van gegevens uit gemeentelijke systemen. Het gaat om een zware schending van privacy en vertrouwen door een overheidsmedewerker.",
-   "rubriek": "Binnenland",
-   "score": 3.95,
-   "verified_at": "2026-12-17T16:14:00.800500+00:00",
-   "posted_at": "2026-12-17T15:09:09+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133580264697724935"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133593830314164713"
-    }
-   ]
-  },
-  {
    "id": "c18021",
    "headline_nl": "Jannik Sinner wint Fans' Favourite-award van ATP 2026",
    "summary_nl": "Tennisser Jannik Sinner heeft de Fans' Favourite-award van de ATP voor 2026 gewonnen, gekozen door het publiek. De prijs werd bekendgemaakt tijdens de ATP Awards.",
@@ -3183,33 +3164,6 @@
     {
      "name": "AirNav Radar",
      "url": "https://x.com/AirNavRadar/status/2133596181863248335"
-    }
-   ]
-  },
-  {
-   "id": "c17951",
-   "headline_nl": "ECB publiceert nieuwe groei- en inflatieprojecties met scenario's voor Midden-Oosten",
-   "summary_nl": "De ECB presenteert de basisscenario's voor economische groei en inflatie in het eurogebied. Vanwege de geopolitieke onzekerheid in het Midden-Oosten zijn daarnaast drie extra scenario's opgesteld.",
-   "rubriek": "Economie",
-   "score": 6.55,
-   "verified_at": "2026-12-17T16:14:00.800500+00:00",
-   "posted_at": "2026-12-17T13:49:06+00:00",
-   "sources": [
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2133560328281530807"
-    },
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2133560117706600739"
-    },
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2133582104697114910"
-    },
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2133581661866746052"
     }
    ]
   },
@@ -3336,6 +3290,56 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2133616599382831318"
+    }
+   ]
+  },
+  {
+   "id": "c17856",
+   "headline_nl": "Ajax verliest van Getafe na vroege rode kaart Arokodare en moet tussenronde spelen",
+   "summary_nl": "Ajax verloor donderdagavond van Getafe in de Conference League, na een vroege rode kaart voor Tolu Arokodare. Hierdoor moet de club zich via de tussenronde alsnog plaatsen voor de volgende ronde.",
+   "rubriek": "Sport",
+   "score": 3.8,
+   "verified_at": "2026-12-17T19:41:25.272517+00:00",
+   "posted_at": "2026-12-17T12:05:54+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2133534146416795827"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2133647571671306371"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133658589839462510"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2133663790889845185"
+    }
+   ]
+  },
+  {
+   "id": "c17829",
+   "headline_nl": "Micron-omzet meer dan verviervoudigd, maar vooruitblik valt tegen beleggers",
+   "summary_nl": "Micron heeft de verwachtingen op de kwartaalcijfers overtroffen, met een omzet die meer dan verviervoudigd is. De omzetprognose voor komend kwartaal overtuigde beleggers echter niet, mede gezien de hoge verwachtingen rond het aandeel.",
+   "rubriek": "Economie",
+   "score": 4.45,
+   "verified_at": "2026-12-17T21:20:50.284672+00:00",
+   "posted_at": "2026-12-17T11:39:01+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133527381868503228"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133671584086814872"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133671129696846120"
     }
    ]
   }
