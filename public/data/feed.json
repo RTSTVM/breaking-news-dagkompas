@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:37:30.198889+00:00",
+ "generated": "2026-12-19T14:42:31.330089+00:00",
  "news": [
   {
    "id": "c19403",
@@ -3279,25 +3279,6 @@
    ]
   },
   {
-   "id": "c17970",
-   "headline_nl": "Alistair Overeem vecht op kerstavond in Dubai tegen Errol Zimmerman",
-   "summary_nl": "Alistair Overeem krijgt een nieuwe tegenstander voor zijn gevecht op kerstavond in Dubai. Hij treedt aan tegen Errol Zimmerman in het voorprogramma van Jake Paul.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-17T14:38:43.177151+00:00",
-   "posted_at": "2026-12-17T14:09:15+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2133565187282071695"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133571073266380930"
-    }
-   ]
-  },
-  {
    "id": "c17954",
    "headline_nl": "NTSB: Learjet daalde voor crash in Florida met meer dan 50.000 voet per minuut",
    "summary_nl": "Uit het voorlopige rapport van de NTSB blijkt dat het toestel vlak voor de crash in Greenacres met een zeer hoge daalsnelheid en een bankhoek van 60 graden naar beneden vloog. De piloten meldden eerder ijsvorming en matige turbulentie op 35.000 voet.",
@@ -3340,6 +3321,25 @@
     {
      "name": "Europese Centrale Bank",
      "url": "https://x.com/ecb/status/2133581661866746052"
+    }
+   ]
+  },
+  {
+   "id": "c17931",
+   "headline_nl": "Argentijns Kamer keurt 'Malvinas-wet' goed: strengere sancties tegen Zuid-Atlantische grondstoffenwinning",
+   "summary_nl": "De Argentijnse Kamer van Afgevaardigden heeft de Nationale Soevereiniteitswet goedgekeurd, bekend als de Malvinas-wet. De wet verscherpt sancties tegen bedrijven die zonder Argentijnse toestemming natuurlijke hulpbronnen exploiteren in de Zuid-Atlantische Oceaan.",
+   "rubriek": "Buitenland",
+   "score": 3.95,
+   "verified_at": "2026-12-17T18:32:07.136100+00:00",
+   "posted_at": "2026-12-17T13:35:07+00:00",
+   "sources": [
+    {
+     "name": "MercoPress",
+     "url": "https://x.com/MercoPressNews/status/2133556599855944171"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/AFP/status/2133629684592124413"
     }
    ]
   }
