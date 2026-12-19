@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-19T09:24:12.841694+00:00",
+ "generated": "2026-12-19T13:09:54.231968+00:00",
  "videos": [
+  {
+   "date": "2026-12-19",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c19088",
+   "headline_nl": "VS zetten Megaspeed Indonesia en tientallen andere entiteiten op zwarte lijst",
+   "rubriek": "Tech",
+   "duration_s": 32,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_5_130949.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_5_130949.jpg",
+   "produced_at": "2026-12-19T13:09:54.231830+00:00"
+  },
+  {
+   "date": "2026-12-19",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c19279",
+   "headline_nl": "SEC schrapt regels 611 en 610(e) van Regulation NMS",
+   "rubriek": "Economie",
+   "duration_s": 43,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_4_130724.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_4_130724.jpg",
+   "produced_at": "2026-12-19T13:07:29.639880+00:00"
+  },
   {
    "date": "2026-12-19",
    "position": 3,
@@ -696,30 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_5_132208.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_5_132208.jpg",
    "produced_at": "2026-12-09T13:22:15.364848+00:00"
-  },
-  {
-   "date": "2026-12-09",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c10989",
-   "headline_nl": "Koning Willem-Alexander en Máxima ontvangen met erewacht in Doha",
-   "rubriek": "Buitenland",
-   "duration_s": 31,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_4_115011.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_4_115011.jpg",
-   "produced_at": "2026-12-09T11:50:21.254375+00:00"
-  },
-  {
-   "date": "2026-12-09",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c10958",
-   "headline_nl": "Twintig jaar teeltverbod na aardappelwratziekte in Groningen en Drenthe",
-   "rubriek": "Binnenland",
-   "duration_s": 31,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_3_112300.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_3_112300.jpg",
-   "produced_at": "2026-12-09T11:23:09.765233+00:00"
   }
  ],
  "show": {
