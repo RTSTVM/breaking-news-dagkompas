@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:26:32.525221+00:00",
+ "generated": "2026-12-19T07:31:48.968441+00:00",
  "articles": [
   {
    "id": "c19367",
@@ -32,6 +32,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-19T06:51:01.174185+00:00"
+  },
+  {
+   "id": "c19353",
+   "headline": "Vancouver Whitecaps winnen MLS Cup",
+   "rubriek": "Sport",
+   "lead": "Vancouver Whitecaps hebben de MLS Cup gewonnen. In de nacht van vrijdag op zaterdag won de Canadese club de finale van de Amerikaanse profcompetitie met 1-0.",
+   "body": "Het enige doelpunt viel na ruim een uur spelen. Mathias Laborda liep een lage voorzet van Emmanuel Sabbi binnen en zette Vancouver daarmee op de zege.\n\nDe Whitecaps hadden zich een kleine week eerder al tot kampioen van de Western Conference gekroond. Op dezelfde dag werd New England Revolution kampioen in de Eastern Conference. De twee conference-winnaars spelen automatisch de finale om de MLS Cup. Daar wordt bepaald wie de beste ploeg van de Verenigde Staten is. Nu is dat dus een Canadese club.\n\nVoor Vancouver voelt de titel ook als revanche. Vorig jaar verloor de club de finale van Inter Miami.\n\nVoor Müller was het de 36ste trofee uit zijn loopbaan. De 37-jarige clubicoon van Bayern München won eerder dertien keer de Bundesliga, acht keer de Duitse Super Cup en zes keer de DFB Pokal. Ook pakte hij twee keer de Champions League, twee keer de UEFA Super Cup en twee keer het WK voor clubs. Daarnaast won hij één keer het WK voor landen en één keer het Canadian Championship.",
+   "published_at": "2026-12-19T04:20:51+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2134141889096131060"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2134188560185995311"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19353.jpg",
+    "credit": "Fabrizio Romano",
+    "credit_url": "https://x.com/FabrizioRomano/status/2134141889096131060",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-19T07:31:48.955005+00:00"
   },
   {
    "id": "c19332",
@@ -17450,34 +17478,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T13:21:44.882626+00:00"
-  },
-  {
-   "id": "c14853",
-   "headline": "AI-hackers misbruiken Microsoft-lek om NASA en Amerikaanse overheid te infiltreren",
-   "rubriek": "Tech",
-   "lead": "Hackers die kunstmatige intelligentie inzetten, zijn via een kwetsbaarheid in Microsofts webserversoftware binnengedrongen bij NASA en tientallen andere Amerikaanse overheidsinstanties.",
-   "body": "Het lek zit in IIS, de Internet Information Services van Microsoft. Websites en andere online diensten draaien op die software. Ook het ministerie van Energie, het octrooibureau en de National Park Service staan op de lijst van slachtoffers. Dat geldt ook voor de Nevada National Security Site, waar ooit Amerikaanse atoomwapens werden getest.\n\nDe inbraken kwamen aan het licht door een blunder van de daders. De twee hackers zetten per ongeluk hun eigen gegevens online. Cybersecuritybedrijven SocRadar, Hudson Rock en Infrawatch zagen die gegevens. Volgens NU.nl zijn zo'n tachtig organisaties getroffen. Hudson Rock en SocRadar schatten het aantal mogelijke slachtoffers op meer dan driehonderd. Hoe ernstig de inbraken zijn en of er gevoelige gegevens zijn buitgemaakt, is nog niet duidelijk.\n\nMicrosoft maakte vorige week twee kwetsbaarheden bekend, genaamd NemesIIS en IIS2Bleed. Op 8 december verscheen een beveiligingsupdate. Volgens SocRadar werd NemesIIS op 9 december al misbruikt tegen overheidsinfrastructuur. Het bedrijf vond aanwijzingen dat de hackers AI-agents gebruikten om hun aanvallen te automatiseren. Welk AI-model of welk systeem erachter zit, kunnen de onderzoekers niet zeggen.\n\n\"AI stelt aanvallers in staat om tot wel 100 keer sneller te opereren dan voorheen\", zegt SocRadar-topman Huzeyfe Onal. Door AI en het grote aantal systemen dat op IIS draait, worden volgens hem de schaal en snelheid van misbruik ongekend. Een update installeren is bovendien niet altijd genoeg. SocRadar zag dat aanvallers blijvende toegang tot gehackte servers hadden opgezet. Daarmee komen ze er ook na het dichten van het lek nog in.\n\nDe schade blijft niet beperkt tot de VS. Het Franse ministerie van Financiën en Economische Zaken meldde dit weekend dat het is gehackt via een Microsoft-kwetsbaarheid. De gemeente Tilburg kampt eveneens met een kwetsbaarheid in Microsoft-software. Inwoners kunnen tot en met dinsdag geen afspraak maken via de website.\n\nOok cryptodienst Etherscan zegt dat aanvallers de twee Microsoft-lekken op een deel van zijn servers hebben misbruikt. Het bedrijf past beveiligingsupdates toe, vervangt sleutels en inloggegevens en versterkt zijn infrastructuur. Of er gegevens zijn buitgemaakt, heeft Etherscan nog niet gemeld. Het onderzoek naar de omvang loopt nog. Het bedrijf benadrukt dat het nooit vraagt naar privésleutels of herstelzinnen van wallets.\n\nVorige week meldde beveiligingsbedrijf CrowdStrike een campagne met Artex, een hackingsysteem op basis van AI. Daarmee zouden zo'n 290 organisaties in bijna zestig landen zijn aangevallen. Volgens onderzoekers deed vermoedelijk één menselijke operator een groot deel van het werk.",
-   "published_at": "2026-12-14T13:01:18+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132460926922002739"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132524643852464281"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14853.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/economie/6419826/amerikaanse-overheidsinstanties-getroffen-door-lek-in-microsoft-software.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T17:28:32.721225+00:00"
   }
  ]
 }

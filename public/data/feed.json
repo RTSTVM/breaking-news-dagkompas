@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:24:34.549853+00:00",
+ "generated": "2026-12-19T07:29:41.338637+00:00",
  "news": [
   {
    "id": "c19367",
@@ -21,6 +21,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2134178201270133222"
+    }
+   ]
+  },
+  {
+   "id": "c19353",
+   "headline_nl": "Vancouver Whitecaps winnen MLS Cup",
+   "summary_nl": "De Vancouver Whitecaps hebben de MLS Cup gewonnen, de finale van de Amerikaanse profcompetitie. Fabrizio Romano meldt dat de overwinning officieel is.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-19T07:29:41.338637+00:00",
+   "posted_at": "2026-12-19T04:20:51+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/FabrizioRomano/status/2134141889096131060"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/VI_nl/status/2134188560185995311"
     }
    ]
   },
@@ -3313,29 +3332,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/AFP/status/2133629684592124413"
-    }
-   ]
-  },
-  {
-   "id": "c17927",
-   "headline_nl": "Israël sluit defensiedeal van 5 miljard dollar met Duitsland voor precisieraketten",
-   "summary_nl": "Het Israëlische defensieministerie meldt een exportdeal van ruim 5 miljard dollar met Duitsland voor precisieraketten. De overeenkomst wordt in twee delen gesplitst, waarvan het eerste deel, een overeenkomst tussen de regeringen, ongeveer 955 miljoen dollar waard is.",
-   "rubriek": "Buitenland",
-   "score": 5.95,
-   "verified_at": "2026-12-17T21:20:50.284672+00:00",
-   "posted_at": "2026-12-17T13:28:30+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2133554934515732627"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2133607505578148239"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133670988168794587"
     }
    ]
   }
