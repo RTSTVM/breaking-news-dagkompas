@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-19T13:09:54.231968+00:00",
+ "generated": "2026-12-19T13:15:52.963036+00:00",
  "videos": [
+  {
+   "date": "2026-12-19",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c19246",
+   "headline_nl": "Trump overweegt ontmoeting met Kim Jong Un en dreigt met troepenterugtrekking Zuid-Korea",
+   "rubriek": "Buitenland",
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_6_131547.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_6_131547.jpg",
+   "produced_at": "2026-12-19T13:15:52.962872+00:00"
+  },
   {
    "date": "2026-12-19",
    "position": 5,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_6_132523.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_6_132523.jpg",
    "produced_at": "2026-12-09T13:25:31.631776+00:00"
-  },
-  {
-   "date": "2026-12-09",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c10860",
-   "headline_nl": "Spotify schrapt honderden banen en wil kantoor in Nederland sluiten",
-   "rubriek": "Tech",
-   "duration_s": 28,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_5_132208.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_5_132208.jpg",
-   "produced_at": "2026-12-09T13:22:15.364848+00:00"
   }
  ],
  "show": {
