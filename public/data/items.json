@@ -23,6 +23,62 @@
      "posted_at": "2026-12-19T00:27:53+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c19261",
+   "headline_nl": "Trump overlegt met Bessent en Lutnick over omstreden Nvidia-chips naar China",
+   "summary_nl": "President Trump heeft gesproken met minister Bessent en handelsminister Lutnick over de kwestie van Nvidia-chips die beperkingen omzeilen en China bereiken. Het gesprek moest een dreigend conflict binnen de regering dempen.",
+   "rubriek": "Tech",
+   "score": 6.2,
+   "chosen_at": "2026-12-19T09:01:14.094383+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134058140186427735",
+     "posted_at": "2026-12-18T22:48:04+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2134077623819030919",
+     "posted_at": "2026-12-19T00:05:29+00:00"
+    }
+   ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c19278",
+   "headline_nl": "VN naar verwachting met Catherine Pollard als interim-secretaris-generaal",
+   "summary_nl": "De Verenigde Naties zouden de Guyaanse diplomaat Catherine Pollard voor twee maanden benoemen tot interim-secretaris-generaal, meldt Bloomberg op basis van bronnen. De VN zoeken intussen nog naar een nieuwe permanente leider.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "chosen_at": "2026-12-19T09:01:14.094383+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134064955288686679",
+     "posted_at": "2026-12-18T23:15:09+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2134113471465742646",
+     "posted_at": "2026-12-19T02:27:56+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2134113469481857394",
+     "posted_at": "2026-12-19T02:27:55+00:00"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/NationAfrica/status/2134199555357106343",
+     "posted_at": "2026-12-19T08:10:00+00:00"
+    }
+   ]
   }
  ]
 }
