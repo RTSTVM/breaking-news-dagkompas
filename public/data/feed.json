@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-19T04:45:43.900872+00:00",
+ "generated": "2026-12-19T04:50:48.581101+00:00",
  "news": [
+  {
+   "id": "c19332",
+   "headline_nl": "Japanse weerdienst waarschuwt voor verstoringen door sneeuw in regio Tokio op zondag",
+   "summary_nl": "De Japanse weerdienst waarschuwt dat er zondag sneeuw valt in de regio Tokio, wat voor verstoringen kan zorgen. Kyodo News meldt dit op basis van de waarschuwing van het weerinstituut.",
+   "rubriek": "Buitenland",
+   "score": 3.85,
+   "verified_at": "2026-12-19T04:50:48.581101+00:00",
+   "posted_at": "2026-12-19T03:04:36+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2134122700654457190"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2134147612911538656"
+    }
+   ]
+  },
   {
    "id": "c19308",
    "headline_nl": "Skydance en Xbox breiden samenwerking uit voor Halo-film en Warcraft-tv-serie",
@@ -3317,25 +3336,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/BBCWorld/status/2133687909752373706"
-    }
-   ]
-  },
-  {
-   "id": "c17923",
-   "headline_nl": "Kremlin laat peiling houden naar steun voor kernwapens in Oekraïne",
-   "summary_nl": "Het Kremlin heeft een door de staat gesteunde peilingsorganisatie opdracht gegeven de publieke opinie over het gebruik van kernwapens in Oekraïne te meten. Volgens Bloomberg is het doel de eigen boodschap over dit onderwerp te sturen.",
-   "rubriek": "Buitenland",
-   "score": 6.75,
-   "verified_at": "2026-12-17T16:35:31.904322+00:00",
-   "posted_at": "2026-12-17T13:21:01+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133553051218653351"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133601440954216526"
     }
    ]
   }
