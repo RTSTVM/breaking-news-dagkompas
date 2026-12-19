@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T02:27:27.944006+00:00",
+ "generated": "2026-12-19T02:32:29.067970+00:00",
  "news": [
   {
    "id": "c19308",
@@ -25,6 +25,29 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2134105257366163776"
+    }
+   ]
+  },
+  {
+   "id": "c19278",
+   "headline_nl": "VN naar verwachting met Catherine Pollard als interim-secretaris-generaal",
+   "summary_nl": "De Verenigde Naties zouden de Guyaanse diplomaat Catherine Pollard voor twee maanden benoemen tot interim-secretaris-generaal, meldt Bloomberg op basis van bronnen. De VN zoeken intussen nog naar een nieuwe permanente leider.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-19T02:32:29.067970+00:00",
+   "posted_at": "2026-12-18T23:15:09+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134064955288686679"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2134113471465742646"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2134113469481857394"
     }
    ]
   },
@@ -3309,33 +3332,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/DecryptMedia/status/2133612326355951677"
-    }
-   ]
-  },
-  {
-   "id": "c17890",
-   "headline_nl": "EU keurt 22e sanctiepakket tegen Rusland goed",
-   "summary_nl": "De Raad van de EU heeft het 22e sanctiepakket tegen Rusland formeel aangenomen. De EU wil daarmee de druk opvoeren om een einde te maken aan de oorlog in Oekraïne en om serieuze vredesonderhandelingen af te dwingen.",
-   "rubriek": "Buitenland",
-   "score": 7.15,
-   "verified_at": "2026-12-17T15:26:12.575041+00:00",
-   "posted_at": "2026-12-17T12:48:49+00:00",
-   "sources": [
-    {
-     "name": "EU Council",
-     "url": "https://x.com/EUCouncil/status/2133544946325914068"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2133583143471129016"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2133632185726898487"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2133632182623113306"
     }
    ]
   }
