@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T04:20:08.419308+00:00",
+ "generated": "2026-12-19T04:25:09.540658+00:00",
  "news": [
   {
    "id": "c19308",
@@ -25,6 +25,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/DEADLINE/status/2134105257366163776"
+    }
+   ]
+  },
+  {
+   "id": "c19280",
+   "headline_nl": "Twee tieners aangehouden na elf aangiftes van aanranding in Amsterdam-Oost",
+   "summary_nl": "De politie heeft twee tieners aangehouden in verband met een reeks aanrandingen in Amsterdam-Oost. Inmiddels zijn er elf aangiftes gedaan.",
+   "rubriek": "Binnenland",
+   "score": 5.2,
+   "verified_at": "2026-12-19T04:25:09.540658+00:00",
+   "posted_at": "2026-12-18T23:15:28+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2134065038067400825"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/NUnl/status/2134141667967996206"
     }
    ]
   },
@@ -3317,33 +3336,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2133601440954216526"
-    }
-   ]
-  },
-  {
-   "id": "c17913",
-   "headline_nl": "Minstens 25 aangehouden na rellen van rechtse demonstranten in Israël",
-   "summary_nl": "Rechtse relschoppers blokkeerden wegen, scandeerden anti-Arabische leuzen en vielen verslaggevers aan. De politie heeft inmiddels minstens 25 mensen aangehouden, nadat eerder nog niemand was vastgezet van de 18 die werden gemeld.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-17T14:33:14.934803+00:00",
-   "posted_at": "2026-12-17T13:15:07+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2133551564216303690"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133569661811691734"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2133596857880170529"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2133638725598855595"
     }
    ]
   }
