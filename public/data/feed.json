@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T03:44:12.030133+00:00",
+ "generated": "2026-12-19T03:49:18.191764+00:00",
  "news": [
   {
    "id": "c19308",
@@ -136,6 +136,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2134067951913300308"
+    }
+   ]
+  },
+  {
+   "id": "c19246",
+   "headline_nl": "Trump overweegt ontmoeting met Kim Jong Un en dreigt met troepenterugtrekking Zuid-Korea",
+   "summary_nl": "President Trump zegt dat hij volgend jaar mogelijk met de Noord-Koreaanse leider Kim Jong Un wil spreken en wil het contact met het land herstellen. Hij suggereert tegelijk dat Amerikaanse troepen Zuid-Korea kunnen verlaten als de twee landen geen 'eerlijke' deal sluiten.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-19T03:49:18.191764+00:00",
+   "posted_at": "2026-12-18T22:12:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134049082809159990"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134063423675609355"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/NikkeiAsia/status/2134132319296356763"
     }
    ]
   },
@@ -3317,25 +3340,6 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/TimesofIsrael/status/2133638725598855595"
-    }
-   ]
-  },
-  {
-   "id": "c17912",
-   "headline_nl": "Khloé Kardashians bedrijf moet 9 miljoen dollar betalen aan ex-werknemer met kanker",
-   "summary_nl": "Het bedrijf van Khloé Kardashian moet 9 miljoen dollar betalen aan een voormalige werkneemster die kanker heeft. Het bericht volgt op een eerdere rechtszaak over haar ontslag.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-17T13:19:01.094112+00:00",
-   "posted_at": "2026-12-17T13:07:18+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133549599310671882"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133552105474383967"
     }
    ]
   }
