@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:07:23.406315+00:00",
+ "generated": "2026-12-19T14:12:24.568046+00:00",
  "news": [
   {
    "id": "c19403",
@@ -3298,25 +3298,6 @@
    ]
   },
   {
-   "id": "c17960",
-   "headline_nl": "Onderzoekers: 13-wekenecho heeft meerwaarde, ministerie moet afschaffing heroverwegen",
-   "summary_nl": "Onderzoekers stellen dat de 13-wekenecho een duidelijke meerwaarde heeft en pleiten ervoor de voorgenomen afschaffing te heroverwegen. Het ministerie moet nu besluiten of de echo blijft.",
-   "rubriek": "Binnenland",
-   "score": 5.55,
-   "verified_at": "2026-12-17T14:11:37.064452+00:00",
-   "posted_at": "2026-12-17T14:02:21+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2133563454338244771"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133564003095814331"
-    }
-   ]
-  },
-  {
    "id": "c17954",
    "headline_nl": "NTSB: Learjet daalde voor crash in Florida met meer dan 50.000 voet per minuut",
    "summary_nl": "Uit het voorlopige rapport van de NTSB blijkt dat het toestel vlak voor de crash in Greenacres met een zeer hoge daalsnelheid en een bankhoek van 60 graden naar beneden vloog. De piloten meldden eerder ijsvorming en matige turbulentie op 35.000 voet.",
@@ -3332,6 +3313,33 @@
     {
      "name": "AirNav Radar",
      "url": "https://x.com/AirNavRadar/status/2133596181863248335"
+    }
+   ]
+  },
+  {
+   "id": "c17951",
+   "headline_nl": "ECB publiceert nieuwe groei- en inflatieprojecties met scenario's voor Midden-Oosten",
+   "summary_nl": "De ECB presenteert de basisscenario's voor economische groei en inflatie in het eurogebied. Vanwege de geopolitieke onzekerheid in het Midden-Oosten zijn daarnaast drie extra scenario's opgesteld.",
+   "rubriek": "Economie",
+   "score": 6.55,
+   "verified_at": "2026-12-17T16:14:00.800500+00:00",
+   "posted_at": "2026-12-17T13:49:06+00:00",
+   "sources": [
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133560328281530807"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133560117706600739"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133582104697114910"
+    },
+    {
+     "name": "Europese Centrale Bank",
+     "url": "https://x.com/ecb/status/2133581661866746052"
     }
    ]
   }
