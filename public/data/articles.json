@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:13:34.885638+00:00",
+ "generated": "2026-12-19T00:18:44.608675+00:00",
  "articles": [
   {
    "id": "c19279",
@@ -60,6 +60,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-18T23:12:22.391658+00:00"
+  },
+  {
+   "id": "c19261",
+   "headline": "Trump overlegt met Bessent en Lutnick over omstreden Nvidia-chips naar China",
+   "rubriek": "Tech",
+   "lead": "President Trump heeft overlegd met minister Scott Bessent van Financiën en minister Howard Lutnick van Handel. Het gesprek moest een oplopende ruzie over Nvidia-chips die in China belanden bijleggen.",
+   "body": "Trump zegt dat hij met beide ministers om de tafel is gegaan. Hij wilde een slepend conflict binnen zijn kabinet gladstrijken.\n\nHet geschil draait om Nvidia-chips die beperkingen omzeilen en toch in China terechtkomen. Over die kwestie is flinke ophef ontstaan.\n\nBessent en Lutnick liggen volgens de berichtgeving met elkaar overhoop. Trump hield daarom een bijeenkomst met de twee kabinetsleden.",
+   "published_at": "2026-12-18T22:48:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134058140186427735"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2134077623819030919"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/3665442/pexels-photo-3665442.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Jeremy Waterhouse",
+    "credit_url": "https://www.pexels.com/@waterhouse",
+    "pexels_id": 3665442,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-19T00:18:44.592373+00:00"
   },
   {
    "id": "c19254",
@@ -17430,34 +17458,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T12:51:08.803925+00:00"
-  },
-  {
-   "id": "c14788",
-   "headline": "Joost Luiten twijfelt aan terugkeer Tiger Woods naar de top",
-   "rubriek": "Sport",
-   "lead": "Golfer Joost Luiten twijfelt of Tiger Woods ooit nog terugkeert aan de top. Helemaal uitsluiten wil hij het niet. Volgens Luiten verdient Woods een mooi slot van zijn loopbaan.",
-   "body": "Joost Luiten, die momenteel uitstekend speelt, heeft twijfels over een rentree van Tiger Woods op het hoogste niveau. Dat zegt hij in een gesprek met De Telegraaf.\n\nTegelijk houdt de Nederlander een slag om de arm. Luiten sluit niet uit dat Woods alsnog terugkomt aan de top van de golfsport.\n\nOver het einde van de carrière van Woods is Luiten duidelijk: \"Tiger verdient een mooi slot.\"",
-   "published_at": "2026-12-14T11:17:10+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132434720877093130"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132438717516190051"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/5044378/pexels-photo-5044378.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Martin Magnemyr",
-    "credit_url": "https://www.pexels.com/@martin-magnemyr-2914907",
-    "pexels_id": 5044378,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T11:46:27.420035+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:09:56.336319+00:00",
+ "generated": "2026-12-19T00:14:57.451871+00:00",
  "news": [
   {
    "id": "c19279",
@@ -44,6 +44,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2134071093862207983"
+    }
+   ]
+  },
+  {
+   "id": "c19261",
+   "headline_nl": "Trump overlegt met Bessent en Lutnick over omstreden Nvidia-chips naar China",
+   "summary_nl": "President Trump heeft gesproken met minister Bessent en handelsminister Lutnick over de kwestie van Nvidia-chips die beperkingen omzeilen en China bereiken. Het gesprek moest een dreigend conflict binnen de regering dempen.",
+   "rubriek": "Tech",
+   "score": 6.2,
+   "verified_at": "2026-12-19T00:14:57.451871+00:00",
+   "posted_at": "2026-12-18T22:48:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134058140186427735"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2134077623819030919"
     }
    ]
   },
@@ -3313,25 +3332,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2133549276034740492"
-    }
-   ]
-  },
-  {
-   "id": "c17880",
-   "headline_nl": "",
-   "summary_nl": "Het Arbitragehof voor de Sport heeft het bezwaar van de Marokkaanse voetbalbond verworpen. Volgens het hof is er geen bewijs ingediend dat een rechter Senegal zou hebben geholpen de Afrika Cup terug te krijgen.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-17T12:42:03.211409+00:00",
-   "posted_at": "2026-12-17T12:35:49+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133542503596876039"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/ADSportwereld/status/2133541676836884648"
     }
    ]
   }
