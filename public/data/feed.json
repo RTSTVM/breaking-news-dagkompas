@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:17:52.766579+00:00",
+ "generated": "2026-12-19T16:22:53.896021+00:00",
  "news": [
   {
    "id": "c19403",
@@ -3149,25 +3149,6 @@
    ]
   },
   {
-   "id": "c17954",
-   "headline_nl": "NTSB: Learjet daalde voor crash in Florida met meer dan 50.000 voet per minuut",
-   "summary_nl": "Uit het voorlopige rapport van de NTSB blijkt dat het toestel vlak voor de crash in Greenacres met een zeer hoge daalsnelheid en een bankhoek van 60 graden naar beneden vloog. De piloten meldden eerder ijsvorming en matige turbulentie op 35.000 voet.",
-   "rubriek": "Buitenland",
-   "score": 5.45,
-   "verified_at": "2026-12-17T16:19:25.611783+00:00",
-   "posted_at": "2026-12-17T13:55:07+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/BBCWorld/status/2133561632710127960"
-    },
-    {
-     "name": "AirNav Radar",
-     "url": "https://x.com/AirNavRadar/status/2133596181863248335"
-    }
-   ]
-  },
-  {
    "id": "c17931",
    "headline_nl": "Argentijns Kamer keurt 'Malvinas-wet' goed: strengere sancties tegen Zuid-Atlantische grondstoffenwinning",
    "summary_nl": "De Argentijnse Kamer van Afgevaardigden heeft de Nationale Soevereiniteitswet goedgekeurd, bekend als de Malvinas-wet. De wet verscherpt sancties tegen bedrijven die zonder Argentijnse toestemming natuurlijke hulpbronnen exploiteren in de Zuid-Atlantische Oceaan.",
@@ -3340,6 +3321,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/CNBC/status/2133671129696846120"
+    }
+   ]
+  },
+  {
+   "id": "c17813",
+   "headline_nl": "WK darts: Kosters, Van Duijvenbode en Wattimena treden aan",
+   "summary_nl": "Op het WK darts spelen debutant Stef Kosters, Dirk van Duijvenbode en Jermaine Wattimena vandaag in de middagsessie. De wedstrijden zijn live te volgen.",
+   "rubriek": "Sport",
+   "score": 4.2,
+   "verified_at": "2026-12-17T20:28:59.734323+00:00",
+   "posted_at": "2026-12-17T11:07:02+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2133519334244831519"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/OfficialPDC/status/2133659584774688941"
     }
    ]
   }
