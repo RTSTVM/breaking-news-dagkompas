@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:32:56.137200+00:00",
+ "generated": "2026-12-19T16:37:57.263829+00:00",
  "news": [
   {
    "id": "c19403",
@@ -3218,25 +3218,6 @@
    ]
   },
   {
-   "id": "c17923",
-   "headline_nl": "Kremlin laat peiling houden naar steun voor kernwapens in Oekraïne",
-   "summary_nl": "Het Kremlin heeft een door de staat gesteunde peilingsorganisatie opdracht gegeven de publieke opinie over het gebruik van kernwapens in Oekraïne te meten. Volgens Bloomberg is het doel de eigen boodschap over dit onderwerp te sturen.",
-   "rubriek": "Buitenland",
-   "score": 6.75,
-   "verified_at": "2026-12-17T16:35:31.904322+00:00",
-   "posted_at": "2026-12-17T13:21:01+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133553051218653351"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133601440954216526"
-    }
-   ]
-  },
-  {
    "id": "c17903",
    "headline_nl": "Kraken-moederbedrijf Payward lanceert xPO voor tokenisatie van privébedrijven",
    "summary_nl": "Payward, het moederbedrijf van cryptobeurs Kraken, lanceert een platform waarmee privébedrijven geld kunnen ophalen via tokenisatie zonder naar de beurs te gaan. Drie bedrijven staan klaar voor emissies in januari, samen goed voor meer dan 1 miljard dollar.",
@@ -3340,6 +3321,33 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/OfficialPDC/status/2133659584774688941"
+    }
+   ]
+  },
+  {
+   "id": "c17801",
+   "headline_nl": "New York City keurt bezorgwet goed die Amazon-pakketnetwerk raakt",
+   "summary_nl": "De New York City Council heeft een bezorgwet aangenomen die Amazon moet dwingen de controle over duizenden bezorgmedewerkers bij zijn bezorgpartners op te geven. Amazon had maandenlang tegen de wet gevochten.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-17T21:36:23.793563+00:00",
+   "posted_at": "2026-12-17T11:03:08+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133518350680469547"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/CNBC/status/2133676798432985194"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2133675357555265890"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/FT/status/2133679983344099361"
     }
    ]
   }
