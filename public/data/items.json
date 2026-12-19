@@ -1,4 +1,28 @@
 {
  "date": "2026-12-19",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c19165",
+   "headline_nl": "Roemenië meldt drone-aanvallen op drie vrachtschepen in Zwarte Zee",
+   "summary_nl": "Roemenië meldt dat drie vrachtschepen in zijn wateren in de Zwarte Zee zijn getroffen door aanvallen met drones. Volgens Bloomberg is dit een ernstige escalatie van de incidenten langs de kust sinds de Russische oorlog tegen Oekraïne begon.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "chosen_at": "2026-12-19T00:35:23.168635+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134014351426175178",
+     "posted_at": "2026-12-18T19:54:04+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2134083262385684644",
+     "posted_at": "2026-12-19T00:27:53+00:00"
+    }
+   ]
+  }
+ ]
 }

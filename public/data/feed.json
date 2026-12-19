@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:30:22.052310+00:00",
+ "generated": "2026-12-19T00:35:23.168635+00:00",
  "news": [
   {
    "id": "c19279",
@@ -159,6 +159,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/VI_nl/status/2134051964786749690"
+    }
+   ]
+  },
+  {
+   "id": "c19165",
+   "headline_nl": "Roemenië meldt drone-aanvallen op drie vrachtschepen in Zwarte Zee",
+   "summary_nl": "Roemenië meldt dat drie vrachtschepen in zijn wateren in de Zwarte Zee zijn getroffen door aanvallen met drones. Volgens Bloomberg is dit een ernstige escalatie van de incidenten langs de kust sinds de Russische oorlog tegen Oekraïne begon.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-19T00:35:23.168635+00:00",
+   "posted_at": "2026-12-18T19:54:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134014351426175178"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/KyivIndependent/status/2134083262385684644"
     }
    ]
   },
@@ -3313,25 +3332,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2133700379330105686"
-    }
-   ]
-  },
-  {
-   "id": "c17877",
-   "headline_nl": "Fed-president Hammack verwacht meer renteverhogingen om oplopende inflatie",
-   "summary_nl": "Cleveland Fed-president Beth Hammack maakt zich zorgen over een inflatoire mentaliteit die zich zou kunnen vastzetten. Volgens haar moet de Fed in 2027 de rente nog enkele keren verhogen.",
-   "rubriek": "Economie",
-   "score": 6.3,
-   "verified_at": "2026-12-17T13:13:37.926366+00:00",
-   "posted_at": "2026-12-17T12:39:43+00:00",
-   "sources": [
-    {
-     "name": "Nick Timiraos",
-     "url": "https://x.com/NickTimiraos/status/2133542656269865385"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133549276034740492"
     }
    ]
   }
