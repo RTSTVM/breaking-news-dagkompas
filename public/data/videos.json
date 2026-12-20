@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-19T13:20:59.511438+00:00",
+ "generated": "2026-12-20T15:56:55.779044+00:00",
  "videos": [
+  {
+   "date": "2026-12-20",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c19453",
+   "headline_nl": "Explosies in Servische springstoftfabriek: 16 doden, Russische link onderzocht",
+   "rubriek": "Buitenland",
+   "duration_s": 32,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-20/item_1_155647.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-20/item_1_155647.jpg",
+   "produced_at": "2026-12-20T15:56:55.778811+00:00"
+  },
   {
    "date": "2026-12-19",
    "position": 6,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_1_000524.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_1_000524.jpg",
    "produced_at": "2026-12-10T00:05:32.932483+00:00"
-  },
-  {
-   "date": "2026-12-09",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c10630",
-   "headline_nl": "Tusk sluit drie akkoorden met China, waaronder over landbouw en directe vluchten",
-   "rubriek": "Buitenland",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_6_132523.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-09/item_6_132523.jpg",
-   "produced_at": "2026-12-09T13:25:31.631776+00:00"
   }
  ],
  "show": {
