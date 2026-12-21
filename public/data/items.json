@@ -69,6 +69,110 @@
      "posted_at": "2026-12-21T11:00:07+00:00"
     }
    ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c19510",
+   "headline_nl": "Zanger Frankie Valli van The Four Seasons overleden, 92 jaar oud",
+   "summary_nl": "Frankie Valli, de leadzanger van The Four Seasons met zijn kenmerkende falsetstem, is op 92-jarige leeftijd overleden. Hij was bekend van hits als 'Sherry' en 'Can't Take My Eyes Off You'.",
+   "rubriek": "Cultuur en leven",
+   "score": 5.95,
+   "chosen_at": "2026-12-21T13:01:45.365675+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2134885095521587678",
+     "posted_at": "2026-12-21T05:34:05+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2134876081165308360",
+     "posted_at": "2026-12-21T04:58:16+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134885589958697403",
+     "posted_at": "2026-12-21T05:36:03+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2134888624319537235",
+     "posted_at": "2026-12-21T05:48:07+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2134890131362357449",
+     "posted_at": "2026-12-21T05:54:06+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2134916153667436649",
+     "posted_at": "2026-12-21T07:37:30+00:00"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://x.com/sbsnews/status/2134918681150804183",
+     "posted_at": "2026-12-21T07:47:33+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2134919391410311257",
+     "posted_at": "2026-12-21T07:50:22+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2134920918191452207",
+     "posted_at": "2026-12-21T07:56:26+00:00"
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c19742",
+   "headline_nl": "Eisenkot ontmoet Trump in Mar-a-Lago over Gaza, Iran en Abraham-akkoorden",
+   "summary_nl": "Israëlisch premier Gadi Eisenkot ontmoet dinsdag president Trump op Mar-a-Lago. Gaza, Iran en de Abraham-akkoorden staan op de agenda, al is onduidelijk of beide partijen het eens worden.",
+   "rubriek": "Buitenland",
+   "score": 5.9,
+   "chosen_at": "2026-12-21T13:01:45.365675+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2134963934843080983",
+     "posted_at": "2026-12-21T10:47:22+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134967883948015849",
+     "posted_at": "2026-12-21T11:03:03+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c19588",
+   "headline_nl": "Kering boekt 1,2 miljard euro afschrijving op belang in Valentino",
+   "summary_nl": "Luxeconcern Kering neemt een afschrijving van 1,2 miljard euro op zijn belang van 30 procent in het Italiaanse modebedrijf Valentino. Het bericht is van Bloomberg.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "chosen_at": "2026-12-21T13:01:45.365675+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134909748772319611",
+     "posted_at": "2026-12-21T07:12:03+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2134968998135463997",
+     "posted_at": "2026-12-21T11:07:29+00:00"
+    }
+   ]
   }
  ]
 }
