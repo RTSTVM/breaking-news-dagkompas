@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-21T13:10:19.154097+00:00",
+ "generated": "2026-12-21T13:20:56.863167+00:00",
  "videos": [
+  {
+   "date": "2026-12-21",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c19742",
+   "headline_nl": "Eisenkot ontmoet Trump in Mar-a-Lago over Gaza, Iran en Abraham-akkoorden",
+   "rubriek": "Buitenland",
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-21/item_5_132051.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-21/item_5_132051.jpg",
+   "produced_at": "2026-12-21T13:20:56.863097+00:00"
+  },
   {
    "date": "2026-12-21",
    "position": 4,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_1_091826.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_1_091826.jpg",
    "produced_at": "2026-12-11T09:18:35.136016+00:00"
-  },
-  {
-   "date": "2026-12-10",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c11403",
-   "headline_nl": "Russische drone treft winkelcentrum in Tsjernihiv; één dode en 32 gewonden",
-   "rubriek": "Buitenland",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_6_120322.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_6_120322.jpg",
-   "produced_at": "2026-12-10T12:03:42.689721+00:00"
   }
  ],
  "show": {
