@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:01:45.365675+00:00",
+ "generated": "2026-12-21T13:06:55.611773+00:00",
  "news": [
   {
    "id": "c19805",
@@ -17,6 +17,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2134987761308352946"
+    }
+   ]
+  },
+  {
+   "id": "c19804",
+   "headline_nl": "Spaanse premier Sánchez begenadigt bondgenoot en zorgt voor woede",
+   "summary_nl": "Sánchez heeft een bondgenoot gratie verleend kort voordat hij zijn ambt verlaat, wat tot grote onvrede leidt. De Financial Times meldt de kritiek op de beslissing.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-21T13:06:55.611773+00:00",
+   "posted_at": "2026-12-21T12:10:33+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2134984867976728969"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134998081665900666"
     }
    ]
   },
@@ -280,6 +299,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2134977669959991729"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2134997331514724772"
     }
    ]
   },

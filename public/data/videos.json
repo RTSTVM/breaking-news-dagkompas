@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-21T11:14:03.991431+00:00",
+ "generated": "2026-12-21T13:10:19.154097+00:00",
  "videos": [
+  {
+   "date": "2026-12-21",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c19510",
+   "headline_nl": "Zanger Frankie Valli van The Four Seasons overleden, 92 jaar oud",
+   "rubriek": "Cultuur en leven",
+   "duration_s": 34,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-21/item_4_131011.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-21/item_4_131011.jpg",
+   "produced_at": "2026-12-21T13:10:19.153987+00:00"
+  },
   {
    "date": "2026-12-21",
    "position": 3,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_6_120322.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_6_120322.jpg",
    "produced_at": "2026-12-10T12:03:42.689721+00:00"
-  },
-  {
-   "date": "2026-12-10",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c11932",
-   "headline_nl": "Oekraïne vaardigt arrestatiebevel uit tegen ex-perschef Zelensky Iuliia Mendel",
-   "rubriek": "Buitenland",
-   "duration_s": 34,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_5_110622.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_5_110622.jpg",
-   "produced_at": "2026-12-10T11:06:27.365711+00:00"
   }
  ],
  "show": {
