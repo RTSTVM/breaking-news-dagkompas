@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:34:32.473134+00:00",
+ "generated": "2026-12-21T15:39:51.757682+00:00",
  "news": [
   {
    "id": "c19931",
@@ -109,6 +109,25 @@
    ]
   },
   {
+   "id": "c19885",
+   "headline_nl": "Klobuchar benoemt Kelly Morrison tot opvolger in de Amerikaanse Senaat",
+   "summary_nl": "Senator Amy Klobuchar heeft Rep. Kelly Morrison benoemd om haar zetel in de Amerikaanse Senaat over te nemen. Daardoor komt de zetel in het Huis van Afgevaardigden in Minneapolis vrij.",
+   "rubriek": "Buitenland",
+   "score": 4.6,
+   "verified_at": "2026-12-21T15:39:51.757682+00:00",
+   "posted_at": "2026-12-21T14:06:53+00:00",
+   "sources": [
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/jakesherman/status/2135014145120665881"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135035514797322458"
+    }
+   ]
+  },
+  {
    "id": "c19880",
    "headline_nl": "Michael leidt nominaties Make-Up Artists and Hair Stylists Guild Awards",
    "summary_nl": "De Make-Up Artists and Hair Stylists Guild Awards hebben hun nominaties bekendgemaakt. De film Michael krijgt de meeste filmnominaties, met drie stuks.",
@@ -147,6 +166,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135010369391231162"
+    }
+   ]
+  },
+  {
+   "id": "c19867",
+   "headline_nl": "Aandeel Anthropic zakt fors bij eerste handelsdag in Nasdaq-100",
+   "summary_nl": "Het aandeel van AI-bedrijf Anthropic daalde maandag sterk tijdens de eerste handelssessie als lid van de Nasdaq-100-index. Het bedrijf werd eerder dit jaar aan de index toegevoegd.",
+   "rubriek": "Economie",
+   "score": 3.8,
+   "verified_at": "2026-12-21T15:39:51.757682+00:00",
+   "posted_at": "2026-12-21T13:39:48+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135007327895916760"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135036585888407722"
     }
    ]
   },
