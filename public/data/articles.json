@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:13:08.643703+00:00",
+ "generated": "2026-12-21T23:18:18.159116+00:00",
  "articles": [
   {
    "id": "c20221",
@@ -140,6 +140,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T21:29:40.796274+00:00"
+  },
+  {
+   "id": "c20162",
+   "headline": "Ziggo groeit weer met ESPN en wil mogelijk ook Formule 1 aanbieden",
+   "rubriek": "Tech",
+   "lead": "Kabelaar Ziggo groeit weer, dankzij het sportaanbod van ESPN. Het bedrijf zou bovendien overwegen om de Formule 1 straks opnieuw in het pakket op te nemen.",
+   "body": "Ziggo meldt groei met ESPN. Het sportpakket zorgt er voor het bedrijf weer voor dat het aantal klanten toeneemt.\n\nDe kabelaar kijkt mogelijk ook naar uitbreiding van het sportaanbod. Er is een kans dat de Formule 1 terugkeert in het pakket van Ziggo.",
+   "published_at": "2026-12-21T20:36:02+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2135112078394343730"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135150563755004228"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/28680795/pexels-photo-28680795.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Philipp Fahlbusch",
+    "credit_url": "https://www.pexels.com/@philipp-fahlbusch-2985340",
+    "pexels_id": 28680795,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T23:18:18.142934+00:00"
   },
   {
    "id": "c20161",
@@ -17434,34 +17462,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T13:32:07.623506+00:00"
-  },
-  {
-   "id": "c15809",
-   "headline": "Israëlische zangeres Noga Erez treedt live op bij Jimmy Fallon in New York",
-   "rubriek": "Cultuur en leven",
-   "lead": "De Israëlische zangeres Noga Erez trad maandag live op in The Tonight Show van Jimmy Fallon. Het publiek gaf haar een staande ovatie.",
-   "body": "Erez speelde in het Amerikaanse talkshowprogramma, kort voor de release van haar nieuwe album. Ze zong live, voor een zaal die na afloop overeind kwam.\n\nHet optreden in de late night show van Fallon komt dus vlak voor het verschijnen van haar aankomende plaat.",
-   "published_at": "2026-12-15T13:00:43+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/TimesofIsrael/status/2132823168423243908"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2132947603486613691"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15809.jpg",
-    "credit": "The Times of Israel",
-    "credit_url": "https://x.com/TimesofIsrael/status/2132823168423243908",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T21:29:54.142942+00:00"
   }
  ]
 }
