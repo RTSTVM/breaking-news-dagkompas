@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-21T22:47:59.518895+00:00",
+ "generated": "2026-12-21T22:53:09.614604+00:00",
  "news": [
+  {
+   "id": "c20221",
+   "headline_nl": "Nike beëindigt levenslange deal met basketballer Kevin Durant",
+   "summary_nl": "Sportmerk Nike stopt de levenslange overeenkomst die het had met basketballer Kevin Durant. Het nieuws is vandaag bekendgemaakt.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2026-12-21T22:53:09.614604+00:00",
+   "posted_at": "2026-12-21T22:19:12+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135138042125943141"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135144570782441942"
+    }
+   ]
+  },
   {
    "id": "c20205",
    "headline_nl": "Aston Villa wint met 2-0 van Chelsea op Stamford Bridge",
@@ -304,6 +323,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2135111347306188939"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135144565585658243"
     }
    ]
   },
@@ -2025,6 +2048,29 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2134965850167734650"
+    }
+   ]
+  },
+  {
+   "id": "c19621",
+   "headline_nl": "Families krijgen lichamen na gasexplosie in Indiase kolenmijn, vermisten nog gezocht",
+   "summary_nl": "Nabestaanden van omgekomen mijnwerkers krijgen de lichamen van enkele slachtoffers terug, een week na de gasexplosie die minstens 42 mensen doodde. Familieleden van nog vermiste mijnwerkers duwen de politieafzetting aan de mijn opzij.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "verified_at": "2026-12-21T22:53:09.614604+00:00",
+   "posted_at": "2026-12-21T08:03:55+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2134922803023650825"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135014822005637251"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135144774285828166"
     }
    ]
   },
