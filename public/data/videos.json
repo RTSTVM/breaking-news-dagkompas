@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-21T10:57:57.862144+00:00",
+ "generated": "2026-12-21T11:14:03.991431+00:00",
  "videos": [
+  {
+   "date": "2026-12-21",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c19705",
+   "headline_nl": "Belangrijke coalitiepartner verlaat regering van Maleisische premier Anwar",
+   "rubriek": "Buitenland",
+   "duration_s": 32,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-21/item_3_111358.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-21/item_3_111358.jpg",
+   "produced_at": "2026-12-21T11:14:03.991254+00:00"
+  },
   {
    "date": "2026-12-21",
    "position": 2,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_5_110622.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_5_110622.jpg",
    "produced_at": "2026-12-10T11:06:27.365711+00:00"
-  },
-  {
-   "date": "2026-12-10",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c11810",
-   "headline_nl": "Noord-Korea vuurt voor tweede dag op rij ballistische raketten af",
-   "rubriek": "Buitenland",
-   "duration_s": 34,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_4_095610.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-10/item_4_095610.jpg",
-   "produced_at": "2026-12-10T09:56:16.935385+00:00"
   }
  ],
  "show": {
