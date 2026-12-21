@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-21T20:32:47.570657+00:00",
+ "generated": "2026-12-21T20:38:00.694836+00:00",
  "news": [
+  {
+   "id": "c20156",
+   "headline_nl": "Jong kind overleden in Noordwolde, politie zoekt bestuurder van auto",
+   "summary_nl": "In Noordwolde is een jong kind overleden. De politie zoekt de bestuurder van een auto die bij het incident betrokken zou zijn.",
+   "rubriek": "Binnenland",
+   "score": 5.85,
+   "verified_at": "2026-12-21T20:38:00.694836+00:00",
+   "posted_at": "2026-12-21T20:18:40+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135107707229315519"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135112012237513106"
+    }
+   ]
+  },
   {
    "id": "c20137",
    "headline_nl": "Anthropic brengt nieuwe AI-modellen Claude Opus 5.6 en Sonnet 5.6 uit",
@@ -40,6 +59,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2135104971746242581"
+    }
+   ]
+  },
+  {
+   "id": "c20113",
+   "headline_nl": "Moeder en dochter (4) uit Syrië zitten al weken vast op luchthaven München",
+   "summary_nl": "Een moeder en haar dochter van vier uit Syrië zitten al weken vast op de luchthaven van München. NU.nl meldt dit in een bericht over de situatie.",
+   "rubriek": "Buitenland",
+   "score": 4.6,
+   "verified_at": "2026-12-21T20:38:00.694836+00:00",
+   "posted_at": "2026-12-21T18:55:49+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135086855871750535"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135112109448937791"
     }
    ]
   },
@@ -124,6 +162,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135103147513205152"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2135111347306188939"
     }
    ]
   },
