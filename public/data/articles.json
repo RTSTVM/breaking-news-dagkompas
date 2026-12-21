@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:22:33.373548+00:00",
+ "generated": "2026-12-21T10:27:45.770422+00:00",
  "articles": [
   {
    "id": "c19677",
@@ -56,6 +56,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T10:02:14.809321+00:00"
+  },
+  {
+   "id": "c19668",
+   "headline": "Bank Argenta haalt website offline na cyberaanval, spaargeld blijft bereikbaar",
+   "rubriek": "Economie",
+   "lead": "Bank Argenta heeft zijn openbare website uit de lucht gehaald na een cyberaanval. Klanten kunnen volgens de bank gewoon bij hun spaargeld en blijven kunnen bankieren via internetbankieren en de app.",
+   "body": "De Belgische bank nam de openbare website vrijdag offline. Daarop staat onder meer informatie over de producten van de bank. Op de site meldt Argenta dat het aan zijn digitale kanalen werkt en dat de website tijdelijk niet te raadplegen is. De bank verontschuldigt zich voor het ongemak.\n\nDe maatregel geldt alleen voor die openbare site. De webpagina voor internetbankieren en de app blijven bereikbaar. Argenta benadrukt dat beide toepassingen veilig zijn.\n\nVolgens een woordvoerder deden de beschermingsmechanismes hun werk. Er zouden geen gegevens uit interne systemen zijn ingekeken of buitgemaakt. Dat geldt ook voor de omgeving van internetbankieren en de app.\n\nDe hackers kregen volgens Argenta wel toegang tot informatie uit contactformulieren die bezoekers op de openbare website hadden ingevuld. Het gaat om ongeveer 3.000 formulieren.\n\nArgenta is ook actief in Nederland. De openbare website voor de Nederlandse markt is gewoon bereikbaar.",
+   "published_at": "2026-12-21T09:04:32+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2134938055517598001"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2134957316118085935"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19668.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6420582/belgische-bank-argenta-haalt-website-uit-de-lucht-vanwege-cyberaanval.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T10:27:45.754942+00:00"
   },
   {
    "id": "c19643",
@@ -17482,34 +17510,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T20:06:04.159066+00:00"
-  },
-  {
-   "id": "c15106",
-   "headline": "Poetin bekritiseert EU-sancties op G20-top en bedankt Trump",
-   "rubriek": "Buitenland",
-   "lead": "Tijdens de G20-top in Miami heeft de Russische president Vladimir Poetin de sancties van de Europese Unie tegen Rusland bekritiseerd. Ook het bredere gebruik van sancties in de wereld kreeg kritiek van hem.",
-   "body": "Poetin sprak de aanwezige leiders toe op de top. Hij richtte zich in zijn toespraak tegen de EU-sancties die Rusland treffen. Ook sancties als middel in de wereldpolitiek in het algemeen noemde hij kritisch.\n\nTegelijk had Poetin een woord van dank over voor de Amerikaanse president Donald Trump. 'Bedankt president Trump', zei hij tijdens zijn speech.",
-   "published_at": "2026-12-14T18:26:47+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132542836931535211"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132545605075370058"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/6949939/pexels-photo-6949939.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Werner Pfennig",
-    "credit_url": "https://www.pexels.com/@werner-pfennig",
-    "pexels_id": 6949939,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T18:48:23.348946+00:00"
   }
  ]
 }
