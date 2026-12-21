@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:39:58.035510+00:00",
+ "generated": "2026-12-21T14:45:21.692443+00:00",
  "articles": [
   {
    "id": "c19900",
@@ -116,6 +116,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T14:34:44.325975+00:00"
+  },
+  {
+   "id": "c19848",
+   "headline": "Intersolve-cadeaukaarten pas in 2027 weer in te wisselen na hack",
+   "rubriek": "Tech",
+   "lead": "Cadeaukaarten van onder meer HEMA, bol en VVV zijn na de hack bij Intersolve hoogstwaarschijnlijk pas in 2027 weer te gebruiken. Het bedrijf haalde zijn systemen op 2 december offline.",
+   "body": "Intersolve meldt op zijn website dat de kaarten hoogstwaarschijnlijk pas na de jaarwisseling weer kunnen worden ingewisseld. Het bedrijf verwerkt naar eigen zeggen 80 procent van alle betalingen met cadeaukaarten in Nederland. Ook kaarten van Albert Heijn en Rituals zijn al weken niet te gebruiken. Voor het tweede drukke cadeauweekend op rij staan de bonnen daarmee stil: eerder lagen ze al plat tijdens het Sinterklaasweekend.\n\nIntersolve haalde zijn platform op 2 december direct offline, nadat de hack was ontdekt. Bij de aanval zijn ook nummers van cadeaukaarten buitgemaakt. De aanval is nog door niemand opgeëist. Het bedrijf schakelde externe cybersecurityspecialisten in om de hack te onderzoeken en uit te zoeken of er persoonsgegevens zijn gestolen.\n\nHet herstel noemt Intersolve complex. Een woordvoerder sprak eerder over een ingewikkelde puzzel. Bij webwinkels verzilver je een cadeaubon normaal gesproken door het kaartnummer in te vullen. Intersolve zoekt nog naar een manier om te voorkomen dat de gestolen nummers na heractivering van de systemen worden misbruikt, terwijl de rechtmatige eigenaar zijn bon wel kan gebruiken.\n\nDaarnaast moet het bedrijf alle cadeaukaartprogramma's weer veilig aansluiten. Dat vraagt volgens Intersolve om zorgvuldige voorbereiding met klanten en winkeliers. De tegoeden op de kaarten blijven volgens het bedrijf veilig.\n\nOok de stadspassen zijn getroffen. Intersolve levert de diensten achter de passen die gemeenten aan mensen met een laag inkomen geven, voor korting op activiteiten of tegoed voor bijvoorbeeld een sportabonnement. Het bedrijf zegt de eerste stappen richting herstel van die diensten te zetten. Snel en veilig herstel heeft de hoogste prioriteit, zegt Intersolve, dat klanten rechtstreeks informeert over ontwikkelingen die voor hen van belang zijn.",
+   "published_at": "2026-12-21T13:21:12+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135002650525483391"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135021503770992736"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19848.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6420604/cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-te-verzilveren-na-hack.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T14:45:12.661073+00:00"
   },
   {
    "id": "c19844",
@@ -1316,6 +1344,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T09:46:19.043740+00:00"
+  },
+  {
+   "id": "c19601",
+   "headline": "Hongkongse toezichthouder laat crypto-brokers opnames stopzetten na cyberaanvallen",
+   "rubriek": "Economie",
+   "lead": "De Hongkongse toezichthouder SFC heeft crypto-brokers opgedragen hun opnamediensten ordelijk stop te zetten, tenzij ze volledig voldoen aan de cyberbeveiligingseisen. Aanleiding zijn meerdere incidenten bij brokers.",
+   "body": "Het is de laatste stap in een reeks maatregelen na een golf van cyberaanvallen in Hongkong. De Securities and Futures Commission (SFC) wil dat crypto-brokers hun opnames alleen openhouden als hun beveiliging aan alle gestelde normen voldoet.\n\nEerder op maandag publiceerde de SFC een circulaire over onrechtmatige handel bij effectenbedrijven. Meerdere brokers hadden in december ongeautoriseerde transacties op rekeningen van klanten vastgesteld. De toezichthouder noemde de betrokken bedrijven en de bedragen niet.\n\nVolgens een eerste inschatting hebben aanvallers in sommige gevallen mogelijk een kwetsbaarheid in Internet Information Services van Microsoft misbruikt. Zo drongen ze binnen in internethandelssystemen en plaatsten ze ongeautoriseerde orders. De SFC beveelt bedrijven aan hun cyberbeveiliging aan te scherpen en eist dat ze uiterlijk 24 december de beschikbare patch installeren.\n\nOok Hong Kong Exchanges & Clearing meldde die dag dat een lokaal effectenbedrijf vrijwillig de handel had stilgelegd na een vermoedelijk cyberincident. Dat bleek uit een bericht van de Hongkongse krant HKEJ.",
+   "published_at": "2026-12-21T07:33:03+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135011528860725435"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135021538193875452"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5935787/pexels-photo-5935787.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Sora Shimazaki",
+    "credit_url": "https://www.pexels.com/@sora-shimazaki",
+    "pexels_id": 5935787,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T14:45:21.680044+00:00"
   },
   {
    "id": "c19598",
@@ -17418,66 +17474,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T06:37:56.357545+00:00"
-  },
-  {
-   "id": "c15426",
-   "headline": "Sir Patrick Stewart overleden; Avengers: Doomsday opgedragen aan hem",
-   "rubriek": "Cultuur en leven",
-   "lead": "Sir Patrick Stewart is overleden. Marvel nam maandag met een eerbetoon afscheid van de acteur tijdens de wereldpremière van Avengers: Doomsday, zijn laatste rol. De Russo-broers droegen de film aan hem op.",
-   "body": "Marvel Entertainment plaatste maandag een eerbetoon aan Stewart op de sociale media. Het filmpje werd ook vertoond voor de avondvoorstellingen van de film. Stewart overleed in oktober op 86-jarige leeftijd.\n\n\"Dit is hoe het leven eruitziet: mensen die van elkaar houden, een thuis\", klinkt Stewart in de voice-over. De montage toont een vroege portretfoto uit zijn acteursloopbaan, beelden van de rode loper met zijn vrouw Sunny Ozell en opnamen achter de schermen met vaste collega's als James Marsden, Hugh Jackman en Ian McKellen.\n\nOok een jongere Stewart komt aan het woord. \"Charles spelen sinds 1999 is een heerlijke en leuke ervaring geweest. Ik hoop dat het voor ons allemaal een erfenis wordt.\" Stewart speelde in tal van Marvel-films professor Charles Xavier, oprichter en mentor van de X-Men. James McAvoy, die in vier films een jongere Xavier speelde, zegt: \"Ik kijk naar hem als kind.\"\n\nHet eerbetoon bevat ook beelden van Stewarts laatste draaidag op de set van Doomsday. \"Het werk aan dit project is buitengewoon\", zegt hij daarin tegen de crew, die hem een staande ovatie geeft. \"Hoewel ik hier pas een paar dagen ben, heeft het me iets gedaan. Ik betrapte mezelf erop dat ik anders dacht dan normaal, en dat er iets bezit van mijn lichaam nam. Dus bedankt!\"\n\nJackman zegt: \"Ik heb zoveel van Patrick geleerd, het is een geschenk dat ik niet verdien.\" Florence Pugh voegt toe: \"We mochten werken met onze held, en dat is altijd iets bijzonders.\"\n\nHet eerbetoon eindigt met de tekst: Sir Patrick Stewart, 1940-2026, met liefde en dankbaarheid, je studenten. Stewart speelde in totaal in negen Marvel-films: X-Men, X2: X-Men United, X-Men: The Last Stand, X-Men Origins: Wolverine, The Wolverine, X-Men: Days of Future Past, Logan, Doctor Strange in the Multiverse of Madness en nu Avengers: Doomsday.",
-   "published_at": "2026-12-15T04:12:05+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132690489883185297"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132690132792987709"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15426.jpg",
-    "credit": "TheWrap",
-    "credit_url": "https://x.com/TheWrap/status/2132690489883185297",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_2_090915.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_2_090915.jpg",
-    "duration_s": 31
-   },
-   "version": 2,
-   "written_at": "2026-12-15T04:35:28.622461+00:00"
-  },
-  {
-   "id": "c15414",
-   "headline": "Onderzoekers herstellen 410.000 private sleutels door fouten in digitale handtekeningen",
-   "rubriek": "Tech",
-   "lead": "Onderzoekers hebben 410.566 privésleutels teruggehaald uit zo'n 10,7 miljard digitale handtekeningen. Door fouten bij het maken van zogeheten nonces stonden crypto's ter waarde van ongeveer 6,6 miljoen dollar open voor aanvallers.",
-   "body": "De onderzoekers analyseerden handtekeningen van Bitcoin, Ethereum, Solana en Cardano, plus handtekeningen uit internetbeveiligingsprotocollen. De sleutels kwamen boven water doordat nonces zwak waren of opnieuw werden gebruikt. Een nonce is een eenmalig getal dat bij elke digitale handtekening hoort. Het onderzoek staat in een paper voor de NDSS 2027-conferentie. Beveiligingsonderzoeker Juliano Rizzo wees op de studie.\n\nVeel van de teruggevonden sleutels zijn waardeloos voor aanvallers. Het gaat vooral om eenmalige Cardano-sleutels met een saldo van nul.\n\nDe waarde zit elders. De gekraakte blockchainsleutels beheerden op het moment van de datasnapshots samen ongeveer 6,6 miljoen dollar. Daarvan komt 98 procent van de blootgestelde waarde van slechts 678 Bitcoin Taproot-sleutels. Die sleutels beheren samen bijna 103 bitcoin.\n\nDe onderzoekers meldden ook kwetsbaarheden bij twee walletadressen die bij een grote cryptobeurs horen. Beide meldingen werden afgesloten als duplicaat. De betrokken tegoeden stonden ten tijde van het schrijven nog steeds in kwetsbare wallets.\n\nSommige kwetsbare softwareversies zijn nog niet geïdentificeerd.",
-   "published_at": "2026-12-15T03:46:54+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2132683795769987368"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132800339648627068"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15414.jpg",
-    "credit": "Wu Blockchain (Colin Wu)",
-    "credit_url": "https://x.com/WuBlockchain/status/2132683795769987368",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T11:48:02.345608+00:00"
   }
  ]
 }

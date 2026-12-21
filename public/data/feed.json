@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:36:54.295770+00:00",
+ "generated": "2026-12-21T14:42:08.632314+00:00",
  "news": [
   {
    "id": "c19900",
@@ -78,6 +78,25 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2135020005154578835"
+    }
+   ]
+  },
+  {
+   "id": "c19848",
+   "headline_nl": "Intersolve-cadeaukaarten pas in 2027 weer in te wisselen na hack",
+   "summary_nl": "Cadeaukaarten van Intersolve kunnen na een hack pas in 2027 weer worden ingewisseld. Eerder werd nog gedacht aan een terugkeer na de jaarwisseling.",
+   "rubriek": "Tech",
+   "score": 5.2,
+   "verified_at": "2026-12-21T14:42:08.632314+00:00",
+   "posted_at": "2026-12-21T13:21:12+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135002650525483391"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135021503770992736"
     }
    ]
   },
@@ -936,6 +955,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2134945989689487538"
+    }
+   ]
+  },
+  {
+   "id": "c19601",
+   "headline_nl": "Hongkongse toezichthouder laat crypto-brokers opnames stopzetten na cyberaanvallen",
+   "summary_nl": "De Hongkongse toezichthouder SFC heeft crypto-brokers gelast opnames stop te zetten, tenzij zij volledig aan de cyberbeveiligingseisen voldoen. De maatregel volgt op meerdere incidenten bij brokers, waaronder ongeautoriseerde handel.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-21T14:42:08.632314+00:00",
+   "posted_at": "2026-12-21T07:33:03+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135011528860725435"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135021538193875452"
     }
    ]
   },
