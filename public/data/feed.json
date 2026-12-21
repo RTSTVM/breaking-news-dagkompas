@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-21T21:50:44.665172+00:00",
+ "generated": "2026-12-21T21:55:57.402394+00:00",
  "news": [
+  {
+   "id": "c20192",
+   "headline_nl": "SpaceX test Starship-raket met herstel van beide delen in één missie",
+   "summary_nl": "SpaceX heeft een test uitgevoerd van de grote Starship-raket, waarbij voor het eerst beide onderdelen in dezelfde missie teruggewonnen moeten worden. Het is een belangrijke stap richting Elon Musks doel om het voertuig volledig herbruikbaar te maken.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2026-12-21T21:55:57.402394+00:00",
+   "posted_at": "2026-12-21T21:36:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135127183781773347"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135130654849544275"
+    }
+   ]
+  },
   {
    "id": "c20183",
    "headline_nl": "Vlucht UA3505 naar Jacksonville wijkt uit naar Washington na noodcode",
@@ -683,6 +702,29 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2135032736742363642"
+    }
+   ]
+  },
+  {
+   "id": "c19927",
+   "headline_nl": "US-aandelenfutures licht hoger aan begin van verkorte handelsweek",
+   "summary_nl": "Amerikaanse aandelenfutures stijgen licht op een maandag met weinig handel, aan het begin van een week die door een feestdag is ingekort. Beleggers reageren daarmee rustig.",
+   "rubriek": "Economie",
+   "score": 3.6,
+   "verified_at": "2026-12-21T21:55:57.402394+00:00",
+   "posted_at": "2026-12-21T14:45:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135023759740248167"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135130756531786002"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135130632082563553"
     }
    ]
   },
