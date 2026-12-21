@@ -1,6 +1,62 @@
 {
- "generated": "2026-12-21T11:03:59.186772+00:00",
+ "generated": "2026-12-21T11:09:39.047715+00:00",
  "articles": [
+  {
+   "id": "c19729",
+   "headline": "Aptos-governance keurt quantumbestendige handtekeningen goed",
+   "rubriek": "Tech",
+   "lead": "De governance van het Aptos-netwerk heeft quantumbestendige handtekeningen goedgekeurd voor het mainnet. Alle uitgebrachte stemmen waren voor. Gebruikers kunnen overstappen zonder hun walletadres te wijzigen of tegoeden te verplaatsen.",
+   "body": "Het voorstel heet AIP-137 en voegt post-quantumhandtekeningen toe aan het mainnet van Aptos. Gebruikers kiezen zelf of ze overstappen. Het gaat om de handtekeningmethode SLH-DSA.\n\nWie overstapt, houdt zijn bestaande adres en saldo. Tegoeden hoeven dus niet naar een nieuwe wallet.\n\nDe upgrade gaat volgens Aptos in nadat Proposal 208 is uitgevoerd. Vanaf dat moment kunnen accounts kiezen voor SLH-DSA-handtekeningen.\n\nDe beveiliging van validators wordt later verbeterd. Die upgrades staan gepland voor het eerste kwartaal van 2027.",
+   "published_at": "2026-12-21T10:23:31+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/coindesk/status/2134957930982359335"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2134967116533305795"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/3868578/pexels-photo-3868578.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Wiredsmart",
+    "credit_url": "https://www.pexels.com/@wiredsmart-1957615",
+    "pexels_id": 3868578,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T11:09:09.908418+00:00"
+  },
+  {
+   "id": "c19705",
+   "headline": "Belangrijke coalitiepartner verlaat regering van Maleisische premier Anwar",
+   "rubriek": "Buitenland",
+   "lead": "De Maleisische Barisan Nasional (BN) trekt haar steun voor de regering van premier Anwar Ibrahim in. Daarmee ontstaat de kans op vervroegde parlementsverkiezingen.",
+   "body": "BN was een sleutelpartner in de coalitie van Anwar. Het vijfpartijenbondgenootschap, onder leiding van de Verenigde Maleise Nationale Organisatie (UMNO), maakte maandag bekend dat het de regering verlaat. Alle acht ministers en vijf onderministers van BN stappen uit het kabinet.\n\nDe 30 parlementsleden van BN stemmen niet langer met de regering mee. Anwar houdt 126 van de 222 zetels over. Dat is nog altijd een meerderheid, maar een krappe.\n\nBN-voorzitter Ahmad Zahid Hamidi maakte het besluit bekend in een verklaring. Hij is ook UMNO-president en was vicepremier en minister van Plattelands- en Regionale Ontwikkeling. Zahid beschuldigt Anwar ervan hem als vicepremier te willen vervangen door een andere UMNO-leider. Volgens hem is dat een poging om verdeeldheid te zaaien en de eenheid van UMNO te ondermijnen.\n\nDe verhoudingen tussen BN en het driepartijenblok van Anwar, de Hope Alliance, lagen al maanden onder spanning. Anwar beschuldigt BN ervan te werken aan de val van zijn regering. BN wil dat het parlement direct wordt ontbonden, zodat kiezers opnieuw kunnen stemmen.\n\nBN en de Hope Alliance waren vroeger rivalen. Na de verkiezingen van 2022 vormden ze samen een zogeheten eenheidsregering. BN regeerde Maleisië sinds de onafhankelijkheid in 1957 en verloor in 2018 de macht na woede over een corruptieschandaal rond het staatsinvesteringsfonds 1Malaysia Development Berhad. Later keerde de partij terug in de regering, maar haar vroegere overheersende positie kreeg ze niet terug.",
+   "published_at": "2026-12-21T09:54:22+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2134950597820559485"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2134967143397523964"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19705.jpg",
+    "credit": "Kyodo News",
+    "credit_url": "https://english.kyodonews.net/articles/-/95210",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T11:09:22.068070+00:00"
+  },
   {
    "id": "c19707",
    "headline": "OM: vrouw Nieuw-Vennep mogelijk ook gewurgd, verdachte mogelijk meer geweld gebruikt",
@@ -112,6 +168,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T10:27:45.754942+00:00"
+  },
+  {
+   "id": "c19658",
+   "headline": "Liberman: Hamas heeft drie maanden om te ontwapenen voordat Israël ingrijpt",
+   "rubriek": "Buitenland",
+   "lead": "Defensieminister Avigdor Liberman geeft Hamas drie maanden om te ontwapenen. Daarna neemt Israël het heft in eigen hand, zei hij tegen gezanten van de Board of Peace.",
+   "body": "Liberman sprak zondag in Jerusalem met Nickolay Mladenov, de belangrijkste Gaza-gezant van de Board of Peace, en met Tony Blair, een hooggeplaatste functionaris van die organisatie. Hij stelde hen een duidelijke termijn: Hamas heeft drie maanden om de wapens neer te leggen.\n\nVolgens de minister is er daarna een ander scenario. Als Hamas niet ontwapent, neemt Israël zelf maatregelen. Welke stappen dat zouden zijn, noemde hij in de berichten niet.\n\nLiberman koppelde de ontwapening ook aan de wederopbouw van Gaza. Die hangt volgens hem af van het ontwapenen van Hamas. Dat boodschapte hij aan Blair.",
+   "published_at": "2026-12-21T08:45:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2134933163143045157"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2134967159637913735"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/19103648/pexels-photo-19103648.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Marcus Luu",
+    "credit_url": "https://www.pexels.com/@marcus",
+    "pexels_id": 19103648,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T11:09:27.483902+00:00"
   },
   {
    "id": "c19654",
@@ -568,6 +652,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T06:56:19.931492+00:00"
+  },
+  {
+   "id": "c19561",
+   "headline": "Nederlander omgekomen bij aanrijding met spookrijder in Duitsland",
+   "rubriek": "Buitenland",
+   "lead": "Een 31-jarige Nederlander is zondagochtend omgekomen bij een frontale botsing met een spookrijder op de A61 in Duitsland. Een tweede inzittende van dezelfde auto raakte zwaargewond.",
+   "body": "Het ongeluk gebeurde op de A61 in de deelstaat Rijnland-Palts, ten zuiden van Mainz. Vlak voor het knooppunt Alzey botste een 86-jarige automobilist frontaal op de auto van twee Nederlanders. Die reden op de inhaalstrook.\n\nAutomobilisten hadden eerder gemeld dat er een auto tegen de rijrichting in reed. Nog voordat de waarschuwing op de radio kon worden omgeroepen, vond de aanrijding plaats. De 31-jarige Nederlander overleed. De andere inzittende, een vrouw, werd met een traumahelikopter naar het ziekenhuis gebracht.\n\nVolgens de Duitse politie reed de spookrijder vermoedelijk via de verkeerde rijstrook de snelweg op. De politie onderzoekt de precieze omstandigheden van het ongeluk en roept getuigen op zich te melden.\n\nDe twee Nederlanders waren mogelijk onderweg naar een vakantiebestemming. De politie nam contact op met de Nederlandse ambassade, zodat de families in Nederland op de hoogte konden worden gebracht.\n\nDe zwaar beschadigde auto's zijn in beslag genomen voor technisch onderzoek. De snelweg was na het ongeluk urenlang afgesloten voor onderzoek en opruimwerkzaamheden.",
+   "published_at": "2026-12-21T06:23:31+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2134897533780402484"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2134966770058281192"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19561.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/buitenland/6420563/nederlander-omgekomen-door-aanrijding-met-spookrijder-in-duitsland.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T11:09:39.033231+00:00"
   },
   {
    "id": "c19543",
@@ -17386,122 +17498,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T00:13:08.913096+00:00"
-  },
-  {
-   "id": "c15207",
-   "headline": "How to Train Your Dragon 2 naar mei 2027; The Catch uit de planning",
-   "rubriek": "Cultuur en leven",
-   "lead": "Universal brengt de live-action How to Train Your Dragon 2 een maand eerder uit dan gepland. De film draait nu vanaf 21 mei 2027 in de bioscoop, in plaats van op 11 juni. The Catch met Emma Stone en Chris Pine verliest zijn datum.",
-   "body": "De nieuwe releasedatum is 21 mei 2027. The Catch, een romantische komedie met Emma Stone en Chris Pine, stond op die plek in de planning. Die film heeft voorlopig geen datum meer. Studio-insiders melden dat Universal op zoek is naar een nieuwe datum.\n\nDe verschuiving levert meer ruimte op. How to Train Your Dragon 2 komt nu een week voor Star Wars: Starfighter van Disney en Lucasfilm, dat in het Memorial Day-weekend verschijnt. Die film is gemaakt door regisseur Shawn Levy, met Ryan Gosling in de hoofdrol. Ook ontstaat meer afstand tot Spider-Man: Beyond the Spider-Verse van Sony en Marvel, dat op 18 juni uitkomt.\n\nIn de bioscoop neemt de film het op tegen Bad Fairies, een animatiefilm van Warner Bros. met Cynthia Erivo. Dean DeBlois, die de animatiefilms regisseerde en bewerkte, zit ook achter de live-actionversie. Mason Thames speelt Hiccup en Gerard Butler is Stoick. Cate Blanchett keert terug als Valka, de rol die ze ook in de animatiefilms speelde.\n\nDe eerste live-actionfilm kwam uit op 13 juni 2025. Die opende in de Verenigde Staten met 84,6 miljoen dollar en bracht in Noord-Amerika 262,9 miljoen dollar op. Wereldwijd kwam de teller uit op 636,9 miljoen dollar. Volgens TheWrap deed de film het daarmee beter dan alle animatiefilms uit de reeks, zonder correctie voor inflatie. De hele franchise van DreamWorks Animation, gebaseerd op de boeken van Cressida Cowell, haalde vier Oscarnominaties binnen en bracht wereldwijd meer dan 1,6 miljard dollar op.\n\nThe Catch is een baseballromkom onder regie van Dave McCary. Het script is gebaseerd op een versie van Jen Statsky en Travis Helwig. Verder spelen Tim Robbins, Sissy Spacek, Ashley Padilla, Chris Fleming, Irina Shayk en Druski mee. De opnamen waren afgelopen zomer in New York. Over het verhaal is niets naar buiten gebracht.",
-   "published_at": "2026-12-14T20:22:36+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132574024077353121"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132572722551222554"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2132571983363944873"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15207.jpg",
-    "credit": "Deadline",
-    "credit_url": "https://x.com/DEADLINE/status/2132574024077353121",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T20:52:05.159400+00:00"
-  },
-  {
-   "id": "c15176",
-   "headline": "Finse thriller 'Mystery Of The Autumn Killer' wint prijs op Les Arcs-festival",
-   "rubriek": "Cultuur en leven",
-   "lead": "De Finse thriller 'Mystery Of The Autumn Killer' van regisseur Mikko Myllylahti won op het filmfestival Les Arcs de Eurimages Coproduction Development Award van 20.000 euro. Het project kreeg ook een speciale vermelding.",
-   "body": "Het filmproject viel in de prijzen in het Industry Village, het professionele platform van het festival in de Franse Alpen. Het deed mee aan het Coproduction Village, een onderdeel waarin 17 Europese speelfilms meedongen. Het Industry Village liep van 13 tot en met 15 december en trok dit jaar zo'n 650 professionals.\n\nDe jury prees het project omdat het de taal van de film verruimt, op een manier waarop het publiek van angst naar lachen gaat. Het toont volgens de juryleden een originele stem, met letterlijk een eigen poëtische wereld. In de jury zaten Ilse Ronteltap van het Nederlands Filmfonds, producent Filipa Reis uit Portugal en Óscar Alonso van Lazona Pictures uit Spanje.\n\nDe film is de tweede speelfilm van Myllylahti, na The Woodcutter Story uit 2022, dat werd geselecteerd voor de Cannes Critics' Week. Hij schreef eerder mee aan The Happiest Day In The Life Of Olli Maki van Juho Kuosmanen uit 2016. Mystery Of The Autumn Killer deed in 2025 al mee aan het Next Step-programma van de Cannes Critics' Week. Het wordt omschreven als een thriller over de kracht van liefde en de betekenis van kunst.\n\nHet verhaal draait om drie personages. Een dichter probeert een verloren diepe verbondenheid terug te vinden. Een uitgever probeert te houden van een grillige kunstenaar. Een rechercheur moet een reeks vreemde spontane ontbrandingen oplossen om zijn verdwenen partner terug te halen uit een andere dimensie. De Finse Aamu Film Company produceert, met het Deense Snowglobe als coproducent.\n\nDe film kreeg ook een speciale vermelding van de Artekino-jury. Juryvoorzitter Rémi Burah noemde het een gedurfde, poëtische film die misdaad, horror en komedie met zeldzame vrijheid mengt. De hoofdprijs van 6.000 euro, de Artekino International Award, ging naar de Zweedse productie 18 Weeks van Morgane Dziurla-Petit en Patrik Forsell.\n\nIn de sectie Work in Progress won de Hongaarse western Ballad of the Last Outlaw van László Csuja de Titrafilm Award, goed voor 10.000 euro aan postproductiediensten. De Letse film Summer Blues van Anna Ansone won de eerste Think Audience Award en de Ierse film Maya Butterfly van Edwina Casey de eerste Filmin Award.",
-   "published_at": "2026-12-14T20:00:00+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2132566359498424746"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/Screendaily/status/2132566294457397364"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15176.jpg",
-    "credit": "Deadline",
-    "credit_url": "https://deadline.com/2026/12/les-arcs-industry-village-2026-winners-mikko-myllylahti-1237249737/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T20:05:51.448628+00:00"
-  },
-  {
-   "id": "c15167",
-   "headline": "Braziliaanse indianenleider Raoni Metuktire overleden op 94-jarige leeftijd",
-   "rubriek": "Buitenland",
-   "lead": "De Braziliaanse indianenleider Raoni Metuktire is op 94-jarige leeftijd overleden. Hij was wereldwijd bekend als verdediger van inheemse gebieden en als felle tegenstander van de ontbossing in het Amazonegebied.",
-   "body": "Het Raoni Instituut, dat zijn naam draagt, maakte het overlijden maandag bekend. Raoni bracht zijn laatste dagen door te midden van zijn volk, in de regio Peixoto de Azevedo in de staat Mato Grosso. Zijn precieze geboortedatum is niet bekend, zijn leeftijd is een schatting.\n\nEind september maakte het instituut bekend dat hij kanker had in zijn spijsverteringsstelsel. Vanwege zijn leeftijd koos hij voor palliatieve zorg in plaats van zware behandelingen. Later werd hij opgenomen in het ziekenhuis met een lage bloeddruk.\n\nRaoni was stamhoofd van het Kayapo-volk en viel op door zijn traditionele kleding en de houten plaat in zijn onderlip. Bij de Kayapo kregen mannen die plaat op jonge leeftijd. Hij laat zien dat de drager klaar is om te sterven voor zijn land.\n\nIn de jaren zeventig werd hij bekend door zijn campagne tegen een snelweg dwars door het Amazonegebied, destijds onder de militaire dictatuur. Volgens zijn website voorkwam hij dat arbeiders aan die weg werden vermoord door mannen uit zijn stam. Een documentaire over zijn strijd bracht hem daarna de wereld rond. Hij sprak met presidenten, pausen en royals.\n\nEind jaren tachtig reisde hij voor het eerst buiten Brazilië, samen met de Britse zanger Sting. Samen vroegen ze in meerdere landen aandacht voor de grootschalige ontbossing van de Amazone. Raoni groeide op in het afgelegen dorp Metuktire en zag pas rond zijn twintigste voor het eerst een witte man.\n\nOp latere leeftijd botste hij met toenmalig president Jair Bolsonaro, onder wie de ontbossing toenam. De huidige president Lula steunde hij dit jaar in diens herverkiezingscampagne. Lula bezocht de zieke Raoni, waarna zijn herkomstgebied werd aangewezen als beschermd inheems gebied.\n\nLula kondigde een officiële rouwperiode van drie dagen af. \"Raoni heeft ons verlaten, maar zijn moedige en onwankelbare geest blijft voortleven\", schreef hij op X. De Franse president Emmanuel Macron noemde hem een groot verdediger van het Amazoneregenwoud. \"Ik verlies een vriend. Een leven lang heeft hij gestreden voor zijn volk en voor de mensheid.\"",
-   "published_at": "2026-12-14T19:56:02+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2132565295512625571"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132596978395549897"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15167.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/buitenland/6419877/braziliaanse-inheemse-leider-en-amazone-activist-raoni-94-overleden.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T22:25:13.269459+00:00"
-  },
-  {
-   "id": "c15152",
-   "headline": "WK darten: Kim Huybrechts speelt vanavond eerste ronde tegen Haruki Muramatsu",
-   "rubriek": "Sport",
-   "lead": "Kim Huybrechts trapt maandagavond het WK darten af met een eerste-rondeduel tegen Haruki Muramatsu. Ook de oud-wereldkampioenen Michael Smith en Rob Cross komen die avond in actie.",
-   "body": "De Belg Huybrechts mag als eerste aan de bak. Hij neemt het op tegen Muramatsu, die in 2023 Aziatisch kampioen van de PDC werd.\n\nHuybrechts is geen onbekende op het WK. Eerder bereikte hij op dit toernooi de kwartfinales.\n\nNa zijn partij volgen de wedstrijden van Smith en Cross. Beide spelers hebben in het verleden de wereldtitel gewonnen.",
-   "published_at": "2026-12-14T19:15:00+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132555946719154471"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/OfficialPDC/status/2132554968909459856"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15152.jpg",
-    "credit": "PDC Darts",
-    "credit_url": "https://x.com/OfficialPDC/status/2132554968909459856",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T19:34:36.398787+00:00"
   }
  ]
 }

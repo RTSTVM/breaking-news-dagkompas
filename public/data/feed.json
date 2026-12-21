@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-21T11:01:30.450943+00:00",
+ "generated": "2026-12-21T11:06:45.509749+00:00",
  "news": [
+  {
+   "id": "c19729",
+   "headline_nl": "Aptos-governance keurt quantumbestendige handtekeningen goed",
+   "summary_nl": "De governance van het Aptos-blockchainnetwerk heeft met unanieme stemmen ingestemd met quantumbestendige handtekeningen voor het mainnet. Gebruikers kunnen overstappen zonder hun walletadres of tegoed te verplaatsen.",
+   "rubriek": "Tech",
+   "score": 5.0,
+   "verified_at": "2026-12-21T11:06:45.509749+00:00",
+   "posted_at": "2026-12-21T10:23:31+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/coindesk/status/2134957930982359335"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2134967116533305795"
+    }
+   ]
+  },
+  {
+   "id": "c19705",
+   "headline_nl": "Belangrijke coalitiepartner verlaat regering van Maleisische premier Anwar",
+   "summary_nl": "Een sleutelpartner in de regerende coalitie van Maleisische premier Anwar Ibrahim stapt uit de regering. Kyodo News meldt het nieuws.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-21T11:06:45.509749+00:00",
+   "posted_at": "2026-12-21T09:54:22+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2134950597820559485"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2134967143397523964"
+    }
+   ]
+  },
   {
    "id": "c19707",
    "headline_nl": "OM: vrouw Nieuw-Vennep mogelijk ook gewurgd, verdachte mogelijk meer geweld gebruikt",
@@ -78,6 +116,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2134957316118085935"
+    }
+   ]
+  },
+  {
+   "id": "c19658",
+   "headline_nl": "Liberman: Hamas heeft drie maanden om te ontwapenen voordat Israël ingrijpt",
+   "summary_nl": "Defensieminister Liberman gaf gezanten van de Board of Peace, Mladenov en Blair, drie maanden de tijd om Hamas te ontwapenen. Daarna neemt Israël naar eigen zeggen zelf maatregelen.",
+   "rubriek": "Buitenland",
+   "score": 5.3,
+   "verified_at": "2026-12-21T11:06:45.509749+00:00",
+   "posted_at": "2026-12-21T08:45:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2134933163143045157"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2134967159637913735"
     }
    ]
   },
@@ -410,6 +467,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2134964458019831899"
+    }
+   ]
+  },
+  {
+   "id": "c19561",
+   "headline_nl": "Nederlander omgekomen bij aanrijding met spookrijder in Duitsland",
+   "summary_nl": "Een Nederlander is om het leven gekomen na een aanrijding met een spookrijder in Duitsland. Verdere details over de toedracht zijn nog niet bekend.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-21T11:06:45.509749+00:00",
+   "posted_at": "2026-12-21T06:23:31+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2134897533780402484"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2134966770058281192"
     }
    ]
   },

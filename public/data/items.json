@@ -46,6 +46,29 @@
      "posted_at": "2026-12-21T10:28:02+00:00"
     }
    ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c19705",
+   "headline_nl": "Belangrijke coalitiepartner verlaat regering van Maleisische premier Anwar",
+   "summary_nl": "Een sleutelpartner in de regerende coalitie van Maleisische premier Anwar Ibrahim stapt uit de regering. Kyodo News meldt het nieuws.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "chosen_at": "2026-12-21T11:06:45.509749+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2134950597820559485",
+     "posted_at": "2026-12-21T09:54:22+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2134967143397523964",
+     "posted_at": "2026-12-21T11:00:07+00:00"
+    }
+   ]
   }
  ]
 }
