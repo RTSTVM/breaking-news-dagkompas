@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-21T19:40:37.857024+00:00",
+ "generated": "2026-12-21T19:45:53.142258+00:00",
  "news": [
+  {
+   "id": "c20137",
+   "headline_nl": "Anthropic brengt nieuwe AI-modellen Claude Opus 5.6 en Sonnet 5.6 uit",
+   "summary_nl": "Anthropic heeft twee nieuwe AI-modellen gelanceerd, Claude Opus 5.6 en Claude Sonnet 5.6, die beter moeten presteren op complexe zakelijke taken zonder hogere kosten. De lancering past in de strijd van het bedrijf om voor te blijven op concurrenten na zijn recente beursgang.",
+   "rubriek": "Tech",
+   "score": 6.35,
+   "verified_at": "2026-12-21T19:45:53.142258+00:00",
+   "posted_at": "2026-12-21T19:36:03+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135097319645200452"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135096982888751509"
+    }
+   ]
+  },
   {
    "id": "c20098",
    "headline_nl": "Verfilming van Dungeon Crawler Carl in ontwikkeling bij Universal, met Taika Waititi",
@@ -1676,6 +1695,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2134916895312584956"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135097346392260714"
     }
    ]
   },
