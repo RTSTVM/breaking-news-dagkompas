@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T07:21:43.727905+00:00",
+ "generated": "2026-12-21T07:26:53.401247+00:00",
  "articles": [
   {
    "id": "c19568",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T06:56:19.931492+00:00"
+  },
+  {
+   "id": "c19529",
+   "headline": "Nscale pauzeert datacenterproject van 45 miljard dollar na deels ingestorte bouw",
+   "rubriek": "Tech",
+   "lead": "Delen van een datacenter dat Nscale in de Verenigde Staten bouwt, zijn ingestort. Enkele dagen later legde het bedrijf het project stil. Het gaat om een investering van 45 miljard dollar.",
+   "body": "Het datacenter van Nscale in de VS is deels ingestort, kort voordat het bedrijf de werkzaamheden pauzeerde. Het project vertegenwoordigt een waarde van 45 miljard dollar.\n\nDe instorting vond enkele dagen voor de bouwstop plaats. Nscale zette het werk daarna stil.",
+   "published_at": "2026-12-21T05:32:20+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2134884654658310352"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134911258818154659"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/15861615/pexels-photo-15861615.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Doruk Aksel Anıl",
+    "credit_url": "https://www.pexels.com/@doruk-aksel-anil-477355556",
+    "pexels_id": 15861615,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T07:26:53.384099+00:00"
   },
   {
    "id": "c19509",
@@ -17486,34 +17514,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T18:17:03.853884+00:00"
-  },
-  {
-   "id": "c14939",
-   "headline": "ECB-raad heeft geen bezwaar tegen Hernández de Cos als nieuwe ECB-president",
-   "rubriek": "Economie",
-   "lead": "De Governing Council van de ECB heeft geen bezwaar tegen Pablo Hernández de Cos als nieuwe president van de Europese Centrale Bank. Ook de voordracht van Laurence Boone en Markus Brunnermeier voor de directie krijgt steun.",
-   "body": "De raad bracht maandag een positief advies uit over de aanbevelingen van de Raad van de Europese Unie. Die wil Hernández de Cos benoemen als opvolger van Christine Lagarde. Boone en Brunnermeier zijn voorgedragen als leden van de directie.\n\nVolgens de ECB voldoen alle drie aan de eis uit het EU-werkingsverdrag: het moeten mensen zijn met erkende reputatie en beroepservaring op monetair of bancair gebied. Hernández de Cos is algemeen directeur van de Bank voor Internationale Betalingen. Boone leidt Santander Corporate and Investment Banking France. Brunnermeier is hoogleraar economie aan Princeton University.\n\nHet advies van de ECB is nog niet het laatste woord. Eerst geeft het Europees Parlement een advies. Daarna benoemt de Europese Raad de nieuwe president en de twee directieleden. De adviezen van de Governing Council verschijnen binnenkort in het Publicatieblad van de Europese Unie. Ook komen ze in alle officiële EU-talen op de website van de ECB.\n\nDe plannen kennen al een tijdpad. Na zijn benoeming begint Hernández de Cos op 8 februari 2027 als president, direct nadat Lagarde aftreedt. Boone start op 4 januari 2027 bij de ECB. Brunnermeier volgt op 1 juni 2027.",
-   "published_at": "2026-12-14T15:02:49+00:00",
-   "sources": [
-    {
-     "name": "Europese Centrale Bank",
-     "url": "https://x.com/ecb/status/2132491506082517270"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132548701281309136"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14939.jpg",
-    "credit": "Europese Centrale Bank",
-    "credit_url": "https://x.com/ecb/status/2132491506082517270",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T19:03:59.544732+00:00"
   }
  ]
 }
