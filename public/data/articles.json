@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:32:03.867013+00:00",
+ "generated": "2026-12-21T15:37:22.244100+00:00",
  "articles": [
   {
    "id": "c19931",
@@ -32,6 +32,62 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T15:05:48.510975+00:00"
+  },
+  {
+   "id": "c19908",
+   "headline": "Engelse darter uitgezet van WK darts na misdragen in Alexandra Palace",
+   "rubriek": "Sport",
+   "lead": "Een zevenvoudig Engels international is bij het WK darts uit Alexandra Palace gezet. Volgens de berichten kon hij zich niet gedragen in de zaal.",
+   "body": "Het WK darts wordt gespeeld in Alexandra Palace, door liefhebbers 'Ally Pally' genoemd. Daar moest de zevenvoudig international maandag de zaal verlaten vanwege zijn gedrag.\n\nHet nieuws verscheen op 21 december. Over wat hij precies deed, zijn de berichten niet specifiek.",
+   "published_at": "2026-12-21T14:25:22+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2135018797010436231"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135035357338931370"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8762587/pexels-photo-8762587.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Kevin  Malik",
+    "credit_url": "https://www.pexels.com/@kevin-malik",
+    "pexels_id": 8762587,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T15:37:15.527250+00:00"
+  },
+  {
+   "id": "c19906",
+   "headline": "Aandeel X-Energy stijgt na plannen met Amazon voor reactoren in Pennsylvania",
+   "rubriek": "Economie",
+   "lead": "Het aandeel van kernenergiebedrijf X-Energy schoot omhoog nadat het plannen bevestigde met Amazon. Samen willen ze reactoren toevoegen aan een Vistra-locatie in Pennsylvania, om de AI-bouw van stroom te voorzien.",
+   "body": "X-Energy bevestigde dat het met Amazon gaat samenwerken om extra reactoren te bouwen bij een locatie van Vistra in de Amerikaanse staat Pennsylvania. De stroom is bedoeld voor de uitbouw van kunstmatige intelligentie. Beleggers reageerden direct: het aandeel van X-Energy steeg fors.\n\nAmazon sloot daarnaast een stroomcontract met Vistra voor de bestaande kerncentrale Beaver Valley. De overeenkomst loopt 20 jaar en gaat over bijna 1.900 megawatt aan bestaande kernenergiecapaciteit.\n\nOok financiert Amazon een mogelijk project met kleine modulaire reactoren van X-energy bij Beaver Valley. Het gaat om twaalf units. Het project mikt op 960 megawatt en moet leiden tot een definitieve investeringsbeslissing.",
+   "published_at": "2026-12-21T14:24:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135018468575527253"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135035312825090301"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/16705829/pexels-photo-16705829.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Wolfgang Weiser",
+    "credit_url": "https://www.pexels.com/@wolfgang-weiser-467045605",
+    "pexels_id": 16705829,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T15:37:22.231281+00:00"
   },
   {
    "id": "c19900",
@@ -17418,66 +17474,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T08:10:36.360336+00:00"
-  },
-  {
-   "id": "c15458",
-   "headline": "Nvidia zegt tegen Amazon chipbetalingen tot een jaar te kunnen uitstellen",
-   "rubriek": "Economie",
-   "lead": "Nvidia heeft Amazon de ruimte gegeven om pas na maximaal een jaar te betalen voor AI-chips. Het gaat om chips ter waarde van tientallen miljarden dollars.",
-   "body": "De chipgigant sloot een contract met Amazon waarin het techbedrijf 364 dagen de tijd krijgt om te betalen. Het gaat om tientallen miljarden dollars aan AI-chips van Nvidia.\n\nNvidia maakte met Meta een aparte afspraak. Dat bedrijf kreeg 90 dagen om te betalen voor zijn GPU's, de grafische processors waarop AI-toepassingen draaien.\n\nDe betalingstermijn voor Amazon is dus een stuk langer dan die voor Meta. Het nieuws kwam naar buiten via een exclusieve onthulling van de Financial Times, waarna ook andere media het oppikten.",
-   "published_at": "2026-12-15T05:33:04+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132710513389850725"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2132739190248911311"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132758847013945723"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15458.jpg",
-    "credit": "Financial Times",
-    "credit_url": "https://x.com/FT/status/2132739190248911311",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T08:52:10.623403+00:00"
-  },
-  {
-   "id": "c15460",
-   "headline": "Nvidia stopt levering van AI-chips aan China, ondanks dat ze aan Amerikaanse exportregels voldoen",
-   "rubriek": "Tech",
-   "lead": "Nvidia heeft Chinese klanten laten weten de levering van meerdere AI-chips stil te leggen. Het gaat om chips die gewoon voldoen aan de Amerikaanse exportregels. Het is een ommezwaai in de China-strategie van het bedrijf.",
-   "body": "De pauze geldt voor vier producten, onder meer de L20, de RTX Pro 5000 en de RTX Pro 6000D. Dat zeggen twee ingewijden die anoniem willen blijven. Nvidia schrapte volgens hen ook de geplande kleinschalige leveringen van de nieuwe RTX Pro 5500 in december. De commerciële levering van die chip stond gepland voor het eerste kwartaal van 2027.\n\nDe chips worden vooral gebruikt om AI-modellen te draaien. Sommige Chinese bedrijven trainen er ook kleinere modellen mee, omdat geavanceerdere chips door de Amerikaanse exportbeperkingen nauwelijks beschikbaar zijn.\n\nNvidia zette sinds 2022 juist in op minder krachtige chips die binnen de Amerikaanse regels vallen, nadat Washington de verkoop van de beste chips aan banden legde. In oktober meldde Reuters dat ByteDance, Alibaba en Tencent samen meer dan 3 miljoen RTX Pro 5500-kaarten hadden besteld, met een totale catalogusprijs van meer dan 35 miljard dollar.\n\nNvidia en topman Jensen Huang staan in de Verenigde Staten onder verhoogde aandacht van politici van beide partijen. Het gaat om de bedrijfsvoering en de vermeende omleiding van krachtige AI-chips naar China. Nvidia reageerde niet direct op een verzoek om commentaar.\n\nChina is voor Nvidia een grote afzetmarkt. De omzet van klanten uit China en Hongkong steeg in het kwartaal dat eindigde op 25 oktober 2026 naar 11,05 miljard dollar, tegen 2,97 miljard dollar een jaar eerder.",
-   "published_at": "2026-12-15T05:30:02+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132709748420096294"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2132731666212741549"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15460.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html?taid=6b20d05aef991200019c572b&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T07:03:34.287791+00:00"
   }
  ]
 }
