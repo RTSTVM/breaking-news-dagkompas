@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:41:23.718315+00:00",
+ "generated": "2026-12-21T17:46:40.516286+00:00",
  "articles": [
   {
    "id": "c20037",
@@ -116,6 +116,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T16:44:44.265091+00:00"
+  },
+  {
+   "id": "c19990",
+   "headline": "Proton lanceert eigen privacyvriendelijke vertaaldienst",
+   "rubriek": "Tech",
+   "lead": "Proton heeft Proton Translate gelanceerd, een online vertaaldienst die tekst, afbeeldingen en documenten in 75 talen vertaalt. Het Zwitserse bedrijf zegt de inhoud niet te bewaren en niet te gebruiken om AI te trainen.",
+   "body": "Proton, bekend van alternatieve e-mail- en kantoorsoftware, bracht de dienst op maandag uit. Het bedrijf wordt gecontroleerd door een stichting zonder winstoogmerk. Translate werkt in de browser en lijkt op andere vertaaldiensten, met twee tekstvelden: één om tekst in te voeren en één om de vertaling te lezen. De invoertaal herkent de dienst automatisch.\n\nBehalve tekst vertaalt de dienst ook afbeeldingen en documenten, zoals pdf's, Word-bestanden, PowerPoint-presentaties en txt- of Markdown-bestanden. Gebruikers kiezen tussen een snelle modus en een tragere, nauwkeurigere modus die \"Careful\" heet. Ook de stijl is aan te passen: letterlijk, informeel, neutraal of formeler. Gebruikers kunnen daarnaast de gendervoorkeur van de taal aanpassen en context meegeven aan de vertaalopdracht.\n\nDe vertalingen komen van Lumo, de AI-assistent van Proton. De browser versleutelt tekst of bestanden voordat die over het internet gaan. De AI-server moet het materiaal ontsleutelen om het te vertalen. Daarna versleutelt hij het resultaat opnieuw voor de terugweg naar de browser. Bij documenten bouwt de browser volgens Proton de oorspronkelijke opmaak op in tijdelijk geheugen, zonder de inhoud op te slaan op de schijf van het apparaat. Het bedrijf zegt geen serverlogs van verzoeken bij te houden en gegevens niet te bewaren om AI-modellen te trainen.\n\nProton denkt dat gebruikers hierdoor eerder privédocumenten durven te vertalen, zoals medische dossiers, zakelijke contracten of financiële stukken. Het bedrijf bouwde de dienst naar eigen zeggen voor eigen gebruik. Het heeft dochterbedrijven in ongeveer twaalf landen, heeft vertalingen nodig en wilde gevoelige documenten niet uploaden naar gangbare vertaaldiensten.\n\nZonder account is de dienst gratis voor teksten tot 2.000 tekens per keer. Ingelogde gebruikers vertalen tot 5.000 tekens per keer, abonnees op een betaald Proton-pakket tot 10.000 tekens. Voor langere teksten, afbeeldingen en documenten is inloggen nodig. Zonder betaald abonnement kunnen gebruikers dan een beperkt aantal vertalingen maken. Onbeperkt vertalen kan met een Proton Unlimited-abonnement of Lumo Basic.\n\nProton biedt ook een Proton Translate API aan, waarmee ontwikkelaars de dienst in hun eigen websites en apps kunnen gebruiken. Bij voldoende interesse overweegt het bedrijf aparte mobiele apps.",
+   "published_at": "2026-12-21T15:50:52+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135040314247164412"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/techcrunch/status/2135068561315934549"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19990.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/tweakers/6420624/proton-brengt-eigen-privacyvriendelijke-vertaaldienst-uit.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T17:46:40.504197+00:00"
   },
   {
    "id": "c19986",
@@ -17442,34 +17470,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T08:10:23.227354+00:00"
-  },
-  {
-   "id": "c15552",
-   "headline": "Anna van der Breggen verlengt haar contract bij SD Worx-Protime",
-   "rubriek": "Sport",
-   "lead": "Anna van der Breggen blijft bij Team SD Worx-Protime. De wielrenster verlengt haar verbintenis met twee jaar en zegt zich bij de ploeg op haar plek te voelen.",
-   "body": "Van der Breggen koos bewust voor de ploeg waar ze al sinds 2017 rijdt. \"Er was voor mij geen reden om weg te gaan bij de ploeg\", zegt ze in het persbericht van het team. Er waren volgens haar wel opties bij andere ploegen, maar ze twijfelde niet om te blijven.\n\nBinnen de ploeg van ploegleider Danny Stam is ze een vertrouwd gezicht. Van 2022 tot en met 2024 was ze er ploegleider. In 2025 maakte ze verrassend haar rentree als rensters. Toen gaf ze aan het van jaar tot jaar te bekijken of ze zou doorgaan met wielrennen.\n\nDit keer hoefde ze er niet lang over na te denken. Het ging volgens haar steeds beter, en dan wil je weer vooruitkijken. Vooral de Vuelta en de Giro liepen goed. Ze voelde zoveel progressie dat stoppen niet meer aan de orde was. Ze heeft het afgelopen jaar veel plezier in de sport beleefd en vindt dat ze er nog lang niet klaar mee is.\n\nSinds vorig seizoen werkt Van der Breggen met trainer en coach Louis Delahaye. \"Ik voel dat ik nog sterker word. Dat is natuurlijk een enorme motivatie\", zegt ze. Ook haar waardes en gevoel op de fiets in de tijdrit die ze won in de Giro d'Italia geven haar vertrouwen om die stijgende lijn voort te zetten.\n\nHet kostte haar in het eerste jaar na de comeback moeite om weer op niveau te komen. Zo'n stap maakte ze volgens haar niet in één keer. Ze heeft daarom veel zin in de komende twee jaar, waarin ze die opwaartse lijn wil doortrekken.",
-   "published_at": "2026-12-15T07:54:07+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/WielerFlits/status/2132746006433595447"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2132750294911946943"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15552.jpg",
-    "credit": "WielerFlits",
-    "credit_url": "https://www.wielerflits.nl/nieuws/gewilde-anna-van-der-breggen-hakt-knoop-door-over-haar-toekomst/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T08:15:49.394196+00:00"
   }
  ]
 }
