@@ -1,4 +1,28 @@
 {
  "date": "2026-12-21",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c19585",
+   "headline_nl": "Amerikaanse Senaat neemt voor ASML nadelige Match Act unaniem aan",
+   "summary_nl": "De Amerikaanse Senaat heeft de Match Act unaniem aangenomen, een wet die volgens De Telegraaf nadelig is voor chipmachinebouwer ASML. Senatoren negeerden daarmee een oproep uit Nederland om de wet niet door te voeren.",
+   "rubriek": "Tech",
+   "score": 6.75,
+   "chosen_at": "2026-12-21T08:20:02.731073+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2134907982638969013",
+     "posted_at": "2026-12-21T07:05:02+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134925609297928338",
+     "posted_at": "2026-12-21T08:15:04+00:00"
+    }
+   ]
+  }
+ ]
 }

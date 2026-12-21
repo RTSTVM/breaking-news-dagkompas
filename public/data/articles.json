@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:18:16.918358+00:00",
+ "generated": "2026-12-21T08:23:27.295595+00:00",
  "articles": [
   {
    "id": "c19597",
@@ -112,6 +112,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T08:13:10.911500+00:00"
+  },
+  {
+   "id": "c19585",
+   "headline": "Amerikaanse Senaat neemt voor ASML nadelige Match Act unaniem aan",
+   "rubriek": "Tech",
+   "lead": "De Amerikaanse Senaat heeft de Match Act unaniem aangenomen. De wet is nadelig voor chipmachinebouwer ASML. Senatoren negeerden een oproep uit Nederland om de wet niet door te voeren.",
+   "body": "Alle senatoren stemden voor de Match Act. Daarmee ging de Senaat voorbij aan de roep uit Nederland om de wet tegen te houden. Voor ASML pakt de wet nadelig uit.\n\nDe stemming valt in een bredere Amerikaanse aanpak van de chipsector. Washington komt volgens de berichtgeving steeds dichter bij invoering van enkele van de strengste beperkingen op halfgeleiders ooit.\n\nChina reageerde scherp op die koers. Het land waarschuwde de Verenigde Staten geen \"silicon curtain\" op te trekken rond kunstmatige intelligentie.",
+   "published_at": "2026-12-21T07:05:02+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2134907982638969013"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134925609297928338"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/28136811/pexels-photo-28136811.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Nic Wood",
+    "credit_url": "https://www.pexels.com/@nic-scrollstoppingphotos",
+    "pexels_id": 28136811,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T08:23:27.280995+00:00"
   },
   {
    "id": "c19568",
@@ -17490,34 +17518,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T16:56:04.413127+00:00"
-  },
-  {
-   "id": "c14984",
-   "headline": "Datalek bij Trezor-logistiek partner: ook meer klantgegevens blootgesteld",
-   "rubriek": "Tech",
-   "lead": "Bij een datalek via logistiek partner Skladon zijn de gegevens van nog eens 114.133 klanten van hardwarewallet-maker Trezor blootgesteld. Het lek werd in november voor het eerst gemeld. Trezor maakte de uitbreiding maandag bekend.",
-   "body": "Skladon bevestigde op 9 en 13 december extra lekken, meldt Trezor. Het gaat om twee datasets met namen, telefoonnummers, e-mailadressen, bezorgadressen en bestelgegevens. De ene bevat gegevens van 10.169 klanten die tussen 8 november en 4 december bestelden. De andere bevat 103.964 oudere bestellingen, vooral uit 2021.\n\nDie oude gegevens had Skladon niet meer in herleidbare vorm mogen bewaren. \"Ons databeleid vereiste dat deze data werd verwijderd of geanonimiseerd\", aldus Trezor. Het bedrijf zegt teleurgesteld te zijn in de partner. Sommige klanten kregen volgens Trezor al gerichte phishingberichten per sms.\n\nDe herstelzinnen van wallets en de privésleutels zijn niet gelekt. Toch blijft het een risico als iemand weet waar je woont en dat je een hardwarewallet kocht. \"Trezor zal je nooit bellen of vragen om je wallet-back-up\", waarschuwt het bedrijf.\n\nEerder maakte Trezor al bekend dat hackers via dezelfde logistieke partner waarschijnlijk bij gegevens van ongeveer 27.000 bestellingen konden. Een totaaltelling van het aantal unieke getroffen personen heeft het bedrijf niet gegeven.\n\nDe nieuwe Anonymous Pickup-dienst beperkte de schade voor een deel van de klanten. Trezor informeerde 7.161 gebruikers van die dienst dat hun bestelgegevens zijn blootgesteld. Hun woonadres en telefoonnummer zaten er niet bij en de meesten hadden ook hun echte naam niet opgegeven.\n\nTrezor verkortte bovendien de bewaartermijn voor klantgegevens bij Skladon drastisch: van 90 dagen naar 24 uur na bezorging. Het onderzoek van Skladon loopt nog. Maandag begon Trezor alle nieuw geïdentificeerde getroffen klanten te informeren.",
-   "published_at": "2026-12-14T15:51:27+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2132503746081153188"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132532894975299827"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c14984.jpg",
-    "credit": "Wu Blockchain (Colin Wu)",
-    "credit_url": "https://x.com/WuBlockchain/status/2132503746081153188",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T18:00:37.236441+00:00"
   }
  ]
 }
