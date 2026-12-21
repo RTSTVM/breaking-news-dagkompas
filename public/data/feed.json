@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:26:16.493945+00:00",
+ "generated": "2026-12-21T14:31:35.172840+00:00",
  "news": [
   {
    "id": "c19894",
@@ -36,6 +36,29 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135010369391231162"
+    }
+   ]
+  },
+  {
+   "id": "c19860",
+   "headline_nl": "Bitmine bezit 5 procent van alle ether na 76 weken aankopen",
+   "summary_nl": "Bitmine kocht vorige week 6.548 ether en heeft nu 6.115.953 ETH in bezit, ongeveer 5 procent van het totale aanbod. Het bedrijf koopt al 76 weken achtereen ether.",
+   "rubriek": "Economie",
+   "score": 3.35,
+   "verified_at": "2026-12-21T14:31:35.172840+00:00",
+   "posted_at": "2026-12-21T13:39:09+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135007287727342078"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135007167652712591"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135020005154578835"
     }
    ]
   },
