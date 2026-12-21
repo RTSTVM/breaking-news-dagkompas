@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-21T14:34:44.337619+00:00",
+ "generated": "2026-12-21T14:39:58.035510+00:00",
  "articles": [
+  {
+   "id": "c19900",
+   "headline": "Amazon laat AI-assistent van startup Instinct winkelen in zijn webwinkel",
+   "rubriek": "Tech",
+   "lead": "Amazon werkt voor het eerst samen met een externe AI-aanbieder voor winkelen. De AI-assistent van startup Instinct mag klanten helpen bij het zoeken in de webwinkel. Daarmee keert Amazon zijn eerdere blokkade om.",
+   "body": "Amazon kondigde maandag de samenwerking met Instinct aan. Het is de eerste winkelpartnerschap die het bedrijf aangaat met een extern AI-platform. Sinds vorig jaar blokkeerde Amazon tientallen externe AI-agents. Ze mochten de site niet doorzoeken en geen producten tonen in chatomgevingen. Ook Meta's Muse en OpenAI's ChatGPT vielen daaronder.\n\nInstinct begint direct met het tonen van winkeladviezen uit Alexa AI van Amazon. Dat gebeurt in de app en in de tekstgebaseerde agenttool van de startup. Gebruikers geven aan welk product ze op Amazon zoeken. De aanbevelingen verschijnen daarna in het chatvenster, mogelijk met advertenties van Amazon erbij.\n\nDe koppeling gaat niet zo ver dat de agent van Instinct namens de klant producten koopt. Wie iets wil bestellen, rondt de aankoop af in Alexa for Shopping, het winkelhulpmiddel van Amazon zelf.\n\nVoor Instinct is de deal een steun in de rug. De startup zit in San Francisco en werd vorig jaar opgericht door de 24-jarige topman Noah Shinn. De dienst is alleen toegankelijk op uitnodiging. Ze begon als een AI-bot op tekstbasis en lanceerde eerder deze maand een app. Shinn schreef maandag op X dat ongeveer 20 procent van de gebruikers Instinct al inschakelt voor hulp bij het winkelen.",
+   "published_at": "2026-12-21T14:18:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135016957397061820"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135020784066138407"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19900.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html?taid=6b2938acbf10a80001e92eec&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T14:39:58.022580+00:00"
+  },
   {
    "id": "c19894",
    "headline": "Roberto Martínez wordt nieuwe bondscoach van de Verenigde Staten",
@@ -17450,34 +17478,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T11:48:02.345608+00:00"
-  },
-  {
-   "id": "c15403",
-   "headline": "Bitcoin zakt in Aziatische handel door renteverwachtingen en beveiligingszorgen",
-   "rubriek": "Economie",
-   "lead": "De bitcoinkkoers is fors gedaald. In de vroege Aziatische handel kwam de munt onder druk door verwachtingen van hogere rentes, tragere economische groei en zorgen over de beveiliging van digitale activa.",
-   "body": "Bitcoin zakte met 5 procent naar 44.300 dollar. Op het dieptepunt kwam de koers uit op ongeveer 43.630 dollar. Dat is het laagste niveau sinds 6 december.\n\nOok ether kreeg klappen. De tweede grootste cryptomunt verloor 7 procent en zakte onder de grens van 1.400 dollar.\n\nBeleggers trokken ook geld terug uit beursgenoteerde fondsen. De spot-ether-ETF's zagen maandag 46,5 miljoen dollar aan geld verdwijnen. Het was de tweede handelsdag op rij met netto uitstroom.",
-   "published_at": "2026-12-15T03:35:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132680812185244108"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132760634102092109"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15403.jpg",
-    "credit": "Decrypt",
-    "credit_url": "https://x.com/DecryptMedia/status/2132760634102092109",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T09:02:32.939066+00:00"
   }
  ]
 }
