@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:00:48.985454+00:00",
+ "generated": "2026-12-21T20:06:03.248295+00:00",
  "articles": [
   {
    "id": "c20137",
@@ -56,6 +56,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T19:14:13.205210+00:00"
+  },
+  {
+   "id": "c20083",
+   "headline": "Libanon start rechtszaak tegen ex-president Aoun om haven-explosie Beiroet",
+   "rubriek": "Buitenland",
+   "lead": "De Libanese justitie start een procedure tegen oud-president Michel Aoun over de dodelijke explosie in de haven van Beiroet in 2020. Dat is een primeur voor het land.",
+   "body": "Een rechter heeft ook opdracht gegeven om een oud-premier en hooggeplaatste figuren uit het leger te arresteren. Dat zegt een justitiële bron. Het gaat om de zaak rond de ontploffing in de haven van de Libanese hoofdstad, waarbij in 2020 doden vielen.\n\nNooit eerder startte de Libanese justitie een procedure tegen een oud-president in verband met deze ramp. Wat Aoun precies wordt aangewreven, is niet gemeld.\n\nDe procedure en de arrestatiebevelen raken zo meerdere voormalige topfiguren uit politiek en leger.",
+   "published_at": "2026-12-21T18:14:33+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2135076472096276724"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135103147513205152"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5668481/pexels-photo-5668481.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Sora Shimazaki",
+    "credit_url": "https://www.pexels.com/@sora-shimazaki",
+    "pexels_id": 5668481,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T20:06:03.233816+00:00"
   },
   {
    "id": "c20071",
@@ -17442,34 +17470,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T11:47:52.337598+00:00"
-  },
-  {
-   "id": "c15642",
-   "headline": "Akkoord over minimaal twee dagen rust tussen voetbalwedstrijden voor spelers",
-   "rubriek": "Sport",
-   "lead": "UEFA, clubs en spelersvakbond hebben een akkoord bereikt over meer rust voor voetballers. Tussen twee wedstrijden krijgt elke speler minstens twee volle dagen om te herstellen.",
-   "body": "Een speler die donderdag een Europese wedstrijd speelt, kan dus niet al zaterdag weer in de competitie uitkomen. Zondag is dan de eerstvolgende mogelijkheid.\n\nOok moeten spelers elke week een dag vrij krijgen. Lukt dat door het wedstrijdprogramma niet, dan moet die vrije dag zo snel mogelijk alsnog worden opgenomen.\n\nNa afloop van het seizoen staan drie weken vakantie aaneengesloten op het programma. Past dat niet in de kalender, dan worden de resterende vrije dagen zo snel mogelijk ingehaald. Na de vakantie moeten spelers waar mogelijk evenveel tijd krijgen om weer wedstrijdfit te worden.\n\nDe partijen gaan de afspraken verder uitwerken. Ze nemen die mee naar het overleg met de FIFA over de internationale wedstrijdkalender. Voor het vrouwenvoetbal wordt gewerkt aan een apart akkoord.",
-   "published_at": "2026-12-15T09:40:07+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132772685587390487"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132807039474659660"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15642.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/europees-akkoord-over-spelersrust-minstens-twee-volle-dagen-tussen-duels",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T12:08:29.104125+00:00"
   }
  ]
 }
