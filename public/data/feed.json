@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-21T09:48:27.847742+00:00",
+ "generated": "2026-12-21T09:53:45.292589+00:00",
  "news": [
+  {
+   "id": "c19677",
+   "headline_nl": "Migranten zwemmen redders tegemoet na 75 dagen gevangenschap op eiland",
+   "summary_nl": "Een groep migranten is na 75 dagen gevangenschap op een eiland door redders opgehaald, die hen tegemoet zwommen. Een video van het moment is door NU.nl gepubliceerd.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-21T09:53:45.292589+00:00",
+   "posted_at": "2026-12-21T09:16:37+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2134941095083610278"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2134948746857193849"
+    }
+   ]
+  },
   {
    "id": "c19643",
    "headline_nl": "Shanghai verscherpt aanpak van ride-hailing, gig-economie in de schijnwerpers",
@@ -177,6 +196,25 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2134923245778243716"
+    }
+   ]
+  },
+  {
+   "id": "c19589",
+   "headline_nl": "MERS-virus duikt na elf jaar weer op in China, één dode",
+   "summary_nl": "In China zijn meerdere gevallen van het MERS-virus gemeld, dat verwant is aan covid en elf jaar niet was vastgesteld. Eén patiënt is overleden.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-21T09:53:45.292589+00:00",
+   "posted_at": "2026-12-21T07:13:17+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2134910059368902911"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134949008577638548"
     }
    ]
   },
