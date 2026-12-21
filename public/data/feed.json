@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-21T13:54:20.808210+00:00",
+ "generated": "2026-12-21T13:59:37.164457+00:00",
  "news": [
+  {
+   "id": "c19870",
+   "headline_nl": "OpenAI laat bedrijven en onderzoekers onuitgebrachte AI-modellen gebruiken in nieuw programma",
+   "summary_nl": "OpenAI geeft bepaalde bedrijven en onderzoeksorganisaties toegang tot zijn krachtige, nog niet uitgebrachte AI-modellen via een nieuw programma. Welke partijen worden geselecteerd, is in het bericht niet gespecificeerd.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2026-12-21T13:59:37.164457+00:00",
+   "posted_at": "2026-12-21T13:48:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135009407318610340"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135010369391231162"
+    }
+   ]
+  },
   {
    "id": "c19844",
    "headline_nl": "Drie doden door Israëlische granaten op voormalig VN-gebouw in Gaza",
@@ -196,6 +215,25 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/politicoeurope/status/2134999780396863783"
+    }
+   ]
+  },
+  {
+   "id": "c19780",
+   "headline_nl": "Polen verijdelt Russische brandstichting bij opslag van Oekraïense banden",
+   "summary_nl": "Polen heeft een Russische poging tot brandstichting in een bandenopslag voor het Oekraïense leger verijdeld. Het incident past in een reeks vermoedelijke Russische sabotagepogingen in Europa.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-21T13:59:37.164457+00:00",
+   "posted_at": "2026-12-21T11:35:58+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2134976164527497374"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135010402131972167"
     }
    ]
   },
@@ -627,6 +665,25 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2134967159637913735"
+    }
+   ]
+  },
+  {
+   "id": "c19659",
+   "headline_nl": "Vertrouweling van Servische ex-leider Vucic opgepakt om corruptie",
+   "summary_nl": "Milos Vucevic, een topvertrouweling van de voormalige Servische machthebber Aleksandar Vucic, is gearresteerd op verdenking van ambtsmisbruik, belastingontduiking en witwassen. Bloomberg meldt de arrestatie.",
+   "rubriek": "Buitenland",
+   "score": 5.95,
+   "verified_at": "2026-12-21T13:59:37.164457+00:00",
+   "posted_at": "2026-12-21T08:45:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134933158344659054"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135010934569451635"
     }
    ]
   },
