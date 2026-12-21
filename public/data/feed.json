@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-21T16:37:46.622804+00:00",
+ "generated": "2026-12-21T16:43:00.392207+00:00",
  "news": [
+  {
+   "id": "c20012",
+   "headline_nl": "Britse man die vrouw drogeerde en liet verkrachten krijgt levenslange straf",
+   "summary_nl": "Een Brit die zijn vrouw drogeerde en door anderen liet verkrachten, is veroordeeld tot levenslange gevangenisstraf. NU.nl meldt het vonnis via een link naar het artikel.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-21T16:43:00.392207+00:00",
+   "posted_at": "2026-12-21T16:26:27+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135049268121526415"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135051468591997195"
+    }
+   ]
+  },
+  {
+   "id": "c20011",
+   "headline_nl": "Rob Cross neemt 1-0 voorsprong in tweede ronde WK darts",
+   "summary_nl": "Rob Cross staat in de tweede ronde van het WK darts 1-0 voor, na het afdwingen van de eerste leg. Hij miste eerder in de wedstrijd meerdere setdarts voordat hij de dubbel wel raakte.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-21T16:43:00.392207+00:00",
+   "posted_at": "2026-12-21T16:19:55+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135047626068201620"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2135051700352209324"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135052557609296378"
+    }
+   ]
+  },
   {
    "id": "c19986",
    "headline_nl": "VK en EU stellen Brexit-tarieven op elektrische auto's opnieuw uit",
@@ -21,6 +63,10 @@
     {
      "name": "FT Europe",
      "url": "https://x.com/ftbrussels/status/2135040635002290253"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2135050987735859475"
     }
    ]
   },
@@ -923,8 +969,8 @@
   },
   {
    "id": "c19685",
-   "headline_nl": "Avengers: Doomsday breekt openingsrecord in VS en Canada met 365 miljoen dollar",
-   "summary_nl": "Avengers: Doomsday heeft het grootste openingsweekend ooit in de VS en Canada, met 365 miljoen dollar. Ook andere recordcijfers zijn gebroken.",
+   "headline_nl": "Avengers: Doomsday passeert wereldwijd 977 miljoen dollar aan opbrengst",
+   "summary_nl": "Avengers: Doomsday heeft wereldwijd 977,2 miljoen dollar opgehaald, volgens Disney. Het buitenlandse aandeel is 612,2 miljoen dollar en de film blijft het tweede wereldwijde openingsrecord achter de Russo-film uit 2019.",
    "rubriek": "Cultuur en leven",
    "score": 3.6,
    "verified_at": "2026-12-21T11:38:16.394724+00:00",
@@ -945,6 +991,25 @@
     {
      "name": "Screen International",
      "url": "https://x.com/screendaily/status/2134991832983486602"
+    }
+   ]
+  },
+  {
+   "id": "c19675",
+   "headline_nl": "JPMorgan brengt blockchain-depositoplatform naar Japanse banken",
+   "summary_nl": "JPMorgan introduceert zijn blockchainplatform voor deposito's bij Japanse banken, dat grensoverschrijdende betalingen in acht valuta's 24/7 mogelijk maakt. Volgens Nikkei heeft één Japanse bank zich al aangemeld.",
+   "rubriek": "Economie",
+   "score": 4.35,
+   "verified_at": "2026-12-21T16:43:00.392207+00:00",
+   "posted_at": "2026-12-21T09:20:05+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/coindesk/status/2134941968065028312"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135051430960443395"
     }
    ]
   },
