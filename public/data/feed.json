@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:16:52.329991+00:00",
+ "generated": "2026-12-21T16:22:06.313463+00:00",
  "news": [
   {
    "id": "c19986",
@@ -208,6 +208,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135010369391231162"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135046403080507629"
     }
    ]
   },
@@ -681,6 +685,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2134967883948015849"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135046649512697988"
     }
    ]
   },
@@ -1170,6 +1178,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2134965850167734650"
+    }
+   ]
+  },
+  {
+   "id": "c19620",
+   "headline_nl": "Burnham: VK op koers om dakloosheid als eerste belofte aan te pakken",
+   "summary_nl": "Britse premier Andy Burnham zegt dat de regering op koers ligt om succes te boeken met haar eerste belofte na zijn aantreden: het terugdringen van dakloosheid. Hij benadrukt dat dit een prioriteit van zijn kabinet is.",
+   "rubriek": "Buitenland",
+   "score": 4.9,
+   "verified_at": "2026-12-21T16:22:06.313463+00:00",
+   "posted_at": "2026-12-21T07:54:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134920319102017925"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135046534802571271"
     }
    ]
   },
