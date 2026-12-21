@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-21T14:58:00.796844+00:00",
+ "generated": "2026-12-21T15:03:15.723395+00:00",
  "news": [
+  {
+   "id": "c19931",
+   "headline_nl": "Bus valt meters naar beneden van viaduct in Rotterdam, chauffeur gewond",
+   "summary_nl": "Een bus is in Rotterdam van een viaduct meters naar beneden gestort. De chauffeur raakte gewond.",
+   "rubriek": "Binnenland",
+   "score": 5.5,
+   "verified_at": "2026-12-21T15:03:15.723395+00:00",
+   "posted_at": "2026-12-21T14:49:36+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135024894052094301"
+    },
+    {
+     "name": "Politie Eenheid Rotterdam",
+     "url": "https://x.com/pol_rotterdam/status/2135027527466783224"
+    },
+    {
+     "name": "Politie Eenheid Rotterdam",
+     "url": "https://x.com/pol_rotterdam/status/2135027525621358702"
+    }
+   ]
+  },
   {
    "id": "c19900",
    "headline_nl": "Amazon laat AI-assistent van startup Instinct winkelen in zijn webwinkel",
@@ -189,6 +212,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135007501452021923"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135027685751705790"
     }
    ]
   },
@@ -906,6 +933,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2134986252063838611"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2135027579459412077"
     }
    ]
   },
