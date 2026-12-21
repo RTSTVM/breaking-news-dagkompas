@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:58:19.880361+00:00",
+ "generated": "2026-12-21T21:03:32.915494+00:00",
  "articles": [
   {
    "id": "c20156",
@@ -56,6 +56,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T19:50:33.756460+00:00"
+  },
+  {
+   "id": "c20135",
+   "headline": "Vrouw bij FNV kreeg 1500 euro minder salaris dan man, college spreekt van discriminatie",
+   "rubriek": "Binnenland",
+   "lead": "Een vrouw bij vakbond FNV verdiende 1500 euro minder dan een mannelijke collega met dezelfde functie. Het College voor de Rechten van de Mens oordeelt dat dit discriminatie is.",
+   "body": "De vrouw werkt sinds 2011 bij FNV. Ze begon als secretaresse, werd managementassistent en stapte in 2016 over naar de functie van pensioenbestuurder. De man kwam in 2017 als beleidsadviseur in dienst en werd een jaar na haar ook pensioenbestuurder. Beiden kregen dezelfde salarisschaal.\n\nHet verschil ontstond doordat FNV bij een interne overstap uitgaat van het laatstverdiende salaris. In 2022 ontdekte de vrouw dat ze minder verdiende dan haar collega. Ze stapte naar het College voor de Rechten de Mens.\n\nHet college geeft haar gelijk. Het laatstverdiende salaris is volgens het instituut geen objectieve beloningsmaatstaf. Wat iemand in een vorige functie verdiende, zegt weinig over de waarde van het werk in een nieuwe functie.\n\nFNV voerde aan dat de eerdere functie van de man meer relevante werkervaring en competenties opleverde. Dat mag volgens het college meewegen bij het bepalen van het salaris. Maar de werkgever moet dan concreet onderbouwen om welke ervaring het gaat en hoe die is meegewogen. Dat heeft FNV in dit geval niet gedaan, stelt het college. De vakbond wees er verder op dat de regel in de cao staat en dat daarvan niet mag worden afgeweken.\n\nHet college benadrukt dat dit inzicht al langer bestaat. Voor een organisatie die via cao-onderhandelingen invloed heeft op de arbeidsvoorwaarden en beloning van veel werknemers in Nederland, is het volgens het college belangrijk hier kritisch naar te kijken.\n\nHet college beveelt FNV aan salarissen na een interne promotie te bepalen op basis van aantoonbaar relevante kennis, ervaring en vaardigheden. De oordelen van het college zijn juridisch niet bindend. Het instituut kan geen straffen of schadevergoedingen opleggen.",
+   "published_at": "2026-12-21T19:35:21+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135096806828540030"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135116958815101313"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20135.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6420643/fnv-op-vingers-getikt-vrouw-verdiende-1500-euro-minder-dan-mannelijke-collega.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T21:03:32.902960+00:00"
   },
   {
    "id": "c20115",
@@ -17434,34 +17462,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T17:55:23.529154+00:00"
-  },
-  {
-   "id": "c15710",
-   "headline": "Buterin wil 160-bit beveiliging als langetermijnstandaard voor Ethereum",
-   "rubriek": "Tech",
-   "lead": "Vitalik Buterin wil de cryptografische beveiliging van Ethereum op de lange termijn opschroeven van 128 naar 160 bit. Als reden noemt hij het risico dat AI-gedreven cryptanalyse verder gaat dan gedacht.",
-   "body": "De medeoprichter van Ethereum stelt 160-bit beveiliging voor als nieuwe langetermijnstandaard. Hij wijst op de kans dat vooruitgang in cryptanalyse met behulp van AI \"further than we think\" gaat. Daarom wil hij de marge voor de toekomst vergroten.\n\nAan de zwaardere beveiliging hangt een prijskaartje. Volgens Buterin nemen de datagrootte en de rekenkosten met 25 tot 50 procent toe, in sommige gevallen. Hij noemt die extra last \"very absorbable\": goed op te vangen dus.\n\nHaast is er volgens hem niet bij. De overstap moet \"not super urgently\" plaatsvinden, op het moment dat onderdelen van Ethereum toch al worden vernieuwd.",
-   "published_at": "2026-12-15T11:00:02+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2132793288184730074"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132792794733580606"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15710.jpg",
-    "credit": "CoinDesk",
-    "credit_url": "https://x.com/CoinDesk/status/2132793288184730074",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T11:07:52.021742+00:00"
   }
  ]
 }
