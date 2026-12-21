@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-21T11:11:57.782760+00:00",
+ "generated": "2026-12-21T11:17:12.160256+00:00",
  "news": [
+  {
+   "id": "c19753",
+   "headline_nl": "Microsoft-topman: AI kan 'permanente belasting' worden voor bedrijven",
+   "summary_nl": "Microsoft-topman waarschuwt dat AI bedrijven een blijvende kostenpost kan opleggen bij het verdedigen tegen cyberaanvallen. Hij wijst erop dat de investeringen in beveiliging daardoor structureel hoger worden.",
+   "rubriek": "Tech",
+   "score": 4.2,
+   "verified_at": "2026-12-21T11:17:12.160256+00:00",
+   "posted_at": "2026-12-21T10:59:41+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2134967034337259856"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2134969240663044542"
+    }
+   ]
+  },
   {
    "id": "c19742",
    "headline_nl": "Eisenkot ontmoet Trump in Mar-a-Lago over Gaza, Iran en Abraham-akkoorden",
@@ -17,6 +36,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2134967883948015849"
+    }
+   ]
+  },
+  {
+   "id": "c19730",
+   "headline_nl": "Trabzonspor en Tottenham akkoord over transfer Richarlison voor 10 miljoen pond",
+   "summary_nl": "Trabzonspor en Tottenham Hotspur hebben overeenstemming bereikt over een transfersom van 10 miljoen pond voor Richarlison. Het is nog niet bekend of de Braziliaan de overstap ook zelf al heeft gemaakt.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-21T11:17:12.160256+00:00",
+   "posted_at": "2026-12-21T10:23:58+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2134958046346440706"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2134969295801340243"
     }
    ]
   },
@@ -173,6 +211,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2134959068779360651"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2134969411320651843"
     }
    ]
   },
@@ -402,6 +444,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2134961146436153486"
+    }
+   ]
+  },
+  {
+   "id": "c19588",
+   "headline_nl": "Kering boekt 1,2 miljard euro afschrijving op belang in Valentino",
+   "summary_nl": "Luxeconcern Kering neemt een afschrijving van 1,2 miljard euro op zijn belang van 30 procent in het Italiaanse modebedrijf Valentino. Het bericht is van Bloomberg.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-12-21T11:17:12.160256+00:00",
+   "posted_at": "2026-12-21T07:12:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134909748772319611"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2134968998135463997"
     }
    ]
   },
