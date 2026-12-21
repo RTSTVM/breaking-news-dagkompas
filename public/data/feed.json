@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-21T11:38:16.394724+00:00",
+ "generated": "2026-12-21T11:43:31.745458+00:00",
  "news": [
+  {
+   "id": "c19773",
+   "headline_nl": "Eurostar getroffen door cyberaanval, klantgegevens mogelijk getroffen",
+   "summary_nl": "Eurostar heeft in het weekend een cyberaanval gemeld die klantgegevens raakt. Het is de nieuwste digitale verstoring in de Europese transportsector.",
+   "rubriek": "Tech",
+   "score": 5.4,
+   "verified_at": "2026-12-21T11:43:31.745458+00:00",
+   "posted_at": "2026-12-21T11:27:29+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2134974028976673195"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2134976814653079563"
+    }
+   ]
+  },
   {
    "id": "c19765",
    "headline_nl": "Wout van Aert schrijft Wereldbeker Namen in zijn veldritkalender",
@@ -98,8 +117,8 @@
   },
   {
    "id": "c19705",
-   "headline_nl": "Belangrijke coalitiepartner verlaat regering van Maleisische premier Anwar",
-   "summary_nl": "Een sleutelpartner in de regerende coalitie van Maleisische premier Anwar Ibrahim stapt uit de regering. Kyodo News meldt het nieuws.",
+   "headline_nl": "Anwar kiest Khaled als nieuwe vicepremier na vertrek coalitiepartner",
+   "summary_nl": "De Maleisische premier Anwar Ibrahim benoemt Khaled van UMNO tot vicepremier, ter vervanging van Zahid. Dat volgt op het vertrek van Barisan Nasional uit de regering.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-21T11:06:45.509749+00:00",
@@ -112,6 +131,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2134967143397523964"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2134977669959991729"
     }
    ]
   },

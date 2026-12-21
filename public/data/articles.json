@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-21T11:41:35.417792+00:00",
+ "generated": "2026-12-21T11:46:55.485357+00:00",
  "articles": [
+  {
+   "id": "c19773",
+   "headline": "Eurostar getroffen door cyberaanval, klantgegevens mogelijk getroffen",
+   "rubriek": "Tech",
+   "lead": "Eurostar is getroffen door een cyberaanval waarbij klantgegevens zijn buitgemaakt. Het bedrijf meldde zaterdag een datalek bij een externe leverancier. Betaalgegevens, paspoortgegevens en wachtwoorden zijn volgens Eurostar niet buitgemaakt.",
+   "body": "Het incident vond plaats op 17 december en betrof een app van een leverancier van Eurostar. Aanvallers kregen daardoor toegang tot klantgegevens. Eurostar spreekt van een 'data security incident'. Het bedrijf zegt direct te hebben ingegrepen om de aanval in te dammen en een onderzoek te zijn gestart met het eigen cybersecurityteam. Alle getroffen klanten zijn volgens Eurostar op de hoogte gebracht.\n\nHoeveel klanten zijn getroffen, laat Eurostar niet weten. Het bedrijf zegt ook niet welke gegevens precies zijn buitgemaakt. Geen enkele afpersingsbende of ransomwaregroep heeft de aanval opgeëist. Eurostar heeft de hack ook nog niet aan een dader toegeschreven.\n\nKlanten krijgen het advies alert te zijn op phishing en oplichting. Eurostar waarschuwt voor onverwachte e-mails, sms'jes of telefoontjes over een Eurostar-reis, vooral als daarin wordt gevraagd om betaalgegevens, wachtwoorden of persoonlijke gegevens te bevestigen. Klanten moeten geen links volgen en geen bijlagen openen in verdachte berichten. Wie een boeking wil controleren, moet naar de officiële website of app gaan. Wie toch op een verdacht verzoek heeft gereageerd, moet direct contact opnemen met de bank of dienstverlener.\n\nHet is een drukke tijd voor Eurostar, want veel mensen reizen met de trein terug van de kerstdagen. Het bedrijf heeft 51 hogesnelheidstreinen en vervoerde vorig jaar 20 miljoen reizigers naar 20 bestemmingen in Duitsland, België, Frankrijk, Nederland en het Verenigd Koninkrijk.\n\nDe hack volgt vlak na een cyberaanval op de Spaanse spoorwegmaatschappij Renfe en op berichten over incidenten bij meerdere Europese luchtvaartmaatschappijen. Het cyberdefensieteam van de EU waarschuwde vorige week dat EU-instellingen tijdens de feestdagen extra kwetsbaar zijn. Eerder dit jaar meldde ook het Nederlandse Eurail, dat treinpassen voor reizen door meerdere landen verkoopt, een datalek. Daarbij werden namen en paspoortnummers van meer dan 300.000 mensen buitgemaakt.",
+   "published_at": "2026-12-21T11:27:29+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2134974028976673195"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2134976814653079563"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19773.jpg",
+    "credit": "POLITICO Europe",
+    "credit_url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T11:46:55.466632+00:00"
+  },
   {
    "id": "c19765",
    "headline": "Wout van Aert schrijft Wereldbeker Namen in zijn veldritkalender",
@@ -17478,34 +17506,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T02:47:41.853380+00:00"
-  },
-  {
-   "id": "c15255",
-   "headline": "",
-   "rubriek": "Economie",
-   "lead": "Wall Street heeft maandag zijn vroege winst verspeeld. Zorgen over techbedrijven en de vooruitzichten voor het beleid van de Fed drukten de Amerikaanse aandelenbeurzen omlaag.",
-   "body": "Amerikaanse aandelen begonnen de handelsdag nog hoger, maar konden die winst niet vasthouden. Beleggers blijven kijken naar de koersontwikkeling bij techbedrijven en naar wat de Federal Reserve de komende tijd gaat doen. Beide thema's hangen als een lange schaduw boven de markt.\n\nOok de olieprijzen konden hun vroege winst niet behouden. Ze zakten gedurende de dag terug, net als de aandelenkoersen.\n\nDe verkopen op de aandelenmarkt gaven staatsobligaties juist een impuls. Beleggers zochten opnieuw dekking tegen risico's en kochten Amerikaanse staatsobligaties. Daardoor stegen de koersen van die obligaties.",
-   "published_at": "2026-12-14T21:28:56+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132590211489997302"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2132588676450295894"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/35118250/pexels-photo-35118250.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Alex Luna",
-    "credit_url": "https://www.pexels.com/@al3jandr0",
-    "pexels_id": 35118250,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T21:53:43.540405+00:00"
   }
  ]
 }
