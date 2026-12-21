@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-21T16:53:38.824707+00:00",
+ "generated": "2026-12-21T16:58:46.808015+00:00",
  "news": [
+  {
+   "id": "c20021",
+   "headline_nl": "Gerwyn Price trekt zich terug uit selectie voor darts-Premier League 2027",
+   "summary_nl": "Darter Gerwyn Price heeft zichzelf uitgesloten van selectie voor de Premier League darts van 2027. Het bericht is door Sky Sports naar buiten gebracht.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-21T16:58:46.808015+00:00",
+   "posted_at": "2026-12-21T16:34:00+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2135051169923817494"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/bbcsport/status/2135057111789048003"
+    }
+   ]
+  },
   {
    "id": "c20012",
    "headline_nl": "Britse man die vrouw drogeerde en liet verkrachten krijgt levenslange straf",
@@ -549,6 +568,25 @@
    ]
   },
   {
+   "id": "c19789",
+   "headline_nl": "Belgische minister vindt F-35-aankoop door demissionaire regering ongepast",
+   "summary_nl": "Minister Prévot zegt dat het demissionaire Belgische kabinet de bestelling van 11 F-35-gevechtsvliegtuigen niet zou moeten goedkeuren. Dit is zo, ook al drong de Amerikaanse ambassadeur aan op het niet uitstellen van de bestelling.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-21T16:58:46.808015+00:00",
+   "posted_at": "2026-12-21T11:48:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2134979206966571018"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2135056086549848100"
+    }
+   ]
+  },
+  {
    "id": "c19779",
    "headline_nl": "EU-onderhandelingen over 'Made in Europe'-regels en autonorm lopen vast",
    "summary_nl": "De Europese onderhandelingen over 'Made in Europe'-regels en de uitstootnormen voor auto's zijn gestrand, meldt de Financial Times. Dat kan gevolgen hebben voor de Europese autosector en industriebeleid.",
@@ -977,8 +1015,8 @@
   },
   {
    "id": "c19685",
-   "headline_nl": "Avengers: Doomsday passeert wereldwijd 977 miljoen dollar aan opbrengst",
-   "summary_nl": "Avengers: Doomsday heeft wereldwijd 977,2 miljoen dollar opgehaald, volgens Disney. Het buitenlandse aandeel is 612,2 miljoen dollar en de film blijft het tweede wereldwijde openingsrecord achter de Russo-film uit 2019.",
+   "headline_nl": "Avengers: Doomsday haalt volgens Disney openingsrecord in de VS",
+   "summary_nl": "Disney zegt dat Avengers: Doomsday het binnenlandse openingsrecord heeft gehaald, ondanks zorgen in distributiekringen over de concurrentie met Spider-Man: Brand New Day. De film had wereldwijd al 977 miljoen dollar opgebracht.",
    "rubriek": "Cultuur en leven",
    "score": 3.6,
    "verified_at": "2026-12-21T11:38:16.394724+00:00",
@@ -1236,6 +1274,10 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/thr/status/2135027579459412077"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135056793739071576"
     }
    ]
   },
