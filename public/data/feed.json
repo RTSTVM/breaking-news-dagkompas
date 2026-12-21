@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:59:37.164457+00:00",
+ "generated": "2026-12-21T14:04:51.033383+00:00",
  "news": [
   {
    "id": "c19870",
@@ -234,6 +234,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2135010402131972167"
+    }
+   ]
+  },
+  {
+   "id": "c19776",
+   "headline_nl": "Hyperliquid blokkeert wallets gelinkt aan KuCoin na nieuwe EU-sancties",
+   "summary_nl": "Hyperliquid heeft wallets die sinds 17 december geld stuurden naar of ontvingen van KuCoin de toegang tot de webapp ontzegd. De maatregel volgt op het 22e sanctiepakket van de EU.",
+   "rubriek": "Tech",
+   "score": 4.2,
+   "verified_at": "2026-12-21T14:04:51.033383+00:00",
+   "posted_at": "2026-12-21T11:30:01+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2134974670151561673"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135011571940364361"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:03:44.493808+00:00",
+ "generated": "2026-12-21T14:08:55.026433+00:00",
  "articles": [
   {
    "id": "c19870",
@@ -340,6 +340,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T14:03:29.192690+00:00"
+  },
+  {
+   "id": "c19776",
+   "headline": "Hyperliquid blokkeert wallets gelinkt aan KuCoin na nieuwe EU-sancties",
+   "rubriek": "Tech",
+   "lead": "Hyperliquid blokkeert wallets die sinds 17 december geld naar KuCoin stuurden of ervan ontvingen. Die gebruikers komen niet meer in de webapp. De maatregel volgt op het 22e sanctiepakket van de EU.",
+   "body": "Hyperliquid maakte zaterdag bekend dat wallets met transacties van of naar KuCoin sinds 17 december geen toegang meer hebben tot de webapp hyperliquid.xyz. Het platform neemt dit besluit naar aanleiding van het 22e sanctiepakket van de Europese Unie.\n\nKuCoin reageert op de situatie met interne maatregelen. De cryptobeurs zegt middelen anders in te zetten, kosten die niet bij de kernactiviteiten horen te schrappen en de kostenbeheersing aan te scherpen.\n\nVolgens KuCoin zijn de EU-sancties oneerlijk en speelt ook de bredere druk op de markt mee. Het bedrijf zegt vertrouwen te houden in een oplossing en vastberaden te zijn het sanctieprobleem op te lossen.",
+   "published_at": "2026-12-21T11:30:01+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2134974670151561673"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135011571940364361"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/11279904/pexels-photo-11279904.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Roger Brown",
+    "credit_url": "https://www.pexels.com/@roger-brown-3435524",
+    "pexels_id": 11279904,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T14:08:55.012112+00:00"
   },
   {
    "id": "c19773",
@@ -17446,34 +17474,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T05:21:17.759629+00:00"
-  },
-  {
-   "id": "c15380",
-   "headline": "Australische overheid verwacht langere en heftigere bosbranden in dichtbevolkte regio's",
-   "rubriek": "Buitenland",
-   "lead": "Australië krijgt de komende jaren te maken met langere en heftigere bosbranden in de dichtstbevolkte regio's. Dat waarschuwen overheidswetenschappers in een klimaatrapport. Het gevaar voor mensenlevens, infrastructuur en belangrijke industrieën neemt toe.",
-   "body": "De wetenschappers noemen het \"vrijwel zeker\" dat Australië in de komende jaren warmer wordt. Die opwarming zorgt voor langere bosbrandseizoenen, waarschuwt het rapport, dat als een mijlpaal in het klimaatonderzoek van het land wordt omschreven.\n\nDe branden treffen volgens de overheidswetenschappers vooral de gebieden waar de meeste Australiërs wonen. Daar groeit de dreiging voor mensenlevens en infrastructuur. Ook cruciale industrieën lopen meer risico.\n\nBosbranden zijn niet het enige gevaar. Het rapport waarschuwt ook voor ergere droogte en voor hittegolven in zee. Die zeehittegolven onttrekken leven aan koraalriffen.",
-   "published_at": "2026-12-15T02:30:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132664480660086880"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/AFP/status/2132667210443215158"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15380.jpg",
-    "credit": "AFP News Agency",
-    "credit_url": "https://x.com/AFP/status/2132667210443215158",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T03:03:05.193462+00:00"
   }
  ]
 }
