@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T09:04:40.283315+00:00",
+ "generated": "2026-12-21T09:09:50.896676+00:00",
  "articles": [
   {
    "id": "c19634",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T09:04:40.267073+00:00"
+  },
+  {
+   "id": "c19598",
+   "headline": "Onzekerheid over toekomst van FC Twente-middenvelder Daouda Weidmann",
+   "rubriek": "Sport",
+   "lead": "Wat FC Twente-middenvelder Daouda Weidmann gaat doen, is moeilijk in te schatten. Hij weet zelf wel precies wat hij wil. Zijn contract loopt nog lang door.",
+   "body": "Over de toekomst van Daouda Weidmann bij FC Twente is veel speculatie. Wat de middenvelder van plan is, valt volgens De Telegraaf niet te voorspellen. Weidmann zelf zou echter precies weten welke kant hij op wil.\n\nTegelijk beschikt hij over een langlopend contract bij de club uit Enschede. Ook is er de mogelijkheid dat hij een nieuwe verbintenis tekent bij FC Twente.",
+   "published_at": "2026-12-21T07:25:31+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2134913137346232721"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2134937809588744415"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19598.webp",
+    "credit": "Voetbal International",
+    "credit_url": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transfers-en-geruchten-in-nederland-eredivisie-en-kkd",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-21T09:09:50.883885+00:00"
   },
   {
    "id": "c19597",
@@ -17494,34 +17522,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-14T17:28:00.977830+00:00"
-  },
-  {
-   "id": "c15021",
-   "headline": "ClickHouse, gewaardeerd op 25 miljard dollar, overweegt beursgang in 2028",
-   "rubriek": "Tech",
-   "lead": "Techbedrijf ClickHouse, nu gewaardeerd op 25 miljard dollar, kijkt naar een beursgang die al in 2028 kan plaatsvinden. De startup haalde net 500 miljoen dollar op.",
-   "body": "ClickHouse bouwt databasetechnologie voor AI-agents en overweegt een beursgang op zijn vroegst in 2028. Het gaat om een overweging, niet om een genomen besluit.\n\nDe nieuwe financieringsronde, een Series E van 500 miljoen dollar, werd geleid door Growth Equity van Goldman Sachs Alternatives. De waardering komt daarmee op 25 miljard dollar. In januari lag die nog op 15 miljard dollar, toen de startup 400 miljoen dollar ophaalde in een Series D onder leiding van Dragoneer. In ongeveer een jaar tijd steeg de waardering dus flink.\n\nClickHouse levert een database en andere data-infrastructuur voor AI-agents. Het bedrijf biedt ook een beheerde Postgres-databaseservice, plus diensten voor observability en beveiliging. Volgens het bedrijf kan het systeem petabytes aan data opslaan. Gebruikers kunnen miljarden rijen per seconde doorzoeken en krijgen binnen milliseconden antwoord, ook als veel AI-agents tegelijk de database bevragen. Dat kan volgens ClickHouse tegen een fractie van de kosten van oudere databases en big-datasystemen.\n\nNa de financieringsronde van januari nam ClickHouse Langfuse over, een open-source platform waarmee je de prestaties van AI-agents volgt, bewaakt en beoordeelt.\n\nIn mei meldde ClickHouse een jaarlijks terugkerende omzet van 250 miljoen dollar en 4.000 klanten. Inmiddels zijn dat er volgens het bedrijf meer dan 5.000. Daaronder zitten grote namen als Cisco, Lovable, Meta, Ramp, Sierra, Tesla en Visa.",
-   "published_at": "2026-12-14T16:45:06+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132517248673689611"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2132557505649618963"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15021.webp",
-    "credit": "TechCrunch",
-    "credit_url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/?utm_medium=organic_social&utm_source=TWITTER",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-14T19:34:54.114018+00:00"
   }
  ]
 }
