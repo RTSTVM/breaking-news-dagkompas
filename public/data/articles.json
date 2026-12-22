@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:34:02.782180+00:00",
+ "generated": "2026-12-22T09:39:26.180034+00:00",
  "articles": [
   {
    "id": "c20474",
@@ -25,7 +25,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_3_093548.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_3_093548.jpg",
+    "duration_s": 34
+   },
    "version": 2,
    "written_at": "2026-12-22T09:28:58.032373+00:00"
   },
@@ -116,6 +120,62 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T08:21:08.135572+00:00"
+  },
+  {
+   "id": "c20432",
+   "headline": "Baby gewond door te heet badwater bij kinderdagverblijf in Benningbroek",
+   "rubriek": "Binnenland",
+   "lead": "Een baby is gewond geraakt door te heet badwater bij een kinderdagverblijf in Benningbroek. Het kind liep meerdere verwondingen op. De opvang spreekt van een menselijke fout.",
+   "body": "Het incident gebeurde op 16 december, maar werd pas nu bekend. De opvang bevestigt het voorval na berichtgeving van het Noordhollands Dagblad. De baby liep meerdere verwondingen op.\n\nDe opvang heeft maatregelen genomen om herhaling te voorkomen. Ook zijn de veiligheidsvoorschriften opnieuw bekeken.\n\nDirectrice Anne Kruijt zegt dat nog niet duidelijk is hoe het kon misgaan. \"Wij begrijpen niet hoe dit heeft kunnen gebeuren. Wij zijn hierdoor al de hele week van slag.\" Volgens haar is er in elk geval sprake van een menselijke fout: de betrokken medewerker heeft de veiligheidsvoorschriften niet gevolgd. Over de rest van het personeel zegt ze: \"De rest van het personeel heeft in mijn ogen goed gehandeld.\"\n\nEr lopen interne en externe onderzoeken. De medewerker die de baby in het te hete bad legde, staat voorlopig op non-actief.\n\nDe opvang heeft nog geen contact gehad met de ouders van de baby. Dat komt volgens Kruijt doordat \"alle aandacht naar hun kind moet gaan\".",
+   "published_at": "2026-12-22T07:55:06+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135282969673654684"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135307370880180483"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/6849411/pexels-photo-6849411.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "RDNE Stock project",
+    "credit_url": "https://www.pexels.com/@rdne",
+    "pexels_id": 6849411,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T09:39:14.860455+00:00"
+  },
+  {
+   "id": "c20419",
+   "headline": "SAP neemt AI-planningsbedrijf Pigment over om achterstand in AI in te lopen",
+   "rubriek": "Tech",
+   "lead": "SAP voert exclusieve gesprekken om het Franse planningsbedrijf Pigment over te nemen. Het Duitse softwarebedrijf wil met de deal een grotere rol spelen in kunstmatige intelligentie.",
+   "body": "Pigment maakt software voor bedrijfsplanning. Financiële teams krijgen een AI-agent die snel antwoorden en dashboards levert om bedrijfsdata te analyseren. De software koppelt aan de boekhoud-, verkoop- en hr-systemen van klanten. Ook populaire chatbots zoals Claude van Anthropic en ChatGPT van OpenAI kunnen de informatie opvragen.\n\nDe voorwaarden zijn in de verklaring van dinsdag niet genoemd. Volgens een anonieme ingewijde die niet openlijk over de zaak mocht praten, bedraagt de koopprijs 3 miljard dollar. Dat zou de duurste overname van SAP zijn sinds de aankoop van Qualtrics voor 8 miljard dollar in 2019. SAP en Pigment wilden niet reageren.\n\nSAP heeft tientallen miljarden dollars uitgegeven aan de opbouw van zijn cloudaanbod. Het aandeel daalde dit jaar ongeveer 9 procent, na een daling van 12 procent in 2025. Dat past in een bredere uitverkoop van traditionele softwarebedrijven. Beleggers vrezen dat AI veel van hun waarde overneemt.\n\nPigment haalde in oktober 250 miljoen dollar op, tegen een waardering van 2,3 miljard dollar. Nvidia zegde toe te investeren. Het bedrijf zei toen meer dan 100 miljoen dollar aan jaarlijkse omzet te draaien. Klanten zijn onder meer Anthropic, Uber en Unilever.\n\nÉléonore Crespo en Romain Niccoli richtten het Parijse bedrijf in 2019 op. Ze leiden het samen als co-CEO en blijven dat na de overname doen. SAP wil zijn eigen planningsproducten integreren met die van Pigment.\n\nSAP-topman Christian Klein zei in oktober tegen analisten dat de 400 miljoen gebruikers van het bedrijf de assistent Joule Work kunnen gebruiken. Hoeveel van hen dat echt doen, zei hij niet. SAP kondigde Joule in 2023 aan. Na de eerste versie erkende het management dat de software beter moest. Analisten van JPMorgan Chase schreven vorige maand dat SAP steeds positiever is over de nieuwste versie en dat hun checks bij klanten en partners wijzen op een verbeterd AI-product. Ze verhoogden toen hun advies voor het aandeel naar het equivalent van kopen.\n\nDe overname moet in de eerste helft van 2027 rondkomen.",
+   "published_at": "2026-12-22T07:42:23+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135279770388599127"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135306897699844308"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20419.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html?taid=6b2a29dfbf10a80001e93b6f&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T09:39:26.172398+00:00"
   },
   {
    "id": "c20405",
@@ -17402,62 +17462,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T18:00:47.438911+00:00"
-  },
-  {
-   "id": "c16021",
-   "headline": "Startup Halter met AI-halsbanden voor koeien verdubbelt waardering tot 5,3 miljard dollar",
-   "rubriek": "Tech",
-   "lead": "Halter, een Nieuw-Zeelandse startup die slimme halsbanden voor koeien maakt, heeft 255 miljoen dollar opgehaald. De waardering van het bedrijf komt daarmee uit op 5,3 miljard dollar, meer dan het dubbele van negen maanden eerder.",
-   "body": "De nieuwe Series F-ronde staat onder leiding van Blackbird, een eerdere investeerder. Nieuwe geldschieters zijn Iconiq en DST Global. Ook Skip Capital, Bond, Founders Fund en Icehouse Ventures doen mee.\n\nDe waardering steeg razendsnel. In juni vorig jaar leidde Bond een ronde van 100 miljoen dollar, toen was Halter 1 miljard dollar waard. In maart volgde een Series E van 220 miljoen dollar onder leiding van Founders Fund, tegen een waardering van 2 miljard dollar. Dat investeerders nu zo gretig inschrijven, is opvallend: de investeringen in agrifoodtech lagen dit voorjaar naar verluidt ruim 70 procent onder het niveau van 2021.\n\nDe verkoopcijfers zijn stevig. Halter zegt 2,5 miljoen halsbanden te hebben verkocht, tegen 1 miljoen in januari. Daarvan gingen er meer dan 700.000 naar de Verenigde Staten. Alleen al in het laatste kwartaal produceerde het bedrijf een miljoen halsbanden.\n\nHet systeem werkt op zonne-energie en combineert de halsband met een app. Boeren stellen daarmee virtuele hekken in, volgen elk dier de klok rond en verplaatsen hun kudde zonder zelf in beweging te komen. De koeien leren reageren op geluids- en trilsignalen. Volgens oprichter en CEO Craig Piggott begrijpen de meeste dieren het na drie keer. De halsband houdt ook de gezondheid en vruchtbaarheidscycli bij en geeft een seintje als een dier mogelijk ziek is.\n\nDe nieuwste halsbanden, uitgerold sinds eind april, maken via Starlink direct verbinding met satellieten. Torens zijn dan niet meer nodig. Klanten met oudere halsbanden blijven wel op die torens leunen. Iconiq noemt de satellietversie in een blogpost een manier om sneller en goedkoper uit te rollen, ook op afgelegen of gepachte grond.\n\nHalter verkoopt de halsbanden niet, maar werkt met een abonnement per dier. Dat begint op ongeveer 5,33 dollar per koe per maand in Nieuw-Zeeland en 8 dollar in de VS. Kapotte halsbanden worden vervangen. Het bedrijf zegt dat de productiviteit van het land met wel 20 procent kan stijgen, doordat vee efficiënter graast. Piggott zegt dat klanten soms de opbrengst van hun land zien verdubbelen.\n\nHalter maakt zijn omzet niet bekend. TechCrunch rekent op basis van de verkochte aantallen en de startprijzen uit op een jaarlijks terugkerende omzet van circa 180 miljoen dollar.\n\nIconiq wijst ook op Latijns-Amerika, met meer dan 440 miljoen stuks vee, ruim drie keer zoveel als in de markten waar Halter al actief is. Dit jaar zette het bedrijf daar de eerste halsbanden in. Verder voegt Halter software toe aan de duurdere abonnementen: Beef Pro voor vleesveehouders en Mav, een AI-assistent voor Nieuw-Zeelandse melkveehouders.",
-   "published_at": "2026-12-15T16:20:07+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132873347910295762"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2132996406646317170"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16021.jpg",
-    "credit": "TechCrunch",
-    "credit_url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/?utm_medium=organic_social&utm_source=TWITTER",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T00:41:14.586137+00:00"
-  },
-  {
-   "id": "c16015",
-   "headline": "Trump houdt G20-festiviteiten in eigen vastgoed; kritiek op belangenverstrengeling",
-   "rubriek": "Buitenland",
-   "lead": "Donald Trump hield de G20-top in Florida op twee van zijn eigen locaties. Critici verwijten hem dat hij zijn zakelijke belangen en het presidentschap door elkaar haalt. Trump ontkent elke corruptie.",
-   "body": "De top vond plaats in Trumps golfresort Doral bij Miami. Op maandagavond nodigde de president de G20-leiders bovendien uit voor een diner in zijn woning Mar-a-Lago in Palm Beach. Daarvoor moesten de gasten ruim een uur langs de kust rijden. De Floridase autoriteiten sloten daarvoor een van de drukste snelwegen van de staat af.\n\nTijdens de slotpersconferentie in Doral kreeg Trump een vraag van CNN-journaliste Kaitlan Collins. Zij wees erop dat 90 procent van de kiezers bij de tussentijdse verkiezingen van vorige maand corruptie een belangrijke factor noemde. Ook wees ze erop dat wereldleiders moesten betalen voor een verblijf in zijn resort. Trump onderbrak haar. \"Er is geen corruptie van mijn kant. Ik ben geen corrupt persoon. Jij bent een corrupt persoon\", zei hij. Ook zei hij dat hij zelfs zijn salaris niet aanneemt.\n\nDe financiële voordelen noemde Trump \"peanuts\". Tegelijk zei hij dat hij er geen geld aan hoeft te verdienen. Volgens hem was Doral simpelweg de beste locatie: er is in het land geen vergelijkbare plek. Zijn collega's zouden hebben gezegd dat dit de mooiste plek is waar ze ooit verbleven.\n\nCritici spreken van het gebruik van overheidsmacht om de eigen zakken te vullen. Het resort verkocht onder meer water van het merk Trump voor 3 dollar per fles aan journalisten en andere aanwezigen. Trumps vermogen is tijdens zijn tweede termijn sterk gestegen, vooral door cryptoprojecten. Eerder dit jaar schatten berichten zijn vermogen op ongeveer 6,5 miljard dollar. De kritiek was niet voldoende om de plannen te schrappen. In 2019 liet hij een andere top in Doral wel vallen.\n\nOp het diner in Mar-a-Lago zei Trump dat hij veel van de aanwezige leiders al tien jaar kent en dat ze over het algemeen geweldige mensen zijn. \"Een paar van hen mag ik niet, ik moet eerlijk zijn. Een paar respecteer ik zelfs niet in het minst\", zei hij lachend. Namen noemde hij niet. Wel zei hij tegen de Duitse bondskanselier Friedrich Merz dat diens toespraak de sterkste was en dat hij iemand flink had aangepakt.\n\nMerz had eerder aan de Russische minister van Buitenlandse Zaken Sergej Lavrov gevraagd hoeveel Russische soldaten hij nog wil opofferen voor deze oorlog. Lavrov was in plaats van Poetin naar de top gekomen. Russische foto's toonden hem in Mar-a-Lago in gesprek met vicepresident JD Vance, minister van Buitenlandse Zaken Marco Rubio en Elon Musk. Poetin sprak de top maandag via een videoverbinding toe, terwijl Trump de Oekraïense president niet uitnodigde.\n\nOp de tweede dag stond de snelle ontwikkeling van AI op de agenda. Trump zei nieuwe regels voor AI alleen te steunen als China vergelijkbare stappen zet. Dat wilde hij dinsdagavond bespreken tijdens zijn diner met de Chinese leider Xi Jinping.",
-   "published_at": "2026-12-15T16:16:35+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2132872457115812065"
-    },
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2132997971457511465"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16015.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/12/15/a-few-of-them-i-dont-respect-even-in-the-slightest-trump-says-of-g20-leaders",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T00:46:38.391139+00:00"
   }
  ]
 }

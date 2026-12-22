@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-22T09:29:45.319316+00:00",
+ "generated": "2026-12-22T09:35:53.821527+00:00",
  "videos": [
+  {
+   "date": "2026-12-22",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c20474",
+   "headline_nl": "Oekraïne zet voor het eerst eigen ballistische raket FP-7 in tegen Russisch militair doel",
+   "rubriek": "Buitenland",
+   "duration_s": 34,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_3_093548.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_3_093548.jpg",
+   "produced_at": "2026-12-22T09:35:53.821426+00:00"
+  },
   {
    "date": "2026-12-22",
    "position": 2,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_5_132908.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_5_132908.jpg",
    "produced_at": "2026-12-11T13:29:18.171717+00:00"
-  },
-  {
-   "date": "2026-12-11",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c13050",
-   "headline_nl": "EU keurt bijna 3 miljard euro voor Oekraïne goed na hervormingen",
-   "rubriek": "Buitenland",
-   "duration_s": 36,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_4_130841.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_4_130841.jpg",
-   "produced_at": "2026-12-11T13:08:49.568015+00:00"
   }
  ],
  "show": {

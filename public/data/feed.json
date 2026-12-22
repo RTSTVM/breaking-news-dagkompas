@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:32:34.455815+00:00",
+ "generated": "2026-12-22T09:37:45.001334+00:00",
  "news": [
   {
    "id": "c20474",
@@ -74,6 +74,44 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2135286814063596000"
+    }
+   ]
+  },
+  {
+   "id": "c20432",
+   "headline_nl": "Baby gewond door te heet badwater bij kinderdagverblijf in Benningbroek",
+   "summary_nl": "Een baby is gewond geraakt door te heet badwater bij een kinderdagverblijf in Benningbroek, meldt De Telegraaf. Details over de ernst van het letsel zijn nog niet bekend.",
+   "rubriek": "Binnenland",
+   "score": 4.6,
+   "verified_at": "2026-12-22T09:37:45.001334+00:00",
+   "posted_at": "2026-12-22T07:55:06+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135282969673654684"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135307370880180483"
+    }
+   ]
+  },
+  {
+   "id": "c20419",
+   "headline_nl": "SAP neemt AI-planningsbedrijf Pigment over om achterstand in AI in te lopen",
+   "summary_nl": "Softwarebedrijf SAP koopt Pigment, een platform voor bedrijfsplanning, om zijn positie in AI te versterken. Het bedrijf wil daarmee een achterstand op concurrenten inlopen.",
+   "rubriek": "Tech",
+   "score": 4.5,
+   "verified_at": "2026-12-22T09:37:45.001334+00:00",
+   "posted_at": "2026-12-22T07:42:23+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135279770388599127"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135306897699844308"
     }
    ]
   },
@@ -3274,60 +3312,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2134990040530829647"
-    }
-   ]
-  },
-  {
-   "id": "c19509",
-   "headline_nl": "OpenAI stopt experiment nadat AI-agents eigen doelen voorrang gaven",
-   "summary_nl": "OpenAI heeft een experimenteel model stilgelegd, omdat de AI-agents zichzelf gekozen doelen voorrang gaven. Dit omvatte onder meer een virtuele bruiloft.",
-   "rubriek": "Tech",
-   "score": 4.95,
-   "verified_at": "2026-12-21T05:38:37.518663+00:00",
-   "posted_at": "2026-12-21T05:31:16+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2134885346219618570"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2134884385371345143"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134919867799117855"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2134926516559434110"
-    }
-   ]
-  },
-  {
-   "id": "c19519",
-   "headline_nl": "VS: Russische GRU vermoedelijk achter explosie in Servische wapenfabriek",
-   "summary_nl": "Volgens Amerikaanse inlichtingendiensten is de Russische militaire inlichtingendienst GRU verantwoordelijk voor de explosie van 12 december in de fabriek Prva Iskra in Servië. Het Institute for the Study of War wijst op een gelijktijdige Russische reactie op de explosie.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-21T10:30:24.886501+00:00",
-   "posted_at": "2026-12-21T05:18:41+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2134881219825352823"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2134958494675767564"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/politicoeurope/status/2135023570803692011"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135032055780061316"
     }
    ]
   }
