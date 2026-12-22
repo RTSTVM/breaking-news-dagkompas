@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:56:10.905719+00:00",
+ "generated": "2026-12-22T09:01:18.182578+00:00",
  "news": [
   {
    "id": "c20437",
@@ -55,6 +55,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135270179034615970"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135299110756336063"
     }
    ]
   },
@@ -74,6 +78,29 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2135288460110176363"
+    }
+   ]
+  },
+  {
+   "id": "c20386",
+   "headline_nl": "Iran valt militaire basis in Koeweit aan",
+   "summary_nl": "Iran heeft een militaire basis in Koeweit aangevallen, meldt De Telegraaf in een liveblog. Het verloop en de gevolgen van de aanval zijn nog niet duidelijk.",
+   "rubriek": "Buitenland",
+   "score": 8.25,
+   "verified_at": "2026-12-22T09:01:18.182578+00:00",
+   "posted_at": "2026-12-22T06:17:20+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135258367027257368"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135292867023184061"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135298892287611017"
     }
    ]
   },
@@ -3309,25 +3336,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2134989795327693109"
-    }
-   ]
-  },
-  {
-   "id": "c19453",
-   "headline_nl": "Explosies in Servische springstoftfabriek: 16 doden, Russische link onderzocht",
-   "summary_nl": "Bij een reeks explosies in Servië vielen 16 doden en meer dan 1.700 gewonden. Volgens Amerikaanse inlichtingen en Bloomberg stond de fabriek op een Russische lijst met mogelijke doelwitten.",
-   "rubriek": "Buitenland",
-   "score": 6.1,
-   "verified_at": "2026-12-20T15:49:02.213832+00:00",
-   "posted_at": "2026-12-20T11:24:04+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2134635498605809966"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134610782394400897"
     }
    ]
   }
