@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:46:47.999071+00:00",
+ "generated": "2026-12-22T00:52:00.035652+00:00",
  "news": [
   {
    "id": "c20257",
@@ -361,6 +361,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135131545782378697"
+    }
+   ]
+  },
+  {
+   "id": "c20111",
+   "headline_nl": "Filmrechten op Titanique-musical verkocht aan Universal, Bleecker Street en LD",
+   "summary_nl": "Universal, Bleecker Street en LD Entertainment hebben de filmrechten verworven op de musical Titanique, met muziek van Celine Dion. Melissa Barrera speelt de hoofdrol in de voorgenomen verfilming.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-22T00:52:00.035652+00:00",
+   "posted_at": "2026-12-21T18:52:41+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2135086067435106682"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/screendaily/status/2135175373919068660"
     }
    ]
   },
@@ -817,6 +836,29 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/techcrunch/status/2135068561315934549"
+    }
+   ]
+  },
+  {
+   "id": "c19984",
+   "headline_nl": "Sony laat overnamebod op lensmaker Tamron varen",
+   "summary_nl": "Sony trekt zijn bod op lensfabrikant Tamron in, als onderdeel van een strategische herbezinning, meldt Nikkei Asia. Het bedrijf past daarmee zijn plannen aan.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-22T00:52:00.035652+00:00",
+   "posted_at": "2026-12-21T15:45:34+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135038977589551399"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135175833404809387"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135175501811425396"
     }
    ]
   },
