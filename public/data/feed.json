@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T14:20:57.292412+00:00",
+ "generated": "2026-12-22T14:26:12.467890+00:00",
  "news": [
+  {
+   "id": "c20714",
+   "headline_nl": "Shell verkoopt belang in zonne-ontwikkelaar Silicon Ranch aan fondsen van Apollo",
+   "summary_nl": "Shell heeft ingestemd zijn belang in de Amerikaanse zonne-energieontwikkelaar Silicon Ranch te verkopen aan fondsen die worden beheerd door Apollo. De deal is naar schatting 1,5 miljard dollar waard.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-22T14:26:12.467890+00:00",
+   "posted_at": "2026-12-22T14:15:06+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135378601226764382"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135380123016720595"
+    }
+   ]
+  },
   {
    "id": "c20670",
    "headline_nl": "Live: WK darts, Zonneveld en Noppert in actie",
@@ -3297,29 +3316,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2135051430960443395"
-    }
-   ]
-  },
-  {
-   "id": "c19677",
-   "headline_nl": "Migranten zwemmen redders tegemoet na 75 dagen gevangenschap op eiland",
-   "summary_nl": "Een groep migranten is na 75 dagen gevangenschap op een eiland door redders opgehaald, die hen tegemoet zwommen. Een video van het moment is door NU.nl gepubliceerd.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-21T09:53:45.292589+00:00",
-   "posted_at": "2026-12-21T09:16:37+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2134941095083610278"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2134948746857193849"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2134951058820710633"
     }
    ]
   }
