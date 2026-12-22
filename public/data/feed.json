@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:30:27.618536+00:00",
+ "generated": "2026-12-22T08:35:33.461051+00:00",
  "news": [
   {
    "id": "c20437",
@@ -177,6 +177,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135283056244076872"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135292471185662428"
     }
    ]
   },
@@ -1107,6 +1111,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2135136366421848444"
+    }
+   ]
+  },
+  {
+   "id": "c20018",
+   "headline_nl": "Drone-aanval op auto op snelweg Bagdad-Basra: vier doden, onder wie twee Iraniërs",
+   "summary_nl": "Bij een explosie in een auto op de snelweg tussen Bagdad en Basra in Irak zijn vier mensen om het leven gekomen. Volgens berichten onder de doden zijn twee Iraniërs; de auto was eerder al doelwit van een drone-aanval op een Iraakse milicieleider.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-22T08:35:33.461051+00:00",
+   "posted_at": "2026-12-21T16:35:03+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135099266871747014"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135292297860481327"
     }
    ]
   },
@@ -3305,29 +3328,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2134610782394400897"
-    }
-   ]
-  },
-  {
-   "id": "c19465",
-   "headline_nl": "Burnham wil mogelijk schikken over Lords-hervorming; spanning met koning",
-   "summary_nl": "Premier Andy Burnham sluit niet uit dat hij kritiek op zijn plannen om het Hogerhuis te hervormen ter harte neemt. Hij laat ook weten dat ongeautoriseerde briefings tegen koning Charles moeten stoppen.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-20T15:49:02.213832+00:00",
-   "posted_at": "2026-12-20T09:08:30+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134640222935630012"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2134597466552951275"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2134576666538082635"
     }
    ]
   }
