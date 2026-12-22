@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T15:51:07.841057+00:00",
+ "generated": "2026-12-22T15:56:28.051842+00:00",
  "news": [
   {
    "id": "c20768",
@@ -17,6 +17,14 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135400601815019641"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/bbcsport/status/2135401640815644884"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2135403384056525026"
     }
    ]
   },
@@ -36,6 +44,33 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135400288873783510"
+    }
+   ]
+  },
+  {
+   "id": "c20752",
+   "headline_nl": "Jenning de Boo maakt rentree bij NK sprint en start project wereldrecord",
+   "summary_nl": "Schaatser Jenning de Boo keert terug bij het NK sprint. Hij laat weten dat het project om een wereldrecord te verbeteren is gestart.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-22T15:56:28.051842+00:00",
+   "posted_at": "2026-12-22T15:02:00+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2135390403058966968"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135391282738454648"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135392539918119186"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2135403102006055176"
     }
    ]
   },
@@ -3321,25 +3356,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/fabrizioromano/status/2134991738418737163"
-    }
-   ]
-  },
-  {
-   "id": "c19729",
-   "headline_nl": "Aptos-governance keurt quantumbestendige handtekeningen goed",
-   "summary_nl": "De governance van het Aptos-blockchainnetwerk heeft met unanieme stemmen ingestemd met quantumbestendige handtekeningen voor het mainnet. Gebruikers kunnen overstappen zonder hun walletadres of tegoed te verplaatsen.",
-   "rubriek": "Tech",
-   "score": 5.0,
-   "verified_at": "2026-12-21T11:06:45.509749+00:00",
-   "posted_at": "2026-12-21T10:23:31+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/coindesk/status/2134957930982359335"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2134967116533305795"
     }
    ]
   }
