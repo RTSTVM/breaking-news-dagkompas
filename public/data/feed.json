@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:11:48.856225+00:00",
+ "generated": "2026-12-22T11:17:12.027520+00:00",
  "news": [
   {
    "id": "c20529",
@@ -36,6 +36,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135327379769757967"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135332555993870668"
     }
    ]
   },
@@ -265,6 +269,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135306897699844308"
+    }
+   ]
+  },
+  {
+   "id": "c20416",
+   "headline_nl": "Israël ontruimt illegale nederzetting in Westelijke Jordaanoever, acht verdachten aangehouden",
+   "summary_nl": "Israëlische autoriteiten hebben 's nachts een illegale kolonistenpost in Gebied A van de Westelijke Jordaanoever ontruimd. Acht verdachten zijn aangehouden en voertuigen en apparatuur in beslag genomen.",
+   "rubriek": "Buitenland",
+   "score": 5.0,
+   "verified_at": "2026-12-22T11:17:12.027520+00:00",
+   "posted_at": "2026-12-22T07:31:57+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2135277146008379688"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135333292308082839"
     }
    ]
   },
@@ -3285,29 +3308,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2134942808339304857"
-    }
-   ]
-  },
-  {
-   "id": "c19596",
-   "headline_nl": "Wattimena krijgt woordenwisseling met jongetje tijdens WK darts",
-   "summary_nl": "Darter Jermaine Wattimena kreeg op het WK darts een woordenwisseling met een schreeuwend jongetje in het publiek, nadat hij was uitgejoeld. De ruzie ging over een gemiste worp en werd breed opgepikt.",
-   "rubriek": "Sport",
-   "score": 4.35,
-   "verified_at": "2026-12-21T07:27:50.873783+00:00",
-   "posted_at": "2026-12-21T07:19:44+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2134911682082218403"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2134911684321894890"
-    },
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/bbcsport/status/2134979381215015299"
     }
    ]
   }

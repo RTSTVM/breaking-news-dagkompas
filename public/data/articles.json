@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:17:14.150821+00:00",
+ "generated": "2026-12-22T11:22:23.741792+00:00",
  "articles": [
   {
    "id": "c20529",
@@ -372,6 +372,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T09:39:26.172398+00:00"
+  },
+  {
+   "id": "c20416",
+   "headline": "Israël ontruimt illegale nederzetting in Westelijke Jordaanoever, acht verdachten aangehouden",
+   "rubriek": "Buitenland",
+   "lead": "Israëlische autoriteiten hebben in de nacht een illegale kolonistenpost in Gebied A van de Westelijke Jordaanoever ontruimd. Acht verdachten zijn aangehouden.",
+   "body": "Bij de actie namen de autoriteiten ook voertuigen en apparatuur in beslag. De operatie vond plaats in de nacht van maandag op dinsdag.\n\nDe leiding lag bij het zogeheten interagency headquarters, een gezamenlijk orgaan van onder meer de Israëlische politie en de Shin Bet.\n\nGebied A is het deel van de Westelijke Jordaanoever dat onder Palestijns bestuur valt. Volgens Haaretz sloopte Israël de illegale nederzetting in dat gebied.",
+   "published_at": "2026-12-22T07:31:57+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2135277146008379688"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135333292308082839"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/4267620/pexels-photo-4267620.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "112 Uttar Pradesh",
+    "credit_url": "https://www.pexels.com/@112-uttar-pradesh-2709195",
+    "pexels_id": 4267620,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T11:22:23.733906+00:00"
   },
   {
    "id": "c20405",
@@ -17426,34 +17454,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T18:26:32.609560+00:00"
-  },
-  {
-   "id": "c16128",
-   "headline": "Kredietzorgen rond techreuzen verminderen na kwartaalcijfers Oracle",
-   "rubriek": "Economie",
-   "lead": "De zorgen over de schulden van grote techbedrijven zijn afgenomen. Na het kwartaalrapport van Oracle daalden de graadmeters voor kredietangst, die de risico's op de leningmarkt van deze bedrijven meten.",
-   "body": "De graadmeters voor kredietrisico bij de techreuzen die recordbedragen lenen voor AI, kalmeerden dinsdag. Aanleiding was het kwartaalrapport van Oracle. Dat nam een deel van de angst weg dat de enorme uitgavenrondes zich niet zullen terugverdienen.\n\nBeleggers twijfelden de afgelopen tijd of de miljardeninvesteringen in kunstmatige intelligentie uiteindelijk winst opleveren. Die twijfel leidde tot onrust over de leningen waarmee de bedrijven die plannen financieren.\n\nDe twijfels rond Oracle zelf zeggen volgens CNBC iets over de onzekerheid in de hele AI-handel. Het bedrijf geldt daarmee als graadmeter voor het sentiment rond de sector.",
-   "published_at": "2026-12-15T18:10:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2132901039913234699"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2132909082109526242"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16128.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html?taid=6b2189ff53b0d300019a325b&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T18:52:58.793507+00:00"
   }
  ]
 }
