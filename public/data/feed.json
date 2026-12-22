@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:01:09.753203+00:00",
+ "generated": "2026-12-22T21:06:14.638012+00:00",
  "news": [
   {
    "id": "c20978",
@@ -44,6 +44,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135470750471459180"
+    }
+   ]
+  },
+  {
+   "id": "c20953",
+   "headline_nl": "Taylor Sheridan weigert naar eigen premières in Los Angeles te gaan",
+   "summary_nl": "Filmmaker Taylor Sheridan wil niet aanwezig zijn bij zijn premières in Los Angeles vanwege de 'corrumperende' aard van de stad. Het bericht is afkomstig van The Hollywood Reporter.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-22T21:06:14.638012+00:00",
+   "posted_at": "2026-12-22T19:17:24+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2135454675357028676"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2135479931241164872"
     }
    ]
   },
@@ -1617,6 +1636,10 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2135300956182941798"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135480496477897008"
     }
    ]
   },
@@ -3361,25 +3384,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135177330389811218"
-    }
-   ]
-  },
-  {
-   "id": "c19867",
-   "headline_nl": "Aandeel Anthropic zakt fors bij eerste handelsdag in Nasdaq-100",
-   "summary_nl": "Het aandeel van AI-bedrijf Anthropic daalde maandag sterk tijdens de eerste handelssessie als lid van de Nasdaq-100-index. Het bedrijf werd eerder dit jaar aan de index toegevoegd.",
-   "rubriek": "Economie",
-   "score": 3.8,
-   "verified_at": "2026-12-21T15:39:51.757682+00:00",
-   "posted_at": "2026-12-21T13:39:48+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135007327895916760"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135036585888407722"
     }
    ]
   }
