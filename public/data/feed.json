@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:09:07.668902+00:00",
+ "generated": "2026-12-22T10:14:22.114176+00:00",
  "news": [
   {
    "id": "c20474",
@@ -40,6 +40,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135309866780545157"
+    }
+   ]
+  },
+  {
+   "id": "c20460",
+   "headline_nl": "Veertig katten uit vervuilde woning in Eindhoven gehaald",
+   "summary_nl": "In Eindhoven zijn veertig katten uit een zeer vervuilde woning gehaald. Het gaat om een lokale gebeurtenis met beperkte landelijke impact.",
+   "rubriek": "Binnenland",
+   "score": 4.25,
+   "verified_at": "2026-12-22T10:14:22.114176+00:00",
+   "posted_at": "2026-12-22T08:58:25+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135298906648912316"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135316151617950148"
     }
    ]
   },
@@ -3293,25 +3312,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2134964458019831899"
-    }
-   ]
-  },
-  {
-   "id": "c19561",
-   "headline_nl": "Nederlander omgekomen bij aanrijding met spookrijder in Duitsland",
-   "summary_nl": "Een Nederlander is om het leven gekomen na een aanrijding met een spookrijder in Duitsland. Verdere details over de toedracht zijn nog niet bekend.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-21T11:06:45.509749+00:00",
-   "posted_at": "2026-12-21T06:23:31+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2134897533780402484"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2134966770058281192"
     }
    ]
   }

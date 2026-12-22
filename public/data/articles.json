@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:10:10.869788+00:00",
+ "generated": "2026-12-22T10:15:23.022864+00:00",
  "articles": [
   {
    "id": "c20474",
@@ -60,6 +60,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T09:18:21.970227+00:00"
+  },
+  {
+   "id": "c20460",
+   "headline": "Veertig katten uit vervuilde woning in Eindhoven gehaald",
+   "rubriek": "Binnenland",
+   "lead": "In Eindhoven zijn veertig katten uit een zwaar vervuilde woning gehaald. De Landelijke Inspectiedienst Dierenwelzijn greep in samen met de politie, nadat de bewoonster al vaker was gewaarschuwd.",
+   "body": "De dieren zaten in hun eigen ontlasting. Volgens de inspectie hing er in het huis een schadelijke ammoniaklucht. De inspectie heeft beelden van de woning en de katten op YouTube gezet. Daarop is te zien dat de vloer erg vervuild is.\n\nDe vrouw die de katten hield, was het afgelopen halfjaar al meerdere keren gewaarschuwd, zowel door de politie als door de inspectie. Na de zoveelste controle waren zwaardere maatregelen nodig, zegt een woordvoerder van de Landelijke Inspectiedienst Dierenwelzijn (LID).\n\nDe LID is een onafhankelijke stichting die werkt in opdracht van het ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur. Samen met de politie bracht de dienst de katten naar een geheime opvangplek.\n\nDe bewoonster krijgt een proces-verbaal.",
+   "published_at": "2026-12-22T08:58:25+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135298906648912316"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135316151617950148"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20460.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/binnenland/6420682/40-katten-uit-vervuilde-woning-in-eindhoven-gehaald-volledig-onder-de-stront.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T10:15:23.013118+00:00"
   },
   {
    "id": "c20459",
@@ -17434,34 +17462,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T00:41:01.058112+00:00"
-  },
-  {
-   "id": "c16029",
-   "headline": "Koning opent nieuwe trainingsfaciliteit van KLM",
-   "rubriek": "Binnenland",
-   "lead": "Koning Willem-Alexander heeft een nieuwe trainingsfaciliteit van KLM geopend. In de simulator vloog hij zelf een rondje als piloot. Straks gaat hij er ook oefenen.",
-   "body": "De koning opende de nieuwe trainingsfaciliteit van de luchtvaartmaatschappij. Daar kunnen piloten oefenen in een simulator.\n\nWillem-Alexander bleef niet bij het openen alleen. Hij nam zelf plaats in de simulator en vloog een rondje als piloot. Daarvan is een video gemaakt.\n\nDe koning gaat in de nieuwe faciliteit straks ook zelf trainen. Over zijn ervaring in de simulator zei hij: \"Ik ben al zes keer geland.\"",
-   "published_at": "2026-12-15T16:28:58+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2132875573923832028"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2132889419644273108"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16029.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/333242/video/koning-vliegt-zelf-rondje-als-piloot-in-nieuwe-simulator-klm.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T17:38:31.339744+00:00"
   }
  ]
 }
