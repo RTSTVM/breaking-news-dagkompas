@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:10:39.225248+00:00",
+ "generated": "2026-12-22T17:15:56.666387+00:00",
  "news": [
   {
    "id": "c20824",
@@ -159,6 +159,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135411539729403992"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135422881525813647"
     }
    ]
   },
@@ -316,6 +320,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2135385594914115918"
+    }
+   ]
+  },
+  {
+   "id": "c20673",
+   "headline_nl": "Leandro Paredes verkozen tot Sportman van het Jaar in Argentinië",
+   "summary_nl": "Leandro Paredes is tijdens de Olimpia Awards verkozen tot Sportman van het Jaar 2026 in Argentinië. Dat is opvallend, omdat hij een half jaar geleden nog een schorsing van tien wedstrijden kreeg.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-22T17:15:56.666387+00:00",
+   "posted_at": "2026-12-22T13:30:29+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2135367371590156683"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2135422572045140182"
     }
    ]
   },
@@ -3337,25 +3360,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2134987757499924812"
-    }
-   ]
-  },
-  {
-   "id": "c19765",
-   "headline_nl": "Wout van Aert schrijft Wereldbeker Namen in zijn veldritkalender",
-   "summary_nl": "Wout van Aert rijdt dit seizoen ook de veldrit in Namen uit de Wereldbeker. Hij koos voor de cross zonder Mathieu van der Poel en met Sven Nys.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-21T11:22:28.035404+00:00",
-   "posted_at": "2026-12-21T11:13:16+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/wielerflits/status/2134971028719783984"
-    },
-    {
-     "name": "Sporza",
-     "url": "https://x.com/sporza/status/2134970451021476157"
     }
    ]
   }
