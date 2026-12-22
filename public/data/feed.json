@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T16:12:34.852108+00:00",
+ "generated": "2026-12-22T16:17:54.143128+00:00",
  "news": [
+  {
+   "id": "c20824",
+   "headline_nl": "Jeroen Pauw raakt gewond bij fietsongeluk en is voorlopig niet op tv",
+   "summary_nl": "Presentator Jeroen Pauw is ernstig gewond geraakt bij een fietsongeval. Hij is daardoor voor langere tijd afwezig bij Pauw & De Wit.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-22T16:17:54.143128+00:00",
+   "posted_at": "2026-12-22T16:11:52+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135408573228216475"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135407985190920361"
+    }
+   ]
+  },
   {
    "id": "c20768",
    "headline_nl": "Medisch team Maradona veroordeeld tot 8 tot 10 jaar cel wegens doodslag",
@@ -377,6 +396,10 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2135367034745549096"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135408810348941808"
     }
    ]
   },
@@ -591,6 +614,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135344699426611652"
+    }
+   ]
+  },
+  {
+   "id": "c20491",
+   "headline_nl": "Archeologen vinden duizenden jaren oude sarcofagen in Egypte",
+   "summary_nl": "Archeologen hebben in Egypte een reeks sarcofagen gevonden die duizenden jaren oud zijn. Een video van de vondst is door NU.nl gepubliceerd.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-22T16:17:54.143128+00:00",
+   "posted_at": "2026-12-22T09:41:58+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135309865065046086"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135408812374864033"
     }
    ]
   },
@@ -3310,48 +3352,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135080381011353839"
-    }
-   ]
-  },
-  {
-   "id": "c19734",
-   "headline_nl": "Israël benoemt Meir Cohen tot eerste ambassadeur in Rabat",
-   "summary_nl": "De Israëlische premier Lapid heeft de Marokkaans-geboren Meir Cohen aangesteld als eerste ambassadeur van Israël in Rabat. Het betreft een nieuwe diplomatieke post in Marokko.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-21T12:20:09.766609+00:00",
-   "posted_at": "2026-12-21T10:40:36+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2134962231406182511"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2134986017698410807"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2135118316851097963"
-    }
-   ]
-  },
-  {
-   "id": "c19728",
-   "headline_nl": "Eisenkot spreekt met Egyptische president Sisi over ontwapening Hamas",
-   "summary_nl": "De Israëlische premier Eisenkot heeft contact gehad met de Egyptische president Sisi. Beide landen willen gezamenlijk de ontwapening van Hamas bewerkstelligen.",
-   "rubriek": "Buitenland",
-   "score": 5.95,
-   "verified_at": "2026-12-21T11:48:46.639476+00:00",
-   "posted_at": "2026-12-21T10:24:03+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2134958067447951844"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2134978466445426916"
     }
    ]
   }
