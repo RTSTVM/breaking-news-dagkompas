@@ -1,4 +1,28 @@
 {
  "date": "2026-12-22",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c20278",
+   "headline_nl": "Noord-Korea zet extra stappen om nucleaire positie te versterken, zegt Kim",
+   "summary_nl": "Noord-Koreaanse leider Kim Jong Un zegt dat het land aanvullende stappen heeft gezet om zijn nucleaire positie te intensiveren. Het bericht komt op een moment van toenemende spanningen in de regio.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "chosen_at": "2026-12-22T02:13:50.680106+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2135185033904443660",
+     "posted_at": "2026-12-22T01:25:56+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135196639518208277",
+     "posted_at": "2026-12-22T02:12:03+00:00"
+    }
+   ]
+  }
+ ]
 }
