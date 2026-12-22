@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:52:49.314888+00:00",
+ "generated": "2026-12-22T19:58:07.759156+00:00",
  "news": [
   {
    "id": "c20946",
@@ -599,6 +599,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/adsportwereld/status/2135422572045140182"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135463363110973475"
     }
    ]
   },
@@ -779,6 +783,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2135408810348941808"
+    }
+   ]
+  },
+  {
+   "id": "c20615",
+   "headline_nl": "Quincy V. krijgt 43 dagen cel als eerste maker van bangalijst veroordeeld",
+   "summary_nl": "Quincy V. is veroordeeld tot 43 dagen cel en is daarmee de eerste maker van een bangalijst die daarvoor wordt bestraft. De veroordeling is een precedent voor het strafbaar stellen van dit soort lijsten.",
+   "rubriek": "Binnenland",
+   "score": 3.95,
+   "verified_at": "2026-12-22T19:58:07.759156+00:00",
+   "posted_at": "2026-12-22T12:27:13+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135351453103354154"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135464017791529407"
     }
    ]
   },
@@ -1786,8 +1809,8 @@
   },
   {
    "id": "c20289",
-   "headline_nl": "Democraten beloven verkoop Rode Kruis-hoofdkantoor aan Trump-regering te blokkeren",
-   "summary_nl": "Trump wil het hoofdkantoor van het Amerikaanse Rode Kruis tegen een voordelige prijs verkopen en opnemen in het Witte Huis-complex. Democraten zeggen dat ze die verkoop willen tegenhouden.",
+   "headline_nl": "Trump: Rode Kruis-hoofdkantoor Washington gaat naar zijn bibliotheekstichting",
+   "summary_nl": "Trump zegt dat de federale overheid heeft ingestemd met de verkoop van het Amerikaanse Rode Kruis-hoofdkantoor in Washington aan zijn bibliotheekstichting. Het gebouw wordt een annex van het Witte Huis. Democraten beloven de verkoop te blokkeren.",
    "rubriek": "Buitenland",
    "score": 4.95,
    "verified_at": "2026-12-22T12:40:51.756403+00:00",
@@ -3345,25 +3368,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135021503770992736"
-    }
-   ]
-  },
-  {
-   "id": "c19844",
-   "headline_nl": "Drie doden door Israëlische granaten op voormalig VN-gebouw in Gaza",
-   "summary_nl": "Israëlische granaten hebben een voormalig VN-gebouw in Gaza getroffen, waarbij drie mensen om het leven zijn gekomen. Het is nog onduidelijk hoe het incident precies is verlopen.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-21T13:38:24.010796+00:00",
-   "posted_at": "2026-12-21T13:16:18+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135001415529496917"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2135004893475647535"
     }
    ]
   }
