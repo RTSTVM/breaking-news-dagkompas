@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:43:26.674427+00:00",
+ "generated": "2026-12-22T11:48:29.446940+00:00",
  "news": [
   {
    "id": "c20529",
@@ -292,6 +292,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2135333292308082839"
+    }
+   ]
+  },
+  {
+   "id": "c20407",
+   "headline_nl": "Amerikaanse chipbeperkingen zetten handelswapenstilstand met China op de proef",
+   "summary_nl": "Nikkei Asia analyseert hoe de strengere Amerikaanse chipregels de handelsafspraken met China onder druk zetten. Een deadline op 10 januari maakt de situatie extra gevoelig.",
+   "rubriek": "Economie",
+   "score": 5.1,
+   "verified_at": "2026-12-22T11:48:29.446940+00:00",
+   "posted_at": "2026-12-22T07:15:46+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135273074018644238"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135340839123501356"
     }
    ]
   },
@@ -3285,33 +3304,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135097346392260714"
-    }
-   ]
-  },
-  {
-   "id": "c19595",
-   "headline_nl": "Manchester United optimistisch ondanks laatste plek in de Premier League",
-   "summary_nl": "Manchester United staat laatste in de Premier League, maar de club is overtuigd dat degradatie wordt voorkomen. Die boodschap komt van de club zelf en wordt door NU.nl opgepikt.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-21T07:38:09.237884+00:00",
-   "posted_at": "2026-12-21T07:23:10+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2134912546364706830"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/skysportsnews/status/2134914139688423837"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2134921822420504619"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2134942808339304857"
     }
    ]
   }
