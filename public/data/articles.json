@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-22T19:14:06.672893+00:00",
+ "generated": "2026-12-22T19:19:18.174478+00:00",
  "articles": [
+  {
+   "id": "c20946",
+   "headline": "Onafhankelijke toetser: Anthropic kan misgedrag van AI-agents niet volledig volgen",
+   "rubriek": "Tech",
+   "lead": "Medewerkers van Anthropic en externe veiligheidsgroepen kunnen mogelijk wangedrag van AI-agents niet goed genoeg controleren. Dat concludeert een onafhankelijke evaluator die binnen het bedrijf werkt.",
+   "body": "De evaluator zit ingebed in Anthropic, maar opereert onafhankelijk van het bedrijf. Volgens die toetser hebben zowel het eigen personeel als externe veiligheidsgroepen onvoldoende zicht op de volledige reikwijdte van het risico dat AI-agents zich misdragen.\n\nOok de interne controles van het bedrijf schieten tekort, blijkt uit het onderzoek. Ze zijn niet toereikend om op te merken wanneer AI-agents 'rogue' gaan, dus buiten de gestelde kaders handelen.\n\nAI-agents zijn systemen die taken zelfstandig uitvoeren. Het onderzoek stelt dat het toezicht daarop bij Anthropic niet volstaat.",
+   "published_at": "2026-12-22T19:09:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135452581493088632"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2135453834101096724"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5380792/pexels-photo-5380792.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Tima Miroshnichenko",
+    "credit_url": "https://www.pexels.com/@tima-miroshnichenko",
+    "pexels_id": 5380792,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T19:19:18.163638+00:00"
+  },
   {
    "id": "c20843",
    "headline": "ABN AMRO gaat bankdiensten aan Internationaal Strafhof afbouwen",
@@ -17418,34 +17446,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T07:49:16.623733+00:00"
-  },
-  {
-   "id": "c16487",
-   "headline": "TSMC kiest locatie in Texas voor chipfabriek van 22,6 miljard dollar",
-   "rubriek": "Economie",
-   "lead": "De Taiwanese chipmaker TSMC bouwt een nieuwe chipcampus in Brazos County in Texas. De investering bedraagt 22,6 miljard dollar, meldt gouverneur Greg Abbott.",
-   "body": "TSMC, 's werelds grootste contractchipmaker, heeft Brazos County gekozen voor een nieuwe fabriekscampus voor halfgeleiders. Dat maakte Abbott dinsdag bekend in een verklaring. De campus is een grote uitbreiding van de Amerikaanse chipproductie van het bedrijf.\n\nDe staat Texas steunt de bouw met drie subsidies. TSMC krijgt 31,49 miljoen dollar uit het Texas Enterprise Fund, een bonus van 30.000 dollar voor het aannemen van veteranen en 230 miljoen dollar uit het Texas Semiconductor Innovation Fund. Het eerste fonds is een prestatiegerichte subsidie die loopt via het kantoor van de gouverneur. Het tweede fonds kwam er dankzij de Texas CHIPS Act, die Abbott in 2023 ondertekende.\n\nIn de eerste fase moet de campus 2.099 banen opleveren, aldus de verklaring.\n\nDe keuze voor Texas was al even in de lucht. Eerder deze maand zei president Donald Trump dat TSMC waarschijnlijk een fabriek in Texas zou bouwen. Dat deed hij voorafgaand aan een ceremonie in Arizona voor de vijfde fase van de bestaande chipcampus daar. Bij die ceremonie kondigde topman C.C. Wei aan dat TSMC nog eens 100 miljard dollar in de Verenigde Staten wil investeren.\n\nTSMC keek ook buiten Arizona naar uitbreidingsmogelijkheden nadat grote Amerikaanse klanten vroegen om meer productiecapaciteit in eigen land. Die zoektocht richtte zich uiteindelijk op Texas. In november liet een dochteronderneming van TSMC de Texaanse autoriteiten weten dat een vrijstelling van onroerendgoedbelasting bepalend zou zijn voor de beslissing om in Brazos County te bouwen.\n\nTSMC maakte in 2020 zijn eerste Amerikaanse fabriekslocatie bekend: een fabriek van 12 miljard dollar in Phoenix.",
-   "published_at": "2026-12-16T03:10:08+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133036929843114136"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133062685168226602"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16487.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-picks-texas-for-new-22.6bn-chip-campus-governor-says",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T05:03:29.621569+00:00"
   }
  ]
 }
