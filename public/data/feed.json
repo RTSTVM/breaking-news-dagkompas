@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:48:29.446940+00:00",
+ "generated": "2026-12-22T11:53:42.758593+00:00",
  "news": [
   {
    "id": "c20529",
@@ -40,6 +40,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135332555993870668"
+    }
+   ]
+  },
+  {
+   "id": "c20521",
+   "headline_nl": "Zelensky benoemt Oleksiy Gavrysh tot ambassadeur in Washington",
+   "summary_nl": "Oekraïens president Zelensky heeft Oleksiy Gavrysh aangewezen als ambassadeur in de Verenigde Staten. Eerder werd hij voorgedragen als gezant in Washington, nu is de benoeming bekendgemaakt.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-22T11:53:42.758593+00:00",
+   "posted_at": "2026-12-22T10:22:59+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135320188430004312"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135341595897569570"
     }
    ]
   },
@@ -3281,29 +3300,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2134937809588744415"
-    }
-   ]
-  },
-  {
-   "id": "c19597",
-   "headline_nl": "Altria en Japan Tobacco verhogen bod op Imperial Brands voor vierde keer",
-   "summary_nl": "De tabaksgiganten Altria en Japan Tobacco hebben hun overnamebod op het Britse Imperial Brands opnieuw verbeterd, nu voor de vierde keer. Het bod wordt daarmee aantrekkelijker gemaakt om het bedrijf over te nemen.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-21T07:48:41.660652+00:00",
-   "posted_at": "2026-12-21T07:24:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134912770722189612"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2134916895312584956"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135097346392260714"
     }
    ]
   }
