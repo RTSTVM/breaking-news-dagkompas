@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T14:34:18.386560+00:00",
+ "generated": "2026-12-22T14:39:29.384343+00:00",
  "articles": [
   {
    "id": "c20714",
@@ -1528,6 +1528,38 @@
    },
    "version": 2,
    "written_at": "2026-12-22T02:18:11.671006+00:00"
+  },
+  {
+   "id": "c20263",
+   "headline": "VS verbieden Chinese bedrijven toegang tot AI-rekenkracht in Amerikaanse datacenters",
+   "rubriek": "Tech",
+   "lead": "De Verenigde Staten sluiten Chinese bedrijven af van geavanceerde AI-rekenkracht in Amerikaanse datacenters. Het ministerie van Handel heeft de regel definitief gemaakt, volgens minister Howard Lutnick.",
+   "body": "Chinese bedrijven mogen op afstand geen gebruik meer maken van AI-rekenkracht die in Amerikaanse datacenters staat. Het ministerie van Handel rondde de regel af. Dat blijkt uit uitspraken van minister Howard Lutnick en een bericht op een website van de overheid.\n\nDe maatregel reikt verder dan de Verenigde Staten zelf. Exploitanten van datacenters in het buitenland hebben tot 17 februari om goedkeuring te krijgen als ze Chinese bedrijven geavanceerde AI-rekenkracht willen blijven leveren.\n\nEén vraag ligt nog open: geldt de regel ook voor verhuurders die ruimte, stroom en koeling leveren, maar zelf geen servers bezitten?\n\nDe regel kan gevolgen hebben voor de datacentermarkt. Volgens een schatting is toegang op afstand tot Amerikaanse datacenters goed voor ongeveer 13 procent van de rekenkracht die China in het buitenland gebruikt. Capstone DC waarschuwt dat een verbod op die toegang de risico's zou vergroten voor Oracle en andere partijen.",
+   "published_at": "2026-12-22T00:24:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135169463192261117"
+    },
+    {
+     "name": "Lisa Abramowicz",
+     "url": "https://x.com/lisaabramowicz1/status/2135315440226230460"
+    },
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2135382377845211509"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Brett Sayles",
+    "credit_url": "https://www.pexels.com/@brett-sayles",
+    "pexels_id": 5480781,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T14:39:29.375214+00:00"
   },
   {
    "id": "c20261",
@@ -17418,34 +17450,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T02:03:23.215480+00:00"
-  },
-  {
-   "id": "c16333",
-   "headline": "Barcelona naar achtste finale Copa del Rey, João Cancelo in de hoofdrol",
-   "rubriek": "Sport",
-   "lead": "Barcelona heeft dinsdagavond de achtste finale van de Copa del Rey bereikt door met overmacht af te rekenen met Zaragoza. João Cancelo was de grote man, maar kreeg later een rode kaart.",
-   "body": "Barcelona won zonder al te veel problemen van Zaragoza, de koploper in de Primera Federación II (derde niveau). Trainer Hansi Flick liet sterren als Raphinha en Rodri rusten. Frenkie de Jong en Lamine Yamal ontbraken door blessures. Toch had Barcelona met onder anderen Karim Adeyemi, Cancelo en Gabriel Jesus genoeg klasse.\n\nHet duel was al na twaalf minuten op weg naar een beslissing. Adeyemi en Jesus scoorden toen allebei met het hoofd, na twee precieze voorzetten van Cancelo. Vlak voor rust maakte Cancelo zijn hattrick aan assists compleet. Uit zijn vrije trap kopte Jesus opnieuw raak.\n\nNa de rust zakte Barcelona wat in, mede doordat Cancelo met rood van het veld moest. Hij zou met een gebaar de arbitrage in diskrediet hebben gebracht. Zaragoza kon daar geen munt uit slaan, want doelman Joan García hield zijn doel schoon.\n\nFlick zei na afloop dat Cancelo tegen hem sorry zei. Volgens de trainer moet er dus iets gebeurd zijn, en hij wil met de verdediger praten om te horen wat hij precies deed. \"Maar uiteindelijk kreeg hij een rode kaart, en dat kunnen we niet veranderen\", aldus Flick.\n\nDe aanloop naar het duel was onrustig. Supporters van Zaragoza bekogelden de spelersbus van Barcelona. De spelers kwamen met de schrik vrij. Ook in het stadion was de sfeer vijandig. Zaragoza hoorde in de jaren negentig bij de Spaanse subtop en won in 1995 de Europa Cup II.\n\nBarcelona won sinds de pijnlijke nederlagen tegen Paris Saint-Germain en Real Madrid al zijn wedstrijden. Zaterdag speelt de ploeg tegen Real Sociedad, de laatste tegenstander van 2026.",
-   "published_at": "2026-12-15T21:55:43+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2132957805342495180"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2132975916737577385"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16333.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/simpele-bekerzege-barca-in-vijandig-zaragoza-hattrick-aan-assists-cancelo",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T23:18:12.542505+00:00"
   }
  ]
 }

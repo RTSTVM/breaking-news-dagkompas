@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T14:31:27.015365+00:00",
+ "generated": "2026-12-22T14:36:41.667221+00:00",
  "news": [
   {
    "id": "c20714",
@@ -1133,6 +1133,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135324121831457076"
+    }
+   ]
+  },
+  {
+   "id": "c20263",
+   "headline_nl": "VS verbieden Chinese bedrijven toegang tot AI-rekenkracht in Amerikaanse datacenters",
+   "summary_nl": "De VS beperken de toegang van Chinese bedrijven tot geavanceerde AI-rekenkracht, ook via datacenters in het buitenland. Exploitanten die ruimte, stroom en koeling leveren moeten vóór 17 februari goedkeuring hebben om die diensten te blijven leveren; nog open is of de regel ook geldt voor verhuurders zonder eigen servers.",
+   "rubriek": "Tech",
+   "score": 6.55,
+   "verified_at": "2026-12-22T14:36:41.667221+00:00",
+   "posted_at": "2026-12-22T00:24:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135169463192261117"
+    },
+    {
+     "name": "Lisa Abramowicz",
+     "url": "https://x.com/lisaabramowicz1/status/2135315440226230460"
+    },
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2135382377845211509"
     }
    ]
   },
@@ -3293,33 +3316,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2134998900356383167"
-    }
-   ]
-  },
-  {
-   "id": "c19685",
-   "headline_nl": "Avengers: Doomsday haalt volgens Disney openingsrecord in de VS",
-   "summary_nl": "Disney zegt dat Avengers: Doomsday het binnenlandse openingsrecord heeft gehaald, ondanks zorgen in distributiekringen over de concurrentie met Spider-Man: Brand New Day. De film had wereldwijd al 977 miljoen dollar opgebracht.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-21T11:38:16.394724+00:00",
-   "posted_at": "2026-12-21T09:29:54+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2134944439680303142"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2134976125742760182"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2134975415777132748"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/screendaily/status/2134991832983486602"
     }
    ]
   }
