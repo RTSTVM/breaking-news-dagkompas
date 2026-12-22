@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:54:41.918344+00:00",
+ "generated": "2026-12-22T16:59:58.975819+00:00",
  "news": [
   {
    "id": "c20824",
@@ -17,6 +17,33 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135407985190920361"
+    }
+   ]
+  },
+  {
+   "id": "c20782",
+   "headline_nl": "Justin Hood verslaat Danny Noppert 3-1 op WK darts",
+   "summary_nl": "Justin Hood heeft Danny Noppert in de tweede ronde van het WK darts met 3-1 verslagen, net als vorig jaar. Noppert is hiermee uitgeschakeld.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-22T16:59:58.975819+00:00",
+   "posted_at": "2026-12-22T15:30:49+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135397654620500387"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135399640409256151"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135401799049699658"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135404435782172994"
     }
    ]
   },
@@ -377,6 +404,10 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2135393439189504491"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135419359153607029"
     }
    ]
   },
@@ -3325,25 +3356,6 @@
     {
      "name": "Screen International",
      "url": "https://x.com/screendaily/status/2134983616375451917"
-    }
-   ]
-  },
-  {
-   "id": "c19753",
-   "headline_nl": "Microsoft-topman: AI kan 'permanente belasting' worden voor bedrijven",
-   "summary_nl": "Microsoft-topman waarschuwt dat AI bedrijven een blijvende kostenpost kan opleggen bij het verdedigen tegen cyberaanvallen. Hij wijst erop dat de investeringen in beveiliging daardoor structureel hoger worden.",
-   "rubriek": "Tech",
-   "score": 4.2,
-   "verified_at": "2026-12-21T11:17:12.160256+00:00",
-   "posted_at": "2026-12-21T10:59:41+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2134967034337259856"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2134969240663044542"
     }
    ]
   }
