@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T13:22:52.019748+00:00",
+ "generated": "2026-12-22T13:28:06.702345+00:00",
  "news": [
   {
    "id": "c20632",
@@ -36,6 +36,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135358617071091842"
+    }
+   ]
+  },
+  {
+   "id": "c20619",
+   "headline_nl": "Zesde man in Britse zaak vergelijkbaar met Pelicot krijgt celstraf",
+   "summary_nl": "In het Verenigd Koninkrijk is een zesde man veroordeeld tot een gevangenisstraf in een verkrachtingszaak die sterk lijkt op die van Pelicot. Het gaat om een groep mannen die een vrouw seksueel misbruikte terwijl zij onder invloed van drugs was.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-22T13:28:06.702345+00:00",
+   "posted_at": "2026-12-22T12:29:37+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135352053333647396"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135365120192631245"
     }
    ]
   },
@@ -3281,29 +3300,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2134938437312487920"
-    }
-   ]
-  },
-  {
-   "id": "c19645",
-   "headline_nl": "Chileense president eist straffen voor Anglo American na vervuiling drinkwatervoorziening",
-   "summary_nl": "President Kast wil dat de Chileense dochter van Anglo American streng wordt gestraft voor een vervuilingslek dat de belangrijkste drinkwatervoorziening van Santiago treft. Het lek houdt verband met de Los Bronces-mijn.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-21T23:55:17.773397+00:00",
-   "posted_at": "2026-12-21T08:27:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134928623173857497"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135102267862794376"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2135159660818636841"
     }
    ]
   }
