@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T21:16:44.274737+00:00",
+ "generated": "2026-12-22T21:21:51.818854+00:00",
  "news": [
+  {
+   "id": "c21009",
+   "headline_nl": "Anthropic publiceert cryptografieonderzoek over Bitcoin en post-quantumbeveiliging",
+   "summary_nl": "Anthropic heeft op GitHub een repository met meer dan 200 cryptografienotities gepubliceerd. Een van de notities onderzoekt een voorgestelde Bitcoin-upgrade.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-22T21:21:51.818854+00:00",
+   "posted_at": "2026-12-22T20:56:26+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135479597752070277"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135483532323565757"
+    }
+   ]
+  },
   {
    "id": "c20978",
    "headline_nl": "Trump benoemt Jarrod Agen tot communicatiedirecteur van het Witte Huis",
@@ -3357,33 +3376,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2135057718163505426"
-    }
-   ]
-  },
-  {
-   "id": "c19864",
-   "headline_nl": "VN-veiligheidsraad benoemt Pollard tot tijdelijke VN-chef, geen kandidaat voor vaste post",
-   "summary_nl": "De VN-veiligheidsraad heeft Pollard benoemd tot tijdelijke VN-chef. In de resolutie is vastgelegd dat hij niet in aanmerking komt voor benoeming tot de volgende permanente secretaris-generaal.",
-   "rubriek": "Buitenland",
-   "score": 4.75,
-   "verified_at": "2026-12-21T21:14:15.257906+00:00",
-   "posted_at": "2026-12-21T13:40:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "url": "https://x.com/mercopressnews/status/2135007378672103866"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135120388610761061"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2135137026018091221"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135177330389811218"
     }
    ]
   }
