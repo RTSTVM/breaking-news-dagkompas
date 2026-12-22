@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:51:23.263758+00:00",
+ "generated": "2026-12-22T12:56:42.432184+00:00",
  "news": [
   {
    "id": "c20632",
@@ -506,6 +506,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135298892287611017"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135357777216180623"
     }
    ]
   },
@@ -671,8 +675,8 @@
   },
   {
    "id": "c20342",
-   "headline_nl": "Anti-ASML-wet van Congres gaat naar Trump, aandeel ASML onder druk",
-   "summary_nl": "De Amerikaanse anti-ASML-wet ligt nu op het bureau van president Trump. Die wet kan het Nederlandse chipbedrijf ASML dieper de technologische rivaliteit met China in trekken.",
+   "headline_nl": "EU waarschuwt VS na aannemen Amerikaanse chipwet die ASML raakt",
+   "summary_nl": "Brussel waarschuwt Washington voor de gevolgen van de chipwet die het Congres heeft aangenomen en die het Nederlandse chipbedrijf ASML raakt. Het wetsvoorstel gaat nu naar president Trump, en het aandeel ASML staat onder druk.",
    "rubriek": "Tech",
    "score": 6.55,
    "verified_at": "2026-12-22T06:15:35.786754+00:00",
@@ -1709,8 +1713,8 @@
   },
   {
    "id": "c20018",
-   "headline_nl": "Iran wijt drone-aanval in Irak aan VS en belooft wraak voor 'moorden'",
-   "summary_nl": "Iran heeft de VS verantwoordelijk gehouden voor de drone-aanval in Irak die drie Iraniërs en een pro-Iraanse commandant doodde. Iraans veiligheidshoofd heeft gezworen de 'moorden' te wreken.",
+   "headline_nl": "Iran wijt drone-aanval in Irak aan VS; vier doden, onder wie drie Iraniërs",
+   "summary_nl": "Iran beschuldigt de VS van een drone-aanval in Irak waarbij drie Iraniërs en een Iraakse man om het leven kwamen. Teheran belooft wraak voor wat het 'moorden' noemt.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-22T08:35:33.461051+00:00",
@@ -1727,6 +1731,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135331595858870485"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2135357096493256770"
     }
    ]
   },
