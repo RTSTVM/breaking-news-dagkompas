@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T15:35:17.365474+00:00",
+ "generated": "2026-12-22T15:40:35.155452+00:00",
  "news": [
   {
    "id": "c20742",
@@ -17,6 +17,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135396053956338030"
+    }
+   ]
+  },
+  {
+   "id": "c20711",
+   "headline_nl": "Spaans Hooggerechtshof bevestigt schadevergoeding van 41,4 miljoen euro voor Orcel",
+   "summary_nl": "Het Spaanse Hooggerechtshof heeft grotendeels bevestigd dat Banco Santander topman Andrea Orcel moet compenseren voor de ingetrokken aanbieding om CEO te worden. Het bedrag komt neer op 41,4 miljoen euro.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-22T15:40:35.155452+00:00",
+   "posted_at": "2026-12-22T14:18:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135379343803060313"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2135397849487536212"
     }
    ]
   },
@@ -1043,8 +1062,8 @@
   },
   {
    "id": "c20342",
-   "headline_nl": "EU waarschuwt VS na aannemen Amerikaanse chipwet die ASML raakt",
-   "summary_nl": "Brussel waarschuwt Washington voor de gevolgen van de chipwet die het Congres heeft aangenomen en die het Nederlandse chipbedrijf ASML raakt. Het wetsvoorstel gaat nu naar president Trump, en het aandeel ASML staat onder druk.",
+   "headline_nl": "EU kiest voorlopig niet voor economische tegenreactie op Amerikaanse chipwet",
+   "summary_nl": "De EU waarschuwde de VS na het aannemen van de chipwet die ASML raakt, maar komt voorlopig niet met economische tegenmaatregelen. Nederland en ASML staan daardoor alsnog grotendeels alleen.",
    "rubriek": "Tech",
    "score": 6.55,
    "verified_at": "2026-12-22T06:15:35.786754+00:00",
@@ -3325,25 +3344,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2134997331514724772"
-    }
-   ]
-  },
-  {
-   "id": "c19702",
-   "headline_nl": "Xi Jinping prijst Hongkongse leider John Lee om verbeterd concurrentievermogen stad",
-   "summary_nl": "Chinese president Xi Jinping heeft Hongkongs bestuursleider John Lee geprezen vanwege de verbeterde internationale concurrentiepositie van de stad. Het bericht komt van de South China Morning Post.",
-   "rubriek": "Buitenland",
-   "score": 4.75,
-   "verified_at": "2026-12-21T11:22:28.035404+00:00",
-   "posted_at": "2026-12-21T09:53:25+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2134950356077731986"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134970915188302037"
     }
    ]
   }
