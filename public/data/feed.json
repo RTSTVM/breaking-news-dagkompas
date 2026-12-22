@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:05:14.873905+00:00",
+ "generated": "2026-12-22T17:10:39.225248+00:00",
  "news": [
   {
    "id": "c20824",
@@ -201,6 +201,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135407783814058107"
+    }
+   ]
+  },
+  {
+   "id": "c20705",
+   "headline_nl": "FCC gaat in beroep tegen uitspraak die vergunningsbesluit tegen ABC aanvecht",
+   "summary_nl": "De Amerikaanse toezichthouder FCC gaat in beroep tegen een rechterlijke uitspraak. Die oordeelde dat een besluit over de vergunningsverlenging van ABC waarschijnlijk in strijd was met het First Amendment.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-22T17:10:39.225248+00:00",
+   "posted_at": "2026-12-22T14:07:03+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2135376574598009098"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2135420688542339150"
     }
    ]
   },
@@ -3337,25 +3356,6 @@
     {
      "name": "Sporza",
      "url": "https://x.com/sporza/status/2134970451021476157"
-    }
-   ]
-  },
-  {
-   "id": "c19763",
-   "headline_nl": "Vakbond Equity verliest hoger beroep over status casting-directory Spotlight",
-   "summary_nl": "De Britse acteursvakbond Equity heeft een rechtszaak verloren over de classificatie van de casting-directory Spotlight als uitzendbureau voor acteurs. Het hof oordeelt dat Spotlight niet als 'agency' hoeft te worden aangemerkt.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.55,
-   "verified_at": "2026-12-21T12:09:43.715109+00:00",
-   "posted_at": "2026-12-21T11:11:47+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2134970081289658804"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/screendaily/status/2134983616375451917"
     }
    ]
   }
