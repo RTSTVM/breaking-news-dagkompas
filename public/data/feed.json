@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T17:15:56.666387+00:00",
+ "generated": "2026-12-22T17:21:08.265158+00:00",
  "news": [
+  {
+   "id": "c20843",
+   "headline_nl": "ABN AMRO gaat bankdiensten aan Internationaal Strafhof afbouwen",
+   "summary_nl": "ABN AMRO stopt geleidelijk met het leveren van bankdiensten aan het Internationaal Strafhof in Den Haag. Het bericht komt van NU.nl.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-12-22T17:21:08.265158+00:00",
+   "posted_at": "2026-12-22T16:38:20+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135414645582098504"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135423795192311921"
+    }
+   ]
+  },
   {
    "id": "c20824",
    "headline_nl": "Jeroen Pauw raakt gewond bij fietsongeluk en is voorlopig niet op tv",
@@ -3337,29 +3356,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135261590173733196"
-    }
-   ]
-  },
-  {
-   "id": "c19766",
-   "headline_nl": "Gabriel Clemens krijgt doodsbedreigingen na nederlaag tegen Greaves",
-   "summary_nl": "Darter Gabriel Clemens reageert geschokt op doodsbedreigingen die hij ontving na zijn WK-aftocht tegen Luke Greaves. Eerder reageerde hij al op de haat die hij op sociale media kreeg.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-21T11:53:58.264221+00:00",
-   "posted_at": "2026-12-21T11:14:49+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2134970842559689203"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2134980254716330255"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2134987757499924812"
     }
    ]
   }
