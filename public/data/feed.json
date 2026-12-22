@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T15:24:35.280170+00:00",
+ "generated": "2026-12-22T15:29:47.364733+00:00",
  "news": [
+  {
+   "id": "c20742",
+   "headline_nl": "Rechter: eigenaren Bruna moeten 8,6 miljoen euro betalen aan Bruna-moeder",
+   "summary_nl": "Een rechter heeft de eigenaren van Bruna opgedragen 8,6 miljoen euro te betalen aan de in financiële nood verkerende moeder van de oprichter. Eerder oordeelde de rechter dat de eigenaren miljoenen moeten investeren.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-22T15:29:47.364733+00:00",
+   "posted_at": "2026-12-22T14:51:17+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135387708327403561"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135396053956338030"
+    }
+   ]
+  },
   {
    "id": "c20714",
    "headline_nl": "Shell verkoopt belang in zonne-ontwikkelaar Silicon Ranch aan fondsen van Apollo",
@@ -49,8 +68,8 @@
   },
   {
    "id": "c20679",
-   "headline_nl": "Rusland intensiveert aanvallen op bruggen over de Dnjepr om Oekraïne te splitsen",
-   "summary_nl": "Rusland richt zijn aanvallen steeds vaker op bruggen over de Dnjepr, volgens verslaggever Christopher Miller. Het doel lijkt te zijn Oekraïne in een oostelijk en westelijk deel te splitsen.",
+   "headline_nl": "Russische en Oekraïense aanvallen op bruggen nemen toe voor kerstbestand",
+   "summary_nl": "Rusland en Oekraïne intensiveren de aanvallen op bruggen vlak voordat het eerste kerstbestand ingaat. Rusland richt zich daarbij op bruggen over de Dnjepr.",
    "rubriek": "Buitenland",
    "score": 6.15,
    "verified_at": "2026-12-22T14:57:50.413721+00:00",
@@ -63,13 +82,17 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2135387475090817213"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2135395582260679124"
     }
    ]
   },
   {
    "id": "c20670",
-   "headline_nl": "Nebrida haalt 2-2 tegen Zonneveld op WK darts",
-   "summary_nl": "Paolo Nebrida gelijkt de stand naar 2-2 in de tweede ronde van het WK darts tegen Niels Zonneveld. Zonneveld miste eerder in de set 17 dubbels.",
+   "headline_nl": "Zonneveld wint 3-2 van Nebrida op WK darts en evenaart beste prestatie",
+   "summary_nl": "Niels Zonneveld won in de tweede ronde van het WK darts met 3-2 van Paolo Nebrida. Daarmee evenaart hij zijn beste prestatie op dit toernooi.",
    "rubriek": "Sport",
    "score": 5.25,
    "verified_at": "2026-12-22T14:15:41.701921+00:00",
@@ -385,8 +408,8 @@
   },
   {
    "id": "c20521",
-   "headline_nl": "Zelensky benoemt Oleksiy Gavrysh tot ambassadeur in Washington",
-   "summary_nl": "Oekraïens president Zelensky heeft Oleksiy Gavrysh aangewezen als ambassadeur in de Verenigde Staten. Eerder werd hij voorgedragen als gezant in Washington, nu is de benoeming bekendgemaakt.",
+   "headline_nl": "Zelensky benoemt nieuwe ambassadeurs voor VS en Verenigd Koninkrijk",
+   "summary_nl": "Zelensky heeft nieuwe ambassadeurs benoemd voor de Verenigde Staten en het Verenigd Koninkrijk. Eerder was al bekend dat Oleksiy Gavrysh ambassadeur wordt in Washington.",
    "rubriek": "Buitenland",
    "score": 4.95,
    "verified_at": "2026-12-22T11:53:42.758593+00:00",
@@ -3321,25 +3344,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2134970915188302037"
-    }
-   ]
-  },
-  {
-   "id": "c19707",
-   "headline_nl": "OM: vrouw Nieuw-Vennep mogelijk ook gewurgd, verdachte mogelijk meer geweld gebruikt",
-   "summary_nl": "Het Openbaar Ministerie meldt dat de vrouw in Nieuw-Vennep mogelijk ook is gewurgd. Het onderzoek wijst erop dat de verdachte mogelijk meer geweld heeft gebruikt dan eerder gemeld.",
-   "rubriek": "Binnenland",
-   "score": 5.45,
-   "verified_at": "2026-12-21T10:30:24.886501+00:00",
-   "posted_at": "2026-12-21T09:51:13+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2134949804346118616"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2134957697426407798"
     }
    ]
   }
