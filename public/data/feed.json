@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:56:05.622496+00:00",
+ "generated": "2026-12-22T11:01:16.814587+00:00",
  "news": [
   {
    "id": "c20529",
@@ -17,6 +17,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2135324401746755911"
+    }
+   ]
+  },
+  {
+   "id": "c20523",
+   "headline_nl": "Merz verzet zich tegen onderzoek naar mogelijk verbod op AfD",
+   "summary_nl": "Duitse bondskanselier Friedrich Merz heeft zich uitgesproken tegen een nieuw initiatief om een verbod op de partij Alternative für Deutschland te onderzoeken. Het voorstel verdeelt de Duitse politiek.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-22T11:01:16.814587+00:00",
+   "posted_at": "2026-12-22T10:24:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135320457024803168"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135327379769757967"
     }
    ]
   },
@@ -921,8 +940,8 @@
   },
   {
    "id": "c20156",
-   "headline_nl": "Verdachte aangehouden na dodelijk verkeersongeval met jong kind in Noordwolde",
-   "summary_nl": "Bij een mogelijk verkeersongeval in Noordwolde, Friesland, is een jong kind overleden. De politie heeft inmiddels een verdachte aangehouden.",
+   "headline_nl": "Man uit Noordwolde aangehouden na dodelijke aanrijding met jong kind",
+   "summary_nl": "De verdachte van de dodelijke aanrijding in Noordwolde blijkt een man uit hetzelfde dorp te zijn. Hij is aangehouden na het ongeval waarbij een jong kind om het leven kwam.",
    "rubriek": "Binnenland",
    "score": 5.85,
    "verified_at": "2026-12-21T20:38:00.694836+00:00",
@@ -939,6 +958,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135153223220535592"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135328429566300306"
     }
    ]
   },
@@ -3293,33 +3316,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2134968998135463997"
-    }
-   ]
-  },
-  {
-   "id": "c19585",
-   "headline_nl": "Amerikaans Congres stuurt omstreden chipexportwet tegen China naar Trump",
-   "summary_nl": "Het Amerikaanse Huis en de Senaat hebben de omstreden MATCH Act aangenomen, die strengere exportregels voor chipapparatuur naar China invoert. Voor Nederlandse chipmachinebouwer ASML heeft de wet grote gevolgen; de wet wacht nu op de handtekening van president Trump.",
-   "rubriek": "Tech",
-   "score": 6.75,
-   "verified_at": "2026-12-21T08:20:02.731073+00:00",
-   "posted_at": "2026-12-21T07:05:02+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2134907982638969013"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134925609297928338"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134953542230192243"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2134975355270119602"
     }
    ]
   }
