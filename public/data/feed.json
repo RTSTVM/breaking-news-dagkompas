@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T13:59:47.798535+00:00",
+ "generated": "2026-12-22T14:05:03.058977+00:00",
  "news": [
   {
    "id": "c20646",
@@ -25,6 +25,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2135372604177330589"
+    }
+   ]
+  },
+  {
+   "id": "c20633",
+   "headline_nl": "China meldt eerste MERS-gevallen in meer dan tien jaar",
+   "summary_nl": "China heeft de eerste gevallen van het Midden-Oostense respiratoir syndroom (MERS) in meer dan tien jaar gemeld. Bloomberg zet op een rijtje wat het virus inhoudt.",
+   "rubriek": "Buitenland",
+   "score": 4.6,
+   "verified_at": "2026-12-22T14:05:03.058977+00:00",
+   "posted_at": "2026-12-22T12:48:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135356693626097823"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135375592035885078"
     }
    ]
   },
@@ -3293,25 +3312,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2134957316118085935"
-    }
-   ]
-  },
-  {
-   "id": "c19658",
-   "headline_nl": "Liberman: Hamas heeft drie maanden om te ontwapenen voordat Israël ingrijpt",
-   "summary_nl": "Defensieminister Liberman gaf gezanten van de Board of Peace, Mladenov en Blair, drie maanden de tijd om Hamas te ontwapenen. Daarna neemt Israël naar eigen zeggen zelf maatregelen.",
-   "rubriek": "Buitenland",
-   "score": 5.3,
-   "verified_at": "2026-12-21T11:06:45.509749+00:00",
-   "posted_at": "2026-12-21T08:45:05+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2134933163143045157"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2134967159637913735"
     }
    ]
   }
