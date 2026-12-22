@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:35:19.790743+00:00",
+ "generated": "2026-12-22T10:40:35.494644+00:00",
  "news": [
   {
    "id": "c20474",
@@ -63,6 +63,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135309866780545157"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135322733139349610"
     }
    ]
   },
@@ -292,6 +296,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135263079579394261"
+    }
+   ]
+  },
+  {
+   "id": "c20376",
+   "headline_nl": "A7 richting Afsluitdijk gaat om 12.00 uur weer open na minder ernstige brugschade",
+   "summary_nl": "De A7 richting Afsluitdijk bij Bolsward wordt vandaag om 12.00 uur weer opengesteld. Na technisch onderzoek blijkt de schade aan de Kruiswaterbrug minder ernstig dan gedacht, maar Rijkswaterstaat blijft de brug controleren en bereidt herstelwerkzaamheden voor.",
+   "rubriek": "Binnenland",
+   "score": 6.45,
+   "verified_at": "2026-12-22T10:40:35.494644+00:00",
+   "posted_at": "2026-12-22T06:06:11+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135255562048672037"
+    },
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/rwsverkeersinfo/status/2135323330047824370"
     }
    ]
   },
@@ -3293,29 +3316,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2134974496670974429"
-    }
-   ]
-  },
-  {
-   "id": "c19576",
-   "headline_nl": "Bruno Fernandes trots op prestatie van Manchester United tegen Arsenal",
-   "summary_nl": "Bruno Fernandes erkent dat de situatie slecht is, maar is trots op wat zijn teamgenoten tegen Arsenal hebben laten zien. Zijn uitspraken deed hij tegenover ViaPlay.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-21T09:48:27.847742+00:00",
-   "posted_at": "2026-12-21T06:49:00+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2134944967504364005"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2134948213056786869"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135038215124050163"
     }
    ]
   }
