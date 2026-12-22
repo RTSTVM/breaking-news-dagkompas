@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-22T20:24:24.641993+00:00",
+ "generated": "2026-12-22T20:29:40.098909+00:00",
  "news": [
+  {
+   "id": "c20961",
+   "headline_nl": "Van Barneveld pakt openingsset in tweede ronde WK darts",
+   "summary_nl": "Raymond van Barneveld wint de eerste set van zijn partij in de tweede ronde van het WK darts, in rechte legs. De wedstrijd is nog bezig.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-22T20:29:40.098909+00:00",
+   "posted_at": "2026-12-22T19:30:31+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135457978413203494"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135463195259129918"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135470750471459180"
+    }
+   ]
+  },
   {
    "id": "c20946",
    "headline_nl": "Onafhankelijke toetser: Anthropic kan misgedrag van AI-agents niet volledig volgen",
@@ -101,6 +124,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2135431821424840869"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135470877655335157"
     }
    ]
   },
@@ -3353,25 +3380,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2135050160564810154"
-    }
-   ]
-  },
-  {
-   "id": "c19848",
-   "headline_nl": "Intersolve-cadeaukaarten pas in 2027 weer in te wisselen na hack",
-   "summary_nl": "Cadeaukaarten van Intersolve kunnen na een hack pas in 2027 weer worden ingewisseld. Eerder werd nog gedacht aan een terugkeer na de jaarwisseling.",
-   "rubriek": "Tech",
-   "score": 5.2,
-   "verified_at": "2026-12-21T14:42:08.632314+00:00",
-   "posted_at": "2026-12-21T13:21:12+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135002650525483391"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135021503770992736"
     }
    ]
   }
