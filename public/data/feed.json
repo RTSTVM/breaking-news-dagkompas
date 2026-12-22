@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:58:54.478663+00:00",
+ "generated": "2026-12-22T12:04:04.705636+00:00",
  "news": [
   {
    "id": "c20571",
@@ -78,6 +78,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135341595897569570"
+    },
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/christopherjm/status/2135343964953694592"
     }
    ]
   },
@@ -116,6 +120,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2135328733544235227"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135344699426611652"
     }
    ]
   },
@@ -521,6 +529,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2135287669945204830"
+    }
+   ]
+  },
+  {
+   "id": "c20361",
+   "headline_nl": "Anthropic test 14 dagen 'snelheidslimiet' op zelfverbeterende AI af",
+   "summary_nl": "Anthropic heeft de eerste 14-dagen durende 'snelheidslimiet'-proef op AI-zelfverbetering afgerond. Tijdens de wachtperiode mocht een nieuw intern model alleen voor veiligheidswerk worden gebruikt, niet voor onderzoek naar capaciteiten.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-22T12:04:04.705636+00:00",
+   "posted_at": "2026-12-22T05:26:27+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2135245561993269520"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135344624231170361"
     }
    ]
   },
@@ -3281,25 +3308,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2134945989689487538"
-    }
-   ]
-  },
-  {
-   "id": "c19601",
-   "headline_nl": "Hongkongse toezichthouder laat crypto-brokers opnames stopzetten na cyberaanvallen",
-   "summary_nl": "De Hongkongse toezichthouder SFC heeft crypto-brokers gelast opnames stop te zetten, tenzij zij volledig aan de cyberbeveiligingseisen voldoen. De maatregel volgt op meerdere incidenten bij brokers, waaronder ongeautoriseerde handel.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-12-21T14:42:08.632314+00:00",
-   "posted_at": "2026-12-21T07:33:03+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2135011528860725435"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2135021538193875452"
     }
    ]
   }

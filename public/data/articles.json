@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:03:36.185554+00:00",
+ "generated": "2026-12-22T12:08:48.489424+00:00",
  "articles": [
   {
    "id": "c20571",
@@ -716,6 +716,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T07:08:51.454548+00:00"
+  },
+  {
+   "id": "c20361",
+   "headline": "Anthropic test 14 dagen 'snelheidslimiet' op zelfverbeterende AI af",
+   "rubriek": "Tech",
+   "lead": "Anthropic heeft een eerste proef van veertien dagen afgerond om de snelheid van AI-zelfverbetering te remmen. Het bedrijf noemt dit een 'snelheidslimiet'. Een nieuw intern model mocht in die tijd niet voor capaciteitenonderzoek worden ingezet.",
+   "body": "Tijdens de wachtperiode van 14 dagen gold een duidelijke beperking voor het nieuwe interne topmodel. Anthropic mocht het inzetten voor veiligheidswerk en ander werk. Onderzoek naar capaciteiten viel erbuiten. Ook het bouwen van krachtigere modellen met dit model was niet toegestaan.\n\nHet is de eerste keer dat Anthropic deze 'snelheidslimiet'-proef heeft uitgevoerd. De proef draait om de vraag hoe snel een AI-model mag meewerken aan de verbetering van AI-systemen.\n\nDe Financial Times meldde eerder op dezelfde dag dat Anthropic verwacht dat volledig zichzelf verbeterende AI volgende zomer mogelijk wordt. NRC nam die verwachting over in een eigen bericht.",
+   "published_at": "2026-12-22T05:26:27+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2135245561993269520"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135344624231170361"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Tara Winstead",
+    "credit_url": "https://www.pexels.com/@tara-winstead",
+    "pexels_id": 8849295,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T12:08:48.472685+00:00"
   },
   {
    "id": "c20359",
@@ -17432,34 +17460,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T20:52:59.309616+00:00"
-  },
-  {
-   "id": "c16176",
-   "headline": "Senator Cruz steunt wijzigingen in Amerikaanse college-sportwet; tijd dringt",
-   "rubriek": "Buitenland",
-   "lead": "Senator Ted Cruz steunt de wijzigingen die het Huis van Afgevaardigden aanbrengt in de Amerikaanse wet over college-sport. Senaatsleider John Thune waarschuwt dat de tijd dringt.",
-   "body": "Cruz zegt dat hij achter de aanpassingen staat. Volgens hem zijn die vooraf uitonderhandeld. Hij is er zeker van dat de Senaat de wet goedkeurt als die door het Huis komt.\n\nToch is de weg niet vrij. Eén enkele senator kan het proces vertragen. Thune waarschuwde daarom dat de tijd opraakt.\n\nIn het Huis is inmiddels de procedureregel voor het wetsvoorstel over college-sport op de agenda gezet.",
-   "published_at": "2026-12-15T19:01:58+00:00",
-   "sources": [
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2132914078561775773"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2132959330437611525"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/28192814/pexels-photo-28192814.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Eddie O.",
-    "credit_url": "https://www.pexels.com/@eddieo",
-    "pexels_id": 28192814,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T22:11:03.969501+00:00"
   }
  ]
 }
