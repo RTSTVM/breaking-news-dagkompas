@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T07:07:23.359279+00:00",
+ "generated": "2026-12-22T07:12:34.101349+00:00",
  "news": [
+  {
+   "id": "c20400",
+   "headline_nl": "Consumentenbond raadt AI-bot Muse op WhatsApp en Instagram af na test",
+   "summary_nl": "De Consumentenbond heeft de AI-bot Muse getest in WhatsApp en Instagram en adviseert consumenten deze niet te gebruiken. Ook NU.nl meldt de waarschuwing voor de risico's van de AI-bot op WhatsApp.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "verified_at": "2026-12-22T07:12:34.101349+00:00",
+   "posted_at": "2026-12-22T07:02:47+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135269806408368488"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135270179034615970"
+    }
+   ]
+  },
   {
    "id": "c20383",
    "headline_nl": "ECB zal naar verwachting opnieuw de rente verhogen bij start van tijdperk-De Cos",
@@ -334,6 +353,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135269120308281791"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135270818653364641"
     }
    ]
   },
@@ -3293,33 +3316,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/TheWrap/status/2134532818743234740"
-    }
-   ]
-  },
-  {
-   "id": "c19508",
-   "headline_nl": "Laatste 'SNL'-aflevering van 2026 met Chalamet, Fey, Momoa en Pete Davidson als Lutnick",
-   "summary_nl": "De laatste Saturday Night Live-aflevering van 2026 kreeg bezoek van onder meer Tina Fey, Jason Momoa en Michael B. Jordan. Pete Davidson parodieerde Howard Lutnick over de Nvidia-kwestie.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-20T15:49:02.213832+00:00",
-   "posted_at": "2026-12-20T04:56:44+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2134529284702404740"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2134524219820278130"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/TheWrap/status/2134524066136760677"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2134514166538936341"
     }
    ]
   }
