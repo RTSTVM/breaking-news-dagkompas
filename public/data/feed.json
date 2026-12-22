@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T20:40:05.152735+00:00",
+ "generated": "2026-12-22T20:45:22.594178+00:00",
  "news": [
+  {
+   "id": "c20978",
+   "headline_nl": "Trump benoemt Jarrod Agen tot communicatiedirecteur van het Witte Huis",
+   "summary_nl": "President Trump heeft Jarrod Agen aangesteld als communicatiedirecteur van het Witte Huis. Het is een personele wijziging binnen de Amerikaanse regering.",
+   "rubriek": "Buitenland",
+   "score": 5.35,
+   "verified_at": "2026-12-22T20:45:22.594178+00:00",
+   "posted_at": "2026-12-22T20:10:00+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2135467912949563750"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2135475671858380807"
+    }
+   ]
+  },
   {
    "id": "c20961",
    "headline_nl": "Van Barneveld pakt openingsset in tweede ronde WK darts",
@@ -3357,33 +3376,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135036585888407722"
-    }
-   ]
-  },
-  {
-   "id": "c19860",
-   "headline_nl": "Bitmine bezit 5 procent van alle ether na 76 weken aankopen",
-   "summary_nl": "Bitmine kocht vorige week 6.548 ether en heeft nu 6.115.953 ETH in bezit, ongeveer 5 procent van het totale aanbod. Het bedrijf koopt al 76 weken achtereen ether.",
-   "rubriek": "Economie",
-   "score": 3.35,
-   "verified_at": "2026-12-21T14:31:35.172840+00:00",
-   "posted_at": "2026-12-21T13:39:09+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2135007287727342078"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2135007167652712591"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135020005154578835"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135050160564810154"
     }
    ]
   }
