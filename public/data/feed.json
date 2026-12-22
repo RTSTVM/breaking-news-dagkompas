@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T14:52:34.005591+00:00",
+ "generated": "2026-12-22T14:57:50.413721+00:00",
  "news": [
   {
    "id": "c20714",
@@ -17,6 +17,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135380123016720595"
+    }
+   ]
+  },
+  {
+   "id": "c20679",
+   "headline_nl": "Rusland intensiveert aanvallen op bruggen over de Dnjepr om Oekraïne te splitsen",
+   "summary_nl": "Rusland richt zijn aanvallen steeds vaker op bruggen over de Dnjepr, volgens verslaggever Christopher Miller. Het doel lijkt te zijn Oekraïne in een oostelijk en westelijk deel te splitsen.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-22T14:57:50.413721+00:00",
+   "posted_at": "2026-12-22T13:40:09+00:00",
+   "sources": [
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/christopherjm/status/2135369803280097314"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135387475090817213"
     }
    ]
   },
@@ -3313,25 +3332,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2134988683539550569"
-    }
-   ]
-  },
-  {
-   "id": "c19692",
-   "headline_nl": "Polen arresteert vier burgers om anti-Oekraïense activiteiten en spionage voor Rusland",
-   "summary_nl": "Polen heeft vier burgers aangehouden voor anti-Oekraïense activiteiten en spionage voor Rusland. Volgens Euronews werden de operaties vermoedelijk aangestuurd door de Russische militaire inlichtingendienst GRU, via een Italiaanse tussenpersoon en de Poolse leider van de groep.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-21T13:12:07.945770+00:00",
-   "posted_at": "2026-12-21T09:39:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134946742374162434"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2134998900356383167"
     }
    ]
   }
