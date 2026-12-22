@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:25:19.450097+00:00",
+ "generated": "2026-12-22T17:30:35.748480+00:00",
  "articles": [
   {
    "id": "c20843",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T17:25:19.439928+00:00"
+  },
+  {
+   "id": "c20825",
+   "headline": "CDC: VS hebben drie tot zeven jaar nodig om mazelen uit te roeien",
+   "rubriek": "Buitenland",
+   "lead": "De Amerikaanse gezondheidsdienst CDC heeft een plan gepresenteerd om mazelen in de Verenigde Staten opnieuw uit te roeien. Het land heeft daar volgens de dienst drie tot zeven jaar voor nodig.",
+   "body": "De CDC publiceerde dinsdag het plan om de eliminatiestatus voor mazelen terug te winnen. Het land was na 25 jaar grotendeels vrij van de ziekte. Nu stijgen het aantal besmettingen en het aantal doden.\n\nHet plan rust op vijf pijlers: paraatheid en bestrijding van uitbraken, betrokkenheid van gemeenschappen en het winnen van vertrouwen, het herstel van de groepsimmuniteit, het opsporen en in kaart brengen van de ziekte, en preventie en bestrijding wereldwijd.\n\nErica Schwartz, directeur van de CDC, lichtte de grote lijnen van het plan toe. Volgens haar kan het drie tot zeven jaar duren voordat de VS de ziekte terugdringen en de eliminatiestatus terugkrijgen.\n\n\"Deze inspanning is bedoeld om te voorkomen dat kinderen en volwassenen ziek worden van een ziekte waarvan we weten hoe we die kunnen voorkomen\", zei Schwartz. Ze zei dat president Trump, minister Kennedy van Volksgezondheid en zijijzelf die inzet delen.",
+   "published_at": "2026-12-22T16:12:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135408036961194367"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2135424635042705526"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20825.jpg",
+    "credit": "STAT",
+    "credit_url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss&utm_source=socialflow",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T17:30:32.045996+00:00"
   },
   {
    "id": "c20824",
@@ -17414,34 +17442,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T05:49:40.259595+00:00"
-  },
-  {
-   "id": "c16435",
-   "headline": "Nieuwe golf cyberaanvallen treft Australië, ook verzekeraar NIB getroffen",
-   "rubriek": "Tech",
-   "lead": "Een nieuwe golf cyberaanvallen treft Australië. Ook een webdienst van zorgverzekeraar NIB is geraakt. Premier Albanese wijst 'criminele elementen' aan als drijvende kracht erachter.",
-   "body": "De hacks breiden een aanval op de digitale infrastructuur van Australië verder uit. Behalve de webdienst van verzekeraar NIB zijn er meer doelwitten geraakt.\n\nEerder legden de aanvallen al supermarktketen Woolworths plat. Bedrijven in het hele land staan sindsdien op scherp en zijn gewaarschuwd.\n\nPremier Anthony Albanese zegt dat 'criminele elementen' achter de reeks cyberaanvallen zitten.",
-   "published_at": "2026-12-16T01:12:19+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2133007279989629194"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133013018451611885"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/5380607/pexels-photo-5380607.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Tima Miroshnichenko",
-    "credit_url": "https://www.pexels.com/@tima-miroshnichenko",
-    "pexels_id": 5380607,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T01:48:03.417992+00:00"
   }
  ]
 }

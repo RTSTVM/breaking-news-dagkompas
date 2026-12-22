@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:21:08.265158+00:00",
+ "generated": "2026-12-22T17:26:30.708710+00:00",
  "news": [
   {
    "id": "c20843",
@@ -17,6 +17,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2135423795192311921"
+    }
+   ]
+  },
+  {
+   "id": "c20825",
+   "headline_nl": "CDC: VS hebben drie tot zeven jaar nodig om mazelen uit te roeien",
+   "summary_nl": "De Amerikaanse gezondheidsdienst CDC schat dat de VS drie tot zeven jaar nodig hebben om mazelen te elimineren. Het land was na 25 jaar grotendeels vrij van de ziekte.",
+   "rubriek": "Buitenland",
+   "score": 3.9,
+   "verified_at": "2026-12-22T17:26:30.708710+00:00",
+   "posted_at": "2026-12-22T16:12:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135408036961194367"
+    },
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2135424635042705526"
     }
    ]
   },
@@ -568,6 +587,25 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/skysportsnews/status/2135361236858486901"
+    }
+   ]
+  },
+  {
+   "id": "c20584",
+   "headline_nl": "Nieuwe beelden tonen bus die van viaduct stort in Rotterdam",
+   "summary_nl": "Nieuwe video's laten zien hoe een bus van een viaduct in Rotterdam naar beneden stort. Het is nog onduidelijk wat de oorzaak en de gevolgen van het incident zijn.",
+   "rubriek": "Binnenland",
+   "score": 5.45,
+   "verified_at": "2026-12-22T17:26:30.708710+00:00",
+   "posted_at": "2026-12-22T11:42:25+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135340178784784890"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135425020440571999"
     }
    ]
   },
@@ -3310,52 +3348,6 @@
     {
      "name": "Wu Blockchain (Colin Wu)",
      "url": "https://x.com/wublockchain/status/2135011571940364361"
-    }
-   ]
-  },
-  {
-   "id": "c19773",
-   "headline_nl": "Eurostar getroffen door cyberaanval, klantgegevens mogelijk getroffen",
-   "summary_nl": "Eurostar heeft in het weekend een cyberaanval gemeld die klantgegevens raakt. Het is de nieuwste digitale verstoring in de Europese transportsector.",
-   "rubriek": "Tech",
-   "score": 5.4,
-   "verified_at": "2026-12-21T11:43:31.745458+00:00",
-   "posted_at": "2026-12-21T11:27:29+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/politicoeurope/status/2134974028976673195"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/bleepincomputer/status/2134976814653079563"
-    }
-   ]
-  },
-  {
-   "id": "c19771",
-   "headline_nl": "China roept chipbedrijven op na dreiging tegen nieuwe Amerikaanse exportregels",
-   "summary_nl": "China heeft chipbedrijven opgeroepen na de dreiging van nieuwe Amerikaanse exportbeperkingen voor AI-chips, meldt de Financial Times. Eerder had Peking al gedreigd met maatregelen tegen de Amerikaanse wetgeving.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-21T20:48:20.800355+00:00",
-   "posted_at": "2026-12-21T11:23:13+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2134972958191841518"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2135114440794054899"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2135245552824537371"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135261590173733196"
     }
    ]
   }
