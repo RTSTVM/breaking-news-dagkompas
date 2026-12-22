@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-22T13:12:22.003552+00:00",
+ "generated": "2026-12-22T13:18:40.469748+00:00",
  "videos": [
+  {
+   "date": "2026-12-22",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c20400",
+   "headline_nl": "Consumentenbond raadt AI-bot Muse op WhatsApp en Instagram af na test",
+   "rubriek": "Tech",
+   "duration_s": 30,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_6_131835.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_6_131835.jpg",
+   "produced_at": "2026-12-22T13:18:40.469595+00:00"
+  },
   {
    "date": "2026-12-22",
    "position": 5,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_2_092758.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_2_092758.jpg",
    "produced_at": "2026-12-12T09:28:05.221994+00:00"
-  },
-  {
-   "date": "2026-12-12",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c13497",
-   "headline_nl": "Schutter met hakenkruis doodt één persoon in moskee in Wisconsin; dader doodgeschoten",
-   "rubriek": "Buitenland",
-   "duration_s": 33,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_1_092047.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_1_092047.jpg",
-   "produced_at": "2026-12-12T09:20:55.109357+00:00"
   }
  ],
  "show": {
