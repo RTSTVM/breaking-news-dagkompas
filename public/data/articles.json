@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:41:32.294032+00:00",
+ "generated": "2026-12-22T17:46:43.204279+00:00",
  "articles": [
   {
    "id": "c20843",
@@ -900,6 +900,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T13:21:33.882576+00:00"
+  },
+  {
+   "id": "c20584",
+   "headline": "Nieuwe beelden tonen bus die van viaduct stort in Rotterdam",
+   "rubriek": "Binnenland",
+   "lead": "Er zijn nieuwe videobeelden opgedoken van de bus die in Rotterdam van een viaduct naar beneden stortte. De opnames laten zien hoe het voertuig over de rand valt.",
+   "body": "Op de beelden is te zien hoe de bus van het viaduct in Rotterdam valt. De video's zijn nieuw en laten het moment van de val van dichtbij zien.\n\nNU.nl en De Telegraaf publiceerden de beelden op dinsdag 22 december.",
+   "published_at": "2026-12-22T11:42:25+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135340178784784890"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135425020440571999"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20584.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/333463/video/nieuwe-beelden-tonen-hoe-bus-van-viaduct-stort-in-rotterdam.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T17:46:43.190266+00:00"
   },
   {
    "id": "c20571",
@@ -17410,34 +17438,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T04:27:27.930262+00:00"
-  },
-  {
-   "id": "c16457",
-   "headline": "Modi reist naar Brussel om handelsakkoord met EU te tekenen",
-   "rubriek": "Economie",
-   "lead": "De Indiase premier Narendra Modi komt woensdag naar Brussel om een handelsakkoord met de Europese Unie te ondertekenen. Het is de laatste etappe van zijn reis langs vier landen.",
-   "body": "Modi sloot eerder tijdens die reis al vergelijkbare handelsdeals met Canada en de Verenigde Staten. Brussel moet de reeks afronden met het verdrag tussen India en de EU.\n\nVolgens de Indiase parlementariër Harsh Vardhan Shringla dekt het akkoord een markt van 24 biljoen dollar. Hij zegt dat de EU en India op het punt staan de grootste handelsdeal te tekenen die beide partijen ooit sloten.\n\nBedrijven reageren positief op het verdrag. Onder meer Bosch en IKEA verwelkomen het akkoord. Over een koolstoftoeslag en bescherming van investeringen wordt nog gepraat.",
-   "published_at": "2026-12-16T02:01:30+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133019658307436867"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133105595733381142"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16457.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/economy/trade/modi-in-brussels-to-ink-eu-trade-pact-after-clinching-us-canada-deals",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T07:54:28.387328+00:00"
   }
  ]
 }
