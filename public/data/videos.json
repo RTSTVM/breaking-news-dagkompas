@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-22T02:26:32.276401+00:00",
+ "generated": "2026-12-22T09:29:45.319316+00:00",
  "videos": [
+  {
+   "date": "2026-12-22",
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c20459",
+   "headline_nl": "Man aangehouden na beschieting van stadsbus in Amsterdam",
+   "rubriek": "Binnenland",
+   "duration_s": 29,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_2_092940.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_2_092940.jpg",
+   "produced_at": "2026-12-22T09:29:45.319249+00:00"
+  },
   {
    "date": "2026-12-22",
    "position": 1,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_4_130841.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_4_130841.jpg",
    "produced_at": "2026-12-11T13:08:49.568015+00:00"
-  },
-  {
-   "date": "2026-12-11",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c13031",
-   "headline_nl": "Liberman herinvoert administratieve detentie voor extremistische joodse kolonisten",
-   "rubriek": "Buitenland",
-   "duration_s": 38,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_3_125119.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_3_125119.jpg",
-   "produced_at": "2026-12-11T12:51:32.602146+00:00"
   }
  ],
  "show": {
