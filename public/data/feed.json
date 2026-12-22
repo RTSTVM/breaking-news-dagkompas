@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T02:13:50.680106+00:00",
+ "generated": "2026-12-22T02:19:08.509901+00:00",
  "news": [
   {
    "id": "c20278",
@@ -17,6 +17,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135196639518208277"
+    }
+   ]
+  },
+  {
+   "id": "c20261",
+   "headline_nl": "Australië waarschuwt voor golf van oplichting na datadiefstallen bij cyberaanvallen",
+   "summary_nl": "De Australische minister van Cyberveiligheid, Tony Burke, verwacht de komende maanden een golf van oplichting. Criminelen kunnen de grote hoeveelheden gestolen gegevens uit recente cyberaanvallen misbruiken.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-22T02:19:08.509901+00:00",
+   "posted_at": "2026-12-22T00:12:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135166444002296003"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135197941975716220"
     }
    ]
   },
