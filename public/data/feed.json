@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T21:42:41.624664+00:00",
+ "generated": "2026-12-22T21:47:47.578505+00:00",
  "news": [
+  {
+   "id": "c21015",
+   "headline_nl": "50 Cent krijgt kerstgratie van gouverneur van New York",
+   "summary_nl": "De Amerikaanse rapper 50 Cent heeft van de gouverneur van New York kerstgratie gekregen. Het besluit is van de gouverneur en is op de kerstperiode gepland.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.6,
+   "verified_at": "2026-12-22T21:47:47.578505+00:00",
+   "posted_at": "2026-12-22T21:05:58+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2135481998999482529"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2135491136609276050"
+    }
+   ]
+  },
   {
    "id": "c21009",
    "headline_nl": "Anthropic publiceert cryptografieonderzoek over Bitcoin en post-quantumbeveiliging",
@@ -82,6 +101,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135470750471459180"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135492313606504641"
     }
    ]
   },
@@ -269,6 +292,10 @@
     {
      "name": "STAT",
      "url": "https://x.com/statnews/status/2135472965739225564"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135491569369133307"
     }
    ]
   },
@@ -3349,25 +3376,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135035357338931370"
-    }
-   ]
-  },
-  {
-   "id": "c19906",
-   "headline_nl": "Aandeel X-Energy stijgt na plannen met Amazon voor reactoren in Pennsylvania",
-   "summary_nl": "Het aandeel van kernenergiebedrijf X-Energy schoot omhoog nadat het bevestigde samen te werken met Amazon. Er komen reactoren bij een Vistra-locatie in Pennsylvania om de AI-bouw van stroom te voorzien.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-21T15:34:32.473134+00:00",
-   "posted_at": "2026-12-21T14:24:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135018468575527253"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135035312825090301"
     }
    ]
   }
