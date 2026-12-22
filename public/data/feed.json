@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T14:26:12.467890+00:00",
+ "generated": "2026-12-22T14:31:27.015365+00:00",
  "news": [
   {
    "id": "c20714",
@@ -22,8 +22,8 @@
   },
   {
    "id": "c20670",
-   "headline_nl": "Live: WK darts, Zonneveld en Noppert in actie",
-   "summary_nl": "Op het WK darts telt Zonneveld af naar de tweede ronde en volgt later Noppert. De liveblog van NU.nl bevat de actuele stand van zaken.",
+   "headline_nl": "Zonneveld pakt eerste set tegen Nebrida op WK darts",
+   "summary_nl": "Niels Zonneveld neemt op het WK darts een vroege voorsprong tegen Paolo Nebrida in de tweede ronde. De wedstrijd is nog gaande.",
    "rubriek": "Sport",
    "score": 5.25,
    "verified_at": "2026-12-22T14:15:41.701921+00:00",
@@ -36,6 +36,10 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2135377883854196925"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135381838268915845"
     }
    ]
   },
@@ -158,6 +162,25 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2135367034745549096"
+    }
+   ]
+  },
+  {
+   "id": "c20609",
+   "headline_nl": "Belgrado-burgemeester Šapić aangehouden in onderzoek",
+   "summary_nl": "De Servische autoriteiten hebben burgemeester Šapić van Belgrado aangehouden, een dag nadat oud-premier Vučević werd opgepakt op verdenking van beïnvloeding, misbruik van ambt, witwassen en belastingontduiking. Het verloop van het onderzoek en een eventueel verhoor zijn nog niet bekend.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-22T14:31:27.015365+00:00",
+   "posted_at": "2026-12-22T12:21:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135349900749541725"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135381839552589863"
     }
    ]
   },
@@ -3297,25 +3320,6 @@
     {
      "name": "Screen International",
      "url": "https://x.com/screendaily/status/2134991832983486602"
-    }
-   ]
-  },
-  {
-   "id": "c19675",
-   "headline_nl": "JPMorgan brengt blockchain-depositoplatform naar Japanse banken",
-   "summary_nl": "JPMorgan introduceert zijn blockchainplatform voor deposito's bij Japanse banken, dat grensoverschrijdende betalingen in acht valuta's 24/7 mogelijk maakt. Volgens Nikkei heeft één Japanse bank zich al aangemeld.",
-   "rubriek": "Economie",
-   "score": 4.35,
-   "verified_at": "2026-12-21T16:43:00.392207+00:00",
-   "posted_at": "2026-12-21T09:20:05+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/coindesk/status/2134941968065028312"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135051430960443395"
     }
    ]
   }
