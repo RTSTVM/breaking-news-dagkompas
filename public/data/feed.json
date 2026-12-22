@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:42:56.366536+00:00",
+ "generated": "2026-12-22T09:48:08.002538+00:00",
  "news": [
   {
    "id": "c20474",
@@ -36,6 +36,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2135301736013144406"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135309866780545157"
     }
    ]
   },
@@ -532,6 +536,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135289578491711739"
+    }
+   ]
+  },
+  {
+   "id": "c20243",
+   "headline_nl": "Novogratz moet 100 miljoen dollar betalen na afgeblazen fusie met BitGo",
+   "summary_nl": "Een rechter heeft bepaald dat crypto-ondernemer Michael Novogratz 100 miljoen dollar moet betalen omdat hij de geplande fusie van zijn bedrijf Galaxy Digital met wallet-bedrijf BitGo meer dan vier jaar geleden heeft beëindigd. Het bericht is van Bloomberg.",
+   "rubriek": "Economie",
+   "score": 4.95,
+   "verified_at": "2026-12-22T09:48:08.002538+00:00",
+   "posted_at": "2026-12-21T23:18:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135152852989255934"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135310626717335686"
     }
    ]
   },
@@ -3289,29 +3312,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2134920872188104715"
-    }
-   ]
-  },
-  {
-   "id": "c19529",
-   "headline_nl": "Nscale pauzeert datacenterproject van 45 miljard dollar na deels ingestorte bouw",
-   "summary_nl": "Onderdelen van een datacenter van 45 miljard dollar dat Nscale in de VS bouwt, zijn enkele dagen voor het stopzetten van het project ingestort. Het bedrijf heeft het project daarna gepauzeerd, meldt Bloomberg.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-21T07:22:33.055785+00:00",
-   "posted_at": "2026-12-21T05:32:20+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2134884654658310352"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134911258818154659"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2134990040530829647"
     }
    ]
   }
