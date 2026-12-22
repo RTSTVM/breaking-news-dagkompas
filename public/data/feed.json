@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:06:26.738704+00:00",
+ "generated": "2026-12-22T09:11:36.135411+00:00",
  "news": [
   {
    "id": "c20437",
@@ -120,6 +120,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135263079579394261"
+    }
+   ]
+  },
+  {
+   "id": "c20366",
+   "headline_nl": "Bitcoin-ETF's verliezen 217 miljoen dollar, ether-fondsen trekken 26,6 miljoen aan",
+   "summary_nl": "Amerikaanse spot-bitcoin-ETF's kenden op 21 december netto uitstroom van 217 miljoen dollar. Grayscale's Bitcoin Mini Trust had de grootste instroom, terwijl spot-ether-ETF's 26,6 miljoen dollar aantrokken.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-22T09:11:36.135411+00:00",
+   "posted_at": "2026-12-22T05:45:20+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135250315087696214"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135300956182941798"
     }
    ]
   },
@@ -852,8 +871,8 @@
   },
   {
    "id": "c20091",
-   "headline_nl": "Netanyahu gaf Eisenkot bij overdracht niet door dat Iran-aanval werd voorbereid",
-   "summary_nl": "Volgens een rapport van The Times of Israel heeft Netanyahu bij de machtsoverdracht aan Eisenkot niet verteld dat hij voorbereidingen had bevolen voor een aanval op Iran. Het bericht versterkt de spanningen tussen de twee Israëlische leiders.",
+   "headline_nl": "Netanyahu beschuldigt Eisenkot van annulering Iran-aanval; regering ontkent",
+   "summary_nl": "Oud-premier Netanyahu beschuldigt zijn opvolger Eisenkot ervan een door hem bevolen aanval op Iran te hebben geannuleerd. De regering-Eisenkot ontkent die beschuldiging.",
    "rubriek": "Buitenland",
    "score": 6.8,
    "verified_at": "2026-12-22T04:53:15.679978+00:00",
@@ -870,6 +889,10 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2135258111770341381"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135301580886843768"
     }
    ]
   },
@@ -3309,33 +3332,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135006388627665063"
-    }
-   ]
-  },
-  {
-   "id": "c19514",
-   "headline_nl": "Marcos benoemt Sotto tot vicepresident van de Filipijnen",
-   "summary_nl": "President Marcos heeft oud-komiek Tito Sotto genomineerd als nieuwe vicepresident. De benoeming volgt op de afzetting van Duterte.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-21T05:38:37.518663+00:00",
-   "posted_at": "2026-12-21T04:48:48+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2134873700285702149"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2134885204393132305"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2134878392382111988"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2134989795327693109"
     }
    ]
   }

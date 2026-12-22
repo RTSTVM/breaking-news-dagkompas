@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:07:48.257356+00:00",
+ "generated": "2026-12-22T09:13:01.327919+00:00",
  "articles": [
   {
    "id": "c20437",
@@ -172,6 +172,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T06:43:19.804844+00:00"
+  },
+  {
+   "id": "c20366",
+   "headline": "Bitcoin-ETF's verliezen 217 miljoen dollar, ether-fondsen trekken 26,6 miljoen aan",
+   "rubriek": "Economie",
+   "lead": "Amerikaanse spot-bitcoin-ETF's zagen op maandag 21 december per saldo 217 miljoen dollar het fonds verlaten. Spot-ether-ETF's trokken juist 26,6 miljoen dollar aan.",
+   "body": "De uitstroom bij de bitcoinfondsen kwam uit op 216,6 miljoen dollar. Bitcoin zelf stond rond het moment van de cijfers in de buurt van 45.500 dollar.\n\nOndanks de uitstroom was er één fonds met een instroom. Grayscale's Bitcoin Mini Trust (BTC) noteerde de grootste instroom van alle afzonderlijke fondsen: 8,68 miljoen dollar.\n\nBij ether was het beeld anders. De Amerikaanse spot-ether-ETF's haalden 26,62 miljoen dollar aan nieuw geld op. Het is de derde handelsdag op rij met een netto instroom voor deze fondsen. Ether stond rond 1.475 dollar.",
+   "published_at": "2026-12-22T05:45:20+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135250315087696214"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135300956182941798"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5980599/pexels-photo-5980599.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "kaboompics",
+    "credit_url": "https://www.pexels.com/@karola-g",
+    "pexels_id": 5980599,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T09:13:01.319623+00:00"
   },
   {
    "id": "c20364",
@@ -17426,38 +17454,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T18:47:47.024160+00:00"
-  },
-  {
-   "id": "c15979",
-   "headline": "SEC geeft WisdomTree groen licht voor tokenized ETF op 500 grote Amerikaanse bedrijven",
-   "rubriek": "Economie",
-   "lead": "Medewerkers van de Amerikaanse toezichthouder SEC hebben WisdomTree een no-action letter gegeven voor een ETF die beleggers zowel als gewoon aandeel als als token op de blockchain kunnen houden. Volgens WisdomTree is het de eerste brief van dit type.",
-   "body": "De brief kwam van de afdeling Investment Management van de SEC en werd dinsdag afgegeven. Hij beschrijft hoe een ETF onder de Amerikaanse Investment Company Act van 1940 zijn aandelen rechtstreeks op de blockchain mag uitgeven, naast de gewone aandelen. Houders kunnen één-op-één wisselen tussen beide vormen.\n\nDe voorgestelde ETF volgt een index van 500 grote Amerikaanse bedrijven. Beleggers kunnen hun aandelen houden op een rekening bij een broker of als token in een goedgekeurde cryptowallet. In beide vormen hebben ze dezelfde stemrechten en dividendrechten.\n\nBeleggers met een goedgekeurde wallet kunnen de aandelen rechtstreeks aan elkaar verhandelen, ook buiten de reguliere beurstijden. De aandelen kunnen bovendien verhandeld worden op bepaalde handelsplatformen die werken onder de Innovation Exemption van de SEC.\n\nBijzonder is volgens WisdomTree dat de uitgever zelf de tokens aanmaakt. Het token is daarmee het fondsaandeel zelf, met dezelfde rechten en economische waarde als elk ander aandeel. Het is dus geen bewijs van bewaring door een derde en ook geen contract dat alleen de koers volgt. Veel andere initiatieven tokeniseren bestaande effecten via tussenpersonen of laten de afwikkeling op oude systemen draaien. WisdomTree zegt dat zijn aanpak ook door andere ETF's met vergelijkbare kenmerken te volgen is.\n\n\"Deze brief opent de deur voor WisdomTree en de bredere sector om getokeniseerde en traditionele aandelen binnen één ETF aan te bieden\", zegt Ryan Louvar, chief legal officer van WisdomTree Onchain. Volgens hem gebeurt dat onder een bestaand regelgevend kader en met dezelfde beleggersbescherming als bij elke andere ETF.\n\nWisdomTree noemt als voordelen van de onchain-variant bijna directe afwikkeling, overdracht tussen goedgekeurde wallets buiten beurstijden en het direct inzetten van aandelen als onderpand. Eerder dit jaar kreeg het bedrijf al toestemming van de SEC voor handel rond de klok en directe afwikkeling van zijn getokeniseerde geldmarktfonds WTGXX.\n\nWisdomTree wil een ETF met deze structuur lanceren, maar noemt geen datum. Het bedrijf benadrukt dat een no-action letter alleen betekent dat SEC-medewerkers geen handhaving aanbevelen. Het is geen goedkeuring of steunbetuiging van de SEC voor een product.",
-   "published_at": "2026-12-15T15:45:25+00:00",
-   "sources": [
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2132864614660559324"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2132866118578553058"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2132910375356002391"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c15979.jpg",
-    "credit": "Decrypt",
-    "credit_url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain?utm_source=twitter&utm_medium=social&utm_campaign=auto",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T18:58:30.319299+00:00"
   }
  ]
 }
