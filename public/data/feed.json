@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:01:16.814587+00:00",
+ "generated": "2026-12-22T11:06:32.989045+00:00",
  "news": [
   {
    "id": "c20529",
@@ -36,6 +36,44 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135327379769757967"
+    }
+   ]
+  },
+  {
+   "id": "c20502",
+   "headline_nl": "Grote hack bij advocatenkantoor: hackers kregen toegang tot mailboxen",
+   "summary_nl": "Hackers hebben zich toegang verschaft tot mailboxen van medewerkers van een advocatenkantoor, meldt NU.nl. Het is nog onduidelijk welke gegevens zijn buitgemaakt.",
+   "rubriek": "Binnenland",
+   "score": 4.8,
+   "verified_at": "2026-12-22T11:06:32.989045+00:00",
+   "posted_at": "2026-12-22T09:57:35+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135313794045739225"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135329562007363714"
+    }
+   ]
+  },
+  {
+   "id": "c20494",
+   "headline_nl": "US-futures lager na vierdaagse rally, Congres beperkt AI-chipexport naar China",
+   "summary_nl": "Amerikaanse aandelenfutures wijzen op een lagere opening na een rally van vier dagen. Het Amerikaanse Congres wil de toegang van China tot AI-chips beperken, wat het risico op Chinese tegenmaatregelen vergroot.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-22T11:06:32.989045+00:00",
+   "posted_at": "2026-12-22T09:48:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135311395268780509"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2135328733544235227"
     }
    ]
   },
@@ -3270,52 +3308,6 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2135069632415281597"
-    }
-   ]
-  },
-  {
-   "id": "c19589",
-   "headline_nl": "China bevestigt drie MERS-infecties in Urumqi, eerste uitbraak in elf jaar",
-   "summary_nl": "Chinese autoriteiten hebben drie ongebruikelijke MERS-infecties bevestigd in de stad Urumqi in het noordwesten van het land. Eerder werd al één dode gemeld, en het is onduidelijk hoe het virus die regio heeft bereikt.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-21T09:53:45.292589+00:00",
-   "posted_at": "2026-12-21T07:13:17+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2134910059368902911"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134949008577638548"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2134950468581204430"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2134961146436153486"
-    }
-   ]
-  },
-  {
-   "id": "c19588",
-   "headline_nl": "Kering boekt 1,2 miljard euro afschrijving op belang in Valentino",
-   "summary_nl": "Luxeconcern Kering neemt een afschrijving van 1,2 miljard euro op zijn belang van 30 procent in het Italiaanse modebedrijf Valentino. Het bericht is van Bloomberg.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-21T11:17:12.160256+00:00",
-   "posted_at": "2026-12-21T07:12:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134909748772319611"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2134968998135463997"
     }
    ]
   }
