@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:25:18.563335+00:00",
+ "generated": "2026-12-22T08:30:27.618536+00:00",
  "news": [
   {
    "id": "c20437",
@@ -135,6 +135,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2135269648408977843"
+    }
+   ]
+  },
+  {
+   "id": "c20358",
+   "headline_nl": "Europese autoverkopen stijgen tiende maand op rij in november",
+   "summary_nl": "De autoverkopen in Europa zijn in november voor de tiende maand op rij gestegen, aldus Bloomberg. De groeiende vraag naar elektrische auto's zorgt voor concurrentie tussen Europese fabrikanten en Chinese rivalen.",
+   "rubriek": "Economie",
+   "score": 4.95,
+   "verified_at": "2026-12-22T08:30:27.618536+00:00",
+   "posted_at": "2026-12-22T05:18:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135243449154572481"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135290592800444506"
     }
    ]
   },
@@ -3309,25 +3328,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/FT/status/2134576666538082635"
-    }
-   ]
-  },
-  {
-   "id": "c19464",
-   "headline_nl": "Amerikaans Congres keurt ingrijpende hervorming college-sport goed",
-   "summary_nl": "Het Congres heeft een grootschalige hervorming van het universitaire sportsysteem goedgekeurd. De wet gaat nu naar president Trump voor ondertekening.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-20T15:49:02.213832+00:00",
-   "posted_at": "2026-12-20T08:45:09+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2134613204214976692"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134570788351045895"
     }
    ]
   }
