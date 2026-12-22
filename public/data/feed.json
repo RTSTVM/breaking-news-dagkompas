@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-22T09:11:36.135411+00:00",
+ "generated": "2026-12-22T09:16:58.552905+00:00",
  "news": [
+  {
+   "id": "c20468",
+   "headline_nl": "Mark Otten blijft tot het einde van het seizoen hoofdtrainer van FC Utrecht",
+   "summary_nl": "Na een sterke reeks blijft Mark Otten de rest van het seizoen hoofdtrainer van FC Utrecht. Hiermee is de club voorlopig niet op zoek naar een nieuwe coach.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-22T09:16:58.552905+00:00",
+   "posted_at": "2026-12-22T09:06:59+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2135301060969574560"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2135301736013144406"
+    }
+   ]
+  },
+  {
+   "id": "c20459",
+   "headline_nl": "Man aangehouden na beschieting van stadsbus in Amsterdam",
+   "summary_nl": "De politie heeft een man aangehouden die verdacht wordt van de beschieting van een stadsbus in Amsterdam. Over het motief en eventuele gewonden is in het bericht nog niets bekendgemaakt.",
+   "rubriek": "Binnenland",
+   "score": 6.2,
+   "verified_at": "2026-12-22T09:16:58.552905+00:00",
+   "posted_at": "2026-12-22T08:52:49+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135297497622810700"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135302112703836559"
+    }
+   ]
+  },
   {
    "id": "c20437",
    "headline_nl": "Duitse darter Schindler verdedigt landgenoot die overspoeld wordt met haat",
@@ -227,6 +265,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135292471185662428"
+    }
+   ]
+  },
+  {
+   "id": "c20336",
+   "headline_nl": "Jay-Z treedt op tijdens Super Bowl LXI-halftime show",
+   "summary_nl": "Apple Music heeft een teaser uitgebracht waarin Jay-Z wordt aangekondigd als artiest van de halftime show van Super Bowl LXI. Het gaat om een promotionele aankondiging van het optreden.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.15,
+   "verified_at": "2026-12-22T09:16:58.552905+00:00",
+   "posted_at": "2026-12-22T04:03:22+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2135224652050121175"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135302430585659411"
     }
    ]
   },
@@ -3267,71 +3324,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2134979924570116594"
-    }
-   ]
-  },
-  {
-   "id": "c19510",
-   "headline_nl": "Zanger Frankie Valli van The Four Seasons overleden, 92 jaar oud",
-   "summary_nl": "Frankie Valli, de leadzanger van The Four Seasons met zijn kenmerkende falsetstem, is op 92-jarige leeftijd overleden. Hij was bekend van hits als 'Sherry' en 'Can't Take My Eyes Off You'.",
-   "rubriek": "Cultuur en leven",
-   "score": 5.95,
-   "verified_at": "2026-12-21T05:38:37.518663+00:00",
-   "posted_at": "2026-12-21T04:58:16+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2134885095521587678"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2134876081165308360"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134885589958697403"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2134888624319537235"
-    }
-   ]
-  },
-  {
-   "id": "c19512",
-   "headline_nl": "Israëlische premier Eisenkot veroordeelt gewelddadige anti-regeringsprotesten",
-   "summary_nl": "Premier Gadi Eisenkot heeft de gewelddadige protesten tegen de regering in Israël veroordeeld. De onrust houdt aan.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-21T09:38:02.503074+00:00",
-   "posted_at": "2026-12-21T04:51:17+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2134874325178073423"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2134945120705511779"
-    }
-   ]
-  },
-  {
-   "id": "c19536",
-   "headline_nl": "Britse premier: ongeoorloofde briefings tegen koning over Lords moeten stoppen",
-   "summary_nl": "De Britse premier stelt dat ongeoorloofde briefings tegen de koning over het afschaffen van het House of Lords onmiddellijk moeten stoppen. Hij probeert een zeldzame breuk tussen Downing Street en Buckingham Palace te herstellen.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-21T13:43:43.936174+00:00",
-   "posted_at": "2026-12-21T04:51:13+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2134874306324705628"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135006388627665063"
     }
    ]
   }
