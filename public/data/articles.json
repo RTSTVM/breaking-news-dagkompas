@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-22T07:45:14.856973+00:00",
+ "generated": "2026-12-22T07:50:27.255024+00:00",
  "articles": [
+  {
+   "id": "c20405",
+   "headline": "Pogačar negeerde politie-instructies tijdens recordbeklimming, 'spookrijder'-verwijt",
+   "rubriek": "Sport",
+   "lead": "Wielrenner Tadej Pogačar zou tijdens een recordbeklimming instructies van de politie hebben genegeerd. Hij wordt daarbij een 'spookrijder' genoemd.",
+   "body": "Volgens de berichtgeving trok Pogačar zich tijdens de recordbeklimming niets aan van aanwijzingen van de politie. Het verwijt: hij reed als 'spookrijder' en volgde de instructies niet op.\n\nIn de berichtgeving klinkt ook de vraag: 'Hoe kunnen we respect verwachten?'",
+   "published_at": "2026-12-22T07:11:20+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2135271955372646794"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135273710982500387"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/17239267/pexels-photo-17239267.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Tuvalum",
+    "credit_url": "https://www.pexels.com/@tuvalum-63699796",
+    "pexels_id": 17239267,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T07:50:27.248059+00:00"
+  },
   {
    "id": "c20400",
    "headline": "Consumentenbond raadt AI-bot Muse op WhatsApp en Instagram af na test",
@@ -17436,34 +17464,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-15T22:26:30.563911+00:00"
-  },
-  {
-   "id": "c15939",
-   "headline": "Fed-vicevoorzitter Bowman legt verklaring af over toezicht en regelgeving",
-   "rubriek": "Economie",
-   "lead": "Michelle Bowman, vicevoorzitter voor toezicht van de Federal Reserve, gaf in de Amerikaanse Senaat een update over het bankentoezicht. Ze meldde afgeronde kapitaalregels, nieuwe stresstestregels en een tweede rapport over de val van Silicon Valley Bank.",
-   "body": "Bowman sprak voor de bankencommissie van de Senaat. Ze zei dat de Fed sinds haar vorige optreden in februari verder is gegaan met het moderniseren van toezicht en regelgeving. Zo zijn de Basel III-hervormingen en de aanpassingen aan het stresstestkader afgerond.\n\nVorige week rondde de Fed ook de regels voor risicogewogen kapitaal en voor de extra kapitaaleis voor wereldwijd systeemrelevante banken af. Daarmee zijn alle vier pijlers van het kapitaalkader hervormd: stresstests, de aanvullende hefboomratio, risicogewogen kapitaaleisen en de GSIB-toeslag. Volgens Bowman volgde de Fed daarbij geen vooraf vastgesteld totaaldoel voor kapitaal. De hervormingen schrappen dubbele berekeningen en laten eisen beter aansluiten op het werkelijke risico. Ze moeten ook de schommelingen in die eisen verkleinen.\n\nOp 30 september werd het stresstestkader aangepast. De Fed moet jaarlijks gedetailleerde informatie over de modellen en de scenario's publiceren, waarop het publiek kan reageren. Voor de buffereis wordt het gemiddelde van de twee meest recente tests gebruikt. Banken krijgen bovendien meer tijd om aan nieuwe bufferseisen te voldoen.\n\nVoor kleinere banken wijzen de toezichthouders de drempel voor een onderzoekscyclus van 18 maanden op van 3 naar 6 miljard dollar. Dat volgt uit de 21st Century ROAD to Housing Act. De Fed kijkt ook naar bredere hervormingen van drempels op basis van balanstotaal. Daarbij hoort de definitie van een community bank van 10 miljard dollar, die al 15 jaar ongewijzigd is. Er kwam ook nieuwe richtlijn voor het beheer van risico's bij derden, met een handleiding voor kleine banken.\n\nIn november publiceerde de Starling Advisory Group het tweede rapport over de ondergang van Silicon Valley Bank in 2023. Volgens dat rapport nam het toezichtspersoneel van de Fed stevige maatregelen, maar slaagden die er niet in de belangrijkste kwetsbaarheden van de bank weg te nemen. Het rapport wijt dat aan versnipperde verantwoordelijkheid en bevoegdheden tussen de Board en de regionale Reserve Banks.\n\nTijdens de hoorzitting vroeg senator Ruben Gallego wie de schade draagt als de AI-agent van een consument op eigen houtje geld zonder toestemming overmaakt. Bowman zei niet zeker te weten wie verantwoordelijk zou zijn. Volgens haar is dat een aansprakelijkheidskwestie voor de rechter. De Comptroller of the Currency zei dat veel banken bezig zijn klanten te verbieden AI-agents van derden te gebruiken.",
-   "published_at": "2026-12-15T15:13:24+00:00",
-   "sources": [
-    {
-     "name": "Federal Reserve",
-     "url": "https://x.com/federalreserve/status/2132856555317887049"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2132888087264985130"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/7447655/pexels-photo-7447655.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Brett Sayles",
-    "credit_url": "https://www.pexels.com/@brett-sayles",
-    "pexels_id": 7447655,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-15T17:22:49.851877+00:00"
   }
  ]
 }
