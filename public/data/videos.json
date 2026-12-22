@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-22T10:53:30.080352+00:00",
+ "generated": "2026-12-22T13:12:22.003552+00:00",
  "videos": [
+  {
+   "date": "2026-12-22",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c20383",
+   "headline_nl": "ECB zal naar verwachting opnieuw de rente verhogen bij start van tijdperk-De Cos",
+   "rubriek": "Economie",
+   "duration_s": 25,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_5_131207.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_5_131207.jpg",
+   "produced_at": "2026-12-22T13:12:22.003386+00:00"
+  },
   {
    "date": "2026-12-22",
    "position": 4,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_1_092047.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_1_092047.jpg",
    "produced_at": "2026-12-12T09:20:55.109357+00:00"
-  },
-  {
-   "date": "2026-12-11",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c12617",
-   "headline_nl": "EU wil nieuwe handelsinstrumenten inzetten tegen China",
-   "rubriek": "Economie",
-   "duration_s": 36,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_6_133204.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-11/item_6_133204.jpg",
-   "produced_at": "2026-12-11T13:32:13.940580+00:00"
   }
  ],
  "show": {
