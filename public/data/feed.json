@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:37:34.491002+00:00",
+ "generated": "2026-12-22T21:42:41.624664+00:00",
  "news": [
   {
    "id": "c21009",
@@ -120,6 +120,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2135453834101096724"
+    }
+   ]
+  },
+  {
+   "id": "c20929",
+   "headline_nl": "Mogelijk vertrek Dick Schreuder bij NEC zorgt voor onrust onder supporters",
+   "summary_nl": "Supporters van NEC zijn opgeschrikt door het mogelijke vertrek van succestrainer Dick Schreuder, volgens De Telegraaf. Het gaat om een geruchtenbericht zonder bevestiging van de club.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-22T21:42:41.624664+00:00",
+   "posted_at": "2026-12-22T18:37:06+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135444535865995407"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2135490409803464938"
     }
    ]
   },
@@ -2149,6 +2168,29 @@
    ]
   },
   {
+   "id": "c20248",
+   "headline_nl": "Commerzbank-topman Orlopp en drie bestuurders bieden ontslag aan na overname door UniCredit",
+   "summary_nl": "Commerzbank-CEO Bettina Orlopp en drie andere leden van de bestuursraad hebben aangeboden af te treden. Daarmee maakt de Duitse bank ruimte voor UniCredit, dat inmiddels de controle heeft over de bank.",
+   "rubriek": "Economie",
+   "score": 6.15,
+   "verified_at": "2026-12-22T21:42:41.624664+00:00",
+   "posted_at": "2026-12-21T23:39:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135158139905270044"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135333292933095851"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135490421983699263"
+    }
+   ]
+  },
+  {
    "id": "c20247",
    "headline_nl": "Acteur Richard Portnow (The Sopranos) overleden op 79-jarige leeftijd",
    "summary_nl": "Acteur Richard Portnow, bekend van zijn rol in The Sopranos, is op 79-jarige leeftijd overleden. The Hollywood Reporter meldt het overlijden als vaststaand feit.",
@@ -3326,52 +3368,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2135035312825090301"
-    }
-   ]
-  },
-  {
-   "id": "c19900",
-   "headline_nl": "Amazon laat AI-assistent van startup Instinct winkelen in zijn webwinkel",
-   "summary_nl": "Amazon staat toe dat de AI-assistent van startup Instinct gebruikers helpt bij het winkelen in de online winkel. Eerder blokkeerde Amazon bots van andere aanbieders.",
-   "rubriek": "Tech",
-   "score": 4.35,
-   "verified_at": "2026-12-21T14:36:54.295770+00:00",
-   "posted_at": "2026-12-21T14:18:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135016957397061820"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135020784066138407"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/techcrunch/status/2135025778744004985"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135065266014818671"
-    }
-   ]
-  },
-  {
-   "id": "c19894",
-   "headline_nl": "Roberto Martínez wordt nieuwe bondscoach van de Verenigde Staten",
-   "summary_nl": "Roberto Martínez tekent als nieuwe bondscoach van het Amerikaanse elftal en volgt Mauricio Pochettino op. Hij koos voor het Amerikaanse team, nadat hij eerder mondeling had toegezegd naar de Qatarese voetbalbond te gaan.",
-   "rubriek": "Sport",
-   "score": 4.95,
-   "verified_at": "2026-12-21T14:20:40.476684+00:00",
-   "posted_at": "2026-12-21T14:14:49+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2135016143303946315"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135016510280360446"
     }
    ]
   }
