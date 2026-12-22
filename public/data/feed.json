@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T14:15:41.701921+00:00",
+ "generated": "2026-12-22T14:20:57.292412+00:00",
  "news": [
   {
    "id": "c20670",
@@ -953,6 +953,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135249611606413760"
+    }
+   ]
+  },
+  {
+   "id": "c20306",
+   "headline_nl": "Zuid-Koreaanse bitcoin-houder Bitmax stijgt 30% na plan om alle bitcoin te verkopen",
+   "summary_nl": "Het aandeel van Bitmax, het grootste beursgenoteerde bitcoinbedrijf van Zuid-Korea, schoot op 22 december naar de maximale dagstijging. Het bedrijf kondigde aan zijn volledige bezit van 551,5 bitcoin te willen verkopen.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-22T14:20:57.292412+00:00",
+   "posted_at": "2026-12-22T02:48:59+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135205932116443476"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135378574832009506"
     }
    ]
   },
@@ -3301,29 +3320,6 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2134951058820710633"
-    }
-   ]
-  },
-  {
-   "id": "c19671",
-   "headline_nl": "Oekraïense minister voor veteranen Vitali Kim gaat het leger in",
-   "summary_nl": "Oekraïense minister voor Veteranenzaken Vitali Kim meldt zich bij het leger. Eerder had hij aangekondigd dit te willen doen.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-21T09:58:56.105466+00:00",
-   "posted_at": "2026-12-21T09:09:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134939192664686932"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2134950079433789752"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135042658695299225"
     }
    ]
   }
