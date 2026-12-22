@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:02:19.323950+00:00",
+ "generated": "2026-12-22T07:07:23.359279+00:00",
  "news": [
   {
    "id": "c20383",
@@ -17,6 +17,44 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135263079579394261"
+    }
+   ]
+  },
+  {
+   "id": "c20364",
+   "headline_nl": "Khaled slaat beëdiging als Maleisische viceprimier over terwijl Anwar en Umno botsen",
+   "summary_nl": "De door premier Anwar gekozen viceprimier Khaled is niet aanwezig bij zijn beëdiging, wat de breuk tussen Anwar en de partij Umno verder zichtbaar maakt. Het geschil maakt een tweede termijn voor Anwar steeds onzekerder.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-22T07:07:23.359279+00:00",
+   "posted_at": "2026-12-22T05:35:46+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135247907624259969"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135269507107283073"
+    }
+   ]
+  },
+  {
+   "id": "c20357",
+   "headline_nl": "Een van de twee koelsystemen op ISS uitgevallen, bemanning veilig",
+   "summary_nl": "Een van de twee koelsystemen van het ruimtestation ISS is uitgevallen, zo meldt NU.nl. De bemanning is veilig.",
+   "rubriek": "Tech",
+   "score": 4.6,
+   "verified_at": "2026-12-22T07:07:23.359279+00:00",
+   "posted_at": "2026-12-22T05:19:18+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135243762137784590"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135269648408977843"
     }
    ]
   },
@@ -292,6 +330,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135144570782441942"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135269120308281791"
     }
    ]
   },
