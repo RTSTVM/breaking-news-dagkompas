@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:47:27.799091+00:00",
+ "generated": "2026-12-22T17:52:37.602902+00:00",
  "news": [
   {
    "id": "c20843",
@@ -44,6 +44,25 @@
    ]
   },
   {
+   "id": "c20827",
+   "headline_nl": "Modderstroom in Peru doodt minstens 23 mensen na El Niño-regens",
+   "summary_nl": "In Peru zijn bij een nieuwe modderstroom minstens 23 mensen omgekomen, volgens autoriteiten. De stroom werd veroorzaakt door regens die samenhangen met El Niño.",
+   "rubriek": "Buitenland",
+   "score": 7.05,
+   "verified_at": "2026-12-22T17:52:37.602902+00:00",
+   "posted_at": "2026-12-22T16:20:24+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135410131667931408"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2135431821424840869"
+    }
+   ]
+  },
+  {
    "id": "c20825",
    "headline_nl": "CDC: VS hebben drie tot zeven jaar nodig om mazelen uit te roeien",
    "summary_nl": "De Amerikaanse gezondheidsdienst CDC schat dat de VS drie tot zeven jaar nodig hebben om mazelen te elimineren. Het land was na 25 jaar grotendeels vrij van de ziekte.",
@@ -82,6 +101,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135429989310824736"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135431680018043074"
     }
    ]
   },
@@ -1594,8 +1617,8 @@
   },
   {
    "id": "c20289",
-   "headline_nl": "Democraten willen verkoop Rode Kruis-hoofdkantoor aan Trump-bibliotheek blokkeren",
-   "summary_nl": "Democraten hebben aangekondigd de geruchten over de verkoop van het hoofdkantoor van het Amerikaanse Rode Kruis aan een stichting voor de Trump-bibliotheek tegen te willen houden. De verkoop is nog niet definitief.",
+   "headline_nl": "Trump: Rode Kruis-hoofdkantoor wordt deel van Witte Huis-complex",
+   "summary_nl": "Trump zegt dat het hoofdkantoor van het Amerikaanse Rode Kruis onderdeel wordt van het Witte Huis-complex. Democraten willen de verkoop van het gebouw aan de Trump-bibliotheek blokkeren.",
    "rubriek": "Buitenland",
    "score": 4.95,
    "verified_at": "2026-12-22T12:40:51.756403+00:00",
@@ -3329,25 +3352,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2135057721699271008"
-    }
-   ]
-  },
-  {
-   "id": "c19802",
-   "headline_nl": "Marathonloper Mikky Keetels krijgt slecht nieuws op laatste moment door taalprobleem",
-   "summary_nl": "Marathonloper Mikky Keetels kreeg op het laatste moment vervelend nieuws, omdat hij geen Italiaans spreekt en daardoor niets doorhad. Het gaat om een sportanekdote zonder grote maatschappelijke gevolgen.",
-   "rubriek": "Sport",
-   "score": 3.35,
-   "verified_at": "2026-12-21T12:30:36.448035+00:00",
-   "posted_at": "2026-12-21T12:03:19+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2134983050228314181"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2134988146655826310"
     }
    ]
   }
