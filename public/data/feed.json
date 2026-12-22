@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T18:29:23.652294+00:00",
+ "generated": "2026-12-22T18:34:34.035144+00:00",
  "news": [
   {
    "id": "c20843",
@@ -59,6 +59,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2135431821424840869"
+    }
+   ]
+  },
+  {
+   "id": "c20823",
+   "headline_nl": "Vroege toegang tot OpenAI-model kost mogelijk honderden miljoenen dollar",
+   "summary_nl": "Een vroege toegang tot een nieuw model van OpenAI kan volgens NU.nl honderden miljoenen dollars kosten. Het gaat om een financiële voorwaarde voor afnemers die als eerste met de technologie willen werken.",
+   "rubriek": "Tech",
+   "score": 3.55,
+   "verified_at": "2026-12-22T18:34:34.035144+00:00",
+   "posted_at": "2026-12-22T16:14:13+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135408575874834601"
+    },
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2135442777353678869"
     }
    ]
   },
@@ -179,8 +198,8 @@
   },
   {
    "id": "c20768",
-   "headline_nl": "Medisch team Maradona veroordeeld tot 8 tot 10 jaar cel wegens doodslag",
-   "summary_nl": "Een Argentijnse rechtbank heeft de arts, psychiater en medisch coördinator van Diego Maradona veroordeeld tot celstraffen van acht tot tien jaar. Ze zijn schuldig bevonden aan het veroorzaken van zijn dood.",
+   "headline_nl": "Argentijnse rechter veroordeelt zes in Maradona-zaak; arts krijgt tien jaar cel",
+   "summary_nl": "Een Argentijnse rechtbank heeft zes mensen veroordeeld in de zaak rond de dood van Diego Maradona. De arts die medisch verantwoordelijk was, krijgt tien jaar cel.",
    "rubriek": "Buitenland",
    "score": 4.15,
    "verified_at": "2026-12-22T15:51:07.841057+00:00",
@@ -553,6 +572,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135375592035885078"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2135443085362418163"
     }
    ]
   },
@@ -1640,8 +1663,8 @@
   },
   {
    "id": "c20289",
-   "headline_nl": "Trump: Rode Kruis-hoofdkantoor wordt deel van Witte Huis-complex",
-   "summary_nl": "Trump zegt dat het hoofdkantoor van het Amerikaanse Rode Kruis onderdeel wordt van het Witte Huis-complex. Democraten willen de verkoop van het gebouw aan de Trump-bibliotheek blokkeren.",
+   "headline_nl": "Democraten beloven verkoop Rode Kruis-hoofdkantoor aan Trump-regering te blokkeren",
+   "summary_nl": "Trump wil het hoofdkantoor van het Amerikaanse Rode Kruis tegen een voordelige prijs verkopen en opnemen in het Witte Huis-complex. Democraten zeggen dat ze die verkoop willen tegenhouden.",
    "rubriek": "Buitenland",
    "score": 4.95,
    "verified_at": "2026-12-22T12:40:51.756403+00:00",
@@ -3329,33 +3352,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135005066889224490"
-    }
-   ]
-  },
-  {
-   "id": "c19803",
-   "headline_nl": "Groenlandse leiders bereidden zich voor op Amerikaanse ontvoering tijdens crisis",
-   "summary_nl": "Volgens verslaggever Yaroslav Trofimov bereidden de leiders van Groenland zich begin dit jaar voor op een Maduro-achtige ontvoering door de Verenigde Staten. Het verhaal gaat over het hoogtepunt van de crisis tussen Washington en Groenland.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-21T13:33:16.289644+00:00",
-   "posted_at": "2026-12-21T12:11:04+00:00",
-   "sources": [
-    {
-     "name": "Yaroslav Trofimov",
-     "url": "https://x.com/yarotrof/status/2134985000667767146"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/politicoeurope/status/2135004262790738244"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135018688944198135"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135042760516476946"
     }
    ]
   }

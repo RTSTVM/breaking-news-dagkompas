@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T18:33:08.222480+00:00",
+ "generated": "2026-12-22T18:38:21.469723+00:00",
  "articles": [
   {
    "id": "c20843",
@@ -84,6 +84,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T17:57:04.768480+00:00"
+  },
+  {
+   "id": "c20823",
+   "headline": "Vroege toegang tot OpenAI-model kost mogelijk honderden miljoenen dollar",
+   "rubriek": "Tech",
+   "lead": "Bedrijven die als eerste met een nieuw OpenAI-model willen werken, betalen daar mogelijk honderden miljoenen dollars voor. Het gaat om GPT-Ada, het meest geavanceerde model van het bedrijf.",
+   "body": "OpenAI laat geselecteerde klanten tegen betaling toe tot GPT-Ada. Het is het eerste model binnen het programma Voyager. Het gaat om modellen die nog in ontwikkeling zijn. De beperkte release laat zien hoe AI-bedrijven hun krachtigste modellen mogelijk gaan verspreiden nu zorgen over veiligheid en beveiliging toenemen.\n\nToegang tot Voyager is naar verluidt duur. Bronnen zeggen tegen nieuwssite Axios dat sommige bedrijven een bedrag van negen cijfers neertellen. Dat is een bedrag tussen de 100 miljoen en 999 miljoen dollar. OpenAI heeft de bedragen zelf niet bekendgemaakt.\n\nVolgens OpenAI kan GPT-Ada onder meer worden gebruikt bij het ontwerpen van chips, het maken van games en het aansturen van robots. Chipmaker AMD, gamebedrijf Epic Games en autofabrikant Mazda werken er al mee.\n\nMet de samenwerking wil OpenAI sneller ontdekken wat de systemen kunnen en welke risico's ze hebben. De opgedane kennis moet het bedrijf helpen om modellen voor het brede publiek sneller en veiliger te verbeteren.\n\nOpenAI zou Voyager bij bedrijven presenteren als een manier om een voorsprong op concurrenten te krijgen, of om niet achterop te raken. Sommige mogelijke klanten zouden bang zijn dat OpenAI zijn meest geavanceerde modellen straks niet meer breed beschikbaar maakt.\n\nHet programma kan OpenAI een lucratieve bron van inkomsten opleveren. Het bedrijf draait nog altijd flink verlies en wil volgend jaar naar de beurs.",
+   "published_at": "2026-12-22T16:14:13+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135408575874834601"
+    },
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2135442777353678869"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20823.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/tweakers/6420726/vroege-toegang-tot-openai-model-kost-mogelijk-honderden-miljoenen-dollars.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-22T18:38:21.456329+00:00"
   },
   {
    "id": "c20825",
@@ -17414,38 +17442,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T07:22:55.176248+00:00"
-  },
-  {
-   "id": "c16468",
-   "headline": "Trump en Xi dineren privé na afloop G20-top, AI op de agenda",
-   "rubriek": "Buitenland",
-   "lead": "Donald Trump heeft de Chinese president Xi Jinping dinsdagavond ontvangen voor een privédiner, na afloop van de G20-top in Miami. Kunstmatige intelligentie stond daarbij op de agenda.",
-   "body": "Het diner vond plaats nadat de G20-top ten einde liep. Trump nodigde Xi uit voor een besloten maaltijd, op de dag dat de bijeenkomst werd afgesloten.\n\nTijdens de top zelf zette de Amerikaanse president zijn Chinese collega nadrukkelijk in het zonlicht. Xi kreeg een prominente plek in het programma.\n\nOver het onderwerp kunstmatige intelligentie wordt gemeld dat het hoog op de agenda stond tijdens het diner.",
-   "published_at": "2026-12-16T02:37:04+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/SCMPNews/status/2133028608637902900"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133038182467789188"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/4451262/pexels-photo-4451262.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Rene Terp",
-    "credit_url": "https://www.pexels.com/@reneterp",
-    "pexels_id": 4451262,
-    "origin": "pexels"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_2_091303.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_2_091303.jpg",
-    "duration_s": 36
-   },
-   "version": 2,
-   "written_at": "2026-12-16T03:25:46.394701+00:00"
   }
  ]
 }
