@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T13:01:53.202392+00:00",
+ "generated": "2026-12-22T13:07:08.980021+00:00",
  "news": [
   {
    "id": "c20632",
@@ -200,6 +200,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135344699426611652"
+    }
+   ]
+  },
+  {
+   "id": "c20488",
+   "headline_nl": "Poolse president zet veto op wet tegen Russische inmenging, wijst op Brusselse richtlijn",
+   "summary_nl": "De Poolse president heeft de wet tegen Russische inmenging geweigerd omdat die verder gaat dan de Europese richtlijn. Hij stelt dat Brussel Polen niet mag voorschrijven wat het moet doen.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-22T13:07:08.980021+00:00",
+   "posted_at": "2026-12-22T09:41:33+00:00",
+   "sources": [
+    {
+     "name": "Yaroslav Trofimov",
+     "url": "https://x.com/yarotrof/status/2135309758953316782"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2135359407408005570"
     }
    ]
   },
@@ -995,6 +1014,10 @@
     {
      "name": "CoinDesk",
      "url": "https://x.com/coindesk/status/2135349185755111909"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135359261634949580"
     }
    ]
   },
@@ -3281,33 +3304,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2134929703769178209"
-    }
-   ]
-  },
-  {
-   "id": "c19628",
-   "headline_nl": "Peking noemt Dalai Lama separatist na afgelast Dune-voorvertoning in China",
-   "summary_nl": "Peking stelt dat de Dalai Lama al lang 'anti-Chinese separatistische activiteiten' verricht. Eerder werden voorvertoningen van Dune: Part Three in China ingetrokken na ophef over een monnikachtig kostuum geïnspireerd op de Tibetaanse leider; de release op 31 december blijft gepland.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-21T11:22:28.035404+00:00",
-   "posted_at": "2026-12-21T08:09:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134924093799469341"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134950271780376924"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2134970934570123357"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135034388618641575"
     }
    ]
   }
