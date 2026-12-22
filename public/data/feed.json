@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:22:34.104556+00:00",
+ "generated": "2026-12-22T01:27:45.104332+00:00",
  "news": [
   {
    "id": "c20257",
@@ -40,6 +40,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2135179785920000227"
+    }
+   ]
+  },
+  {
+   "id": "c20231",
+   "headline_nl": "Japanse defensiechef hoorde van vermoedelijk misdrijf bij dood SDF-militair",
+   "summary_nl": "Uit e-mails blijkt dat de Japanse minister van Defensie werd ingelicht over een vermoedelijk foute spel bij de dood van een militair van de Zelfverdedigingsmacht. Het is onduidelijk hoe de zaak verder wordt onderzocht.",
+   "rubriek": "Buitenland",
+   "score": 4.6,
+   "verified_at": "2026-12-22T01:27:45.104332+00:00",
+   "posted_at": "2026-12-21T23:03:50+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135149271141806535"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2135184009336668407"
     }
    ]
   },
@@ -663,6 +682,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135074401586438614"
+    }
+   ]
+  },
+  {
+   "id": "c20028",
+   "headline_nl": "Japanse zakenleiders overleggen in Peking met Chinese vicepremier",
+   "summary_nl": "Een delegatie van Japanse bedrijfsleiders heeft in Peking gesproken met een Chinese vicepremier. Verdere details over de inhoud van het overleg zijn in de berichtgeving nog niet bekend.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-22T01:27:45.104332+00:00",
+   "posted_at": "2026-12-21T16:57:33+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135057093346378113"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135164289509892536"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2135184893097439280"
     }
    ]
   },
