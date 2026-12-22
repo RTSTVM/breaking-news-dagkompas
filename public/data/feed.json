@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-22T13:49:05.445470+00:00",
+ "generated": "2026-12-22T13:54:24.368910+00:00",
  "news": [
+  {
+   "id": "c20646",
+   "headline_nl": "EU betaalt eerste helft van lening van 90 miljard euro aan Oekraïne uit",
+   "summary_nl": "De Europese Commissie heeft de eerste helft uitbetaald van een lening van 90 miljard euro die Kyiv moet helpen zich tegen Rusland te verdedigen. De uitbetaling is vandaag afgerond.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-22T13:54:24.368910+00:00",
+   "posted_at": "2026-12-22T13:06:02+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2135361217740919005"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135372609818890596"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135372606782009403"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135372604177330589"
+    }
+   ]
+  },
   {
    "id": "c20632",
    "headline_nl": "FDA keurt celtherapie van Gilead voor multipel myeloom goed",
@@ -3285,33 +3312,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135010934569451635"
-    }
-   ]
-  },
-  {
-   "id": "c19654",
-   "headline_nl": "Israël betwist dat Franse minister Barrot Gaza-blokkade doorbrak",
-   "summary_nl": "Israëlische functionarissen tegenspreken de bewering van de Franse minister van Buitenlandse Zaken Barrot dat hij Gaza binnenkwam en een blokkade doorbrak. Het ministerie stelt dat er geen blokkade was en dat humanitaire hulp wel binnenkomt.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-21T10:35:37.395956+00:00",
-   "posted_at": "2026-12-21T08:41:12+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2134932185023164890"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2134959068779360651"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2134969411320651843"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135008664054374516"
     }
    ]
   }
