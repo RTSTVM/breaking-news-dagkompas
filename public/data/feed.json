@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T10:40:35.494644+00:00",
+ "generated": "2026-12-22T10:45:45.820023+00:00",
  "news": [
+  {
+   "id": "c20529",
+   "headline_nl": "Italiaanse oppositie presenteert gezamenlijk programma tegen Meloni",
+   "summary_nl": "De Italiaanse oppositiealliantie heeft na maanden van overleg een gezamenlijk programma gepresenteerd. Ondanks verschillen over Oekraïne vormt het een gezamenlijk front voor de algemene verkiezingen tegen premier Meloni.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-22T10:45:45.820023+00:00",
+   "posted_at": "2026-12-22T10:27:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135321211043275098"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2135324401746755911"
+    }
+   ]
+  },
   {
    "id": "c20474",
    "headline_nl": "Oekraïne zet voor het eerst eigen ballistische raket FP-7 in tegen Russisch militair doel",
@@ -548,6 +567,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135196639518208277"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135324121831457076"
     }
    ]
   },
@@ -3293,29 +3316,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2134975355270119602"
-    }
-   ]
-  },
-  {
-   "id": "c19582",
-   "headline_nl": "Napoli bevestigt vertrek De Bruyne deze winter, PSV werkt aan deal",
-   "summary_nl": "Napoli heeft bevestigd dat Kevin De Bruyne deze winter mag vertrekken, waardoor de weg naar PSV open ligt. PSV werkt aan een deal met de Belgische middenvelder.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-21T09:48:27.847742+00:00",
-   "posted_at": "2026-12-21T07:01:00+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2134906967298539528"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2134947378608373784"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2134974496670974429"
     }
    ]
   }
