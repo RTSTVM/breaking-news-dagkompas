@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-22T12:46:06.329425+00:00",
+ "generated": "2026-12-22T12:51:23.263758+00:00",
  "news": [
+  {
+   "id": "c20632",
+   "headline_nl": "FDA keurt celtherapie van Gilead voor multipel myeloom goed",
+   "summary_nl": "De Amerikaanse toezichthouder FDA heeft de celtherapie Zenddmya van Gilead voor multipel myeloom goedgekeurd. Het middel is bedoeld voor patiënten met deze vorm van bloedkanker.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-22T12:51:23.263758+00:00",
+   "posted_at": "2026-12-22T12:38:00+00:00",
+   "sources": [
+    {
+     "name": "STAT",
+     "url": "https://x.com/statnews/status/2135354166159589451"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135355955793498587"
+    }
+   ]
+  },
   {
    "id": "c20571",
    "headline_nl": "Óscar Freire ontkent mishandeling van ex-vrouw: 'Ik dacht dat ze me gingen vermoorden'",
@@ -17,6 +36,25 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/wielerflits/status/2135342927253754310"
+    }
+   ]
+  },
+  {
+   "id": "c20561",
+   "headline_nl": "Transfergeruchten: MLS-club wil Dick Schreuder, Schaken langer bij Feyenoord",
+   "summary_nl": "Een MLS-club zou interesse hebben in Dick Schreuder als nieuwe trainer. Jerayno Schaken (17) zou langer bij Feyenoord willen blijven, en Melvin Boel gaat naar Zuid-Korea.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-22T12:51:23.263758+00:00",
+   "posted_at": "2026-12-22T11:15:12+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2135333327867462091"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135355602272461181"
     }
    ]
   },
@@ -3270,48 +3308,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2134965850167734650"
-    }
-   ]
-  },
-  {
-   "id": "c19621",
-   "headline_nl": "Families krijgen lichamen na gasexplosie in Indiase kolenmijn, vermisten nog gezocht",
-   "summary_nl": "Nabestaanden van omgekomen mijnwerkers krijgen de lichamen van enkele slachtoffers terug, een week na de gasexplosie die minstens 42 mensen doodde. Familieleden van nog vermiste mijnwerkers duwen de politieafzetting aan de mijn opzij.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-21T22:53:09.614604+00:00",
-   "posted_at": "2026-12-21T08:03:55+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2134922803023650825"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2135014822005637251"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135144774285828166"
-    }
-   ]
-  },
-  {
-   "id": "c19620",
-   "headline_nl": "Burnham: VK op koers om dakloosheid als eerste belofte aan te pakken",
-   "summary_nl": "Britse premier Andy Burnham zegt dat de regering op koers ligt om succes te boeken met haar eerste belofte na zijn aantreden: het terugdringen van dakloosheid. Hij benadrukt dat dit een prioriteit van zijn kabinet is.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-21T16:22:06.313463+00:00",
-   "posted_at": "2026-12-21T07:54:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134920319102017925"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135046534802571271"
     }
    ]
   }
