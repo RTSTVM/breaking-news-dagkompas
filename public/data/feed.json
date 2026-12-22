@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:26:37.889947+00:00",
+ "generated": "2026-12-22T19:31:49.559937+00:00",
  "news": [
   {
    "id": "c20946",
@@ -36,6 +36,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135455983782506778"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135456783376240834"
     }
    ]
   },
@@ -185,6 +189,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2135441012055298253"
+    }
+   ]
+  },
+  {
+   "id": "c20815",
+   "headline_nl": "VS houden militaire oefeningen bij marinebasis Guantanamo, Havana vreest invasie",
+   "summary_nl": "Het Amerikaanse leger voert trainingsoefeningen uit nabij zijn marinebasis in Cuba. De communistische regering in Havana zegt zich voor te bereiden op een mogelijke gewapende invasie.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "verified_at": "2026-12-22T19:31:49.559937+00:00",
+   "posted_at": "2026-12-22T16:03:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135405776017428538"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135456738161647650"
     }
    ]
   },
@@ -3333,33 +3356,6 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2135004893475647535"
-    }
-   ]
-  },
-  {
-   "id": "c19840",
-   "headline_nl": "Capital One neemt online autoplatform over voor 993 miljoen dollar",
-   "summary_nl": "Capital One kondigt de overname aan van een online autoplatform voor ongeveer 993 miljoen dollar, cash. Het platform bereikt meer dan 24 miljoen maandelijkse bezoekers en werkt met ongeveer 20.000 dealers; de deal wordt naar verwachting in het eerste kwartaal van 2027 afgerond.",
-   "rubriek": "Economie",
-   "score": 5.35,
-   "verified_at": "2026-12-21T13:38:24.010796+00:00",
-   "posted_at": "2026-12-21T13:12:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135000351321284900"
-    },
-    {
-     "name": "Car Dealership Guy",
-     "url": "https://x.com/guydealership/status/2135005252399116546"
-    },
-    {
-     "name": "Car Dealership Guy",
-     "url": "https://x.com/guydealership/status/2135006388493459715"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135026281779487116"
     }
    ]
   }
