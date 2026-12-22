@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:52:37.602902+00:00",
+ "generated": "2026-12-22T17:57:55.422092+00:00",
  "news": [
   {
    "id": "c20843",
@@ -1662,6 +1662,29 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/thr/status/2135231520768217315"
+    }
+   ]
+  },
+  {
+   "id": "c20285",
+   "headline_nl": "IMF keurt financieringsprogramma van 2 miljard dollar goed voor Senegal",
+   "summary_nl": "Het bestuur van het Internationaal Monetair Fonds heeft een nieuw financieringsprogramma van ongeveer 2 miljard dollar voor Senegal goedgekeurd. Het geld is een belangrijk onderdeel van het plan van het land om zijn schulden te herschikken.",
+   "rubriek": "Economie",
+   "score": 5.95,
+   "verified_at": "2026-12-22T17:57:55.422092+00:00",
+   "posted_at": "2026-12-22T01:48:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135190602081829296"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135360468457779383"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135432969145713022"
     }
    ]
   },
@@ -3329,29 +3352,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2134987761308352946"
-    }
-   ]
-  },
-  {
-   "id": "c19804",
-   "headline_nl": "Spaanse premier Sánchez begenadigt bondgenoot en zorgt voor woede",
-   "summary_nl": "Sánchez heeft een bondgenoot gratie verleend kort voordat hij zijn ambt verlaat, wat tot grote onvrede leidt. De Financial Times meldt de kritiek op de beslissing.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-21T13:06:55.611773+00:00",
-   "posted_at": "2026-12-21T12:10:33+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2134984867976728969"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134998081665900666"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2135057721699271008"
     }
    ]
   }
