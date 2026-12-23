@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:28:20.380818+00:00",
+ "generated": "2026-12-23T08:33:31.137006+00:00",
  "news": [
   {
    "id": "c21241",
@@ -281,6 +281,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2135545537051103304"
+    }
+   ]
+  },
+  {
+   "id": "c21059",
+   "headline_nl": "Nederlandse vrouw (31) vermist na val van veerboot tussen Zweden en Duitsland",
+   "summary_nl": "Een 31-jarige Nederlandse vrouw is over boord gevallen van een veerboot tussen Zweden en Duitsland. Ze wordt nog steeds vermist.",
+   "rubriek": "Binnenland",
+   "score": 5.45,
+   "verified_at": "2026-12-23T08:33:31.137006+00:00",
+   "posted_at": "2026-12-22T23:17:42+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135515149066785024"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135654257239982144"
     }
    ]
   },
@@ -3381,25 +3400,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135124605886927289"
-    }
-   ]
-  },
-  {
-   "id": "c20070",
-   "headline_nl": "Andy Cowell verlaat Aston Martin na teleurstellend Formule 1-jaar",
-   "summary_nl": "Technisch directeur Andy Cowell is officieel vertrokken bij Aston Martin na een teleurstellend seizoen in de Formule 1. Het team heeft het seizoen met tegenslag doorstaan.",
-   "rubriek": "Sport",
-   "score": 4.35,
-   "verified_at": "2026-12-21T18:12:11.182041+00:00",
-   "posted_at": "2026-12-21T17:50:01+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2135070297476723031"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2135074632348869049"
     }
    ]
   }
