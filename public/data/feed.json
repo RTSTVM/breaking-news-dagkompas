@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:10:05.609866+00:00",
+ "generated": "2026-12-23T11:15:20.624437+00:00",
  "news": [
   {
    "id": "c21387",
@@ -36,6 +36,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135691913466413468"
+    }
+   ]
+  },
+  {
+   "id": "c21339",
+   "headline_nl": "EU en Israël leggen stappenplan vast om betrekkingen te herstellen",
+   "summary_nl": "Israël en de Europese Unie hebben na maanden van impasse een routekaart overeengekomen om de betrekkingen te herstellen. Het herstel volgt op beleidswijzigingen van de nieuwe Israëlische regering.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-23T11:15:20.624437+00:00",
+   "posted_at": "2026-12-23T09:50:07+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2135674301432897920"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135693413534101687"
     }
    ]
   },
@@ -3365,29 +3384,6 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/bbcsport/status/2135124163044253920"
-    }
-   ]
-  },
-  {
-   "id": "c20137",
-   "headline_nl": "Anthropic brengt nieuwe AI-modellen Claude Opus 5.6 en Sonnet 5.6 uit",
-   "summary_nl": "Anthropic heeft twee nieuwe AI-modellen gelanceerd, Claude Opus 5.6 en Claude Sonnet 5.6, die beter moeten presteren op complexe zakelijke taken zonder hogere kosten. De lancering past in de strijd van het bedrijf om voor te blijven op concurrenten na zijn recente beursgang.",
-   "rubriek": "Tech",
-   "score": 6.35,
-   "verified_at": "2026-12-21T19:45:53.142258+00:00",
-   "posted_at": "2026-12-21T19:36:03+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135097319645200452"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135096982888751509"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135126648840241440"
     }
    ]
   }
