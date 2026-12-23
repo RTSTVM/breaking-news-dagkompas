@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:51:24.427990+00:00",
+ "generated": "2026-12-23T16:56:37.265543+00:00",
  "news": [
   {
    "id": "c21597",
@@ -82,6 +82,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135777500949086314"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135779502068310138"
     }
    ]
   },
@@ -277,6 +281,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135770450818965922"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135779054636933270"
     }
    ]
   },
@@ -576,8 +584,8 @@
   },
   {
    "id": "c21378",
-   "headline_nl": "Russische aanvallen op Oekraïne doden minstens 15 vlak voor kerstbestand",
-   "summary_nl": "Volgens de Kyiv Independent hebben Russische aanvallen op Oekraïne minstens 15 mensen gedood en 66 gewond, terwijl de aanvallen doorgaan voor het kerstbestand. Zelensky meldde bijna dertig raketten en meer dan 140 drones in één aanvalsgolf.",
+   "headline_nl": "Russische aanvallen op Oekraïne doden minstens 19 vlak voor kerstbestand",
+   "summary_nl": "Russische aanvallen op Oekraïne hebben volgens de South China Morning Post minstens 19 mensen gedood, vlak voor het kerstbestand. Het aantal doden is daarmee hoger dan eerder gemeld.",
    "rubriek": "Buitenland",
    "score": 5.8,
    "verified_at": "2026-12-23T11:04:51.376006+00:00",
@@ -1004,6 +1012,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135687824263225577"
+    }
+   ]
+  },
+  {
+   "id": "c21219",
+   "headline_nl": "Afghanistan: Pakistaanse luchtaanval doodt twaalf burgers aan grens",
+   "summary_nl": "Afghanistan meldt dat Pakistan woensdag een luchtaanval uitvoerde op de oostelijke grensregio, waarbij twaalf burgers om het leven kwamen en meerdere mensen gewond raakten. Het bericht is van Bloomberg en is nog niet onafhankelijk bevestigd.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-23T16:56:37.265543+00:00",
+   "posted_at": "2026-12-23T06:18:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135620937043042575"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135778988257915293"
     }
    ]
   },
@@ -3337,33 +3364,6 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/wielerflits/status/2135314548647202908"
-    }
-   ]
-  },
-  {
-   "id": "c20400",
-   "headline_nl": "Consumentenbond raadt AI-bot Muse op WhatsApp en Instagram af na test",
-   "summary_nl": "De Consumentenbond heeft de AI-bot Muse getest in WhatsApp en Instagram en adviseert consumenten deze niet te gebruiken. Ook NU.nl meldt de waarschuwing voor de risico's van de AI-bot op WhatsApp.",
-   "rubriek": "Tech",
-   "score": 5.8,
-   "verified_at": "2026-12-22T07:12:34.101349+00:00",
-   "posted_at": "2026-12-22T07:02:47+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135269806408368488"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135270179034615970"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135299110756336063"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135311742280335733"
     }
    ]
   }
