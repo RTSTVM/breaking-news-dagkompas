@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:14:39.687477+00:00",
+ "generated": "2026-12-23T16:19:54.872647+00:00",
  "news": [
   {
    "id": "c21597",
@@ -204,6 +204,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2135749132614840444"
+    }
+   ]
+  },
+  {
+   "id": "c21479",
+   "headline_nl": "Zeehondencentrum gered na akkoord met schuldeisers",
+   "summary_nl": "Een zeehondencentrum is gered na een akkoord met zijn schuldeisers. Het centrum kan daarmee doorgaan met de opvang van zeehonden.",
+   "rubriek": "Binnenland",
+   "score": 3.95,
+   "verified_at": "2026-12-23T16:19:54.872647+00:00",
+   "posted_at": "2026-12-23T13:07:55+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135724082863702447"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135770450818965922"
     }
    ]
   },
@@ -3317,29 +3336,6 @@
     {
      "name": "Rijkswaterstaat Verkeersinformatie",
      "url": "https://x.com/rwsverkeersinfo/status/2135323330047824370"
-    }
-   ]
-  },
-  {
-   "id": "c20366",
-   "headline_nl": "Bitcoin-ETF's verliezen 217 miljoen dollar, ether-fondsen trekken 26,6 miljoen aan",
-   "summary_nl": "Amerikaanse spot-bitcoin-ETF's kenden op 21 december netto uitstroom van 217 miljoen dollar. Grayscale's Bitcoin Mini Trust had de grootste instroom, terwijl spot-ether-ETF's 26,6 miljoen dollar aantrokken.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-22T09:11:36.135411+00:00",
-   "posted_at": "2026-12-22T05:45:20+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2135250315087696214"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135300956182941798"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135480496477897008"
     }
    ]
   }
