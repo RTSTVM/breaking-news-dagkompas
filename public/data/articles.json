@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:43:56.999111+00:00",
+ "generated": "2026-12-23T20:49:18.059929+00:00",
  "articles": [
   {
    "id": "c21731",
@@ -240,6 +240,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-23T20:33:24.690565+00:00"
+  },
+  {
+   "id": "c21623",
+   "headline": "Parijs-Roubaix zoekt nieuwe datum na vervroegde Franse presidentsverkiezingen",
+   "rubriek": "Sport",
+   "lead": "Parijs-Roubaix moet waarschijnlijk uitwijken naar een andere datum. De Franse presidentsverkiezingen zijn een week vervroegd en vallen daardoor samen met de geplande kasseiklassieker.",
+   "body": "Verschillende Franse politieke partijen overlegden de afgelopen weken over een nieuwe verkiezingsdatum. Ze besloten de eerste ronde een week naar voren te halen. Zo valt de tweede ronde niet op 2 mei, direct na de Dag van de Arbeid. Binnen de regering vreest men voor demonstraties en manifestaties op 1 mei, die de campagne zouden kunnen verstoren.\n\nDat heeft gevolgen voor de wielerkalender. De mannen- en vrouwenrace van Parijs-Roubaix staan nu nog gepland op zondag 11 april, traditioneel een week na de Ronde van Vlaanderen. Op een verkiezingsdag moeten wegen toegankelijk blijven voor mensen die willen stemmen. Dat maakt een koers over die wegen organisatorisch lastig.\n\nNaar verluidt liggen er twee scenario's op tafel. Het eerste is Parijs-Roubaix een week opschuiven naar 18 april. De Amstel Gold Race zou dan de plek tussen de twee kasseimonumenten innemen. De twee koersen wisselden in 2022 al eens van datum, ook toen vanwege de Franse presidentsverkiezingen. Een dergelijke oplossing wordt voor de editie van 2027 overwogen, maar de UCI moet er eerst mee instemmen.\n\nHet tweede scenario is om beide races een dag te vervroegen naar zaterdag 10 april. Dat brengt logistieke uitdagingen met zich mee, omdat de koers dan nog maar één dag voor de verkiezingen plaatsvindt.",
+   "published_at": "2026-12-23T16:15:52+00:00",
+   "sources": [
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/wielerflits/status/2135771382545785310"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2135838544409067921"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21623.jpg",
+    "credit": "WielerFlits",
+    "credit_url": "https://www.wielerflits.nl/nieuws/franse-presidentsverkiezingen-vallen-nu-samen-met-parijs-roubaix-op-zoek-naar-nieuwe-datum/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-23T20:49:14.667044+00:00"
   },
   {
    "id": "c21610",
@@ -17450,34 +17478,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T19:49:12.196065+00:00"
-  },
-  {
-   "id": "c17238",
-   "headline": "Senaat woont onthulling van portret Mitch McConnell bij, onder anderen Kavanaugh en Bush",
-   "rubriek": "Buitenland",
-   "lead": "In de Amerikaanse Senaat is een portret van senator Mitch McConnell onthuld. Onder de aanwezigen waren rechter Brett Kavanaugh, oud-president George W. Bush en oud-Speaker Paul Ryan.",
-   "body": "Het portret van McConnell kreeg een plek in de Senaat tijdens een ceremonie met prominente gasten uit de Amerikaanse politiek. Naast Kavanaugh, Bush en Ryan waren ook andere politici en oud-politici aanwezig.\n\nPaul Ryan hield een toespraak bij de onthulling. Een van zijn uitspraken viel op in Washington: \"Presidents, they come and go.\" Een verslaggever op het Capitool noemde dat de meest Congres-achtige zin ooit bij zo'n onthulling.",
-   "published_at": "2026-12-16T18:57:22+00:00",
-   "sources": [
-    {
-     "name": "Manu Raju",
-     "url": "https://x.com/mkraju/status/2133275310141378887"
-    },
-    {
-     "name": "Jake Sherman",
-     "url": "https://x.com/JakeSherman/status/2133291253164908915"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/15141211/pexels-photo-15141211.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Matheus Bertelli",
-    "credit_url": "https://www.pexels.com/@bertellifotografia",
-    "pexels_id": 15141211,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T20:15:06.022056+00:00"
   }
  ]
 }

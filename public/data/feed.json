@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:41:08.344025+00:00",
+ "generated": "2026-12-23T20:46:16.224289+00:00",
  "news": [
   {
    "id": "c21731",
@@ -190,6 +190,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2135834345365774540"
+    }
+   ]
+  },
+  {
+   "id": "c21623",
+   "headline_nl": "Parijs-Roubaix zoekt nieuwe datum na vervroegde Franse presidentsverkiezingen",
+   "summary_nl": "Door de verplaatsing van de Franse presidentsverkiezingen naar april moet de organisatie van Parijs-Roubaix mogelijk een nieuwe datum kiezen. WielerFlits meldt dat de koersorganisatie hierover nadenkt.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-23T20:46:16.224289+00:00",
+   "posted_at": "2026-12-23T16:15:52+00:00",
+   "sources": [
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/wielerflits/status/2135771382545785310"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2135838544409067921"
     }
    ]
   },
@@ -3389,25 +3408,6 @@
     {
      "name": "Christopher Miller",
      "url": "https://x.com/christopherjm/status/2135386302136688792"
-    }
-   ]
-  },
-  {
-   "id": "c20502",
-   "headline_nl": "Grote hack bij advocatenkantoor: hackers kregen toegang tot mailboxen",
-   "summary_nl": "Hackers hebben zich toegang verschaft tot mailboxen van medewerkers van een advocatenkantoor, meldt NU.nl. Het is nog onduidelijk welke gegevens zijn buitgemaakt.",
-   "rubriek": "Binnenland",
-   "score": 4.8,
-   "verified_at": "2026-12-22T11:06:32.989045+00:00",
-   "posted_at": "2026-12-22T09:57:35+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135313794045739225"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135329562007363714"
     }
    ]
   }
