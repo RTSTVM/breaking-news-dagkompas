@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-23T14:21:19.765285+00:00",
+ "generated": "2026-12-23T14:26:35.071703+00:00",
  "articles": [
+  {
+   "id": "c21505",
+   "headline": "Sportwagen van 360.000 euro zwaar beschadigd na crash in weiland bij Lelystad",
+   "rubriek": "Binnenland",
+   "lead": "Een sportwagen met een waarde van ongeveer 360.000 euro is flink beschadigd geraakt na een crash in een weiland bij Lelystad. Van het ongeluk is een video verschenen.",
+   "body": "De auto kwam terecht in een weiland bij Lelystad en liep daarbij zware schade op. Het gaat om een peperdure en zeldzame sportwagen met een waarde van ruim 3,5 ton.\n\nVan de crash en de beschadigde auto is een video gepubliceerd.",
+   "published_at": "2026-12-23T13:44:01+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135733167923274207"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135742209517408603"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21505.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/333507/video/sportwagen-van-360000-euro-flink-beschadigd-na-crash-in-weiland-lelystad.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-23T14:26:31.517948+00:00"
+  },
   {
    "id": "c21502",
    "headline": "Joy Beune slaat wereldbekerwedstrijd Salt Lake City over: 'Veel te gevaarlijk'",
@@ -17434,38 +17462,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T23:23:41.449041+00:00"
-  },
-  {
-   "id": "c16979",
-   "headline": "Apple sluit deal van 8,5 miljard dollar met Micron voor geheugenchips",
-   "rubriek": "Tech",
-   "lead": "Apple heeft een deal van 8,5 miljard dollar gesloten met chipmaker Micron. Het bedrijf wil daarmee meer geheugenchips in de Verenigde Staten laten maken. Het aandeel van Micron steeg met ruim 6 procent.",
-   "body": "Micron gaat in zijn fabriek in Virginia gespecialiseerd geheugen maken voor de modems van Apple. Dat zijn de onderdelen die zorgen voor de mobiele verbinding, ook voor 5G. De productie moet in 2028 beginnen en volgens Apple goed zijn voor meer dan 3.100 banen in de regio.\n\nDe deal gaat niet over het werkgeheugen dat in veel apparaten schaars is. Het gaat om een gespecialiseerd type geheugen voor modems. Wel komt de aankondiging op een moment dat een wereldwijd tekort aan geheugenchips de kosten voor elektronicabedrijven opdrijft, ook voor Apple zelf.\n\nApple-topman John Ternus erkent dat probleem in een verklaring. \"Geheugen voor consumentenproducten blijft beperkt beschikbaar, maar onze aankondiging van vandaag is een stap vooruit in het produceren van nieuw Amerikaans geheugen\", aldus Ternus.\n\nVolgens Apple past de deal in de manier waarop het bedrijf zijn terugbetaalde importheffingen weer in de Verenigde Staten investeert. Eerder dit jaar beloofde Tim Cook dat geld te steken in Amerikaanse innovatie en geavanceerde productie.\n\nOp de beurs sloeg het nieuws aan. Het aandeel Micron schoot meer dan 6 procent omhoog en trok de chipaandelen mee. De S&P 500 veerde op nadat de index zijn winst over 2026 bijna helemaal had verloren. Het aandeel Apple won een klein beetje.\n\nMicron zet al maanden zwaar in op de Amerikaanse markt. Deze zomer kondigde het bedrijf een investering van 3 miljard dollar aan in het halfgeleiderecosysteem, plus plannen voor een onderzoekslab van 10 miljard dollar met hoofdkwartier in Boise, Idaho. Door de vraag naar geheugenchips kwam de beurswaarde van Micron dit jaar voor het eerst boven de 1 biljoen dollar.\n\nApple zegde in juli al 30 miljard dollar toe aan Broadcom om de Amerikaanse productie op te schalen. Het is deze week de tweede grote Amerikaanse productieaankondiging van het bedrijf. Op dinsdag begon Apple met het verschepen van de eerste Mac minis die in Houston zijn gebouwd.",
-   "published_at": "2026-12-16T14:24:20+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133206598415679889"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133209525612159048"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2133218766129373514"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16979.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html?taid=6b229f141cbd9a00014b03f1&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T15:58:08.458328+00:00"
   }
  ]
 }

@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-23T14:18:49.750655+00:00",
+ "generated": "2026-12-23T14:23:58.117046+00:00",
  "news": [
+  {
+   "id": "c21505",
+   "headline_nl": "Sportwagen van 360.000 euro zwaar beschadigd na crash in weiland bij Lelystad",
+   "summary_nl": "Een sportwagen van ongeveer 360.000 euro is flink beschadigd nadat hij in een weiland bij Lelystad terechtkwam. Een video van de crash is door NU.nl gepubliceerd.",
+   "rubriek": "Binnenland",
+   "score": 3.65,
+   "verified_at": "2026-12-23T14:23:58.117046+00:00",
+   "posted_at": "2026-12-23T13:44:01+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135733167923274207"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135742209517408603"
+    }
+   ]
+  },
   {
    "id": "c21502",
    "headline_nl": "Joy Beune slaat wereldbekerwedstrijd Salt Lake City over: 'Veel te gevaarlijk'",
@@ -55,6 +74,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2135730941410893972"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2135741591763534066"
     }
    ]
   },
@@ -385,8 +408,8 @@
   },
   {
    "id": "c21341",
-   "headline_nl": "Quincy Promes krijgt in hoger beroep iets hogere straf voor drugshandel en steekincident",
-   "summary_nl": "In hoger beroep heeft het gerechtshof de straf van Quincy Promes iets verhoogd. Hij is veroordeeld voor drugshandel en het neersteken van een familielid.",
+   "headline_nl": "Quincy Promes in hoger beroep veroordeeld tot acht jaar cel",
+   "summary_nl": "Voetballer Quincy Promes is in hoger beroep veroordeeld tot acht jaar gevangenisstraf voor drugssmokkel en een steekincident. De straf is iets hoger dan in eerste aanleg.",
    "rubriek": "Binnenland",
    "score": 6.1,
    "verified_at": "2026-12-23T10:49:05.519234+00:00",
@@ -399,6 +422,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135687482255479295"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135742510320292040"
     }
    ]
   },
@@ -3317,33 +3344,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135247440210997745"
-    }
-   ]
-  },
-  {
-   "id": "c20294",
-   "headline_nl": "Bank of Korea-personeel belooft 'totale oorlog' na bevestiging verhuisplan",
-   "summary_nl": "De Zuid-Koreaanse regering heeft bevestigd dat de centrale bank Seoul gaat verlaten. Medewerkers van de Bank of Korea reageren met de belofte van 'totale oorlog' tegen het plan.",
-   "rubriek": "Economie",
-   "score": 4.35,
-   "verified_at": "2026-12-22T03:56:54.705349+00:00",
-   "posted_at": "2026-12-22T02:17:10+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135197926028632205"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2135222333765796279"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2135237900899930502"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135367266355048788"
     }
    ]
   }
