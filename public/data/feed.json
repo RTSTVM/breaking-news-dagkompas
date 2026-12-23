@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:48:02.427313+00:00",
+ "generated": "2026-12-23T15:53:20.997041+00:00",
  "news": [
   {
    "id": "c21566",
@@ -102,8 +102,8 @@
   },
   {
    "id": "c21500",
-   "headline_nl": "Altria en Japan Tobacco doen laatste bod van 30 miljard pond op Imperial Brands",
-   "summary_nl": "Altria en Japan Tobacco hebben een definitief bod van 30 miljard pond uitgebracht om het Britse tabaksbedrijf Imperial Brands over te nemen. Volgens Bloomberg zou het de grootste overname in de sector in tien jaar worden.",
+   "headline_nl": "Altria en Japan Tobacco verhogen laatste bod op Imperial Brands naar 38 miljard dollar",
+   "summary_nl": "Altria en Japan Tobacco hebben hun bod op Imperial Brands verhoogd naar 38 miljard dollar in hun laatste aanbod. Het eerdere bod lag op 30 miljard pond.",
    "rubriek": "Economie",
    "score": 5.15,
    "verified_at": "2026-12-23T14:03:01.726324+00:00",
@@ -116,6 +116,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2135736684989849900"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135763806290579683"
     }
    ]
   },
@@ -280,6 +284,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2135726679578542122"
+    }
+   ]
+  },
+  {
+   "id": "c21437",
+   "headline_nl": "VS-wetgevers willen China strenger afsnijden van geavanceerde chips; Peking dreigt",
+   "summary_nl": "Amerikaanse wetgevers willen de toegang van China tot geavanceerde chips verder beperken. Peking heeft aangekondigd hierop te reageren met tegenmaatregelen.",
+   "rubriek": "Economie",
+   "score": 5.9,
+   "verified_at": "2026-12-23T15:53:20.997041+00:00",
+   "posted_at": "2026-12-23T12:03:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135707758544421313"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135764405551845661"
     }
    ]
   },
@@ -3325,25 +3348,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135389658393481384"
-    }
-   ]
-  },
-  {
-   "id": "c20357",
-   "headline_nl": "Een van de twee koelsystemen op ISS uitgevallen, bemanning veilig",
-   "summary_nl": "Een van de twee koelsystemen van het ruimtestation ISS is uitgevallen, zo meldt NU.nl. De bemanning is veilig.",
-   "rubriek": "Tech",
-   "score": 4.6,
-   "verified_at": "2026-12-22T07:07:23.359279+00:00",
-   "posted_at": "2026-12-22T05:19:18+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135243762137784590"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135269648408977843"
     }
    ]
   }
