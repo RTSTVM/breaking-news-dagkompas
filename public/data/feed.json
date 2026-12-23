@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:54:15.244046+00:00",
+ "generated": "2026-12-23T17:59:23.449541+00:00",
  "news": [
   {
    "id": "c21646",
@@ -17,6 +17,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135790831986459055"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135795685714735579"
     }
    ]
   },
@@ -82,6 +86,33 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135765513447891189"
+    }
+   ]
+  },
+  {
+   "id": "c21596",
+   "headline_nl": "Al Nassr wint Saudi Super Cup; Ronaldo verlaat het veld geblesseerd",
+   "summary_nl": "Al Nassr heeft de Saudi Super Cup gewonnen door Al Ahli te verslaan. Cristiano Ronaldo kwam een stap dichter bij zijn doel van 1000 carrièredoelpunten, maar moest het veld met een blessure verlaten.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-23T17:59:23.449541+00:00",
+   "posted_at": "2026-12-23T15:45:09+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2135763652422533525"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2135790486560317658"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2135793733509521491"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2135796594922381328"
     }
    ]
   },
@@ -3341,33 +3372,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2135384356407668745"
-    }
-   ]
-  },
-  {
-   "id": "c20429",
-   "headline_nl": "Van Barneveld wint van Van Duijvenbode op WK darts en gaat door naar derde ronde",
-   "summary_nl": "Raymond van Barneveld heeft Dirk van Duijvenbode met 3-1 in sets verslagen op het WK darts. Hij bereikt daarmee de derde ronde.",
-   "rubriek": "Sport",
-   "score": 3.85,
-   "verified_at": "2026-12-22T19:21:24.544687+00:00",
-   "posted_at": "2026-12-22T07:51:53+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2135282161112829960"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135454072992129233"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135462835282964520"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135464576606998882"
     }
    ]
   }
