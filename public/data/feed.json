@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-23T05:47:37.983823+00:00",
+ "generated": "2026-12-23T05:52:49.957852+00:00",
  "news": [
+  {
+   "id": "c21172",
+   "headline_nl": "Toyota mikt op wereldwijde productie van 10 miljoen auto's volgend jaar",
+   "summary_nl": "Toyota wil volgend jaar wereldwijd 10 miljoen voertuigen produceren, mede door de groeiende vraag naar hybride en elektrische auto's. In Noord-Amerika en China neemt de populariteit van benzineauto's af.",
+   "rubriek": "Economie",
+   "score": 4.5,
+   "verified_at": "2026-12-23T05:52:49.957852+00:00",
+   "posted_at": "2026-12-23T04:45:06+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135597541911613555"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2135613903916728718"
+    }
+   ]
+  },
   {
    "id": "c21113",
    "headline_nl": "Clint Eastwood overleden op 96-jarige leeftijd",
@@ -3389,33 +3408,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2135059927328600571"
-    }
-   ]
-  },
-  {
-   "id": "c20011",
-   "headline_nl": "Rob Cross wint van Pietreczko met 3-0 en bereikt derde ronde WK darts",
-   "summary_nl": "Rob Cross heeft Ricardo Pietreczko met 3-0 verslagen in de tweede ronde van het WK darts. Hij gaat door naar de derde ronde.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-21T16:43:00.392207+00:00",
-   "posted_at": "2026-12-21T16:19:55+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135047626068201620"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2135051700352209324"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135052557609296378"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135055861697388800"
     }
    ]
   }
