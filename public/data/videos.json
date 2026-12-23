@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-23T13:12:36.515585+00:00",
+ "generated": "2026-12-23T13:17:36.649909+00:00",
  "videos": [
+  {
+   "date": "2026-12-23",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c21233",
+   "headline_nl": "China legt recordboetes op aan twee Japanse bedrijven om gallium-exportregels",
+   "rubriek": "Economie",
+   "duration_s": 39,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_6_131731.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_6_131731.jpg",
+   "produced_at": "2026-12-23T13:17:36.649781+00:00"
+  },
+  {
+   "date": "2026-12-23",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c21113",
+   "headline_nl": "Clint Eastwood overleden op 96-jarige leeftijd",
+   "rubriek": "Cultuur en leven",
+   "duration_s": 38,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_5_131448.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_5_131448.jpg",
+   "produced_at": "2026-12-23T13:14:58.558884+00:00"
+  },
   {
    "date": "2026-12-23",
    "position": 4,
@@ -696,30 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_3_133032.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_3_133032.jpg",
    "produced_at": "2026-12-13T13:30:38.483540+00:00"
-  },
-  {
-   "date": "2026-12-13",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c14041",
-   "headline_nl": "Putin neemt virtueel deel aan G20-top, Oekraïne buiten gesprek",
-   "rubriek": "Buitenland",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_2_132308.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_2_132308.jpg",
-   "produced_at": "2026-12-13T13:23:15.698409+00:00"
-  },
-  {
-   "date": "2026-12-13",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c14004",
-   "headline_nl": "Canada en India ondertekenen handelsdeal die 95 procent van tarieven verlaagt",
-   "rubriek": "Economie",
-   "duration_s": 34,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_1_092456.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_1_092456.jpg",
-   "produced_at": "2026-12-13T09:25:04.687870+00:00"
   }
  ],
  "show": {
