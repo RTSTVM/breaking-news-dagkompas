@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:25:23.869526+00:00",
+ "generated": "2026-12-23T20:30:34.580717+00:00",
  "news": [
   {
    "id": "c21731",
@@ -132,6 +132,33 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135809679125016804"
+    }
+   ]
+  },
+  {
+   "id": "c21631",
+   "headline_nl": "Ex-premier Sheikh Hasina keert zaterdag over land terug naar Bangladesh",
+   "summary_nl": "De voormalige Bangladeshi premier Sheikh Hasina keert zaterdag vanuit ballingschap terug naar huis, via de landgrens met India. Dit meldt haar politieke adviseur aan AFP.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "verified_at": "2026-12-23T20:30:34.580717+00:00",
+   "posted_at": "2026-12-23T16:32:24+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135775542565593160"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135775541118558531"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135793810445639873"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135834345365774540"
     }
    ]
   },
@@ -3377,25 +3404,6 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/wsjmarkets/status/2135487801307099413"
-    }
-   ]
-  },
-  {
-   "id": "c20491",
-   "headline_nl": "Archeologen vinden duizenden jaren oude sarcofagen in Egypte",
-   "summary_nl": "Archeologen hebben in Egypte een reeks sarcofagen gevonden die duizenden jaren oud zijn. Een video van de vondst is door NU.nl gepubliceerd.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-22T16:17:54.143128+00:00",
-   "posted_at": "2026-12-22T09:41:58+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135309865065046086"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135408812374864033"
     }
    ]
   }
