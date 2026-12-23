@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-23T11:57:12.771050+00:00",
+ "generated": "2026-12-23T12:02:22.770765+00:00",
  "news": [
+  {
+   "id": "c21432",
+   "headline_nl": "Ongehoord Nederland krijgt boete van 140.000 euro om Hitler-uitspraken in uitzending",
+   "summary_nl": "Het Commissariaat voor de Media heeft Ongehoord Nederland een boete van 140.000 euro opgelegd vanwege Hitler-uitspraken die in een uitzending te horen waren. De omroep krijgt daarmee een forse sanctie voor de inhoud van het programma.",
+   "rubriek": "Binnenland",
+   "score": 4.55,
+   "verified_at": "2026-12-23T12:02:22.770765+00:00",
+   "posted_at": "2026-12-23T11:56:01+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135705988854358407"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135706321508806731"
+    }
+   ]
+  },
   {
    "id": "c21419",
    "headline_nl": "Spanje doet ook volgend jaar niet mee aan het Eurovisie Songfestival",
@@ -372,6 +391,25 @@
    ]
   },
   {
+   "id": "c21202",
+   "headline_nl": "Trump steunt Eisenkot als hij tegen Hamas optreedt",
+   "summary_nl": "Trump zegt dat hij de Israëlische oppositieleider Eisenkot steunt, mits die stevig optreedt tegen Hamas. De uitspraak komt uit een liveverslag van De Telegraaf.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-23T12:02:22.770765+00:00",
+   "posted_at": "2026-12-23T05:39:57+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135611347261915141"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2135707005448802419"
+    }
+   ]
+  },
+  {
    "id": "c21201",
    "headline_nl": "Servische studentenbeweging akkoord over premierkandidaat, twee maanden na val Vučić",
    "summary_nl": "De Servische studentenbeweging heeft na twee maanden eindelijk overeenstemming bereikt over de premierkandidaat, nadat Vučić was weggestuurd. Daarmee komt de vorming van een nieuwe regering dichterbij.",
@@ -464,6 +502,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135662458559742347"
+    }
+   ]
+  },
+  {
+   "id": "c21145",
+   "headline_nl": "Peru: nieuwe modderstroom op Andes-weg doodt minstens 31 mensen",
+   "summary_nl": "Bij een modderstroom die meerdere voertuigen meesleurde op een weg door de Peruaanse Andes zijn minstens 31 mensen omgekomen. Het is de tweede dodelijke ramp in Peru in vijf dagen, na de slip in Huancavelica.",
+   "rubriek": "Buitenland",
+   "score": 5.4,
+   "verified_at": "2026-12-23T12:02:22.770765+00:00",
+   "posted_at": "2026-12-23T03:41:03+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135581426309599288"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135707151137972259"
     }
    ]
   },
@@ -636,6 +693,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/wsjmarkets/status/2135670668360302885"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135707089469092189"
     }
    ]
   },
@@ -3311,79 +3372,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135270818653364641"
-    }
-   ]
-  },
-  {
-   "id": "c20205",
-   "headline_nl": "Aston Villa wint met 2-0 van Chelsea op Stamford Bridge",
-   "summary_nl": "Aston Villa heeft Chelsea met 2-0 verslagen op Stamford Bridge. Alysson scoorde twee keer en Johan Manzambi leverde twee assists.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-21T22:06:17.873420+00:00",
-   "posted_at": "2026-12-21T21:59:17+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135133319780065369"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2135133030410838256"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2135134263154552834"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2135288501898002456"
-    }
-   ]
-  },
-  {
-   "id": "c20192",
-   "headline_nl": "SpaceX vangt Starship-bovenste trap én Super Heavy-booster op na historische dubbele vangst",
-   "summary_nl": "Na de geslaagde Starship-lancering is ook de bovenste trap succesvol opgevangen, waarmee de dubbele vangst is voltooid. Het gaat om een historische mijlpaal voor het ruimtevaartbedrijf.",
-   "rubriek": "Tech",
-   "score": 4.95,
-   "verified_at": "2026-12-21T21:55:57.402394+00:00",
-   "posted_at": "2026-12-21T21:36:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135127183781773347"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2135130654849544275"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135142605319012674"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2135146902694076474"
-    }
-   ]
-  },
-  {
-   "id": "c20184",
-   "headline_nl": "Russische aanvallen op bruggen Zaporizja: stad mogelijk in twee delen gesplitst",
-   "summary_nl": "Door Russische aanvallen op bruggen over de Dnjepr zijn bruggen gesloten en is alleen voetgangersverkeer mogelijk. Lokale autoriteiten waarschuwen dat Zaporizja voor een bepaalde tijd als twee steden zal functioneren: aan de linker- en rechteroever.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-21T22:58:23.845725+00:00",
-   "posted_at": "2026-12-21T21:15:12+00:00",
-   "sources": [
-    {
-     "name": "Rob Lee",
-     "url": "https://x.com/ralee85/status/2135121932504694839"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2135145695183077459"
     }
    ]
   }
