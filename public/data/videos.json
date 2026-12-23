@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-23T11:11:48.085870+00:00",
+ "generated": "2026-12-23T13:12:36.515585+00:00",
  "videos": [
+  {
+   "date": "2026-12-23",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c20926",
+   "headline_nl": "Israëlische soldaten doden 15-jarige Palestijn bij inval in Tubas",
+   "rubriek": "Buitenland",
+   "duration_s": 34,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_4_131229.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_4_131229.jpg",
+   "produced_at": "2026-12-23T13:12:36.515470+00:00"
+  },
   {
    "date": "2026-12-23",
    "position": 3,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_1_092456.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_1_092456.jpg",
    "produced_at": "2026-12-13T09:25:04.687870+00:00"
-  },
-  {
-   "date": "2026-12-12",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c13884",
-   "headline_nl": "Eisenkot benoemt ambassadeur Ron Prosor tot nieuwe gezant in Washington",
-   "rubriek": "Buitenland",
-   "duration_s": 31,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_5_180752.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_5_180752.jpg",
-   "produced_at": "2026-12-12T18:08:01.814684+00:00"
   }
  ],
  "show": {
