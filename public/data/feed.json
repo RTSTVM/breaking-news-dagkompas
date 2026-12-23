@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:45:17.165017+00:00",
+ "generated": "2026-12-23T14:50:27.343752+00:00",
  "news": [
   {
    "id": "c21505",
@@ -78,6 +78,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2135741591763534066"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2135749132614840444"
     }
    ]
   },
@@ -376,6 +380,29 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135701354446254244"
+    }
+   ]
+  },
+  {
+   "id": "c21356",
+   "headline_nl": "Britt Dekker vertrekt bij Lachen om homevideo's; dit is haar opvolger",
+   "summary_nl": "Presentatrice Britt Dekker verlaat het programma Lachen om homevideo's. Er is ook bekendgemaakt wie haar opvolger wordt.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.75,
+   "verified_at": "2026-12-23T14:50:27.343752+00:00",
+   "posted_at": "2026-12-23T10:06:01+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135678305856549105"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135729445864407311"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135749362714051062"
     }
    ]
   },
@@ -3325,25 +3352,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2135378574832009506"
-    }
-   ]
-  },
-  {
-   "id": "c20296",
-   "headline_nl": "Woolworths verliest naar schatting 1,1 miljard Australische dollar omzet door hacks",
-   "summary_nl": "Volgens een schatting van UBS verliest de Australische supermarktketen Woolworths dit kwartaal A$1,1 miljard (circa 713 miljoen dollar) aan omzet door hacks. Klanten zouden door de verstoringen deels overstappen naar concurrent Coles.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-12-22T05:39:36.010126+00:00",
-   "posted_at": "2026-12-22T02:21:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135198904505287005"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135247440210997745"
     }
    ]
   }
