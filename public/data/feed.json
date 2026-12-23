@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-23T17:12:27.368725+00:00",
+ "generated": "2026-12-23T17:17:40.205283+00:00",
  "news": [
+  {
+   "id": "c21641",
+   "headline_nl": "SpaceX geeft officiële verklaring over beperking Starlink en Starshield in Oekraïne",
+   "summary_nl": "SpaceX heeft voor het eerst officieel toegelicht hoe en waarom het Starlink- en Starshield-diensten in Oekraïne heeft beperkt. Het bedrijf geeft daarmee antwoord op eerdere vragen over het ingrijpen.",
+   "rubriek": "Tech",
+   "score": 5.15,
+   "verified_at": "2026-12-23T17:17:40.205283+00:00",
+   "posted_at": "2026-12-23T16:55:33+00:00",
+   "sources": [
+    {
+     "name": "Yaroslav Trofimov",
+     "url": "https://x.com/yarotrof/status/2135781365908144614"
+    },
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/christopherjm/status/2135786649304829997"
+    }
+   ]
+  },
   {
    "id": "c21597",
    "headline_nl": "Jenning de Boo keert na spoedoperatie terug op het ijs",
@@ -3341,33 +3360,6 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2135373765693550666"
-    }
-   ]
-  },
-  {
-   "id": "c20407",
-   "headline_nl": "Amerikaanse chipbeperkingen zetten handelswapenstilstand met China op de proef",
-   "summary_nl": "Nikkei Asia analyseert hoe de strengere Amerikaanse chipregels de handelsafspraken met China onder druk zetten. Een deadline op 10 januari maakt de situatie extra gevoelig.",
-   "rubriek": "Economie",
-   "score": 5.1,
-   "verified_at": "2026-12-22T11:48:29.446940+00:00",
-   "posted_at": "2026-12-22T07:15:46+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135273074018644238"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135340839123501356"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135446549786190002"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135572194537136615"
     }
    ]
   }

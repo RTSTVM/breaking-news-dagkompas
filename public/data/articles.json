@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-23T17:14:37.825267+00:00",
+ "generated": "2026-12-23T17:19:51.763166+00:00",
  "articles": [
+  {
+   "id": "c21641",
+   "headline": "SpaceX geeft officiële verklaring over beperking Starlink en Starshield in Oekraïne",
+   "rubriek": "Tech",
+   "lead": "SpaceX heeft voor het eerst officieel uitgelegd waarom het Starlink- en Starshield-diensten in Oekraïne heeft beperkt. Het bedrijf bevestigt dat er snelheidslimieten gelden.",
+   "body": "SpaceX heeft een officiële verklaring gepubliceerd over de beperkingen op Starlink en Starshield in Oekraïne. Het bedrijf geeft daarmee antwoord op eerdere vragen over het ingrijpen. Die verklaring liet tot nu toe op zich wachten.\n\nSpaceX bevestigt dat het de snelheid van de diensten heeft beperkt. Volgens het bedrijf zelf gebeurde dat vanwege onbevoegd gebruik van de diensten in de lucht en voor offensieve doeleinden.\n\nIn de verklaring schrijft SpaceX dat het medio oktober 2026 te weten kwam dat bepaalde lijnen in Oekraïne werden gebruikt voor zulk gebruik. Het vervolg van die passage is niet bekend.",
+   "published_at": "2026-12-23T16:55:33+00:00",
+   "sources": [
+    {
+     "name": "Yaroslav Trofimov",
+     "url": "https://x.com/yarotrof/status/2135781365908144614"
+    },
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/christopherjm/status/2135786649304829997"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/18875847/pexels-photo-18875847.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Der_ Hördt",
+    "credit_url": "https://www.pexels.com/@der_-hordt-765451816",
+    "pexels_id": 18875847,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-23T17:19:48.119988+00:00"
+  },
   {
    "id": "c21597",
    "headline": "Jenning de Boo keert na spoedoperatie terug op het ijs",
@@ -17426,34 +17454,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T18:09:35.316748+00:00"
-  },
-  {
-   "id": "c17084",
-   "headline": "Ramp haalt 3 miljard dollar op bij waardering van 78 miljard dollar",
-   "rubriek": "Economie",
-   "lead": "Ramp haalt 3 miljard dollar op bij een waardering van 78 miljard dollar. Het is de derde financieringsronde van het fintechbedrijf dit jaar.",
-   "body": "Het Amerikaanse bedrijf, bekend van uitgavenbeheer voor bedrijven, wil met het geld zijn eigen financiële platform verbeteren. Ook gaat er geld naar een reeks AI-producten die het bedrijf ernaast aanbiedt.\n\nTwee maanden geleden haalde Ramp nog 1,85 miljard dollar op bij een waardering van 60 miljard dollar. In juni kwam er 750 miljoen dollar binnen bij een waardering van 44 miljard dollar. De laatste ronde stond onder leiding van Coatue Management, samen met Thrive Capital, Founders Fund en TPG.\n\nRamp, gevestigd in New York, verwacht eind 2026 uit te komen op 2,5 miljard dollar aan omzet op jaarbasis, met een positieve kasstroom. Volgens het bedrijf verwerkt het ruim 350 miljard dollar aan betalingen op jaarbasis, 170 procent meer dan een jaar eerder. Het gaat om 100.000 bedrijven, onder wie Visa, Uber, Shopify, Robinhood en Notion.\n\nRamp begon in 2019 als aanbieder van bedrijfscreditcards. Inmiddels helpt het bedrijven om hun uitgaven te beheren en te automatiseren. Mede-oprichter en co-CEO Eric Glyman zegt dat Ramp is uitgegroeid van geld verplaatsen naar AI-tools die 'het geld aan het werk zetten, van het betalen van een leverancier tot het afsluiten van de boeken of het opleveren van een product'.\n\nHet geld gaat vooral naar die AI-tools. Router koppelt elke taak aan het AI-model dat past bij de gewenste prestaties en kosten. Glass is een gedeelde AI-werkomgeving om prototypes te bouwen. Inspect is een codeeragent die volgens Ramp vorige maand 74 procent van de interne pull requests schreef.\n\nVolgens Ramp bespaarde het de gemiddelde klant 7,5 procent aan kosten. Die klanten zagen hun omzet in het eerste jaar met 16 procent groeien.\n\nRamp ziet door zijn klantdata ook hoe bedrijven geld uitgeven aan AI. Eerder deze maand liet het bedrijf zien dat de uitgaven aan AI stijgen, terwijl de totale uitgaven aan tokens gelijk blijven, mede door prijskortingen.",
-   "published_at": "2026-12-16T15:59:04+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/TechCrunch/status/2133230437359096050"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133236994721378734"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17084.jpg",
-    "credit": "TechCrunch",
-    "credit_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/?utm_medium=organic_social&utm_source=TWITTER",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T16:35:21.005316+00:00"
   }
  ]
 }
