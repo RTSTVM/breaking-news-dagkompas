@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-23T07:15:42.708354+00:00",
+ "generated": "2026-12-23T07:20:55.673777+00:00",
  "news": [
+  {
+   "id": "c21220",
+   "headline_nl": "Jacques Brinkman luidt noodklok: 'De hele hockeywereld staat op zijn kop'",
+   "summary_nl": "Tweevoudig olympisch kampioen Jacques Brinkman uit zijn grote zorgen over de hockeywereld. Het precieze aanleiding is in het bericht niet uitgewerkt.",
+   "rubriek": "Sport",
+   "score": 4.2,
+   "verified_at": "2026-12-23T07:20:55.673777+00:00",
+   "posted_at": "2026-12-23T06:16:15+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2135620480245571594"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135634469591699891"
+    }
+   ]
+  },
   {
    "id": "c21210",
    "headline_nl": "Burgemeester belooft te stoppen met drinken in openbaar na explosieve uitbarstingen",
@@ -87,8 +106,8 @@
   },
   {
    "id": "c21170",
-   "headline_nl": "Japan plant recordbegroting van meer dan 150 biljoen yen voor volgend jaar",
-   "summary_nl": "Premier Sanae Takaichi heeft een begrotingsplan gepresenteerd met een recordbedrag van meer dan 150 biljoen yen, ruim 928 miljard dollar. Het moet de ambitieuze beleidsagenda van haar regering financieren.",
+   "headline_nl": "Japan plant recordbegroting van 151,7 biljoen yen voor volgend jaar",
+   "summary_nl": "Premier Takaichi meldt een ontwerpbegroting van circa 151,7 biljoen yen (ongeveer 938 miljard dollar) voor het fiscale jaar 2027, een record. Geplande btw-verlaging en hogere defensie-uitgaven stuwen het totaal.",
    "rubriek": "Economie",
    "score": 4.5,
    "verified_at": "2026-12-23T06:49:43.599383+00:00",
@@ -101,6 +120,10 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2135627910652350865"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2135635057603944585"
     }
    ]
   },
@@ -3369,25 +3392,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135074399686365627"
-    }
-   ]
-  },
-  {
-   "id": "c20037",
-   "headline_nl": "Documentaire-achtige liveopname van musical Titanique in de maak",
-   "summary_nl": "Er wordt gewerkt aan een filmopname van de musical Titanique, uitgevoerd voor een live publiek. Meer details zijn nog niet bekend.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-21T17:30:32.038898+00:00",
-   "posted_at": "2026-12-21T17:00:39+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2135057876079231308"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135064294459126046"
     }
    ]
   }
