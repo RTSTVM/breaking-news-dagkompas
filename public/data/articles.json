@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:21:34.141117+00:00",
+ "generated": "2026-12-23T12:26:44.971499+00:00",
  "articles": [
   {
    "id": "c21432",
@@ -800,6 +800,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-23T02:05:19.441956+00:00"
+  },
+  {
+   "id": "c21104",
+   "headline": "Olieprijzen wisselend; overschot aan aanbod dempt koersstijgingen in 2027",
+   "rubriek": "Economie",
+   "lead": "De olieprijs beweegt op dit moment wisselend. Wall Street-banken verwachten dat de prijs in 2027 daalt, omdat er meer aanbod komt en olie uit het Midden-Oosten terugkeert op de markt.",
+   "body": "De olieprijzen laten een gemengd beeld zien. Het ene moment trekt de koers aan, het andere moment geeft hij iets prijs. Een richting is er nog niet.\n\nVoor volgend jaar verwachten marktpartijen vooral druk van het aanbod. Een overschot aan olie zou stijgingen van de prijs in 2027 waarschijnlijk beperken.\n\nBanken op Wall Street gaan nog een stap verder. Zij voorspellen dat de olieprijs in 2027 daalt. Volgens hun prognoses komen de exporten uit het Midden-Oosten dan terug op de markt, waardoor er meer olie beschikbaar is.",
+   "published_at": "2026-12-23T01:23:07+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2135546710868767156"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2135711316840952243"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/38150961/pexels-photo-38150961.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Александр Лич",
+    "credit_url": "https://www.pexels.com/@lich",
+    "pexels_id": 38150961,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-23T12:26:44.959782+00:00"
   },
   {
    "id": "c21080",
@@ -17430,34 +17458,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T15:11:25.181580+00:00"
-  },
-  {
-   "id": "c16895",
-   "headline": "Gegevens van 148.000 klanten VodafoneZiggo gelekt na cyberaanval",
-   "rubriek": "Tech",
-   "lead": "Bij een cyberaanval zijn gegevens van ongeveer 148.000 klanten van VodafoneZiggo buitgemaakt. De aanval vond niet plaats bij de provider zelf, maar bij Frontwave, een bedrijf dat vouchers voor VodafoneZiggo uitgeeft.",
-   "body": "Volgens VodafoneZiggo zijn in sommige gevallen ook klantnummers en vouchergegevens buitgemaakt. Wachtwoorden, bankgegevens en adresgegevens zijn niet gelekt. Het lek is inmiddels gedicht en gemeld bij de Autoriteit Persoonsgegevens.\n\nFrontwave verzorgt webshops voor verschillende bedrijven, zo staat op de website van het bedrijf. Naast VodafoneZiggo en hollandsnieuwe werkt het ook voor EnergieDirect, Geldshop en sieradenmerk Gilian Originals. Of ook van klanten van deze bedrijven gegevens zijn buitgemaakt, is nog niet bekend. Frontwave is een onderzoek gestart naar de exacte oorzaak en de gevolgen van de aanval.\n\nVodafoneZiggo heeft contact met de leverancier en met de partijen waar vouchers verzilverd kunnen worden. \"Uit voorzorg hebben we het verzilveren van vouchers die wij via deze partner hebben uitgegeven tijdelijk stilgezet\", staat in een verklaring van het bedrijf. Het werkt naar eigen zeggen aan een veilige oplossing, zodat klanten hun voucher zo snel mogelijk weer kunnen gebruiken.\n\nAlle betrokken klanten en collega's worden persoonlijk geïnformeerd. VodafoneZiggo adviseert hen extra alert te zijn op mogelijke frauduleuze berichten en telefoontjes.\n\nHet bedrijf betreurt het datalek. \"Klanten moeten erop kunnen vertrouwen dat hun gegevens veilig zijn. Dat is nu niet gelukt en dat nemen we zeer serieus\", schrijft VodafoneZiggo. Samen met de leverancier zoekt het uit hoe dit heeft kunnen gebeuren en wat er nodig is om herhaling te voorkomen.",
-   "published_at": "2026-12-16T13:01:29+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133185746492170609"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133195721079665090"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16895.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/economie/6420066/gegevens-van-148000-klanten-vodafoneziggo-gelekt-na-cyberaanval.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T13:51:34.778520+00:00"
   }
  ]
 }

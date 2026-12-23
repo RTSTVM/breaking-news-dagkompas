@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:18:10.552090+00:00",
+ "generated": "2026-12-23T12:23:28.334150+00:00",
  "news": [
   {
    "id": "c21432",
@@ -590,6 +590,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135555254879936563"
+    }
+   ]
+  },
+  {
+   "id": "c21104",
+   "headline_nl": "Olieprijzen wisselend; overschot aan aanbod dempt koersstijgingen in 2027",
+   "summary_nl": "De olieprijs beweegt wisselend en analisten verwachten dat een aanbodoverschot in 2027 de stijgingen beperkt. Het gaat om een marktbericht zonder directe politieke gebeurtenis.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-23T12:23:28.334150+00:00",
+   "posted_at": "2026-12-23T01:23:07+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2135546710868767156"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2135711316840952243"
     }
    ]
   },
@@ -3349,33 +3368,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2135174760589910336"
-    }
-   ]
-  },
-  {
-   "id": "c20221",
-   "headline_nl": "Nike beëindigt levenslange deal met basketballer Kevin Durant",
-   "summary_nl": "Sportmerk Nike stopt de levenslange overeenkomst die het had met basketballer Kevin Durant. Het nieuws is vandaag bekendgemaakt.",
-   "rubriek": "Sport",
-   "score": 4.35,
-   "verified_at": "2026-12-21T22:53:09.614604+00:00",
-   "posted_at": "2026-12-21T22:19:12+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135138042125943141"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135144570782441942"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135269120308281791"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135270818653364641"
     }
    ]
   }
