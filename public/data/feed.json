@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T22:14:04.396090+00:00",
+ "generated": "2026-12-23T22:19:10.818306+00:00",
  "news": [
   {
    "id": "c21769",
@@ -25,6 +25,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135847662666567992"
+    }
+   ]
+  },
+  {
+   "id": "c21757",
+   "headline_nl": "VN-Algemene Vergadering benoemt Catherine Pollard tot interim-secretaris-generaal",
+   "summary_nl": "De Algemene Vergadering van de Verenigde Naties heeft de Guyaanse diplomate Catherine Pollard formeel goedgekeurd als interim-secretaris-generaal. De benoeming volgt op een onbeslist zoektocht naar een nieuwe leider.",
+   "rubriek": "Buitenland",
+   "score": 6.3,
+   "verified_at": "2026-12-23T22:19:10.818306+00:00",
+   "posted_at": "2026-12-23T20:33:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135836103429017630"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135861563806334995"
     }
    ]
   },
@@ -850,8 +869,8 @@
   },
   {
    "id": "c21449",
-   "headline_nl": "Trump zet landbouwwetsvoorstel naar verwachting in wet; SNAP-bezuinigingen uitgesteld",
-   "summary_nl": "President Trump zal het landbouwwetsvoorstel naar verwachting ondertekenen, dat de sociale vangnetten voor agrariërs versterkt. De bezuinigingen op SNAP-voedselbijstand worden uitgesteld, terwijl de omstreden ethanolverkoop blijft spelen.",
+   "headline_nl": "Trump tekent landbouwwet; SNAP-bezuinigingen uitgesteld",
+   "summary_nl": "President Trump heeft het landbouwwetsvoorstel ondertekend, waarmee onder meer hogere ethanolbenzine het hele jaar door verkocht mag worden. De bezuinigingen op SNAP-voedselhulp worden uitgesteld.",
    "rubriek": "Economie",
    "score": 2.55,
    "verified_at": "2026-12-23T17:43:52.650577+00:00",
@@ -864,6 +883,14 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135792997367161202"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135861073408311338"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135861027837210881"
     }
    ]
   },
@@ -3401,29 +3428,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135355602272461181"
-    }
-   ]
-  },
-  {
-   "id": "c20534",
-   "headline_nl": "Britse bioscoopketen Vue trekt meerdere bieders, onder wie investeerder van Waterstones",
-   "summary_nl": "Naast eerdere geruchten over een verkoop voor 2 miljard dollar melden trade-media dat meerdere partijen bieden op de Britse bioscoopketen Vue. Een Amerikaanse investeerder die betrokken is bij Waterstones behoort tot de gegadigden.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-22T12:30:22.146229+00:00",
-   "posted_at": "2026-12-22T10:35:56+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135323445554823235"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/screendaily/status/2135351471419818434"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135386686116765845"
     }
    ]
   }
