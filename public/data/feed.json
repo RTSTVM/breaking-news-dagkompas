@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-23T10:59:35.463721+00:00",
+ "generated": "2026-12-23T11:04:51.376006+00:00",
  "news": [
+  {
+   "id": "c21387",
+   "headline_nl": "Twee lichamen gevonden in Rotterdamse woning; twee verdachten aangehouden",
+   "summary_nl": "In een woning in Rotterdam zijn twee lichamen aangetroffen. Twee verdachten, 26 en 31 jaar oud, zijn opgepakt en hun rol in de zaak wordt onderzocht.",
+   "rubriek": "Binnenland",
+   "score": 5.25,
+   "verified_at": "2026-12-23T11:04:51.376006+00:00",
+   "posted_at": "2026-12-23T10:49:36+00:00",
+   "sources": [
+    {
+     "name": "Politie Eenheid Rotterdam",
+     "url": "https://x.com/pol_rotterdam/status/2135689271201902844"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135691187671507170"
+    }
+   ]
+  },
+  {
+   "id": "c21378",
+   "headline_nl": "Grote schade door Russische aanvallen op Oekraïne vlak voor kerstbestand",
+   "summary_nl": "Russische aanvallen op Oekraïne hebben vlak voor het kerstbestand grote schade veroorzaakt, blijkt uit beelden van NU.nl. Het kerstbestand is bedoeld om de gevechten tijdelijk stil te leggen.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-23T11:04:51.376006+00:00",
+   "posted_at": "2026-12-23T10:37:55+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135686331602714799"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135691913466413468"
+    }
+   ]
+  },
   {
    "id": "c21341",
    "headline_nl": "Quincy Promes krijgt in hoger beroep iets hogere straf voor drugshandel en steekincident",
@@ -3350,48 +3388,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135126648840241440"
-    }
-   ]
-  },
-  {
-   "id": "c20135",
-   "headline_nl": "Vrouw bij FNV kreeg 1500 euro minder salaris dan man, college spreekt van discriminatie",
-   "summary_nl": "Een vrouw bij vakbond FNV verdiende 1500 euro minder dan een mannelijke collega, meldt RTL Nieuws. Het college oordeelt dat hier sprake is van discriminatie.",
-   "rubriek": "Binnenland",
-   "score": 4.6,
-   "verified_at": "2026-12-21T20:58:31.525977+00:00",
-   "posted_at": "2026-12-21T19:35:21+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135096806828540030"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135116958815101313"
-    }
-   ]
-  },
-  {
-   "id": "c20115",
-   "headline_nl": "Skydance reorganiseert juridische afdeling en zet AI-gebruik op de agenda",
-   "summary_nl": "Het mediabedrijf Skydance heeft zijn juridische afdeling heringericht. AI-gebruik staat daarbij hoog op de agenda, aldus The Hollywood Reporter.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-21T20:06:50.104877+00:00",
-   "posted_at": "2026-12-21T19:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2135087909103689772"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135104548029026635"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135104971746242581"
     }
    ]
   }

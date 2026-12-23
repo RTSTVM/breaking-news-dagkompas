@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-23T11:03:03.891739+00:00",
+ "generated": "2026-12-23T11:06:46.293655+00:00",
  "videos": [
+  {
+   "date": "2026-12-23",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c21341",
+   "headline_nl": "Quincy Promes krijgt in hoger beroep iets hogere straf voor drugshandel en steekincident",
+   "rubriek": "Binnenland",
+   "duration_s": 28,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_3_110639.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_3_110639.jpg",
+   "produced_at": "2026-12-23T11:06:46.293544+00:00"
+  },
   {
    "date": "2026-12-23",
    "position": 2,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_5_180752.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_5_180752.jpg",
    "produced_at": "2026-12-12T18:08:01.814684+00:00"
-  },
-  {
-   "date": "2026-12-12",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c13874",
-   "headline_nl": "Trump ontvangt Xi na G20-top voor privédiner; weinig verwachting van akkoord",
-   "rubriek": "Buitenland",
-   "duration_s": 33,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_4_174953.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_4_174953.jpg",
-   "produced_at": "2026-12-12T17:50:22.795355+00:00"
   }
  ],
  "show": {
