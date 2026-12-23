@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-23T15:37:34.179853+00:00",
+ "generated": "2026-12-23T15:42:51.338297+00:00",
  "news": [
+  {
+   "id": "c21566",
+   "headline_nl": "Franse presidentsverkiezingen 2027 verplaatst naar 11 en 25 april",
+   "summary_nl": "De Franse regering meldt dat de tweeronden-presidentsverkiezingen één week opschuiven naar 11 en 25 april. Eerder was alleen april als maand genoemd.",
+   "rubriek": "Buitenland",
+   "score": 5.7,
+   "verified_at": "2026-12-23T15:42:51.338297+00:00",
+   "posted_at": "2026-12-23T15:14:17+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2135755881375498626"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135761361967653158"
+    }
+   ]
+  },
   {
    "id": "c21548",
    "headline_nl": "Finse luchtmacht schiet drone neer die Finse grens overstak",
@@ -36,6 +55,10 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/fabrizioromano/status/2135758117321289923"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2135762120557903886"
     }
    ]
   },
@@ -3321,25 +3344,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2135269648408977843"
-    }
-   ]
-  },
-  {
-   "id": "c20358",
-   "headline_nl": "Europese autoverkopen stijgen tiende maand op rij in november",
-   "summary_nl": "De autoverkopen in Europa zijn in november voor de tiende maand op rij gestegen, aldus Bloomberg. De groeiende vraag naar elektrische auto's zorgt voor concurrentie tussen Europese fabrikanten en Chinese rivalen.",
-   "rubriek": "Economie",
-   "score": 4.95,
-   "verified_at": "2026-12-22T08:30:27.618536+00:00",
-   "posted_at": "2026-12-22T05:18:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135243449154572481"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135290592800444506"
     }
    ]
   }
