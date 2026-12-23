@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23T20:04:12.151823+00:00",
+ "generated": "2026-12-23T20:09:29.215337+00:00",
  "news": [
   {
    "id": "c21731",
-   "headline_nl": "Trump: Eisenkot en Netanyahu zijn 'als tweeling' wat betreft Iran",
-   "summary_nl": "Volgens Times of Israel zegt de Amerikaanse president Trump dat Eisenkot en Netanyahu op één lijn zitten over Iran. Het gaat om een uitspraak van Trump, niet om een officieel Israëlisch standpunt.",
+   "headline_nl": "Trump: Iraanse aanvallen 'niet urgent' na gesprek met Eisenkot",
+   "summary_nl": "Na een 'geweldig gesprek' met de Israëlische oppositieleider Eisenkot zegt president Trump tegen Axios dat Iraanse aanvallen 'niet urgent' zijn. Trump vergeleek Eisenkot en Netanyahu eerder met 'tweelingen' over Iran.",
    "rubriek": "Buitenland",
    "score": 6.2,
    "verified_at": "2026-12-23T20:04:12.151823+00:00",
@@ -17,6 +17,10 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/barakravid/status/2135827405419810899"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2135828043071381746"
     }
    ]
   },
@@ -251,6 +255,29 @@
    ]
   },
   {
+   "id": "c21572",
+   "headline_nl": "Canada roept Russische ambassadeur op na schade aan residentie in Kiev",
+   "summary_nl": "Bij een Russische aanval op Kiev is een gebouw met de Canadese ambassaderesidentie geraakt. Minister Anand meldt dat alle Canadese overheidsmedewerkers in Kiev veilig zijn en Canada roept de Russische ambassadeur op.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "verified_at": "2026-12-23T20:09:29.215337+00:00",
+   "posted_at": "2026-12-23T15:23:43+00:00",
+   "sources": [
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/christopherjm/status/2135758257159393293"
+    },
+    {
+     "name": "Christopher Miller",
+     "url": "https://x.com/christopherjm/status/2135775393504203034"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135828762809995402"
+    }
+   ]
+  },
+  {
    "id": "c21566",
    "headline_nl": "Franse presidentsverkiezingen 2027 verplaatst naar 11 en 25 april",
    "summary_nl": "De Franse regering meldt dat de tweeronden-presidentsverkiezingen één week opschuiven naar 11 en 25 april. Eerder was alleen april als maand genoemd.",
@@ -371,8 +398,8 @@
   },
   {
    "id": "c21512",
-   "headline_nl": "VS-ambassadeur Bill White: Vlaams Belang 'speelt met vuur' in F-35-deal",
-   "summary_nl": "De Amerikaanse ambassadeur in België, Bill White, noemt het Vlaams Belang 'playing with fire' nadat een Kamerlid hem van chantage beschuldigde. White zet zich in voor een vastgelopen deal over de aankoop van F-35-gevechtsvliegtuigen.",
+   "headline_nl": "Franse RN mengt zich in Twitter-ruzie om VS-ambassadeur en Vlaams Belang",
+   "summary_nl": "De Amerikaanse ambassadeur in België, Bill White, zei dat Vlaams Belang 'met vuur speelt' in de F-35-deal. Ook de Franse partij RN is nu in de discussie gestapt, wat de ruzie verder aanwakkert.",
    "rubriek": "Buitenland",
    "score": 5.55,
    "verified_at": "2026-12-23T17:12:27.368725+00:00",
@@ -385,6 +412,10 @@
     {
      "name": "Yaroslav Trofimov",
      "url": "https://x.com/yarotrof/status/2135784194353541484"
+    },
+    {
+     "name": "Yaroslav Trofimov",
+     "url": "https://x.com/yarotrof/status/2135827904537735178"
     }
    ]
   },
@@ -3357,25 +3388,6 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/politicoeurope/status/2135359407408005570"
-    }
-   ]
-  },
-  {
-   "id": "c20480",
-   "headline_nl": "Mette-Marit ontbreekt op kerstportret van de Noorse koninklijke familie",
-   "summary_nl": "Kroonprinses Mette-Marit is niet te zien op het officiële kerstportret van de Noorse koninklijke familie. Het is niet duidelijk waarom zij ontbreekt.",
-   "rubriek": "Buitenland",
-   "score": 3.35,
-   "verified_at": "2026-12-22T13:01:53.202392+00:00",
-   "posted_at": "2026-12-22T09:29:16+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135306667264786708"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135358966964056333"
     }
    ]
   }
