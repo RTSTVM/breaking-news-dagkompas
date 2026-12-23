@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-23T15:16:37.982839+00:00",
+ "generated": "2026-12-23T15:21:50.790376+00:00",
  "news": [
+  {
+   "id": "c21548",
+   "headline_nl": "Finse luchtmacht schiet drone neer die Finse grens overstak",
+   "summary_nl": "De Finse luchtmacht heeft straaljagers ingezet om een drone neer te halen die vandaag de grens met Finland overstak. Het Finse leger en de luchtmacht bevestigden het incident.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-23T15:21:50.790376+00:00",
+   "posted_at": "2026-12-23T14:46:57+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2135749003543216186"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135756078122143956"
+    }
+   ]
+  },
   {
    "id": "c21505",
    "headline_nl": "Sportwagen van 360.000 euro zwaar beschadigd na crash in weiland bij Lelystad",
@@ -545,6 +564,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135703393905578328"
+    }
+   ]
+  },
+  {
+   "id": "c21311",
+   "headline_nl": "48 uur wapenstilstand in Oekraïne rond de kerst",
+   "summary_nl": "Er geldt een wapenstilstand van 48 uur in Oekraïne, zo legt RTL Nieuws uit in een video van Olaf Koens. Meer details over de voorwaarden staan in de video.",
+   "rubriek": "Buitenland",
+   "score": 7.0,
+   "verified_at": "2026-12-23T15:21:50.790376+00:00",
+   "posted_at": "2026-12-23T09:10:33+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135664345048846754"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135755967211966822"
     }
    ]
   },
@@ -3310,52 +3348,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135292471185662428"
-    }
-   ]
-  },
-  {
-   "id": "c20339",
-   "headline_nl": "Amerikaanse joodse organisaties keuren Netanyahu af na gewelddadige rellen",
-   "summary_nl": "Amerikaanse joodse groeperingen uiten scherpe kritiek op premier Netanyahu vanwege gewelddadige rellen. Zij reageren met verontwaardiging op de ontwikkelingen.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-22T23:05:43.378767+00:00",
-   "posted_at": "2026-12-22T04:15:08+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135227612414833048"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135371059998097433"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2135511035624714504"
-    }
-   ]
-  },
-  {
-   "id": "c20336",
-   "headline_nl": "Jay-Z treedt op tijdens Super Bowl LXI-halftime show",
-   "summary_nl": "Apple Music heeft een teaser uitgebracht waarin Jay-Z wordt aangekondigd als artiest van de halftime show van Super Bowl LXI. Het gaat om een promotionele aankondiging van het optreden.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.15,
-   "verified_at": "2026-12-22T09:16:58.552905+00:00",
-   "posted_at": "2026-12-22T04:03:22+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135224652050121175"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135302430585659411"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2135427493960306794"
     }
    ]
   }
