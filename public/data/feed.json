@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:21:50.790376+00:00",
+ "generated": "2026-12-23T15:27:05.815493+00:00",
  "news": [
   {
    "id": "c21548",
@@ -17,6 +17,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2135756078122143956"
+    }
+   ]
+  },
+  {
+   "id": "c21547",
+   "headline_nl": "Brobbey en Xhaka missen Sunderland-duels tegen Manchester United, Everton en Hull",
+   "summary_nl": "Sunderland-trainer Regis Le Bris bevestigt dat Granit Xhaka en Bryan Brobbey beiden niet fit zijn. Ze missen daardoor de wedstrijden tegen Manchester United, Everton en Hull City.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-23T15:27:05.815493+00:00",
+   "posted_at": "2026-12-23T14:43:56+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2135748244089024719"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2135758117321289923"
     }
    ]
   },
@@ -3321,33 +3340,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135290592800444506"
-    }
-   ]
-  },
-  {
-   "id": "c20342",
-   "headline_nl": "EU kiest voorlopig niet voor economische tegenreactie op Amerikaanse chipwet",
-   "summary_nl": "De EU waarschuwde de VS na het aannemen van de chipwet die ASML raakt, maar komt voorlopig niet met economische tegenmaatregelen. Nederland en ASML staan daardoor alsnog grotendeels alleen.",
-   "rubriek": "Tech",
-   "score": 6.55,
-   "verified_at": "2026-12-22T06:15:35.786754+00:00",
-   "posted_at": "2026-12-22T04:22:34+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2135229486916583598"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135256163763597510"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135283056244076872"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135292471185662428"
     }
    ]
   }
