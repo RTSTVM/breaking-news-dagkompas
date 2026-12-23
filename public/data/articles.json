@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T01:19:21.418940+00:00",
+ "generated": "2026-12-23T01:24:30.929032+00:00",
  "articles": [
   {
    "id": "c21080",
@@ -352,6 +352,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T19:19:18.163638+00:00"
+  },
+  {
+   "id": "c20926",
+   "headline": "Israëlische soldaten doden 15-jarige Palestijn bij inval in Tubas",
+   "rubriek": "Buitenland",
+   "lead": "Israëlische soldaten hebben tijdens een inval in Tubas op de Westelijke Jordaanoever een Palestijn doodgeschoten. Het Israëlische leger zegt dat hij een explosief naar de troepen gooide. Palestijnse media noemen hem een 15-jarige jongen.",
+   "body": "Het incident vond maandagavond plaats in Tubas, een stad op de Westelijke Jordaanoever. Volgens het Israëlische leger trad een Palestijn de soldaten tijdens de inval gewelddadig tegemoet. Hij zou een explosief naar hen hebben gegooid. De troepen schoten hem dood.\n\nPalestijnse media identificeren het slachtoffer als de 15-jarige Muhammad Razzaq. Zij melden dat het leger zijn lichaam in beslag heeft genomen.\n\nDat de jongen een explosief gooide, is de lezing van het Israëlische leger. Een onafhankelijke bevestiging daarvan staat niet in de berichten.",
+   "published_at": "2026-12-22T18:37:31+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2135444640564166659"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135544701621018880"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/18421307/pexels-photo-18421307.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Rodolfo Gaion",
+    "credit_url": "https://www.pexels.com/@gaion",
+    "pexels_id": 18421307,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-23T01:24:30.912784+00:00"
   },
   {
    "id": "c20929",
@@ -17434,34 +17462,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T16:51:42.302260+00:00"
-  },
-  {
-   "id": "c16619",
-   "headline": "Inflatie in november onverwacht stabiel op 3,6 procent",
-   "rubriek": "Economie",
-   "lead": "De inflatie in het Verenigd Koninkrijk is in november onverwacht gelijk gebleven op 3,6 procent. De prijzen stegen daarmee even hard als een maand eerder.",
-   "body": "De inflatie bleef in november stabiel op 3,6 procent. Dat kwam onverwacht. Een verdere stijging of daling bleef uit.\n\nVolgens Bloomberg maakt het cijfer de zaak ingewikkelder voor de Bank of England. De centrale bank overweegt volgens die analyse renteverhogingen, maar het stabiele inflatiecijfer maakt het lastiger om te pleiten voor twee verhogingen achter elkaar.",
-   "published_at": "2026-12-16T07:14:18+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133098373724942423"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133131297258184895"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/31185707/pexels-photo-31185707.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Onur",
-    "credit_url": "https://www.pexels.com/@monurblc",
-    "pexels_id": 31185707,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T09:37:48.973947+00:00"
   }
  ]
 }
