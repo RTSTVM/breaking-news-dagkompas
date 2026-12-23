@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-22T13:23:34.878672+00:00",
+ "generated": "2026-12-23T00:26:44.554776+00:00",
  "videos": [
+  {
+   "date": "2026-12-23",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c21029",
+   "headline_nl": "Hoogste instanties in Libanon, inclusief ex-premier, beschuldigd van moord na haveneksplosie",
+   "rubriek": "Buitenland",
+   "duration_s": 30,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_1_002638.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_1_002638.jpg",
+   "produced_at": "2026-12-23T00:26:44.554600+00:00"
+  },
   {
    "date": "2026-12-22",
    "position": 6,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_3_173658.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_3_173658.jpg",
    "produced_at": "2026-12-12T17:37:15.763748+00:00"
-  },
-  {
-   "date": "2026-12-12",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c13553",
-   "headline_nl": "Amerikaanse Senaat keurt noodfinanciering goed en voorkomt overheidssluiting",
-   "rubriek": "Buitenland",
-   "duration_s": 38,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_2_092758.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-12/item_2_092758.jpg",
-   "produced_at": "2026-12-12T09:28:05.221994+00:00"
   }
  ],
  "show": {

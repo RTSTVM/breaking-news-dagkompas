@@ -1,4 +1,28 @@
 {
  "date": "2026-12-23",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c21029",
+   "headline_nl": "Hoogste instanties in Libanon, inclusief ex-premier, beschuldigd van moord na haveneksplosie",
+   "summary_nl": "De hoogste instanties in Libanon, waaronder de voormalige premier, worden beschuldigd van moord na de explosie in de haven van Beiroet in 2020. Het is een nieuwe wending in het juridische onderzoek naar de ramp.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "chosen_at": "2026-12-23T00:22:59.912074+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135494123188560041",
+     "posted_at": "2026-12-22T21:54:09+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135529641985163670",
+     "posted_at": "2026-12-23T00:15:17+00:00"
+    }
+   ]
+  }
+ ]
 }
