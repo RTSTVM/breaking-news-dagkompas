@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:39:27.914795+00:00",
+ "generated": "2026-12-23T08:44:40.612213+00:00",
  "articles": [
   {
    "id": "c21241",
@@ -548,6 +548,34 @@
    },
    "version": 2,
    "written_at": "2026-12-23T00:28:01.906969+00:00"
+  },
+  {
+   "id": "c21027",
+   "headline": "United-toestel UA652 voert go-around uit door harde wind boven Las Vegas",
+   "rubriek": "Buitenland",
+   "lead": "Vlucht UA652 van United Airlines heeft in Las Vegas een landing afgebroken vanwege harde wind. Het toestel voerde een go-around uit en landde even later op een andere baan.",
+   "body": "De piloten van UA652 besloten op 22 december om tijdens de nnadering van Las Vegas door te starten. De reden was de sterke wind boven de stad. Zo'n go-around is een manoeuvre die piloten regelmatig trainen.\n\nNa de afgebroken landing zette de bemanning een nieuwe nadering in. Het toestel kwam kort daarna aan de grond op een andere landingsbaan.\n\nDe vlucht kwam uit Denver. Het vertrek stond gepland om 9.35 uur lokale tijd, maar het toestel vertrok 16 minuten later, om 9.51 uur. De landing in Las Vegas volgde om 10.30 uur, 13 minuten eerder dan de geplande aankomsttijd van 10.43 uur.\n\nDe route is gemiddeld 1 uur en 36 minuten vliegen. De afstand hemelsbreed is 1.009 kilometer, maar het toestel vloog op dit traject 1.085 kilometer.\n\nVan de afgebroken landing zijn videobeelden verschenen.",
+   "published_at": "2026-12-22T21:44:48+00:00",
+   "sources": [
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2135491771438391738"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135656417084211557"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21027.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/333492/video/stuntelend-vliegtuig-moet-landing-afbreken-in-las-vegas.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-23T08:44:40.599175+00:00"
   },
   {
    "id": "c21020",
@@ -17450,34 +17478,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T15:11:40.830858+00:00"
-  },
-  {
-   "id": "c16756",
-   "headline": "Man beklimt 's nachts Python-achtbaan in de Efteling",
-   "rubriek": "Cultuur en leven",
-   "lead": "Een man is 's nachts in de Efteling op de Python-achtbaan geklommen en filmde dat zelf. Het gaat om een youtuber die volgens de berichtgeving werd gepakt.",
-   "body": "De beelden laten zien hoe de man in het donker de Python beklimt, een achtbaan in het Brabantse attractiepark. Hij legde de klim zelf vast op video.\n\nDe man is een youtuber. Hij zou het park zijn binnengedrongen en werd in de kraag gevat.",
-   "published_at": "2026-12-16T10:12:41+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133143268699373947"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133149227693797565"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c16756.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/333258/video/man-filmt-hoe-hij-s-nachts-python-beklimt-in-de-efteling.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T10:45:10.210834+00:00"
   }
  ]
 }
