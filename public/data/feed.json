@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:46:20.323720+00:00",
+ "generated": "2026-12-23T18:51:23.642451+00:00",
  "news": [
   {
    "id": "c21672",
@@ -63,6 +63,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135797435603529735"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135809679125016804"
     }
    ]
   },
@@ -381,6 +385,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2135763806290579683"
+    }
+   ]
+  },
+  {
+   "id": "c21497",
+   "headline_nl": "Braziliaanse politie slaat toe tegen netwerk dat geweld in hoofdstad zou beramen",
+   "summary_nl": "De Braziliaanse politie is een operatie gestart tegen een landelijk netwerk dat verdacht wordt van het beramen van geweld in de hoofdstad Brasília. De actie komt voordat president Lula op 5 januari aan zijn nieuwe termijn begint.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-23T18:51:23.642451+00:00",
+   "posted_at": "2026-12-23T13:33:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135730407844814927"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135808664711954844"
     }
    ]
   },
@@ -3369,25 +3392,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135325287944511584"
-    }
-   ]
-  },
-  {
-   "id": "c20447",
-   "headline_nl": "ASML waarschuwt dat nieuwe Amerikaanse exportregels chiptekorten kunnen verergeren",
-   "summary_nl": "ASML zegt dat nieuwe Amerikaanse exportbeperkingen bestaande chiptekorten kunnen verergeren en de Chinese ambitie om eigen chipmachines te bouwen kunnen versterken. Het Nederlandse bedrijf heeft een monopolie op extreme-ultravioletlithografie, een sleuteltechnologie voor geavanceerde chips.",
-   "rubriek": "Tech",
-   "score": 5.15,
-   "verified_at": "2026-12-22T09:58:36.710372+00:00",
-   "posted_at": "2026-12-22T08:19:55+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135289215973839247"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135312425037566397"
     }
    ]
   }
