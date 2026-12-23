@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-23T17:35:16.581778+00:00",
+ "generated": "2026-12-23T17:40:38.114303+00:00",
  "articles": [
+  {
+   "id": "c21646",
+   "headline": "Gerechtshof: Staat moet Gazaans jongetje Ghaith (6) helpen naar Nederland voor operatie",
+   "rubriek": "Binnenland",
+   "lead": "Het gerechtshof in Den Haag heeft woensdag bepaald dat de Nederlandse Staat zich moet inspannen om de zesjarige Ghaith uit Gaza te evacueren. Het jongetje heeft in Nederland een operatie nodig.",
+   "body": "Ghaith heeft een ernstige hartaandoening en moet worden geopereerd. De Immigratie- en Naturalisatiedienst gaf hem daarom een machtiging tot voorlopig verblijf. Hij en zijn meereizende familie kunnen hun inreisvisum ophalen op de ambassade in Jordanië. Maar Palestijnen kunnen Gaza niet zelfstandig verlaten, omdat het Israëlische leger de grenzen bewaakt.\n\nDaarom moet Nederland Ghaith aanmelden voor evacuatie bij de WHO en het Emergency Response Coordination Centre. Het kabinet weigerde dat. Minister Sjoerd Sjoerdsma van Buitenlandse Handel en Ontwikkelingssamenwerking zei vorige week nog dat het kabinet vooral inzet op betere zorg in de regio zelf.\n\nEind november oordeelde de voorzieningenrechter nog dat de Staat niet wettelijk verplicht is om consulaire bijstand te verlenen, ook niet aan mensen met een mvv. Het zou een politieke keuze zijn. Het hof vernietigt die uitspraak nu voor Ghaith. De landsadvocaat voerde aan dat het om een aanzienlijke inspanning gaat, omdat er onder meer een team diplomaten moet worden ingevlogen. Daar ging het hof niet in mee.\n\nDe praktische voorbereidingen zijn al getroffen. Voormalig diplomaat Angélique Eijpe zette een succesvolle crowdfundingactie op en regelde een particuliere garantstelling van 150.000 euro. Een kinderhartchirurg van het UMC Utrecht staat klaar om de jongen te opereren.\n\nGhaith hoort bij een groep van 111 Palestijnen met een Nederlands inreisvisum die vastzitten in Gaza. Zij mogen in Nederland werken of studeren. Het hof deed alleen een deeluitspraak over Ghaith en zijn meereizende familieleden. Over de rest van de groep volgt op 19 januari een uitspraak. De rechter benadrukte dat de beslissing over Ghaith op geen enkele wijze vooruitloopt op de inhoud van die zaak.\n\nOok in de Tweede Kamer was de zaak onderwerp van debat. Vorige week donderdag probeerde SP-Kamerlid Sarah Dobbe het kabinet te bewegen om zieke kinderen, onder wie Ghaith, uit Gaza te laten komen. Haar motie haalde geen meerderheid. Het CDA twijfelde lang en kon de doorslag geven, maar stemde tegen. Kamerlid Elles van Ark zei dat haar partij het belangrijk vindt dat Nederland zich blijft inzetten voor meer humanitaire hulp. Het is volgens haar echter geen eerlijk verhaal als de politiek één kind voorrang geeft boven duizenden andere kinderen die ook dringend hulp nodig hebben.\n\nHet kabinet liet voor de stemming weten dat de motie te vroeg kwam, omdat het hoger beroep nog moest plaatsvinden.",
+   "published_at": "2026-12-23T17:03:27+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135783354146361418"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135790831986459055"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5340266/pexels-photo-5340266.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Puwadon Sang-ngern",
+    "credit_url": "https://www.pexels.com/@puwadon-sang-ngern-2168173",
+    "pexels_id": 5340266,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-23T17:40:34.785401+00:00"
+  },
   {
    "id": "c21641",
    "headline": "SpaceX geeft officiële verklaring over beperking Starlink en Starshield in Oekraïne",
@@ -17426,34 +17454,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T20:20:41.550536+00:00"
-  },
-  {
-   "id": "c17091",
-   "headline": "Google lanceert zijn krachtigste AI-model voor cyberbeveiliging",
-   "rubriek": "Tech",
-   "lead": "Google heeft Gemini Titanium gelanceerd, zijn krachtigste AI-model voor cyberbeveiliging. Het model is niet vrij beschikbaar: alleen een kleine groep goedgekeurde partners krijgt directe toegang.",
-   "body": "Titanium moet kwetsbaarheden in software opsporen, testen of ze te misbruiken zijn en patches schrijven om ze te verhelpen. Directe toegang loopt via Fairwind Beacon, een nieuwe laag binnen Googles programma voor cyberverdediging met strengere controles op wie meedoet. Bredere toegang voor bedrijven komt via producten die op het model draaien, zoals Red Agent van Wiz, een AI-testtool die nu in besloten preview zit. Prijzen maakte Google niet bekend.\n\nWiz is het beveiligingsbedrijf dat Google voor 32 miljard dollar kocht. De overname, de grootste uit de geschiedenis van Google, werd in maart afgerond. Via Wiz kan Google geld verdienen aan zijn AI-investeringen.\n\nRaluca Ada Popa, die bij Google DeepMind de beveiliging van Gemini leidt, wijst op het verschil tussen aanvallers en verdedigers. Tegenstanders gebruiken volgens haar agents om complexe aanvallen aan elkaar te koppelen. Verdedigers moeten elk gat dichten, aanvallers hoeven er maar één te vinden.\n\nOver de testresultaten meldt Google dat Wiz meer dan 400 uur een kritieke codebase scande met Gemini 4 Neon, het nieuwste algemene model, tot er geen nieuwe fouten meer opdoken. Titanium vond binnen 10 uur extra kwetsbaarheden in dezelfde code. In een aparte test van 48 uur ontdekten vijf externe onderzoekers meer dan 100 eerder onbekende kritieke kwetsbaarheden in opensourcesoftware, webframeworks en andere systemen. Het beveiligingsteam van Chrome vond met Titanium 140 onbekende kwetsbaarheden in de code van Chromium.\n\nDe eerste testers zien twee kanten. Hacktron AI noemt de offensieve mogelijkheden van het model opmerkelijk. Dan Lorenc, ceo van Chainguard, noemde Titanium het beste model dat zijn bedrijf had geprobeerd, maar voegde toe dat er nu veel meer bugs te herstellen zijn in alles wat ze scanden.\n\nGoogle houdt een deel van de sterkste hackingmogelijkheden bewust uit de Gemini-modellen voor het grote publiek. Volgens Popa zijn er voorlopig geen plannen om Titanium als regulier Gemini-model uit te brengen. Ook Anthropic en OpenAI beperken hun krachtigste cybermodellen tot geselecteerde partners. Eerder deze maand blokkeerden beide bedrijven bovendien dat hun topmodellen gebruikers helpen bij het doorlichten van veelgebruikte versleuteling. Meer dan 300 cryptografieonderzoekers, onder wie Martin Hellman en Bruce Schneier, vragen die beperkingen in een open brief op te heffen.\n\nIn de VS ligt sinds maandag een wetsvoorstel in de Senaat dat de regering de bevoegdheid geeft de uitrol van de krachtigste AI-modellen tijdelijk stop te zetten om redenen van nationale veiligheid. Een woordvoerder van Google zegt dat versies van de Gemini 4-modellen zijn aangeboden aan het Britse AI Security Institute en het Amerikaanse Center for AI Standards and Innovation.",
-   "published_at": "2026-12-16T16:06:00+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133232182487351579"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2133260881635016715"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17091.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html?taid=6b22b6e8194b74000107ac78&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T18:09:35.316748+00:00"
   }
  ]
 }
