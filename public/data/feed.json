@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-23T10:43:44.539348+00:00",
+ "generated": "2026-12-23T10:49:05.519234+00:00",
  "news": [
+  {
+   "id": "c21341",
+   "headline_nl": "Quincy Promes krijgt in hoger beroep iets hogere straf voor drugshandel en steekincident",
+   "summary_nl": "In hoger beroep heeft het gerechtshof de straf van Quincy Promes iets verhoogd. Hij is veroordeeld voor drugshandel en het neersteken van een familielid.",
+   "rubriek": "Binnenland",
+   "score": 6.1,
+   "verified_at": "2026-12-23T10:49:05.519234+00:00",
+   "posted_at": "2026-12-23T09:49:35+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135674167554957475"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135687482255479295"
+    }
+   ]
+  },
   {
    "id": "c21315",
    "headline_nl": "Soapveteraan Ferri Somogyi verlaat GTST",
@@ -124,6 +143,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2135677364558598547"
+    }
+   ]
+  },
+  {
+   "id": "c21228",
+   "headline_nl": "Van Barneveld wint WK darts",
+   "summary_nl": "Darter Raymond van Barneveld heeft het WK darts gewonnen, zo meldt NU.nl. In een videoreactie zegt hij dat er niets mooier is dan zijn kleinkinderen.",
+   "rubriek": "Sport",
+   "score": 6.75,
+   "verified_at": "2026-12-23T10:49:05.519234+00:00",
+   "posted_at": "2026-12-23T06:39:12+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135626257136075104"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135687824263225577"
     }
    ]
   },
@@ -350,6 +388,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2135545537051103304"
+    }
+   ]
+  },
+  {
+   "id": "c21058",
+   "headline_nl": "Bitcoin stijgt na Anthropic-onderzoek dat quantumzorgen temperen lijkt",
+   "summary_nl": "De bitcoinkoers stijgt volgens CNBC na onderzoek van Anthropic dat zorgen over quantumcomputers lijkt af te zwakken. Het onderzoek gaat over bitcoin en post-quantumbeveiliging.",
+   "rubriek": "Economie",
+   "score": 5.0,
+   "verified_at": "2026-12-23T10:49:05.519234+00:00",
+   "posted_at": "2026-12-22T23:22:29+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135516353268187564"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135688125691163092"
     }
    ]
   },
@@ -3335,71 +3392,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2135104971746242581"
-    }
-   ]
-  },
-  {
-   "id": "c20113",
-   "headline_nl": "Moeder en dochter (4) uit Syrië zitten al weken vast op luchthaven München",
-   "summary_nl": "Een moeder en haar dochter van vier uit Syrië zitten al weken vast op de luchthaven van München. NU.nl meldt dit in een bericht over de situatie.",
-   "rubriek": "Buitenland",
-   "score": 4.6,
-   "verified_at": "2026-12-21T20:38:00.694836+00:00",
-   "posted_at": "2026-12-21T18:55:49+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135086855871750535"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135112109448937791"
-    }
-   ]
-  },
-  {
-   "id": "c20108",
-   "headline_nl": "Nvidia-topman Jensen Huang excuses aan personeel na weken van onrust",
-   "summary_nl": "Nvidia-topman Jensen Huang heeft zijn excuses aangeboden aan medewerkers voor de weken van onrust bij het bedrijf. Hij probeert het personeel te motiveren voor het komende jaar.",
-   "rubriek": "Tech",
-   "score": 4.35,
-   "verified_at": "2026-12-21T20:17:15.317344+00:00",
-   "posted_at": "2026-12-21T18:54:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135086415260049584"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135103064465912212"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135106174131245470"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135131545782378697"
-    }
-   ]
-  },
-  {
-   "id": "c20111",
-   "headline_nl": "Filmrechten op Titanique-musical verkocht aan Universal, Bleecker Street en LD",
-   "summary_nl": "Universal, Bleecker Street en LD Entertainment hebben de filmrechten verworven op de musical Titanique, met muziek van Celine Dion. Melissa Barrera speelt de hoofdrol in de voorgenomen verfilming.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.0,
-   "verified_at": "2026-12-22T00:52:00.035652+00:00",
-   "posted_at": "2026-12-21T18:52:41+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135086067435106682"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/screendaily/status/2135175373919068660"
     }
    ]
   }

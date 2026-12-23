@@ -23,6 +23,52 @@
      "posted_at": "2026-12-23T00:15:17+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c21228",
+   "headline_nl": "Van Barneveld wint WK darts",
+   "summary_nl": "Darter Raymond van Barneveld heeft het WK darts gewonnen, zo meldt NU.nl. In een videoreactie zegt hij dat er niets mooier is dan zijn kleinkinderen.",
+   "rubriek": "Sport",
+   "score": 6.75,
+   "chosen_at": "2026-12-23T10:49:05.519234+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135626257136075104",
+     "posted_at": "2026-12-23T06:39:12+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135687824263225577",
+     "posted_at": "2026-12-23T10:43:51+00:00"
+    }
+   ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c21341",
+   "headline_nl": "Quincy Promes krijgt in hoger beroep iets hogere straf voor drugshandel en steekincident",
+   "summary_nl": "In hoger beroep heeft het gerechtshof de straf van Quincy Promes iets verhoogd. Hij is veroordeeld voor drugshandel en het neersteken van een familielid.",
+   "rubriek": "Binnenland",
+   "score": 6.1,
+   "chosen_at": "2026-12-23T10:49:05.519234+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135674167554957475",
+     "posted_at": "2026-12-23T09:49:35+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135687482255479295",
+     "posted_at": "2026-12-23T10:42:29+00:00"
+    }
+   ]
   }
  ]
 }
