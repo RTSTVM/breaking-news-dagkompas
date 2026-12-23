@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-23T13:36:42.913119+00:00",
+ "generated": "2026-12-23T13:41:57.833445+00:00",
  "news": [
+  {
+   "id": "c21494",
+   "headline_nl": "Eerste trailer van horrorkomedie 'Anything But Ghosts' toont beelden",
+   "summary_nl": "De trailer van de horrorkomedie 'Anything But Ghosts' van Curry Barker is uit en laat de eerste beelden zien. Cooper Tomlinson, Bryce Dallas Howard en Aaron Paul spelen mee.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-23T13:41:57.833445+00:00",
+   "posted_at": "2026-12-23T13:32:25+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2135730245470982502"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2135730941410893972"
+    }
+   ]
+  },
   {
    "id": "c21462",
    "headline_nl": "Vrouw ontkent moordplan op ex, OM: wilde hem levend verbranden",
@@ -269,6 +288,10 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2135703242474410108"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2135730445950017621"
     }
    ]
   },
@@ -3333,29 +3356,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135324121831457076"
-    }
-   ]
-  },
-  {
-   "id": "c20263",
-   "headline_nl": "VS verbieden Chinese bedrijven toegang tot AI-rekenkracht in Amerikaanse datacenters",
-   "summary_nl": "De VS beperken de toegang van Chinese bedrijven tot geavanceerde AI-rekenkracht, ook via datacenters in het buitenland. Exploitanten die ruimte, stroom en koeling leveren moeten vóór 17 februari goedkeuring hebben om die diensten te blijven leveren; nog open is of de regel ook geldt voor verhuurders zonder eigen servers.",
-   "rubriek": "Tech",
-   "score": 6.55,
-   "verified_at": "2026-12-22T14:36:41.667221+00:00",
-   "posted_at": "2026-12-22T00:24:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135169463192261117"
-    },
-    {
-     "name": "Lisa Abramowicz",
-     "url": "https://x.com/lisaabramowicz1/status/2135315440226230460"
-    },
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2135382377845211509"
     }
    ]
   }
