@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:47:14.973633+00:00",
+ "generated": "2026-12-23T13:52:34.177550+00:00",
  "news": [
   {
    "id": "c21494",
@@ -246,6 +246,33 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2135704122569449904"
+    }
+   ]
+  },
+  {
+   "id": "c21374",
+   "headline_nl": "Amerikaanse kerninflatie stijgt naar 3,4 procent, hoogste in drie jaar",
+   "summary_nl": "De kerninflatie in de VS (PCE) is in november met 0,25 procent gestegen, waardoor de jaarstijging op 3,4 procent uitkomt. Dat is het hoogste niveau in drie jaar, met vooral hogere kosten voor diensten.",
+   "rubriek": "Economie",
+   "score": 6.8,
+   "verified_at": "2026-12-23T13:52:34.177550+00:00",
+   "posted_at": "2026-12-23T10:30:02+00:00",
+   "sources": [
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/nicktimiraos/status/2135684347734745411"
+    },
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/nicktimiraos/status/2135732062552560042"
+    },
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/nicktimiraos/status/2135734165832187910"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135734094462087300"
     }
    ]
   },
@@ -3333,29 +3360,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135605090224341124"
-    }
-   ]
-  },
-  {
-   "id": "c20278",
-   "headline_nl": "Noord-Korea zet extra stappen om nucleaire positie te versterken, zegt Kim",
-   "summary_nl": "Noord-Koreaanse leider Kim Jong Un zegt dat het land aanvullende stappen heeft gezet om zijn nucleaire positie te intensiveren. Het bericht komt op een moment van toenemende spanningen in de regio.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-22T02:13:50.680106+00:00",
-   "posted_at": "2026-12-22T01:25:56+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2135185033904443660"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135196639518208277"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135324121831457076"
     }
    ]
   }
