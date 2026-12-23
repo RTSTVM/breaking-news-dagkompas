@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:30:34.580717+00:00",
+ "generated": "2026-12-23T20:35:46.363690+00:00",
  "news": [
   {
    "id": "c21731",
@@ -44,6 +44,33 @@
    ]
   },
   {
+   "id": "c21722",
+   "headline_nl": "Max Hopp verslaat Wessel Nijman in straight sets op WK darts",
+   "summary_nl": "Duitser Max Hopp heeft Wessel Nijman in de tweede ronde van het WK darts met 3-0 in sets verslagen. Nijman verliest daarmee en is uitgeschakeld.",
+   "rubriek": "Sport",
+   "score": 4.8,
+   "verified_at": "2026-12-23T20:35:46.363690+00:00",
+   "posted_at": "2026-12-23T19:28:21+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135819818678780370"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135821074805715396"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135823890106482993"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2135825806605656530"
+    }
+   ]
+  },
+  {
    "id": "c21686",
    "headline_nl": "Hevig winterweer in VS: duizenden huishoudens zonder stroom",
    "summary_nl": "Een extreme winterstorm treft de Verenigde Staten midden in de feestdagen. Duizenden huishoudens zitten zonder elektriciteit.",
@@ -64,8 +91,8 @@
   },
   {
    "id": "c21672",
-   "headline_nl": "Russische aanval op Kiev doodt minstens zes mensen; Rode Kruis-hoofdkantoor in brand",
-   "summary_nl": "Rusland beschoot woonwijken in Kiev met raketten en drones, waarbij minstens zes mensen omkwamen. Het Rode Kruis-hoofdkantoor in de stad stond in brand, enkele uren voor een kerstbestand zou ingaan.",
+   "headline_nl": "Russische aanval op Kiev doodt zeven mensen; Rode Kruis-delegatie geraakt",
+   "summary_nl": "Russische troepen troffen het Kievse hoofdkantoor van het Rode Kruis en doodden volgens de Oekraïense minister van Buitenlandse Zaken zeven mensen, met dertig gewonden. De aanval komt vlak voor het kerstbestand.",
    "rubriek": "Buitenland",
    "score": 7.05,
    "verified_at": "2026-12-23T18:30:30.397979+00:00",
@@ -82,6 +109,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135816459976867842"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135835839615897910"
     }
    ]
   },
@@ -3377,33 +3408,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135329562007363714"
-    }
-   ]
-  },
-  {
-   "id": "c20494",
-   "headline_nl": "Amerikaanse aandelen dalen weer door zorgen over AI en oorlog",
-   "summary_nl": "Wall Street-aandelen gaan lager na een vierdaagse rally, door opnieuw opkomende zorgen over AI en oorlog. Het Congres beperkt tegelijk de export van AI-chips naar China.",
-   "rubriek": "Economie",
-   "score": 5.8,
-   "verified_at": "2026-12-22T11:06:32.989045+00:00",
-   "posted_at": "2026-12-22T09:48:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135311395268780509"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2135328733544235227"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135344699426611652"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/wsjmarkets/status/2135487801307099413"
     }
    ]
   }
