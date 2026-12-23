@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:15:42.059805+00:00",
+ "generated": "2026-12-23T13:20:58.063043+00:00",
  "news": [
   {
    "id": "c21462",
@@ -59,6 +59,25 @@
    ]
   },
   {
+   "id": "c21451",
+   "headline_nl": "Hulpdiensten evacueren tientallen mensen uit gekantelde bus in India",
+   "summary_nl": "In India zijn hulpdiensten bezig met het evacueren van tientallen mensen uit een gekantelde bus. Over de oorzaak en het aantal gewonden is nog weinig bekend.",
+   "rubriek": "Buitenland",
+   "score": 4.0,
+   "verified_at": "2026-12-23T13:20:58.063043+00:00",
+   "posted_at": "2026-12-23T12:27:35+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135713930865479781"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135726336261890154"
+    }
+   ]
+  },
+  {
    "id": "c21432",
    "headline_nl": "Ongehoord Nederland krijgt boete van 140.000 euro om Hitler-uitspraken in uitzending",
    "summary_nl": "Het Commissariaat voor de Media heeft Ongehoord Nederland een boete van 140.000 euro opgelegd vanwege Hitler-uitspraken die in een uitzending te horen waren. De omroep krijgt daarmee een forse sanctie voor de inhoud van het programma.",
@@ -97,6 +116,10 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2135702966288142383"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135725894505271804"
     }
    ]
   },
@@ -3325,29 +3348,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2135276932258234418"
-    }
-   ]
-  },
-  {
-   "id": "c20248",
-   "headline_nl": "Commerzbank-topman Orlopp en drie bestuurders bieden ontslag aan na overname door UniCredit",
-   "summary_nl": "Commerzbank-CEO Bettina Orlopp en drie andere leden van de bestuursraad hebben aangeboden af te treden. Daarmee maakt de Duitse bank ruimte voor UniCredit, dat inmiddels de controle heeft over de bank.",
-   "rubriek": "Economie",
-   "score": 6.15,
-   "verified_at": "2026-12-22T21:42:41.624664+00:00",
-   "posted_at": "2026-12-21T23:39:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135158139905270044"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135333292933095851"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135490421983699263"
     }
    ]
   }
