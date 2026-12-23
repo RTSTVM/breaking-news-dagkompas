@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:48:41.229665+00:00",
+ "generated": "2026-12-23T00:59:03.571938+00:00",
  "news": [
   {
    "id": "c21080",
@@ -64,8 +64,8 @@
   },
   {
    "id": "c21029",
-   "headline_nl": "Hoogste instanties in Libanon, inclusief ex-premier, beschuldigd van moord na haveneksplosie",
-   "summary_nl": "De hoogste instanties in Libanon, waaronder de voormalige premier, worden beschuldigd van moord na de explosie in de haven van Beiroet in 2020. Het is een nieuwe wending in het juridische onderzoek naar de ramp.",
+   "headline_nl": "Libanon: ex-premier en ruim 50 functionarissen beschuldigd van moord na Beiroet-explosie",
+   "summary_nl": "Het Libanese openbaar ministerie heeft de ex-premier en meer dan vijftig functionarissen aangeklaagd voor moord in verband met de haveneksplosie in Beiroet. De aanklacht richt zich op hooggeplaatste functionarissen van de overheid.",
    "rubriek": "Buitenland",
    "score": 6.55,
    "verified_at": "2026-12-23T00:22:59.912074+00:00",
@@ -78,6 +78,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135529641985163670"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135537149923533067"
     }
    ]
   },
@@ -507,6 +511,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2135426581984346312"
+    }
+   ]
+  },
+  {
+   "id": "c20792",
+   "headline_nl": "Nvidia-topman Jensen Huang heeft opvolgingsplan voor onverwacht vertrek",
+   "summary_nl": "Nvidia-topman Jensen Huang heeft met de raad van bestuur een plan opgesteld voor opvolging als het bedrijf opnieuw plotseling zonder CEO komt te zitten. Het bericht is gebaseerd op een recent gesprek van Bloomberg.",
+   "rubriek": "Tech",
+   "score": 2.9,
+   "verified_at": "2026-12-23T00:53:53.418490+00:00",
+   "posted_at": "2026-12-22T15:45:06+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135401249943994780"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135537314390503440"
     }
    ]
   },
@@ -3365,29 +3388,6 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/techcrunch/status/2135068561315934549"
-    }
-   ]
-  },
-  {
-   "id": "c19984",
-   "headline_nl": "Sony laat overnamebod op lensmaker Tamron varen",
-   "summary_nl": "Sony trekt zijn bod op lensfabrikant Tamron in, als onderdeel van een strategische herbezinning, meldt Nikkei Asia. Het bedrijf past daarmee zijn plannen aan.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-22T00:52:00.035652+00:00",
-   "posted_at": "2026-12-21T15:45:34+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135038977589551399"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135175833404809387"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135175501811425396"
     }
    ]
   }
