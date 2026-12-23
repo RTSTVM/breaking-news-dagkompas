@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-23T19:53:41.551301+00:00",
+ "generated": "2026-12-23T19:58:59.425458+00:00",
  "news": [
+  {
+   "id": "c21686",
+   "headline_nl": "Hevig winterweer in VS: duizenden huishoudens zonder stroom",
+   "summary_nl": "Een extreme winterstorm treft de Verenigde Staten midden in de feestdagen. Duizenden huishoudens zitten zonder elektriciteit.",
+   "rubriek": "Buitenland",
+   "score": 5.45,
+   "verified_at": "2026-12-23T19:58:59.425458+00:00",
+   "posted_at": "2026-12-23T18:29:09+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135804921022693383"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135826294633861415"
+    }
+   ]
+  },
   {
    "id": "c21672",
    "headline_nl": "Russische aanval op Kiev doodt minstens zes mensen; Rode Kruis-hoofdkantoor in brand",
@@ -3361,33 +3380,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2135318604753326479"
-    }
-   ]
-  },
-  {
-   "id": "c20468",
-   "headline_nl": "Mark Otten blijft tot het einde van het seizoen hoofdtrainer van FC Utrecht",
-   "summary_nl": "Na een sterke reeks blijft Mark Otten de rest van het seizoen hoofdtrainer van FC Utrecht. Hiermee is de club voorlopig niet op zoek naar een nieuwe coach.",
-   "rubriek": "Sport",
-   "score": 4.6,
-   "verified_at": "2026-12-22T09:16:58.552905+00:00",
-   "posted_at": "2026-12-22T09:06:59+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2135301060969574560"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135301736013144406"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135309866780545157"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135322733139349610"
     }
    ]
   }
