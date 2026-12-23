@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:46:46.611738+00:00",
+ "generated": "2026-12-23T11:52:03.147368+00:00",
  "news": [
   {
    "id": "c21419",
@@ -45,8 +45,8 @@
   },
   {
    "id": "c21378",
-   "headline_nl": "Grote schade door Russische aanvallen op Oekraïne vlak voor kerstbestand",
-   "summary_nl": "Russische aanvallen op Oekraïne hebben vlak voor het kerstbestand grote schade veroorzaakt, blijkt uit beelden van NU.nl. Het kerstbestand is bedoeld om de gevechten tijdelijk stil te leggen.",
+   "headline_nl": "Russische aanvallen op Oekraïne doden minstens 15 vlak voor kerstbestand",
+   "summary_nl": "Volgens de Kyiv Independent hebben Russische aanvallen op Oekraïne minstens 15 mensen gedood en 66 gewond, terwijl de aanvallen doorgaan voor het kerstbestand. Zelensky meldde bijna dertig raketten en meer dan 140 drones in één aanvalsgolf.",
    "rubriek": "Buitenland",
    "score": 5.8,
    "verified_at": "2026-12-23T11:04:51.376006+00:00",
@@ -59,6 +59,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135691913466413468"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135704122569449904"
     }
    ]
   },
@@ -185,6 +189,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135684981598863477"
+    }
+   ]
+  },
+  {
+   "id": "c21260",
+   "headline_nl": "Maleisische minister van Defensie Mohamed Khaled Nordin treedt af",
+   "summary_nl": "Maleisische minister van Defensie Mohamed Khaled Nordin heeft aangekondigd per donderdag uit het kabinet te stappen. Hij gaf daarvoor geen uitgebreide toelichting in het bericht.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-23T11:52:03.147368+00:00",
+   "posted_at": "2026-12-23T07:33:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135639809414619486"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135703703852392674"
     }
    ]
   },
@@ -3361,25 +3384,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2135145695183077459"
-    }
-   ]
-  },
-  {
-   "id": "c20183",
-   "headline_nl": "Vlucht UA3505 naar Jacksonville wijkt uit naar Washington na noodcode",
-   "summary_nl": "Vlucht UA3505 van New York naar Jacksonville meldt de noodcode 7700 en wijkt uit naar Washington Dulles. De reden van de noodmelding is nog niet bekend.",
-   "rubriek": "Buitenland",
-   "score": 5.9,
-   "verified_at": "2026-12-21T21:24:39.468010+00:00",
-   "posted_at": "2026-12-21T21:11:46+00:00",
-   "sources": [
-    {
-     "name": "Flightradar24",
-     "url": "https://x.com/flightradar24/status/2135121071758074113"
-    },
-    {
-     "name": "AirNav Radar",
-     "url": "https://x.com/airnavradar/status/2135123514734645283"
     }
    ]
   }
