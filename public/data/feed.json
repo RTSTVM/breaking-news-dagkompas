@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:01:56.155269+00:00",
+ "generated": "2026-12-23T19:07:07.759712+00:00",
  "news": [
   {
    "id": "c21672",
@@ -454,6 +454,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2135779054636933270"
+    }
+   ]
+  },
+  {
+   "id": "c21470",
+   "headline_nl": "Hernieuwde gevechten tussen Saudi-Arabië en Houthi's dreigen energie-infrastructuur",
+   "summary_nl": "Saudi-Arabië en de Houthi's in Jemen zijn opnieuw met elkaar in gevecht geraakt. Het geweld bedreigt energie-infrastructuur en belangrijke scheepsroutes tussen Azië en Europa.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-23T19:07:07.759712+00:00",
+   "posted_at": "2026-12-23T13:06:27+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135723714302169341"
+    },
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/thestudyofwar/status/2135812685832892922"
     }
    ]
   },
@@ -3373,29 +3392,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135377814228516941"
-    }
-   ]
-  },
-  {
-   "id": "c20459",
-   "headline_nl": "Man aangehouden na beschieting van stadsbus in Amsterdam",
-   "summary_nl": "De politie heeft een man aangehouden die verdacht wordt van de beschieting van een stadsbus in Amsterdam. Over het motief en eventuele gewonden is in het bericht nog niets bekendgemaakt.",
-   "rubriek": "Binnenland",
-   "score": 6.2,
-   "verified_at": "2026-12-22T09:16:58.552905+00:00",
-   "posted_at": "2026-12-22T08:52:49+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135297497622810700"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135302112703836559"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135325287944511584"
     }
    ]
   }
