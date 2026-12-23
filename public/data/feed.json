@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:30:23.257467+00:00",
+ "generated": "2026-12-23T16:35:44.858358+00:00",
  "news": [
   {
    "id": "c21597",
@@ -40,6 +40,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135771794644570448"
+    }
+   ]
+  },
+  {
+   "id": "c21575",
+   "headline_nl": "Verkoop nieuwe huizen in VS daalt in november naar laagste niveau sinds 2022",
+   "summary_nl": "De verkoop van nieuwe woningen in de Verenigde Staten is in november harder gedaald dan verwacht, naar het laagste niveau sinds september 2022. Volgens Bloomberg houden de hoge hypotheekrentes kopers af.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-23T16:35:44.858358+00:00",
+   "posted_at": "2026-12-23T15:24:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135758343717167494"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135773875724046410"
     }
    ]
   },
@@ -755,6 +774,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135755967211966822"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135774209787715807"
     }
    ]
   },
@@ -3333,25 +3356,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135311742280335733"
-    }
-   ]
-  },
-  {
-   "id": "c20385",
-   "headline_nl": "Yamanashi wil meer dan 10.000 yen per vijf minuten rekenen voor heli-reddingen Fuji",
-   "summary_nl": "De prefectuur Yamanashi wil kosten in rekening brengen voor helikopterreddingen op de Fuji, meldt Kyodo News. Het tarief zou boven de 10.000 yen per vijf minuten uitkomen.",
-   "rubriek": "Buitenland",
-   "score": 2.95,
-   "verified_at": "2026-12-22T08:19:59.429437+00:00",
-   "posted_at": "2026-12-22T06:17:59+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2135258529711927506"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2135288460110176363"
     }
    ]
   }
