@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:00:52.075854+00:00",
+ "generated": "2026-12-23T15:06:03.751321+00:00",
  "news": [
   {
    "id": "c21505",
@@ -120,6 +120,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2135727365938450691"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2135752487285977303"
     }
    ]
   },
@@ -292,6 +296,25 @@
    ]
   },
   {
+   "id": "c21404",
+   "headline_nl": "Met UAE-steun gelieerde investeerder schenkt 49% belang in WLFI aan Amerikaanse trust",
+   "summary_nl": "Volgens The Wall Street Journal heeft een investeringsvehikel dat wordt gesteund door de Emiraatse veiligheidsadviseur Tahnoon bin Zayed 49 procent van zijn WLFI-belang geschonken aan een Amerikaanse goededoelentrust. De trust wordt geleid door een voormalige Democratische senator.",
+   "rubriek": "Economie",
+   "score": 4.55,
+   "verified_at": "2026-12-23T15:06:03.751321+00:00",
+   "posted_at": "2026-12-23T11:10:30+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2135701829631529312"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135752948739158227"
+    }
+   ]
+  },
+  {
    "id": "c21387",
    "headline_nl": "Dubbele moord in Rotterdamse woning: twee Rotterdammers (26 en 31) aangehouden",
    "summary_nl": "Twee Rotterdammers van 26 en 31 jaar zijn aangehouden na de dubbele moord op Tutku en Yassin. Volgens de politie zou er ruzie zijn geweest in de woning met een vriend.",
@@ -311,6 +334,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135698319863120055"
+    }
+   ]
+  },
+  {
+   "id": "c21380",
+   "headline_nl": "Maresca over fout van Donnarumma: eerste blunder in vijf maanden",
+   "summary_nl": "Trainer Enzo Maresca blikt terug op de kostbare fout van Donnarumma in het duel met Hull City, waarbij een doelpunt in de 86e minuut werd toegestaan. Het is de eerste fout van de keeper in vijf maanden.",
+   "rubriek": "Sport",
+   "score": 2.6,
+   "verified_at": "2026-12-23T15:06:03.751321+00:00",
+   "posted_at": "2026-12-23T10:39:59+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2135686853755899908"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2135752214300045763"
     }
    ]
   },
@@ -3314,48 +3356,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/thr/status/2135427493960306794"
-    }
-   ]
-  },
-  {
-   "id": "c20309",
-   "headline_nl": "Japanner veroordeeld tot anderhalf jaar cel voor doden van 55 hamsters",
-   "summary_nl": "Een Japanse man is veroordeeld tot anderhalf jaar cel voor het doden van 55 hamsters, die hij doodde voor 'crush-video's'. Het vonnis is de nieuwste stap in deze zaak.",
-   "rubriek": "Buitenland",
-   "score": 3.2,
-   "verified_at": "2026-12-22T04:37:52.777777+00:00",
-   "posted_at": "2026-12-22T03:00:34+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2135208850340864411"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135232403949895804"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135249611606413760"
-    }
-   ]
-  },
-  {
-   "id": "c20306",
-   "headline_nl": "Zuid-Koreaanse bitcoin-houder Bitmax stijgt 30% na plan om alle bitcoin te verkopen",
-   "summary_nl": "Het aandeel van Bitmax, het grootste beursgenoteerde bitcoinbedrijf van Zuid-Korea, schoot op 22 december naar de maximale dagstijging. Het bedrijf kondigde aan zijn volledige bezit van 551,5 bitcoin te willen verkopen.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-22T14:20:57.292412+00:00",
-   "posted_at": "2026-12-22T02:48:59+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2135205932116443476"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135378574832009506"
     }
    ]
   }
