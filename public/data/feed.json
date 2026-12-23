@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:38:36.929821+00:00",
+ "generated": "2026-12-23T17:43:52.650577+00:00",
  "news": [
   {
    "id": "c21646",
@@ -449,6 +449,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135726336261890154"
+    }
+   ]
+  },
+  {
+   "id": "c21449",
+   "headline_nl": "Trump zet landbouwwetsvoorstel naar verwachting in wet; SNAP-bezuinigingen uitgesteld",
+   "summary_nl": "President Trump zal het landbouwwetsvoorstel naar verwachting ondertekenen, dat de sociale vangnetten voor agrariërs versterkt. De bezuinigingen op SNAP-voedselbijstand worden uitgesteld, terwijl de omstreden ethanolverkoop blijft spelen.",
+   "rubriek": "Economie",
+   "score": 2.55,
+   "verified_at": "2026-12-23T17:43:52.650577+00:00",
+   "posted_at": "2026-12-23T12:24:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135713045380751387"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135792997367161202"
     }
    ]
   },
@@ -1314,6 +1333,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135707151137972259"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135792048582033585"
     }
    ]
   },
@@ -3337,29 +3360,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135306897699844308"
-    }
-   ]
-  },
-  {
-   "id": "c20416",
-   "headline_nl": "Israël ontruimt illegale nederzetting in Westelijke Jordaanoever, acht verdachten aangehouden",
-   "summary_nl": "Israëlische autoriteiten hebben 's nachts een illegale kolonistenpost in Gebied A van de Westelijke Jordaanoever ontruimd. Acht verdachten zijn aangehouden en voertuigen en apparatuur in beslag genomen.",
-   "rubriek": "Buitenland",
-   "score": 5.0,
-   "verified_at": "2026-12-22T11:17:12.027520+00:00",
-   "posted_at": "2026-12-22T07:31:57+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2135277146008379688"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135333292308082839"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2135367189179830583"
     }
    ]
   }
