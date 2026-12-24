@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:16:13.359413+00:00",
+ "generated": "2026-12-24T09:21:26.522401+00:00",
  "news": [
   {
    "id": "c21971",
@@ -21,6 +21,25 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/wielerflits/status/2136019415472984213"
+    }
+   ]
+  },
+  {
+   "id": "c21949",
+   "headline_nl": "Bangladesh wordt nieuwe klant van Chinese J-10-gevechtsvliegtuig",
+   "summary_nl": "Bangladesh heeft de Chinese J-10-straaljager aangeschaft. Het toestel werd bekend tijdens het conflict tussen India en Pakistan vorig jaar.",
+   "rubriek": "Buitenland",
+   "score": 5.35,
+   "verified_at": "2026-12-24T09:21:26.522401+00:00",
+   "posted_at": "2026-12-24T07:21:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135999180627657081"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2136028517733421098"
     }
    ]
   },
@@ -3409,25 +3428,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135460127817760861"
-    }
-   ]
-  },
-  {
-   "id": "c20723",
-   "headline_nl": "Wout van Aert verkozen tot Flandrien 2026 door collega's in het peloton",
-   "summary_nl": "Wielrenner Wout van Aert is door zijn collega's in het peloton verkozen tot Flandrien 2026. Het is een van de prijzen die hij dit jaar in de wacht sleepte.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-22T17:31:48.087987+00:00",
-   "posted_at": "2026-12-22T14:34:21+00:00",
-   "sources": [
-    {
-     "name": "Sporza",
-     "url": "https://x.com/sporza/status/2135383446667288612"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/wielerflits/status/2135426013425537328"
     }
    ]
   }
