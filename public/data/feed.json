@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:43:21.196777+00:00",
+ "generated": "2026-12-24T07:48:29.099034+00:00",
  "news": [
   {
    "id": "c21943",
@@ -36,6 +36,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135993898749063423"
+    }
+   ]
+  },
+  {
+   "id": "c21916",
+   "headline_nl": "LeBron James behoudt levenslang Nike-contract na druk van het bedrijf",
+   "summary_nl": "LeBron James blijft verbonden aan Nike met een levenslang contract, ondanks druk van het sportmerk om hier op terug te komen. Het bericht maakt duidelijk dat de sporter zijn overeenkomst niet wil laten wijzigen.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-24T07:48:29.099034+00:00",
+   "posted_at": "2026-12-24T06:24:28+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135984938889498911"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2136004683042861223"
     }
    ]
   },
@@ -3397,33 +3416,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2135420688542339150"
-    }
-   ]
-  },
-  {
-   "id": "c20700",
-   "headline_nl": "Comcast-topman Brian Roberts verkoopt belang in Versant aan Len Blavatnik",
-   "summary_nl": "Brian Roberts van Comcast verkoopt een belang in het mediabedrijf Versant aan investeerder Len Blavatnik. Het gaat om een overdracht van aandelen in een van de Comcast-afsplitsingen.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-22T15:19:01.049073+00:00",
-   "posted_at": "2026-12-22T14:02:56+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135375538445598997"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2135376032933069002"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135392940964946325"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135394575271235668"
     }
    ]
   }
