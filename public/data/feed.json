@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T05:39:36.822725+00:00",
+ "generated": "2026-12-24T05:44:46.532839+00:00",
  "news": [
   {
    "id": "c21858",
@@ -21,6 +21,25 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2135955509723488336"
+    }
+   ]
+  },
+  {
+   "id": "c21855",
+   "headline_nl": "Man in Frankrijk zou tweelingbaby's uit raam op derde verdieping gegooid hebben",
+   "summary_nl": "Een man in Frankrijk wordt ervan verdacht twee baby's uit een raam op de derde verdieping te hebben gegooid. Er zijn nog weinig details bekend over het verloop en de toedracht.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-24T05:44:46.532839+00:00",
+   "posted_at": "2026-12-24T02:22:30+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2135924043383726226"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135974507403702768"
     }
    ]
   },
@@ -3437,25 +3456,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2135443085362418163"
-    }
-   ]
-  },
-  {
-   "id": "c20632",
-   "headline_nl": "FDA keurt celtherapie van Gilead voor multipel myeloom goed",
-   "summary_nl": "De Amerikaanse toezichthouder FDA heeft de celtherapie Zenddmya van Gilead voor multipel myeloom goedgekeurd. Het middel is bedoeld voor patiënten met deze vorm van bloedkanker.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-22T12:51:23.263758+00:00",
-   "posted_at": "2026-12-22T12:38:00+00:00",
-   "sources": [
-    {
-     "name": "STAT",
-     "url": "https://x.com/statnews/status/2135354166159589451"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135355955793498587"
     }
    ]
   }
