@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:17:31.459515+00:00",
+ "generated": "2026-12-24T07:22:40.772841+00:00",
  "news": [
   {
    "id": "c21926",
@@ -185,6 +185,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2135947132909871381"
+    }
+   ]
+  },
+  {
+   "id": "c21843",
+   "headline_nl": "Carlsberg India debuteert sterk op de beurs en stimuleert interesse in alcoholfusies",
+   "summary_nl": "Carlsberg India maakte een sterke beursdebuut in India. Volgens Nikkei Asia vergroot dit de belangstelling van andere alcoholmerken om naar de beurs te gaan in India.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-24T07:22:40.772841+00:00",
+   "posted_at": "2026-12-24T01:39:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135913113383784864"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135997849431154769"
     }
    ]
   },
@@ -3405,33 +3424,6 @@
     {
      "name": "Screen International",
      "url": "https://x.com/screendaily/status/2135418083976114201"
-    }
-   ]
-  },
-  {
-   "id": "c20679",
-   "headline_nl": "Russische en Oekraïense aanvallen op bruggen nemen toe voor kerstbestand",
-   "summary_nl": "Rusland en Oekraïne intensiveren de aanvallen op bruggen vlak voordat het eerste kerstbestand ingaat. Rusland richt zich daarbij op bruggen over de Dnjepr.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-22T14:57:50.413721+00:00",
-   "posted_at": "2026-12-22T13:40:09+00:00",
-   "sources": [
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/christopherjm/status/2135369803280097314"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2135387475090817213"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2135395582260679124"
-    },
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/thestudyofwar/status/2135571141200666928"
     }
    ]
   }
