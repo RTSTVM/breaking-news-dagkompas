@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:53:46.437361+00:00",
+ "generated": "2026-12-24T07:58:57.016615+00:00",
  "news": [
   {
    "id": "c21943",
@@ -17,6 +17,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2136000933305766118"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136007483692871809"
     }
    ]
   },
@@ -116,6 +120,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135992385800638940"
+    }
+   ]
+  },
+  {
+   "id": "c21889",
+   "headline_nl": "BoJ-gouverneur Ueda: AI-boom is sleutelfactor bij timing van renteverhogingen",
+   "summary_nl": "Bank of Japan-gouverneur Kazuo Ueda wijst op de invloed van de wereldwijde AI-boom op de Japanse economie en inflatie. Volgens hem is die boom een belangrijke factor bij het bepalen van het tempo en de timing van verdere renteverhogingen.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-12-24T07:58:57.016615+00:00",
+   "posted_at": "2026-12-24T05:21:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135968981668237793"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2136007915085381858"
     }
    ]
   },
@@ -3397,25 +3420,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135407783814058107"
-    }
-   ]
-  },
-  {
-   "id": "c20705",
-   "headline_nl": "FCC gaat in beroep tegen uitspraak die vergunningsbesluit tegen ABC aanvecht",
-   "summary_nl": "De Amerikaanse toezichthouder FCC gaat in beroep tegen een rechterlijke uitspraak. Die oordeelde dat een besluit over de vergunningsverlenging van ABC waarschijnlijk in strijd was met het First Amendment.",
-   "rubriek": "Buitenland",
-   "score": 4.95,
-   "verified_at": "2026-12-22T17:10:39.225248+00:00",
-   "posted_at": "2026-12-22T14:07:03+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135376574598009098"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135420688542339150"
     }
    ]
   }
