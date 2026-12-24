@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:35:58.724269+00:00",
+ "generated": "2026-12-24T18:41:05.840600+00:00",
  "news": [
   {
    "id": "c22288",
@@ -212,6 +212,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2136136996393459737"
+    }
+   ]
+  },
+  {
+   "id": "c22167",
+   "headline_nl": "Memphis Depay en teamgenoten trainen niet door achterstallige betalingen",
+   "summary_nl": "Memphis Depay en zijn teamgenoten weigeren dit jaar nog te trainen omdat er salarissen achterstallig zijn. Het conflict over de betalingen speelt op dit moment.",
+   "rubriek": "Sport",
+   "score": 4.95,
+   "verified_at": "2026-12-24T18:41:05.840600+00:00",
+   "posted_at": "2026-12-24T14:01:20+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2136099912215576738"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136168215268999421"
     }
    ]
   },
@@ -3369,25 +3388,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2135545537051103304"
-    }
-   ]
-  },
-  {
-   "id": "c21058",
-   "headline_nl": "Bitcoin stijgt na Anthropic-onderzoek dat quantumzorgen temperen lijkt",
-   "summary_nl": "De bitcoinkoers stijgt volgens CNBC na onderzoek van Anthropic dat zorgen over quantumcomputers lijkt af te zwakken. Het onderzoek gaat over bitcoin en post-quantumbeveiliging.",
-   "rubriek": "Economie",
-   "score": 5.0,
-   "verified_at": "2026-12-23T10:49:05.519234+00:00",
-   "posted_at": "2026-12-22T23:22:29+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135516353268187564"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135688125691163092"
     }
    ]
   }
