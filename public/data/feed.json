@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-24T02:20:22.691773+00:00",
+ "generated": "2026-12-24T02:25:31.524353+00:00",
  "news": [
+  {
+   "id": "c21824",
+   "headline_nl": "Tom Lee verdedigt beloningspakket van 188 miljoen dollar bij Bitmine",
+   "summary_nl": "Bitmine-topman Tom Lee verdedigt zijn beloningspakket van 188 miljoen dollar terwijl de aandelen en ether flink in waarde dalen. Het bedrijf staat onder kritiek om de hoogte van de vergoeding.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-24T02:25:31.524353+00:00",
+   "posted_at": "2026-12-24T00:22:31+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135893848102519142"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2135923133198786708"
+    }
+   ]
+  },
   {
    "id": "c21804",
    "headline_nl": "SK Hynix investeert 13,4 biljoen won in fonds voor AI en halfgeleiders",
@@ -3417,29 +3436,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135365120192631245"
-    }
-   ]
-  },
-  {
-   "id": "c20613",
-   "headline_nl": "Pro-Netanyahu-relschoppers omsingelen taxi van Arabische chauffeur in Jeruzalem",
-   "summary_nl": "In Jeruzalem werd maandagavond de auto van een Arabische taxichauffeur omsingeld door pro-Netanyahu-relschoppers. Pas na een tijd lieten zij de taxi gaan, nadat de zwangere Joodse passagier had geroepen dat zij Joods is.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-12-22T13:38:31.756236+00:00",
-   "posted_at": "2026-12-22T12:27:34+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135351540873416943"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2135367034745549096"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135408810348941808"
     }
    ]
   }
