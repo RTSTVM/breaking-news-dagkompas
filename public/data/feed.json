@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:00:42.425296+00:00",
+ "generated": "2026-12-24T22:05:46.425495+00:00",
  "news": [
   {
    "id": "c22313",
@@ -373,6 +373,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2136168215268999421"
+    }
+   ]
+  },
+  {
+   "id": "c22134",
+   "headline_nl": "Anthropic houdt veertien dagen op met inzet nieuwste model voor opvolgers, om AI-ontwikkeling te vertragen",
+   "summary_nl": "Anthropic heeft een periode van veertien dagen afgerond waarin het zijn nieuwste model niet gebruikte om opvolgers te ontwikkelen. Het is een van de maatregelen om de voortgang van AI bewust te vertragen; ook 'pulsing', met geplande pauzes, wordt besproken.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-24T22:05:46.425495+00:00",
+   "posted_at": "2026-12-24T13:07:38+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2136086398985732373"
+    },
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2136220435100397790"
     }
    ]
   },
@@ -3349,33 +3368,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2135648060915019796"
-    }
-   ]
-  },
-  {
-   "id": "c21180",
-   "headline_nl": "Eisenkot spreekt Trump tegen: militaire hulp aan Israël niet besproken",
-   "summary_nl": "Israëlisch oppositieleider Eisenkot zegt dat hij en Trump niet hebben gesproken over Amerikaanse militaire hulp aan Israël. Daarmee spreekt hij Trump tegen, die eerder bevestigde dat er over het stopzetten van 3,8 miljard dollar aan hulp was gesproken.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-23T07:05:16.956494+00:00",
-   "posted_at": "2026-12-23T05:08:59+00:00",
-   "sources": [
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/barakravid/status/2135603654300401835"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/barakravid/status/2135603552026247517"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135630812456296579"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135642836670271610"
     }
    ]
   }
