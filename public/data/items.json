@@ -51,6 +51,67 @@
      "posted_at": "2026-12-24T11:27:08+00:00"
     }
    ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c21883",
+   "headline_nl": "Singapore klaagt cloudbedrijf Megaspeed maandag aan voor witwassen",
+   "summary_nl": "Het Singaporese cloudbedrijf Megaspeed wordt maandag strafrechtelijk vervolgd voor het omgaan met criminele opbrengsten, blijkt uit gerechtelijke stukken. Het vervolg hangt samen met de zaak rond chipsmokkel rond Nvidia.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "chosen_at": "2026-12-24T13:04:27.340055+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135962186098856385",
+     "posted_at": "2026-12-24T04:54:04+00:00"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2135977633058078734",
+     "posted_at": "2026-12-24T05:55:26+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2136033082587111502",
+     "posted_at": "2026-12-24T09:35:47+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136043003462459668",
+     "posted_at": "2026-12-24T10:15:12+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2136049261095653701",
+     "posted_at": "2026-12-24T10:40:04+00:00"
+    }
+   ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c21889",
+   "headline_nl": "BoJ-gouverneur Ueda: AI-boom is sleutelfactor bij timing van renteverhogingen",
+   "summary_nl": "Bank of Japan-gouverneur Kazuo Ueda wijst op de invloed van de wereldwijde AI-boom op de Japanse economie en inflatie. Volgens hem is die boom een belangrijke factor bij het bepalen van het tempo en de timing van verdere renteverhogingen.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "chosen_at": "2026-12-24T13:04:27.340055+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135968981668237793",
+     "posted_at": "2026-12-24T05:21:04+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2136007915085381858",
+     "posted_at": "2026-12-24T07:55:46+00:00"
+    }
+   ]
   }
  ]
 }
