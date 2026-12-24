@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:09:35.942976+00:00",
+ "generated": "2026-12-24T21:14:52.932322+00:00",
  "news": [
   {
    "id": "c22313",
@@ -90,6 +90,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2136167552573231458"
+    }
+   ]
+  },
+  {
+   "id": "c22284",
+   "headline_nl": "Israëlische militairen filmen zichzelf naast bewusteloze Arabische vrouw",
+   "summary_nl": "Haaretz publiceert beelden van Israëlische officieren die zichzelf filmen naast een bewusteloze Arabische vrouw. Details over de omstandigheden zijn nog niet bekend.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-24T21:14:52.932322+00:00",
+   "posted_at": "2026-12-24T17:45:07+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136156230305399289"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2136207177610150019"
     }
    ]
   },
@@ -3369,33 +3388,6 @@
     {
      "name": "Stephen Stapczynski",
      "url": "https://x.com/sstapczynski/status/2135762950321574363"
-    }
-   ]
-  },
-  {
-   "id": "c21170",
-   "headline_nl": "Japan plant recordbegroting van 151,7 biljoen yen voor volgend jaar",
-   "summary_nl": "Premier Takaichi meldt een ontwerpbegroting van circa 151,7 biljoen yen (ongeveer 938 miljard dollar) voor het fiscale jaar 2027, een record. Geplande btw-verlaging en hogere defensie-uitgaven stuwen het totaal.",
-   "rubriek": "Economie",
-   "score": 4.5,
-   "verified_at": "2026-12-23T06:49:43.599383+00:00",
-   "posted_at": "2026-12-23T04:39:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135596022596239365"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135627910652350865"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2135635057603944585"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135662458559742347"
     }
    ]
   }
