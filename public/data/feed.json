@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-24T03:26:36.896689+00:00",
+ "generated": "2026-12-24T03:31:45.995716+00:00",
  "news": [
+  {
+   "id": "c21858",
+   "headline_nl": "Maleisische koning blokkeert ontslag UMNO-ministers na uittreding partij uit regering",
+   "summary_nl": "Koning Sultan Ibrahim Iskandar heeft het ontslag van UMNO-leden uit het Maleisische kabinet tegengehouden, nadat de partij de regering van premier Anwar Ibrahim had verlaten. De ministers moeten hun taken in het kabinet van Anwar voorlopig afmaken.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "verified_at": "2026-12-24T03:31:45.995716+00:00",
+   "posted_at": "2026-12-24T02:51:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135931229904003253"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135939968748986395"
+    }
+   ]
+  },
   {
    "id": "c21845",
    "headline_nl": "Chey Tae-won moet ex-vrouw ruim 700 miljoen dollar betalen na uitspraak hoogste rechter",
@@ -17,6 +36,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135937856082186285"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2135939591358030133"
     }
    ]
   },
@@ -3421,33 +3444,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135355955793498587"
-    }
-   ]
-  },
-  {
-   "id": "c20621",
-   "headline_nl": "Zelensky belt Trump en kondigt nieuwe luchtverdedigingsleveringen aan",
-   "summary_nl": "Zelensky heeft Trump gebeld en nieuwe leveringen van luchtverdediging aangekondigd. Hij verwacht daarnaast de vrijlating van 700 Oekraïners uit Russische gevangenschap in de nabije toekomst.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-22T15:19:01.049073+00:00",
-   "posted_at": "2026-12-22T12:37:15+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2135353974257496220"
-    },
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/christopherjm/status/2135393626951712790"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2135393439189504491"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135419359153607029"
     }
    ]
   }
