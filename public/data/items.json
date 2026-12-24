@@ -1,4 +1,33 @@
 {
  "date": "2026-12-24",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c21943",
+   "headline_nl": "Imperial Brands wil overnamebod Altria en Japan Tobacco van 30 mld pond aanbevelen",
+   "summary_nl": "De raad van bestuur van Imperial Brands zal naar verwachting het overnamebod van Altria en Japan Tobacco van ruim 30 miljard pond steunen. Het gaat om een van de grootste tabaksovernames in jaren.",
+   "rubriek": "Economie",
+   "score": 6.15,
+   "chosen_at": "2026-12-24T09:00:34.219717+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135998422893134021",
+     "posted_at": "2026-12-24T07:18:03+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2136000933305766118",
+     "posted_at": "2026-12-24T07:28:02+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136007483692871809",
+     "posted_at": "2026-12-24T07:54:03+00:00"
+    }
+   ]
+  }
+ ]
 }
