@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-24T12:49:06.791406+00:00",
+ "generated": "2026-12-24T12:54:14.055652+00:00",
  "news": [
+  {
+   "id": "c22110",
+   "headline_nl": "Sparta Rotterdam koopt stadion Het Kasteel",
+   "summary_nl": "Eredivisieclub Sparta Rotterdam heeft het stadion Het Kasteel gekocht. Het bericht is door de club en Voetbal International gemeld.",
+   "rubriek": "Sport",
+   "score": 4.2,
+   "verified_at": "2026-12-24T12:54:14.055652+00:00",
+   "posted_at": "2026-12-24T12:12:55+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2136072628494328068"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136082060515115301"
+    }
+   ]
+  },
   {
    "id": "c22103",
    "headline_nl": "Richarlison vertrekt bij Tottenham naar Trabzonspor voor 10 miljoen euro",
@@ -101,6 +120,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2136065358935032007"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2136082211069891048"
     }
    ]
   },
@@ -3361,33 +3384,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2135544701621018880"
-    }
-   ]
-  },
-  {
-   "id": "c20929",
-   "headline_nl": "Dick Schreuder op weg naar VS na akkoord tussen NEC en Sporting Kansas City",
-   "summary_nl": "NEC en Sporting Kansas City hebben een deal gesloten over het vertrek van Dick Schreuder naar de Verenigde Staten. Schreuder is inmiddels onderweg naar Amerika om zijn nieuwe functie bij de club aan te vangen.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-22T21:42:41.624664+00:00",
-   "posted_at": "2026-12-22T18:37:06+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135444535865995407"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135490409803464938"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135647174822171024"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135685150637744138"
     }
    ]
   }
