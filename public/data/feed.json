@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-24T05:55:01.005253+00:00",
+ "generated": "2026-12-24T06:00:12.166607+00:00",
  "news": [
+  {
+   "id": "c21883",
+   "headline_nl": "Singapore klaagt cloudbedrijf Megaspeed maandag aan voor witwassen",
+   "summary_nl": "Het Singaporese cloudbedrijf Megaspeed wordt maandag strafrechtelijk vervolgd voor het omgaan met criminele opbrengsten, blijkt uit gerechtelijke stukken. Het vervolg hangt samen met de zaak rond chipsmokkel rond Nvidia.",
+   "rubriek": "Tech",
+   "score": 5.8,
+   "verified_at": "2026-12-24T06:00:12.166607+00:00",
+   "posted_at": "2026-12-24T04:54:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135962186098856385"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2135977633058078734"
+    }
+   ]
+  },
   {
    "id": "c21858",
    "headline_nl": "Maleise koning beveelt uit UMNO gestapte ministers in kabinet-Anwar te blijven",
@@ -3433,29 +3452,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135484874165215361"
-    }
-   ]
-  },
-  {
-   "id": "c20633",
-   "headline_nl": "China meldt eerste MERS-gevallen in meer dan tien jaar",
-   "summary_nl": "China heeft de eerste gevallen van het Midden-Oostense respiratoir syndroom (MERS) in meer dan tien jaar gemeld. Bloomberg zet op een rijtje wat het virus inhoudt.",
-   "rubriek": "Buitenland",
-   "score": 4.6,
-   "verified_at": "2026-12-22T14:05:03.058977+00:00",
-   "posted_at": "2026-12-22T12:48:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135356693626097823"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135375592035885078"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2135443085362418163"
     }
    ]
   }
