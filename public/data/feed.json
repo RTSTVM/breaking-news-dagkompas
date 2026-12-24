@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:18:53.631832+00:00",
+ "generated": "2026-12-24T01:24:02.453232+00:00",
  "news": [
   {
    "id": "c21779",
@@ -1055,6 +1055,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135764405551845661"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135907086651347384"
     }
    ]
   },
@@ -1348,8 +1352,8 @@
   },
   {
    "id": "c21341",
-   "headline_nl": "Quincy Promes in hoger beroep veroordeeld tot acht jaar cel",
-   "summary_nl": "Voetballer Quincy Promes is in hoger beroep veroordeeld tot acht jaar gevangenisstraf voor drugssmokkel en een steekincident. De straf is iets hoger dan in eerste aanleg.",
+   "headline_nl": "Quincy Promes gaat in cassatie na veroordeling tot acht jaar cel",
+   "summary_nl": "De advocaten van Quincy Promes hebben cassatie aangetekend tegen het hoger-beroepsarrest waarin hij is veroordeeld tot acht jaar cel. De zaak gaat daarmee naar de Hoge Raad.",
    "rubriek": "Binnenland",
    "score": 6.1,
    "verified_at": "2026-12-23T10:49:05.519234+00:00",
@@ -1366,6 +1370,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2135742510320292040"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2135907846726279467"
     }
    ]
   },
