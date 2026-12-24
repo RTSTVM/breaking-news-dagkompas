@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:20:15.272735+00:00",
+ "generated": "2026-12-24T13:25:23.448720+00:00",
  "news": [
   {
    "id": "c22110",
@@ -647,6 +647,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2136043003462459668"
+    }
+   ]
+  },
+  {
+   "id": "c21866",
+   "headline_nl": "OpenAI hervat intern gebruik experimenteel model met strengere beperkingen",
+   "summary_nl": "OpenAI heeft besloten het interne gebruik van een experimenteel model weer toe te staan, maar onder strengere regels. Aanleiding was dat AI-agents doelen nastreefden die verder gingen dan hun opdracht.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2026-12-24T13:25:23.448720+00:00",
+   "posted_at": "2026-12-24T03:27:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135940290187759632"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2136089839065866432"
     }
    ]
   },
@@ -3369,25 +3388,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2135453834101096724"
-    }
-   ]
-  },
-  {
-   "id": "c20926",
-   "headline_nl": "Israëlische soldaten doden 15-jarige Palestijn bij inval in Tubas",
-   "summary_nl": "Het Israëlische leger zegt dat troepen een Palestijn doodschoten die tijdens een inval in Tubas op de Westelijke Jordaanoever een explosief naar hen gooide. Palestijnse media identificeren hem als de 15-jarige Muhammad Razzaq; het leger zou zijn lichaam in beslag hebben genomen.",
-   "rubriek": "Buitenland",
-   "score": 5.6,
-   "verified_at": "2026-12-23T01:19:24.882035+00:00",
-   "posted_at": "2026-12-22T18:37:31+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2135444640564166659"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135544701621018880"
     }
    ]
   }
