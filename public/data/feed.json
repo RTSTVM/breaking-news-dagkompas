@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:29:06.993350+00:00",
+ "generated": "2026-12-24T10:34:16.172430+00:00",
  "news": [
   {
    "id": "c22001",
@@ -17,6 +17,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2136033317069914326"
+    }
+   ]
+  },
+  {
+   "id": "c21993",
+   "headline_nl": "Manu Fajardo is voorkeurskandidaat van Liverpool als technisch directeur",
+   "summary_nl": "Liverpool heeft Manu Fajardo van Real Betis aangewezen als voorkeurskandidaat voor de functie van technisch directeur. Fajardo blijft volgens Sky Sports tijdens het januari-transfervenster nog werkzaam bij Betis.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-24T10:34:16.172430+00:00",
+   "posted_at": "2026-12-24T09:05:51+00:00",
+   "sources": [
+    {
+     "name": "David Ornstein",
+     "url": "https://x.com/david_ornstein/status/2136025551483621760"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2136045581805998333"
     }
    ]
   },
@@ -3393,25 +3412,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2135426581984346312"
-    }
-   ]
-  },
-  {
-   "id": "c20792",
-   "headline_nl": "Nvidia-topman Jensen Huang heeft opvolgingsplan voor onverwacht vertrek",
-   "summary_nl": "Nvidia-topman Jensen Huang heeft met de raad van bestuur een plan opgesteld voor opvolging als het bedrijf opnieuw plotseling zonder CEO komt te zitten. Het bericht is gebaseerd op een recent gesprek van Bloomberg.",
-   "rubriek": "Tech",
-   "score": 2.9,
-   "verified_at": "2026-12-23T00:53:53.418490+00:00",
-   "posted_at": "2026-12-22T15:45:06+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135401249943994780"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135537314390503440"
     }
    ]
   }
