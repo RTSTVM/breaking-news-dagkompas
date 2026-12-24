@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:57:54.857129+00:00",
+ "generated": "2026-12-24T10:03:05.656553+00:00",
  "news": [
   {
    "id": "c22001",
@@ -189,6 +189,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2136036276574867851"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136037804220055587"
     }
    ]
   },
@@ -479,6 +483,29 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2135914943731925476"
+    }
+   ]
+  },
+  {
+   "id": "c21787",
+   "headline_nl": "Amerikaanse aandelen stijgen met Nvidia en verlengde handelswapenstilstand",
+   "summary_nl": "De jaarafsluitingsrally zette woensdag door op Wall Street, mede dankzij winst bij Nvidia. Beleggers reageerden ook positief op de verlenging van de handelswapenstilstand tussen de VS en China.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-24T10:03:05.656553+00:00",
+   "posted_at": "2026-12-23T22:01:48+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135858436302897506"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135878416893157612"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2136038305523196376"
     }
    ]
   },
@@ -1968,8 +1995,8 @@
   },
   {
    "id": "c21311",
-   "headline_nl": "Kerstbestand Rusland-Oekraïne: VS starten toezicht, Oekraïne vreest schendingen",
-   "summary_nl": "De Verenigde Staten hebben een toezichtmechanisme voor het kerstbestand tussen Rusland en Oekraïne opgezet, dat meerdere keren per dag rapporteert. Oekraïne vreest desondanks dat Rusland het bestand zal schenden.",
+   "headline_nl": "Kerstbestand Rusland-Oekraïne: Merz wil pauze verlengen tot 8 januari; VS starten toezicht",
+   "summary_nl": "Duitse bondskanselier Merz verwelkomt het kerstbestand en wil de pauze in de gevechten verlengen tot en met 8 januari. Hij is bereid verder te onderhandelen over een langer staakt-het-vuren.",
    "rubriek": "Buitenland",
    "score": 7.0,
    "verified_at": "2026-12-23T15:21:50.790376+00:00",
@@ -3393,33 +3420,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/adsportwereld/status/2135403384056525026"
-    }
-   ]
-  },
-  {
-   "id": "c20763",
-   "headline_nl": "Protesten en rellen in Israël lopen op; waarschuwingen voor burgeroorlog",
-   "summary_nl": "Hevige protesten en rellen in Israël bereiken volgens De Telegraaf een nieuw kookpunt. Sommigen waarschuwen dat het land zal eindigen in een burgeroorlog.",
-   "rubriek": "Buitenland",
-   "score": 5.4,
-   "verified_at": "2026-12-22T15:51:07.841057+00:00",
-   "posted_at": "2026-12-22T15:15:16+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135393744111219139"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135400288873783510"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135446551728177255"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135597538384269769"
     }
    ]
   }
