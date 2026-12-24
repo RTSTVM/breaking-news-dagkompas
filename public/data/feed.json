@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-24T11:26:16.136821+00:00",
+ "generated": "2026-12-24T11:31:26.835034+00:00",
  "news": [
+  {
+   "id": "c22077",
+   "headline_nl": "Rechter verbiedt verkoop van Meta-bril in Nederland",
+   "summary_nl": "Een Nederlandse rechter heeft de verkoop van de Meta-bril in Nederland verboden. Over de precieze reden en de gevolgen voor kopers en de fabrikant is nog weinig bekend.",
+   "rubriek": "Tech",
+   "score": 6.15,
+   "verified_at": "2026-12-24T11:31:26.835034+00:00",
+   "posted_at": "2026-12-24T11:15:07+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136058082484441263"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2136061107756237140"
+    }
+   ]
+  },
   {
    "id": "c22045",
    "headline_nl": "Jutta Leerdam houdt vast aan verloofde Jake Paul ondanks zorgen van medici",
@@ -522,8 +541,8 @@
   },
   {
    "id": "c21855",
-   "headline_nl": "Man in Frankrijk zou tweelingbaby's uit raam op derde verdieping gegooid hebben",
-   "summary_nl": "Een man in Frankrijk wordt ervan verdacht twee baby's uit een raam op de derde verdieping te hebben gegooid. Er zijn nog weinig details bekend over het verloop en de toedracht.",
+   "headline_nl": "Tweelingbaby's uit raam gegooid in Frankrijk; een van de baby's overleden",
+   "summary_nl": "Een man in Frankrijk zou tweelingbaby's van drie maanden uit een raam op de derde verdieping hebben gegooid. Een van de baby's is overleden, meldt NU.nl.",
    "rubriek": "Buitenland",
    "score": 4.55,
    "verified_at": "2026-12-24T05:44:46.532839+00:00",
@@ -536,6 +555,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135974507403702768"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136060621665784144"
     }
    ]
   },
@@ -3377,25 +3400,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2135540989141844323"
-    }
-   ]
-  },
-  {
-   "id": "c20823",
-   "headline_nl": "Vroege toegang tot OpenAI-model kost mogelijk honderden miljoenen dollar",
-   "summary_nl": "Een vroege toegang tot een nieuw model van OpenAI kan volgens NU.nl honderden miljoenen dollars kosten. Het gaat om een financiële voorwaarde voor afnemers die als eerste met de technologie willen werken.",
-   "rubriek": "Tech",
-   "score": 3.55,
-   "verified_at": "2026-12-22T18:34:34.035144+00:00",
-   "posted_at": "2026-12-22T16:14:13+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135408575874834601"
-    },
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2135442777353678869"
     }
    ]
   }
