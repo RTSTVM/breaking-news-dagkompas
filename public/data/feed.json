@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-24T13:25:23.448720+00:00",
+ "generated": "2026-12-24T13:30:38.646231+00:00",
  "news": [
+  {
+   "id": "c22118",
+   "headline_nl": "Adelaide United hoopt op komst van Luuk de Jong",
+   "summary_nl": "De Australische club Adelaide United wil Luuk de Jong aantrekken, meldt Voetbal International. Het gaat om een interesse die nog geen concrete transfer is.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-24T13:30:38.646231+00:00",
+   "posted_at": "2026-12-24T12:34:57+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2136078171086926313"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136090001167237456"
+    }
+   ]
+  },
   {
    "id": "c22110",
    "headline_nl": "Sparta Rotterdam koopt stadion Het Kasteel",
@@ -40,6 +59,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2136076277740445891"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2136090723682332814"
     }
    ]
   },
@@ -170,6 +193,10 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2136067576849412583"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2136090875679707220"
     }
    ]
   },
@@ -3369,25 +3396,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2135540952790155380"
-    }
-   ]
-  },
-  {
-   "id": "c20946",
-   "headline_nl": "Onafhankelijke toetser: Anthropic kan misgedrag van AI-agents niet volledig volgen",
-   "summary_nl": "Volgens een onafhankelijke evaluator binnen Anthropic kunnen het personeel en externe veiligheidsgroepen het mogelijke misgedrag van AI-agents niet goed controleren. Het bedrijf heeft volgens het rapport onvoldoende zicht op de volledige reikwijdte van dat risico.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-22T19:16:16.719044+00:00",
-   "posted_at": "2026-12-22T19:09:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135452581493088632"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2135453834101096724"
     }
    ]
   }
