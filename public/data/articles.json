@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:17:45.817131+00:00",
+ "generated": "2026-12-24T01:22:58.161145+00:00",
  "articles": [
   {
    "id": "c21779",
@@ -628,6 +628,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-23T20:17:50.206751+00:00"
+  },
+  {
+   "id": "c21578",
+   "headline": "Japan wil particuliere beleggers lokken met staatsobligaties vanaf 6 dollar",
+   "rubriek": "Economie",
+   "lead": "Japan wil staatsobligaties voor particuliere beleggers aantrekkelijker en toegankelijker maken. Vanaf 2027 gaat het minimumbedrag omlaag naar 1.000 yen, omgerekend zo'n 6 dollar.",
+   "body": "Het huidige minimum voor deze retailobligaties is 10.000 yen. Dat bedrag gaat dus met een factor tien omlaag. Ook verhoogt Japan de rente op obligaties met een variabele rente en een looptijd van tien jaar.\n\nHet land mikt op jongere beleggers. Die zoeken volgens het bronmateriaal naar betere plekken voor hun geld dan een gewone bankrekening, en Japanse staatsobligaties (JGB's) krijgen daardoor meer aandacht.\n\nTegelijk meldt Bloomberg, op basis van ingewijden, dat Japan volgend begrotingsjaar meer dan twee keer zoveel staatsobligaties voor particuliere beleggers wil uitgeven. De overheid speelt daarmee in op de stijgende vraag. Volgens die ingewijden kan de stap helpen om de opwaartse druk op de rendementen te verzachten.",
+   "published_at": "2026-12-23T15:25:46+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135758774065418637"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135906315155181578"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21578.jpg",
+    "credit": "Nikkei Asia",
+    "credit_url": "https://asia.nikkei.com/business/markets/bonds/japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-24T01:22:58.148618+00:00"
   },
   {
    "id": "c21575",
@@ -17446,34 +17474,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T21:18:36.451333+00:00"
-  },
-  {
-   "id": "c17322",
-   "headline": "Reserveringsdienst Resy offline na beveiligingsincident",
-   "rubriek": "Tech",
-   "lead": "Reserveringsplatform Resy ligt plat na verdacht gedrag op de eigen systemen. De dienst van American Express was woensdag ruim zeven uur offline, midden in het drukke feestdagenseizoen.",
-   "body": "Resy meldt dat het vroeg op 16 december verdachte activiteit op zijn systemen ontdekte. Het bedrijf startte direct een onderzoek en nam naar eigen zeggen maatregelen om klanten te beschermen. Daardoor zijn de Resy-app, de website resy.com en de restaurantsoftware ResyOS tijdelijk onbereikbaar. De diensten van Tock werken nog wel.\n\nDe storing raakt alle onderdelen van het platform. Wie de app opende, kreeg de melding \"We're facing an issue\" te zien en kon niet inloggen of een tafel boeken. Ook boeken via de website van een restaurant kon tegen hetzelfde probleem aanlopen. Resy meldde grote storingen bij 27 onderdelen, waaronder de boekingswidget en de koppeling met Reserve with Google.\n\nResy werd in 2019 overgenomen door American Express. Via het platform reserveren gasten bij meer dan 25.000 locaties, van restaurants tot wijnhuizen. Restaurants gebruiken ResyOS om reserveringen op te zoeken en tafels aan gasten toe te wijzen.\n\nIn een eerdere update, vroeg op de ochtend Amerikaanse tijd, sprak Resy nog over een onverwachte onderbreking van de dienst. Die raakte inloggen, accountbeheer en boeken. Verdachte activiteit werd toen niet genoemd. Pas in de update van 13.16 uur Amerikaanse oostkusttijd bevestigde het bedrijf het onderzoek naar de verdachte activiteit.",
-   "published_at": "2026-12-16T20:46:18+00:00",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/BleepinComputer/status/2133302723315433526"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133327565997699551"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17322.jpg",
-    "credit": "BleepingComputer",
-    "credit_url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T22:32:23.276953+00:00"
   }
  ]
 }

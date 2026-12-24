@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:13:42.587018+00:00",
+ "generated": "2026-12-24T01:18:53.631832+00:00",
  "news": [
   {
    "id": "c21779",
@@ -481,6 +481,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2135830949590147382"
+    }
+   ]
+  },
+  {
+   "id": "c21578",
+   "headline_nl": "Japan wil particuliere beleggers lokken met staatsobligaties vanaf 6 dollar",
+   "summary_nl": "De Japanse overheid overweegt het minimumbedrag voor particuliere kopers van staatsobligaties te verlagen tot 6 dollar. Daarnaast worden hogere rentes voor deze retailobligaties overwogen om meer kleine beleggers te trekken.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-24T01:18:53.631832+00:00",
+   "posted_at": "2026-12-23T15:25:46+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2135758774065418637"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135906315155181578"
     }
    ]
   },
@@ -3409,25 +3428,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2135426963053691033"
-    }
-   ]
-  },
-  {
-   "id": "c20593",
-   "headline_nl": "Richarlison ondergaat medische keuring bij Trabzonspor",
-   "summary_nl": "De Braziliaanse aanvaller Richarlison heeft een deel van zijn medische keuring bij Trabzonspor afgerond in Londen. Een definitieve overstap lijkt nabij.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-22T13:12:29.399183+00:00",
-   "posted_at": "2026-12-22T12:00:25+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2135344708440428701"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/skysportsnews/status/2135361236858486901"
     }
    ]
   }
