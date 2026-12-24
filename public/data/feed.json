@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:46:39.399193+00:00",
+ "generated": "2026-12-24T22:51:40.710817+00:00",
  "news": [
   {
    "id": "c22313",
@@ -147,6 +147,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2136143377682911427"
+    }
+   ]
+  },
+  {
+   "id": "c22235",
+   "headline_nl": "Kolonisten steken brand in Westelijke Jordaanoever na falen terugkeer Palestijns gezin",
+   "summary_nl": "Een Israëlische legercommandant zei zich te schamen dat het leger er niet in slaagde een Palestijns gezin terug te brengen naar hun huis in het dorp Jalud. Uren later stichtten kolonisten brand in het gebied en bespoten ze het.",
+   "rubriek": "Buitenland",
+   "score": 5.2,
+   "verified_at": "2026-12-24T22:51:40.710817+00:00",
+   "posted_at": "2026-12-24T16:23:18+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2136135780800065980"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2136135639078703466"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136231721515327746"
     }
    ]
   },
@@ -3349,25 +3372,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2135620302767783998"
-    }
-   ]
-  },
-  {
-   "id": "c21202",
-   "headline_nl": "Trump steunt Eisenkot als hij tegen Hamas optreedt",
-   "summary_nl": "Trump zegt dat hij de Israëlische oppositieleider Eisenkot steunt, mits die stevig optreedt tegen Hamas. De uitspraak komt uit een liveverslag van De Telegraaf.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-23T12:02:22.770765+00:00",
-   "posted_at": "2026-12-23T05:39:57+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135611347261915141"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2135707005448802419"
     }
    ]
   }
