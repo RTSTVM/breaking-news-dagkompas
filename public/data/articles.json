@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:47:05.935960+00:00",
+ "generated": "2026-12-24T00:52:15.292685+00:00",
  "articles": [
   {
    "id": "c21779",
@@ -1164,6 +1164,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-23T13:08:07.482565+00:00"
+  },
+  {
+   "id": "c21451",
+   "headline": "Hulpdiensten evacueren tientallen mensen uit gekantelde bus in India",
+   "rubriek": "Buitenland",
+   "lead": "In India evacueren hulpdiensten tientallen mensen uit een gekantelde bus. Beelden van de hulpoperatie circuleren in de media.",
+   "body": "Hulpdiensten in India zijn bezig tientallen mensen te bevrijden uit een bus die is gekanteld. De passagiers worden uit het voertuig gehaald en geëvacueerd.\n\nEr zijn video-opnamen van de evacuatie verschenen. Daarop is te zien hoe de hulpverleners de inzittenden uit de gekantelde bus helpen.",
+   "published_at": "2026-12-23T12:27:35+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135713930865479781"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135726336261890154"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21451.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/333495/video/hulpdiensten-evacueren-tientallen-mensen-uit-gekantelde-bus-in-india.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-24T00:52:15.282373+00:00"
   },
   {
    "id": "c21449",
@@ -17446,34 +17474,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T08:08:27.337543+00:00"
-  },
-  {
-   "id": "c17315",
-   "headline": "Lutnick richt pijlen op critici voor hoorzitting over Nvidia-chips in China",
-   "rubriek": "Tech",
-   "lead": "Handelsminister Howard Lutnick valt zijn critici scherp aan vlak voor een hoorzitting in de Amerikaanse Senaat. Donderdag moet hij uitleggen hoe geavanceerde Nvidia-chips onder zijn toezicht in China konden belanden.",
-   "body": "De hoorzitting van de bankencommissie begint donderdag om 9.00 uur Amerikaanse oostkusttijd. Lutnick krijgt naar verwachting kritische vragen van zowel Democraten als Republikeinen. Senator Elizabeth Warren, de belangrijkste Democraat in de commissie, zegt dat hij moet uitleggen hoe er onder zijn leiding voor miljarden dollars aan Nvidia-chips in China terecht kon komen, mogelijk zelfs bij het Chinese leger. Over zijn berichten op X zegt ze: \"Hij kan zeggen en posten wat hij wil. Morgen getuigt hij onder ede.\"\n\nOp X gaat Lutnick de laatste weken in de aanval. In december plaatste hij al zestien berichten, tegen vijf in november en twee in oktober. Hij haalde uit naar zijn voorganger Gina Raimondo en noemde berichtgeving over zijn aanpak van de chipexport \"Fake News\". Ook deelde hij meerdere overzichten van maatregelen van het Bureau of Industry and Security (BIS), de exportcontroledienst van zijn ministerie. Volgens hem was zijn ministerie strenger op exportcontrole dan onder president Biden.\n\n\"Zoals u donderdag zult horen, is het enige bewijs dat BIS en zijn geweldige handhavers Amerika elke dag beschermen\", schreef hij dinsdagavond.\n\nDat hij nu zo nadrukkelijk de openbaarheid zoekt, is opvallend. Commissievoorzitter Tim Scott, een Republikein, had hem uitgenodigd voor een openbare zitting op 10 december. Op 1 december zei Scott dat Lutnick zijn toezegging had ingetrokken, en hij dreigde hem te dwingen te verschijnen. Een dag later kondigde Lutnick op X aan dat hij er toch bij zou zijn: \"Willen jullie een openbare hoorzitting? Ik heb niets te verbergen.\" De zitting werd verplaatst naar 17 december.\n\nNa een bericht van CBS News op 3 december dat Lutnick en zijn naaste medewerkers onderzoeken naar verdachte Nvidia-exporten zouden hebben gehinderd, reageerde hij met \"Fake News!\". Op 8 december prees hij BIS-agenten omdat zij het ministerie van Justitie hielpen bij de vervolging van een Chinese topman en twee anderen. Zij worden ervan beschuldigd samen te hebben gezworen om Nvidia-technologie naar China te sluizen. Diezelfde dag schreef Raimondo in The New York Times dat haar opvolger \"Amerika's voorsprong in AI in gevaar brengt\".\n\nOp zijn laatste persmoment, 10 december, beantwoordde Lutnick geen vragen van verslaggevers.",
-   "published_at": "2026-12-16T20:40:05+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133301158231838984"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133302719175688683"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17315.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html?taid=6b22f89937a46f0001487fea&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T20:57:30.397235+00:00"
   }
  ]
 }
