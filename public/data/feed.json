@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-24T18:56:33.954703+00:00",
+ "generated": "2026-12-24T19:01:42.183645+00:00",
  "news": [
+  {
+   "id": "c22308",
+   "headline_nl": "Jack Draper past Australian Open af en start seizoen in Europa",
+   "summary_nl": "De Britse tennisser Jack Draper heeft bevestigd dat hij het Australian Open van volgende maand overslaat. Hij start zijn seizoen half januari of eind januari in Europa.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-24T19:01:42.183645+00:00",
+   "posted_at": "2026-12-24T18:45:33+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2136171438998479332"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/bbcsport/status/2136173698285707304"
+    }
+   ]
+  },
+  {
+   "id": "c22304",
+   "headline_nl": "Serious Request verbreekt eigen record: 18,6 miljoen euro voor Brandwonden Stichting",
+   "summary_nl": "Serious Request heeft volgens De Telegraaf 18,6 miljoen euro opgehaald voor de Nederlandse Brandwonden Stichting, een nieuw eigen record. Het bedrag kwam binnen na een enorme eindsprint op kerstavond.",
+   "rubriek": "Binnenland",
+   "score": 5.6,
+   "verified_at": "2026-12-24T19:01:42.183645+00:00",
+   "posted_at": "2026-12-24T18:36:28+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136169152922468479"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136173773174854088"
+    }
+   ]
+  },
   {
    "id": "c22288",
    "headline_nl": "Frankrijk sluit deal met Revolution Medicines voor sneller gebruik kankermiddel Rasonque",
@@ -269,6 +307,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2136128735266910378"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136174001231675665"
     }
    ]
   },
@@ -3342,52 +3384,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135555254879936563"
-    }
-   ]
-  },
-  {
-   "id": "c21104",
-   "headline_nl": "Olieprijzen wisselend; overschot aan aanbod dempt koersstijgingen in 2027",
-   "summary_nl": "De olieprijs beweegt wisselend en analisten verwachten dat een aanbodoverschot in 2027 de stijgingen beperkt. Het gaat om een marktbericht zonder directe politieke gebeurtenis.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-23T12:23:28.334150+00:00",
-   "posted_at": "2026-12-23T01:23:07+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/wsjmarkets/status/2135546710868767156"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2135711316840952243"
-    }
-   ]
-  },
-  {
-   "id": "c21080",
-   "headline_nl": "Bioscoopkaartverkoop VS en Canada passeert 10 miljard dollar, eerste keer sinds 2019",
-   "summary_nl": "De bioscoopkaartverkoop in de Verenigde Staten en Canada heeft de grens van 10 miljard dollar bereikt. Het is de eerste keer sinds 2019 dat dit lukt.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-23T00:22:59.912074+00:00",
-   "posted_at": "2026-12-23T00:09:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135528074825322836"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2135530096228495769"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135543549852782778"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135545537051103304"
     }
    ]
   }
