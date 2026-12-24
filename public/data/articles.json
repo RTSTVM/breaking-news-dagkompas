@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:43:42.543231+00:00",
+ "generated": "2026-12-24T21:48:54.578557+00:00",
  "articles": [
   {
    "id": "c22313",
@@ -632,6 +632,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T13:56:52.370029+00:00"
+  },
+  {
+   "id": "c22093",
+   "headline": "Russische aanvallen op Oekraïne doden 14; in Kyiv 2.100 flatgebouwen zonder verwarming",
+   "rubriek": "Buitenland",
+   "lead": "Bij Russische aanvallen op Oekraïne zijn het afgelopen etmaal 14 doden en 93 gewonden gevallen. Duizenden mensen zaten op kerstavond zonder stroom. In Kyiv hebben 2.100 flatgebouwen geen verwarming.",
+   "body": "De slachtoffers vielen bij een bredere Russische aanval op de Oekraïense energie-infrastructuur op 23 december. Daardoor viel de stroomvoorziening in meerdere regio's uit of raakte ze verstoord.\n\nIn Kyiv waren donderagavond 2.100 flatgebouwen zonder warmte. Het gaat om woningen op de linkeroever, onder meer in Berezniaky en Rusanivka, en om delen van de wijken Petsjersk, Holosiivsk en Solomjanka. De verwarming viel uit nadat de aanval meerdere kritieke infrastructuurobjecten beschadigde.\n\nDe stad zet in de getroffen wijken 'punten van weerbaarheid' op, waar bewoners terechtkunnen. Nutsbedrijven werken volgens de stadsmilitaire autoriteit van Kyiv dag en nacht aan herstel. Zij verwachten dat de warmtevoorziening over vijf tot zeven dagen weer op orde is.\n\nEnergiebedrijven rekenen erop dat de stroomvoorziening over drie tot vier dagen verbetert. Tot die tijd draaien onderstations op generatoren.\n\nIn ziekenhuizen zonder eigen verwarming zijn negen mobiele ketelhuizen aangesloten. Alle aangewezen steunpuntziekenhuizen zijn open en bieden medische zorg aan inwoners van de stad.",
+   "published_at": "2026-12-24T11:54:05+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2136067888469422186"
+    },
+    {
+     "name": "Rob Lee",
+     "url": "https://x.com/ralee85/status/2136215284667326784"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22093.webp",
+    "credit": "Rob Lee",
+    "credit_url": "https://www.pravda.com.ua/rus/news/2026/12/24/8069359/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-24T21:48:54.567163+00:00"
   },
   {
    "id": "c22095",
@@ -17404,34 +17432,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T11:15:46.746986+00:00"
-  },
-  {
-   "id": "c17774",
-   "headline": "Geslachtsaanduiding verdwijnt van Nederlands identiteitsbewijs",
-   "rubriek": "Binnenland",
-   "lead": "Op de Nederlandse identiteitskaart komt geen vermelding meer van man of vrouw te staan. Dat blijkt uit een Kamerbrief van staatssecretaris Van der Burg. Op het paspoort blijft de geslachtsaanduiding wel staan.",
-   "body": "De geslachtsaanduiding verdwijnt tussen 2030 en 2032 van het ID-bewijs. In die periode verschijnt een nieuw model van de identiteitskaart, waarop het geslacht niet meer wordt vermeld.\n\nOp het paspoort blijft het geslacht wel staan. Dat moet volgens Van der Burg vanwege internationale afspraken. Ook in het persoonsregister van de overheid, de BRP, blijft het geslacht geregistreerd.\n\nVan der Burg noemt de vermelding op de identiteitskaart overbodig. Uit onderzoek van het ministerie van Binnenlandse Zaken blijkt dat het geslacht niet nodig is om iemand goed te identificeren. Het plan past ook in het streven van dit kabinet om zo min mogelijk persoonsgegevens te verwerken, de zogeheten dataminimalisatie.\n\nHet is niet de eerste keer dat het schrappen van de vermelding op tafel ligt. Kabinet-Rutte III stelde het in 2020 al voor, en kabinet-Rutte IV deed dat in 2024 opnieuw. Het kwam er tot nu toe niet van.\n\nEerdere bewindspersonen noemden expliciet dat ze mensen tegemoet wilden komen die zich man noch vrouw voelen. Voor Van der Burg is dat niet de reden. Hij zegt wel dat het een mooie bijkomstigheid is. Organisaties die opkomen voor transgenders en queermensen pleiten al jaren voor het schrappen van de aanduiding.",
-   "published_at": "2026-12-17T10:16:59+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2133506736749150597"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133519553057395172"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17774.png",
-    "credit": "RTL Nieuws",
-    "credit_url": "https://x.com/RTLnieuws/status/2133506736749150597",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T11:15:55.028408+00:00"
   }
  ]
 }

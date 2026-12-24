@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:40:23.099862+00:00",
+ "generated": "2026-12-24T21:45:24.428545+00:00",
  "news": [
   {
    "id": "c22313",
@@ -496,6 +496,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2136097400561287200"
+    }
+   ]
+  },
+  {
+   "id": "c22093",
+   "headline_nl": "Russische aanvallen op Oekraïne doden 14; in Kyiv 2.100 flatgebouwen zonder verwarming",
+   "summary_nl": "Russische aanvallen op Oekraïne hebben volgens Zelensky minstens 14 doden en 93 gewonden gemaakt, en duizenden mensen zitten zonder stroom. In Kyiv waren er naar verluidt 2.100 flatgebouwen zonder verwarming.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-24T21:45:24.428545+00:00",
+   "posted_at": "2026-12-24T11:54:05+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2136067888469422186"
+    },
+    {
+     "name": "Rob Lee",
+     "url": "https://x.com/ralee85/status/2136215284667326784"
     }
    ]
   },
@@ -3357,29 +3376,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2135642836670271610"
-    }
-   ]
-  },
-  {
-   "id": "c21172",
-   "headline_nl": "Toyota mikt op wereldwijde productie van 10 miljoen auto's volgend jaar",
-   "summary_nl": "Toyota wil volgend jaar wereldwijd 10 miljoen voertuigen produceren, mede door de groeiende vraag naar hybride en elektrische auto's. In Noord-Amerika en China neemt de populariteit van benzineauto's af.",
-   "rubriek": "Economie",
-   "score": 4.5,
-   "verified_at": "2026-12-23T05:52:49.957852+00:00",
-   "posted_at": "2026-12-23T04:45:06+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135597541911613555"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2135613903916728718"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2135613958744879326"
     }
    ]
   }
