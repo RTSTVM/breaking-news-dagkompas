@@ -1,6 +1,62 @@
 {
- "generated": "2026-12-24T06:14:22.473063+00:00",
+ "generated": "2026-12-24T06:19:46.446976+00:00",
  "articles": [
+  {
+   "id": "c21907",
+   "headline": "Jake Paul en Cédric Doumbé gaan elkaar tijdens laatste staredown te lijf",
+   "rubriek": "Sport",
+   "lead": "Jake Paul en Cédric Doumbé zijn tijdens de laatste staredown fysiek op elkaar afgegaan. De spanning loopt op voor hun boksgevecht.",
+   "body": "De twee vechters kwamen tijdens de laatste confrontatie voor hun duel dicht bij elkaar. Daarbij ging het mis: Paul en Doumbé gingen elkaar te lijf.\n\nDe staredown is het laatste moment waarop beide vechters elkaar publiek in de ogen kijken voordat ze de ring in stappen. Het incident voedt de spanning rond het boksgevecht tussen de influencer en de Franse vechter.",
+   "published_at": "2026-12-24T05:58:32+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2135978412288143739"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135981568346738813"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/9944239/pexels-photo-9944239.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "KoolShooters",
+    "credit_url": "https://www.pexels.com/@koolshooters",
+    "pexels_id": 9944239,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-24T06:19:31.309126+00:00"
+  },
+  {
+   "id": "c21896",
+   "headline": "Tiener (17) reist 150 kilometer mee op koppeling van hogesnelheidstrein",
+   "rubriek": "Binnenland",
+   "lead": "Een 17-jarige Duitse tiener is ruim 150 kilometer meegereisd op de koppeling tussen twee treinstellen van een hogesnelheidstrein. Spoorwegpersoneel zag hem in Hannover uitstappen.",
+   "body": "Het personeel op het station van Hannover merkte de jongen op toen hij van de trein stapte, meldt de Duitse politie. Hij had het hele traject op de koppeling tussen twee treinstellen gezeten. Op dat stuk haalt de trein snelheden tot 200 kilometer per uur.\n\nDe tiener sloeg op de vlucht toen het personeel hem betrapte. De politie hield hem kort daarna aan. Bij zijn fouillering vonden agenten een actiecamera, een zakmes en een skibril. Die bril diende volgens de politie om zijn ogen tegen de wind te beschermen.\n\nDe politie verdenkt de jongen van het gebruikmaken van een dienst zonder te betalen. Ook verdenkt ze hem van het overtreden van de wapenwet. Agenten belden zijn ouders, waarna zijn vader hem drie uur later ophaalde bij het politiebureau. Waarom de tiener illegaal meeliftte, heeft hij niet verklaard.\n\nDe politie waarschuwt nadrukkelijk voor treinsurfen. Meerijden aan de buitenkant van een trein is volgens haar \"niet alleen verboden, maar ook levensgevaarlijk\". Een val van de trein, die in korte tijd hoge snelheden bereikt, kan dodelijk zijn. Dat geldt ook voor contact met de bovenleiding.",
+   "published_at": "2026-12-24T05:38:19+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135973324517736832"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2135982272910086341"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21896.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/buitenland/6420872/duitse-tiener-rijdt-150-kilometer-op-koppeling-van-hogesnelheidstrein-mee.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-24T06:19:46.439068+00:00"
+  },
   {
    "id": "c21883",
    "headline": "Singapore klaagt cloudbedrijf Megaspeed maandag aan voor witwassen",
@@ -17422,62 +17478,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T22:57:56.637554+00:00"
-  },
-  {
-   "id": "c17369",
-   "headline": "SEC: uitlenen van crypto via smartcontracts geen effectenaanbod onder voorwaarden",
-   "rubriek": "Economie",
-   "lead": "De Amerikaanse toezichthouder SEC laat weten dat het uitlenen van crypto via smartcontracts onder voorwaarden geen aanbod of verkoop van effecten is. Dan mag niemand de rendementen materieel kunnen beïnvloeden.",
-   "body": "Het standpunt komt van de Division of Corporation Finance van de SEC. Volgens de ambtenaren van die afdeling gaat het om permissionless uitleenpools, waarin crypto-activa worden uitgeleend die zelf geen effecten zijn. Voor zulke activiteiten is dan geen registratie als effectenaanbod nodig.\n\nDe voorwaarde is dat de smartcontracts onveranderlijk zijn, of dat niemand de bevoegdheid heeft om in te grijpen op een manier die de opbrengst voor uitleners materieel raakt. Het gaat dan bijvoorbeeld om het aanpassen van de rentepercentages, het wijzigen van de activa die mogen worden uitgeleend of als onderpand dienen, en het veranderen van de loan-to-value-verhoudingen.\n\nTechnische upgrades, het herstellen van bugs en wijzigingen aan oracles hebben in het algemeen geen materieel effect op de rendementen. Die ingrepen zijn dus op zichzelf geen reden om de pool als effectenaanbod te zien.\n\nDe kernvraag is volgens de SEC-medewerkers waar het rendement vandaan komt: uit vooraf geprogrammeerde smartcontracts, of uit de inspanningen van anderen die de pool beheren.\n\nPools waarbij partijen ruimere beheerrechten hebben, gelden niet automatisch als investeringscontract. Dat een partij de opbrengst kan beïnvloeden, maakt de constructie dus niet vanzelf een effect. Zulke gevallen beoordeelt de SEC per geval aan de hand van de Howey-test.",
-   "published_at": "2026-12-16T22:02:20+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2133321855872458956"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/EleanorTerrett/status/2133325918860894589"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17369.jpg",
-    "credit": "Wu Blockchain (Colin Wu)",
-    "credit_url": "https://x.com/WuBlockchain/status/2133321855872458956",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T22:27:00.925597+00:00"
-  },
-  {
-   "id": "c17366",
-   "headline": "Zelensky zoekt steun van Europese bondgenoten in Brussel na uitsluiting van G20",
-   "rubriek": "Buitenland",
-   "lead": "President Zelensky is woensdagavond in Brussel aangekomen voor overleg met Europese leiders. Hij was niet uitgenodigd voor de G20-top in Miami, waar Rusland wel aan tafel zat.",
-   "body": "Zelensky blijft twee dagen in Brussel. Woensdagavond praat hij met de EU-leiders tijdens de Europese Raad. Donderdagochtend volgt overleg met Raadsvoorzitter António Costa en Commissievoorzitter Ursula von der Leyen. Later op donderdag bezoekt hij het hoofdkwartier van de NAVO. \"Het is symbolisch dat deze gesprekken direct na de G20-top plaatsvinden\", schreef hij na aankomst. Volgens hem draait het om coördinatie, gezamenlijke besluiten en blijvende steun voor Oekraïne.\n\nOp de G20-top zat Oekraïne er niet bij. Poetin sprak de wereldleiders toe via een videoverbinding en stuurde zijn minister van Buitenlandse Zaken naar Miami. Europese leiders hielden hem daar de oorlog voor. President Trump zei na afloop dat Poetin volgens hem een vredesakkoord wil en Zelensky niet. Eerder zei Trump dat hij er \"nooit aan gedacht\" had Zelensky uit te nodigen, omdat Oekraïne geen G20-land is.\n\nVoor Brussel reisde Zelensky naar Parijs. President Macron wees Trumps uitspraak daar publiekelijk af als \"onjuist en ongepast\". \"Als er één land is dat vrede wil, dan is het Oekraïne\", zei Macron. Hij voegde toe dat Oekraïne, net als de Europeanen, een rechtvaardige en duurzame vrede wil, geen vrede die neerkomt op capitulatie.\n\nOp de agenda staan twee zaken die Kyiv voor het einde van het jaar rond wilde hebben: extra Europese financiering en het openen van de laatste twee clusters in de toetredingsonderhandelingen. De gesprekken over nog eens 45 miljard euro zijn uitgesteld tot januari. De top is verkleind, nadat de Spaanse demissionair premier Pedro Sánchez had gezegd dat zijn regering zich niet kan vastleggen op een akkoord over de volgende zevenjarige EU-begroting. Meerdere lidstaten hadden de extra steun daaraan gekoppeld. De EU-ambassadeur in Oekraïne, Katarína Mathernová, zegt dat het land zonder Europese financiële steun niet door kan.\n\nHongarije en Slowakije blokkeerden dinsdag het openen van de clusters over het groene beleid en de landbouw. Vooral landbouw ligt gevoelig, ook nu Frankrijk, Polen en Tsjechië hun bezwaren hebben ingetrokken. Een akkoord op technisch niveau op donderdag of vrijdag kan de weg vrijmaken voor een formele opening tijdens een intergouvernementele conferentie begin volgende week.\n\nOok het tekort aan luchtverdediging speelt mee. Zelensky schreef maandag op X dat de levering van onderscheppingsraketten weer wordt vertraagd, nu niet alleen voor Patriots maar ook voor NASAMS. In Parijs overlegden hij en Macron met de Anti-Ballistic Missile Coalition, een initiatief van dertien landen dat in juli begon. De coalitie steunt de ontwikkeling van het Oekraïense systeem Freyja, dat Europa minder afhankelijk moet maken van Amerikaanse Patriots. De ontwikkelaars willen het systeem eind 2027 operationeel hebben.\n\nVolgens Macron kan Rusland ongeveer 200 raketten per maand maken, waarvan 110 ballistische. Lockheed Martin leverde in 2025 620 PAC-3 Patriot-raketten en breidt de jaarcapaciteit uit naar 650, zo'n 54 per maand. Die productie moet ook de Amerikaanse strijdkrachten en andere klanten bedienen.",
-   "published_at": "2026-12-16T22:00:38+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133321430007779643"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2133323762397233466"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17366.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/12/16/excluded-from-g20-zelenskyy-turns-to-european-allies-in-brussels",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-16T22:21:47.943478+00:00"
   }
  ]
 }
