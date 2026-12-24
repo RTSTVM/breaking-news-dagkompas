@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:41:17.313492+00:00",
+ "generated": "2026-12-24T20:46:34.711678+00:00",
  "articles": [
   {
    "id": "c22313",
@@ -856,6 +856,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T11:02:25.075643+00:00"
+  },
+  {
+   "id": "c22006",
+   "headline": "Singapore: mogelijke AI-hack treft zorggroep, gegevens van 1,1 miljoen inwoners blootgesteld",
+   "rubriek": "Tech",
+   "lead": "Bij zorggroep NHG Health in Singapore zijn mogelijk de gegevens van ongeveer 1,1 miljoen mensen bekeken door hackers. Gezondheidsminister Ong Ye Kung vermoedt dat de aanvallers AI-tools gebruikten.",
+   "body": "Namen, contactgegevens, identiteitskaartnummers, leeftijden en administratieve codes voor chronische ziekten kunnen zonder toestemming zijn ingezien. Dat melden NHG Health en Synapxe, de IT-leverancier van de Singaporese publieke zorg, in een gezamenlijke verklaring van donderdag. Medische dossiers en financiële gegevens zijn volgens beide organisaties niet blootgesteld.\n\nDe inbreuk werd op 22 december ontdekt tijdens een controle op cyberdreigingen. Het IT-team zag ongebruikelijke toegang en dook in oude logbestanden. Daaruit bleek dat de aanvallers in augustus en september 2026 drie keer in het klantrelatiesysteem van NHG Health zaten. Ze kwamen binnen via een applicatie voor feedbackenquêtes, waarmee de zorggroep contact houdt met patiënten en inwoners.\n\nVolgens het onderzoek ging het om een zwakke plek in de applicatie, in combinatie met misbruik van een sessiesleutel. Daardoor was de activiteit van de aanvallers moeilijk te onderscheiden van normaal gebruik. Het getroffen systeem draait in een externe cloudomgeving, losgekoppeld van de systemen met medische dossiers en financiële gegevens.\n\nOng schreef op Facebook dat onderzoekers geen aanwijzingen vonden dat gegevens zijn aangepast of buitgemaakt. Er is ook geen losgeld geëist. Volgens hem wijst dat op een opportunistische aanval waarbij AI-tools zijn gebruikt om kwetsbaarheden uit te buiten. De minister bood excuses aan. Welke AI-tools zijn ingezet, hebben de autoriteiten niet gemeld.\n\nBij de applicatie zijn meerdere leveranciers betrokken: NTT, Avanade, Microsoft, Sitecore en Vercel. Ong zei niet in wiens software de vermoedelijke kwetsbaarheid zat. Sinds een beveiligingsupdate in oktober zijn er geen nieuwe inbraken vastgesteld.\n\nDe minister waarschuwde dat AI-aanvallen zorg- en overheidssystemen kwetsbaarder maken. Volgens hem kan een digitale verdedigingslinie waar veel partijen maandenlang aan bouwden, worden doorbroken door een enkele aanvaller met een krachtige, breed beschikbare AI-tool. Het ministerie van Volksgezondheid verhoogt daarom de frequentie van beveiligingsupdates en gaat zelf AI inzetten voor penetratietests.\n\nHet datalek is gemeld bij het Cyber Security Agency, de gegevensbeschermingsautoriteit PDPC en de politie. NHG Health waarschuwt patiënten alert te zijn op mogelijke identiteitsfraude en phishing.",
+   "published_at": "2026-12-24T09:31:06+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2136031903509889099"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2136199228405830131"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22006.jpg",
+    "credit": "BleepingComputer",
+    "credit_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-24T20:46:34.699321+00:00"
   },
   {
    "id": "c22001",
@@ -17404,38 +17432,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T13:42:22.122437+00:00"
-  },
-  {
-   "id": "c17745",
-   "headline": "Dune: Part Three haalt ruim 17 miljoen dollar in Amerikaanse previews",
-   "rubriek": "Cultuur en leven",
-   "lead": "Dune: Part Three haalt volgens ingewijden donderdag meer dan 17 miljoen dollar op in Amerikaanse previews. Dat is 42 procent meer dan het vorige deel. De film draait vanaf vrijdag officieel in de bioscoop, tegelijk met Avengers: Doomsday.",
-   "body": "Warner Bros. en Legendary begonnen de previews al op maandag en lieten ze de hele week doorlopen. De studio wil dat de film zijn eigen beste reclame is. Maandagavond draaide de film in 34 Imax 70mm-zalen. Dinsdag volgden 1.200 Imax- en premium-large-formatlocaties, goed voor naar schatting 7 miljoen dollar. Woensdag waren er 950 locaties en ongeveer 3 miljoen dollar. Donderdag gingen de voorstellingen om 2 uur 's middags van start in 3.200 bioscopen.\n\nDune: Part Two haalde twee jaar geleden 12 miljoen dollar op in previews en opende uiteindelijk met 82,5 miljoen dollar. Oppenheimer deed 10,5 miljoen dollar in previews en 82,4 miljoen dollar in het openingsweekend. The Odyssey kwam uit op 17,6 miljoen dollar en Guardians of the Galaxy: Vol. 3 op 17,5 miljoen. Die films openden met respectievelijk 123,5 en 118,4 miljoen dollar.\n\nDe verwachting voor het openingsweekend van Dune: Part Three ligt op 90 miljoen dollar in de Verenigde Staten. Dat zou een record voor de reeks zijn. Wereldwijd verwachten analisten bijna 200 miljoen dollar aan kaartverkoop in de eerste dagen. Buiten Noord-Amerika stond de voorverkoop dinsdagavond op 56 miljoen dollar, tegenover 66,5 miljoen dollar in Noord-Amerika zelf. De film draait in 79 landen en China volgt op 31 december.\n\nCritici waarderen de film beter dan Doomsday: 78 procent positieve recensies tegenover 44 procent. Het eerste Dune-deel staat op 83 procent, Part Two op 92 procent.\n\nDe twee films zorgen voor wat 'Dunesday' is gaan heten. Warner Bros. had de datum als eerste geclaimd. Disney kondigde ongeveer een jaar later aan dat Avengers: Doomsday op 18 december 2026 zou verschijnen. Regisseur Denis Villeneuve zei tegen Time 'diep teleurgesteld' te zijn over die keuze. Verplaatsen was volgens hem onmogelijk door afspraken met Imax. Dune heeft drie weken exclusiviteit bij het grootbeeldformaat, waardoor Doomsday daar niet te zien is. Imax 70mm-tickets voor Dune waren al in april uitverkocht in Londen en Noord-Amerika.\n\nVoor Avengers: Doomsday wordt een Amerikaanse opening van meer dan 300 miljoen dollar verwacht. Wereldwijd zou de film boven 1 miljard dollar kunnen uitkomen. Alleen al bij AMC werd voor beide films samen meer dan 100 miljoen dollar aan voorverkoop gemeld. Analist Shawn Robbins van Fandango sluit niet uit dat het 'het grootste bioscoopweekend ooit' wordt.",
-   "published_at": "2026-12-17T09:46:55+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133499172955557981"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/DEADLINE/status/2133519740022771928"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/CNBC/status/2133553877358199091"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17745.jpg",
-    "credit": "Deadline",
-    "credit_url": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T13:36:48.685722+00:00"
   }
  ]
 }

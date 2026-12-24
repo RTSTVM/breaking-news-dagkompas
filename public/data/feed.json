@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:38:59.180620+00:00",
+ "generated": "2026-12-24T20:44:08.981551+00:00",
  "news": [
   {
    "id": "c22313",
@@ -668,6 +668,25 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/politicoeurope/status/2136090875679707220"
+    }
+   ]
+  },
+  {
+   "id": "c22006",
+   "headline_nl": "Singapore: mogelijke AI-hack treft zorggroep, gegevens van 1,1 miljoen inwoners blootgesteld",
+   "summary_nl": "Een zorggroep in Singapore is mogelijk getroffen door een AI-gestuurde hack, waarbij de gegevens van ruim 1,1 miljoen inwoners zijn blootgesteld. De omvang en oorzaak van de datalek worden nog onderzocht.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-24T20:44:08.981551+00:00",
+   "posted_at": "2026-12-24T09:31:06+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2136031903509889099"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2136199228405830131"
     }
    ]
   },
@@ -3369,33 +3388,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2135662458559742347"
-    }
-   ]
-  },
-  {
-   "id": "c21145",
-   "headline_nl": "Peru: dodental door modderstromen loopt verder op, reddingswerk gaat door",
-   "summary_nl": "Het dodental door de modderstromen in Peru is opnieuw gestegen en blijft oplopen. Reddingswerkers zoeken nog naar vermisten, terwijl El Niño de situatie verergert.",
-   "rubriek": "Buitenland",
-   "score": 5.4,
-   "verified_at": "2026-12-23T12:02:22.770765+00:00",
-   "posted_at": "2026-12-23T03:41:03+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135581426309599288"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2135707151137972259"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135792048582033585"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135830093939269718"
     }
    ]
   }
