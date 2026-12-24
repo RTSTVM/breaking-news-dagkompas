@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:12:08.918147+00:00",
+ "generated": "2026-12-24T14:17:12.852149+00:00",
  "news": [
   {
    "id": "c22118",
@@ -36,6 +36,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2136082060515115301"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2136102372103311366"
     }
    ]
   },
@@ -90,6 +94,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2136097400561287200"
+    }
+   ]
+  },
+  {
+   "id": "c22095",
+   "headline_nl": "Rechter keert op eerdere uitspraak: dwangsom tegen IND blijft geoorloofd",
+   "summary_nl": "Een rechter gaat terug op eerdere uitspraak en oordeelt nu dat het afschaffen van de dwangsom tegen de IND toch geoorloofd is. Eerder was geoordeeld dat dwangsommen mogen worden afgeschaft.",
+   "rubriek": "Binnenland",
+   "score": 5.55,
+   "verified_at": "2026-12-24T14:17:12.852149+00:00",
+   "posted_at": "2026-12-24T11:53:08+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136067649415049345"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2136101882317717747"
     }
    ]
   },
@@ -3373,29 +3396,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/thr/status/2135495902617817236"
-    }
-   ]
-  },
-  {
-   "id": "c20978",
-   "headline_nl": "Trump benoemt Jarrod Agen tot communicatiedirecteur van het Witte Huis",
-   "summary_nl": "President Trump heeft Jarrod Agen aangesteld als communicatiedirecteur van het Witte Huis. Het is een personele wijziging binnen de Amerikaanse regering.",
-   "rubriek": "Buitenland",
-   "score": 5.35,
-   "verified_at": "2026-12-22T20:45:22.594178+00:00",
-   "posted_at": "2026-12-22T20:10:00+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135467912949563750"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135475671858380807"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135477494736212268"
     }
    ]
   }

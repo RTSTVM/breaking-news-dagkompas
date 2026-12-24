@@ -145,6 +145,29 @@
      "posted_at": "2026-12-24T13:51:21+00:00"
     }
    ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c22095",
+   "headline_nl": "Rechter keert op eerdere uitspraak: dwangsom tegen IND blijft geoorloofd",
+   "summary_nl": "Een rechter gaat terug op eerdere uitspraak en oordeelt nu dat het afschaffen van de dwangsom tegen de IND toch geoorloofd is. Eerder was geoordeeld dat dwangsommen mogen worden afgeschaft.",
+   "rubriek": "Binnenland",
+   "score": 5.55,
+   "chosen_at": "2026-12-24T14:17:12.852149+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136067649415049345",
+     "posted_at": "2026-12-24T11:53:08+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2136101882317717747",
+     "posted_at": "2026-12-24T14:09:10+00:00"
+    }
+   ]
   }
  ]
 }
