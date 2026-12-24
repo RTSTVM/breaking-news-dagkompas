@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-24T12:02:27.242025+00:00",
+ "generated": "2026-12-24T12:07:47.197608+00:00",
  "news": [
+  {
+   "id": "c22103",
+   "headline_nl": "Richarlison vertrekt bij Tottenham naar Trabzonspor voor 10 miljoen euro",
+   "summary_nl": "Tottenham en Trabzonspor hebben overeenstemming bereikt over een permanente overgang van Richarlison. De Braziliaan wordt voor naar verwachting 10 miljoen euro plus 2 miljoen euro aan bonussen overgenomen, en gaat officieel per 1 januari spelen voor de Turkse club.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-24T12:07:47.197608+00:00",
+   "posted_at": "2026-12-24T12:03:52+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2136070509091815463"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2136070350085459990"
+    }
+   ]
+  },
   {
    "id": "c22091",
    "headline_nl": "Anthony Barry wordt niet de nieuwe trainer van Ipswich Town",
@@ -158,6 +177,25 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/skysportsnews/status/2136045581805998333"
+    }
+   ]
+  },
+  {
+   "id": "c21983",
+   "headline_nl": "Oud-UFC-vechter Dustin Poirier kampt met blijvende hersenschade",
+   "summary_nl": "Dustin Poirier zegt 17 maanden na zijn afscheid van de MMA te lijden aan permanente hersenschade. Hij herleidt de klachten tot UFC 211 in mei.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-24T12:07:47.197608+00:00",
+   "posted_at": "2026-12-24T08:45:51+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://x.com/bbcsport/status/2136020519040508311"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136070707805065310"
     }
    ]
   },
@@ -3350,52 +3388,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2135525112095154454"
-    }
-   ]
-  },
-  {
-   "id": "c20896",
-   "headline_nl": "S&P verlaagt kredietwaardering Nvidia na schandalen rond topman Huang",
-   "summary_nl": "Kredietbeoordelaar S&P Global Ratings heeft de kredietwaardering van Nvidia met één stap verlaagd. De neerwaartse bijstelling volgt op berichten over ontrouw van CEO Jensen Huang en een vermeend falen om chipsmokkel tegen te gaan.",
-   "rubriek": "Economie",
-   "score": 4.9,
-   "verified_at": "2026-12-22T19:26:37.889947+00:00",
-   "posted_at": "2026-12-22T17:39:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135429926325039218"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135455983782506778"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135456783376240834"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135495668265373890"
-    }
-   ]
-  },
-  {
-   "id": "c20843",
-   "headline_nl": "ABN AMRO gaat bankdiensten aan Internationaal Strafhof afbouwen",
-   "summary_nl": "ABN AMRO stopt geleidelijk met het leveren van bankdiensten aan het Internationaal Strafhof in Den Haag. Het bericht komt van NU.nl.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-22T17:21:08.265158+00:00",
-   "posted_at": "2026-12-22T16:38:20+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135414645582098504"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135423795192311921"
     }
    ]
   }
