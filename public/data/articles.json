@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:48:57.054874+00:00",
+ "generated": "2026-12-24T15:54:06.089617+00:00",
  "articles": [
   {
    "id": "c22199",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T15:13:17.397765+00:00"
+  },
+  {
+   "id": "c22187",
+   "headline": "Shin Bet: Iran stookt via verborgen acties onrust rond anti-regeringsrellen in Israël",
+   "rubriek": "Buitenland",
+   "lead": "De Israëlische veiligheidsdienst Shin Bet waarschuwt dat Iran in het geheim probeert geweld aan te wakkeren rond de anti-regeringsrellen van de afgelopen dagen. Ook zou Iran de maatschappelijke polarisatie vergroten.",
+   "body": "Volgens de Shin Bet werkt Iran heimelijk aan het aanzetten tot geweld. Het doel is volgens de dienst om de 'sociale polarisatie' in Israël te vergroten. Dat gebeurt rond de onrust van de afgelopen dagen tegen de regering.\n\nDe waarschuwing is gebaseerd op recent onderzoek van de Shin Bet zelf. Daarnaast wijzen meldingen van burgers in dezelfde richting.\n\nTegelijk staan er nieuwe protesten gepland. Rechtse demonstranten richten zich daarbij tegen de regering. Er bestaan zorgen dat de acties gepaard gaan met geweld.",
+   "published_at": "2026-12-24T14:53:21+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2136113002503971210"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136126021497704672"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/40166052/pexels-photo-40166052.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Rô Acunha",
+    "credit_url": "https://www.pexels.com/@roacunha",
+    "pexels_id": 40166052,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-24T15:54:06.076895+00:00"
   },
   {
    "id": "c22182",
@@ -17424,38 +17452,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T09:11:01.541727+00:00"
-  },
-  {
-   "id": "c17596",
-   "headline": "Bank of England houdt rente ongewijzigd op 4 procent",
-   "rubriek": "Economie",
-   "lead": "De Bank of England laat de rente ongewijzigd op 4 procent. De centrale bank wacht op duidelijker bewijs over hoe groot de inflatiedruk op de Britse economie is.",
-   "body": "De Britse centrale bank besloot vandaag de beleidsrente niet aan te passen. Die blijft op 4 procent staan. Volgens de bank is er meer zicht nodig op de mate waarin inflatie de Britse economie raakt.\n\nVoor de bekendmaking was het geen uitgemaakte zaak. Het ging om de vraag of de rente voor het eerst in ruim een jaar boven de 4 procent zou uitkomen. De stemming binnen de bank stond op het scherpst van de snede.\n\nIn de dagen voor het besluit kwam bovendien een reeks economische cijfers binnen die zwakker uitviel dan verwacht.",
-   "published_at": "2026-12-17T06:09:01+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133444334557024635"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133534019136495929"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17596.jpg",
-    "credit": "Financial Times",
-    "credit_url": "https://x.com/FT/status/2133534019136495929",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_5_122654.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_5_122654.jpg",
-    "duration_s": 26
-   },
-   "version": 2,
-   "written_at": "2026-12-17T12:17:39.894034+00:00"
   }
  ]
 }
