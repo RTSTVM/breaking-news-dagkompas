@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:49:36.338189+00:00",
+ "generated": "2026-12-24T01:54:42.493349+00:00",
  "news": [
   {
    "id": "c21804",
@@ -17,6 +17,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135912119036006894"
+    }
+   ]
+  },
+  {
+   "id": "c21791",
+   "headline_nl": "Altman wil nieuwe federale instantie voor de krachtigste AI-modellen",
+   "summary_nl": "Altman zegt dat de meest geavanceerde AI-modellen op sommige punten al slimmer zijn dan mensen. Hij pleit voor een nieuwe federale instantie die toezicht houdt op de handvol systemen die catastrofale schade kunnen veroorzaken.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-24T01:54:42.493349+00:00",
+   "posted_at": "2026-12-23T22:23:06+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/techcrunch/status/2135863796635738370"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2135914943731925476"
     }
    ]
   },
@@ -3417,25 +3436,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135464017791529407"
-    }
-   ]
-  },
-  {
-   "id": "c20609",
-   "headline_nl": "Belgrado-burgemeester Šapić aangehouden in onderzoek",
-   "summary_nl": "De Servische autoriteiten hebben burgemeester Šapić van Belgrado aangehouden, een dag nadat oud-premier Vučević werd opgepakt op verdenking van beïnvloeding, misbruik van ambt, witwassen en belastingontduiking. Het verloop van het onderzoek en een eventueel verhoor zijn nog niet bekend.",
-   "rubriek": "Buitenland",
-   "score": 6.2,
-   "verified_at": "2026-12-22T14:31:27.015365+00:00",
-   "posted_at": "2026-12-22T12:21:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135349900749541725"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135381839552589863"
     }
    ]
   }

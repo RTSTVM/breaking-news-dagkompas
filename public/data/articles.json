@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:53:34.452892+00:00",
+ "generated": "2026-12-24T01:58:48.700790+00:00",
  "articles": [
   {
    "id": "c21804",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T01:48:29.809765+00:00"
+  },
+  {
+   "id": "c21791",
+   "headline": "Altman wil nieuwe federale instantie voor de krachtigste AI-modellen",
+   "rubriek": "Tech",
+   "lead": "OpenAI-topman Sam Altman wil dat de Amerikaanse overheid een nieuwe federale instantie opricht voor AI-toezicht. Volgens hem zijn de krachtigste modellen op sommige punten al slimmer dan mensen.",
+   "body": "Altman deed zijn oproep in een bericht op X. \"Dit is een urgent moment voor AI\", schreef hij. Modellen zijn volgens hem op belangrijke punten slimmer dan mensen. Dat noemt hij een kwalitatieve verschuiving die de aandacht van de federale overheid vraagt.\n\nDe nieuwe instantie moet het publiek beschermen tegen schade door AI. Tegelijk moet ze ervoor zorgen dat mensen profiteren van de technologie. Altman wil dat het toezicht zich beperkt tot de meest geavanceerde AI-labs. Het gaat hem alleen om systemen die redelijkerwijs catastrofale schade kunnen veroorzaken.\n\nDie systemen zouden zich moeten houden aan gezamenlijke grenzen aan hun capaciteiten. Willen ze daar voorbij gaan, dan moeten ze voldoen aan eisen voor een veiligheidsdossier, schrijft Altman.\n\nOp termijn moet de instantie volgens hem ook grenzen stellen aan hoe slim AI mag zijn in vergelijking met mensen. Zo blijven mensen de baas over de toekomst. Die grenzen kunnen oplopen naarmate de capaciteiten van mensen toenemen, aldus Altman.\n\nAltman en andere leiders uit de sector, onder wie Anthropic-topman Dario Amodei en Elon Musk van SpaceXAI, vinden het nodig om het tempo van de AI-ontwikkeling te vertragen. In zijn essay over het tempo aan de absolute voorhoede stelt Amodei dat dit afstemming vraagt tussen de toonaangevende labs en regeringen wereldwijd.\n\nAndere AI-leiders hebben nog niet gereageerd op het voorstel van Altman.",
+   "published_at": "2026-12-23T22:23:06+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/techcrunch/status/2135863796635738370"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2135914943731925476"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21791.webp",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-24T01:58:48.687563+00:00"
   },
   {
    "id": "c21779",
@@ -17446,34 +17474,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-16T22:16:24.046174+00:00"
-  },
-  {
-   "id": "c17330",
-   "headline": "Amerikaanse staatsobligaties dalen door tegenstrijdige signalen over de economie",
-   "rubriek": "Economie",
-   "lead": "Amerikaanse staatsobligaties zijn overwegend gedaald. Vooral de langere looptijden bleven achter, waardoor de rentecurve verder steiler werd. Beleggers wegen tegenstrijdige signalen over de economie.",
-   "body": "Beleggers in Amerikaanse staatsobligaties zagen de koersen overwegend dalen. De langere looptijden deden het slechter dan de kortere. Daardoor werd het verschil tussen korte en lange rente groter: de rentecurve bleef steiler worden.\n\nDe daling komt doordat beleggers moeite hebben de economie te lezen. De signalen spreken elkaar tegen, en dat maakt het lastig een koers te bepalen.\n\nDe Amerikaanse rentes stegen ook later, richting de Europese handelsdag. Europa richt de aandacht daar op de Duitse financieringsplannen en op de vergaderingen van de Bank of England en de Europese Centrale Bank.",
-   "published_at": "2026-12-16T21:05:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133307437264343292"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/WSJmarkets/status/2133460865500237970"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/38412413/pexels-photo-38412413.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Rafael Minguet Delgado",
-    "credit_url": "https://www.pexels.com/@thales13",
-    "pexels_id": 38412413,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T07:42:36.268054+00:00"
   }
  ]
 }
