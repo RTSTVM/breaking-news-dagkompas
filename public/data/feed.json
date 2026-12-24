@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-24T01:39:20.825275+00:00",
+ "generated": "2026-12-24T01:44:25.801587+00:00",
  "news": [
+  {
+   "id": "c21804",
+   "headline_nl": "SK Hynix investeert 13,4 biljoen won in fonds voor AI en halfgeleiders",
+   "summary_nl": "De Zuid-Koreaanse chipmaker SK Hynix wil 13,4 biljoen won (ongeveer 10 miljard dollar) steken in een nieuw investeringsfonds. Het fonds richt zich op kunstmatige intelligentie en halfgeleiders, met als doel te profiteren van de langetermijngroei van de sector.",
+   "rubriek": "Economie",
+   "score": 4.95,
+   "verified_at": "2026-12-24T01:44:25.801587+00:00",
+   "posted_at": "2026-12-23T23:06:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135874608909652302"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2135912119036006894"
+    }
+   ]
+  },
   {
    "id": "c21779",
    "headline_nl": "Regisseurs Avengers: Doomsday wijzen kritiek af: 'Dit zijn kinderfilms'",
@@ -3417,25 +3436,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135381839552589863"
-    }
-   ]
-  },
-  {
-   "id": "c20607",
-   "headline_nl": "Vroege start pollenseizoen dreigt miljoen Nederlanders hooikoorts te bezorgen",
-   "summary_nl": "Het pollenseizoen begint dit jaar al vroeg, waardoor miljoenen Nederlanders nu al last kunnen krijgen van hooikoorts. Ook het kerstdiner kan volgens experts een trigger zijn.",
-   "rubriek": "Binnenland",
-   "score": 4.55,
-   "verified_at": "2026-12-22T17:31:48.087987+00:00",
-   "posted_at": "2026-12-22T12:15:31+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135348507267432883"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135426963053691033"
     }
    ]
   }
