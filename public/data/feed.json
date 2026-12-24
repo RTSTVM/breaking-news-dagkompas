@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:04:57.403611+00:00",
+ "generated": "2026-12-24T18:10:11.395411+00:00",
  "news": [
   {
    "id": "c22247",
@@ -97,6 +97,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2136156223049261107"
+    }
+   ]
+  },
+  {
+   "id": "c22204",
+   "headline_nl": "Charter Communications daagt Lakers voor rechter over tv-zender",
+   "summary_nl": "Charter Communications stapt naar de rechter in een conflict met de Los Angeles Lakers over de tv-zender SportsNet. Het gaat om het bereik van de zender op het kabelnetwerk.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-24T18:10:11.395411+00:00",
+   "posted_at": "2026-12-24T14:59:41+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2136114594389336393"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2136121392068534484"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136160744634810436"
     }
    ]
   },
@@ -2277,8 +2300,8 @@
   },
   {
    "id": "c21437",
-   "headline_nl": "VS-wetgevers willen China strenger afsnijden van geavanceerde chips; Peking dreigt",
-   "summary_nl": "Amerikaanse wetgevers willen de toegang van China tot geavanceerde chips verder beperken. Peking heeft aangekondigd hierop te reageren met tegenmaatregelen.",
+   "headline_nl": "Trump zal exportcontrolewet voor AI-chips niet met veto blokkeren; ondertekening komt eraan",
+   "summary_nl": "Trump heeft tegen NBC gezegd dat hij het wetsvoorstel over exportcontrole niet zal vetoën, ondanks eerdere bezwaren. Volgens Bloomberg zal hij het wetsvoorstel, dat China's toegang tot AI-chips beperkt, binnenkort ondertekenen.",
    "rubriek": "Economie",
    "score": 5.9,
    "verified_at": "2026-12-23T15:53:20.997041+00:00",
@@ -3365,33 +3388,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2135559326857101588"
-    }
-   ]
-  },
-  {
-   "id": "c21055",
-   "headline_nl": "Aandelenfutures iets hoger voor publicatie Fed-inflatiemaat",
-   "summary_nl": "Beleggers wachten op de release van de door de Fed gehanteerde inflatiemaat, die de koers van aandelen kan beïnvloeden. CNBC volgt de ontwikkelingen in een liveblog.",
-   "rubriek": "Economie",
-   "score": 5.6,
-   "verified_at": "2026-12-23T09:40:58.016996+00:00",
-   "posted_at": "2026-12-22T23:05:46+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135512148189024613"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/wsjmarkets/status/2135670668360302885"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135707089469092189"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135722860454805844"
     }
    ]
   }
