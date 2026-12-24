@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-24T18:15:21.646738+00:00",
+ "generated": "2026-12-24T18:20:25.737655+00:00",
  "news": [
+  {
+   "id": "c22288",
+   "headline_nl": "Frankrijk sluit deal met Revolution Medicines voor sneller gebruik kankermiddel Rasonque",
+   "summary_nl": "De Franse overheid heeft een overeenkomst gesloten met het Amerikaanse farmabedrijf Revolution Medicines. Die moet zorgen voor een snellere uitrol van Rasonque, een geavanceerde behandeling voor alvleesklierkanker.",
+   "rubriek": "Economie",
+   "score": 4.95,
+   "verified_at": "2026-12-24T18:20:25.737655+00:00",
+   "posted_at": "2026-12-24T17:54:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136158481400938792"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2136163333481078938"
+    }
+   ]
+  },
   {
    "id": "c22247",
    "headline_nl": "Ex-BP-topman Murray Auchincloss wordt voorzitter van handelshuis Mercuria",
@@ -143,6 +162,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2136133588194087181"
+    }
+   ]
+  },
+  {
+   "id": "c22189",
+   "headline_nl": "Producent van Friday the 13th klaagt Paramount aan",
+   "summary_nl": "De producent van de horrorfilmserie Friday the 13th heeft studio Paramount aangeklaagd. De details van de rechtszaak zijn in het bericht van NU.nl te vinden.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-24T18:20:25.737655+00:00",
+   "posted_at": "2026-12-24T14:49:18+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136111981908144145"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2136164217711423818"
     }
    ]
   },
@@ -3346,48 +3384,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2135688125691163092"
-    }
-   ]
-  },
-  {
-   "id": "c21059",
-   "headline_nl": "Nederlandse vrouw (31) vermist na val van veerboot tussen Zweden en Duitsland",
-   "summary_nl": "Een 31-jarige Nederlandse vrouw is over boord gevallen van een veerboot tussen Zweden en Duitsland. Ze wordt nog steeds vermist.",
-   "rubriek": "Binnenland",
-   "score": 5.45,
-   "verified_at": "2026-12-23T08:33:31.137006+00:00",
-   "posted_at": "2026-12-22T23:17:42+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135515149066785024"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135654257239982144"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135686330034041275"
-    }
-   ]
-  },
-  {
-   "id": "c21057",
-   "headline_nl": "Zeker zes doden bij Russische aanvallen op Zaporizja",
-   "summary_nl": "Bij Russische aanvallen op de Oekraïense stad Zaporizja zijn volgens NRC minstens zes mensen omgekomen. Ook Kiev ligt opnieuw onder vuur.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-23T02:21:10.787395+00:00",
-   "posted_at": "2026-12-22T23:15:10+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135514513952723367"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2135559326857101588"
     }
    ]
   }
