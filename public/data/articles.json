@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T17:05:37.407939+00:00",
+ "generated": "2026-12-24T17:10:47.234946+00:00",
  "articles": [
   {
    "id": "c22247",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T17:00:32.882927+00:00"
+  },
+  {
+   "id": "c22236",
+   "headline": "Twee astronauten doen kerstavond ruimtewandeling om defecte koelpomp ISS te vervangen",
+   "rubriek": "Tech",
+   "lead": "Twee astronauten van het internationale ruimtestation ISS maken op kerstavond een ruimtewandeling. Ze moeten een kapotte koelpomp van het ruimtelaboratorium vervangen.",
+   "body": "De Canadees Joshua Kutryk en Anil Menon van NASA begonnen donderdag om 7.22 uur aan de ruimtewandeling. Ze werken buiten het station om de pomp te vervangen die is uitgevallen.\n\nHet is de eerste van maximaal drie ruimtewandelingen die volgens NASA nodig kunnen zijn. Het externe koelcircuit van het ISS viel maandag onverwacht uit. Dat circuit moet worden hersteld.\n\nNASA benadrukt dat de bemanning van zeven personen aan boord van het ruimtestation veilig is.",
+   "published_at": "2026-12-24T16:20:10+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2136134849077326188"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2136146309279338520"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8474991/pexels-photo-8474991.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "RDNE Stock project",
+    "credit_url": "https://www.pexels.com/@rdne",
+    "pexels_id": 8474991,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-24T17:10:47.218757+00:00"
   },
   {
    "id": "c22226",
@@ -17420,38 +17448,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T10:03:35.269692+00:00"
-  },
-  {
-   "id": "c17625",
-   "headline": "Werkloosheid stijgt tot hoogste niveau sinds voorjaar 2021",
-   "rubriek": "Economie",
-   "lead": "De werkloosheid in Nederland is in november gestegen naar 4,2 procent van de beroepsbevolking. Dat is het hoogste niveau sinds het voorjaar van 2021, blijkt uit cijfers van het CBS.",
-   "body": "In oktober lag het percentage nog op 4,0. In november telde Nederland 425.000 werklozen. Het Centraal Bureau voor de Statistiek ziet de werkloosheid de laatste maanden langzaam maar duidelijk toenemen.\n\nOver de afgelopen drie maanden kwamen er gemiddeld zesduizend werklozen per maand bij. Het aantal mensen met betaald werk daalde in dezelfde periode met gemiddeld vijfduizend per maand. Het aantal mensen buiten de beroepsbevolking nam met gemiddeld twaalfduizend per maand toe.\n\nBuiten de beroepsbevolking vallen 3,2 miljoen mensen. Zij zochten recent niet naar werk of waren daarvoor niet direct beschikbaar. Het gaat vooral om mensen die met pensioen zijn, of die door ziekte of arbeidsongeschiktheid niet kunnen werken. Daarom rekent het CBS hen niet tot de beroepsbevolking.\n\nOok het aantal WW-uitkeringen steeg. Volgens uitkeringsinstantie UWV liepen er eind november 201.000 uitkeringen, 1,2 procent meer dan een maand eerder. Er kwamen bijna 26.000 nieuwe uitkeringen bij en ruim 23.000 uitkeringen eindigden. De groei van het aantal WW-uitkeringen blijft achter bij de groei van de werkloosheid.",
-   "published_at": "2026-12-17T07:03:10+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2133457959778750794"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133458895720923155"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17625.jpg",
-    "credit": "NRC",
-    "credit_url": "https://www.nrc.nl/nieuws/2026/12/17/werkloosheid-loopt-op-tot-hoogste-niveau-sinds-voorjaar-van-2021-a4944005?utm_source=twitter&utm_medium=social&utm_campaign=twitter&utm_term=20261217",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_3_091211.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_3_091211.jpg",
-    "duration_s": 30
-   },
-   "version": 2,
-   "written_at": "2026-12-17T07:39:33.477579+00:00"
   }
  ]
 }

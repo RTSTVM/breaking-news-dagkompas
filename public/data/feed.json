@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T17:02:45.725238+00:00",
+ "generated": "2026-12-24T17:07:59.712647+00:00",
  "news": [
   {
    "id": "c22247",
@@ -17,6 +17,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2136143377682911427"
+    }
+   ]
+  },
+  {
+   "id": "c22236",
+   "headline_nl": "Twee astronauten doen kerstavond ruimtewandeling om defecte koelpomp ISS te vervangen",
+   "summary_nl": "Twee astronauten aan boord van het internationale ruimtestation ISS maken op kerstavond een ruimtewandeling. Ze moeten een defecte koelpomp van het laboratorium vervangen.",
+   "rubriek": "Tech",
+   "score": 5.85,
+   "verified_at": "2026-12-24T17:07:59.712647+00:00",
+   "posted_at": "2026-12-24T16:20:10+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2136134849077326188"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2136146309279338520"
     }
    ]
   },
@@ -3381,29 +3400,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/thr/status/2135595797450490244"
-    }
-   ]
-  },
-  {
-   "id": "c21030",
-   "headline_nl": "Lazio wint Supercoppa na zege op Inter in San Siro",
-   "summary_nl": "Lazio heeft Inter verslagen en wint de Italiaanse Supercoppa in San Siro. Kenneth Taylor en Tijjani Noslin, beiden Nederlander, spelen mee in de winnende ploeg.",
-   "rubriek": "Sport",
-   "score": 5.35,
-   "verified_at": "2026-12-22T21:58:09.180128+00:00",
-   "posted_at": "2026-12-22T21:55:36+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135494691277930780"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2135494487468040474"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135500855247822974"
     }
    ]
   }
