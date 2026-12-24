@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:48:11.841904+00:00",
+ "generated": "2026-12-24T00:53:16.812902+00:00",
  "news": [
   {
    "id": "c21779",
@@ -205,6 +205,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2135862645353836755"
+    }
+   ]
+  },
+  {
+   "id": "c21681",
+   "headline_nl": "Palo Alto Networks doet overname om beveiligingslekken sneller te dichten",
+   "summary_nl": "Palo Alto Networks heeft een overname aangekondigd die organisaties moet helpen beveiligingslekken te patchen voordat AI-aanvallers ze kunnen misbruiken. Het bedrijf zegt dat de aankoop de verdediging tegen AI-gestuurde cyberaanvallen versterkt.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-24T00:53:16.812902+00:00",
+   "posted_at": "2026-12-23T18:15:04+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/techcrunch/status/2135801377121091721"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135899521926205884"
     }
    ]
   },
@@ -3409,29 +3428,6 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/skysportsnews/status/2135361236858486901"
-    }
-   ]
-  },
-  {
-   "id": "c20590",
-   "headline_nl": "Honderden vluchten in VS vertraagd of geannuleerd door winterstorm",
-   "summary_nl": "Een winterstorm in de Verenigde Staten zorgt voor honderden vertraagde en geannuleerde vluchten. De storm dreigt ook de kerstreizen te verstoren.",
-   "rubriek": "Buitenland",
-   "score": 4.85,
-   "verified_at": "2026-12-22T21:27:07.330706+00:00",
-   "posted_at": "2026-12-22T12:00:23+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2135344698088697981"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2135477608296935452"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135484770800783509"
     }
    ]
   }
