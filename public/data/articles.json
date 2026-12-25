@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-25T22:42:54.987316+00:00",
+ "generated": "2026-12-25T22:48:05.246354+00:00",
  "articles": [
+  {
+   "id": "c22716",
+   "headline": "Gijzeling gaande in tbs-kliniek Pompestichting in Nijmegen",
+   "rubriek": "Binnenland",
+   "lead": "In de tbs-kliniek van de Pompestichting in Nijmegen is een gijzeling aan de gang. De politie is met een grote inzet aanwezig.",
+   "body": "De politie is met meerdere eenheden bij de kliniek en kan op dit moment geen verdere informatie delen. Het gaat om de Pompekliniek, een zwaarbeveiligde tbs-instelling van de Pompestichting.\n\nVolgens de Gelderlander zijn er inmiddels onderhandelaars het pand binnengegaan.\n\nEerder waren er al incidenten bij de kliniek. In juni 2022 ontsnapten twee tbs'ers. Volgens de Inspectie Justitie en Veiligheid was het toezicht onvoldoende en was de beveiliging van het terrein niet op orde. De Pompestichting kwam daarna met een verbeterplan.\n\nIn maart 2024 wist de politie een ontsnapping van een tbs'er uit de instelling ternauwernood te voorkomen.",
+   "published_at": "2026-12-25T22:30:38+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136590471061176705"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136593030345785742"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22716.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/binnenland/6421013/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-25T22:48:05.231683+00:00"
+  },
   {
    "id": "c22704",
    "headline": "Kerstbestand tussen Rusland en Oekraïne voorbij zonder melding van grote aanvallen",
@@ -17440,38 +17468,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T17:00:36.764935+00:00"
-  },
-  {
-   "id": "c18059",
-   "headline": "Vitalik Buterin opper 'Ethereum 3.0' voor quantum- en AI-veilig netwerk",
-   "rubriek": "Tech",
-   "lead": "Ethereum-medeoprichter Vitalik Buterin oppert een 'Ethereum 3.0'. Hij is 'extreem zeker' dat het netwerk binnenkort bestand is tegen risico's van quantumcomputers en AI.",
-   "body": "Buterin vergelijkt de aankomende functies met de Merge. Die overstap naar proof of stake vond plaats op 15 september 2022. Hij noemde die stap toen 'Ethereum 2.0'. De nieuwe upgrades zouden volgens hem later net zo herinnerd kunnen worden, als 'Ethereum 3.0'.\n\nZelf zegt hij 'extreem zeker' te zijn dat Ethereum 'heel snel' quantum- en AI-veilig wordt.\n\nOp 9 december 2026 sprak Buterin in de podcast Bitcoin Takeover over de dreiging voor cryptografische beveiliging. Die dreiging brengt volgens hem teams dichter bij elkaar. Daardoor nemen de meningsverschillen af over privacy, schaalbaarheid, beveiliging en snellere slots.\n\nVolgens Buterin zijn mensen bereid hun favoriete projecten opzij te zetten om samen aan één doel te werken. De overleggen die week verliepen goed samen, zei hij. Besluiten vielen snel en er was weinig verbitterde onenigheid.\n\nHet deed hem denken aan de positieve kanten van de Ethereum-gemeenschap in 2015 en 2016. Spanningen tussen mensen, die eerder soms openlijk zichtbaar werden, zijn volgens hem sterk afgenomen.",
-   "published_at": "2026-12-17T15:40:14+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2133588087452131538"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2133713862452977822"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2133713603442471135"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/39295557/pexels-photo-39295557.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Rafael Minguet Delgado",
-    "credit_url": "https://www.pexels.com/@thales13",
-    "pexels_id": 39295557,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-18T00:07:32.213419+00:00"
   }
  ]
 }
