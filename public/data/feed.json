@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:46:44.667116+00:00",
+ "generated": "2026-12-25T10:51:49.237762+00:00",
  "news": [
   {
    "id": "c22513",
@@ -90,6 +90,33 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2136359908081574178"
+    }
+   ]
+  },
+  {
+   "id": "c22453",
+   "headline_nl": "IDF: Tamir Nimrodi werd levend ontvoerd en twee dagen later gedood bij Israëlische aanval",
+   "summary_nl": "Een onderzoek van het Israëlische leger wijst uit dat Tamir Nimrodi op 7 oktober 2023 levend werd ontvoerd door Hamas. Hij zou twee dagen later om het leven zijn gekomen bij een Israëlische aanval.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-25T10:51:49.237762+00:00",
+   "posted_at": "2026-12-25T06:20:03+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2136346215650328873"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2136358548968005664"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2136411125029761520"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136412914999284001"
     }
    ]
   },
@@ -3322,33 +3349,6 @@
     {
      "name": "FT Europe",
      "url": "https://x.com/ftbrussels/status/2135730445950017621"
-    }
-   ]
-  },
-  {
-   "id": "c21341",
-   "headline_nl": "Quincy Promes gaat in cassatie na veroordeling tot acht jaar cel",
-   "summary_nl": "De advocaten van Quincy Promes hebben cassatie aangetekend tegen het hoger-beroepsarrest waarin hij is veroordeeld tot acht jaar cel. De zaak gaat daarmee naar de Hoge Raad.",
-   "rubriek": "Binnenland",
-   "score": 6.1,
-   "verified_at": "2026-12-23T10:49:05.519234+00:00",
-   "posted_at": "2026-12-23T09:49:35+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135674167554957475"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135687482255479295"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135742510320292040"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135907846726279467"
     }
    ]
   },
