@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:12:18.742673+00:00",
+ "generated": "2026-12-25T11:17:22.086649+00:00",
  "news": [
   {
    "id": "c22513",
@@ -3318,33 +3318,6 @@
    ]
   },
   {
-   "id": "c21339",
-   "headline_nl": "EU en Israël leggen stappenplan vast om betrekkingen te herstellen",
-   "summary_nl": "Israël en de Europese Unie hebben na maanden van impasse een routekaart overeengekomen om de betrekkingen te herstellen. Het herstel volgt op beleidswijzigingen van de nieuwe Israëlische regering.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-23T11:15:20.624437+00:00",
-   "posted_at": "2026-12-23T09:50:07+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2135674301432897920"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135693413534101687"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135703242474410108"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2135730445950017621"
-    }
-   ]
-  },
-  {
    "id": "c21335",
    "headline_nl": "Israël belooft gevechtsregels in Syrië aan te passen na dood VN-vredeshandhavers",
    "summary_nl": "Israël heeft Nepal laten weten dat het de manier waarop zijn troepen in Syrië optreden zal veranderen. Nepal ontving eerder de lichamen van vier VN-vredeshandhavers die bij een Israëlische aanval om het leven kwamen.",
@@ -3364,6 +3337,33 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135717062144061819"
+    }
+   ]
+  },
+  {
+   "id": "c21311",
+   "headline_nl": "Kerstbestand Rusland-Oekraïne geschonden op eerste dag; Zelensky meldt doden en gewonden",
+   "summary_nl": "Op de eerste dag van het kerstbestand meldt Oekraïne Russische aanvallen en schendingen van het staakt-het-vuren. President Zelensky zegt dat er mensen zijn gedood en gewond.",
+   "rubriek": "Buitenland",
+   "score": 7.0,
+   "verified_at": "2026-12-23T15:21:50.790376+00:00",
+   "posted_at": "2026-12-23T09:10:33+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135664345048846754"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135755967211966822"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135774209787715807"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135844991549464899"
     }
    ]
   }
