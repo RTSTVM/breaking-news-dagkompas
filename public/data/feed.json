@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:16:05.071494+00:00",
+ "generated": "2026-12-25T13:21:16.234466+00:00",
  "news": [
   {
    "id": "c22566",
@@ -331,6 +331,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2136355526543843604"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136449941887230049"
     }
    ]
   },
@@ -3099,25 +3103,6 @@
    ]
   },
   {
-   "id": "c21451",
-   "headline_nl": "Hulpdiensten evacueren tientallen mensen uit gekantelde bus in India",
-   "summary_nl": "In India zijn hulpdiensten bezig met het evacueren van tientallen mensen uit een gekantelde bus. Over de oorzaak en het aantal gewonden is nog weinig bekend.",
-   "rubriek": "Buitenland",
-   "score": 4.0,
-   "verified_at": "2026-12-23T13:20:58.063043+00:00",
-   "posted_at": "2026-12-23T12:27:35+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135713930865479781"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135726336261890154"
-    }
-   ]
-  },
-  {
    "id": "c21449",
    "headline_nl": "Trump tekent landbouwwet; SNAP-bezuinigingen uitgesteld",
    "summary_nl": "President Trump heeft het landbouwwetsvoorstel ondertekend, waarmee onder meer hogere ethanolbenzine het hele jaar door verkocht mag worden. De bezuinigingen op SNAP-voedselhulp worden uitgesteld.",
@@ -3356,6 +3341,33 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135749362714051062"
+    }
+   ]
+  },
+  {
+   "id": "c21311",
+   "headline_nl": "Kerstbestand Rusland-Oekraïne loopt af; beide kanten melden schendingen",
+   "summary_nl": "Het 48-uur durende kerstbestand tussen Oekraïne en Rusland loopt vrijdag af, en beide partijen melden schendingen in de laatste uren. Het bestand werd eerder al door doden en gewonden overschaduwd.",
+   "rubriek": "Buitenland",
+   "score": 7.0,
+   "verified_at": "2026-12-23T15:21:50.790376+00:00",
+   "posted_at": "2026-12-23T09:10:33+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135664345048846754"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135755967211966822"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135774209787715807"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135844991549464899"
     }
    ]
   }
