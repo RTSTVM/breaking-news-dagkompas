@@ -1,4 +1,33 @@
 {
  "date": "2026-12-25",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c22386",
+   "headline_nl": "Trump: Oekraïne krijgt nieuwe lading Patriot-raketten via NATO-bondgenoten",
+   "summary_nl": "Trump zegt dat Oekraïne via NATO-bondgenoten een nieuwe lading Amerikaanse Patriot-raketten krijgt. Volgens hem heeft Kyiv de luchtverdedigingsonderscheppers 'wanhopig' nodig.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "chosen_at": "2026-12-25T09:03:41.803944+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136258891000222176",
+     "posted_at": "2026-12-25T00:33:04+00:00"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2136342949394784725",
+     "posted_at": "2026-12-25T06:07:05+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136349661296259463",
+     "posted_at": "2026-12-25T06:33:45+00:00"
+    }
+   ]
+  }
+ ]
 }
