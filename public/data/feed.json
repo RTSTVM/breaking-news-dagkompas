@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:02:03.020709+00:00",
+ "generated": "2026-12-25T11:07:08.743424+00:00",
  "news": [
   {
    "id": "c22513",
@@ -3203,29 +3203,6 @@
    ]
   },
   {
-   "id": "c21387",
-   "headline_nl": "Dubbele moord in Rotterdamse woning: twee Rotterdammers (26 en 31) aangehouden",
-   "summary_nl": "Twee Rotterdammers van 26 en 31 jaar zijn aangehouden na de dubbele moord op Tutku en Yassin. Volgens de politie zou er ruzie zijn geweest in de woning met een vriend.",
-   "rubriek": "Binnenland",
-   "score": 5.25,
-   "verified_at": "2026-12-23T11:04:51.376006+00:00",
-   "posted_at": "2026-12-23T10:49:36+00:00",
-   "sources": [
-    {
-     "name": "Politie Eenheid Rotterdam",
-     "url": "https://x.com/pol_rotterdam/status/2135689271201902844"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135691187671507170"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135698319863120055"
-    }
-   ]
-  },
-  {
    "id": "c21380",
    "headline_nl": "Maresca over fout van Donnarumma: eerste blunder in vijf maanden",
    "summary_nl": "Trainer Enzo Maresca blikt terug op de kostbare fout van Donnarumma in het duel met Hull City, waarbij een doelpunt in de 86e minuut werd toegestaan. Het is de eerste fout van de keeper in vijf maanden.",
@@ -3245,33 +3222,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2135782641756459235"
-    }
-   ]
-  },
-  {
-   "id": "c21378",
-   "headline_nl": "Russische aanvallen op Oekraïne doden minstens 19 vlak voor kerstbestand",
-   "summary_nl": "Russische aanvallen op Oekraïne hebben volgens de South China Morning Post minstens 19 mensen gedood, vlak voor het kerstbestand. Het aantal doden is daarmee hoger dan eerder gemeld.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-23T11:04:51.376006+00:00",
-   "posted_at": "2026-12-23T10:37:55+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135686331602714799"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2135691913466413468"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2135704122569449904"
-    },
-    {
-     "name": "Christopher Miller",
-     "url": "https://x.com/christopherjm/status/2135751720357519435"
     }
    ]
   },
@@ -3368,6 +3318,56 @@
     {
      "name": "FT Europe",
      "url": "https://x.com/ftbrussels/status/2135730445950017621"
+    }
+   ]
+  },
+  {
+   "id": "c21335",
+   "headline_nl": "Israël belooft gevechtsregels in Syrië aan te passen na dood VN-vredeshandhavers",
+   "summary_nl": "Israël heeft Nepal laten weten dat het de manier waarop zijn troepen in Syrië optreden zal veranderen. Nepal ontving eerder de lichamen van vier VN-vredeshandhavers die bij een Israëlische aanval om het leven kwamen.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2026-12-23T12:44:17.305067+00:00",
+   "posted_at": "2026-12-23T09:45:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135673036644688340"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2135688140765446560"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135717062144061819"
+    }
+   ]
+  },
+  {
+   "id": "c21311",
+   "headline_nl": "Kerstbestand Rusland-Oekraïne geschonden op eerste dag; Zelensky meldt doden en gewonden",
+   "summary_nl": "Op de eerste dag van het kerstbestand meldt Oekraïne Russische aanvallen en schendingen van het staakt-het-vuren. President Zelensky zegt dat er mensen zijn gedood en gewond.",
+   "rubriek": "Buitenland",
+   "score": 7.0,
+   "verified_at": "2026-12-23T15:21:50.790376+00:00",
+   "posted_at": "2026-12-23T09:10:33+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2135664345048846754"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2135755967211966822"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2135774209787715807"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2135844991549464899"
     }
    ]
   }
