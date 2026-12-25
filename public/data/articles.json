@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:17:03.530251+00:00",
+ "generated": "2026-12-25T00:22:15.323998+00:00",
  "articles": [
   {
    "id": "c22361",
@@ -36,6 +36,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T23:31:01.573898+00:00"
+  },
+  {
+   "id": "c22342",
+   "headline": "Eisenkot spreekt met senator Schumer om betrekkingen met Democraten te herstellen",
+   "rubriek": "Buitenland",
+   "lead": "Eisenkot heeft gebeld met de Amerikaanse senator Chuck Schumer. Volgens een Israëlische functionaris wil de nieuwe Israëlische regering de relatie met de Democraten herstellen.",
+   "body": "Eisenkot sprak met Schumer, een van de leiders van de Democraten. Ook Jeffries maakte deel uit van de gesprekken die Eisenkot met Democratische leiders voerde. Aanleiding is de kloof die is ontstaan over Israël.\n\nEen Israëlische functionaris zegt dat de nieuwe regering in Israël de banden met de Democraten wil repareren. Hij verwijst naar de spanningen van de afgelopen vier jaar onder premier Netanyahu.",
+   "published_at": "2026-12-24T20:47:19+00:00",
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2136202079245062536"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136254371713220666"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/7736028/pexels-photo-7736028.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Mikhail Nilov",
+    "credit_url": "https://www.pexels.com/@mikhail-nilov",
+    "pexels_id": 7736028,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-25T00:22:15.314791+00:00"
   },
   {
    "id": "c22313",
@@ -17398,38 +17426,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T12:17:29.320665+00:00"
-  },
-  {
-   "id": "c17806",
-   "headline": "EU legt TikTok boete van 1,9 miljard euro op wegens verslavende functies",
-   "rubriek": "Tech",
-   "lead": "De Europese Commissie legt TikTok een boete van 1,9 miljard euro op. Volgens de Commissie houdt het ontwerp van de app kinderen en kwetsbare volwassenen te veel aan het scherm gekluisterd.",
-   "body": "De boete hing al een tijdje in de lucht. Begin dit jaar veroordeelde de Commissie het verslavende ontwerp van TikTok al. Het gaat onder meer om oneindig scrollen en het automatisch afspelen van video's. Ook pushmeldingen en sterk gepersonaliseerde aanbevelingen zorgen er volgens de Commissie voor dat gebruikers blijven plakken.\n\nTikTok heeft zelf maatregelen genomen, zoals limieten die gebruikers kunnen instellen. Die zijn volgens de Commissie makkelijk te negeren. Het Europese orgaan wilde dat TikTok het ontwerp van de app aanpast. Bijvoorbeeld door het eindeloze scrollen na een tijd te stoppen en het aanbevelingssysteem te veranderen.\n\nTikTok is het naar eigen zeggen sterk oneens met het besluit. Een woordvoerder laat weten dat het bedrijf de boete wil aanvechten bij de Europese rechter. \"We hebben ons te goeder trouw opgesteld en zinvolle voorstellen gedaan om tegemoet te komen aan de zorgen van de Commissie\", zegt het bedrijf. Volgens TikTok legde de Commissie die voorstellen naast zich neer en nam ze een besluit op basis van politieke motieven in plaats van objectief bewijs.\n\nEuroparlementariër Kim van Sparrentak (PRO) pakt al jaren verslavende ontwerpen in apps aan. Ze prijst de straf van de Commissie. \"Het is de eerste keer dat een app een boete krijgt omdat ze te verslavend zijn\", zegt ze. \"Tegen manipulatieve trucjes van techbedrijven kan geen zelfdiscipline meer op. Mensen moeten weer controle krijgen over hun eigen tijd en aandacht.\"\n\nDe Commissie zit ook achter andere socialemediaplatforms aan. Meta hangt eveneens een hoge boete boven het hoofd vanwege verslavende trucs op Instagram en Facebook.",
-   "published_at": "2026-12-17T11:07:56+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133519833442418701"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133519559554400688"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17806.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/tech/6420197/tiktok-is-volgens-eu-te-verslavend-en-krijgt-daarom-boete-van-19-miljard-euro.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_4_112729.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_4_112729.jpg",
-    "duration_s": 37
-   },
-   "version": 2,
-   "written_at": "2026-12-17T11:15:32.793164+00:00"
   }
  ]
 }
