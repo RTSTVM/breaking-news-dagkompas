@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-25T09:24:26.239461+00:00",
+ "generated": "2026-12-25T09:29:35.457132+00:00",
  "news": [
+  {
+   "id": "c22500",
+   "headline_nl": "Geen treinen rond Den Haag tot middag door brand bij verkeersleidingspost",
+   "summary_nl": "Door een brand bij een verkeersleidingspost rijden er tot in de middag geen treinen rond Den Haag. Reizigers wordt geadviseerd rekening te houden met grote vertragingen en omleidingen.",
+   "rubriek": "Binnenland",
+   "score": 6.45,
+   "verified_at": "2026-12-25T09:29:35.457132+00:00",
+   "posted_at": "2026-12-25T09:17:50+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136390953581609121"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136392270676930902"
+    }
+   ]
+  },
   {
    "id": "c22489",
    "headline_nl": "Tweede verdachte dodelijke steekpartij Dordrecht blijft twee weken vast",
@@ -3345,33 +3364,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135703393905578328"
-    }
-   ]
-  },
-  {
-   "id": "c21311",
-   "headline_nl": "Kerstbestand Rusland-Oekraïne geschonden op eerste dag; Zelensky meldt doden en gewonden",
-   "summary_nl": "Op de eerste dag van het kerstbestand meldt Oekraïne Russische aanvallen en schendingen van het staakt-het-vuren. President Zelensky zegt dat er mensen zijn gedood en gewond.",
-   "rubriek": "Buitenland",
-   "score": 7.0,
-   "verified_at": "2026-12-23T15:21:50.790376+00:00",
-   "posted_at": "2026-12-23T09:10:33+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135664345048846754"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135755967211966822"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2135774209787715807"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2135844991549464899"
     }
    ]
   }
