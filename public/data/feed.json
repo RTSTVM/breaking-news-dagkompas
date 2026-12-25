@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T01:44:55.236938+00:00",
+ "generated": "2026-12-25T01:49:56.657324+00:00",
  "news": [
   {
    "id": "c22392",
@@ -21,6 +21,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2136272956875776511"
+    }
+   ]
+  },
+  {
+   "id": "c22388",
+   "headline_nl": "Japanse kabinet keurt recordbegroting van 937 miljard dollar goed",
+   "summary_nl": "Het kabinet van premier Sanae Takaichi heeft een recordbegroting van 937 miljard dollar goedgekeurd voor het komende fiscale jaar. Het geld moet ambitieuze beleidsinitiatieven financieren, plus de stijgende kosten voor sociale zekerheid en rentelasten.",
+   "rubriek": "Economie",
+   "score": 5.3,
+   "verified_at": "2026-12-25T01:49:56.657324+00:00",
+   "posted_at": "2026-12-25T00:45:06+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136261921691086878"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2136277255185920010"
     }
    ]
   },
@@ -3349,33 +3368,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2135648044179759191"
-    }
-   ]
-  },
-  {
-   "id": "c21233",
-   "headline_nl": "China legt recordboetes op aan twee Japanse bedrijven om gallium-exportregels",
-   "summary_nl": "China heeft twee door Japan gecontroleerde bedrijven recordboetes opgelegd voor het overtreden van exportbeperkingen op gallium. Het signaal wijst op strengere handhaving van exportregels voor mineralen die nodig zijn voor wapens en halfgeleiders.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-23T07:41:35.728983+00:00",
-   "posted_at": "2026-12-23T06:45:05+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135627739805761925"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135640494117920855"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135645528092266588"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2135677364558598547"
     }
    ]
   }
