@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:51:49.237762+00:00",
+ "generated": "2026-12-25T10:56:56.266415+00:00",
  "news": [
   {
    "id": "c22513",
@@ -17,6 +17,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2136404327384199439"
+    }
+   ]
+  },
+  {
+   "id": "c22509",
+   "headline_nl": "Dave Roelvink zingt met vader Dries in restaurant op kerstavond",
+   "summary_nl": "NU.nl deelt een video waarin Dave Roelvink samen met zijn vader Dries zingt in een restaurant op kerstavond. Het betreft een persoonlijk entertainmentmoment.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-25T10:56:56.266415+00:00",
+   "posted_at": "2026-12-25T09:38:35+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136396177671090401"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136414652670128428"
     }
    ]
   },
@@ -3349,29 +3368,6 @@
     {
      "name": "FT Europe",
      "url": "https://x.com/ftbrussels/status/2135730445950017621"
-    }
-   ]
-  },
-  {
-   "id": "c21335",
-   "headline_nl": "Israël belooft gevechtsregels in Syrië aan te passen na dood VN-vredeshandhavers",
-   "summary_nl": "Israël heeft Nepal laten weten dat het de manier waarop zijn troepen in Syrië optreden zal veranderen. Nepal ontving eerder de lichamen van vier VN-vredeshandhavers die bij een Israëlische aanval om het leven kwamen.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-23T12:44:17.305067+00:00",
-   "posted_at": "2026-12-23T09:45:05+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135673036644688340"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135688140765446560"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135717062144061819"
     }
    ]
   }
