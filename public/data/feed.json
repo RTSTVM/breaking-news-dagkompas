@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:41:52.311415+00:00",
+ "generated": "2026-12-25T13:47:00.214483+00:00",
  "news": [
   {
    "id": "c22572",
@@ -3057,33 +3057,6 @@
    ]
   },
   {
-   "id": "c21494",
-   "headline_nl": "Eerste trailer van horrorkomedie 'Anything But Ghosts' toont beelden",
-   "summary_nl": "De trailer van de horrorkomedie 'Anything But Ghosts' van Curry Barker is uit en laat de eerste beelden zien. Cooper Tomlinson, Bryce Dallas Howard en Aaron Paul spelen mee.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-23T13:41:57.833445+00:00",
-   "posted_at": "2026-12-23T13:32:25+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2135730245470982502"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135730941410893972"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135741591763534066"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135749132614840444"
-    }
-   ]
-  },
-  {
    "id": "c21479",
    "headline_nl": "Zeehondencentrum gered na akkoord met schuldeisers",
    "summary_nl": "Een zeehondencentrum is gered na een akkoord met zijn schuldeisers. Het centrum kan daarmee doorgaan met de opvang van zeehonden.",
@@ -3380,6 +3353,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135771914320621658"
+    }
+   ]
+  },
+  {
+   "id": "c21219",
+   "headline_nl": "Afghanistan: Pakistaanse luchtaanval doodt twaalf burgers aan grens",
+   "summary_nl": "Afghanistan meldt dat Pakistan woensdag een luchtaanval uitvoerde op de oostelijke grensregio, waarbij twaalf burgers om het leven kwamen en meerdere mensen gewond raakten. Het bericht is van Bloomberg en is nog niet onafhankelijk bevestigd.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-23T16:56:37.265543+00:00",
+   "posted_at": "2026-12-23T06:18:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2135620937043042575"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2135778988257915293"
     }
    ]
   }
