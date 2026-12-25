@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:48:20.544243+00:00",
+ "generated": "2026-12-25T11:53:26.679272+00:00",
  "news": [
   {
    "id": "c22551",
@@ -132,6 +132,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2136398997682335772"
+    }
+   ]
+  },
+  {
+   "id": "c22471",
+   "headline_nl": "Klopp verrast met videoboodschap van Guardiola tijdens podcast Kerner",
+   "summary_nl": "Tijdens een podcast van Johannes B. Kerner kreeg Jürgen Klopp een speciale videoboodschap van Pep Guardiola te zien. Het was een verrassing voor de oud-trainer van Liverpool.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-25T11:53:26.679272+00:00",
+   "posted_at": "2026-12-25T07:32:27+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2136364433265885376"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136429177192468627"
     }
    ]
   },
@@ -3337,33 +3356,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135717062144061819"
-    }
-   ]
-  },
-  {
-   "id": "c21311",
-   "headline_nl": "Kerstbestand Rusland-Oekraïne loopt af; beide kanten melden schendingen",
-   "summary_nl": "Het 48-uur durende kerstbestand tussen Oekraïne en Rusland loopt vrijdag af, en beide partijen melden schendingen in de laatste uren. Het bestand werd eerder al door doden en gewonden overschaduwd.",
-   "rubriek": "Buitenland",
-   "score": 7.0,
-   "verified_at": "2026-12-23T15:21:50.790376+00:00",
-   "posted_at": "2026-12-23T09:10:33+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135664345048846754"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135755967211966822"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2135774209787715807"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2135844991549464899"
     }
    ]
   }
