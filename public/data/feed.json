@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T06:04:40.889741+00:00",
+ "generated": "2026-12-25T06:09:49.075706+00:00",
  "news": [
   {
    "id": "c22426",
@@ -59,6 +59,25 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2136277255185920010"
+    }
+   ]
+  },
+  {
+   "id": "c22386",
+   "headline_nl": "Trump: Oekraïne krijgt nieuwe lading Patriot-raketten via NATO-bondgenoten",
+   "summary_nl": "Trump zegt dat Oekraïne via NATO-bondgenoten een nieuwe lading Amerikaanse Patriot-raketten krijgt. Volgens hem heeft Kyiv de luchtverdedigingsonderscheppers 'wanhopig' nodig.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "verified_at": "2026-12-25T06:09:49.075706+00:00",
+   "posted_at": "2026-12-25T00:33:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136258891000222176"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2136342949394784725"
     }
    ]
   },
@@ -3353,25 +3372,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2135798342353391867"
-    }
-   ]
-  },
-  {
-   "id": "c21260",
-   "headline_nl": "Maleisische minister van Defensie Mohamed Khaled Nordin treedt af",
-   "summary_nl": "Maleisische minister van Defensie Mohamed Khaled Nordin heeft aangekondigd per donderdag uit het kabinet te stappen. Hij gaf daarvoor geen uitgebreide toelichting in het bericht.",
-   "rubriek": "Buitenland",
-   "score": 4.95,
-   "verified_at": "2026-12-23T11:52:03.147368+00:00",
-   "posted_at": "2026-12-23T07:33:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135639809414619486"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2135703703852392674"
     }
    ]
   }
