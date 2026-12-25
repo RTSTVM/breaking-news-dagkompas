@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:31:33.768320+00:00",
+ "generated": "2026-12-25T13:36:38.473976+00:00",
  "news": [
   {
    "id": "c22572",
@@ -400,6 +400,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2136365339805917334"
+    }
+   ]
+  },
+  {
+   "id": "c22435",
+   "headline_nl": "Paus Leo XIV bidt voor 'vrede van Kerst' tijdens kerstmis en zegen Urbi et Orbi",
+   "summary_nl": "Paus Leo XIV bad tijdens de avondmis voor de 'vrede van Kerst' over de wereld, net voor zijn Urbi et Orbi-zegen. In Bethlehem vieren inwoners het feest met hoop op een betere toekomst na jaren van oorlog.",
+   "rubriek": "Buitenland",
+   "score": 5.35,
+   "verified_at": "2026-12-25T13:36:38.473976+00:00",
+   "posted_at": "2026-12-25T05:30:12+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2136333668868124875"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2136431851107479839"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2136454367402426871"
     }
    ]
   },
@@ -1082,8 +1105,8 @@
   },
   {
    "id": "c22115",
-   "headline_nl": "Stormachtige kerstavond in de VS na landelijke vluchtvertragingen",
-   "summary_nl": "Reizigers in het midden en oosten van de VS kregen te maken met stormweer op kerstavond, een dag nadat vluchtvertragingen zich landelijk opstapelden. Het bericht is overgenomen van AP.",
+   "headline_nl": "Stormen in VS: meer dan 200.000 huishoudens zonder stroom op kerstdag",
+   "summary_nl": "Stormen in de Verenigde Staten hebben op kerstdag meer dan 200.000 huishoudens zonder stroom gelaten en het reizen ernstig verstoord. Er zijn landelijke vluchtvertragingen gemeld.",
    "rubriek": "Buitenland",
    "score": 4.2,
    "verified_at": "2026-12-24T16:00:46.581822+00:00",
@@ -3353,25 +3376,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2135771914320621658"
-    }
-   ]
-  },
-  {
-   "id": "c21219",
-   "headline_nl": "Afghanistan: Pakistaanse luchtaanval doodt twaalf burgers aan grens",
-   "summary_nl": "Afghanistan meldt dat Pakistan woensdag een luchtaanval uitvoerde op de oostelijke grensregio, waarbij twaalf burgers om het leven kwamen en meerdere mensen gewond raakten. Het bericht is van Bloomberg en is nog niet onafhankelijk bevestigd.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-23T16:56:37.265543+00:00",
-   "posted_at": "2026-12-23T06:18:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135620937043042575"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135778988257915293"
     }
    ]
   }
