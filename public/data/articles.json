@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:11:29.407095+00:00",
+ "generated": "2026-12-25T13:16:39.881029+00:00",
  "articles": [
   {
    "id": "c22566",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-25T12:30:23.168241+00:00"
+  },
+  {
+   "id": "c22559",
+   "headline": "Datalek bij Menzis, Zilveren Kruis en Dela: ook betaalgegevens van honderdduizenden verzekerden ingezien",
+   "rubriek": "Tech",
+   "lead": "Hackers hebben bij zorgverzekeraars Menzis en Zilveren Kruis en uitvaartverzekeraar Dela gegevens van honderdduizenden klanten kunnen inzien. Het gaat ook om betaalgegevens.",
+   "body": "Bij Zilveren Kruis zijn gegevens van 87.000 klanten ingezien. Dat bevestigt een woordvoerder van de verzekeraar na een bericht van het AD. Het gaat om klanten die hun premie niet automatisch laten afschrijven, maar elke maand zelf overmaken.\n\nDe hackers konden onder meer het e-mailadres, het relatienummer en het betaalde bedrag van deze klanten bekijken. Volgens de woordvoerder zijn er geen medische gegevens en geen rekeningnummers ingezien.\n\nOok Menzis meldt het datalek. Het gaat daar om een lek via toeleverancier Serrala. Mogelijk zijn gegevens van 115.000 klanten ingezien. Bij uitvaartverzekeraar Dela konden de hackers gegevens bekijken van rond de 35.000 klanten.\n\nDe verzekeraars zeggen dat het lek inmiddels is gedicht. Ze waarschuwen hun klanten om extra alert te zijn op phishing en andere verdachte e-mails.",
+   "published_at": "2026-12-25T12:06:26+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136433382548447352"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136449659627246077"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22559.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/tech/6420992/hackers-zien-betaalgegevens-in-van-honderdduizenden-verzekerden.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-25T13:16:39.867377+00:00"
   },
   {
    "id": "c22556",
@@ -17414,38 +17442,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T21:25:36.993384+00:00"
-  },
-  {
-   "id": "c17920",
-   "headline": "EU-aanklagers doorzoeken hoofdkwartier van Spaanse Vox in fraudezaak",
-   "rubriek": "Buitenland",
-   "lead": "Spaanse politie heeft donderdag het hoofdkantoor van de extreemrechtse partij Vox in Madrid doorzocht. Het Europees Openbaar Ministerie (EPPO) onderzoekt een vermoeden van fraude met EU-geld.",
-   "body": "De huiszoeking maakt deel uit van een Europees onderzoek. De Nationale Politie van Spanje, een eenheid voor economische en fiscale misdrijven, hielp bij de actie. Volgens het EPPO kunnen de onderzochte feiten neerkomen op fraude met de algemene EU-begroting, verduistering van publiek geld en valsheid in geschrifte. Over welke documenten of contracten het gaat, geeft het EPPO geen details.\n\nVolgens Vox draait het onderzoek om contracten van lokale assistenten die voor de delegatie van de partij in het Europees Parlement werken. De partij zegt dat alle contracten volledig legaal zijn. Zowel het Europees Parlement als de Spaanse sociale zekerheid zou ze hebben goedgekeurd. Vox zegt de wervingsregels van het Parlement \"uiterst nauwgezet\" toe te passen.\n\nDe EU-aanklagers hebben het Europees Parlement gevraagd de immuniteit van Vox-Europarlementariër Jorge Buxadé op te heffen. Dat verzoek hangt samen met het onderzoek.\n\nVox noemt de actie politiek gemotiveerd. Op X beloofde de partij \"volledige medewerking\", maar ze trekt het moment en de omvang van de inval in twijfel. Het is volgens Vox \"heel opvallend\" dat de actie plaatsvond op de dag dat de partij voor het eerst zou aansluiten bij overgangsgesprekken tussen de demissionaire regering van de socialistische premier Pedro Sánchez en de conservatieve Partido Popular (PP). Vox vroeg zich ook af waarom zo'n grote inzet nodig was \"om twee contracten en documenten van de sociale zekerheid op te vragen die ze al hebben of gewoon kunnen opvragen\".\n\nDe PP van Alberto Núñez Feijóo werd bij de parlementsverkiezingen van 29 november de grootste, voor de socialisten van Sánchez. Vox eindigde als derde. Feijóo heeft Vox nodig voor een meerderheid, en de twee partijen praten over een mogelijke coalitie. Zou die er komen, dan zit voor het eerst sinds de democratisering na de dood van dictator Francisco Franco in 1975 een extreemrechtse partij in een Spaanse landelijke regering.",
-   "published_at": "2026-12-17T13:21:15+00:00",
-   "sources": [
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2133553110207394289"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133553697594519719"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2133636255300915301"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17920.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/12/17/spanish-police-search-headquarters-of-far-right-vox-party-over-suspected-eu-funds-fraud",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T19:00:53.732934+00:00"
   }
  ]
 }
