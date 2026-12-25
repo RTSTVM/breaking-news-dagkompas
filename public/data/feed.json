@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-25T12:24:26.437550+00:00",
+ "generated": "2026-12-25T12:29:34.901371+00:00",
  "news": [
+  {
+   "id": "c22566",
+   "headline_nl": "Standbeeld Wout Brama bij FC Twente onherstelbaar beschadigd door vandalen",
+   "summary_nl": "Vandalen hebben in de nacht van donderdag op vrijdag zwaar schade toegebracht aan het standbeeld van FC Twente-icoon Wout Brama bij De Grolsch Veste. FC Twente heeft aangifte gedaan van de vernieling.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-25T12:29:34.901371+00:00",
+   "posted_at": "2026-12-25T12:22:38+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136437520892133539"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2136437463262405061"
+    }
+   ]
+  },
   {
    "id": "c22551",
    "headline_nl": "Koningin Camilla mist kerstdienst in Sandringham vanwege griep",
@@ -3329,33 +3348,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2135717062144061819"
-    }
-   ]
-  },
-  {
-   "id": "c21311",
-   "headline_nl": "Kerstbestand Rusland-Oekraïne loopt af; beide kanten melden schendingen",
-   "summary_nl": "Het 48-uur durende kerstbestand tussen Oekraïne en Rusland loopt vrijdag af, en beide partijen melden schendingen in de laatste uren. Het bestand werd eerder al door doden en gewonden overschaduwd.",
-   "rubriek": "Buitenland",
-   "score": 7.0,
-   "verified_at": "2026-12-23T15:21:50.790376+00:00",
-   "posted_at": "2026-12-23T09:10:33+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135664345048846754"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135755967211966822"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2135774209787715807"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2135844991549464899"
     }
    ]
   }

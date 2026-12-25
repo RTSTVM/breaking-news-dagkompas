@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-25T12:25:13.048612+00:00",
+ "generated": "2026-12-25T12:30:23.182011+00:00",
  "articles": [
+  {
+   "id": "c22566",
+   "headline": "Standbeeld Wout Brama bij FC Twente onherstelbaar beschadigd door vandalen",
+   "rubriek": "Sport",
+   "lead": "Vandalen hebben in de nacht van donderdag op vrijdag het standbeeld van FC Twente-icoon Wout Brama bij De Grolsch Veste zwaar beschadigd. De club spreekt van onherstelbare schade en doet aangifte.",
+   "body": "Het beeld van de oud-middenvelder staat bij het stadion van FC Twente. Volgens de club is de schade aan het standbeeld niet meer te herstellen.\n\nTwente heeft camerabeelden met informatie over de vernielingen gedeeld met de politie. De club heeft aangifte gedaan.\n\nHet standbeeld kwam voort uit een initiatief van supportersverenigingen. Brama onthulde het zelf in november 2024 bij het stadion. Het was het derde beeld in een reeks: eerder kregen Blaise Nkufo en Sander Boschker al een standbeeld.\n\nDe nu veertigjarige Brama speelde meer dan vierhonderd wedstrijden voor Twente. Na het seizoen 2022/23 stopte hij als speler. De club nam met een speciale afscheidswedstrijd afscheid van hem.",
+   "published_at": "2026-12-25T12:22:38+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136437520892133539"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2136437463262405061"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22566.webp",
+    "credit": "Voetbal International",
+    "credit_url": "https://www.vi.nl/nieuws/vandalen-vernielen-standbeeld-van-brama-bij-fc-twente",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-25T12:30:23.168241+00:00"
+  },
   {
    "id": "c22551",
    "headline": "Koningin Camilla mist kerstdienst in Sandringham vanwege griep",
@@ -17410,34 +17438,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T13:20:45.482387+00:00"
-  },
-  {
-   "id": "c17903",
-   "headline": "Kraken-moederbedrijf Payward lanceert xPO voor tokenisatie van privébedrijven",
-   "rubriek": "Tech",
-   "lead": "Payward, het moederbedrijf van cryptobeurs Kraken, lanceert xPO. Via dat platform kunnen privébedrijven geld ophalen met tokens die aandelen vertegenwoordigen, zonder naar de beurs te gaan.",
-   "body": "De naam is een knipoog naar de IPO. Bedrijven die niet beursgenoteerd zijn, geven via xPO tokens uit waarmee cryptobeleggers kunnen meedoen. Drie bedrijven staan klaar voor de eerste emissies in januari. Samen mikken ze op meer dan 1 miljard dollar. In de maanden daarna volgen er meer.\n\nElke token is één op één gedekt door aandelen die in een afgeschermde aparte entiteit (special-purpose vehicle) zijn ondergebracht. Beleggers krijgen economische blootstelling aan de prestaties van het bedrijf. Eigendom van de aandelen en stemrecht krijgen ze niet. Zolang het bedrijf privé blijft, kunnen de tokens niet worden ingewisseld. Wie eruit wil, moet naar de secundaire markt. Daar kunnen de tokens volgens Payward de klok rond verhandeld worden, afhankelijk van de beschikbare liquiditeit. Houders mogen ze ook naar een eigen wallet verplaatsen.\n\nGaat een bedrijf naar de beurs of wordt het overgenomen door een beursgenoteerde partij, dan kunnen beleggers hun tokens omwisselen voor xStocks. Daarbij gelden lock-upperiodes en de voorwaarden van de emissie.\n\nDe tokens verschijnen eerst op Solana, Ethereum, Kraken's eigen netwerk Ink en X Layer van OKX. Ze worden verspreid via Kraken Launch en partners van de xStocks Alliance. Uitgever is Payward Digital Solutions, een onderdeel met een licentie van de Bermuda Monetary Authority.\n\nIn de Verenigde Staten en voor Amerikaanse personen zijn de tokens niet beschikbaar. Ze zijn ook niet geregistreerd bij toezichthouders op de effectenmarkt. Payward zegt dat elk bedrijf zich verplicht tot doorlopende openbare informatievoorziening.\n\nxPO bouwt voort op xStocks, de reeks getokeniseerde beursaandelen van Payward. Daar zijn onlangs meer dan 200 Britse en Europese aandelen aan toegevoegd, waardoor het aanbod boven de 1.500 getokeniseerde activa uitkomt. De Amerikaanse aandelen draaiden eerder op Solana, via tokenisatiebedrijf Backed. Ook bracht Payward perpetual futures op getokeniseerde aandelen uit.",
-   "published_at": "2026-12-17T13:04:38+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2133548926846267764"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2133612326355951677"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17903.jpg",
-    "credit": "CoinDesk",
-    "credit_url": "https://x.com/CoinDesk/status/2133548926846267764",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T17:27:50.492593+00:00"
   }
  ]
 }
