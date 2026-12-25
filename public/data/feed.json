@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T03:41:54.346547+00:00",
+ "generated": "2026-12-25T03:46:55.734198+00:00",
  "news": [
   {
    "id": "c22392",
@@ -155,6 +155,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2136180396970664160"
+    }
+   ]
+  },
+  {
+   "id": "c22296",
+   "headline_nl": "WSJ trekt bewering over El-Sayed in opiniestuk terug",
+   "summary_nl": "The Wall Street Journal heeft een claim in een opiniestuk over de Amerikaanse politicus El-Sayed teruggenomen, zo meldt Haaretz. Het gaat om de bewering dat El-Sayed de slachting van joden zou steunen.",
+   "rubriek": "Buitenland",
+   "score": 3.95,
+   "verified_at": "2026-12-25T03:46:55.734198+00:00",
+   "posted_at": "2026-12-24T18:15:07+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2136168445142081708"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136307219301810305"
     }
    ]
   },
@@ -3357,25 +3376,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2135729056666583416"
-    }
-   ]
-  },
-  {
-   "id": "c21241",
-   "headline_nl": "Etienne Vaessen laat voor het eerst van zich horen na gebeurtenissen in Guatemala",
-   "summary_nl": "Voetbal International meldt dat Etienne Vaessen voor het eerst sinds de veelbesproken gebeurtenissen in Guatemala weer van zich heeft laten horen. De inhoud van zijn reactie is in het bericht niet uitgewerkt.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-23T08:23:04.602260+00:00",
-   "posted_at": "2026-12-23T06:59:21+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135631327202304283"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135651212959633605"
     }
    ]
   }
