@@ -94,6 +94,90 @@
      "posted_at": "2026-12-25T12:30:51+00:00"
     }
    ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c22206",
+   "headline_nl": "Ghaith (6) uit Gaza komt naar Nederland voor medische evacuatie",
+   "summary_nl": "Het zesjarige jongetje Ghaith is uit Gaza naar Nederland gehaald. RTL Nieuws volgt zijn evacuatie.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "chosen_at": "2026-12-25T13:00:30.303726+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2136115627282616789",
+     "posted_at": "2026-12-24T15:03:47+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136244553036255570",
+     "posted_at": "2026-12-24T23:36:05+00:00"
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c22453",
+   "headline_nl": "IDF: Tamir Nimrodi werd levend ontvoerd en twee dagen later gedood bij Israëlische aanval",
+   "summary_nl": "Een onderzoek van het Israëlische leger wijst uit dat Tamir Nimrodi op 7 oktober 2023 levend werd ontvoerd door Hamas. Hij zou twee dagen later om het leven zijn gekomen bij een Israëlische aanval.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "chosen_at": "2026-12-25T13:00:30.303726+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2136346215650328873",
+     "posted_at": "2026-12-25T06:20:03+00:00"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2136358548968005664",
+     "posted_at": "2026-12-25T07:09:04+00:00"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2136411125029761520",
+     "posted_at": "2026-12-25T10:37:59+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136412914999284001",
+     "posted_at": "2026-12-25T10:45:06+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c22441",
+   "headline_nl": "Japan betaalt 10 miljard dollar voor Amerikaanse troepen vanaf 2027",
+   "summary_nl": "De Japanse regering maakt bekend dat de steun voor Amerikaanse troepen op Japans grondgebied in totaal 1,66 biljoen yen (ongeveer 10 miljard dollar) bedraagt onder een nieuw vijfjarig akkoord dat in april 2027 ingaat. Tokio staat onder Amerikaanse druk om bondgenoten meer lasten te laten dragen.",
+   "rubriek": "Buitenland",
+   "score": 5.95,
+   "chosen_at": "2026-12-25T13:00:30.303726+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2136339280721260792",
+     "posted_at": "2026-12-25T05:52:30+00:00"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2136339246252540182",
+     "posted_at": "2026-12-25T05:52:22+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2136418117475533057",
+     "posted_at": "2026-12-25T11:05:46+00:00"
+    }
+   ]
   }
  ]
 }
