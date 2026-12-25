@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T07:05:46.098776+00:00",
+ "generated": "2026-12-25T07:10:56.542792+00:00",
  "news": [
   {
    "id": "c22454",
@@ -36,6 +36,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2136355526543843604"
+    }
+   ]
+  },
+  {
+   "id": "c22440",
+   "headline_nl": "Nationale ID-nummers mogelijk gelekt bij hack van Japans overheidsportaal",
+   "summary_nl": "Bij een hack van een online portaal van de Japanse overheid kunnen nationale ID-nummers zijn gelekt. De omvang van het datalek is nog niet duidelijk.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2026-12-25T07:10:56.542792+00:00",
+   "posted_at": "2026-12-25T05:47:55+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2136338127128252525"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2136357719661478089"
     }
    ]
   },
@@ -3345,25 +3364,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2135678769071313172"
-    }
-   ]
-  },
-  {
-   "id": "c21301",
-   "headline_nl": "Paredes uitgeroepen tot sportman van het jaar",
-   "summary_nl": "Leandro Paredes is uitgeroepen tot sportman van het jaar, meldt Voetbal International. De voetballer noemt de erkenning 'heel bijzonder'.",
-   "rubriek": "Sport",
-   "score": 2.95,
-   "verified_at": "2026-12-23T10:38:23.884862+00:00",
-   "posted_at": "2026-12-23T08:49:04+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135658941241856466"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135684981598863477"
     }
    ]
   }

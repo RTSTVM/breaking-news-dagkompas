@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T07:09:27.538697+00:00",
+ "generated": "2026-12-25T07:14:39.138557+00:00",
  "articles": [
   {
    "id": "c22454",
@@ -56,6 +56,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-25T07:04:22.837790+00:00"
+  },
+  {
+   "id": "c22440",
+   "headline": "Nationale ID-nummers mogelijk gelekt bij hack van Japans overheidsportaal",
+   "rubriek": "Tech",
+   "lead": "Bij een hack van het Japanse overheidsportaal voor houders van de My Number-kaart zijn mogelijk persoonsgegevens van ongeveer 300.000 mensen gelekt, onder wie nationale ID-nummers. Dat zei digitaal minister Toshiharu Furukawa vrijdag.",
+   "body": "De onbevoegde toegang tot het elektronische aanvraagsysteem van Mynaportal werd afgelopen zaterdag ontdekt. Dezelfde dag blokkeerden de autoriteiten het externe verkeer. Zo kregen ze ruimte om te onderzoeken wat de gevolgen zijn, ook voor mogelijke datalekken.\n\nHet systeem ligt sindsdien uit voorzorg stil. Daardoor zijn sommige diensten niet beschikbaar. Zo kunnen mensen hun verhuizing niet doorgeven via een aanvraag voor een adreswijziging.\n\nBehalve nationale ID-nummers kunnen ook andere persoonsgegevens van de ongeveer 300.000 betrokkenen zijn buitgemaakt. Het gaat om mensen met een My Number-kaart, de Japanse nationale identiteitskaart.",
+   "published_at": "2026-12-25T05:47:55+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2136338127128252525"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2136357719661478089"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22440.jpg",
+    "credit": "Kyodo News",
+    "credit_url": "https://english.kyodonews.net/articles/-/95602",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-25T07:14:39.125262+00:00"
   },
   {
    "id": "c22426",
@@ -17402,34 +17430,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T19:47:04.639981+00:00"
-  },
-  {
-   "id": "c17847",
-   "headline": "Miljoenenvilla verwoest door grote brand in Arizona",
-   "rubriek": "Buitenland",
-   "lead": "Een luxe villa in de Amerikaanse staat Arizona is door een grote brand volledig verwoest. Het gaat om een woning met een waarde van miljoenen.",
-   "body": "De brand legde de villa in Arizona in de as. Het pand brandde volledig af.\n\nVan de verwoesting zijn beelden gemaakt met een drone. Op de video is te zien hoe de miljoenenvilla in vlammen opgaat.\n\nOver slachtoffers is niets gemeld.",
-   "published_at": "2026-12-17T12:03:39+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133533581825687974"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133549597653897710"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c17847.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/333308/video/drone-filmt-miljoenenvilla-in-vs-die-volledig-afbrandt.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T13:26:04.401753+00:00"
   }
  ]
 }
