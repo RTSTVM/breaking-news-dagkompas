@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-26T14:05:55.577959+00:00",
+ "generated": "2026-12-26T14:11:04.432589+00:00",
  "articles": [
+  {
+   "id": "c22937",
+   "headline": "Martínez en De Ligt missen Man United-duel tegen Nottingham Forest",
+   "rubriek": "Sport",
+   "lead": "Manchester United moet morgen in het duel met Nottingham Forest zonder Lisandro Martínez en Matthijs de Ligt. Trainer Pochettino bevestigde dat beide verdedigers ontbreken.",
+   "body": "Martínez en De Ligt zijn allebei niet inzetbaar voor de wedstrijd van United tegen Forest. Dat liet Pochettino weten.\n\nVolgens de trainer is Martínez dichter bij herstel dan De Ligt. De Argentijn lijkt dus eerder terug te keren dan zijn Nederlandse ploeggenoot.\n\nBeide spelers werken aan hun herstel. \"Ze maken nog steeds vorderingen, maar we moeten nog wachten\", zei Pochettino.",
+   "published_at": "2026-12-26T14:00:29+00:00",
+   "sources": [
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2136824474150547891"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2136825414957793645"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/31741511/pexels-photo-31741511.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Soccer Trippers",
+    "credit_url": "https://www.pexels.com/@soccer-trippers-2149979438",
+    "pexels_id": 31741511,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-26T14:11:04.420449+00:00"
+  },
   {
    "id": "c22905",
    "headline": "Auto van realityster NinoChello belandt in sloot bij Apeldoorn",
@@ -17448,34 +17476,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T23:36:39.350822+00:00"
-  },
-  {
-   "id": "c18282",
-   "headline": "Binance: post-quantum upgrades voor 80 procent af, doel eind januari 2027",
-   "rubriek": "Tech",
-   "lead": "Binance heeft zijn post-quantum-routekaart gepresenteerd. Ongeveer 80 procent van de geplande upgrades is klaar en de beurs trekt minstens 10 miljoen dollar uit om blockchainprojecten te steunen.",
-   "body": "Binance wil uiterlijk 31 januari 2027 een aantal beveiligde verbindingen en interne systemen voor sleutelbeheer hebben vernieuwd. Daarvoor gebruikt de beurs de door NIST gestandaardiseerde algoritmen ML-KEM en ML-DSA. Ongeveer 80 procent van de geplande upgrades is al afgerond.\n\nOok de opslag van klantengeld verandert. Eind maart 2027 wil Binance de cold wallets voor bitcoin en andere grote cryptomunten, voor zover die daarvoor in aanmerking komen, laten werken met adressen voor eenmalig gebruik. Zo wordt de publieke sleutel minder zichtbaar. Daarna volgt een update van de Proof of Reserves.\n\nBinance heeft bovendien minstens 10 miljoen dollar vastgelegd om blockchainprojecten te helpen bij hun eigen post-quantum-upgrades. Er staan 57 projecten op de lijst die hebben aangegeven te willen samenwerken.\n\nDe beurs benadrukt dat er op dit moment geen openbaar bewijs is dat quantumcomputers de handtekeningschema's kunnen kraken waarmee grote blockchains zijn beveiligd. Gebruikers hoeven hun tegoeden daarom niet over te boeken.",
-   "published_at": "2026-12-17T18:59:08+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/WuBlockchain/status/2133638139776557218"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2133694981520986307"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c18282.jpg",
-    "credit": "Wu Blockchain (Colin Wu)",
-    "credit_url": "https://x.com/WuBlockchain/status/2133638139776557218",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T22:50:27.481351+00:00"
   }
  ]
 }
