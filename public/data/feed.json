@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:00:34.781953+00:00",
+ "generated": "2026-12-26T15:05:45.629340+00:00",
  "news": [
   {
    "id": "c22945",
@@ -135,6 +135,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2136804047701016678"
+    }
+   ]
+  },
+  {
+   "id": "c22865",
+   "headline_nl": "Oppositieleider Joint List: Netanyahu zaait geweld voor rechtse betoging",
+   "summary_nl": "Het hoofd van de Joint List, de Arabisch-Israëlische partijenlijst, verwijt premier Netanyahu dat hij geweld aanwakkert voorafgaand aan een betoging van rechtse aanhangers. Het bericht is van de Israëlische krant Haaretz.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-26T15:05:45.629340+00:00",
+   "posted_at": "2026-12-26T10:45:06+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136775304119046523"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2136839478761095361"
     }
    ]
   },
@@ -504,8 +523,8 @@
   },
   {
    "id": "c22728",
-   "headline_nl": "Stampede bij kerstevenement in Nigeria: minstens 19 doden",
-   "summary_nl": "Bij een kerstevenement voor liefdadigheid in Nigeria is een stormloop ontstaan waarbij minstens 19 mensen om het leven kwamen. Het aantal slachtoffers kan nog stijgen en de oorzaak is nog niet bekend.",
+   "headline_nl": "Stampede bij kerstevenement in Nigeria: minstens 20 doden",
+   "summary_nl": "Bij een kerstevenement in Nigeria is een stampede ontstaan waarbij volgens RTL Nieuws minstens 20 mensen om het leven zijn gekomen. Het aantal slachtoffers kan nog oplopen.",
    "rubriek": "Buitenland",
    "score": 5.55,
    "verified_at": "2026-12-26T06:37:16.531348+00:00",
@@ -518,6 +537,10 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2136711326647132343"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2136839949592965487"
     }
    ]
   },
