@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:31:34.991998+00:00",
+ "generated": "2026-12-26T15:36:50.508351+00:00",
  "news": [
   {
    "id": "c22971",
@@ -379,6 +379,25 @@
     {
      "name": "Sporza",
      "url": "https://x.com/sporza/status/2136821463126864178"
+    }
+   ]
+  },
+  {
+   "id": "c22798",
+   "headline_nl": "Coinbase bevestigt kerstdag-exploit met 80 miljoen dollar aan cryptoopnames",
+   "summary_nl": "Coinbase heeft bevestigd dat een exploit op eerste kerstdag leidde tot cryptoopnames van ongeveer 80 miljoen dollar. Bybit bevroor eerder ruim 604.000 USDC die aan deze hack is gekoppeld.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-26T15:36:50.508351+00:00",
+   "posted_at": "2026-12-26T06:09:22+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2136705913700614408"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2136847715002675609"
     }
    ]
   },

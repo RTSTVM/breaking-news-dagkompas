@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:34:04.039667+00:00",
+ "generated": "2026-12-26T15:39:22.009532+00:00",
  "articles": [
   {
    "id": "c22971",
@@ -536,6 +536,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-26T13:50:42.156901+00:00"
+  },
+  {
+   "id": "c22798",
+   "headline": "Coinbase bevestigt kerstdag-exploit met 80 miljoen dollar aan cryptoopnames",
+   "rubriek": "Tech",
+   "lead": "Coinbase bevestigt dat aanvallers op eerste kerstdag een kwetsbaarheid in het platform misbruikten om bedrijfsgeld buit te maken. Het ging om opnames van naar schatting 80 miljoen dollar aan cryptovaluta.",
+   "body": "Vrijdagochtend meldde blockchainonderzoeker MLM op Telegram dat er in enkele uren ongeveer 80 miljoen dollar aan crypto bij Coinbase was opgenomen. Het ging vooral om USDC, een stablecoin gekoppeld aan de dollar, en om wat Coinbase Wrapped Bitcoin (cbBTC). Analyseplatform Lookonchain telde later 40 wallets, mogelijk in handen van dezelfde partij, die samen meer dan 86 miljoen dollar hadden opgenomen. Dat was meer dan 80 miljoen USDC en 115,5 cbBTC ter waarde van 5,76 miljoen dollar.\n\nHet grootste deel van het geld werd daarna omgewisseld voor 41.791 ETH, op dat moment ongeveer 66,79 miljoen dollar waard, en 18,68 miljoen DAI.\n\nCoinbase erkent dat aanvallers een bug in het platform uitbuitten. \"Er was geen toegang tot systemen of accounts van Coinbase. Via een bug in het platform is een klein bedrag aan bedrijfsgeld weggenomen\", schreef Coinbase Support op X. Volgens het bedrijf is de bug verholpen, jaagt het op de daders en probeert het de middelen terug te halen. Klantengeld en de bedrijfsvoering zijn niet geraakt.\n\nSecuritychef Jeff Lunglhofer zegt dat de kwetsbaarheid zat in de manier waarop Coinbase stortingen verwerkt. Het bedrijf ontdekte de bug eerder op de ochtend. Hij bedankte iedereen die op eerste kerstdag meehielp. Coinbase noemt het gestolen bedrag klein, maar zegt niet hoeveel het precies is. Ook zegt het bedrijf niet of de opnames aan de bug zijn gekoppeld.\n\nOp 30 september had Coinbase 8,6 miljard dollar aan kasgeld en kasequivalenten. In het derde kwartaal was de omzet ongeveer 1,2 miljard dollar. Als alle gemelde 86 miljoen dollar met de exploit samenhangt, gaat het om ongeveer 1 procent van die kaspositie.\n\nOnderzoeker Darcy meldde zaterdag dat ongeveer 604.095 USDC vanaf adressen van de vermoedelijke aanvaller naar zes stortingsadressen bij beurs Bybit ging. Dat gebeurde in 17 transacties op onder meer Ethereum en Base. Volgens Darcy stemde hij met Bybit af om het geld te bevriezen en volgt hij de crypto verder. Hij zegt ook dat de voorbereidingen voor de aanval mogelijk meer dan twee maanden eerder begonnen.\n\nEerder deze week maakte Coinbase al een datalek bekend na een cyberaanval op identiteitsverifieerder AU10TIX. Daarbij lagen namen, gegevens van identiteitsbewijzen en links naar ingestuurde beelden op straat.",
+   "published_at": "2026-12-26T06:09:22+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2136705913700614408"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2136847715002675609"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22798.jpg",
+    "credit": "BleepingComputer",
+    "credit_url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-26T15:39:21.997082+00:00"
   },
   {
    "id": "c22784",
@@ -17432,34 +17460,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T23:00:49.765291+00:00"
-  },
-  {
-   "id": "c18397",
-   "headline": "Real Madrid wint met 3-1 van Avila",
-   "rubriek": "Sport",
-   "lead": "Real Madrid heeft bij Real Ávila, een club uit het vierde niveau van Spanje, met 1-3 gewonnen. Denzel Dumfries opende na vijf minuten de score en maakte indruk op de Spaanse media.",
-   "body": "De Nederlandse rechtsback kreeg weer eens een kans bij Real Madrid en greep die met beide handen aan. Na een pass van Brahim nam hij de bal aan met rechts en schoot hem met links langs de doelman. Zo kwam Real Madrid vroeg op voorsprong.\n\nSpaanse kranten waren positief over zijn optreden. Een sportkrant schreef dat Dumfries een van de grootste slachtoffers is geworden van de onstuitbare Federico Valverde, maar nu de onverwachte redder van Real Madrid was. Volgens die krant heeft hij meer het DNA van een vleugelspeler dan van een vleugelverdediger en komt hij het best tot zijn recht op de helft van de tegenstander.\n\nEen andere krant noemde het doelpunt het begin van talloze uitstapjes van Dumfries naar het strafschopgebied van Ávila. Na vijf minuten was het krachtsverschil tussen beide ploegen volgens die krant al duidelijk. Een derde krant stelde dat het meeste gevaar van Real Madrid kwam van de Oranje-international en zijn versnellingen.\n\nDe thuisploeg begon overigens goed en deed lange tijd, los van die vroege treffer, niet onder voor de bezoeker. In het Estadio Municipal Adolfo Suárez was de sfeer uitstekend. Het thuispubliek klapte de handen stuk en scandeerde \"Yes we can\" toen Ávila voor de rust naar de kleedkamer ging.\n\nVolgens een Spaanse krant zal trainer José Mourinho niet tevreden zijn geweest over de eerste helft. Alleen Dumfries en Brahim zorgden daarin voor echte sprankeling.",
-   "published_at": "2026-12-17T21:52:15+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/FabrizioRomano/status/2133681705278161255"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/VI_nl/status/2133836513066512848"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c18397.jpg",
-    "credit": "Fabrizio Romano",
-    "credit_url": "https://x.com/FabrizioRomano/status/2133681705278161255",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-18T08:15:09.159612+00:00"
   }
  ]
 }
