@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:45:19.035004+00:00",
+ "generated": "2026-12-26T20:50:25.506106+00:00",
  "news": [
   {
    "id": "c23054",
@@ -193,6 +193,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2136892437683450324"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2136926338095218769"
     }
    ]
   },
@@ -441,6 +445,29 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2136830528426766408"
+    }
+   ]
+  },
+  {
+   "id": "c22943",
+   "headline_nl": "Arabische taxichauffeur in Haifa met pepperspray aangevallen door Joodse passagier",
+   "summary_nl": "In Haifa is een Arabische taxichauffeur met pepperspray besproeid door een Joodse passagier, volgens The Times of Israel. Het incident wordt als racistische aanval beschreven.",
+   "rubriek": "Buitenland",
+   "score": 4.6,
+   "verified_at": "2026-12-26T20:50:25.506106+00:00",
+   "posted_at": "2026-12-26T14:20:48+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2136829587174969486"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2136852151817359415"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136926291748180452"
     }
    ]
   },

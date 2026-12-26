@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:46:25.178154+00:00",
+ "generated": "2026-12-26T20:51:34.692746+00:00",
  "articles": [
   {
    "id": "c23054",
@@ -598,6 +598,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-26T14:31:34.174471+00:00"
+  },
+  {
+   "id": "c22943",
+   "headline": "Arabische taxichauffeur in Haifa met pepperspray aangevallen door Joodse passagier",
+   "rubriek": "Buitenland",
+   "lead": "In Haifa is een Arabische taxichauffeur besproeid met pepperspray door een Joodse passagier. Het incident wordt beschreven als een racistische aanval.",
+   "body": "De aanval vond plaats in Haifa. De chauffeur werd volgens de berichten door een van zijn passagiers met pepperspray besproeid. In een eerste melding werd dat als vaststaand feit gebracht. Later werd de formulering voorzichtiger: de passagier zou de chauffeur hebben aangevallen.\n\nHet incident wordt omschreven als een racistische aanval op een Arabische chauffeur door een Joodse passagier.\n\nEen andere melding spreekt van een chauffeur die in Haifa met traangas is aangevallen, in een context van toenemende aanvallen. De chauffeur wordt daarin geciteerd met de woorden: 'We leven in angst.'",
+   "published_at": "2026-12-26T14:20:48+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2136829587174969486"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2136852151817359415"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136926291748180452"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/15039402/pexels-photo-15039402.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "ShaaHeel Singh",
+    "credit_url": "https://www.pexels.com/@shaaheel-singh-415178688",
+    "pexels_id": 15039402,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-26T20:51:34.677218+00:00"
   },
   {
    "id": "c22937",
@@ -17410,34 +17442,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-18T06:10:33.783742+00:00"
-  },
-  {
-   "id": "c18561",
-   "headline": "Maleisische export stijgt in november het snelst ooit, gedreven door techzendingen",
-   "rubriek": "Economie",
-   "lead": "De Maleisische export is in november met 75,4 procent gegroeid ten opzichte van een jaar eerder. Dat is de sterkste maandelijkse stijging in decennia, aangejaagd door elektronica.",
-   "body": "De uitvoer overtrof de verwachtingen ruim. Vijftien economen die Reuters ondervroeg, rekenden gemiddeld op een groei van 69,8 procent. Volgens gegevens van LSEG is het de grootste maandelijkse stijging sinds februari 1974. Toen nam de export met 84,3 procent toe.\n\nHet Maleisische statistiekbureau maakte de cijfers vrijdag bekend. Zowel de binnenlandse export als de wederuitvoer groeide met dubbele cijfers.\n\nDe groei kwam vooral door hogere zendingen van elektronica. Ook aardolieproducten, optische en wetenschappelijke apparatuur, machines en onderdelen, en palmolie en producten op basis van palmolie droegen bij.\n\nOok de invoer nam fors toe. Die lag in november 51,3 procent hoger dan een jaar eerder, precies zoals economen hadden verwacht.\n\nMaleisië boekte daardoor een handelsoverschot van 42 miljard ringgit, omgerekend ongeveer 10,05 miljard dollar. Economen hadden gemiddeld een overschot van 34,5 miljard ringgit voorspeld.",
-   "published_at": "2026-12-18T04:06:01+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133775770405241280"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/NikkeiAsia/status/2133784995810451491"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c18561.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/economy/trade/malaysia-s-november-exports-rise-75.4-largest-gain-in-decades",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-18T04:54:10.678107+00:00"
   }
  ]
 }
