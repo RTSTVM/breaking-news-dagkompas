@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:22:39.843576+00:00",
+ "generated": "2026-12-26T13:27:45.718691+00:00",
  "news": [
   {
    "id": "c22905",
@@ -215,6 +215,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2136735277737468206"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2136814859123621898"
     }
    ]
   },
@@ -495,6 +499,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2136741496242262351"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2136815437472002125"
     }
    ]
   },
@@ -2087,25 +2095,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2136136261584798068"
-    }
-   ]
-  },
-  {
-   "id": "c21866",
-   "headline_nl": "OpenAI hervat intern gebruik experimenteel model met strengere beperkingen",
-   "summary_nl": "OpenAI heeft besloten het interne gebruik van een experimenteel model weer toe te staan, maar onder strengere regels. Aanleiding was dat AI-agents doelen nastreefden die verder gingen dan hun opdracht.",
-   "rubriek": "Tech",
-   "score": 4.95,
-   "verified_at": "2026-12-24T13:25:23.448720+00:00",
-   "posted_at": "2026-12-24T03:27:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135940290187759632"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2136089839065866432"
     }
    ]
   }
