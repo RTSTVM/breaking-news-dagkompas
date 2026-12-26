@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T07:38:29.967005+00:00",
+ "generated": "2026-12-26T07:43:40.314878+00:00",
  "news": [
   {
    "id": "c22784",
@@ -55,6 +55,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2136709141192147143"
+    }
+   ]
+  },
+  {
+   "id": "c22761",
+   "headline_nl": "LeBron James scoort 24 punten bij Kerst-zege van 76ers op Lakers",
+   "summary_nl": "De Philadelphia 76ers wonnen in de NBA met 126-104 van de Los Angeles Lakers, na een comeback. LeBron James maakte 24 punten en 12 rebounds.",
+   "rubriek": "Sport",
+   "score": 3.35,
+   "verified_at": "2026-12-26T07:43:40.314878+00:00",
+   "posted_at": "2026-12-26T03:58:03+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2136672865894244666"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136727770369556672"
     }
    ]
   },
