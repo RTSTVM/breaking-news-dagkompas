@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-26T15:12:51.494901+00:00",
+ "generated": "2026-12-26T15:18:00.851445+00:00",
  "articles": [
+  {
+   "id": "c22959",
+   "headline": "Verpleegkundigen in Emmen trekken collega op bureaustoel door gang",
+   "rubriek": "Binnenland",
+   "lead": "Een video van verpleegkundigen in Emmen die een collega op een bureaustoel door een gang trekken, gaat de wereld over. De beelden verschenen eerste kerstdag online.",
+   "body": "In de video is te zien hoe verpleegkundigen in Emmen een collega op een bureaustoel door een gang trekken. NU.nl deelde de beelden op zaterdag 26 december.\n\nDe video is een kerstvideo van verpleegkundigen uit het ziekenhuis in Emmen. De beelden verspreiden zich internationaal.\n\nDe verpleegkundigen reageren verrast op de aandacht. ’Dit hadden we totaal niet verwacht’, is hun reactie.",
+   "published_at": "2026-12-26T14:54:09+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136837979859525750"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136842373556486569"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22959.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/333581/video/verpleegkundigen-in-emmen-scoren-miljoenen-views-met-kerstvideo.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-26T15:18:00.838773+00:00"
+  },
   {
    "id": "c22950",
    "headline": "Club Brugge laat dubbele voorsprong liggen tegen Charleroi",
@@ -17432,38 +17460,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T21:52:43.684456+00:00"
-  },
-  {
-   "id": "c18381",
-   "headline": "Block betaalt bijna 1 miljard dollar om Amerikaans witwasonderzoek te schikken",
-   "rubriek": "Economie",
-   "lead": "Betalingsbedrijf Block, het bedrijf achter Cash App en Square, betaalt bijna 1 miljard dollar om een Amerikaans strafrechtelijk onderzoek naar witwassen te schikken. Het ministerie van Justitie beschuldigt het bedrijf van moedwillig falend toezicht.",
-   "body": "Het Amerikaanse openbaar ministerie in Manhattan heeft Block aangeklaagd wegens het opzettelijk niet op orde hebben van een effectief programma tegen witwassen. Volgens Justitie overtrad het bedrijf daarmee de Bank Secrecy Act. Via Cash App liepen transacties die misdrijven financierden, zoals mensenhandel en kinderuitbuiting.\n\nBlock gaat akkoord met een strafrechtelijke sanctie van ruim 964 miljoen dollar. Die bestaat uit een boete van 200 miljoen dollar en ongeveer 764 miljoen dollar aan verbeurdverklaring. Daarvan gaat 200 miljoen dollar af als verrekening voor eerdere boetes van toezichthouders voor vergelijkbaar gedrag. Het bedrijf krijgt een uitgestelde vervolging: de zaak ligt drie jaar stil terwijl Block zijn controles op orde brengt.\n\nHet gaat om de periode van eind 2019 tot begin 2023. Volgens het openbaar ministerie schrapte Block controles die voorkwamen dat geblokkeerde gebruikers opnieuw een account openden. Klanten konden onbeperkt accounts aanmaken. In 2020 werden 269.431 accounts geopend met slechts 2.305 Social Security-nummers. Ook waren er onbeperkt pogingen mogelijk om een identiteit te verifiëren. Medio 2021 lagen er meer dan 250.000 onbehandelde meldingen van verdachte transacties.\n\nDe bitcoinhandel in Cash App stond volgens de aanklagers centraal. Al in 2019 waarschuwde een interne compliancemelding dat zwak toezicht de app tot een witwasplatform kon maken. In januari 2021 had ongeveer 53 procent van de gecontroleerde bitcoinaccounts een vervalste of onverifieerbare identiteit. Tussen januari 2022 en februari 2023 liep bijna de helft van alle bitcoinbetalingen tussen gebruikers, zo'n 424 miljoen dollar, via geschorste of gesloten accounts.\n\n\"Block koos voor zijn winstcijfers boven zijn plicht om het Amerikaanse publiek te beschermen tegen ernstige misdrijven\", zei A. Tysen Duva, assistent-procureur-generaal bij de strafrechtafdeling van Justitie.\n\nDe schikking volgt op jaren van druk. In 2023 beschuldigde short-seller Hindenburg Cash App in een rapport van het faciliteren van fraude, en dat jaar begonnen de federale aanklagers hun onderzoek. In 2025 betaalde Block 40 miljoen dollar aan toezichthouders in New York voor vergelijkbare tekortkomingen. Het bedrijf heeft onlangs een federale banklicentie aangevraagd om bitcoin te bewaren en stablecoins af te wikkelen.",
-   "published_at": "2026-12-17T21:07:02+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133670329578889340"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/FT/status/2133688708691824981"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2133694351742005699"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c18381.jpg",
-    "credit": "Financial Times",
-    "credit_url": "https://x.com/FT/status/2133688708691824981",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T22:50:18.948356+00:00"
   }
  ]
 }
