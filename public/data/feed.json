@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-26T20:40:15.870387+00:00",
+ "generated": "2026-12-26T20:45:19.035004+00:00",
  "news": [
+  {
+   "id": "c23054",
+   "headline_nl": "Politie ruimt protest in Tel Aviv met waterkanon; drie arrestaties, vijf agenten gewond",
+   "summary_nl": "Bij een protest in Tel Aviv heeft de politie een waterkanon en lichtgranaten ingezet om betogers te verwijderen. Vijf agenten raakten gewond en drie mensen werden aangehouden.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-26T20:45:19.035004+00:00",
+   "posted_at": "2026-12-26T20:03:51+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2136915916885573971"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136925631212630064"
+    }
+   ]
+  },
   {
    "id": "c23052",
    "headline_nl": "Israël probeerde Hezbollah-commandant Bilal Abu Issa te doden met luchtaanval",
@@ -2229,25 +2248,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/thr/status/2136212216336855433"
-    }
-   ]
-  },
-  {
-   "id": "c22006",
-   "headline_nl": "Singapore: mogelijke AI-hack treft zorggroep, gegevens van 1,1 miljoen inwoners blootgesteld",
-   "summary_nl": "Een zorggroep in Singapore is mogelijk getroffen door een AI-gestuurde hack, waarbij de gegevens van ruim 1,1 miljoen inwoners zijn blootgesteld. De omvang en oorzaak van de datalek worden nog onderzocht.",
-   "rubriek": "Tech",
-   "score": 5.55,
-   "verified_at": "2026-12-24T20:44:08.981551+00:00",
-   "posted_at": "2026-12-24T09:31:06+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2136031903509889099"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/bleepincomputer/status/2136199228405830131"
     }
    ]
   },
