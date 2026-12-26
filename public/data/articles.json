@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:39:08.514787+00:00",
+ "generated": "2026-12-26T12:44:16.735866+00:00",
  "articles": [
   {
    "id": "c22890",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-26T12:13:46.018585+00:00"
+  },
+  {
+   "id": "c22866",
+   "headline": "Israëlische troepen doden twee Palestijnen die Gele Lijn in noorden Gaza overstaken",
+   "rubriek": "Buitenland",
+   "lead": "Israëlische soldaten hebben vrijdagochtend in het noorden van de Gazastrook twee Palestijnen gedood die de zogeheten Gele Lijn overstaken. Het Israëlische leger noemt hen terroristen die een directe dreiging vormden.",
+   "body": "Het Israëlische leger meldt dat twee Palestijnse strijders de 'Gele Lijn' in het noorden van de Gazastrook overstaken. Soldaten doodden beide mannen.\n\nVolgens het leger kwamen de twee op een manier op de troepen af die een onmiddellijke dreiging vormde. Daarom openden de militairen het vuur.\n\nHet leger omschrijft de twee als 'terroristen'. Dat is de lezing van het Israëlische leger zelf.",
+   "published_at": "2026-12-26T10:51:56+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2136777022575685685"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136804047701016678"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5104743/pexels-photo-5104743.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "logan hansen",
+    "credit_url": "https://www.pexels.com/@logan-hansen-1521581",
+    "pexels_id": 5104743,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-26T12:44:16.720534+00:00"
   },
   {
    "id": "c22861",
@@ -17444,34 +17472,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T18:19:38.655693+00:00"
-  },
-  {
-   "id": "c18207",
-   "headline": "Coinbase's Base schakelt Aave, Uniswap en 31 anderen in tegen quantumdreiging",
-   "rubriek": "Tech",
-   "lead": "Base, het netwerk van Coinbase, start een werkgroep om zich voor te bereiden op quantumcomputers. Er doen 33 oprichtende leden mee, onder wie Aave, Uniswap en Ledger.",
-   "body": "De werkgroep draait om post-quantum cryptografie: beveiliging die bestand moet zijn tegen de dreiging van quantumcomputers. Het initiatief is vrijwillig en niet bindend. Wie meedoet, zegt dus niets toe waar hij later aan gehouden kan worden.\n\nDe groep begint in januari. Het doel is om post-quantum accounts voor te bereiden op Base. Die zouden al in het eerste kwartaal van 2027 beschikbaar kunnen komen.\n\nGebruikers van Base hoeven hun tegoeden niet te verplaatsen. Het netwerk meldt dat er voor hen geen actie nodig is.\n\nNaast Aave, Uniswap en Ledger telt de groep nog dertig andere oprichtende leden. In totaal zijn dat er dus 33.",
-   "published_at": "2026-12-17T18:02:36+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/CoinDesk/status/2133623913078820873"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/DecryptMedia/status/2133683657189548251"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/30547566/pexels-photo-30547566.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Pachon in Motion",
-    "credit_url": "https://www.pexels.com/@pachon-in-motion-426015731",
-    "pexels_id": 30547566,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T22:08:20.438367+00:00"
   }
  ]
 }
