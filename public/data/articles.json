@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T09:40:06.597681+00:00",
+ "generated": "2026-12-26T09:45:18.217460+00:00",
  "articles": [
   {
    "id": "c22828",
@@ -284,6 +284,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-26T02:51:56.208851+00:00"
+  },
+  {
+   "id": "c22732",
+   "headline": "Verenigd Koninkrijk verbiedt sponsordeals met gokbedrijven zonder Britse licentie",
+   "rubriek": "Economie",
+   "lead": "Gokbedrijven zonder Britse vergunning mogen in het Verenigd Koninkrijk vanaf augustus 2027 geen sponsordeals meer sluiten met sportteams. De Britse regering wil klanten beschermen tegen ongereguleerde aanbieders.",
+   "body": "Het verbod gaat in augustus 2027 in. Dan begint voor de meeste sportteams het nieuwe seizoen, onder meer voor de voetbalclubs in de Premier League. Het geldt voor alle sportteams. Voor langlopende contracten komen geen uitzonderingen: het maakt niet uit wanneer een team de afspraken met een sponsor heeft gemaakt.\n\nDe Britse overheid pakt al langer gokbedrijven aan die buiten het land zijn gevestigd. Die bedrijven mogen in het Verenigd Koninkrijk niet actief zijn. Toch kunnen ze hun naamsbekendheid vergroten door gebruik te maken van Britse atleten en sportteams.\n\nEerder was al besloten dat Premier League-clubs geen gokbedrijven meer op de voorkant van hun shirts mogen laten zien. Daardoor moesten ongeveer tien teams op zoek naar een nieuwe sponsor. Een aantal van hen heeft die nog altijd niet gevonden.\n\nHet nieuwe verbod treft naar verwachting nog meer teams. Crystal Palace en Sunderland hebben bijvoorbeeld gokbedrijven op de mouwen van hun shirts staan.\n\nCultuurminister Lisa Nandy legt uit waarom de regering ingrijpt. \"Miljoenen Britten houden ervan om op sportwedstrijden in te zetten. Maar deze bedrijven zonder vergunning houden zich niet aan de regels. Ze dragen geen verantwoordelijkheid en garanderen niet dat je wordt uitbetaald.\"",
+   "published_at": "2026-12-26T00:12:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136615993958928534"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136757249271795874"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22732.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6421027/britten-zetten-volgende-stap-in-strijd-tegen-gokbedrijven.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-26T09:45:18.204006+00:00"
   },
   {
    "id": "c22728",
@@ -17444,34 +17472,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T17:11:39.600778+00:00"
-  },
-  {
-   "id": "c18160",
-   "headline": "Nvidia's plan om chips te verhuren kan omzetgroei fors drukken",
-   "rubriek": "Tech",
-   "lead": "Nvidia overweegt om een deel van zijn chips te verhuren in plaats van te verkopen. Daardoor kan de gemelde omzetgroei lager uitvallen: 65 procent in plaats van de gerapporteerde 103 procent in het afgelopen kwartaal.",
-   "body": "Die cijfers komen van een analyse van Anita Ramaswamy. Zij rekende met een huurperiode van vijf jaar, of een economische levensduur van vijf jaar. Op die basis zou de omzet van Nvidia in het oktoberkwartaal 65 procent hoger zijn uitgekomen dan een jaar eerder. Het bedrijf meldde zelf een groei van 103 procent.\n\nHet verschil laat zien wat een verhuurmodel doet met de boekhouding. Bij verkoop komt de opbrengst in één keer binnen. Bij verhuur loopt die over de jaren uit.\n\nNvidia is inmiddels begonnen met het voorstellen van prijsafspraken en andere details van een nieuw businessmodel. Het bedrijf houdt daarbij zelf de eigendom van datacenterservers buiten de Verenigde Staten. De opbrengsten deelt Nvidia met cloudaanbieders.",
-   "published_at": "2026-12-17T17:00:40+00:00",
-   "sources": [
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2133608327309353331"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2133635349381333028"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/17489160/pexels-photo-17489160.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "panumas nikhomkhai",
-    "credit_url": "https://www.pexels.com/@cookiecutter",
-    "pexels_id": 17489160,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T18:55:36.839852+00:00"
   }
  ]
 }
