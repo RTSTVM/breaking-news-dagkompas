@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:09:19.989808+00:00",
+ "generated": "2026-12-26T08:14:29.120825+00:00",
  "news": [
   {
    "id": "c22812",
@@ -74,6 +74,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2136709141192147143"
+    }
+   ]
+  },
+  {
+   "id": "c22766",
+   "headline_nl": "Sneeuwval aan Japanse westkust: Japan Airlines en ANA schrappen 117 vluchten",
+   "summary_nl": "Een koudegolf heeft sneeuw over de westkust van Japan gebracht, wat landingen en opstijgingen bemoeilijkt. Japan Airlines en All Nippon Airways hebben samen 117 vluchten geannuleerd op zaterdag.",
+   "rubriek": "Buitenland",
+   "score": 3.2,
+   "verified_at": "2026-12-26T08:14:29.120825+00:00",
+   "posted_at": "2026-12-26T04:05:29+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2136674738504442364"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136735277737468206"
     }
    ]
   },

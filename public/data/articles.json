@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:13:26.768232+00:00",
+ "generated": "2026-12-26T08:18:40.892276+00:00",
  "articles": [
   {
    "id": "c22812",
@@ -112,6 +112,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-26T06:30:27.686134+00:00"
+  },
+  {
+   "id": "c22766",
+   "headline": "Sneeuwval aan Japanse westkust: Japan Airlines en ANA schrappen 117 vluchten",
+   "rubriek": "Buitenland",
+   "lead": "Een koudegolf brengt zware sneeuw naar de westkust van Japan. Japan Airlines en All Nippon Airways schrapten zaterdag samen 117 vluchten, omdat opstijgen en landen moeilijk is.",
+   "body": "De sneeuw trof zaterdag vooral de kust aan de Japanse Zee. Daardoor hebben vliegtuigen moeite om veilig op te stijgen en te landen. De twee grootste Japanse luchtvaartmaatschappijen annuleerden samen 117 vluchten.\n\nHet Japanse weerbureau waarschuwde zaterdag voor zware sneeuwval, vooral in het noorden en westen langs de kust van de Japanse Zee. De oorzaak is een sterk winters drukpatroon. Het bureau riep mensen op rekening te houden met verstoringen in het verkeer en waarschuwde ook voor lawines.\n\nEen lagedrukgebied beweegt vanaf de oostkust van het land in noordoostelijke richting naar het water bij de Koerilen. Het winterse drukpatroon blijft volgens het weerbureau tot en met zondag bestaan. Ook op plekken aan de kust waar het normaal weinig sneeuwt, kan zwaar sneeuwweer voorkomen.\n\nIn de 24 uur tot zondagochtend 06.00 uur verwacht het bureau tot 80 centimeter sneeuw in de regio Kinki en tot 70 centimeter in de regio Chugoku, beide in West-Japan. In de regio Hokuriku in Midden-Japan kan tot 60 centimeter vallen. In de regio Tohoku in het noordoosten gaat het om maximaal 50 centimeter.\n\nHet drukpatroon zwakt af, maar er blijft koude lucht naar de Japanse eilanden stromen. Daardoor blijft het risico bestaan dat de sneeuw zich langs de kust ophoopt.",
+   "published_at": "2026-12-26T04:05:29+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2136674738504442364"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2136735277737468206"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22766.jpg",
+    "credit": "Kyodo News",
+    "credit_url": "https://english.kyodonews.net/articles/-/95656",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-26T08:18:40.879141+00:00"
   },
   {
    "id": "c22761",
@@ -17444,34 +17472,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-17T17:11:51.787092+00:00"
-  },
-  {
-   "id": "c18152",
-   "headline": "Datalek: paspoortkopieën mogelijk in verkeerde handen",
-   "rubriek": "Tech",
-   "lead": "Bij een externe dienstverlener van Booking.com is mogelijk een datalek geweest. Een onbevoegde derde kreeg mogelijk toegang tot identiteitsdocumenten van klanten, zoals paspoorten en identiteitskaarten.",
-   "body": "Het gaat om een dienstverlener die Booking.com inschakelt om de identiteit van personen te verifiëren. Volgens een woordvoerder van Booking.com heeft een onbevoegde derde partij mogelijk toegang gekregen tot bepaalde gegevens die mensen aan dit bedrijf hebben verstrekt. Daaronder zitten persoonsgegevens in de vorm van identiteitskaarten en paspoorten.\n\nDe eigen systemen en platforms van Booking.com zijn volgens het bedrijf niet getroffen. De dienstverlener heeft beveiligingsmaatregelen genomen. Om welke dienstverlener het gaat, zegt Booking.com niet. Ook maakt het bedrijf niet bekend van hoeveel mensen gegevens zijn gelekt.\n\nBooking.com raadt klanten in een e-mail aan alert te zijn op phishingtelefoontjes. Het bedrijf adviseert verder om voor online accounts verschillende wachtwoorden te gebruiken, antivirussoftware te installeren en regelmatig bankafschriften, creditcardafschriften, e-mails, spaarpunten en belastingdocumenten te controleren.\n\nHet lek komt op een dag dat de Autoriteit Persoonsgegevens (AP) meldt dat het aantal datalekken door cyberaanvallen razendsnel toeneemt. Daarbij wordt vooral gebruikgemaakt van AI, aldus de toezichthouder. De AP telde in een week al meer dan 500 datalekken. Vorig jaar registreerde de privacywaakhond bijna 2.500 lekken. Organisaties worden opgeroepen maatregelen te nemen.\n\nCybercriminelen dringen volgens de AP systemen van bedrijven en organisaties binnen om grote hoeveelheden persoonsgegevens buit te maken. Die kunnen ze doorverkopen op het darkweb of gebruiken om getroffen organisaties en hun klanten af te persen. Mensen kunnen daardoor slachtoffer worden van oplichting, fraude of afpersing.\n\nDit jaar waren er onder meer datalekken bij telecomprovider Odido, sportschoolketen Basic-Fit en ChipSoft, het bedrijf achter het systeem dat een groot deel van de Nederlandse ziekenhuizen gebruikt. Bij de hack bij Odido lekten ook paspoortgegevens.",
-   "published_at": "2026-12-17T16:54:15+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133606712112218490"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/RTLnieuws/status/2133610892931772871"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c18152.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/economie/6420256/datalek-bij-bookingcom-paspoortkopieen-mogelijk-in-verkeerde-handen.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-17T17:22:12.416510+00:00"
   }
  ]
 }
