@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:43:10.070908+00:00",
+ "generated": "2026-12-26T13:48:15.190921+00:00",
  "news": [
   {
    "id": "c22905",
@@ -102,8 +102,8 @@
   },
   {
    "id": "c22828",
-   "headline_nl": "Boko Haram doodt 56 Tsjadische soldaten nabij grens met Niger",
-   "summary_nl": "Het Tsjadische leger meldt dat jihadistische strijders van Boko Haram 56 soldaten hebben gedood in de buurt van de grens met Niger. Het is niet duidelijk of er meer aanvallen zijn geweest.",
+   "headline_nl": "Boko Haram doodt 56 Tsjadische soldaten; meer dan 200 jihadisten gesneuveld",
+   "summary_nl": "Boko Haram heeft 56 Tsjadische soldaten gedood nabij de grens met Niger. Bij het gevecht zijn volgens Euronews ook meer dan 200 Boko Haram-strijders omgekomen, onder wie vier hoge commandanten.",
    "rubriek": "Buitenland",
    "score": 6.9,
    "verified_at": "2026-12-26T09:00:28.997469+00:00",
@@ -120,6 +120,10 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2136811768509075861"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2136820383726686524"
     }
    ]
   },
@@ -158,6 +162,29 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2136729370521661735"
+    }
+   ]
+  },
+  {
+   "id": "c22805",
+   "headline_nl": "Casasola heeft oppermacht in wereldbekerveldrit in Gavere",
+   "summary_nl": "In de wereldbekerveldrit in Gavere rijdt Casasola ver voor het veld uit. Concurrenten komen niet in de buurt van de Spanjaard.",
+   "rubriek": "Sport",
+   "score": 3.45,
+   "verified_at": "2026-12-26T13:48:15.190921+00:00",
+   "posted_at": "2026-12-26T07:00:00+00:00",
+   "sources": [
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/wielerflits/status/2136718657686564875"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/wielerflits/status/2136794161466454384"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136820469978276144"
     }
    ]
   },
@@ -334,6 +361,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2136716127371776277"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136820475078508950"
     }
    ]
   },
@@ -2007,33 +2038,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2136153829611610321"
-    }
-   ]
-  },
-  {
-   "id": "c22022",
-   "headline_nl": "Zelfmoordaanslager doodt minstens 27 mensen bij begrafenis in noordwest-Pakistan",
-   "summary_nl": "Bij een zelfmoordaanslag op een begrafenis in noordwest-Pakistan zijn minstens 27 mensen om het leven gekomen en zijn er tientallen gewond geraakt. Het dodental was eerder 14 en is inmiddels opgelopen.",
-   "rubriek": "Buitenland",
-   "score": 7.45,
-   "verified_at": "2026-12-24T13:45:54.703679+00:00",
-   "posted_at": "2026-12-24T09:52:54+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2136037391450399221"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136094549512441898"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2136105686140633266"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2136110606986199506"
     }
    ]
   },
