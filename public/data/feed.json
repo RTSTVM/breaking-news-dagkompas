@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:01:38.848767+00:00",
+ "generated": "2026-12-26T10:06:47.736861+00:00",
  "news": [
   {
    "id": "c22828",
@@ -154,6 +154,25 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/adsportwereld/status/2136730850720969207"
+    }
+   ]
+  },
+  {
+   "id": "c22758",
+   "headline_nl": "Kim Jong Un opent skioord en noemt het een teken van 'beschaafd leven'",
+   "summary_nl": "Noord-Korea's leider Kim Jong Un heeft een nieuw skioord geopend, dat hij presenteert als bewijs van een 'beschaafd leven'. Het is volgens de staatsmedia een propagandistisch project.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-26T10:06:47.736861+00:00",
+   "posted_at": "2026-12-26T03:44:44+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2136669515534704861"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2136763466719347084"
     }
    ]
   },
@@ -2312,33 +2331,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2136089839065866432"
-    }
-   ]
-  },
-  {
-   "id": "c21787",
-   "headline_nl": "Amerikaanse aandelen stijgen met Nvidia en verlengde handelswapenstilstand",
-   "summary_nl": "De jaarafsluitingsrally zette woensdag door op Wall Street, mede dankzij winst bij Nvidia. Beleggers reageerden ook positief op de verlenging van de handelswapenstilstand tussen de VS en China.",
-   "rubriek": "Economie",
-   "score": 5.2,
-   "verified_at": "2026-12-24T10:03:05.656553+00:00",
-   "posted_at": "2026-12-23T22:01:48+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135858436302897506"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135878416893157612"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/wsjmarkets/status/2136038305523196376"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2136107190838542385"
     }
    ]
   }
