@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T06:52:29.148314+00:00",
+ "generated": "2026-12-26T06:57:38.485369+00:00",
  "news": [
   {
    "id": "c22772",
@@ -55,6 +55,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2136694885998633072"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2136716127371776277"
     }
    ]
   },
@@ -2317,29 +2321,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2136136261584798068"
-    }
-   ]
-  },
-  {
-   "id": "c21893",
-   "headline_nl": "VS kunnen 45 miljard dollar verdienen aan EU-verbod op Russisch LNG",
-   "summary_nl": "Volgens de Financial Times rekenen de Verenigde Staten op een extra opbrengst van circa 45 miljard dollar door het Europese verbod op Russisch LNG. Dit zou de Amerikaanse export van gas naar Europa sterk vergroten.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-24T06:56:51.565591+00:00",
-   "posted_at": "2026-12-24T05:32:43+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2135971915491647852"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2135984570189168924"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135992385800638940"
     }
    ]
   },
