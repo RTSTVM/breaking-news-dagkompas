@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T06:27:09.228184+00:00",
+ "generated": "2026-12-26T06:32:12.804430+00:00",
  "news": [
   {
    "id": "c22772",
@@ -17,6 +17,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2136709141192147143"
+    }
+   ]
+  },
+  {
+   "id": "c22751",
+   "headline_nl": "Japanse parlementariërs bezoeken executiekamer, weinig debat over doodstraf",
+   "summary_nl": "Leden van het Japanse parlement hebben de executiekamer bezocht. Het bezoek vindt plaats terwijl er in Japan weinig debat is over de doodstraf.",
+   "rubriek": "Buitenland",
+   "score": 3.95,
+   "verified_at": "2026-12-26T06:32:12.804430+00:00",
+   "posted_at": "2026-12-26T03:04:57+00:00",
+   "sources": [
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2136659503584313535"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2136710658427421022"
     }
    ]
   },
