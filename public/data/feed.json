@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-27T07:06:44.893722+00:00",
+ "generated": "2026-12-27T07:11:50.723476+00:00",
  "news": [
+  {
+   "id": "c23143",
+   "headline_nl": "Grote brand in botenloods in Friesland; brandweer probeert uitbreiding te voorkomen",
+   "summary_nl": "In een botenloods in Friesland woedt een grote brand die de brandweer in de uren na het uitbreken nog bestrijdt. Hulpdiensten proberen te voorkomen dat het vuur overslaat naar aangrenzende gebouwen.",
+   "rubriek": "Binnenland",
+   "score": 5.1,
+   "verified_at": "2026-12-27T07:11:50.723476+00:00",
+   "posted_at": "2026-12-27T05:35:23+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137059751158554947"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137083089608126553"
+    }
+   ]
+  },
   {
    "id": "c23125",
    "headline_nl": "Negen jonge doden bij gedrang bij concert Tiakola in Kameroen",
@@ -2154,29 +2173,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2136418117475533057"
-    }
-   ]
-  },
-  {
-   "id": "c22440",
-   "headline_nl": "Japan: gegevens van circa 300.000 mensen mogelijk gelekt bij hack overheidsportaal",
-   "summary_nl": "Bij een hack van een Japans overheidsportaal kunnen nationale ID-nummers en bankgegevens van circa 300.000 mensen zijn gelekt, meldt het Digitaal Agentschap. Het onderzoek naar de omvang van het datalek is nog gaande.",
-   "rubriek": "Tech",
-   "score": 4.95,
-   "verified_at": "2026-12-25T07:10:56.542792+00:00",
-   "posted_at": "2026-12-25T05:47:55+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2136338127128252525"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2136357719661478089"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2136365339805917334"
     }
    ]
   },
