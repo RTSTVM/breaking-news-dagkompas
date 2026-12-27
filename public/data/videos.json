@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-27T09:15:03.034820+00:00",
+ "generated": "2026-12-27T11:20:38.274749+00:00",
  "videos": [
+  {
+   "date": "2026-12-27",
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c23166",
+   "headline_nl": "Israëlische aanval in Libanon doodt stafchef van Hezbollah",
+   "rubriek": "Buitenland",
+   "duration_s": 30,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-27/item_2_112032.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-27/item_2_112032.jpg",
+   "produced_at": "2026-12-27T11:20:38.274554+00:00"
+  },
   {
    "date": "2026-12-27",
    "position": 1,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_5_135603.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_5_135603.jpg",
    "produced_at": "2026-12-13T13:56:10.118701+00:00"
-  },
-  {
-   "date": "2026-12-13",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c14153",
-   "headline_nl": "Twee doden en negentien gewonden bij busongeluk in Noord-Duitsland",
-   "rubriek": "Buitenland",
-   "duration_s": 32,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_4_133459.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-13/item_4_133459.jpg",
-   "produced_at": "2026-12-13T13:35:08.039560+00:00"
   }
  ],
  "show": {
