@@ -33,6 +33,29 @@
      "posted_at": "2026-12-27T01:12:08+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c23166",
+   "headline_nl": "Israëlische aanval in Libanon doodt stafchef van Hezbollah",
+   "summary_nl": "Een Israëlische aanval in Libanon heeft de stafchef van de Hezbollah-beweging gedood, meldt RTL Nieuws. Het is onduidelijk wat de gevolgen zijn voor de verdere escalatie tussen Israël en Hezbollah.",
+   "rubriek": "Buitenland",
+   "score": 7.15,
+   "chosen_at": "2026-12-27T11:07:56.751519+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2137088962510671909",
+     "posted_at": "2026-12-27T07:31:28+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2137141869142319479",
+     "posted_at": "2026-12-27T11:01:42+00:00"
+    }
+   ]
   }
  ]
 }
