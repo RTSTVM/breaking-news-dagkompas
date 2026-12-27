@@ -1,10 +1,29 @@
 {
- "generated": "2026-12-27T13:37:02.426104+00:00",
+ "generated": "2026-12-27T13:42:10.264024+00:00",
  "news": [
   {
+   "id": "c23290",
+   "headline_nl": "Lucinda Brand wint wereldbekerveldrit in Namen, Pieterse derde",
+   "summary_nl": "Lucinda Brand heeft de wereldbekerwedstrijd veldrijden in Namen gewonnen en versloeg Casasola. Puck Pieterse eindigde op de derde plaats.",
+   "rubriek": "Sport",
+   "score": 5.0,
+   "verified_at": "2026-12-27T13:42:10.264024+00:00",
+   "posted_at": "2026-12-27T13:31:45+00:00",
+   "sources": [
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/wielerflits/status/2137179629655924749"
+    },
+    {
+     "name": "Sporza",
+     "url": "https://x.com/sporza/status/2137181238238539835"
+    }
+   ]
+  },
+  {
    "id": "c23263",
-   "headline_nl": "Herstel treinverkeer rond Den Haag duurt langer dan gedacht; minder treinen",
-   "summary_nl": "Door herstelwerkzaamheden rijden er minder treinen rond Den Haag en het duurt langer dan verwacht voordat het normaal is. Reizigers moeten rekening houden met hinder.",
+   "headline_nl": "Treinverkeer rond Den Haag tot zeker 4 januari ontregeld na stroomstoring",
+   "summary_nl": "Het treinverkeer rond Den Haag blijft tot zeker 4 januari ontregeld na een stroomstoring. Er rijden minder treinen dan normaal en het herstel duurt langer dan eerder gedacht.",
    "rubriek": "Binnenland",
    "score": 4.45,
    "verified_at": "2026-12-27T13:00:59.285151+00:00",
@@ -17,6 +36,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137170826889707617"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137181425400938498"
     }
    ]
   },
