@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:09:28.057362+00:00",
+ "generated": "2026-12-27T17:14:43.302614+00:00",
  "news": [
   {
    "id": "c23349",
@@ -749,6 +749,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2137089590754177197"
+    }
+   ]
+  },
+  {
+   "id": "c23124",
+   "headline_nl": "Hackers met AI-tools vallen meer dan 50 Chinese betaalinstellingen aan",
+   "summary_nl": "Hackers die AI-tools gebruiken, hebben de afwikkelingsrekeningen van meer dan 50 Chinese betaaldienstverleners aangevallen. Een bedrijf verloor daarbij naar verluidt meerdere miljoenen yuan.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-27T17:14:43.302614+00:00",
+   "posted_at": "2026-12-27T03:48:04+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137156603686383872"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/techcrunch/status/2137233320157020436"
     }
    ]
   },

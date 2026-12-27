@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:13:35.386370+00:00",
+ "generated": "2026-12-27T17:18:51.932391+00:00",
  "articles": [
   {
    "id": "c23349",
@@ -984,6 +984,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-27T06:27:37.278859+00:00"
+  },
+  {
+   "id": "c23124",
+   "headline": "Hackers met AI-tools vallen meer dan 50 Chinese betaalinstellingen aan",
+   "rubriek": "Tech",
+   "lead": "Hackers die AI-tools gebruiken, hebben afwikkelingsrekeningen van meer dan 50 Chinese betaaldienstverleners aangevallen. Minstens één bedrijf verloor daarbij miljoenen yuan, meldt het Chinese financiële medium Caixin op basis van sectorbronnen.",
+   "body": "De aanvallen troffen rekeningen die gekoppeld zijn aan directe betaaldiensten tussen bedrijven en Chinese banken. Het gaat om meer dan 50 externe betaaldienstverleners. De nieuwste aanvalsgolf vond plaats op kerstavond, volgens Caixin.\n\nHet is de eerste gemelde zaak op het Chinese vasteland sinds eind september een golf van AI-gestuurde cyberaanvallen op financiële instellingen begon. Eén getroffen bedrijf verloor meerdere miljoenen yuan, ruwweg honderdduizenden dollars.\n\nDe zaak legt mogelijke beveiligingsrisico's bloot in ERP-software, waarmee bedrijven hun boekhouding en betalingen regelen. Veel getroffen bedrijven gebruikten software van aanbieders als Kingdee en Yonyou, en diensten die bedrijfssystemen direct met banken verbinden. De hackers zouden de interne systemen van bedrijven hebben gekraakt en via die bankverbindingen ongeautoriseerde transacties hebben gestart.\n\nOf kwetsbaarheden in de software zelf een rol speelden, en welke AI-tools de aanvallers gebruikten, is niet vastgesteld. Chinese financiële toezichthouders riepen vorige week naar verluidt op tot sterkere cyberbeveiliging.\n\nOok elders in Azië kwamen rond de kerst datalekken naar buiten. Zuid-Koreaanse douane meldde op 25 december een vermoedelijke AI-gerelateerde aanval, waarbij persoonsgegevens van zo'n 860.000 reizigers in gevaar kunnen zijn gekomen. In Singapore raakten gegevens van ongeveer 1,1 miljoen mensen bloot bij zorgaanbieder NHG Health en technologiebureau Synapxe. De Singaporese minister van Volksgezondheid zei dat AI mogelijk een rol speelde, maar dat is nog niet bevestigd.\n\nJapan meldde op eerste kerstdag twee incidenten. Bij het overheidsplatform Mynaportal zijn mogelijk gegevens van 300.000 mensen blootgesteld, onder wie identificatie- en bankrekeningnummers. Japan Post Bank haalde zijn website voor internationale overboekingen offline na een lek met klantgegevens. De bank zegt geen ongeautoriseerde overboekingen te hebben gezien.",
+   "published_at": "2026-12-27T03:48:04+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137156603686383872"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/techcrunch/status/2137233320157020436"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c23124.webp",
+    "credit": "TechCrunch",
+    "credit_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/?utm_medium=organic_social&utm_source=TWITTER",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-27T17:18:51.918877+00:00"
   },
   {
    "id": "c23117",
@@ -17456,34 +17484,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-18T16:40:43.998366+00:00"
-  },
-  {
-   "id": "c19017",
-   "headline": "Houten kerk in Oekraïne brandt af na Russische aanval",
-   "rubriek": "Buitenland",
-   "lead": "Een houten kerk in Oekraïne is in vlammen opgegaan na een Russische aanval. Van de brand zijn videobeelden verschenen.",
-   "body": "De houten kerk brandde volledig uit. Op de beelden is te zien hoe het gebouw in brand staat na de aanval.\n\nOok op het historische eiland Chortytsja brandde een kerk af nadat een Russische drone het gebouw raakte. Dat gebeurde slechts enkele dagen nadat Rusland er schepen uit de Kozakkentijd had verwoest.\n\nOekraïne stelde ondertussen voor om de wapenstilstanden rond de feestdagen met Rusland te verlengen. Zo wil het land voorkomen dat de oorlog weer oplaait.",
-   "published_at": "2026-12-18T15:56:59+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133954688017924337"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/KyivIndependent/status/2134006362384560128"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19017.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/333362/video/houten-kerk-in-oekraine-gaat-in-vlammen-op-na-russische-aanval.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-18T19:32:28.733561+00:00"
   }
  ]
 }
