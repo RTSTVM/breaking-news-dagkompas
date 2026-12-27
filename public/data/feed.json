@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T05:04:18.221584+00:00",
+ "generated": "2026-12-27T05:09:20.962901+00:00",
  "news": [
   {
    "id": "c23117",
@@ -36,6 +36,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2137015376907010312"
+    }
+   ]
+  },
+  {
+   "id": "c23091",
+   "headline_nl": "Chauffeur vertelt over aanval door racistische menigte in Israël",
+   "summary_nl": "Een chauffeur doet verslag van een aanval door een racistische menigte, die volgens hem 'Dood aan de Arabieren' riep. Het bericht van Haaretz bevat de details van het incident.",
+   "rubriek": "Buitenland",
+   "score": 4.8,
+   "verified_at": "2026-12-27T05:09:20.962901+00:00",
+   "posted_at": "2026-12-26T23:45:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136971593897099562"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2137051715845378197"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T05:05:46.055644+00:00",
+ "generated": "2026-12-27T05:10:58.891978+00:00",
  "articles": [
   {
    "id": "c23117",
@@ -56,6 +56,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-27T02:43:20.890021+00:00"
+  },
+  {
+   "id": "c23091",
+   "headline": "Chauffeur vertelt over aanval door racistische menigte in Israël",
+   "rubriek": "Buitenland",
+   "lead": "Een chauffeur in Israël is aangevallen door een racistische menigte. Hij vertelt dat de aanvallers 'Dood aan de Arabieren' riepen.",
+   "body": "De chauffeur doet zelf verslag van de aanval. Volgens zijn relaas schreeuwde de menigte racistische leuzen, waaronder 'Dood aan de Arabieren'.\n\nHet is niet het enige incident. Twee chauffeurs werden doelwit van racistische aanvallen tijdens de rellen tegen de regering. Daarbij klonk onder meer de kreet 'Jij walgelijke Arabier'. De racistische aanvallen houden aan terwijl de protesten tegen de regering doorgaan.",
+   "published_at": "2026-12-26T23:45:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2136971593897099562"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2137051715845378197"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/16222193/pexels-photo-16222193.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Gije Cho",
+    "credit_url": "https://www.pexels.com/@gije",
+    "pexels_id": 16222193,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-27T05:10:58.879311+00:00"
   },
   {
    "id": "c23081",
@@ -17420,38 +17448,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-18T14:16:10.039115+00:00"
-  },
-  {
-   "id": "c18699",
-   "headline": "Onderzoeksgegevens TU Delft buitgemaakt door buitenlandse hackers",
-   "rubriek": "Tech",
-   "lead": "Hackers hebben onderzoeksgegevens van de TU Delft gestolen. De universiteit vermoedt dat een staat erachter zit, maar laat de officiële schuldaanwijzing over aan de Nederlandse overheid.",
-   "body": "De TU Delft maakte het incident bekend via het intranet van de universiteit. Het universiteitsblad Delta berichtte erover. Volgens de universiteit konden de servers worden gehackt door een combinatie van technische en menselijke factoren.\n\nDe hackers namen onderzoeksgegevens mee. Uit welk laboratorium die komen en onder welke faculteit dat valt, houdt de universiteit voor zich. De TU Delft doet onderzoek naar uiteenlopende onderwerpen, zoals de energietransitie, lucht- en ruimtevaart, robotica en kwantumtechnologie.\n\nDe universiteit houdt er rekening mee dat de hack in opdracht van een staat is uitgevoerd. Dat vermoeden baseert ze op de werkwijze van de aanvallers. Om welk land het zou gaan, zegt de universiteit niet. Een officiële toeschrijving aan een land laat de TU Delft over aan de Nederlandse overheid.\n\nHet bestuur geeft geen verdere details over de aanval. Die zouden de aanvallers volgens de universiteit juist helpen.\n\nDe TU Delft wachtte bewust met het openbaar maken van de hack. Ze had tijd nodig om haar systemen beter te beveiligen. Op het intranet schrijft de universiteit dat ze de hack heeft gemeld bij de bevoegde organisaties en dat ze andere instellingen heeft gewaarschuwd.",
-   "published_at": "2026-12-18T08:21:27+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2133840048843874619"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/NUnl/status/2133869471496315094"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c18699.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/binnenland/6420322/hackers-stelen-onderzoeksdata-tu-delft-vermoedelijk-in-opdracht-van-een-land.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_6_133204.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_6_133204.jpg",
-    "duration_s": 27
-   },
-   "version": 2,
-   "written_at": "2026-12-18T10:28:45.583408+00:00"
   }
  ]
 }
