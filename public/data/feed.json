@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-27T17:19:55.604665+00:00",
+ "generated": "2026-12-27T17:25:00.205832+00:00",
  "news": [
+  {
+   "id": "c23358",
+   "headline_nl": "Vodafone: cyberaanval van 22 december trof beperkte gegevens van sommige klanten",
+   "summary_nl": "Vodafone meldt dat een cyberaanval op 22 december gegevens van sommige klanten heeft gecompromitteerd, maar het gaat om beperkte informatie. Eerdere berichten dat bankgegevens van Britse klanten zijn blootgelegd, worden daarmee genuanceerd.",
+   "rubriek": "Tech",
+   "score": 5.2,
+   "verified_at": "2026-12-27T17:25:00.205832+00:00",
+   "posted_at": "2026-12-27T16:41:14+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2137227316795150417"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://x.com/techcrunch/status/2137236855401681290"
+    }
+   ]
+  },
   {
    "id": "c23349",
    "headline_nl": "Avengers: Doomsday brengt 118 miljoen dollar op in tweede weekend",
@@ -60,8 +79,8 @@
   },
   {
    "id": "c23328",
-   "headline_nl": "Manchester United: Cunha ontbreekt, Dalot start op de bank",
-   "summary_nl": "Bij de opstelling van Manchester United ontbreekt Matheus Cunha en zit Diogo Dalot op de bank. Het gaat om een opstellingsnieuws zonder Nederlandse betrokkenheid.",
+   "headline_nl": "Manchester United en Nottingham Forest 0-0 bij rust",
+   "summary_nl": "Manchester United en Nottingham Forest staan na de eerste helft gelijk op 0-0. United speelt zonder Cunha, die ontbreekt in de basisopstelling.",
    "rubriek": "Sport",
    "score": 4.4,
    "verified_at": "2026-12-27T15:25:47.220420+00:00",
@@ -332,6 +351,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2137186261748130180"
+    }
+   ]
+  },
+  {
+   "id": "c23283",
+   "headline_nl": "Maleisische coalitie-ministers blijven aan na koninklijk bevel, ondanks vertrekbelofte",
+   "summary_nl": "Een invloedrijke Maleisische politieke coalitie heeft gezegd dat haar ministers en vice-ministers het koninklijke bevel opvolgen en in hun functie blijven. Eerder had de coalitie beloofd uit de regering te stappen.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "verified_at": "2026-12-27T17:25:00.205832+00:00",
+   "posted_at": "2026-12-27T13:20:01+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137176679977996419"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2137236008957624830"
     }
    ]
   },
