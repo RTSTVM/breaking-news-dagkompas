@@ -1,4 +1,38 @@
 {
  "date": "2026-12-27",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c23021",
+   "headline_nl": "Hamas bevestigt dood van commandant Shakib al-Awawi bij Israëlische aanval in Gaza-stad",
+   "summary_nl": "Hamas heeft bevestigd dat Shakib al-Awawi, leider van het hoofdkwartier op de Westelijke Jordaanoever, is gedood bij een Israëlische aanval in Gaza-stad. De terreurbeweging noemt hem een lid van de leiding van de beweging op de Westelijke Jordaanoever.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "chosen_at": "2026-12-27T09:04:27.576268+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2136884949634445580",
+     "posted_at": "2026-12-26T18:00:48+00:00"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2136936161272840377",
+     "posted_at": "2026-12-26T21:24:17+00:00"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2136943380357845200",
+     "posted_at": "2026-12-26T21:52:59+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2136993499127910720",
+     "posted_at": "2026-12-27T01:12:08+00:00"
+    }
+   ]
+  }
+ ]
 }
