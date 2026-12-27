@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-27T15:38:40.752385+00:00",
+ "generated": "2026-12-27T15:52:26.710608+00:00",
  "videos": [
+  {
+   "date": "2026-12-27",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c23321",
+   "headline_nl": "Femke Kok gediskwalificeerd op NK sprint na tweede valse start",
+   "rubriek": "Sport",
+   "duration_s": 22,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-27/item_6_155220.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-27/item_6_155220.jpg",
+   "produced_at": "2026-12-27T15:52:26.710454+00:00"
+  },
   {
    "date": "2026-12-27",
    "position": 5,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_3_095739.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_3_095739.jpg",
    "produced_at": "2026-12-14T09:57:45.876443+00:00"
-  },
-  {
-   "date": "2026-12-14",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c14451",
-   "headline_nl": "Russische minister Lavrov arriveert in Miami voor G20-top; Poetin neemt virtueel deel",
-   "rubriek": "Buitenland",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_2_091541.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_2_091541.jpg",
-   "produced_at": "2026-12-14T09:15:53.594016+00:00"
   }
  ],
  "show": {
