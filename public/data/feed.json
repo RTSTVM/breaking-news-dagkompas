@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-27T21:48:46.253165+00:00",
+ "generated": "2026-12-27T21:53:52.557828+00:00",
  "news": [
+  {
+   "id": "c23446",
+   "headline_nl": "Trump zegt dat hij de Chips Act niet gaat ondertekenen",
+   "summary_nl": "Volgens verslaggever Kaitlan Collins van CNN heeft president Trump laten weten dat hij de Chips Act niet zal ondertekenen. De Chips Act is de Amerikaanse wet die de productie van halfgeleiders moet stimuleren.",
+   "rubriek": "Economie",
+   "score": 5.95,
+   "verified_at": "2026-12-27T21:53:52.557828+00:00",
+   "posted_at": "2026-12-27T21:30:52+00:00",
+   "sources": [
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2137300205733036265"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137304528810643607"
+    }
+   ]
+  },
   {
    "id": "c23434",
    "headline_nl": "Crystal Palace en Arsenal spelen gelijk: 1-1 in de Premier League",
@@ -21,6 +40,10 @@
     {
      "name": "BBC Sport",
      "url": "https://x.com/bbcsport/status/2137290874765930642"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2137304598322753967"
     }
    ]
   },
@@ -90,6 +113,25 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2137284886272856286"
+    }
+   ]
+  },
+  {
+   "id": "c23389",
+   "headline_nl": "Trump wil bij decreet overboekingen van 'gestolen' uitkeringen naar Somalië verbieden",
+   "summary_nl": "De Amerikaanse president Trump zegt een decreet voor te bereiden dat overboekingen van 'gestolen' sociale uitkeringen uit de VS naar Somalië verbiedt. Het besluit is nog niet ondertekend.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-27T21:53:52.557828+00:00",
+   "posted_at": "2026-12-27T18:03:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137247906826440758"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2137304600872988816"
     }
    ]
   },
