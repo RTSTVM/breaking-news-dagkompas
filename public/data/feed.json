@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-28T21:52:45.274006+00:00",
+ "generated": "2026-12-28T21:57:56.704489+00:00",
  "news": [
+  {
+   "id": "c23950",
+   "headline_nl": "VS haalt CXMT van Pentagon-lijst met Chinese militaire bedrijven",
+   "summary_nl": "Het Pentagon heeft het Chinese chipbedrijf CXMT van zijn lijst met Chinese militaire bedrijven gehaald, blijkt uit een officieel bericht. Het besluit kan gevolgen hebben voor de handelsrelatie tussen de VS en China in de chipsector.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-12-28T21:57:56.704489+00:00",
+   "posted_at": "2026-12-28T21:28:54+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137662098612392324"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2137668160023130298"
+    }
+   ]
+  },
   {
    "id": "c23943",
    "headline_nl": "VN-Veiligheidsraad houdt dinsdag spoedzitting over Cuba",
@@ -3389,33 +3408,6 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2136978803524276482"
-    }
-   ]
-  },
-  {
-   "id": "c23079",
-   "headline_nl": "Manchester City wint met 2-1 van Newcastle United in Premier League",
-   "summary_nl": "Manchester City heeft zaterdagavond met 2-1 gewonnen van Newcastle United op bezoek in het noordoosten van Engeland. Doelman Donnarumma maakte opnieuw een fout, maar die kostte City de wedstrijd niet.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-26T22:02:27.980521+00:00",
-   "posted_at": "2026-12-26T21:59:11+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2136945029599924388"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2136944942761033921"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2136947885820264448"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136961420411470161"
     }
    ]
   }
