@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:07:32.036810+00:00",
+ "generated": "2026-12-28T00:12:36.469628+00:00",
  "news": [
   {
    "id": "c23461",
@@ -121,6 +121,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2137337146734231569"
+    }
+   ]
+  },
+  {
+   "id": "c23447",
+   "headline_nl": "Oekraïense ballistische raket treft vliegtuigfabriek in Smolensk, meldt journalist",
+   "summary_nl": "Verslaggever Yaroslav Trofimov meldt dat een Oekraïense ballistische raket de vliegtuigfabriek in Smolensk zou hebben getroffen. De fabriek maakt onderdelen voor de Russische kruisraketten Kh-101 en Kh-59, al is de schade nog niet onafhankelijk bevestigd.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-28T00:12:36.469628+00:00",
+   "posted_at": "2026-12-27T21:38:57+00:00",
+   "sources": [
+    {
+     "name": "Yaroslav Trofimov",
+     "url": "https://x.com/yarotrof/status/2137302239744344197"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2137340227241099416"
     }
    ]
   },
@@ -1090,6 +1109,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2137183732935106938"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2137340539418898519"
     }
    ]
   },
@@ -1335,6 +1358,10 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/politicoeurope/status/2137170014675350013"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2137340633920467180"
     }
    ]
   },
