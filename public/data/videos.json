@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-27T15:58:00.487115+00:00",
+ "generated": "2026-12-28T08:33:14.969270+00:00",
  "videos": [
+  {
+   "date": "2026-12-28",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c23581",
+   "headline_nl": "Trump meldt precisieaanval op Cuba; explosies gehoord in Havana",
+   "rubriek": "Buitenland",
+   "duration_s": 35,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_1_083309.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_1_083309.jpg",
+   "produced_at": "2026-12-28T08:33:14.969200+00:00"
+  },
   {
    "date": "2026-12-27",
    "position": 6,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_4_100210.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_4_100210.jpg",
    "produced_at": "2026-12-14T10:02:18.470563+00:00"
-  },
-  {
-   "date": "2026-12-14",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c14687",
-   "headline_nl": "Belgische premier Bart De Wever treedt af na mislukte begrotingsonderhandelingen",
-   "rubriek": "Buitenland",
-   "duration_s": 29,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_3_095739.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_3_095739.jpg",
-   "produced_at": "2026-12-14T09:57:45.876443+00:00"
   }
  ],
  "show": {
