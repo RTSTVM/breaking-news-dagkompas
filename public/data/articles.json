@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:12:33.788957+00:00",
+ "generated": "2026-12-28T14:17:43.814144+00:00",
  "articles": [
   {
    "id": "c23717",
@@ -88,6 +88,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-28T13:47:09.966016+00:00"
+  },
+  {
+   "id": "c23637",
+   "headline": "Standard Chartered excuseert zich voor storing internetbankieren in Hongkong",
+   "rubriek": "Economie",
+   "lead": "Standard Chartered heeft zijn excuses aangeboden voor storingen in het internetbankieren in Hongkong. Maandag lagen ook de online diensten van de bank in Singapore en Maleisië plat.",
+   "body": "Klanten van Standard Chartered kregen maandag te maken met problemen bij hun online en mobiele bankdiensten. In Hongkong meldden gebruikers dat het misging tijdens transacties. De bank kampt al langer met storingen in haar digitale dienstverlening.\n\nDe Hongkongse tak liet maandag weten dat \"technische problemen\" de toegang tot de diensten eerder op de dag tijdelijk hadden beperkt. Dat gold voor enkele markten, niet alleen voor Hongkong.\n\nVolgens de bank heeft de storing niets te maken met cybersecurity. Dat blijkt uit het onderzoek dat de bank tot nu toe heeft gedaan.",
+   "published_at": "2026-12-28T09:57:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137487987386511845"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137552895453311002"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/7821762/pexels-photo-7821762.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "RDNE Stock project",
+    "credit_url": "https://www.pexels.com/@rdne",
+    "pexels_id": 7821762,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-28T14:17:43.802604+00:00"
   },
   {
    "id": "c23622",
@@ -17408,34 +17436,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T09:09:50.883885+00:00"
-  },
-  {
-   "id": "c19597",
-   "headline": "Altria en Japan Tobacco verhogen bod op Imperial Brands voor vierde keer",
-   "rubriek": "Economie",
-   "lead": "Altria en Japan Tobacco hebben hun bod op het Britse tabaksbedrijf Imperial Brands voor de vierde keer verhoogd. Imperial Brands heeft daarmee een vierde overnameaanbod op zijn bord.",
-   "body": "De Amerikaanse tabaksfabrikant Altria en het Japanse Japan Tobacco maken hun voorstel om Imperial Brands over te nemen opnieuw aantrekkelijker. Het is al de vierde keer dat zij hun bod aanpassen.\n\nImperial Brands, de Britse tabaksgroep, heeft het vierde overnameaanbod inmiddels ontvangen.",
-   "published_at": "2026-12-21T07:24:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134912770722189612"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2134916895312584956"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/27793719/pexels-photo-27793719.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Mark Stebnicki",
-    "credit_url": "https://www.pexels.com/@nc-farm-bureau-mark",
-    "pexels_id": 27793719,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T07:52:36.967494+00:00"
   }
  ]
 }
