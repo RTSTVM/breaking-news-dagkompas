@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-28T13:08:16.276773+00:00",
+ "generated": "2026-12-28T13:15:26.563078+00:00",
  "videos": [
+  {
+   "date": "2026-12-28",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c23503",
+   "headline_nl": "Hezbollah-parlementslid: chemicaliën oorzaak explosies Beiroetse fabriek, niet IDF",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_5_131520.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_5_131520.jpg",
+   "produced_at": "2026-12-28T13:15:26.563021+00:00"
+  },
   {
    "date": "2026-12-28",
    "position": 3,
@@ -709,18 +722,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_2_090915.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_2_090915.jpg",
    "produced_at": "2026-12-15T09:10:18.304271+00:00"
-  },
-  {
-   "date": "2026-12-15",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c15274",
-   "headline_nl": "Rechter gooit tweede zaak tegen James Comey van tafel",
-   "rubriek": "Buitenland",
-   "duration_s": 28,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_1_090517.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-15/item_1_090517.jpg",
-   "produced_at": "2026-12-15T09:05:26.694702+00:00"
   }
  ],
  "show": {
