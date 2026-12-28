@@ -181,6 +181,39 @@
      "posted_at": "2026-12-28T04:04:46+00:00"
     }
    ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c23622",
+   "headline_nl": "VS voert aanvallen uit op Cuba; explosies gemeld in Havana",
+   "summary_nl": "De Amerikaanse president Trump zegt dat de VS Cuba heeft aangevallen, en er zijn explosies te horen op eerste beelden uit Havana. Iran veroordeelt de aanvallen als een duidelijke schending van de grondbeginselen van de VN.",
+   "rubriek": "Buitenland",
+   "score": 8.65,
+   "chosen_at": "2026-12-28T09:41:27.372019+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137482673488617572",
+     "posted_at": "2026-12-28T09:35:56+00:00"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2137482038491967994",
+     "posted_at": "2026-12-28T09:33:25+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137481779627868504",
+     "posted_at": "2026-12-28T09:32:23+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2137483422373429476",
+     "posted_at": "2026-12-28T09:38:55+00:00"
+    }
+   ]
   }
  ]
 }
