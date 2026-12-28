@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:43:33.373456+00:00",
+ "generated": "2026-12-28T10:48:45.935061+00:00",
  "news": [
   {
    "id": "c23622",
@@ -44,6 +44,44 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2137498665195601998"
+    }
+   ]
+  },
+  {
+   "id": "c23614",
+   "headline_nl": "Joy Beune wint 1500 meter op NK Allround en nadert Gioya Lancee",
+   "summary_nl": "Joy Beune heeft op het NK Allround in Thialf de 1500 meter gewonnen. Hiermee komt ze dichter bij de leidende Gioya Lancee, en de schaatsdag is nog niet afgelopen.",
+   "rubriek": "Sport",
+   "score": 4.6,
+   "verified_at": "2026-12-28T10:48:45.935061+00:00",
+   "posted_at": "2026-12-28T09:15:27+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137477518105956751"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2137500600111607959"
+    }
+   ]
+  },
+  {
+   "id": "c23608",
+   "headline_nl": "Onverwacht vertrek Israëlische topbankier drukt Tel Avivse aandelen",
+   "summary_nl": "Het onverwachte vertrek van een topbankier in Israël heeft de aandelen in Tel Aviv doen dalen. Het is nog onduidelijk wat de precieze reden van het vertrek is.",
+   "rubriek": "Economie",
+   "score": 5.8,
+   "verified_at": "2026-12-28T10:48:45.935061+00:00",
+   "posted_at": "2026-12-28T09:04:53+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2137474861198893235"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2137500078679945674"
     }
    ]
   },
