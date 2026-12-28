@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:29:24.962381+00:00",
+ "generated": "2026-12-28T18:34:42.387963+00:00",
  "news": [
   {
    "id": "c23868",
@@ -213,6 +213,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137601622557495335"
+    }
+   ]
+  },
+  {
+   "id": "c23753",
+   "headline_nl": "Amerikaanse gasprijs daalt door warmere weersverwachtingen",
+   "summary_nl": "De Amerikaanse termijnprijs voor aardgas is gedaald nadat weersvoorspellingen een zachtere periode aankondigen. Lagere verwachte vraag naar verwarming drukt de prijs.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-28T18:34:42.387963+00:00",
+   "posted_at": "2026-12-28T14:30:27+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2137556792649437609"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137616335878177234"
     }
    ]
   },
@@ -3333,29 +3352,6 @@
    ]
   },
   {
-   "id": "c23017",
-   "headline_nl": "Hezbollah-sit-in bij luchthaven Beiroet houdt reizigers tegen",
-   "summary_nl": "Aanhangers van Hezbollah voeren buiten de luchthaven van Beiroet een sit-in uit, het langste tot nu toe. Reizigers ondervinden hierdoor hinder bij de toegang tot het vliegveld.",
-   "rubriek": "Buitenland",
-   "score": 4.8,
-   "verified_at": "2026-12-26T18:31:49.006849+00:00",
-   "posted_at": "2026-12-26T17:45:43+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2136881156260036651"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2136892437683450324"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136926338095218769"
-    }
-   ]
-  },
-  {
    "id": "c23008",
    "headline_nl": "Israël zegt leider van Hamas-hoofdkwartier op Westelijke Jordaanoever te hebben gedood",
    "summary_nl": "Israël meldt dat bij een aanval in Gaza het hoofd van het Hamas-hoofdkwartier op de Westelijke Jordaanoever is gedood. Een onafhankelijke bevestiging van de dood ontbreekt nog.",
@@ -3402,33 +3398,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2137077291507212472"
-    }
-   ]
-  },
-  {
-   "id": "c22799",
-   "headline_nl": "Overstromingen in Kinshasa eisen 115 levens; Congo kampt met nieuwe ramp",
-   "summary_nl": "Bij overstromingen in de Congolese hoofdstad Kinshasa zijn volgens Daily Nation 115 mensen omgekomen. Het land kampt deze week met meerdere ernstige incidenten.",
-   "rubriek": "Buitenland",
-   "score": 7.1,
-   "verified_at": "2026-12-26T18:31:49.006849+00:00",
-   "posted_at": "2026-12-26T06:15:13+00:00",
-   "sources": [
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/nationafrica/status/2136707384659857577"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/nationafrica/status/2136734168562483254"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/nationafrica/status/2136790377499885615"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136892427201830987"
     }
    ]
   },

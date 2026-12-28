@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:32:06.727942+00:00",
+ "generated": "2026-12-28T18:37:16.912410+00:00",
  "articles": [
   {
    "id": "c23868",
@@ -280,6 +280,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-28T16:48:49.661442+00:00"
+  },
+  {
+   "id": "c23753",
+   "headline": "Amerikaanse gasprijs daalt door warmere weersverwachtingen",
+   "rubriek": "Economie",
+   "lead": "De Amerikaanse termijnprijs voor aardgas is met 15 procent gedaald, de grootste daling sinds begin februari. Weersvoorspellingen wijzen op beduidend warmer weer in de komende weken.",
+   "body": "De prijsdaling volgt op bijgestelde weersverwachtingen. Die laten de komende weken een stuk zachter weer zien dan eerder werd gedacht. Bij warmer weer verwachten handelaren minder vraag naar aardgas voor verwarming, en dat drukt de prijs.\n\nHet gaat om termijncontracten op aardgas in de Verenigde Staten. Een val van 15 procent is fors. Sinds begin februari was er geen grotere daling meer.\n\nDe koersbeweging kwam maandag tot stand. Eerder op de dag meldde WSJ Markets al dat de termijnprijzen onder druk stonden door de warmere vooruitzichten. In de loop van de dag liep de daling verder op tot 15 procent.",
+   "published_at": "2026-12-28T14:30:27+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2137556792649437609"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137616335878177234"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/19142303/pexels-photo-19142303.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Kelly",
+    "credit_url": "https://www.pexels.com/@kelly",
+    "pexels_id": 19142303,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-28T18:37:16.899367+00:00"
   },
   {
    "id": "c23746",
@@ -17440,34 +17468,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T11:52:07.992233+00:00"
-  },
-  {
-   "id": "c19730",
-   "headline": "Trabzonspor en Tottenham akkoord over transfer Richarlison voor 10 miljoen pond",
-   "rubriek": "Sport",
-   "lead": "Trabzonspor en Tottenham Hotspur zijn het eens over de transfer van Richarlison. De Turkse club betaalt 10 miljoen pond voor de Braziliaanse aanvaller.",
-   "body": "Trabzonspor heeft met Tottenham een transfersom van 10 miljoen pond afgesproken voor Richarlison. De Turkse club had eerder al belangstelling voor de spits, die nu weer concreet lijkt te worden.\n\nBij Tottenham speelt Richarlison nauwelijks een rol. Hij is buiten de Premier League-selectie gehouden en kwam dit seizoen amper in actie. Trainer Roberto De Zerbi zei dat de aanvaller zelf heeft gevraagd om te mogen vertrekken.\n\nZijn contract loopt komende zomer af. Door een vertrek in januari kan Tottenham nog een transfersom ontvangen.\n\nTrabzonspor is niet de enige club die wordt genoemd. Vasco da Gama onderzoekt naar verluidt de mogelijkheden om de aanvaller terug naar Brazilië te halen. Ook Crystal Palace en Sunderland worden gelinkt aan Richarlison.\n\nEerder deze maand meldde Sport Witness, op basis van de Turkse krant Fanatik, dat de zaakwaarnemer van Richarlison naar Istanbul was gereisd voor gesprekken.",
-   "published_at": "2026-12-21T10:23:58+00:00",
-   "sources": [
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/skysportsnews/status/2134958046346440706"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2134969295801340243"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19730.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/richarlison-kan-streep-zetten-onder-lastige-periode-met-transfer-naar-turkije",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T11:20:23.014035+00:00"
   }
  ]
 }
