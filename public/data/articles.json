@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T07:23:33.004913+00:00",
+ "generated": "2026-12-28T07:28:42.091986+00:00",
  "articles": [
   {
    "id": "c23564",
@@ -84,6 +84,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-28T05:11:02.046742+00:00"
+  },
+  {
+   "id": "c23503",
+   "headline": "Hezbollah-parlementslid: chemicaliën oorzaak explosies Beiroetse fabriek, niet IDF",
+   "rubriek": "Buitenland",
+   "lead": "Een Hezbollah-parlementslid zegt dat chemicaliën in een fabriek in Beiroet de explosies hebben veroorzaakt, en niet Israëlische aanvallen. Hezbollah noemt een brand in een schoenenfabriek als oorzaak.",
+   "body": "De explosies vonden plaats in het zuiden van Beiroet. Volgens een parlementslid van Hezbollah gaat het om een ongeluk met chemicaliën in een fabriek. Een aanval van het Israëlische leger (IDF) zou er niet achter zitten.\n\nHezbollah zelf zegt dat de explosies het gevolg zijn van een brand in een schoenenfabriek. Daarmee geeft de beweging een concrete verklaring voor wat er gebeurde.\n\nDe uitleg komt van Hezbollah en is niet onafhankelijk bevestigd.",
+   "published_at": "2026-12-28T02:45:07+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2137379287267254309"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2137448536426025165"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/36398125/pexels-photo-36398125.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Willians Huerta",
+    "credit_url": "https://www.pexels.com/@willians-huerta-2157111846",
+    "pexels_id": 36398125,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-28T07:28:42.071921+00:00"
   },
   {
    "id": "c23501",
@@ -17384,38 +17412,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T13:47:38.371008+00:00"
-  },
-  {
-   "id": "c19514",
-   "headline": "Marcos benoemt Sotto tot vicepresident van de Filipijnen",
-   "rubriek": "Buitenland",
-   "lead": "President Ferdinand Marcos Jr. van de Filipijnen heeft senator Vicente Sotto III voorgedragen als nieuwe vicepresident. Sotto is oud-acteur en voormalig komiek. Hij volgt Sara Duterte op, die uit haar ambt is gezet.",
-   "body": "Marcos maakte maandag bekend dat hij Sotto naar voren schuift. Sotto is een ervaren senator en werkte eerder als acteur en komiek.\n\nDe voordracht komt vier dagen nadat de Senaat Sara Duterte veroordeelde en uit het vicepresidentschap zette. Dat gebeurde op 17 december. Het gaat om onverklaarde rijkdom.\n\nDe benoeming is nog niet rond. Sotto heeft de steun nodig van een meerderheid in zowel de Senaat als het Huis van Afgevaardigden.",
-   "published_at": "2026-12-21T04:48:48+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2134873700285702149"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2134885204393132305"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2134878392382111988"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19514.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T05:40:05.381000+00:00"
   }
  ]
 }
