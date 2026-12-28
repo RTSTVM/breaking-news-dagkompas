@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-28T19:11:52.513121+00:00",
+ "generated": "2026-12-28T19:17:15.467766+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-28T18:45:19.994660+00:00",
-   "summary": "De VS hebben afgelopen nacht luchtaanvallen uitgevoerd op Cuba, waarbij volgens de Amerikaanse overheid een wapenfabriek is getroffen met F-35-gevechtsvliegtuigen. Trump noemde het Cubaanse dronenprogramma als reden voor de aanval, maar specialisten betwijfelen of dit een serieuze veiligheidsdreiging vormde, en de Cubaanse VN-ambassadeur weerspreekt Trumps bewering dat er uren eerder met de Cubaanse regering was gesproken. Trump zegt dat er geen nieuwe aanvallen gepland zijn, terwijl EU-leiders oproepen tot terughoudendheid en het Nederlandse kabinet de aanval moeilijk te rijmen acht met het internationaal recht.",
-   "count": 9,
+   "updated": "2026-12-28T19:16:52.675870+00:00",
+   "summary": "Volgens de Amerikaanse overheid is afgelopen nacht een wapenfabriek op Cuba aangevallen met F-35-vliegtuigen en kleine diameter-bommen, en Trump heeft gezegd dat er geen nieuwe aanvallen gepland zijn. Trumps stelling dat het Cubaanse dronenprogramma een bedreiging vormde, wordt door specialisten betwist, en de Cubaanse VN-ambassadeur weerspreekt zijn bewering dat er uren voor de aanval met Havana was gesproken. EU-leiders roepen op tot terughoudendheid en het Nederlandse kabinet vindt de aanval moeilijk te rijmen met het internationaal recht.",
+   "count": 10,
    "updates": [
+    {
+     "cluster_id": "c23863",
+     "time": "2026-12-28T19:16:52.675870+00:00",
+     "headline": "Luchtruim rond Cuba vrijwel leeg na Amerikaanse aanval; vliegtuigen omzeilen eiland",
+     "text": "Vergelijking van radarbeelden toont dat het luchtruim boven Cuba in een week tijd sterk is leeggelopen. Honderden vliegtuigen vliegen nu om het eiland heen, waardoor er een grote leegte in het Caribisch gebied ontstaat.",
+     "sources": [
+      {
+       "name": "AirNav Radar",
+       "url": "https://x.com/airnavradar/status/2137605704504471812"
+      },
+      {
+       "name": "Flightradar24",
+       "url": "https://x.com/flightradar24/status/2137627961566101747"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c23853",
      "time": "2026-12-28T18:45:19.994660+00:00",
