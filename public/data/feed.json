@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T15:46:06.180287+00:00",
+ "generated": "2026-12-28T15:51:15.582277+00:00",
  "news": [
   {
    "id": "c23769",
@@ -82,6 +82,25 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2137574816634810801"
+    }
+   ]
+  },
+  {
+   "id": "c23741",
+   "headline_nl": "Amerikaans handelstekort in november onverwacht naar record gestegen",
+   "summary_nl": "Het Amerikaanse handelstekort op goederen is in november onverwacht uitgelopen tot een record. Volgens Bloomberg komt dit door een aanhoudende sterke stijging van de invoer van kapitaalgoederen.",
+   "rubriek": "Economie",
+   "score": 4.15,
+   "verified_at": "2026-12-28T15:51:15.582277+00:00",
+   "posted_at": "2026-12-28T13:42:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137544612847689942"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2137576039098294340"
     }
    ]
   },
@@ -208,6 +227,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137562168442622258"
+    }
+   ]
+  },
+  {
+   "id": "c23648",
+   "headline_nl": "Poetin ontvangt Slowaakse premier Fico in Moskou, zeldzaam bezoek van EU-leider",
+   "summary_nl": "Volgens het staatspersbureau Tass heeft Poetin in Moskou gesproken met de Slowaakse premier Fico. Het is een zeldzaam bezoek van een EU-leider sinds de volledige invasie van Oekraïne.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "verified_at": "2026-12-28T15:51:15.582277+00:00",
+   "posted_at": "2026-12-28T10:30:10+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2137535953329590734"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2137575075473727499"
     }
    ]
   },
