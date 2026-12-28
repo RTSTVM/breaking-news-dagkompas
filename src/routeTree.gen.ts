@@ -11,10 +11,11 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as RedactieRouteImport } from './routes/redactie'
-import { Route as ArtikelIdRouteImport } from './routes/artikel.$id'
-import { Route as RubriekSlugRouteImport } from './routes/rubriek.$slug'
 import { Route as VideosRouteImport } from './routes/videos'
+import { Route as ArtikelIdRouteImport } from './routes/artikel.$id'
 import { Route as InfoSlugRouteImport } from './routes/info.$slug'
+import { Route as LiveIdRouteImport } from './routes/live.$id'
+import { Route as RubriekSlugRouteImport } from './routes/rubriek.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -26,19 +27,24 @@ const RedactieRoute = RedactieRouteImport.update({
   path: '/redactie',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ArtikelIdRoute = ArtikelIdRouteImport.update({
-  id: '/artikel/$id',
-  path: '/artikel/$id',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const VideosRoute = VideosRouteImport.update({
   id: '/videos',
   path: '/videos',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ArtikelIdRoute = ArtikelIdRouteImport.update({
+  id: '/artikel/$id',
+  path: '/artikel/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const InfoSlugRoute = InfoSlugRouteImport.update({
   id: '/info/$slug',
   path: '/info/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LiveIdRoute = LiveIdRouteImport.update({
+  id: '/live/$id',
+  path: '/live/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RubriekSlugRoute = RubriekSlugRouteImport.update({
@@ -49,44 +55,70 @@ const RubriekSlugRoute = RubriekSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/artikel/$id': typeof ArtikelIdRoute
   '/redactie': typeof RedactieRoute
-  '/rubriek/$slug': typeof RubriekSlugRoute
   '/videos': typeof VideosRoute
+  '/artikel/$id': typeof ArtikelIdRoute
   '/info/$slug': typeof InfoSlugRoute
+  '/live/$id': typeof LiveIdRoute
+  '/rubriek/$slug': typeof RubriekSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/artikel/$id': typeof ArtikelIdRoute
   '/redactie': typeof RedactieRoute
-  '/rubriek/$slug': typeof RubriekSlugRoute
   '/videos': typeof VideosRoute
+  '/artikel/$id': typeof ArtikelIdRoute
   '/info/$slug': typeof InfoSlugRoute
+  '/live/$id': typeof LiveIdRoute
+  '/rubriek/$slug': typeof RubriekSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/artikel/$id': typeof ArtikelIdRoute
   '/redactie': typeof RedactieRoute
-  '/rubriek/$slug': typeof RubriekSlugRoute
   '/videos': typeof VideosRoute
+  '/artikel/$id': typeof ArtikelIdRoute
   '/info/$slug': typeof InfoSlugRoute
+  '/live/$id': typeof LiveIdRoute
+  '/rubriek/$slug': typeof RubriekSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/artikel/$id' | '/redactie' | '/rubriek/$slug' | '/videos' | '/info/$slug'
+  fullPaths:
+    | '/'
+    | '/redactie'
+    | '/videos'
+    | '/artikel/$id'
+    | '/info/$slug'
+    | '/live/$id'
+    | '/rubriek/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/artikel/$id' | '/redactie' | '/rubriek/$slug' | '/videos' | '/info/$slug'
-  id: '__root__' | '/' | '/artikel/$id' | '/redactie' | '/rubriek/$slug' | '/videos' | '/info/$slug'
+  to:
+    | '/'
+    | '/redactie'
+    | '/videos'
+    | '/artikel/$id'
+    | '/info/$slug'
+    | '/live/$id'
+    | '/rubriek/$slug'
+  id:
+    | '__root__'
+    | '/'
+    | '/redactie'
+    | '/videos'
+    | '/artikel/$id'
+    | '/info/$slug'
+    | '/live/$id'
+    | '/rubriek/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  ArtikelIdRoute: typeof ArtikelIdRoute
   RedactieRoute: typeof RedactieRoute
-  RubriekSlugRoute: typeof RubriekSlugRoute
   VideosRoute: typeof VideosRoute
+  ArtikelIdRoute: typeof ArtikelIdRoute
   InfoSlugRoute: typeof InfoSlugRoute
+  LiveIdRoute: typeof LiveIdRoute
+  RubriekSlugRoute: typeof RubriekSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -96,13 +128,6 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/artikel/$id': {
-      id: '/artikel/$id'
-      path: '/artikel/$id'
-      fullPath: '/artikel/$id'
-      preLoaderRoute: typeof ArtikelIdRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/redactie': {
@@ -119,11 +144,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VideosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/artikel/$id': {
+      id: '/artikel/$id'
+      path: '/artikel/$id'
+      fullPath: '/artikel/$id'
+      preLoaderRoute: typeof ArtikelIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/info/$slug': {
       id: '/info/$slug'
       path: '/info/$slug'
       fullPath: '/info/$slug'
       preLoaderRoute: typeof InfoSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/live/$id': {
+      id: '/live/$id'
+      path: '/live/$id'
+      fullPath: '/live/$id'
+      preLoaderRoute: typeof LiveIdRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/rubriek/$slug': {
@@ -138,11 +177,12 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  ArtikelIdRoute: ArtikelIdRoute,
   RedactieRoute: RedactieRoute,
-  RubriekSlugRoute: RubriekSlugRoute,
   VideosRoute: VideosRoute,
+  ArtikelIdRoute: ArtikelIdRoute,
   InfoSlugRoute: InfoSlugRoute,
+  LiveIdRoute: LiveIdRoute,
+  RubriekSlugRoute: RubriekSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

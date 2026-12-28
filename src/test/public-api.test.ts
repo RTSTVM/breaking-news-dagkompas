@@ -19,6 +19,20 @@ describe("Public news data", () => {
   it("everything from the feed is verified", () => {
     expect(buildPublicData({ news: [n("a", 1, "2026-11-25T11:00Z")] }, {}, now).latest[0]?.status).toBe("geverifieerd");
   });
+  it("live topics: updates, video, sources and Amsterdam dates", () => {
+    const live = { topics: [{ id: "de-aanval-op-cuba", title: "De aanval op Cuba", since: "2026-12-28T08:00:00Z", updated: "2026-12-28T13:09:00Z", summary: "Wat we weten", count: 2, updates: [
+      { cluster_id: "c1", time: "2026-12-28T13:09:00Z", headline: "Nieuwe update", text: "Tekst", sources: [{ name: "AFP", url: "https://afp.com" }], kind: "update" },
+      { cluster_id: "c2", time: "2026-12-26T23:30:00Z", headline: "Video-update", text: "", sources: [], kind: "video", video_url: "https://x/v.mp4", thumb_url: "https://x/t.jpg", duration_s: 35 },
+    ] }] };
+    const d = buildPublicData({}, {}, now, {}, live);
+    expect(d.live[0]?.title).toBe("De aanval op Cuba");
+    expect(d.live[0]?.updates.map(u => u.time)).toEqual(["14:09", "00:30"]);
+    expect(d.live[0]?.updates.map(u => u.day)).toEqual(["maandag 28 december", "zondag 27 december"]);
+    expect(d.live[0]?.updates[1]?.duration).toBe("0:35");
+    expect(d.live[0]?.updates[1]?.videoUrl).toBe("https://x/v.mp4");
+    expect(d.live[0]?.updates[0]?.sources[0]?.name).toBe("AFP");
+    expect(buildPublicData({}, {}, now).live).toEqual([]);
+  });
   it("show: only when video and thumb exist, duration m:ss, Dutch date", () => {
     const v = { show: { date: "2026-11-25", title: "Breaking News - de uitzending", duration_s: 244, video_url: "https://x/s.mp4", thumb_url: "https://x/s.jpg" } };
     const s = buildPublicData({}, v, now).show;

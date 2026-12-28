@@ -1,12 +1,12 @@
 import { Link } from "@tanstack/react-router";
 import logo from "@/assets/breaking-news-logo.png.asset.json";
 import studio from "@/assets/breaking-news-studio.jpg.asset.json";
-import { REFRESH_MS, RUBRIEKEN, amsDate, amsDateFromIso, byCategory, getPublicData, type PublicData, type Item, type Rubriek, type Show, type Video, type Article, type Source } from "@/data/publicApi";
+import { REFRESH_MS, RUBRIEKEN, amsDate, amsDateFromIso, amsTime, byCategory, getPublicData, type PublicData, type Item, type Rubriek, type Show, type Video, type Article, type Source, type LiveTopic, type LiveUpdate } from "@/data/publicApi";
 import { useHydrated } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
-function usePublicData() {
+export function usePublicData() {
   const hydrated = useHydrated();
   return useQuery({ queryKey: ["public-news"], queryFn: getPublicData, enabled: hydrated, refetchInterval: REFRESH_MS, staleTime: 0 });
 }
@@ -15,7 +15,7 @@ function Loading() {
   return <p className="m">Het nieuws wordt geladen</p>;
 }
 
-function Header({ active, home, videos }: { active?: Rubriek; home: boolean; videos?: boolean }) {
+function Header({ active, home, videos }: { active?: Rubriek | undefined; home: boolean; videos?: boolean }) {
   const { data } = usePublicData();
   const [live, setLive] = useState(false);
   const heads = (data?.latest ?? []).slice(0, 8);
@@ -211,11 +211,58 @@ function Footer() {
   </div></footer>;
 }
 
+function LiveTopicBars({ topics }: { topics: LiveTopic[] }) {
+  if (topics.length === 0) return null;
+  return <div className="live-bars">{topics.map(topic => <Link key={topic.id} to="/live/$id" params={{ id: topic.id }} className="live-bar">
+    <div className="wrap live-bar-inner"><span className="live-pulse" aria-hidden="true" /><span className="live-bar-label">LIVE UPDATES</span><span className="live-bar-title">{topic.title}</span><span className="live-bar-meta">{topic.count} updates · laatste {amsTime(topic.updated)}</span><span className="live-bar-arrow" aria-hidden="true">→</span></div>
+  </Link>)}</div>;
+}
+
 export function PublicHome() {
   const { data: d } = usePublicData();
-  const data: PublicData = d ?? { latest: [], topNews: [], latestVideos: [], allVideos: [], show: null, articles: [], categories: [] };
+  const data: PublicData = d ?? { latest: [], topNews: [], latestVideos: [], allVideos: [], show: null, articles: [], live: [], categories: [] };
   const empty = data.latest.length === 0;
-  return <div className="bn-public"><Header home /><main><h1 className="sr-only">Breaking News — laatste nieuws en live</h1><LiveArea videos={data.latestVideos} show={data.show} /><div className="wrap">{!empty && <Magazine latest={data.latest} top={data.topNews} articles={data.articles} />}{!empty && <CategoryNews categories={data.categories.filter(c => c.items.length > 0)} />}<section className="latest-section" id="laatste"><SectionTitle>Laatste nieuws</SectionTitle>{empty ? <Loading /> : <NewsList items={data.latest} />}</section></div></main><Footer /></div>;
+  return <div className="bn-public"><Header home /><LiveTopicBars topics={data.live} /><main><h1 className="sr-only">Breaking News — laatste nieuws en live</h1><LiveArea videos={data.latestVideos} show={data.show} /><div className="wrap">{!empty && <Magazine latest={data.latest} top={data.topNews} articles={data.articles} />}{!empty && <CategoryNews categories={data.categories.filter(c => c.items.length > 0)} />}<section className="latest-section" id="laatste"><SectionTitle>Laatste nieuws</SectionTitle>{empty ? <Loading /> : <NewsList items={data.latest} />}</section></div></main><Footer /></div>;
+}
+
+function LiveTimelineItem({ update, newest, showDay, onPlay }: { update: LiveUpdate; newest: boolean; showDay: boolean; onPlay: (video: { videoUrl: string; headline: string }) => void }) {
+  const videoUrl = update.videoUrl;
+  return <li className="live-item">
+    {showDay && <h2 className="live-day">{update.day.charAt(0).toUpperCase() + update.day.slice(1)}</h2>}
+    <div className="live-update">
+      <time className="live-time" dateTime={update.at}>{update.time}</time>
+      <div className="live-rail"><span className={"live-dot" + (newest ? " newest" : "")} aria-hidden="true" /></div>
+      <div className="live-content">
+        <span className={"live-kind " + update.kind}>{update.kind === "video" ? "VIDEO" : "UPDATE"}</span>
+        <h3 className="live-headline">{update.headline}</h3>
+        {update.text && <p className="live-text">{update.text}</p>}
+        {update.kind === "video" && videoUrl && <button type="button" className="live-video" aria-label={"Video afspelen: " + update.headline} onClick={() => onPlay({ videoUrl, headline: update.headline })}>
+          <span className="live-video-thumb">{update.thumbUrl && <img src={update.thumbUrl} alt="" loading="lazy" width={1280} height={720} />}<span className="live-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>{update.duration && <span className="video-duration">{update.duration}</span>}</span>
+        </button>}
+        {update.sources.length > 0 && <div className="live-sources">Bron: {update.sources.map((source, index) => <span key={source.name + source.url}>{index > 0 && ", "}<a href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a></span>)}</div>}
+      </div>
+    </div>
+  </li>;
+}
+
+export function PublicLiveTopic({ id }: { id: string }) {
+  const { data, isSuccess } = usePublicData();
+  const [open, setOpen] = useState<{ videoUrl: string; headline: string } | null>(null);
+  const topic = data?.live.find(item => item.id === id);
+  return <div className="bn-public"><Header home={false} /><main className="live-page">
+    {!isSuccess ? <div className="wrap live-loading"><p className="m">Live updates worden geladen</p></div> : !topic ? <div className="wrap live-ended"><h1>Dit live-onderwerp is afgelopen</h1><p className="m"><Link to="/" className="art-link">Terug naar de homepage</Link></p></div> : <>
+      <section className="live-hero"><div className="wrap">
+        <div className="live-kicker"><span className="live-pulse" aria-hidden="true" />LIVE UPDATES</div>
+        <h1 className="live-title">{topic.title}</h1>
+        <p className="live-meta">Sinds {amsDateFromIso(topic.since)} {amsTime(topic.since)} · {topic.count} updates · laatst bijgewerkt {amsTime(topic.updated)}</p>
+        <div className="live-summary"><h2>WAT WE WETEN</h2><p>{topic.summary}</p></div>
+      </div></section>
+      <div className="wrap live-timeline-wrap"><ol className="live-timeline">{topic.updates.map((update, index) => {
+        const previous = index > 0 ? topic.updates[index - 1] : undefined;
+        return <LiveTimelineItem key={update.id + update.at} update={update} newest={index === 0} showDay={index === 0 || previous?.day !== update.day} onPlay={setOpen} />;
+      })}</ol></div>
+    </>}
+  </main><Footer />{open && <Lightbox video={open} onClose={() => setOpen(null)} />}</div>;
 }
 
 function ago(iso: string) {

@@ -7,6 +7,12 @@ export interface Item {
 }
 export interface Video { id: string; headline: string; presenter: string; duration: string; videoUrl: string; thumbUrl: string; at: string }
 export interface Show { id: string; title: string; duration: string; videoUrl: string; thumbUrl: string; date: string }
+export type LiveUpdateKind = "update" | "video";
+export interface LiveUpdate {
+  id: string; at: string; time: string; day: string; headline: string; text: string; sources: Source[]; kind: LiveUpdateKind;
+  videoUrl?: string; thumbUrl?: string; duration?: string;
+}
+export interface LiveTopic { id: string; title: string; since: string; updated: string; summary: string; count: number; updates: LiveUpdate[] }
 export interface ArticleImage { url: string; credit: string; creditUrl: string; origin: string }
 export interface ArticleVideo { videoUrl: string; thumbUrl: string; duration: string }
 export interface Article { id: string; headline: string; rubriek: Rubriek; lead: string; body: string; at: string; time: string; sources: Source[]; image: ArticleImage | null; video: ArticleVideo | null }
@@ -24,6 +30,9 @@ interface RawSource { name?: string; url?: string }
 interface RawNews { id: string; headline_nl: string; summary_nl?: string; rubriek: string; score?: number; verified_at: string; posted_at?: string; sources?: RawSource[] }
 interface RawVideo { date?: string; position?: number; presenter?: string; cluster_id: string; headline_nl: string; rubriek?: string; duration_s?: number; video_url?: string; thumb_url?: string; produced_at: string }
 interface RawShow { date?: string; title?: string; duration_s?: number; video_url?: string; thumb_url?: string; produced_at?: string }
+interface RawLiveUpdate { cluster_id: string; time: string; headline: string; text?: string; sources?: RawSource[]; kind?: string; video_url?: string; thumb_url?: string; duration_s?: number }
+interface RawLiveTopic { id: string; title: string; since: string; updated: string; summary?: string; count?: number; updates?: RawLiveUpdate[] }
+export interface LiveFeed { generated?: string; topics?: RawLiveTopic[] }
 interface RawArticle { id: string; headline: string; rubriek: string; lead?: string; body: string; published_at: string; sources?: RawSource[]; image?: { url?: string; credit?: string; credit_url?: string; origin?: string } | null; video?: { video_url?: string; thumb_url?: string; duration_s?: number } | null }
 export interface Articles { articles?: RawArticle[] }
 export interface Feed { generated?: string; news?: RawNews[] }
@@ -39,6 +48,11 @@ export function amsDate(now = new Date()): string { return fmtDate(now); }
 export function amsDateFromIso(iso: string): string {
   const d = new Date(iso);
   return isNaN(d.getTime()) ? "" : fmtDate(d);
+}
+/** Dag zonder jaartal in Nederlandse tijd, voor datumscheidingen in een tijdlijn. */
+export function amsDayFromIso(iso: string): string {
+  const d = new Date(iso);
+  return isNaN(d.getTime()) ? "" : d.toLocaleDateString("nl-NL", { timeZone: TZ, weekday: "long", day: "numeric", month: "long" });
 }
 const isRubriek = (r: string): r is Rubriek => RUBRIEKEN.some(x => x.name === r);
 const sources = (s?: RawSource[]): Source[] => (s ?? []).filter((x): x is Source => !!x.name && !!x.url);
@@ -64,6 +78,21 @@ export function mapShow(v: Videos): Show | null {
   return { id: `show-${iso}`, title: s.title ?? "De uitzending", duration: duration(s.duration_s),
     videoUrl: s.video_url, thumbUrl: s.thumb_url, date: iso ? amsDateFromIso(iso) : "" };
 }
+/** Lopende onderwerpen uit live.json; de updates blijven in de volgorde van de bron (nieuw naar oud). */
+export function mapLive(feed: LiveFeed): LiveTopic[] {
+  return (feed.topics ?? []).filter(t => t.id && t.title).map(t => ({
+    id: t.id, title: t.title, since: t.since, updated: t.updated, summary: t.summary ?? "", count: t.count ?? (t.updates ?? []).length,
+    updates: (t.updates ?? []).filter(u => u.cluster_id && u.time && !isNaN(Date.parse(u.time))).map(u => {
+      const video = u.kind === "video";
+      return {
+        id: u.cluster_id, at: u.time, time: amsTime(u.time), day: amsDayFromIso(u.time), headline: u.headline, text: u.text ?? "", sources: sources(u.sources), kind: video ? "video" as const : "update" as const,
+        ...(video && u.video_url ? { videoUrl: u.video_url } : {}),
+        ...(video && u.thumb_url ? { thumbUrl: u.thumb_url } : {}),
+        ...(video ? { duration: duration(u.duration_s) } : {}),
+      };
+    }),
+  }));
+}
 /** Artikelen uit articles.json; leeg als het bestand ontbreekt. */
 export function mapArticles(a: Articles): Article[] {
   return (a.articles ?? []).filter(x => x.id && x.body && isRubriek(x.rubriek)).map(x => ({
@@ -84,17 +113,22 @@ async function getJson<T>(file: string): Promise<T> {
   if (!res.ok) throw new Error(`${file}: ${res.status}`);
   return res.json() as Promise<T>;
 }
-export interface PublicData { latest: Item[]; topNews: Item[]; latestVideos: Video[]; allVideos: Video[]; show: Show | null; articles: Article[]; categories: { rubriek: Rubriek; items: Item[] }[]; generated?: string }
-export function buildPublicData(feed: Feed, videos: Videos, now = Date.now(), articlesRaw: Articles = {}): PublicData {
+export interface PublicData { latest: Item[]; topNews: Item[]; latestVideos: Video[]; allVideos: Video[]; show: Show | null; articles: Article[]; live: LiveTopic[]; categories: { rubriek: Rubriek; items: Item[] }[]; generated?: string }
+export function buildPublicData(feed: Feed, videos: Videos, now = Date.now(), articlesRaw: Articles = {}, liveRaw: LiveFeed = {}): PublicData {
   const articles = mapArticles(articlesRaw);
   const byId = new Map(articles.map(a => [a.id, a]));
   const merged = mapNews(feed).map(n => { const a = byId.get(n.id); return a ? { ...n, image: a.image, hasVideo: !!a.video } : n; });
   // Alleen berichten met artikel; ontbreekt articles.json helemaal, toon dan alles (vangnet)
   const latest = articles.length ? merged.filter(n => byId.has(n.id)) : merged;
-  return { latest, topNews: topNews(latest, now), latestVideos: mapVideos(videos), allVideos: mapVideos(videos, 60), show: mapShow(videos), articles,
+  return { latest, topNews: topNews(latest, now), latestVideos: mapVideos(videos), allVideos: mapVideos(videos, 60), show: mapShow(videos), articles, live: mapLive(liveRaw),
     categories: FEATURED_CATEGORIES.map(rubriek => ({ rubriek, items: byCategory(latest, rubriek) })), ...(feed.generated ? { generated: feed.generated } : {}) };
 }
 export async function getPublicData(): Promise<PublicData> {
-  const [feed, videos, articles] = await Promise.all([getJson<Feed>("feed.json"), getJson<Videos>("videos.json").catch(() => ({}) as Videos), getJson<Articles>("articles.json").catch(() => ({}) as Articles)]);
-  return buildPublicData(feed, videos, Date.now(), articles);
+  const [feed, videos, articles, live] = await Promise.all([
+    getJson<Feed>("feed.json"),
+    getJson<Videos>("videos.json").catch(() => ({}) as Videos),
+    getJson<Articles>("articles.json").catch(() => ({}) as Articles),
+    getJson<LiveFeed>("live.json").catch(() => ({ topics: [] })),
+  ]);
+  return buildPublicData(feed, videos, Date.now(), articles, live);
 }
