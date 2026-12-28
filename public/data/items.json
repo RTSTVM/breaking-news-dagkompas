@@ -1,4 +1,143 @@
 {
  "date": "2026-12-28",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c23581",
+   "headline_nl": "Trump meldt precisieaanval op Cuba; explosies gehoord in Havana",
+   "summary_nl": "Trump zegt dat de VS een precisieaanval op Cuba hebben uitgevoerd om het drone- en raketprogramma uit te schakelen. In Havana zijn meerdere harde explosies gehoord, en Trump dreigt met zwaardere aanvallen als Cuba offensieve stappen zet.",
+   "rubriek": "Buitenland",
+   "score": 8.4,
+   "chosen_at": "2026-12-28T08:26:30.082743+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137449347386130542",
+     "posted_at": "2026-12-28T07:23:30+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137450017673932910",
+     "posted_at": "2026-12-28T07:26:10+00:00"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2137450014528217156",
+     "posted_at": "2026-12-28T07:26:10+00:00"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2137449695027122673",
+     "posted_at": "2026-12-28T07:24:53+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2137449502592123112",
+     "posted_at": "2026-12-28T07:24:07+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137450361774305541",
+     "posted_at": "2026-12-28T07:27:32+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137450239070011784",
+     "posted_at": "2026-12-28T07:27:03+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137452018943873519",
+     "posted_at": "2026-12-28T07:34:07+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137451083090030644",
+     "posted_at": "2026-12-28T07:30:24+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137451888261910776",
+     "posted_at": "2026-12-28T07:33:36+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2137451872130637870",
+     "posted_at": "2026-12-28T07:33:32+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2137451254796141005",
+     "posted_at": "2026-12-28T07:31:05+00:00"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2137451020666245127",
+     "posted_at": "2026-12-28T07:30:09+00:00"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2137452475598975012",
+     "posted_at": "2026-12-28T07:35:56+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137452858282803535",
+     "posted_at": "2026-12-28T07:37:28+00:00"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2137453679997255766",
+     "posted_at": "2026-12-28T07:40:43+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2137453527022882875",
+     "posted_at": "2026-12-28T07:40:07+00:00"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2137453386484052158",
+     "posted_at": "2026-12-28T07:39:33+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137453757986205877",
+     "posted_at": "2026-12-28T07:41:02+00:00"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://x.com/sbsnews/status/2137454799733899744",
+     "posted_at": "2026-12-28T07:45:10+00:00"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2137456432329146504",
+     "posted_at": "2026-12-28T07:51:40+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2137456184768561367",
+     "posted_at": "2026-12-28T07:50:41+00:00"
+    },
+    {
+     "name": "Javier Blas",
+     "url": "https://x.com/javierblas/status/2137456912480498169",
+     "posted_at": "2026-12-28T07:53:34+00:00"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2137457128378105902",
+     "posted_at": "2026-12-28T07:54:26+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2137457466841428215",
+     "posted_at": "2026-12-28T07:55:46+00:00"
+    }
+   ]
+  }
+ ]
 }
