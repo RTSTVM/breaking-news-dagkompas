@@ -287,6 +287,62 @@
      "posted_at": "2026-12-28T10:58:41+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c23503",
+   "headline_nl": "Hezbollah-parlementslid: chemicaliën oorzaak explosies Beiroetse fabriek, niet IDF",
+   "summary_nl": "Een Hezbollah-parlementslid stelt dat chemicaliën in een fabriek in Beiroet de explosies veroorzaakten en niet Israëlische aanvallen. De claim is niet onafhankelijk geverifieerd.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "chosen_at": "2026-12-28T13:03:15.722525+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2137379287267254309",
+     "posted_at": "2026-12-28T02:45:07+00:00"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2137448536426025165",
+     "posted_at": "2026-12-28T07:20:17+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137498822586585250",
+     "posted_at": "2026-12-28T10:40:06+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c23500",
+   "headline_nl": "Trump noemt Federal Reserve 'gevaarlijkste vijand' van de VS en wil lagere rente",
+   "summary_nl": "Trump heeft de Federal Reserve bestempeld als de 'gevaarlijkste vijand' van de Verenigde Staten en pleit voor lagere rentetarieven. De uitspraak werd gemeld door CNBC.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "chosen_at": "2026-12-28T13:03:15.722525+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137376402924019890",
+     "posted_at": "2026-12-28T02:33:39+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137398149165556066",
+     "posted_at": "2026-12-28T04:00:04+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2137491670593863993",
+     "posted_at": "2026-12-28T10:11:41+00:00"
+    }
+   ]
   }
  ]
 }
