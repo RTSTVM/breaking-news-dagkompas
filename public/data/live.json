@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-28T18:40:19.753649+00:00",
+ "generated": "2026-12-28T18:45:34.715201+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-28T16:54:51.905537+00:00",
-   "summary": "Na Amerikaanse luchtaanvallen op Cuba roepen EU-leiders op tot terughoudendheid, en Europese Raadsvoorzitter Costa waarschuwt voor schending van het internationaal recht. Het Nederlandse kabinet vindt de aanval moeilijk te rijmen met het internationaal recht, meldt NRC. Trump zegt dat de aanvallen een reactie waren op een directe dreiging en dat de operatie nog niet voorbij is, terwijl hij eerder meldde dat er geen nieuwe aanvallen gepland zijn; Cuba heeft de diplomatieke banden met de VS verbroken en president Díaz-Canel belooft de soevereiniteit te verdedigen.",
-   "count": 8,
+   "updated": "2026-12-28T18:45:19.994660+00:00",
+   "summary": "De VS hebben afgelopen nacht luchtaanvallen uitgevoerd op Cuba, waarbij volgens de Amerikaanse overheid een wapenfabriek is getroffen met F-35-gevechtsvliegtuigen. Trump noemde het Cubaanse dronenprogramma als reden voor de aanval, maar specialisten betwijfelen of dit een serieuze veiligheidsdreiging vormde, en de Cubaanse VN-ambassadeur weerspreekt Trumps bewering dat er uren eerder met de Cubaanse regering was gesproken. Trump zegt dat er geen nieuwe aanvallen gepland zijn, terwijl EU-leiders oproepen tot terughoudendheid en het Nederlandse kabinet de aanval moeilijk te rijmen acht met het internationaal recht.",
+   "count": 9,
    "updates": [
+    {
+     "cluster_id": "c23853",
+     "time": "2026-12-28T18:45:19.994660+00:00",
+     "headline": "Experts twijfelen aan Trumps claim dat Cubaans dronenprogramma bedreiging vormde",
+     "text": "Specialisten op het gebied van Cuba en militaire zaken reageren sceptisch op Trumps stelling dat het Cubaanse dronenprogramma een serieuze nationale veiligheidsdreiging vormde. Dit is de reden die de VS gaf voor de aanval die afgelopen nacht plaatsvond.",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://x.com/business/status/2137602746786152630"
+      },
+      {
+       "name": "NRC",
+       "url": "https://x.com/nrc/status/2137619323430588827"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c23827",
      "time": "2026-12-28T16:54:51.905537+00:00",
