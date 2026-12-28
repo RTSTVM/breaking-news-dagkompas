@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-28T11:22:22.609225+00:00",
+ "generated": "2026-12-28T12:45:01.418703+00:00",
  "videos": [
+  {
+   "date": "2026-12-28",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c23581",
+   "headline_nl": "Trump meldt precisieaanval op Cuba; explosies gehoord in Havana",
+   "rubriek": "Buitenland",
+   "duration_s": 35,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_1_124455.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_1_124455.jpg",
+   "produced_at": "2026-12-28T12:45:01.418608+00:00"
+  },
   {
    "date": "2026-12-28",
    "position": 4,
@@ -36,18 +48,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_2_092050.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_2_092050.jpg",
    "produced_at": "2026-12-28T09:20:56.134959+00:00"
-  },
-  {
-   "date": "2026-12-28",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c23581",
-   "headline_nl": "Trump meldt precisieaanval op Cuba; explosies gehoord in Havana",
-   "rubriek": "Buitenland",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_1_083309.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_1_083309.jpg",
-   "produced_at": "2026-12-28T08:33:14.969200+00:00"
   },
   {
    "date": "2026-12-27",
