@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T16:32:55.541391+00:00",
+ "generated": "2026-12-28T16:38:08.344480+00:00",
  "articles": [
   {
    "id": "c23793",
@@ -918,6 +918,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-28T07:23:32.988505+00:00"
+  },
+  {
+   "id": "c23553",
+   "headline": "Feyenoord stelt Pascal Jansen aan als nieuwe trainer",
+   "rubriek": "Sport",
+   "lead": "Feyenoord heeft Pascal Jansen aangesteld als nieuwe trainer. Hij is de vierde coach die de erfenis van Arne Slot in Rotterdam moet beheren.",
+   "body": "Pascal Jansen volgt bij Feyenoord op in de lijn die Slot uitzette. Hij is de vierde trainer die zich over die erfenis mag ontfermen. Jansen kent die lijn goed, want hij was eerder assistent van Slot.\n\nBij AZ nam Jansen later de taak op zich om Slot op te volgen. Dat deed hij volgens eigen zeggen volledig overtuigd. 'Daar heb ik me aan gecommitteerd. Ook omdat ik het mede heb kunnen vormgeven en het dus mijn identiteitshandtekening ook heeft', zei hij eind 2022. Hij kon zich vinden in spelprincipes die AZ club-breed vastlegde, ongeacht wie hoofdtrainer was.\n\nDe kern van dat concept: AZ wil in alle fases van het spel het centrum controleren. Dat is mede gebaseerd op data. 'Het is bewezen dat de meeste kansen gecreëerd werden uit centrale ruimtes voor de zestien', zei Jansen. Daarom besteedt AZ ook veel aandacht aan spelhervattingen, een andere belangrijke bron van doelpunten.\n\nHet veld is daarvoor opgedeeld in vijf stroken: twee buitenbanen, het centrum en de twee halfspaces ertussen. Wat een ploeg in de aanval zoekt, moet in de verdediging altijd beschermd zijn, legde Jansen uit.\n\nJansen was van december 2020 tot januari 2024 hoofdtrainer van AZ. Vooral in defensief opzicht slaagde hij er daar knap in de filosofie van Slot voort te zetten. Eerder werkte hij ook bij Ferencvaros en NYCFC.\n\nOud-collega Max Huiberts is verheugd over de aanstelling. Op de vraag of de keuze risicovol is, antwoordt hij dat Jansen er zelf niet zo naar kijkt.",
+   "published_at": "2026-12-28T06:06:21+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137429928597487869"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2137587403431051380"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c23553.webp",
+    "credit": "Voetbal International",
+    "credit_url": "https://www.vi.nl/pro/analyse-dit-kan-feyenoord-verwachten-van-pascal-jansen",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-28T16:38:08.335520+00:00"
   },
   {
    "id": "c23543",
@@ -17424,34 +17452,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T11:41:35.407461+00:00"
-  },
-  {
-   "id": "c19675",
-   "headline": "JPMorgan brengt blockchain-depositoplatform naar Japanse banken",
-   "rubriek": "Economie",
-   "lead": "JPMorgan stelt zijn blockchainplatform voor deposito's open voor Japanse banken. Daarmee kunnen hun internationaal actieve zakelijke klanten geld direct overmaken tussen buitenlandse vestigingen.",
-   "body": "JPMorgan Chase brengt zijn digitale depositoplatform op basis van blockchain naar Japan. Banken in het land kunnen het gebruiken voor hun klanten met internationale activiteiten. Die bedrijven kunnen zo geld meteen overboeken tussen hun vestigingen in het buitenland.\n\nHet platform ondersteunt grensoverschrijdende betalingen in acht valuta's. Overboekingen zijn de klok rond mogelijk, ook in het weekend en buiten kantooruren.\n\nEén Japanse bank heeft zich al aangemeld voor de dienst. Welke bank dat is, staat niet in de berichten.\n\nDe blockchaindiensten van JPMorgan verwerken volgens Nikkei gemiddeld 10 miljard dollar aan transacties per dag.",
-   "published_at": "2026-12-21T09:20:05+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/coindesk/status/2134941968065028312"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2135051430960443395"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19675.jpg",
-    "credit": "Nikkei Asia",
-    "credit_url": "https://asia.nikkei.com/business/finance/jpmorgan-to-open-blockchain-payment-platform-to-japanese-banks",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T16:44:52.670590+00:00"
   }
  ]
 }
