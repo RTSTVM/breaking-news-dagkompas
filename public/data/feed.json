@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-28T07:01:37.127869+00:00",
+ "generated": "2026-12-28T07:06:42.874413+00:00",
  "news": [
+  {
+   "id": "c23564",
+   "headline_nl": "Elf mensen vermist na instorting flatgebouw in Duitsland",
+   "summary_nl": "In Duitsland zijn elf mensen vermist na de instorting van een flatgebouw. De politie ontving meldingen van een explosie voorafgaand aan de instorting.",
+   "rubriek": "Buitenland",
+   "score": 6.05,
+   "verified_at": "2026-12-28T07:06:42.874413+00:00",
+   "posted_at": "2026-12-28T06:31:07+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137436161010188554"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137444233258627473"
+    }
+   ]
+  },
   {
    "id": "c23518",
    "headline_nl": "Japan voert doodvonnis uit over twee moorden uit 1992 en 2016",
@@ -305,6 +324,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2137438113194467360"
+    }
+   ]
+  },
+  {
+   "id": "c23445",
+   "headline_nl": "Beachsoccerster Lelê Villar en vijf Brazilianen terug in Brazilië na detentie in Rusland",
+   "summary_nl": "Beachsoccerster Letícia Villar en vijf andere Brazilianen die in Rusland waren vastgehouden, zijn op zondag in Brasilia aangekomen. Over de reden van hun detentie is in het bericht niets vermeld.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-28T07:06:42.874413+00:00",
+   "posted_at": "2026-12-27T21:24:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137298491135144220"
+    },
+    {
+     "name": "MercoPress",
+     "url": "https://x.com/mercopressnews/status/2137444185829523913"
     }
    ]
   },
