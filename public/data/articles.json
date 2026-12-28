@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:43:03.046867+00:00",
+ "generated": "2026-12-28T10:48:14.370736+00:00",
  "articles": [
   {
    "id": "c23622",
@@ -40,6 +40,34 @@
    },
    "version": 2,
    "written_at": "2026-12-28T09:46:29.248866+00:00"
+  },
+  {
+   "id": "c23617",
+   "headline": "Chinese banken verscherpen controle op directe betaalsystemen na cyberaanvallen",
+   "rubriek": "Economie",
+   "lead": "Meerdere Chinese banken en bedrijven beperken de toegang tot directe betaalsystemen. Een reeks cyberaanvallen buitte kwetsbaarheden in financiële software uit en leidde volgens bronnen tot verliezen van miljoenen yuan.",
+   "body": "Directe betaalverbindingen tussen bedrijven en banken blijken een zwak punt waar hackers gebruik van maken. Daarom scherpen banken en bedrijven de controles op die systemen aan.\n\nIn heel China werden afgelopen weekend tal van boekhouders van bedrijven teruggeroepen naar kantoor. Hun taak was ongebruikelijk: de computers loskoppelen van het internet.\n\nDe aanvallen volgden op vergelijkbare incidenten in Hongkong. Ze beperken zich bovendien niet tot de financiële sector. Ook in het onderwijs en de academische wereld slaan hackers toe: universiteiten worden getroffen door ransomware.\n\nDe verliezen lopen volgens bronnen op tot miljoenen yuan.",
+   "published_at": "2026-12-28T09:18:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137478173042291043"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137498665195601998"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8297074/pexels-photo-8297074.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Mikhail Nilov",
+    "credit_url": "https://www.pexels.com/@mikhail-nilov",
+    "pexels_id": 8297074,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-28T10:48:14.359378+00:00"
   },
   {
    "id": "c23604",
@@ -17398,34 +17426,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T09:51:36.520014+00:00"
-  },
-  {
-   "id": "c19576",
-   "headline": "Bruno Fernandes trots op prestatie van Manchester United tegen Arsenal",
-   "rubriek": "Sport",
-   "lead": "Bruno Fernandes erkent dat het slecht gaat bij Manchester United, maar is trots op wat zijn ploeggenoten tegen Arsenal lieten zien. Arsenal won het duel in Noord-Londen.",
-   "body": "\"Ik weet dat de situatie slecht is, maar ik ben trots op wat mijn teamgenoten tegen Arsenal hebben gedaan\", zei Fernandes tegen ViaPlay.\n\nArsenal kwam tegen United op een 2-0 voorsprong. Vlak voor rust bracht Fernandes zijn ploeg terug in de wedstrijd met een benutte strafschop. Die penalty kwam er nadat Harry Maguire ten val was gekomen. Gabriel Magalhães kreeg daarbij tot zijn ongeloof geel. In de slotfase werd het nog spannend, maar Arsenal trok de zege uiteindelijk naar zich toe.\n\nArsenal-trainer Mikel Arteta begreep weinig van de strafschop. \"Dit is iets wat ik in de twintig jaar dat ik in deze competitie zit nog niet eerder heb gezien, en ik hoop dat ik het ook niet meer zal zien\", zei hij. Hij vertelde dat hij die ochtend met een voorgevoel wakker werd. Zijn spelers kregen de opdracht om vooral op te passen met Maguire en hem niet aan te raken of vast te pakken. Arteta hoopt dat er kritisch naar de situatie wordt gekeken. \"Want als dit voortaan altijd een penalty is, dan ga je een heel ander soort voetbal zien in de toekomst.\"\n\nArteta had ook lof voor Tzolis. \"Hij was briljant. Hij groeit echt in zijn rol\", zei de trainer. Volgens Arteta vragen ze nu van Tzolis dat hij doelpunten maakt. Hij geeft assists en draagt veel bij aan het creëren van kansen, maar zijn afronding tegen United noemde Arteta ongelooflijk.\n\nDoor de zege gaat Arsenal de kerst in met zes punten voorsprong op nummer twee Manchester City. Zo'n riante voorsprong tijdens de feestdagen had de club voor het laatst in het seizoen 1932/33.",
-   "published_at": "2026-12-21T06:49:00+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2134944967504364005"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2134948213056786869"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19576.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/arteta-vol-verbazing-na-penaltymoment-in-mijn-twintig-jaar-hier-niet-gezien",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T09:51:49.789875+00:00"
   }
  ]
 }
