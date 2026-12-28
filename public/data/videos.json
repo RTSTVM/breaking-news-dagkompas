@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-28T09:25:52.893706+00:00",
+ "generated": "2026-12-28T09:51:45.952876+00:00",
  "videos": [
+  {
+   "date": "2026-12-28",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c23622",
+   "headline_nl": "VS voert aanvallen uit op Cuba; explosies gemeld in Havana",
+   "rubriek": "Buitenland",
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_3_095141.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_3_095141.jpg",
+   "produced_at": "2026-12-28T09:51:45.952765+00:00"
+  },
   {
    "date": "2026-12-28",
    "position": 2,
@@ -708,18 +720,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_6_123310.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_6_123310.jpg",
    "produced_at": "2026-12-14T12:33:18.426285+00:00"
-  },
-  {
-   "date": "2026-12-14",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c14630",
-   "headline_nl": "Politie arresteert betogers die snelweg in Tel Aviv blokkeerden",
-   "rubriek": "Buitenland",
-   "duration_s": 34,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_5_100849.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-14/item_5_100849.jpg",
-   "produced_at": "2026-12-14T10:08:55.100277+00:00"
   }
  ],
  "show": {
