@@ -1,4 +1,102 @@
 {
- "generated": "2026-12-28T14:21:36.550311+00:00",
- "topics": []
+ "generated": "2026-12-28T14:26:47.650017+00:00",
+ "topics": [
+  {
+   "id": "de-aanval-op-cuba",
+   "title": "De aanval op Cuba",
+   "since": "2026-12-28T07:23:30+00:00",
+   "updated": "2026-12-28T11:19:36.194426+00:00",
+   "summary": "Volgens meldingen heeft de VS een precisieaanval op Cuba uitgevoerd, waarna het Cubaanse luchtruim voor commerciële vluchten is gesloten. Frankrijks president Macron noemt de aanval in strijd met internationaal recht, en ook andere wereldleiders uiten kritiek. Volgens The Times of Israel heeft Trump gezegd dat er geen nieuwe aanvallen gepland zijn, terwijl de Financial Times meldt dat een Amerikaans oorlogsschip voor de kust van Cuba is gesignaleerd.",
+   "count": 4,
+   "updates": [
+    {
+     "cluster_id": "c22622",
+     "time": "2026-12-28T11:19:36.194426+00:00",
+     "headline": "Inwoners van Little Havana twijfelen over mogelijke Amerikaanse interventie in Cuba",
+     "text": "Bewoners van Little Havana in Miami zijn verdeeld tussen hoop en scepsis nu de VS militaire oefeningen houden nabij Cuba en de druk op Havana opvoeren. Het gaat om een reportage uit de Cubaanse gemeenschap in Miami.",
+     "sources": [
+      {
+       "name": "AFP News Agency",
+       "url": "https://x.com/afp/status/2136482140636299650"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://x.com/euronews/status/2137507745947590847"
+      }
+     ],
+     "kind": "update"
+    },
+    {
+     "cluster_id": "c23622",
+     "time": "2026-12-28T09:41:27.372019+00:00",
+     "headline": "VS voert precisieaanval op Cuba uit; wereldleiders uiten kritiek, Macron spreekt van schending recht",
+     "text": "De Verenigde Staten hebben een precisieaanval op Cuba uitgevoerd en het Cubaanse luchtruim voor commerciële vluchten gesloten. Frankrijks president Macron noemt de aanval in strijd met internationaal recht, en ook andere wereldleiders uiten kritiek.",
+     "sources": [
+      {
+       "name": "NU.nl",
+       "url": "https://x.com/nunl/status/2137482673488617572"
+      },
+      {
+       "name": "WSJ Markets",
+       "url": "https://x.com/wsjmarkets/status/2137482038491967994"
+      },
+      {
+       "name": "De Telegraaf",
+       "url": "https://x.com/telegraaf/status/2137481779627868504"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://x.com/euronews/status/2137483422373429476"
+      }
+     ],
+     "kind": "update"
+    },
+    {
+     "cluster_id": "c23498",
+     "time": "2026-12-28T08:49:41.317310+00:00",
+     "headline": "Amerikaans oorlogsschip gesignaleerd voor de kust van Cuba",
+     "text": "De Financial Times meldt dat een Amerikaans oorlogsschip is waargenomen voor de kust van Cuba. Dit gebeurt terwijl de Witte Huis-retoriek richting Havana steeds feller wordt.",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://x.com/ft/status/2137370452330729904"
+      },
+      {
+       "name": "MercoPress",
+       "url": "https://x.com/mercopressnews/status/2137469099483750420"
+      }
+     ],
+     "kind": "update"
+    },
+    {
+     "cluster_id": "c23581",
+     "time": "2026-12-28T07:32:38.181016+00:00",
+     "headline": "Trump: geen nieuwe aanvallen op Cuba gepland",
+     "text": "Trump heeft gezegd dat er geen nieuwe aanvallen op Cuba gepland zijn, meldt The Times of Israel. Eerder troffen de VS militaire doelen op Cuba, en sloot Trump grondtroepen uit.",
+     "sources": [
+      {
+       "name": "NU.nl",
+       "url": "https://x.com/nunl/status/2137449347386130542"
+      },
+      {
+       "name": "South China Morning Post",
+       "url": "https://x.com/scmpnews/status/2137450017673932910"
+      },
+      {
+       "name": "RTL Nieuws",
+       "url": "https://x.com/rtlnieuws/status/2137450014528217156"
+      },
+      {
+       "name": "RD.nl (Reformatorisch Dagblad)",
+       "url": "https://x.com/refdag/status/2137449695027122673"
+      }
+     ],
+     "kind": "video",
+     "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_1_124455.mp4",
+     "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-28/item_1_124455.jpg",
+     "duration_s": 35
+    }
+   ]
+  }
+ ]
 }
