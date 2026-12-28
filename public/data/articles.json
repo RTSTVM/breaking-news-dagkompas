@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:05:55.791454+00:00",
+ "generated": "2026-12-28T20:11:09.073850+00:00",
  "articles": [
   {
    "id": "c23910",
@@ -60,6 +60,28 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-28T19:19:17.446642+00:00"
+  },
+  {
+   "id": "c23866",
+   "headline": "Amerikaanse Congresleden reageren verontwaardigd op Trumps aanvallen op Cuba",
+   "rubriek": "Buitenland",
+   "lead": "Amerikaanse Congresleden reageren verontwaardigd op de militaire aanvallen die president Donald Trump op Cuba liet uitvoeren. Democraten zeggen dat ze de actie willen aanvechten, ook Republikeinen stellen vragen.",
+   "body": "Trump maakte maandagochtend bekend dat de Verenigde Staten aanvallen op Cuba hebben uitgevoerd. Het doel: het offensieve drone- en raketprogramma van het land uitschakelen.\n\nDemocratische wetgevers beloofden maandag het militaire optreden te bestrijden. Het moment is opvallend. Over zes dagen krijgt hun partij de meerderheid in beide kamers van het Congres. Daarmee ligt een krachtmeting over de oorlogsbevoegdheden van de president in het verschiet.\n\nDe Democraten kunnen met die meerderheid mogelijk de financiering van het Pentagon aanpakken.\n\nOok binnen Trumps eigen Republikeinse partij klinkt kritiek. Enkele Republikeinen trekken de rechtvaardiging voor de aanvallen in twijfel. Ze stellen ook vragen bij Trumps besluit om door te zetten zonder toestemming van het Congres.",
+   "published_at": "2026-12-28T18:03:02+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2137610287763128400"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137640304484417750"
+    }
+   ],
+   "image": null,
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-28T20:11:09.057466+00:00"
   },
   {
    "id": "c23867",
@@ -17456,34 +17478,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T14:03:29.192690+00:00"
-  },
-  {
-   "id": "c19776",
-   "headline": "Hyperliquid blokkeert wallets gelinkt aan KuCoin na nieuwe EU-sancties",
-   "rubriek": "Tech",
-   "lead": "Hyperliquid blokkeert wallets die sinds 17 december geld naar KuCoin stuurden of ervan ontvingen. Die gebruikers komen niet meer in de webapp. De maatregel volgt op het 22e sanctiepakket van de EU.",
-   "body": "Hyperliquid maakte zaterdag bekend dat wallets met transacties van of naar KuCoin sinds 17 december geen toegang meer hebben tot de webapp hyperliquid.xyz. Het platform neemt dit besluit naar aanleiding van het 22e sanctiepakket van de Europese Unie.\n\nKuCoin reageert op de situatie met interne maatregelen. De cryptobeurs zegt middelen anders in te zetten, kosten die niet bij de kernactiviteiten horen te schrappen en de kostenbeheersing aan te scherpen.\n\nVolgens KuCoin zijn de EU-sancties oneerlijk en speelt ook de bredere druk op de markt mee. Het bedrijf zegt vertrouwen te houden in een oplossing en vastberaden te zijn het sanctieprobleem op te lossen.",
-   "published_at": "2026-12-21T11:30:01+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2134974670151561673"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2135011571940364361"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/11279904/pexels-photo-11279904.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Roger Brown",
-    "credit_url": "https://www.pexels.com/@roger-brown-3435524",
-    "pexels_id": 11279904,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T14:08:55.012112+00:00"
   }
  ]
 }
