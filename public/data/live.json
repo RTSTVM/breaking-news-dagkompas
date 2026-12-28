@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-28T14:26:47.650017+00:00",
+ "generated": "2026-12-28T14:32:09.056430+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-28T11:19:36.194426+00:00",
-   "summary": "Volgens meldingen heeft de VS een precisieaanval op Cuba uitgevoerd, waarna het Cubaanse luchtruim voor commerciële vluchten is gesloten. Frankrijks president Macron noemt de aanval in strijd met internationaal recht, en ook andere wereldleiders uiten kritiek. Volgens The Times of Israel heeft Trump gezegd dat er geen nieuwe aanvallen gepland zijn, terwijl de Financial Times meldt dat een Amerikaans oorlogsschip voor de kust van Cuba is gesignaleerd.",
-   "count": 4,
+   "updated": "2026-12-28T14:31:47.879689+00:00",
+   "summary": "Cuba zegt de diplomatieke betrekkingen met de VS te verbreken nadat de VS een marinewerf in Havana heeft gebombardeerd, waar Cuba stelt dat drones werden geproduceerd en opgeslagen. Volgens The Times of Israel heeft Trump gezegd dat er geen nieuwe aanvallen op Cuba gepland zijn en heeft hij grondtroepen uitgesloten. De Financial Times meldt dat een Amerikaans oorlogsschip voor de kust van Cuba is waargenomen.",
+   "count": 5,
    "updates": [
+    {
+     "cluster_id": "c23746",
+     "time": "2026-12-28T14:31:47.879689+00:00",
+     "headline": "Oekraïne vreest dat Amerikaanse aanval op Cuba Poetin sterkt",
+     "text": "Een hoge Oekraïense functionaris zegt tegen POLITICO dat de aanval Poetin alleen maar zal aanmoedigen. Kyiv volgt de situatie op Cuba nauwlettend uit angst dat die de oorlog met Rusland beïnvloedt.",
+     "sources": [
+      {
+       "name": "POLITICO Europe",
+       "url": "https://x.com/politicoeurope/status/2137552901882949921"
+      },
+      {
+       "name": "Christopher Miller",
+       "url": "https://x.com/christopherjm/status/2137556481432224164"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c22622",
      "time": "2026-12-28T11:19:36.194426+00:00",
@@ -29,8 +46,8 @@
     {
      "cluster_id": "c23622",
      "time": "2026-12-28T09:41:27.372019+00:00",
-     "headline": "VS voert precisieaanval op Cuba uit; wereldleiders uiten kritiek, Macron spreekt van schending recht",
-     "text": "De Verenigde Staten hebben een precisieaanval op Cuba uitgevoerd en het Cubaanse luchtruim voor commerciële vluchten gesloten. Frankrijks president Macron noemt de aanval in strijd met internationaal recht, en ook andere wereldleiders uiten kritiek.",
+     "headline": "VS bombardeert marinewerf in Havana; Cuba breekt diplomatieke banden met Washington",
+     "text": "Cuba zegt de diplomatieke betrekkingen met de VS te verbreken nadat de Amerikaanse regering een marinewerf in Havana heeft gebombardeerd, die volgens Cuba drones produceerde en opsloeg. De aanval wekt internationale kritiek en steun, met onder meer positieve reacties uit Colombia en Argentinië.",
      "sources": [
       {
        "name": "NU.nl",
