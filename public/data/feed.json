@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T03:00:54.792820+00:00",
+ "generated": "2026-12-28T03:06:02.588460+00:00",
  "news": [
   {
    "id": "c23501",
@@ -44,6 +44,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2137366869799493887"
+    }
+   ]
+  },
+  {
+   "id": "c23473",
+   "headline_nl": "Maybank Singapore: hack leegt 138 rekeningen voor 175.000 dollar",
+   "summary_nl": "Bij een inbreuk op het webbankieren van Maybank Singapore zijn ruim 175.000 Amerikaanse dollar weggesluisd van 138 rekeningen. De bank heeft de aanval bevestigd en onderzoekt de zaak.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-28T03:06:02.588460+00:00",
+   "posted_at": "2026-12-28T00:15:06+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137341533015740831"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137383741366604147"
     }
    ]
   },
