@@ -214,6 +214,34 @@
      "posted_at": "2026-12-28T09:38:55+00:00"
     }
    ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c23543",
+   "headline_nl": "VN-chef Guterres stapt na tien jaar op als secretaris-generaal",
+   "summary_nl": "VN-secretaris-generaal Antonio Guterres stopt na een ambtstermijn van tien jaar. Volgens AFP laat hij onopgeloste conflicten en een verzwakte op regels gebaseerde wereldorde achter.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "chosen_at": "2026-12-28T11:04:06.288994+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137424088876417308",
+     "posted_at": "2026-12-28T05:43:08+00:00"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137503901133725737",
+     "posted_at": "2026-12-28T11:00:17+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2137503496702189660",
+     "posted_at": "2026-12-28T10:58:41+00:00"
+    }
+   ]
   }
  ]
 }

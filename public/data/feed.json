@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:59:01.253221+00:00",
+ "generated": "2026-12-28T11:04:06.288994+00:00",
  "news": [
   {
    "id": "c23622",
@@ -250,6 +250,29 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2137447684021555406"
+    }
+   ]
+  },
+  {
+   "id": "c23543",
+   "headline_nl": "VN-chef Guterres stapt na tien jaar op als secretaris-generaal",
+   "summary_nl": "VN-secretaris-generaal Antonio Guterres stopt na een ambtstermijn van tien jaar. Volgens AFP laat hij onopgeloste conflicten en een verzwakte op regels gebaseerde wereldorde achter.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-28T11:04:06.288994+00:00",
+   "posted_at": "2026-12-28T05:43:08+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137424088876417308"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137503901133725737"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2137503496702189660"
     }
    ]
   },
@@ -1658,8 +1681,8 @@
   },
   {
    "id": "c23208",
-   "headline_nl": "Hasina komt niet Bangladesh binnen; poging tot terugkeer mislukt",
-   "summary_nl": "Ex-premier Sheikh Hasina is verhinderd in haar poging om naar Bangladesh terug te keren, ondanks dreiging van arrestatie en doodstraf. Haar terugkeer is daarmee mislukt.",
+   "headline_nl": "Hasina zweert terug te keren naar Bangladesh na mislukte poging",
+   "summary_nl": "Oud-premier Sheikh Hasina komt niet Bangladesh binnen en heeft haar poging tot terugkeer mislukt. Zij belooft het opnieuw te proberen.",
    "rubriek": "Buitenland",
    "score": 5.8,
    "verified_at": "2026-12-27T23:16:23.341016+00:00",
