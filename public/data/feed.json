@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:31:54.444158+00:00",
+ "generated": "2026-12-28T21:36:59.967660+00:00",
  "news": [
   {
    "id": "c23929",
@@ -25,6 +25,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2137646535768670540"
+    }
+   ]
+  },
+  {
+   "id": "c23911",
+   "headline_nl": "Díaz-Canel beschuldigt VS ervan Cuba te willen uitroeien",
+   "summary_nl": "In een videoboodschap beschuldigt de Cubaanse president Díaz-Canel de Verenigde Staten ervan Cuba te willen uitroeien. De uitspraak volgt op de Amerikaanse luchtaanvallen op het eiland.",
+   "rubriek": "Buitenland",
+   "score": 7.4,
+   "verified_at": "2026-12-28T21:36:59.967660+00:00",
+   "posted_at": "2026-12-28T19:30:11+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2137632219480899904"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137663142259765673"
     }
    ]
   },
@@ -3409,33 +3428,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137080657452941766"
-    }
-   ]
-  },
-  {
-   "id": "c23061",
-   "headline_nl": "Studentenbeweging: Saičić wint Servische presidentsverkiezing met 86,6 procent",
-   "summary_nl": "De studentenbeweging meldt dat kandidaat Radomir Saičić de Servische presidentsverkiezing heeft gewonnen met 86,6 procent van de stemmen, op basis van voorlopige resultaten. Saičić, een scheikundehoogleraar en politieke nieuwkomer, roept de overwinning ook zelf uit.",
-   "rubriek": "Buitenland",
-   "score": 5.3,
-   "verified_at": "2026-12-27T06:25:59.846916+00:00",
-   "posted_at": "2026-12-26T20:53:44+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136928469929935045"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137071245044732381"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2137096852076204085"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137121627221467211"
     }
    ]
   }

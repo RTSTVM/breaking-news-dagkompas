@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-28T21:31:59.808614+00:00",
+ "generated": "2026-12-28T21:37:19.205088+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-28T20:08:51.267656+00:00",
-   "summary": "De Amerikaanse overheid meldt dat bij luchtaanvallen op Cuba een wapenfabriek is getroffen met F-35-gevechtsvliegtuigen en kleine diameter-bommen. De Cubaanse VN-ambassadeur weerspreekt Trumps bewering dat de VS uren voor de aanval met Havana over gesprekken hadden, en Trump zegt dat er geen nieuwe aanvallen gepland zijn. EU-leiders roepen op tot terughoudendheid, het Nederlandse kabinet vindt de aanval moeilijk te rijmen met het internationaal recht en Amerikaanse Congresleden uiten kritiek op het ontbreken van overleg.",
-   "count": 11,
+   "updated": "2026-12-28T21:36:59.967660+00:00",
+   "summary": "Volgens de Amerikaanse overheid zijn er luchtaanvallen uitgevoerd op Cuba, waaronder op een wapenfabriek, en Cubaanse president Díaz-Canel beschuldigt de VS ervan Cuba te willen uitroeien. Trump noemde het Cubaanse dronenprogramma als reden voor de aanval, maar experts twijfelen aan die bedreiging, het Nederlandse kabinet vindt de aanval moeilijk te rijmen met het internationaal recht en EU-leiders roepen op tot terughoudendheid. Trump heeft gezegd dat er geen nieuwe aanvallen op Cuba gepland zijn.",
+   "count": 12,
    "updates": [
+    {
+     "cluster_id": "c23911",
+     "time": "2026-12-28T21:36:59.967660+00:00",
+     "headline": "Díaz-Canel beschuldigt VS ervan Cuba te willen uitroeien",
+     "text": "In een videoboodschap beschuldigt de Cubaanse president Díaz-Canel de Verenigde Staten ervan Cuba te willen uitroeien. De uitspraak volgt op de Amerikaanse luchtaanvallen op het eiland.",
+     "sources": [
+      {
+       "name": "NRC",
+       "url": "https://x.com/nrc/status/2137632219480899904"
+      },
+      {
+       "name": "Bloomberg",
+       "url": "https://x.com/business/status/2137663142259765673"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c23866",
      "time": "2026-12-28T20:08:51.267656+00:00",
