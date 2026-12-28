@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T17:52:42.662371+00:00",
+ "generated": "2026-12-28T17:58:03.620408+00:00",
  "news": [
   {
    "id": "c23827",
@@ -75,6 +75,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2137581689039651008"
+    }
+   ]
+  },
+  {
+   "id": "c23775",
+   "headline_nl": "Gecontroleerde sloop in Istanbul mislukt: gebouw valt op snelweg, niemand gewond",
+   "summary_nl": "Bij een gecontroleerde sloop in Istanbul kantelde een elf verdiepingen hoog gebouw richting een snelweg en beschadigde meerdere voertuigen. Er vielen geen doden of gewonden.",
+   "rubriek": "Binnenland",
+   "score": 5.35,
+   "verified_at": "2026-12-28T17:58:03.620408+00:00",
+   "posted_at": "2026-12-28T15:06:35+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137565882314297636"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2137607813761270147"
     }
    ]
   },
@@ -711,8 +730,8 @@
   },
   {
    "id": "c23572",
-   "headline_nl": "Bitcoin zakt onder 50.000 dollar mee met aandelen door zorgen over chipexport",
-   "summary_nl": "Bitcoin slaagde er maandag niet in boven 50.000 dollar te blijven en daalde mee met de aandelenmarkten. Vooruitzichten op strengere Amerikaanse exportregels voor chips naar China drukten de risicobereidheid.",
+   "headline_nl": "Bitcoin zakt onder 48.000 dollar na Amerikaanse luchtaanvallen op Cuba",
+   "summary_nl": "De bitcoinkoers is verder gedaald tot onder 48.000 dollar nu de VS Cuba heeft aangevallen. Ook aandelenmarkten staan onder druk door de geopolitieke spanningen en zorgen over chipexport.",
    "rubriek": "Economie",
    "score": 4.6,
    "verified_at": "2026-12-28T10:28:10.677282+00:00",
@@ -725,6 +744,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137495101903425609"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137607522244534333"
     }
    ]
   },
@@ -3425,29 +3448,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2136892427201830987"
-    }
-   ]
-  },
-  {
-   "id": "c22622",
-   "headline_nl": "Inwoners van Little Havana twijfelen over mogelijke Amerikaanse interventie in Cuba",
-   "summary_nl": "Bewoners van Little Havana in Miami zijn verdeeld tussen hoop en scepsis nu de VS militaire oefeningen houden nabij Cuba en de druk op Havana opvoeren. Het gaat om een reportage uit de Cubaanse gemeenschap in Miami.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-28T11:19:36.194426+00:00",
-   "posted_at": "2026-12-25T15:20:10+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136482140636299650"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2137507745947590847"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137595988869066778"
     }
    ]
   }
