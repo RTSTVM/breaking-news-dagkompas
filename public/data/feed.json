@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:13:44.729888+00:00",
+ "generated": "2026-12-28T18:18:59.190407+00:00",
  "news": [
   {
    "id": "c23868",
@@ -48,6 +48,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2137596481167097963"
+    }
+   ]
+  },
+  {
+   "id": "c23803",
+   "headline_nl": "Archivarissen van Paramount en Warner Bros. verkeren in onzekerheid",
+   "summary_nl": "Archivarissen bij Paramount en Warner Bros. weten niet wat de fusie of herstructurering voor hun werk betekent. Hollywood Reporter meldt dat hun positie onduidelijk is.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.55,
+   "verified_at": "2026-12-28T18:18:59.190407+00:00",
+   "posted_at": "2026-12-28T15:45:01+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2137575557038850366"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2137612078500225187"
     }
    ]
   },
@@ -3421,33 +3440,6 @@
     {
      "name": "SBS News",
      "url": "https://x.com/sbsnews/status/2136945185682608293"
-    }
-   ]
-  },
-  {
-   "id": "c22893",
-   "headline_nl": "Minstens 22 Amerikaanse tankvliegtuigen naar Florida verplaatst, dicht bij Cuba",
-   "summary_nl": "Volgens een AFP-analyse van vluchtdata zijn in het afgelopen etmaal minstens 22 tankvliegtuigen uit verschillende delen van de VS naar Florida gebracht, vlak bij Cuba. De reden van de verplaatsing is nog onduidelijk.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-26T18:21:20.036107+00:00",
-   "posted_at": "2026-12-26T11:52:00+00:00",
-   "sources": [
-    {
-     "name": "Flightradar24",
-     "url": "https://x.com/flightradar24/status/2136792141846442274"
-    },
-    {
-     "name": "AirNav Radar",
-     "url": "https://x.com/airnavradar/status/2136888768145858609"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136914967236317305"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137058446679720386"
     }
    ]
   }
