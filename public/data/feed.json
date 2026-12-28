@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T17:00:07.688543+00:00",
+ "generated": "2026-12-28T17:05:22.817595+00:00",
  "news": [
   {
    "id": "c23827",
@@ -809,6 +809,25 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/thr/status/2137572132054086030"
+    }
+   ]
+  },
+  {
+   "id": "c23538",
+   "headline_nl": "Mt. Gox verplaatst bitcoin ter waarde van 1,66 miljard dollar na zes maanden rust",
+   "summary_nl": "Volgens blockchaindata van Arkham heeft Mt. Gox 34.358 bitcoin (ruim 1,66 miljard dollar) overgemaakt naar onbekende portemonnees, verdeeld over twee transacties. De beurs, die in 2014 instortte na een grote diefstal, was zes maanden inactief.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-12-28T17:05:22.817595+00:00",
+   "posted_at": "2026-12-28T05:34:23+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2137421886246318540"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137594237369651530"
     }
    ]
   },
@@ -3413,25 +3432,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2136892427201830987"
-    }
-   ]
-  },
-  {
-   "id": "c22622",
-   "headline_nl": "Inwoners van Little Havana twijfelen over mogelijke Amerikaanse interventie in Cuba",
-   "summary_nl": "Bewoners van Little Havana in Miami zijn verdeeld tussen hoop en scepsis nu de VS militaire oefeningen houden nabij Cuba en de druk op Havana opvoeren. Het gaat om een reportage uit de Cubaanse gemeenschap in Miami.",
-   "rubriek": "Buitenland",
-   "score": 5.55,
-   "verified_at": "2026-12-28T11:19:36.194426+00:00",
-   "posted_at": "2026-12-25T15:20:10+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136482140636299650"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2137507745947590847"
     }
    ]
   }
