@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T15:14:01.878357+00:00",
+ "generated": "2026-12-28T15:24:40.795827+00:00",
  "news": [
   {
    "id": "c23746",
@@ -21,6 +21,33 @@
    ]
   },
   {
+   "id": "c23745",
+   "headline_nl": "Andrew Gilding wint van Archie Self en plaatst zich voor laatste 16 WK darts",
+   "summary_nl": "Andrew Gilding heeft Archie Self met 4-2 verslagen in de derde ronde van het WK darts. Hij bereikt voor het eerst de laatste 16 van dit toernooi.",
+   "rubriek": "Sport",
+   "score": 3.75,
+   "verified_at": "2026-12-28T15:19:25.712036+00:00",
+   "posted_at": "2026-12-28T14:05:55+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137550616377356337"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137555379785515114"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137561046009229482"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137566784584663457"
+    }
+   ]
+  },
+  {
    "id": "c23736",
    "headline_nl": "Remco Evenepoel verkent kasseien van Parijs-Roubaix",
    "summary_nl": "Remco Evenepoel heeft de kasseistroken van Parijs-Roubaix verkend, ook al zegt hij er niet echt aan te starten. Het beeld komt van Sporza.",
@@ -36,6 +63,29 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/wielerflits/status/2137561420757709090"
+    }
+   ]
+  },
+  {
+   "id": "c23715",
+   "headline_nl": "Strategy koopt deze week geen bitcoin en haalt 300 miljoen dollar op voor inkoop van aandelen",
+   "summary_nl": "Uit een recente SEC-melding blijkt dat Strategy tussen 21 en 27 december geen bitcoin kocht of verkocht. Het bedrijf verkocht voor 300 miljoen dollar aan MSTR-aandelen en gebruikte 242,6 miljoen dollar om STRC-aandelen terug te kopen.",
+   "rubriek": "Economie",
+   "score": 4.95,
+   "verified_at": "2026-12-28T15:24:40.795827+00:00",
+   "posted_at": "2026-12-28T13:06:09+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2137535632197218317"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2137535577297940905"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137569530566091081"
     }
    ]
   },
@@ -164,7 +214,7 @@
   {
    "id": "c23622",
    "headline_nl": "VS bombardeert marinewerf in Havana; Cuba breekt diplomatieke banden met Washington",
-   "summary_nl": "Cuba zegt de diplomatieke betrekkingen met de VS te verbreken nadat de Amerikaanse regering een marinewerf in Havana heeft gebombardeerd, die volgens Cuba drones produceerde en opsloeg. De aanval wekt internationale kritiek en steun, met onder meer positieve reacties uit Colombia en Argentinië.",
+   "summary_nl": "Volgens generaal Caine voerde het Amerikaanse leger de aanvallen uit om 1.57 uur ET, zonder dat er op Amerikaanse vliegtuigen of schepen is geschoten. Cuba heeft de diplomatieke banden met Washington verbroken.",
    "rubriek": "Buitenland",
    "score": 8.65,
    "verified_at": "2026-12-28T09:41:27.372019+00:00",
@@ -3021,25 +3071,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2136848293422572028"
-    }
-   ]
-  },
-  {
-   "id": "c22959",
-   "headline_nl": "Verpleegkundigen in Emmen trekken collega op bureaustoel door gang",
-   "summary_nl": "In een viral video is te zien hoe verpleegkundigen in Emmen een collega op een bureaustoel door een gang trekken. De beelden zijn door NU.nl gedeeld.",
-   "rubriek": "Binnenland",
-   "score": 3.35,
-   "verified_at": "2026-12-26T15:16:17.318292+00:00",
-   "posted_at": "2026-12-26T14:54:09+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136837979859525750"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2136842373556486569"
     }
    ]
   },
