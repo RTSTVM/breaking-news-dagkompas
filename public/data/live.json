@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-28T16:02:12.100470+00:00",
+ "generated": "2026-12-28T16:07:34.706905+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-28T15:35:15.102021+00:00",
-   "summary": "Het Nederlandse kabinet vindt de Amerikaanse aanval op Cuba moeilijk te rijmen met het internationaal recht, meldt NRC. Trump zegt dat er geen nieuwe aanvallen op Cuba gepland zijn en dat grondtroepen zijn uitgesloten. Na de Amerikaanse aanval op militaire doelen in Havana heeft Cuba de diplomatieke banden met de VS verbroken, en de Cubaanse minister van Buitenlandse Zaken zegt dat 6.000 mensen in gevaar waren.",
-   "count": 6,
+   "updated": "2026-12-28T16:07:12.245297+00:00",
+   "summary": "De VS hebben militaire doelen op Cuba aangevallen, volgens Trump als reactie op een directe dreiging, en hij zegt dat er geen nieuwe aanvallen gepland zijn. Cuba heeft de diplomatieke banden met de VS verbroken, en het Nederlandse kabinet vindt de aanval moeilijk te rijmen met het internationaal recht. Trump zegt dat de VS de kans hebben om Cuba te bevrijden, en president Díaz-Canel belooft de soevereiniteit van Cuba te verdedigen.",
+   "count": 7,
    "updates": [
+    {
+     "cluster_id": "c23525",
+     "time": "2026-12-28T16:07:12.245297+00:00",
+     "headline": "Trump: VS heeft 'kans om Cuba te bevrijden'; Díaz-Canel belooft soevereiniteit te verdedigen",
+     "text": "President Trump zegt dat de Verenigde Staten de kans hebben om Cuba te bevrijden. Cubaans president Díaz-Canel reageert dat het land zijn soevereiniteit 'tot de uiterste consequenties' zal verdedigen.",
+     "sources": [
+      {
+       "name": "MercoPress",
+       "url": "https://x.com/mercopressnews/status/2137408540578914407"
+      },
+      {
+       "name": "De Telegraaf",
+       "url": "https://x.com/telegraaf/status/2137579916736569780"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c23769",
      "time": "2026-12-28T15:35:15.102021+00:00",
