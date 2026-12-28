@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-28T19:53:13.097833+00:00",
+ "generated": "2026-12-28T19:58:20.078426+00:00",
  "news": [
+  {
+   "id": "c23910",
+   "headline_nl": "Red Bull verlengt contracten van motorchef Hodgkinson en Waché",
+   "summary_nl": "Red Bull heeft Ben Hodgkinson, technisch directeur van de motorafdeling, en Pierre Waché vastgelegd met nieuwe meerjarige contracten. Ook teambaas Mekies tekende eerder een nieuw contract; de timing hangt mogelijk samen met gesprekken van Horner met Ferrari.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-28T19:58:20.078426+00:00",
+   "posted_at": "2026-12-28T19:22:41+00:00",
+   "sources": [
+    {
+     "name": "Erik van Haren",
+     "url": "https://x.com/erikvharen/status/2137630335705997756"
+    },
+    {
+     "name": "Chris Medland",
+     "url": "https://x.com/chrismedlandf1/status/2137638803233726701"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2137638236625199135"
+    }
+   ]
+  },
   {
    "id": "c23889",
    "headline_nl": "WK darts: Niels Zonneveld gaat voor primeur, later Gian van Veen",
@@ -21,6 +44,10 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2137631996666937393"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2137638265742065963"
     }
    ]
   },
@@ -140,6 +167,10 @@
     {
      "name": "Flightradar24",
      "url": "https://x.com/flightradar24/status/2137627961566101747"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137637653214335481"
     }
    ]
   },
@@ -3405,25 +3436,6 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2137201959652171933"
-    }
-   ]
-  },
-  {
-   "id": "c23051",
-   "headline_nl": "33-jarige skiër overleden bij lawine in Zwitserse Alpen",
-   "summary_nl": "Een 33-jarige skiër is omgekomen bij een lawine in de Zwitserse Alpen. Nederlandse media meldden het bericht eind van de middag.",
-   "rubriek": "Buitenland",
-   "score": 5.0,
-   "verified_at": "2026-12-26T19:53:57.694430+00:00",
-   "posted_at": "2026-12-26T19:48:12+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136912163696500838"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2136911978941534302"
     }
    ]
   }
