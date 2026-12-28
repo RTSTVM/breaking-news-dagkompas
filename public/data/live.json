@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T17:05:40.994393+00:00",
+ "generated": "2026-12-28T17:11:04.374414+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
@@ -22,6 +22,10 @@
       {
        "name": "South China Morning Post",
        "url": "https://x.com/scmpnews/status/2137592708013375587"
+      },
+      {
+       "name": "BBC News (World)",
+       "url": "https://x.com/bbcworld/status/2137596481167097963"
       }
      ],
      "kind": "update"
@@ -39,6 +43,10 @@
       {
        "name": "De Telegraaf",
        "url": "https://x.com/telegraaf/status/2137579916736569780"
+      },
+      {
+       "name": "Bloomberg",
+       "url": "https://x.com/business/status/2137595748011106519"
       }
      ],
      "kind": "update"
@@ -90,6 +98,10 @@
       {
        "name": "Euronews",
        "url": "https://x.com/euronews/status/2137507745947590847"
+      },
+      {
+       "name": "NRC",
+       "url": "https://x.com/nrc/status/2137595988869066778"
       }
      ],
      "kind": "update"
