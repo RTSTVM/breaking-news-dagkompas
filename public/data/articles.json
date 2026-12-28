@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-28T23:11:28.744441+00:00",
+ "generated": "2026-12-28T23:16:37.658151+00:00",
  "articles": [
+  {
+   "id": "c23975",
+   "headline": "Jake Paul overweegt te stoppen met boksen na nieuwe nederlaag",
+   "rubriek": "Sport",
+   "lead": "Jake Paul denkt serieus na over het einde van zijn bokscarrière. De influencer en bokser kreeg een nieuwe nederlaag te verwerken en zet vraagtekens bij zijn toekomst in de ring.",
+   "body": "Paul overweegt te stoppen met boksen. Hij noemt zijn gebroken kaak als reden om te twijfelen.\n\nZijn eigen woorden laten zien hoe zwaar het hem raakt: ’Ben ik nog wel dezelfde persoon nadat mijn kaak is gebroken?’ Hij vraagt zich dus af of hij dezelfde blijft als hij doorgaat met boksen.",
+   "published_at": "2026-12-28T22:49:44+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2137682438344118430"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137686845978784177"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/6296052/pexels-photo-6296052.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Pavel Danilyuk",
+    "credit_url": "https://www.pexels.com/@pavel-danilyuk",
+    "pexels_id": 6296052,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-28T23:16:37.644756+00:00"
+  },
   {
    "id": "c23957",
    "headline": "Daryl Gurney wint van Gian van Veen met 4-3 op WK darts",
@@ -17466,34 +17494,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T14:34:44.325975+00:00"
-  },
-  {
-   "id": "c19848",
-   "headline": "Intersolve-cadeaukaarten pas in 2027 weer in te wisselen na hack",
-   "rubriek": "Tech",
-   "lead": "Cadeaukaarten van onder meer HEMA, bol en VVV zijn na de hack bij Intersolve hoogstwaarschijnlijk pas in 2027 weer te gebruiken. Het bedrijf haalde zijn systemen op 2 december offline.",
-   "body": "Intersolve meldt op zijn website dat de kaarten hoogstwaarschijnlijk pas na de jaarwisseling weer kunnen worden ingewisseld. Het bedrijf verwerkt naar eigen zeggen 80 procent van alle betalingen met cadeaukaarten in Nederland. Ook kaarten van Albert Heijn en Rituals zijn al weken niet te gebruiken. Voor het tweede drukke cadeauweekend op rij staan de bonnen daarmee stil: eerder lagen ze al plat tijdens het Sinterklaasweekend.\n\nIntersolve haalde zijn platform op 2 december direct offline, nadat de hack was ontdekt. Bij de aanval zijn ook nummers van cadeaukaarten buitgemaakt. De aanval is nog door niemand opgeëist. Het bedrijf schakelde externe cybersecurityspecialisten in om de hack te onderzoeken en uit te zoeken of er persoonsgegevens zijn gestolen.\n\nHet herstel noemt Intersolve complex. Een woordvoerder sprak eerder over een ingewikkelde puzzel. Bij webwinkels verzilver je een cadeaubon normaal gesproken door het kaartnummer in te vullen. Intersolve zoekt nog naar een manier om te voorkomen dat de gestolen nummers na heractivering van de systemen worden misbruikt, terwijl de rechtmatige eigenaar zijn bon wel kan gebruiken.\n\nDaarnaast moet het bedrijf alle cadeaukaartprogramma's weer veilig aansluiten. Dat vraagt volgens Intersolve om zorgvuldige voorbereiding met klanten en winkeliers. De tegoeden op de kaarten blijven volgens het bedrijf veilig.\n\nOok de stadspassen zijn getroffen. Intersolve levert de diensten achter de passen die gemeenten aan mensen met een laag inkomen geven, voor korting op activiteiten of tegoed voor bijvoorbeeld een sportabonnement. Het bedrijf zegt de eerste stappen richting herstel van die diensten te zetten. Snel en veilig herstel heeft de hoogste prioriteit, zegt Intersolve, dat klanten rechtstreeks informeert over ontwikkelingen die voor hen van belang zijn.",
-   "published_at": "2026-12-21T13:21:12+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135002650525483391"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2135021503770992736"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19848.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/economie/6420604/cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-te-verzilveren-na-hack.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T14:45:12.661073+00:00"
   }
  ]
 }
