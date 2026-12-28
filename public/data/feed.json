@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-28T20:14:10.468070+00:00",
+ "generated": "2026-12-28T20:19:17.873247+00:00",
  "news": [
+  {
+   "id": "c23929",
+   "headline_nl": "HBO-serie Harry Potter trekt bijna 47 miljoen kijkers wereldwijd",
+   "summary_nl": "De nieuwe HBO-serie Harry Potter heeft in de eerste drie dagen naar schatting 46,8 tot bijna 47 miljoen kijkers wereldwijd getrokken. Het is een recordstart voor de kerstrelease.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-28T20:19:17.873247+00:00",
+   "posted_at": "2026-12-28T20:13:59+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2137643294163132517"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2137643244318290213"
+    }
+   ]
+  },
   {
    "id": "c23910",
    "headline_nl": "Red Bull verlengt contracten van motorchef Hodgkinson en Waché",
@@ -240,6 +259,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2137596481167097963"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2137643029003448437"
     }
    ]
   },
@@ -3405,33 +3428,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2136933221753311572"
-    }
-   ]
-  },
-  {
-   "id": "c23053",
-   "headline_nl": "Pro-Netanyahu-betogers blokkeren snelweg in Tel Aviv en steken vuur aan",
-   "summary_nl": "Aanhangers van Netanyahu blokkeerden de Ayalon-snelweg in Tel Aviv en staken vuur aan, ondanks de inzet van duizenden extra agenten. De onrust duurt inmiddels al drie weken.",
-   "rubriek": "Buitenland",
-   "score": 5.85,
-   "verified_at": "2026-12-26T23:49:28.611917+00:00",
-   "posted_at": "2026-12-26T19:54:59+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2136913685188665377"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2136959680966537606"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136971587660255653"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2137201959652171933"
     }
    ]
   }
