@@ -1,14 +1,48 @@
 {
- "generated": "2026-12-28T21:37:19.205088+00:00",
+ "generated": "2026-12-28T21:42:34.229075+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-28T21:36:59.967660+00:00",
-   "summary": "Volgens de Amerikaanse overheid zijn er luchtaanvallen uitgevoerd op Cuba, waaronder op een wapenfabriek, en Cubaanse president Díaz-Canel beschuldigt de VS ervan Cuba te willen uitroeien. Trump noemde het Cubaanse dronenprogramma als reden voor de aanval, maar experts twijfelen aan die bedreiging, het Nederlandse kabinet vindt de aanval moeilijk te rijmen met het internationaal recht en EU-leiders roepen op tot terughoudendheid. Trump heeft gezegd dat er geen nieuwe aanvallen op Cuba gepland zijn.",
-   "count": 12,
+   "updated": "2026-12-28T21:42:19.471077+00:00",
+   "summary": "Volgens de Amerikaanse overheid heeft de VS luchtaanvallen op Cuba uitgevoerd, waaronder op een wapenfabriek, en de Cubaanse VN-ambassadeur betwist dat er vooraf gesprekken met Havana waren. EU-leiders roepen op tot terughoudendheid en het Nederlandse kabinet vindt de aanval moeilijk te rijmen met het internationaal recht. De VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen, en experts twijfelen aan de stelling van Trump dat het Cubaanse dronenprogramma een bedreiging vormde.",
+   "count": 14,
    "updates": [
+    {
+     "cluster_id": "c23852",
+     "time": "2026-12-28T21:42:19.471077+00:00",
+     "headline": "Wereldwijde aandelen dalen na Amerikaanse luchtaanvallen op Cuba en chipexportbeperkingen",
+     "text": "Wereldwijde beurzen zijn maandag grotendeels lager gesloten nadat president Trump luchtaanvallen op Cuba had bevolen. Tegelijkertijd liet hij brede Amerikaanse beperkingen op chipexport toe, wat de spanningen met China kan vergroten.",
+     "sources": [
+      {
+       "name": "AFP News Agency",
+       "url": "https://x.com/afp/status/2137602019003105400"
+      },
+      {
+       "name": "WSJ Markets",
+       "url": "https://x.com/wsjmarkets/status/2137664302089695352"
+      }
+     ],
+     "kind": "update"
+    },
+    {
+     "cluster_id": "c23943",
+     "time": "2026-12-28T21:42:19.471077+00:00",
+     "headline": "VN-Veiligheidsraad houdt dinsdag spoedzitting over Cuba",
+     "text": "De VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen over de situatie rond Cuba na de Amerikaanse aanvallen. Het bericht verwijst naar een liveblog van het Reformatorisch Dagblad.",
+     "sources": [
+      {
+       "name": "RD.nl (Reformatorisch Dagblad)",
+       "url": "https://x.com/refdag/status/2137655229269315648"
+      },
+      {
+       "name": "NRC",
+       "url": "https://x.com/nrc/status/2137663913097306242"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c23911",
      "time": "2026-12-28T21:36:59.967660+00:00",
