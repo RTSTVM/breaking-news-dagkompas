@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-28T22:49:16.823504+00:00",
+ "generated": "2026-12-28T22:54:25.998420+00:00",
  "news": [
+  {
+   "id": "c23957",
+   "headline_nl": "Daryl Gurney wint van Gian van Veen met 4-3 op WK darts",
+   "summary_nl": "Daryl Gurney kwam op 3-1 achter en won negen van de laatste tien legs, waarmee hij Gian van Veen met 4-3 uitschakelde. Van Veen, het wereldnummer twee, is daarmee uitgeschakeld op het WK darts.",
+   "rubriek": "Sport",
+   "score": 4.8,
+   "verified_at": "2026-12-28T22:54:25.998420+00:00",
+   "posted_at": "2026-12-28T21:42:22+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137665486787912006"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137666245918896143"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137673242047369219"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137672658481234063"
+    }
+   ]
+  },
   {
    "id": "c23955",
    "headline_nl": "Waterlekkage en stroomuitval in PI Rotterdam De Schie, geen gewonden",
@@ -59,6 +86,14 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2137663913097306242"
+    },
+    {
+     "name": "Farnaz Fassihi",
+     "url": "https://x.com/farnazfassihi/status/2137682100392255586"
+    },
+    {
+     "name": "Farnaz Fassihi",
+     "url": "https://x.com/farnazfassihi/status/2137681987695714382"
     }
    ]
   },
@@ -611,6 +646,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137572025589772605"
+    }
+   ]
+  },
+  {
+   "id": "c23766",
+   "headline_nl": "FAA verlengt verbod op Amerikaanse vluchten naar Cubaans luchtruim met 19 uur",
+   "summary_nl": "De Amerikaanse luchtvaartautoriteit FAA heeft de beperkingen op het Cubaanse luchtruim met 19 uur verlengd na de aanvallen op de haven van Havana. Amerikaanse luchtvaartmaatschappijen en Amerikaans geregistreerde toestellen mogen tot 09.00 uur ET het Cubaanse luchtruim niet in.",
+   "rubriek": "Buitenland",
+   "score": 5.4,
+   "verified_at": "2026-12-28T22:54:25.998420+00:00",
+   "posted_at": "2026-12-28T14:41:33+00:00",
+   "sources": [
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2137559583073992914"
+    },
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2137586022821122417"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137681222683750676"
     }
    ]
   },
@@ -3366,52 +3424,6 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2137222968732156128"
-    }
-   ]
-  },
-  {
-   "id": "c23084",
-   "headline_nl": "Al Hilal-coach Simone Inzaghi ondergaat kleine ingreep, keert begin volgende week terug",
-   "summary_nl": "Trainer Simone Inzaghi van Al Hilal heeft onverwacht een kleine operatie gehad. Volgens de club is er niets verontrustends en is hij begin volgende week weer aan het werk.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-27T09:04:27.576268+00:00",
-   "posted_at": "2026-12-26T22:25:48+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2136951641693925634"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137110944371134516"
-    }
-   ]
-  },
-  {
-   "id": "c23082",
-   "headline_nl": "Ruim honderd gewonden bij gewelddadig anti-regeringsprotest in Tel Aviv",
-   "summary_nl": "Bij een protest tegen de nieuwe Israëlische regering in Tel Aviv zijn meer dan honderd mensen gewond geraakt. De Israëlische premier waarschuwt voor opruiing.",
-   "rubriek": "Buitenland",
-   "score": 6.05,
-   "verified_at": "2026-12-27T05:29:46.225040+00:00",
-   "posted_at": "2026-12-26T22:22:38+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2136950844675543418"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137057722533138876"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2137108127870849468"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137108277364240557"
     }
    ]
   }

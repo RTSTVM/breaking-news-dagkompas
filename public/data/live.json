@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-28T22:49:25.860880+00:00",
+ "generated": "2026-12-28T22:54:45.511673+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-28T21:42:19.471077+00:00",
-   "summary": "Volgens de Amerikaanse overheid heeft de VS luchtaanvallen op Cuba uitgevoerd, waaronder op een wapenfabriek, en de Cubaanse VN-ambassadeur betwist dat er vooraf gesprekken met Havana waren. EU-leiders roepen op tot terughoudendheid en het Nederlandse kabinet vindt de aanval moeilijk te rijmen met het internationaal recht. De VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen, en experts twijfelen aan de stelling van Trump dat het Cubaanse dronenprogramma een bedreiging vormde.",
-   "count": 14,
+   "updated": "2026-12-28T22:54:25.998420+00:00",
+   "summary": "De Verenigde Staten hebben luchtaanvallen op Cuba uitgevoerd, waaronder op de haven van Havana, en volgens de Amerikaanse overheid is een wapenfabriek getroffen met F-35-gevechtsvliegtuigen. De Amerikaanse luchtvaartautoriteit FAA heeft het verbod op Amerikaanse vluchten naar het Cubaanse luchtruim met 19 uur verlengd, en de VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen. Cubaans president Díaz-Canel beschuldigt de VS ervan Cuba te willen uitroeien, terwijl het Nederlandse kabinet de aanval moeilijk te rijmen vindt met het internationaal recht.",
+   "count": 15,
    "updates": [
+    {
+     "cluster_id": "c23766",
+     "time": "2026-12-28T22:54:25.998420+00:00",
+     "headline": "FAA verlengt verbod op Amerikaanse vluchten naar Cubaans luchtruim met 19 uur",
+     "text": "De Amerikaanse luchtvaartautoriteit FAA heeft de beperkingen op het Cubaanse luchtruim met 19 uur verlengd na de aanvallen op de haven van Havana. Amerikaanse luchtvaartmaatschappijen en Amerikaans geregistreerde toestellen mogen tot 09.00 uur ET het Cubaanse luchtruim niet in.",
+     "sources": [
+      {
+       "name": "Flightradar24",
+       "url": "https://x.com/flightradar24/status/2137559583073992914"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://x.com/cnbc/status/2137681222683750676"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c23852",
      "time": "2026-12-28T21:42:19.471077+00:00",
@@ -39,6 +56,10 @@
       {
        "name": "NRC",
        "url": "https://x.com/nrc/status/2137663913097306242"
+      },
+      {
+       "name": "Farnaz Fassihi",
+       "url": "https://x.com/farnazfassihi/status/2137682100392255586"
       }
      ],
      "kind": "update"
