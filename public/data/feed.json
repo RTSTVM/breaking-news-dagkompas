@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:07:26.126087+00:00",
+ "generated": "2026-12-28T10:12:33.938074+00:00",
  "news": [
   {
    "id": "c23622",
@@ -224,6 +224,29 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2137400024824701047"
+    }
+   ]
+  },
+  {
+   "id": "c23500",
+   "headline_nl": "Trump noemt Federal Reserve 'gevaarlijkste vijand' van de VS en wil lagere rente",
+   "summary_nl": "Trump heeft de Federal Reserve bestempeld als de 'gevaarlijkste vijand' van de Verenigde Staten en pleit voor lagere rentetarieven. De uitspraak werd gemeld door CNBC.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "verified_at": "2026-12-28T10:12:33.938074+00:00",
+   "posted_at": "2026-12-28T02:33:39+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137376402924019890"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137398149165556066"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2137491670593863993"
     }
    ]
   },
