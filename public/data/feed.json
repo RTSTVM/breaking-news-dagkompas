@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:55:42.732895+00:00",
+ "generated": "2026-12-28T19:00:56.833017+00:00",
  "news": [
   {
    "id": "c23867",
@@ -168,8 +168,8 @@
   },
   {
    "id": "c23793",
-   "headline_nl": "Finse grenswacht: raket bij Pyhäjärvi was Russische Kh-101 kruisraket",
-   "summary_nl": "Na onderzoek van de inslagplaats in Pyhäjärvi heeft de Finse grenswacht vastgesteld dat het om een Russische Kh-101-kruisraket gaat. Eerder had Poetin gezegd dat de raket per ongeluk het Finse luchtruim binnenkwam.",
+   "headline_nl": "Putin erkent dat Russische raket per 'technische storing' Finse luchtruim binnenvloog",
+   "summary_nl": "Tijdens een telefoongesprek met de Finse president Stubb erkende Poetin dat een Russische raket vorige week het Finse luchtruim binnenkwam. Volgens het Finse presidentschap was dat het gevolg van een 'technische storing'.",
    "rubriek": "Buitenland",
    "score": 5.15,
    "verified_at": "2026-12-28T16:12:34.928420+00:00",
@@ -217,6 +217,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2137581689039651008"
+    }
+   ]
+  },
+  {
+   "id": "c23784",
+   "headline_nl": "Anthropic verwijdert systeemscanner uit Claude-app na kritiek",
+   "summary_nl": "Anthropic heeft de systeemscanner uit zijn Claude-app gehaald na veel kritiek. Het bericht van BleepingComputer geeft verder weinig details over de reden.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-28T19:00:56.833017+00:00",
+   "posted_at": "2026-12-28T15:24:09+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2137570306826834363"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137624058741002727"
     }
    ]
   },
@@ -519,6 +538,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2137598231764734031"
+    }
+   ]
+  },
+  {
+   "id": "c23682",
+   "headline_nl": "Avengers: Doomsday passeert 1,5 miljard dollar wereldwijd na tweede weekend",
+   "summary_nl": "De nieuwe Avengers-film Doomsday heeft na zijn tweede weekend wereldwijd 1,5 miljard dollar opgehaald. Jumanji: Open World debuteert in de Amerikaanse bioscopen met 114 miljoen dollar.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.35,
+   "verified_at": "2026-12-28T19:00:56.833017+00:00",
+   "posted_at": "2026-12-28T11:43:53+00:00",
+   "sources": [
+    {
+     "name": "Screen International",
+     "url": "https://x.com/screendaily/status/2137514873684713505"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2137624659361181850"
     }
    ]
   },
@@ -3390,56 +3428,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2136993499127910720"
-    }
-   ]
-  },
-  {
-   "id": "c23020",
-   "headline_nl": "Geen clubcontact tussen Man United en Bayern over Rashford, meldt Sky Sports",
-   "summary_nl": "Er is volgens Sky Sports News geen contact geweest tussen Manchester United en Bayern München over de beschikbaarheid van Marcus Rashford voor het komende transfervenster. Eerder werd Rashford genoemd als mogelijke januari-kandidaat bij de Duitse club.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-26T20:04:13.500758+00:00",
-   "posted_at": "2026-12-26T17:55:07+00:00",
-   "sources": [
-    {
-     "name": "David Ornstein",
-     "url": "https://x.com/david_ornstein/status/2136883522476626117"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2136915032705495430"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/skysportsnews/status/2136929098760913374"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/skysportsnews/status/2136930968883892233"
-    }
-   ]
-  },
-  {
-   "id": "c23008",
-   "headline_nl": "Israël zegt leider van Hamas-hoofdkwartier op Westelijke Jordaanoever te hebben gedood",
-   "summary_nl": "Israël meldt dat bij een aanval in Gaza het hoofd van het Hamas-hoofdkwartier op de Westelijke Jordaanoever is gedood. Een onafhankelijke bevestiging van de dood ontbreekt nog.",
-   "rubriek": "Buitenland",
-   "score": 6.85,
-   "verified_at": "2026-12-26T22:17:46.126964+00:00",
-   "posted_at": "2026-12-26T17:23:35+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2136875587528495455"
-    },
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2136878658656862528"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2136948943921484106"
     }
    ]
   }

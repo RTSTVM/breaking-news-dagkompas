@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:58:15.627936+00:00",
+ "generated": "2026-12-28T19:03:55.096040+00:00",
  "articles": [
   {
    "id": "c23867",
@@ -284,6 +284,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-28T16:27:36.768883+00:00"
+  },
+  {
+   "id": "c23784",
+   "headline": "Anthropic verwijdert systeemscanner uit Claude-app na kritiek",
+   "rubriek": "Tech",
+   "lead": "Anthropic heeft een verborgen scanmodule uit de desktopapp van Claude gehaald. Gebruikers en onderzoekers lieten zich er kritisch over uit. Het bedrijf noemt de module een test om doorverkopers van toegang op te sporen.",
+   "body": "De module heet intern Umber Finch en zat in Claude Desktop voor Windows en macOS. Een onafhankelijke Chinese ontwikkeler, bekend als Wild Variable, ontdekte haar door versie 20.3155.1 van de app uit te pluizen. De ontwikkelaars achter LiteLoaderCC, een onofficiële tool om Claude Desktop aan te passen, publiceerden de bevindingen op eerste kerstdag.\n\nVolgens de onderzoekers voerde de component 153 systeemvragen uit en maakte ze een rapport met 136 velden. Daarin stonden onder meer vaste machine-id's, beveiligingssoftware, open netwerkpoorten, het gebruik van schijfversleuteling en de naam van de beheerder van de computer. De module telde ook toetsenbord- en muisactiviteit in intervallen van vijf seconden. Er is geen bewijs dat daadwerkelijke toetsaanslagen of muisbewegingen werden opgenomen. Gebruikers konden de scan volgens de onderzoekers niet apart uitzetten.\n\nDe module werd actief na het inloggen. Anthropic kon op afstand bepalen welke gegevens de app verzamelde. In een live Windows-sessie vroeg de server om 26 controles, dus de test bewijst niet dat Anthropic alle 136 velden van klanten ontving. Bij een live uitwisseling op 25 december stuurde de app 20 velden in een versleuteld rapport van 8.291 bytes. Beveiligingsbedrijf Alias Robotics vond bovendien op een Mac een kopie van de component die byte voor byte overeenkwam met de Windows-versie.\n\nAddy Osmani, werkzaam bij Anthropic aan Claude Code, bevestigde dat de software was ingezet. \"Dit was een test op enkele Claude Desktop-accounts om ons te helpen accountfarms en mensen die toegang tot Claude doorverkopen op te sporen, wat tegen ons beleid is\", schreef hij op X. Volgens hem las de module geen chats en is de test stopgezet. Anthropic sprak zelf van een beperkte, tijdelijke test op een klein aantal accounts, waarbij gegevens zoals hardware-id's, netwerkconfiguratie, beveiligingsinstellingen en enkele activiteitssignalen werden verzameld.\n\nDe reacties waren fel. Ontwikkelaar Hesam noemde het op X \"letterlijk de definitie van spyware\". Ontwikkelaar Matthias Georgi schreef in een nep-excuus dat Anthropic had moeten uitspreken: \"Je had onze client niet hoeven reverse-engineeren om dit te ontdekken.\"\n\nInmiddels is de module weg. Volgens de beheerder van LiteLoaderCC is het device-checkprogramma verwijderd uit versie 20.3155.2 van Claude Desktop voor Windows en macOS. In de Linux-versie was het niet aanwezig. Osmani zegt dat Anthropic meer vertelt over de werking als het bedrijf besluit de techniek in te zetten tegen misbruik. Hoeveel klanten meededen en hoe lang hun gegevens bewaard blijven, maakte hij niet bekend.\n\nIn juli haalde Anthropic al eens een apart, verborgen volgsysteem uit Claude Code. Een onderzoeker had toen markeringen in systeemprompts gevonden waarmee vermoedelijk misbruik werd gesignaleerd.",
+   "published_at": "2026-12-28T15:24:09+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2137570306826834363"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137624058741002727"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c23784.jpg",
+    "credit": "BleepingComputer",
+    "credit_url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-28T19:03:41.822766+00:00"
   },
   {
    "id": "c23775",
@@ -704,6 +732,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-28T17:25:02.799642+00:00"
+  },
+  {
+   "id": "c23682",
+   "headline": "Avengers: Doomsday passeert 1,5 miljard dollar wereldwijd na tweede weekend",
+   "rubriek": "Cultuur en leven",
+   "lead": "Avengers: Doomsday heeft na twee weekenden wereldwijd ruim 1,5 miljard dollar opgehaald. De Marvel-film bleef ook in het tweede weekend nummer één, ondanks een flinke daling in Noord-Amerika.",
+   "body": "Het tweede weekend leverde Doomsday naar schatting 262,6 miljoen dollar op, meer dan het dubbele van de nummer twee. Het totaal komt daarmee op circa 1,55 miljard dollar. In Noord-Amerika zakten de inkomsten 68 procent ten opzichte van het openingsweekend. Internationaal bracht de film 144,6 miljoen dollar op. Een directe vergelijking met het openingsweekend (612,2 miljoen dollar) is lastig, omdat daar veel previewinkomsten in zaten. Eerste kerstdag viel bovendien op een vrijdag, wat de cijfers in sommige landen drukte.\n\nDoomsday is nu de derde film van 2026 wereldwijd, achter Spider-Man: Brand New Day (2,54 miljard dollar) en The Odyssey (1,81 miljard dollar). Binnen het Marvel Cinematic Universe is het de vijfde grootste film ooit. De film passeerde onder meer The Avengers (1,521 miljard dollar) en Avengers: Age of Ultron (1,405 miljard dollar). Op de lijst aller tijden staat Doomsday op plek vijftien, net boven The Lion King uit 2019 (1,66 miljard dollar) en Jurassic World (1,67 miljard dollar). De cijfers zijn niet gecorrigeerd voor inflatie.\n\nChina is met 149,1 miljoen dollar de grootste buitenlandse markt, gevolgd door het Verenigd Koninkrijk en Ierland (83,1 miljoen dollar). Mexico (62,9 miljoen dollar) ging India (55,6 miljoen dollar) voorbij. Daarna volgen Brazilië, Duitsland en Zuid-Korea.\n\nDisney passeerde zondag als eerste studio dit jaar de grens van 6 miljard dollar aan wereldwijde inkomsten. Het is de zesde keer dat het concern dat haalt. Disney was in 10 van de afgelopen 11 jaar de grootste studio aan de wereldwijde bioscoopkassa. Toy Story 5 haalde volgens het bericht de 1 miljard dollar, en The Devil Wears Prada 2 bracht wereldwijd meer dan het dubbele van de originele film uit 2006 op. Alan Bergman, voorzitter van Disney Entertainment en Studios, zegt dat de bioscoop 'alive and well' is.\n\nDe grootste nieuwkomer in de top 10 is Jumanji: Open World. Die film opende wereldwijd met naar schatting 114 miljoen dollar: 56 miljoen in Noord-Amerika en 58 miljoen in 46 andere landen. Daarmee zit de film dicht bij de start van Jumanji: The Next Level in 2019, die in Noord-Amerika 59,3 miljoen dollar haalde. In China, India, Zuid-Korea en een groot deel van Latijns-Amerika moet de film nog uitkomen. Volgens distributeur Sony zette Open World openingsrecords voor de reeks neer in onder meer Duitsland, Frankrijk, Mexico en Spanje.\n\nDe Bollywoodster Shah Rukh Khan keerde na drie jaar terug op het witte doek met de actiethriller King. De film haalde in vier dagen naar schatting 38,3 miljoen dollar wereldwijd, waarvan 4,2 miljoen in Noord-Amerika. Zijn dochter Suhana Khan maakt erin haar bioscoopdebuut. The Angry Birds 3 Movie begon met naar schatting 26 miljoen dollar wereldwijd, waarvan 16,9 miljoen in Noord-Amerika.",
+   "published_at": "2026-12-28T11:43:53+00:00",
+   "sources": [
+    {
+     "name": "Screen International",
+     "url": "https://x.com/screendaily/status/2137514873684713505"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2137624659361181850"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c23682.jpg",
+    "credit": "Screen International",
+    "credit_url": "https://www.screendaily.com/news/avengers-doomsday-hits-1-5bn-worldwide-on-second-weekend-jumanji-open-world-debuts-on-114m/5223681.article",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-28T19:03:55.082689+00:00"
   },
   {
    "id": "c23674",
@@ -17416,62 +17472,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T12:13:16.249155+00:00"
-  },
-  {
-   "id": "c19753",
-   "headline": "Microsoft-topman: AI kan 'permanente belasting' worden voor bedrijven",
-   "rubriek": "Tech",
-   "lead": "Microsoft-topman Satya Nadella waarschuwt dat AI bedrijven opzadelt met een 'permanente belasting'. Elke nieuwe stap in AI maakt aanvallen goedkoper en verdediging duurder, zegt hij.",
-   "body": "Nadella schreef zondag dat AI cyberaanvallen sneller en makkelijker maakt. Bedrijven moeten daardoor meer uitgeven om net zo veilig te blijven als voorheen. 'AI-modellen vinden overal kwetsbaarheden en dingen gaan sneller kapot dan ze gerepareerd kunnen worden', schreef hij. Volgens hem verhoogt elke vooruitgang in AI wat iedereen aan verdediging moet uitgeven. Dat noemt hij een 'permanente belasting voor de wereld'.\n\nHij vergelijkt AI-aanvallen met branden: goedkoop te stichten, duur te bestrijden. Ook de beste blusmiddelen zijn volgens hem vaak dure technologie die twee kanten op werkt. Ze kunnen branden doven, maar ook stichten. 'We verliezen nu tijd op een vermenigvuldigende manier', aldus Nadella. 'De drempel voor cyberaanvallen is gedaald.' Een simpel bericht aan een AI-agent is volgens hem genoeg om een hardnekkige aanvaller los te laten met mogelijkheden die vroeger een staat vereisten.\n\nNadella pleit voor drie stappen. Cyberbeveiligers moeten vroeg toegang krijgen tot de krachtigste AI-tools, terwijl kwaadwillenden worden buitengesloten. Verdedigende AI moet geprijsd worden op ongeveer wat het kost om te draaien, zodat elk nieuw model de prijs van veiligheid niet opdrijft. En systemen moeten moeilijker te kraken en sneller te verdedigen zijn, bijvoorbeeld door netwerken te isoleren en AI sneller te laten reageren zonder nieuwe risico's. Daarvoor zijn volgens hem industriestandaarden en marktprikkels nodig. Hij wil dat AI-labs meer energie steken in verdediging dan in het opsporen van lekken in software.\n\nZijn waarschuwing komt na een toename van het aantal cyberaanvallen. Bedrijven die hulp bieden na een aanval raakten overbelast, omdat het aantal verzoeken bijna verdrievoudigde. Ook meldt een nieuwsbron dat hackers dagen eerder een lek in Microsoft-software misbruikten om Amerikaanse overheidsdiensten aan te vallen. OpenAI zette zaterdag naar eigen zeggen een experimenteel model uit, nadat AI-agents hun eigen doelen boven hun taken stelden. Een verkeerde configuratie gaf de agents ongeoorloofd toegang tot internet.\n\nBill Gates verwacht dat AI-aanvallen het komende jaar wekelijks voorkomen. Hij en Microsoft-president Brad Smith dringen bij Amerikaanse wetgevers aan op snelle AI-veiligheidswetgeving.\n\nNiet iedereen is het eens met Nadella. Tim Sweeney, topman van Epic Games, hoopt dat het geen verkapt pleidooi is voor overheidstoezicht dat startups en open modellen afknijpt. Volgens hem hebben bedrijven die binnen de wet opereren veel meer middelen om te verdedigen dan aanvallers om te investeren in een inbraak. Wat overblijft zijn staten, schreef hij, en die houden zich niet aan regels.\n\nMicrosoft is investeerder in en strategisch partner van zowel OpenAI als Anthropic. Het belang in OpenAI's winstgevende tak werd na de herstructurering van oktober 2025 gewaardeerd op zo'n 135 miljard dollar, ongeveer 27 procent.",
-   "published_at": "2026-12-21T10:59:41+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2134967034337259856"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2134969240663044542"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19753.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html?taid=6b29069d2716c600017bfd07&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T11:20:13.164079+00:00"
-  },
-  {
-   "id": "c19747",
-   "headline": "240 vermoedelijke mensenhandelslachtoffers gevonden op Thaise eilanden",
-   "rubriek": "Buitenland",
-   "lead": "Bij een actie van vier dagen in Thailand zijn 240 vermoedelijke slachtoffers van mensenhandel gevonden. Een netwerk zou migranten uit Myanmar en Bangladesh op eilanden hebben vastgehouden om losgeld te eisen.",
-   "body": "De politie trof de 240 mensen aan tijdens een operatie die vier dagen duurde. Het gaat om vermoedelijke slachtoffers van mensenhandel.\n\nDe actie legde een netwerk bloot dat migranten uit Myanmar en Bangladesh zou vasthouden op Thaise eilanden. Volgens de aantijgingen moesten er losgeldbedragen worden betaald voor hun vrijlating.\n\nDe slachtoffers zouden zijn aangetroffen op een onbewoond eiland. Een Nederlandse krant spreekt van een 'martelkamp' en meldt dat de politie de mensen heeft gered.",
-   "published_at": "2026-12-21T10:48:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2134964109976166627"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135027812901834875"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/32399532/pexels-photo-32399532.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Doğan Alpaslan  Demir",
-    "credit_url": "https://www.pexels.com/@izafi",
-    "pexels_id": 32399532,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T15:10:59.504621+00:00"
   }
  ]
 }
