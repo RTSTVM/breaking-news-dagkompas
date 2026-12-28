@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:21:39.955168+00:00",
+ "generated": "2026-12-28T18:27:01.923280+00:00",
  "articles": [
   {
    "id": "c23868",
@@ -64,6 +64,42 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-28T16:59:12.899671+00:00"
+  },
+  {
+   "id": "c23815",
+   "headline": "Ronaldo blikt vooruit: 1.000 doelpunten en 2027 'beter dan 2026'",
+   "rubriek": "Sport",
+   "lead": "Cristiano Ronaldo is ervan overtuigd dat hij de grens van duizend doelpunten gaat halen. Hij noemt die mijlpaal mooier dan zijn eerste Champions League-winst en zijn eerste Gouden Bal. Hij voelt er ook druk bij.",
+   "body": "\"Het gaat er zeker van komen\", zei Ronaldo maandag bij de Globe Soccer Awards in Dubai. \"Gewoon geduld hebben, doorgaan en hopelijk krijg ik geen blessures.\" Hij wil er dag voor dag van genieten. Dat is volgens hem de juiste aanpak.\n\nVolgens Ronaldo wordt het een van de belangrijkste mijlpalen uit zijn leven. Hij denkt dat het nog mooier is dan zijn eerste Champions League-winst of de Gouden Bal. \"Ik droom ervan.\" Hij geeft toe dat hij er een beetje nerveus van wordt. \"Ik leg mezelf druk op, maar voel ook de druk van de buitenwereld. Het is goed om druk te voelen\", zei hij. Hij denkt er goed mee om te kunnen gaan.\n\nOok over de toekomst is Ronaldo positief. \"Ik geloof echt dat 2027 beter wordt dan 2026.\"\n\nZijn teller staat op 992 doelpunten. Nummer 992 maakte hij woensdag met een strafschop in de Saoedische supercupfinale, die Al Nassr met 3-1 won van Al Ahli. In zijn laatste negen wedstrijden voor Al Nassr scoorde hij tien keer. Bijna de helft van zijn goals, 450, maakte hij voor Real Madrid. Vorige maand stopte hij als international, na 234 interlands en 146 doelpunten.\n\nKylian Mbappé was in Dubai ook aanwezig. Op de vraag wat hij van Ronaldo zou willen overnemen, antwoordde hij: \"Alles!\" Hij prees de honger en de mentaliteit van zijn jeugdidool. \"Niemand onthoudt wat je hebt gedaan, je moet altijd meer doen. Deze man is een voorbeeld.\" Een paar jaar geleden had Mbappé duizend doelpunten nog een grap genoemd. Ronaldo heeft volgens hem bewezen dat het kan en heeft elke aanvaller geïnspireerd.\n\nJorge Mendes zegt dat hij Ronaldo op zijn vijftiende al zag spelen: \"uniek, fantastisch, een genie\". Nu is hij volgens Mendes \"een machine\". Duizend goals betekent in zijn ogen dat Ronaldo met afstand de beste speler ooit is.",
+   "published_at": "2026-12-28T16:08:22+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2137582431888937424"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2137581811777798274"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2137581773584265572"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2137581433111642440"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c23815.jpg",
+    "credit": "Fabrizio Romano",
+    "credit_url": "https://x.com/fabrizioromano/status/2137582431888937424",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-28T18:27:01.909960+00:00"
   },
   {
    "id": "c23803",
@@ -17432,34 +17468,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T11:20:23.014035+00:00"
-  },
-  {
-   "id": "c19729",
-   "headline": "Aptos-governance keurt quantumbestendige handtekeningen goed",
-   "rubriek": "Tech",
-   "lead": "De governance van het Aptos-netwerk heeft quantumbestendige handtekeningen goedgekeurd voor het mainnet. Alle uitgebrachte stemmen waren voor. Gebruikers kunnen overstappen zonder hun walletadres te wijzigen of tegoeden te verplaatsen.",
-   "body": "Het voorstel heet AIP-137 en voegt post-quantumhandtekeningen toe aan het mainnet van Aptos. Gebruikers kiezen zelf of ze overstappen. Het gaat om de handtekeningmethode SLH-DSA.\n\nWie overstapt, houdt zijn bestaande adres en saldo. Tegoeden hoeven dus niet naar een nieuwe wallet.\n\nDe upgrade gaat volgens Aptos in nadat Proposal 208 is uitgevoerd. Vanaf dat moment kunnen accounts kiezen voor SLH-DSA-handtekeningen.\n\nDe beveiliging van validators wordt later verbeterd. Die upgrades staan gepland voor het eerste kwartaal van 2027.",
-   "published_at": "2026-12-21T10:23:31+00:00",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/coindesk/status/2134957930982359335"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2134967116533305795"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/3868578/pexels-photo-3868578.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Wiredsmart",
-    "credit_url": "https://www.pexels.com/@wiredsmart-1957615",
-    "pexels_id": 3868578,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T11:09:09.908418+00:00"
   }
  ]
 }
