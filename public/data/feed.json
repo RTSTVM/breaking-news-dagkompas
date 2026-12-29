@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:01:27.742556+00:00",
+ "generated": "2026-12-29T14:06:34.784196+00:00",
  "news": [
   {
    "id": "c24262",
@@ -40,6 +40,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137892823500263889"
+    }
+   ]
+  },
+  {
+   "id": "c24241",
+   "headline_nl": "NEC bevestigt vertrek Dick Schreuder naar Sporting Kansas City",
+   "summary_nl": "NEC heeft bekendgemaakt dat trainer Dick Schreuder (55) vertrekt naar Sporting Kansas City in de MLS. Zijn opvolger bij NEC wordt de Duitser Christian Titz.",
+   "rubriek": "Sport",
+   "score": 3.55,
+   "verified_at": "2026-12-29T14:06:34.784196+00:00",
+   "posted_at": "2026-12-29T12:06:03+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137882841052536883"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2137911879544586676"
     }
    ]
   },
@@ -181,6 +200,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137907793721979174"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137912789050003605"
     }
    ]
   },
@@ -205,8 +228,8 @@
   },
   {
    "id": "c24192",
-   "headline_nl": "Cyberincident BNG Bank: gemeenten kunnen uitkeringen niet uitbetalen",
-   "summary_nl": "Door een beveiligingsincident bij BNG Bank kunnen gemeenten uitkeringen niet uitbetalen. Eerder konden honderden daklozen in Amsterdam al niet pinnen.",
+   "headline_nl": "Cyberincident BNG Bank: ook woningcorporaties en armoedehulp getroffen",
+   "summary_nl": "Door het cyberincident bij BNG Bank kunnen gemeenten uitkeringen niet uitbetalen. Ook woningcorporaties en organisaties voor armoedehulp ondervinden hinder van de storing.",
    "rubriek": "Economie",
    "score": 6.05,
    "verified_at": "2026-12-29T10:43:58.065346+00:00",
@@ -219,6 +242,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137861261652111854"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137912786638254091"
     }
    ]
   },
@@ -3369,29 +3396,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137199810503442532"
-    }
-   ]
-  },
-  {
-   "id": "c23313",
-   "headline_nl": "Vrouw aangehouden na inrijden op mensen in centrum van Eindhoven",
-   "summary_nl": "In het centrum van Eindhoven is een vrouw aangehouden nadat zij met een auto mensen had aangereden. Het is nog niet duidelijk hoeveel slachtoffers er zijn en wat het motief was.",
-   "rubriek": "Binnenland",
-   "score": 4.85,
-   "verified_at": "2026-12-27T16:38:20.504898+00:00",
-   "posted_at": "2026-12-27T14:28:40+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137193954542039283"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137225125380366386"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2137226942717792295"
     }
    ]
   }
