@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:04:06.330568+00:00",
+ "generated": "2026-12-29T13:09:18.057448+00:00",
  "news": [
   {
    "id": "c24246",
@@ -254,6 +254,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2137882551964278891"
+    }
+   ]
+  },
+  {
+   "id": "c24120",
+   "headline_nl": "Moore Threads presenteert nieuwe chips voor AI-modeltraining",
+   "summary_nl": "Het Chinese chipbedrijf Moore Threads heeft nieuwe processors onthuld die bedoeld zijn voor het trainen van AI-modellen. Het past in de bredere Chinese inspanning om minder afhankelijk te worden van Amerikaanse chiptechnologie.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-29T13:09:18.057448+00:00",
+   "posted_at": "2026-12-29T07:41:19+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2137816218283212841"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137897125107347558"
     }
    ]
   },
@@ -3385,33 +3404,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2137258488078143879"
-    }
-   ]
-  },
-  {
-   "id": "c23288",
-   "headline_nl": "Wattimena wint van Gawlas en bereikt voor het eerst de vierde ronde WK darts",
-   "summary_nl": "Jermaine Wattimena versloeg Adam Gawlas in de derde ronde van het WK darts na een winnende vijfde set. Hij bereikt voor het eerst in zijn carrière de laatste 16 en treft mogelijk Luke Humphries.",
-   "rubriek": "Sport",
-   "score": 3.75,
-   "verified_at": "2026-12-27T14:13:26.661833+00:00",
-   "posted_at": "2026-12-27T13:20:51+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137176886627213511"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137179954303393966"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137181691093410077"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137186261748130180"
     }
    ]
   }

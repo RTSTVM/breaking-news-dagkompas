@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:08:59.327486+00:00",
+ "generated": "2026-12-29T13:14:15.225266+00:00",
  "articles": [
   {
    "id": "c24246",
@@ -336,6 +336,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T12:17:39.204365+00:00"
+  },
+  {
+   "id": "c24120",
+   "headline": "Moore Threads presenteert nieuwe chips voor AI-modeltraining",
+   "rubriek": "Tech",
+   "lead": "Het Chinese chipbedrijf Moore Threads heeft een nieuwe AI-chip en een systeem met 256 chips onthuld. Daarmee wil het enorme AI-modellen trainen, zonder afhankelijk te zijn van Amerikaanse hardware.",
+   "body": "Oprichter en topman Zhang Jianzhong presenteerde de nieuwe producten dinsdag op de jaarlijkse ontwikkelaarsconferentie van het bedrijf in Peking. De MTT S6000 wordt in China gemaakt en levert volgens hem driemaal zoveel AI-rekenkracht als de voorganger, de S5000.\n\nVoor de nieuwe AI-server MTT S6000H koppelt Moore Threads twee S6000-chips aan elkaar in één module. Het bedrijf zegt dat de training van grote modellen daarmee vijf keer zo goed presteert als bij de vorige generatie.\n\nMoore Threads toonde ook een zogeheten supernode, een systeem dat is ontworpen om modellen met 10 biljoen parameters te trainen. Het bestaat uit 256 chips.\n\nZhang wees op de achterstand van zijn land. Volgens hem loopt de Chinese rekenkracht met een verhouding van zeven tegen één achter op die van de Verenigde Staten. Washington maakt de toegang tot geavanceerde chips intussen steeds lastiger. De nieuwe chips passen in de Chinese inzet op eigen alternatieven voor hardware van Nvidia.",
+   "published_at": "2026-12-29T07:41:19+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2137816218283212841"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137897125107347558"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24120.jpg",
+    "credit": "Nikkei Asia",
+    "credit_url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T13:14:15.211720+00:00"
   },
   {
    "id": "c24102",
@@ -17432,34 +17460,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T22:51:56.927416+00:00"
-  },
-  {
-   "id": "c20031",
-   "headline": "Nog 16 meldingen van aanrandingen in Amsterdamse wijk Watergraafsmeer",
-   "rubriek": "Binnenland",
-   "lead": "Na de aanhouding van twee jongens hebben zestien vrouwen aangifte gedaan van aanranding in de Amsterdamse wijk Watergraafsmeer. Het totaal komt daarmee op 27 aangiften. Ook een getuige deed aangifte.",
-   "body": "De politie hield donderdag en vrijdag een jongen van 17 en een man van 18 aan. Op dat moment hadden elf vrouwen al aangifte gedaan. Daarna riep de politie andere slachtoffers op zich te melden. Er kwamen nog eens zestien aangiften bij, bevestigde een politiewoordvoerder.\n\nDe twee worden verdacht van meerdere aanrandingen tussen 22 oktober en 17 december in het oostelijke deel van Watergraafsmeer. Volgens de politie gebeurde dat vanaf fatbikes, terwijl de daders vrouwen passeerden.\n\nDe 17-jarige werd donderdagavond op heterdaad betrapt op de Valentijnkade. Hij weigerde eerst te stoppen met zijn fatbike, maar werd toch aangehouden. De 18-jarige werd vrijdag opgepakt, nadat zijn betrokkenheid uit het onderzoek naar voren was gekomen.\n\nOf de twee jongeren verantwoordelijk zijn voor alle aangiften, moet nog uit onderzoek blijken, aldus de politiewoordvoerder.",
-   "published_at": "2026-12-21T17:01:17+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135058035852689534"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135074399686365627"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20031.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/binnenland/6420627/nog-eens-16-meldingen-van-aanranding-na-arrestatie-jongeren-in-amsterdam.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T18:12:49.646351+00:00"
   }
  ]
 }
