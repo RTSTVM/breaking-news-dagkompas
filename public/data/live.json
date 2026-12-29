@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-29T20:28:26.716383+00:00",
+ "generated": "2026-12-29T20:33:55.859982+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-29T18:13:19.618114+00:00",
-   "summary": "Mensenrechtenorganisaties melden meer arrestaties en intimidatie op Cuba na de Amerikaanse militaire aanval in Havana. President Trump gaf de opdracht tot die aanval op een marinewerf in Havana, en China en Rusland veroordeelden de Amerikaanse aanvallen in de VN-Veiligheidsraad. Het Verenigd Koninkrijk kan de Amerikaanse militaire acties niet steunen, en de VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen.",
-   "count": 23,
+   "updated": "2026-12-29T20:33:26.861464+00:00",
+   "summary": "President Trump gaf de opdracht tot een aanval op een marinewerf in Havana, waarna in steden wereldwijd is gedemonstreerd tegen het Amerikaanse optreden. Tijdens een spoedvergadering van de VN-Veiligheidsraad veroordeelden China en Rusland de Amerikaanse bombardementen, terwijl het Verenigd Koninkrijk de militaire acties niet kan steunen. Flightradar24 meldt dat er vandaag pas het tweede vertrek uit Havana was, terwijl er normaal dagelijks 20 tot 30 vliegtuigen vertrekken.",
+   "count": 24,
    "updates": [
+    {
+     "cluster_id": "c24511",
+     "time": "2026-12-29T20:33:26.861464+00:00",
+     "headline": "Nauwelijks vluchten vertrekken uit Havana na Amerikaanse aanvallen",
+     "text": "Flightradar24 meldt dat er vandaag pas het tweede vertrek uit Havana was. Normaal vertrekken er dagelijks 20 tot 30 vliegtuigen vanaf de luchthaven.",
+     "sources": [
+      {
+       "name": "Flightradar24",
+       "url": "https://x.com/flightradar24/status/2138008471404769658"
+      },
+      {
+       "name": "AirNav Radar",
+       "url": "https://x.com/airnavradar/status/2138009031625040202"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c24404",
      "time": "2026-12-29T18:13:19.618114+00:00",
@@ -26,6 +43,10 @@
       {
        "name": "Financial Times",
        "url": "https://x.com/ft/status/2137983501169242560"
+      },
+      {
+       "name": "South China Morning Post",
+       "url": "https://x.com/scmpnews/status/2138009070070378948"
       }
      ],
      "kind": "update"
