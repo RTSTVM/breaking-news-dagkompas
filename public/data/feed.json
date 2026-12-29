@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:48:37.881715+00:00",
+ "generated": "2026-12-29T22:53:45.829239+00:00",
  "news": [
   {
    "id": "c24553",
@@ -17,6 +17,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2138040432949076092"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138044405613223958"
     }
    ]
   },
@@ -262,6 +266,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2137981787703763336"
+    }
+   ]
+  },
+  {
+   "id": "c24433",
+   "headline_nl": "SpaceX vraagt Amerikaanse overheid om vergunning voor satellietnetwerk rond maan",
+   "summary_nl": "SpaceX heeft bij de Amerikaanse overheid toestemming aangevraagd voor een nieuw satellietnetwerk rond de maan. Het netwerk moet communicatiediensten leveren voor activiteiten op en nabij het maanoppervlak.",
+   "rubriek": "Tech",
+   "score": 3.95,
+   "verified_at": "2026-12-29T22:53:45.829239+00:00",
+   "posted_at": "2026-12-29T17:24:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137962870222549323"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138043642397012048"
     }
    ]
   },
@@ -3373,25 +3396,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2137503496702189660"
-    }
-   ]
-  },
-  {
-   "id": "c23544",
-   "headline_nl": "Musical Hamilton geannuleerd in Hongkong en het vasteland van China",
-   "summary_nl": "Shows van de musical Hamilton in Hongkong en China zijn afgelast. De South China Morning Post meldt dit zonder verdere toelichting.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-28T15:35:15.102021+00:00",
-   "posted_at": "2026-12-28T05:43:07+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137424084330041460"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2137572132054086030"
     }
    ]
   }

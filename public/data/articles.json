@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:52:49.105387+00:00",
+ "generated": "2026-12-29T22:57:59.822151+00:00",
  "articles": [
   {
    "id": "c24553",
@@ -342,6 +342,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T18:45:47.028956+00:00"
+  },
+  {
+   "id": "c24433",
+   "headline": "SpaceX vraagt Amerikaanse overheid om vergunning voor satellietnetwerk rond maan",
+   "rubriek": "Tech",
+   "lead": "SpaceX vraagt de Amerikaanse overheid toestemming voor Lunarlink, een satellietnetwerk van 605 satellieten rond de maan. Het netwerk moet communicatie regelen voor activiteiten op en nabij het maanoppervlak.",
+   "body": "SpaceX heeft maandag een aanvraag ingediend bij de Amerikaanse telecomtoezichthouder FCC. Het bedrijf wil een nieuw communicatienetwerk lanceren dat Lunarlink gaat heten. Het moet communicatiediensten leveren voor operaties op en vlak boven het maanoppervlak.\n\nHet netwerk telt volgens de aanvraag 605 satellieten. Daarvan draaien er 288 in een baan om de maan. Zij bedienen het maanoppervlak zelf. De overige 317 satellieten komen in de ruimte tussen de aarde en de maan. Zij zijn bedoeld voor bemanningen op Starship en andere ruimtevaartuigen.\n\nSpaceX stelt dat Lunarlink de kosten van maanoperaties de komende jaren omlaag brengt. In de aanvraag staat niet wat het netwerk gaat kosten en hoe het wordt gefinancierd.\n\nDe aanvraag komt op een moment dat de Verenigde Staten en China allebei werken aan een terugkeer van mensen op de maan.",
+   "published_at": "2026-12-29T17:24:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137962870222549323"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138043642397012048"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/14037908/pexels-photo-14037908.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "ERIK DING",
+    "credit_url": "https://www.pexels.com/@erik-ding-268389060",
+    "pexels_id": 14037908,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T22:57:59.807808+00:00"
   },
   {
    "id": "c24430",
@@ -17432,38 +17460,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T09:02:42.695558+00:00"
-  },
-  {
-   "id": "c20383",
-   "headline": "ECB zal naar verwachting opnieuw de rente verhogen bij start van tijdperk-De Cos",
-   "rubriek": "Economie",
-   "lead": "De Europese Centrale Bank verhoogt de rente naar verwachting opnieuw, rond het moment dat De Cos de leiding overneemt. ECB-bestuurder Martins Kazaks sluit verdere verhogingen niet uit.",
-   "body": "De ECB gaat de rente waarschijnlijk opnieuw verhogen. Dat zou gebeuren aan het begin van het tijdperk-De Cos, wanneer hij het roer bij de centrale bank overneemt.\n\nOok binnen de bank klinkt die lijn door. Martins Kazaks, lid van de Governing Council, zegt dat de ECB de rente mogelijk verder moet verhogen. Hij wijst op de risico's rond de inflatie, die volgens hem aanhouden.\n\nEen hogere rente maakt lenen duurder. Dat raakt onder meer hypotheken en andere leningen in de eurozone, ook in Nederland.",
-   "published_at": "2026-12-22T06:17:07+00:00",
-   "sources": [
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2135258310353863067"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135263079579394261"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/17163664/pexels-photo-17163664.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Masood Aslami",
-    "credit_url": "https://www.pexels.com/@masoodaslami",
-    "pexels_id": 17163664,
-    "origin": "pexels"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_5_131207.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_5_131207.jpg",
-    "duration_s": 25
-   },
-   "version": 2,
-   "written_at": "2026-12-22T06:43:19.804844+00:00"
   }
  ]
 }
