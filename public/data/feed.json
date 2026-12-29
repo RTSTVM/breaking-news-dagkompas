@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-29T22:33:08.478780+00:00",
+ "generated": "2026-12-29T22:38:15.399168+00:00",
  "news": [
+  {
+   "id": "c24553",
+   "headline_nl": "Rechter: verkoop snellere toegang tot Trump's Truth Social-posts mogelijk ongrondwettig",
+   "summary_nl": "Een Amerikaanse rechter oordeelt dat het verkopen van snellere toegang tot de berichten van Donald Trump op Truth Social waarschijnlijk in strijd is met het eerste en vijfde amendement. De zaak kan verdere gevolgen hebben voor de handel in toegang tot presidentiële communicatie.",
+   "rubriek": "Tech",
+   "score": 5.15,
+   "verified_at": "2026-12-29T22:38:15.399168+00:00",
+   "posted_at": "2026-12-29T22:10:33+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138034967196397575"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138040432949076092"
+    }
+   ]
+  },
   {
    "id": "c24551",
    "headline_nl": "Everton en Manchester City spelen in de Premier League 0-0 gelijk",
@@ -3369,29 +3388,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/thr/status/2137572132054086030"
-    }
-   ]
-  },
-  {
-   "id": "c23538",
-   "headline_nl": "Mt. Gox verplaatst bitcoin ter waarde van 1,66 miljard dollar na zes maanden rust",
-   "summary_nl": "Volgens blockchaindata van Arkham heeft Mt. Gox 34.358 bitcoin (ruim 1,66 miljard dollar) overgemaakt naar onbekende portemonnees, verdeeld over twee transacties. De beurs, die in 2014 instortte na een grote diefstal, was zes maanden inactief.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-28T17:05:22.817595+00:00",
-   "posted_at": "2026-12-28T05:34:23+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2137421886246318540"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2137594237369651530"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://x.com/coindesk/status/2137708238699372835"
     }
    ]
   }
