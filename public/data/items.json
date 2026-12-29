@@ -1,4 +1,28 @@
 {
  "date": "2026-12-29",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c24074",
+   "headline_nl": "Polen wijst Poetins ontkenning van Russische drone in luchtruim af",
+   "summary_nl": "Polen heeft de bewering van president Poetin weersproken dat een drone die vorige week op Pools grondgebied werd gevonden niet Russisch was. Warschau beschuldigt het Kremlin ervan de NAVO-bondgenoten te willen verdelen met zijn reacties op schendingen van het luchtruim.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "chosen_at": "2026-12-29T12:43:22.229975+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/thestudyofwar/status/2137784427560214848",
+     "posted_at": "2026-12-29T05:35:00+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137890389856035168",
+     "posted_at": "2026-12-29T12:36:03+00:00"
+    }
+   ]
+  }
+ ]
 }
