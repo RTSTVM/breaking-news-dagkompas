@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:18:31.202453+00:00",
+ "generated": "2026-12-29T18:23:47.949553+00:00",
  "news": [
   {
    "id": "c24430",
@@ -163,6 +163,25 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/politicoeurope/status/2137974416784994397"
+    }
+   ]
+  },
+  {
+   "id": "c24366",
+   "headline_nl": "Verdachte dood tweelingbroer zangeres S10 opgepakt voor schietpartij in Zwaag",
+   "summary_nl": "De verdachte die de tweelingbroer van zangeres S10 doodde, is opgepakt voor een schietpartij in Zwaag. Hij zat in hechtenis-schorsing toen hij werd aangehouden.",
+   "rubriek": "Binnenland",
+   "score": 4.8,
+   "verified_at": "2026-12-29T18:23:47.949553+00:00",
+   "posted_at": "2026-12-29T15:27:15+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137933474136818109"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137976677846110405"
     }
    ]
   },
@@ -771,6 +790,10 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/adsportwereld/status/2137939154252239225"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2137976453824127319"
     }
    ]
   },
@@ -3369,29 +3392,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2137340227241099416"
-    }
-   ]
-  },
-  {
-   "id": "c23446",
-   "headline_nl": "Trump zegt dat hij de Chips Act niet gaat ondertekenen",
-   "summary_nl": "Volgens verslaggever Kaitlan Collins van CNN heeft president Trump laten weten dat hij de Chips Act niet zal ondertekenen. De Chips Act is de Amerikaanse wet die de productie van halfgeleiders moet stimuleren.",
-   "rubriek": "Economie",
-   "score": 5.95,
-   "verified_at": "2026-12-27T21:53:52.557828+00:00",
-   "posted_at": "2026-12-27T21:30:52+00:00",
-   "sources": [
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2137300205733036265"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137304528810643607"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137324928034639878"
     }
    ]
   }

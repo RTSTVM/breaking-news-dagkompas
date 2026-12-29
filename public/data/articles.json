@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:20:03.927492+00:00",
+ "generated": "2026-12-29T18:25:19.829789+00:00",
  "articles": [
   {
    "id": "c24430",
@@ -206,6 +206,34 @@
    },
    "version": 2,
    "written_at": "2026-12-29T16:31:16.605622+00:00"
+  },
+  {
+   "id": "c24366",
+   "headline": "Verdachte dood tweelingbroer zangeres S10 opgepakt voor schietpartij in Zwaag",
+   "rubriek": "Binnenland",
+   "lead": "De verdachte in de zaak rond de dood van Emiel den Hollander, de tweelingbroer van zangeres S10, is gearresteerd na een schietincident in Zwaag. Dat bevestigt zijn advocaat.",
+   "body": "Het gaat om D., een van de vier verdachten in de zaak rond de dood van Den Hollander. Zijn advocaat Johan Mühren bevestigt dinsdag de arrestatie. Bij het schietincident in het Noord-Hollandse Zwaag is niemand geraakt. Het Openbaar Ministerie verdenkt D. van bedreiging en verboden vuurwapenbezit.\n\nDe verdachte was op dat moment op vrije voeten tijdens een schorsing van zijn voorlopige hechtenis. De rechtbank heeft begin december opnieuw zijn gevangenhouding bevolen. D. zit nu in voorarrest en blijft negentig dagen vast, in elk geval tot de eerste voorbereidende zitting in de zaak. Die vindt uiterlijk in maart plaats.\n\nDe vier verdachten in de zaak rond Den Hollander kwamen op 9 april onder voorwaarden vrij. Zo geldt voor hen onder meer een contactverbod met de getuigen.\n\nDe 24-jarige Den Hollander zou in april 2025 tegen zijn wil zijn vastgehouden in een appartement aan de Osdorper Ban in Amsterdam Nieuw-West. Hij raakte op 16 april ernstig gewond en overleed twee maanden later aan zijn verwondingen.",
+   "published_at": "2026-12-29T15:27:15+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137933474136818109"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137976677846110405"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24366.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/entertainment/6421294/verdachte-van-dood-broer-s10-gearresteerd-voor-betrokkenheid-bij-schietincident.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T18:25:19.816289+00:00"
   },
   {
    "id": "c24360",
@@ -17446,38 +17474,6 @@
    },
    "version": 2,
    "written_at": "2026-12-22T02:18:11.671006+00:00"
-  },
-  {
-   "id": "c20263",
-   "headline": "VS verbieden Chinese bedrijven toegang tot AI-rekenkracht in Amerikaanse datacenters",
-   "rubriek": "Tech",
-   "lead": "De Verenigde Staten sluiten Chinese bedrijven af van geavanceerde AI-rekenkracht in Amerikaanse datacenters. Het ministerie van Handel heeft de regel definitief gemaakt, volgens minister Howard Lutnick.",
-   "body": "Chinese bedrijven mogen op afstand geen gebruik meer maken van AI-rekenkracht die in Amerikaanse datacenters staat. Het ministerie van Handel rondde de regel af. Dat blijkt uit uitspraken van minister Howard Lutnick en een bericht op een website van de overheid.\n\nDe maatregel reikt verder dan de Verenigde Staten zelf. Exploitanten van datacenters in het buitenland hebben tot 17 februari om goedkeuring te krijgen als ze Chinese bedrijven geavanceerde AI-rekenkracht willen blijven leveren.\n\nEén vraag ligt nog open: geldt de regel ook voor verhuurders die ruimte, stroom en koeling leveren, maar zelf geen servers bezitten?\n\nDe regel kan gevolgen hebben voor de datacentermarkt. Volgens een schatting is toegang op afstand tot Amerikaanse datacenters goed voor ongeveer 13 procent van de rekenkracht die China in het buitenland gebruikt. Capstone DC waarschuwt dat een verbod op die toegang de risico's zou vergroten voor Oracle en andere partijen.",
-   "published_at": "2026-12-22T00:24:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135169463192261117"
-    },
-    {
-     "name": "Lisa Abramowicz",
-     "url": "https://x.com/lisaabramowicz1/status/2135315440226230460"
-    },
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2135382377845211509"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Brett Sayles",
-    "credit_url": "https://www.pexels.com/@brett-sayles",
-    "pexels_id": 5480781,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T14:39:29.375214+00:00"
   }
  ]
 }
