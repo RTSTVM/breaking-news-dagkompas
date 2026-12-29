@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T06:54:21.369276+00:00",
+ "generated": "2026-12-29T06:59:30.845619+00:00",
  "articles": [
   {
    "id": "c24094",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T06:49:16.191661+00:00"
+  },
+  {
+   "id": "c24083",
+   "headline": "Ayvens Bank zet inloggen uit wegens verhoogde cyberactiviteit",
+   "rubriek": "Tech",
+   "lead": "Ayvens Bank heeft het inloggen voor klanten uitgezet. De spaarbank heeft 'verhoogde cyberactiviteit' vastgesteld en neemt de maatregel uit voorzorg.",
+   "body": "Klanten van Ayvens Bank kunnen niet meer inloggen. Ook het openen van een nieuwe spaarrekening is tijdelijk onmogelijk gemaakt. De bank wil zo voorkomen dat onbevoegden toegang krijgen tot haar systemen en tot de spaarrekeningen van klanten.\n\nAyvens zegt dat er geen aanwijzingen zijn dat tegoeden zijn getroffen. Ook zijn er volgens de bank geen aanwijzingen voor financiële verliezen. De bank spreekt van een maatregel uit voorzorg.\n\nAyvens is een spaarbank die sinds 2010 bestaat. Ze heeft inmiddels meer dan 280.000 klanten.\n\nOok bij NIBC kunnen klanten niet inloggen of een spaarrekening openen. Die bank heeft nog niets bekendgemaakt over de reden.\n\nDaarnaast is er een verstoring bij de Bank Nederlandse Gemeenten (BNG). Het betalingsverkeer van die bank blijft vandaag in ieder geval verstoord. De gemeente Oss meldt dat ze daardoor vandaag geen betalingen kan uitvoeren, zoals uitkeringen en leefgeld.",
+   "published_at": "2026-12-29T06:04:17+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2137791798823051335"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137804034207560054"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5243610/pexels-photo-5243610.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Stefan Coders",
+    "credit_url": "https://www.pexels.com/@stefan-coders-1019774",
+    "pexels_id": 5243610,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T06:59:30.827757+00:00"
   },
   {
    "id": "c24042",
@@ -17458,34 +17486,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T15:37:22.231281+00:00"
-  },
-  {
-   "id": "c19900",
-   "headline": "Amazon laat AI-assistent van startup Instinct winkelen in zijn webwinkel",
-   "rubriek": "Tech",
-   "lead": "Amazon werkt voor het eerst samen met een externe AI-aanbieder voor winkelen. De AI-assistent van startup Instinct mag klanten helpen bij het zoeken in de webwinkel. Daarmee keert Amazon zijn eerdere blokkade om.",
-   "body": "Amazon kondigde maandag de samenwerking met Instinct aan. Het is de eerste winkelpartnerschap die het bedrijf aangaat met een extern AI-platform. Sinds vorig jaar blokkeerde Amazon tientallen externe AI-agents. Ze mochten de site niet doorzoeken en geen producten tonen in chatomgevingen. Ook Meta's Muse en OpenAI's ChatGPT vielen daaronder.\n\nInstinct begint direct met het tonen van winkeladviezen uit Alexa AI van Amazon. Dat gebeurt in de app en in de tekstgebaseerde agenttool van de startup. Gebruikers geven aan welk product ze op Amazon zoeken. De aanbevelingen verschijnen daarna in het chatvenster, mogelijk met advertenties van Amazon erbij.\n\nDe koppeling gaat niet zo ver dat de agent van Instinct namens de klant producten koopt. Wie iets wil bestellen, rondt de aankoop af in Alexa for Shopping, het winkelhulpmiddel van Amazon zelf.\n\nVoor Instinct is de deal een steun in de rug. De startup zit in San Francisco en werd vorig jaar opgericht door de 24-jarige topman Noah Shinn. De dienst is alleen toegankelijk op uitnodiging. Ze begon als een AI-bot op tekstbasis en lanceerde eerder deze maand een app. Shinn schreef maandag op X dat ongeveer 20 procent van de gebruikers Instinct al inschakelt voor hulp bij het winkelen.",
-   "published_at": "2026-12-21T14:18:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135016957397061820"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135020784066138407"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19900.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html?taid=6b2938acbf10a80001e92eec&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T14:39:58.022580+00:00"
   }
  ]
 }
