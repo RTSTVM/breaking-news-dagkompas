@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-29T15:51:48.709389+00:00",
+ "generated": "2026-12-29T15:56:56.979123+00:00",
  "news": [
+  {
+   "id": "c24358",
+   "headline_nl": "WK darts: Van Barneveld speelt tegen Bunting",
+   "summary_nl": "Raymond van Barneveld maakt zich op voor zijn duel met Luke Bunting op het WK darts. NU.nl volgt de wedstrijd in een liveblog.",
+   "rubriek": "Sport",
+   "score": 5.2,
+   "verified_at": "2026-12-29T15:56:56.979123+00:00",
+   "posted_at": "2026-12-29T15:18:47+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137931342671229349"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137938872625455469"
+    }
+   ]
+  },
+  {
+   "id": "c24347",
+   "headline_nl": "Politie schiet twee agressieve honden dood na bijtincident",
+   "summary_nl": "Na een bijtincident heeft de politie twee agressieve honden doodgeschoten. Er is verder niets bekend over het incident.",
+   "rubriek": "Binnenland",
+   "score": 4.2,
+   "verified_at": "2026-12-29T15:56:56.979123+00:00",
+   "posted_at": "2026-12-29T15:04:38+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2137927779421401422"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137938891151712733"
+    }
+   ]
+  },
   {
    "id": "c24345",
    "headline_nl": "Google bevestigt dat hackers broncode van Gemini 4 AI-model hebben gestolen",
@@ -354,6 +392,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137889181871251693"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2137939154252239225"
     }
    ]
   },
@@ -3358,48 +3400,6 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2137275733504659920"
-    }
-   ]
-  },
-  {
-   "id": "c23363",
-   "headline_nl": "Racing Genk verliest thuis van Lommel na drie afgekeurde goals en gemiste penalty",
-   "summary_nl": "Racing Genk heeft in de Jupiler Pro League thuis verloren van Lommel. Het is de tweede thuisnederlaag op rij voor de Limburgse club.",
-   "rubriek": "Sport",
-   "score": 4.6,
-   "verified_at": "2026-12-27T17:30:21.350147+00:00",
-   "posted_at": "2026-12-27T16:59:23+00:00",
-   "sources": [
-    {
-     "name": "Sporza",
-     "url": "https://x.com/sporza/status/2137231883545030781"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2137238064481145076"
-    }
-   ]
-  },
-  {
-   "id": "c23358",
-   "headline_nl": "Vodafone: cyberaanval van 22 december trof beperkte gegevens van sommige klanten",
-   "summary_nl": "Vodafone meldt dat een cyberaanval op 22 december gegevens van sommige klanten heeft gecompromitteerd, maar het gaat om beperkte informatie. Eerdere berichten dat bankgegevens van Britse klanten zijn blootgelegd, worden daarmee genuanceerd.",
-   "rubriek": "Tech",
-   "score": 5.2,
-   "verified_at": "2026-12-27T17:25:00.205832+00:00",
-   "posted_at": "2026-12-27T16:41:14+00:00",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/bleepincomputer/status/2137227316795150417"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/techcrunch/status/2137236855401681290"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137247469616369929"
     }
    ]
   }
