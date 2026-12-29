@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-29T10:38:49.600100+00:00",
+ "generated": "2026-12-29T10:43:58.065346+00:00",
  "news": [
+  {
+   "id": "c24192",
+   "headline_nl": "Cyberincident BNG Bank: gemeenten kunnen uitkeringen niet uitbetalen",
+   "summary_nl": "Door een beveiligingsincident bij BNG Bank kunnen gemeenten uitkeringen niet uitbetalen. Eerder konden honderden daklozen in Amsterdam al niet pinnen.",
+   "rubriek": "Economie",
+   "score": 6.05,
+   "verified_at": "2026-12-29T10:43:58.065346+00:00",
+   "posted_at": "2026-12-29T10:25:07+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137857439034753489"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137861261652111854"
+    }
+   ]
+  },
+  {
+   "id": "c24174",
+   "headline_nl": "Cees Grimbergen (75) zwaait af als presentator van Met het oog op morgen",
+   "summary_nl": "Presentator Cees Grimbergen stopt bij het programma Met het oog op morgen. Hij blikt met enige weemoed terug op zijn werk.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.95,
+   "verified_at": "2026-12-29T10:43:58.065346+00:00",
+   "posted_at": "2026-12-29T09:37:17+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137845400732098630"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137861259454226783"
+    }
+   ]
+  },
   {
    "id": "c24168",
    "headline_nl": "Britse minister Miliband: VK kan Amerikaanse militaire actie tegen Cuba niet steunen",
@@ -3378,56 +3416,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137265397799715308"
-    }
-   ]
-  },
-  {
-   "id": "c23208",
-   "headline_nl": "Riskante terugkeer van Hasina naar Bangladesh mislukt aan de Indiase grens",
-   "summary_nl": "Oud-premier Sheikh Hasina heeft haar terugkeer naar Bangladesh niet kunnen afmaken en bevindt zich aan de Indiase kant van de grens. Analisten zien het als een test voor de Indiase steun aan haar.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-27T23:16:23.341016+00:00",
-   "posted_at": "2026-12-27T10:10:04+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137128874718671093"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137237094934118415"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137326433525530807"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137423816422781209"
-    }
-   ]
-  },
-  {
-   "id": "c23203",
-   "headline_nl": "Russische aanvallen doden twaalf mensen in Oekraïne; Europese landen melden dronecrashes",
-   "summary_nl": "Russische aanvallen op Oekraïne hebben volgens nieuwe cijfers twaalf doden gemaakt, meldt South China Morning Post. Tegelijkertijd melden meerdere Europese landen drone-incidenten nabij hun grens.",
-   "rubriek": "Buitenland",
-   "score": 6.05,
-   "verified_at": "2026-12-27T16:38:20.504898+00:00",
-   "posted_at": "2026-12-27T09:58:54+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2137126063738122427"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137225272625623335"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137251190102442459"
     }
    ]
   }
