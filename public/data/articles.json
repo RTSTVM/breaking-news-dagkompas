@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:35:23.528826+00:00",
+ "generated": "2026-12-29T13:40:31.932696+00:00",
  "articles": [
   {
    "id": "c24262",
@@ -56,6 +56,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T12:33:06.672768+00:00"
+  },
+  {
+   "id": "c24236",
+   "headline": "Discountketen Poundstretcher in insolventie; duizenden banen in gevaar",
+   "rubriek": "Economie",
+   "lead": "De Britse discountketen Poundstretcher is een insolventieprocedure gestart. Duizenden banen bij het bedrijf staan daardoor op het spel.",
+   "body": "Poundstretcher verkeert in zwaar weer. De winkelketen, die goedkope artikelen verkoopt, begon in het Verenigd Koninkrijk met een insolventieprocedure.\n\nDe stap betekent dat duizenden werknemers onzeker zijn over hun baan. Het bedrijf staat volgens de berichten op de rand van een faillissement.",
+   "published_at": "2026-12-29T12:03:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137882086715306442"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2137902972948410784"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/33690927/pexels-photo-33690927.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Fabnel LDN",
+    "credit_url": "https://www.pexels.com/@fabnel-ldn-2147803336",
+    "pexels_id": 33690927,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T13:40:31.916117+00:00"
   },
   {
    "id": "c24215",
@@ -17432,34 +17460,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T20:00:48.970326+00:00"
-  },
-  {
-   "id": "c20070",
-   "headline": "Andy Cowell verlaat Aston Martin na teleurstellend Formule 1-jaar",
-   "rubriek": "Sport",
-   "lead": "Andy Cowell verlaat eind december Aston Martin. De voormalig teambaas van de Formule 1-renstal had het afgelopen jaar een strategische functie bij het team.",
-   "body": "Cowell hield zich in die rol vooral bezig met de integratie van de Honda-motor. Het team eindigde het seizoen teleurstellend: Aston Martin werd tiende van de elf teams in het WK.\n\nCowell werkte sinds 2024 bij Aston Martin. Eerder was hij in dienst bij Mercedes. In januari 2025 werd hij teambaas, maar in het najaar van 2025 zette hij een stap opzij voor Adrian Newey.\n\nNewey draagt de dagelijkse leiding in januari over aan Jonathan Wheatley. Enrico Cardile wordt de nieuwe algemeen directeur van het team.",
-   "published_at": "2026-12-21T17:50:01+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2135070297476723031"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2135074632348869049"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20070.jpg",
-    "credit": "AD Sportwereld",
-    "credit_url": "https://www.ad.nl/formule-1/voormalig-teambaas-andy-cowell-verlaat-f1-renstal-aston-martin~abcec6c3/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T18:12:39.358948+00:00"
   }
  ]
 }
