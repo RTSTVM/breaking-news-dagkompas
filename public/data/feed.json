@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-29T15:36:10.687939+00:00",
+ "generated": "2026-12-29T15:41:23.604887+00:00",
  "news": [
+  {
+   "id": "c24345",
+   "headline_nl": "Google bevestigt dat hackers broncode van Gemini 4 AI-model hebben gestolen",
+   "summary_nl": "Google heeft bevestigd dat hackers de code van het AI-model Gemini 4 hebben buitgemaakt bij een inbreuk. Het bedrijf heeft niet meegedeeld wat de gevolgen voor gebruikers zijn.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-29T15:41:23.604887+00:00",
+   "posted_at": "2026-12-29T15:00:45+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2137926805772275716"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2137927421022122245"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137934935528759622"
+    }
+   ]
+  },
   {
    "id": "c24331",
    "headline_nl": "Tibor Del Grosso wint wereldbekerveldrit Besançon; Thibau Nys geeft op",
@@ -3377,29 +3400,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2137247469616369929"
-    }
-   ]
-  },
-  {
-   "id": "c23349",
-   "headline_nl": "Avengers: Doomsday brengt 118 miljoen dollar op in tweede weekend",
-   "summary_nl": "Marvel's Avengers: Doomsday堅 blijft bovenaan de Amerikaanse box office met 118 miljoen dollar in het tweede weekend, en Jumanji opent met 56 miljoen dollar als op een na beste start van de franchise. Het kerstweekend levert volgens Deadline in totaal circa 273 miljoen dollar op.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.95,
-   "verified_at": "2026-12-27T16:59:08.847623+00:00",
-   "posted_at": "2026-12-27T16:15:34+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2137220856522952845"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137229786208464978"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137292440654528937"
     }
    ]
   }

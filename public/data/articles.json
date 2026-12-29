@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-29T15:39:01.474083+00:00",
+ "generated": "2026-12-29T15:44:29.615103+00:00",
  "articles": [
+  {
+   "id": "c24345",
+   "headline": "Google bevestigt dat hackers broncode van Gemini 4 AI-model hebben gestolen",
+   "rubriek": "Tech",
+   "lead": "Hackers hebben tijdens de kerstdagen code van twee Gemini 4-modellen buitgemaakt bij Google. Het bedrijf bevestigt de inbreuk in een melding aan de Amerikaanse beurswaakhond SEC.",
+   "body": "De aanvaller drong op 24 en 25 december binnen in een losstaande cloudomgeving die Google gebruikt om te testen. Dat meldt moederbedrijf Alphabet in een Form 8-K-document bij de SEC. De dief maakte code buit van Gemini 4 Hydrogen en Gemini 4 Carbon. Beide AI-modellen zijn openbaar beschikbaar.\n\nDe hacker kwam binnen via een kwetsbaarheid die te maken had met de inloggegevens van een medewerker. Googles beveiligingsteams hebben de toegang van de aanvaller tot de omgeving inmiddels geblokkeerd.\n\nVolgens Google zijn er geen aanwijzingen dat de modellen zijn gemanipuleerd. Ook zou er geen sprake zijn van betrokkenheid van een eigen medewerker of van ongeautoriseerde toegang tot gegevens van klanten, gebruikers of trainingsdata. Het bedrijf zegt verder geen aanwijzingen te hebben dat de dader bij andere modellen kwam, ook niet bij de onuitgebrachte modellen van de volgende generatie. De producten en activiteiten van Google draaien normaal door.\n\nGoogle werkt samen met politie en justitie om de inbreuk te onderzoeken en de aanvaller op te sporen. Het bedrijf geeft geen details over de gebruikte kwetsbaarheid en zegt niet hoeveel AI-code er precies is gestolen. Ook meldt Google niet of de aanvaller AI-gestuurde hacktools inzette.\n\nDe inbreuk valt in een periode waarin het aantal cyberaanvallen met AI-gestuurde aanvalsframeworks sterk toeneemt. Tools als ARTEX en Cairn automatiseren het opsporen van kwetsbaarheden, het misbruiken ervan en de eerste toegang tot systemen. Eerder deze maand waarschuwde het Amerikaanse cyberagentschap CISA dat aanvallers deze tools inzetten tegen overheidsinstanties en organisaties in de vitale infrastructuur. Recente aanvallen met AI-hulpmiddelen troffen ook het Amerikaanse ministerie van Justitie, chipfabrikanten en techbedrijven.",
+   "published_at": "2026-12-29T15:00:45+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2137926805772275716"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2137927421022122245"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137934935528759622"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24345.jpg",
+    "credit": "BleepingComputer",
+    "credit_url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T15:44:29.597352+00:00"
+  },
   {
    "id": "c24331",
    "headline": "Tibor Del Grosso wint wereldbekerveldrit Besançon; Thibau Nys geeft op",
@@ -17444,34 +17476,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T19:50:33.756460+00:00"
-  },
-  {
-   "id": "c20135",
-   "headline": "Vrouw bij FNV kreeg 1500 euro minder salaris dan man, college spreekt van discriminatie",
-   "rubriek": "Binnenland",
-   "lead": "Een vrouw bij vakbond FNV verdiende 1500 euro minder dan een mannelijke collega met dezelfde functie. Het College voor de Rechten van de Mens oordeelt dat dit discriminatie is.",
-   "body": "De vrouw werkt sinds 2011 bij FNV. Ze begon als secretaresse, werd managementassistent en stapte in 2016 over naar de functie van pensioenbestuurder. De man kwam in 2017 als beleidsadviseur in dienst en werd een jaar na haar ook pensioenbestuurder. Beiden kregen dezelfde salarisschaal.\n\nHet verschil ontstond doordat FNV bij een interne overstap uitgaat van het laatstverdiende salaris. In 2022 ontdekte de vrouw dat ze minder verdiende dan haar collega. Ze stapte naar het College voor de Rechten de Mens.\n\nHet college geeft haar gelijk. Het laatstverdiende salaris is volgens het instituut geen objectieve beloningsmaatstaf. Wat iemand in een vorige functie verdiende, zegt weinig over de waarde van het werk in een nieuwe functie.\n\nFNV voerde aan dat de eerdere functie van de man meer relevante werkervaring en competenties opleverde. Dat mag volgens het college meewegen bij het bepalen van het salaris. Maar de werkgever moet dan concreet onderbouwen om welke ervaring het gaat en hoe die is meegewogen. Dat heeft FNV in dit geval niet gedaan, stelt het college. De vakbond wees er verder op dat de regel in de cao staat en dat daarvan niet mag worden afgeweken.\n\nHet college benadrukt dat dit inzicht al langer bestaat. Voor een organisatie die via cao-onderhandelingen invloed heeft op de arbeidsvoorwaarden en beloning van veel werknemers in Nederland, is het volgens het college belangrijk hier kritisch naar te kijken.\n\nHet college beveelt FNV aan salarissen na een interne promotie te bepalen op basis van aantoonbaar relevante kennis, ervaring en vaardigheden. De oordelen van het college zijn juridisch niet bindend. Het instituut kan geen straffen of schadevergoedingen opleggen.",
-   "published_at": "2026-12-21T19:35:21+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2135096806828540030"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135116958815101313"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20135.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/economie/6420643/fnv-op-vingers-getikt-vrouw-verdiende-1500-euro-minder-dan-mannelijke-collega.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T21:03:32.902960+00:00"
   }
  ]
 }
