@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-29T07:04:35.331034+00:00",
+ "generated": "2026-12-29T07:09:48.739380+00:00",
  "articles": [
+  {
+   "id": "c24102",
+   "headline": "Trump claimt controle over Hormuz; ook Qatarese LNG-tanker aangevallen",
+   "rubriek": "Buitenland",
+   "lead": "President Trump zegt dat de Verenigde Staten 'totale controle' hebben over de Straat van Hormuz. Tegelijk is opnieuw een Qatarese LNG-tanker aangevallen in het gebied.",
+   "body": "Trump zei maandag tegen verslaggevers in Mar-a-Lago dat de VS de controle over de belangrijke scheepvaartroute voor olie hebben gekregen. Volgens hem bevindt Iran zich in zijn 'laatste fase'.\n\nIntussen blijven maritieme autoriteiten aanvallen op schepen in en rond de zeestraat melden. De nieuwste aanval trof een Qatarese LNG-tanker die door Hormuz voer.\n\nVolgens Bloomberg-verslaggever Stephen Stapczynski is dit minstens de zesde LNG-tanker die deze maand in het gebied is aangevallen. De hoeveelheid LNG die door de zeestraat stroomt, ligt rond de helft van het niveau van voor de oorlog.",
+   "published_at": "2026-12-29T06:58:11+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137805849703657870"
+    },
+    {
+     "name": "Stephen Stapczynski",
+     "url": "https://x.com/sstapczynski/status/2137805362392863046"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24102.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://x.com/cnbc/status/2137805849703657870",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T07:09:48.726051+00:00"
+  },
   {
    "id": "c24094",
    "headline": "Kevin Doets deelt heugelijk nieuws na WK: 'De makkelijkste ja van mijn leven'",
@@ -17458,34 +17486,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T15:37:15.527250+00:00"
-  },
-  {
-   "id": "c19906",
-   "headline": "Aandeel X-Energy stijgt na plannen met Amazon voor reactoren in Pennsylvania",
-   "rubriek": "Economie",
-   "lead": "Het aandeel van kernenergiebedrijf X-Energy schoot omhoog nadat het plannen bevestigde met Amazon. Samen willen ze reactoren toevoegen aan een Vistra-locatie in Pennsylvania, om de AI-bouw van stroom te voorzien.",
-   "body": "X-Energy bevestigde dat het met Amazon gaat samenwerken om extra reactoren te bouwen bij een locatie van Vistra in de Amerikaanse staat Pennsylvania. De stroom is bedoeld voor de uitbouw van kunstmatige intelligentie. Beleggers reageerden direct: het aandeel van X-Energy steeg fors.\n\nAmazon sloot daarnaast een stroomcontract met Vistra voor de bestaande kerncentrale Beaver Valley. De overeenkomst loopt 20 jaar en gaat over bijna 1.900 megawatt aan bestaande kernenergiecapaciteit.\n\nOok financiert Amazon een mogelijk project met kleine modulaire reactoren van X-energy bij Beaver Valley. Het gaat om twaalf units. Het project mikt op 960 megawatt en moet leiden tot een definitieve investeringsbeslissing.",
-   "published_at": "2026-12-21T14:24:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135018468575527253"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135035312825090301"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/16705829/pexels-photo-16705829.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Wolfgang Weiser",
-    "credit_url": "https://www.pexels.com/@wolfgang-weiser-467045605",
-    "pexels_id": 16705829,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T15:37:22.231281+00:00"
   }
  ]
 }
