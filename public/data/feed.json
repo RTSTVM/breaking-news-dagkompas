@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-29T22:58:59.399500+00:00",
+ "generated": "2026-12-29T23:04:06.577558+00:00",
  "news": [
+  {
+   "id": "c24557",
+   "headline_nl": "Nederlander (34) crasht met auto na vlucht voor vuurwerkcontrole",
+   "summary_nl": "Een 34-jarige Nederlander is met zijn auto verongelukt nadat hij probeerde weg te rijden voor een vuurwerkcontrole. Meer details zijn nog niet bekend.",
+   "rubriek": "Binnenland",
+   "score": 4.0,
+   "verified_at": "2026-12-29T23:04:06.577558+00:00",
+   "posted_at": "2026-12-29T22:18:38+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138037002289426626"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138046574336913756"
+    }
+   ]
+  },
   {
    "id": "c24553",
    "headline_nl": "Rechter: verkoop snellere toegang tot Trump's Truth Social-posts mogelijk ongrondwettig",
@@ -21,6 +40,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138044405613223958"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2138046230617797025"
     }
    ]
   },
@@ -3186,8 +3209,8 @@
   },
   {
    "id": "c23581",
-   "headline_nl": "Trump: Cuba heeft 'korte' tijd om te onderhandelen voor nieuwe militaire actie",
-   "summary_nl": "Trump zegt dat Cuba een korte periode heeft om met Washington te onderhandelen voordat hij verdere militaire actie tegen het eiland beveelt. Eerder had hij gezegd dat er geen nieuwe aanvallen gepland waren.",
+   "headline_nl": "Rubio: VS willen onderhandelen met Cuba, maar slaan opnieuw toe bij gebrek aan medewerking",
+   "summary_nl": "Minister van Buitenlandse Zaken Marco Rubio sprak met de kleinzoon van voormalig Cubaans president Raúl Castro. Volgens een bron herhaalde hij dat de VS geïnteresseerd zijn in een politieke onderhandeling, maar opnieuw zullen aanvallen als de Cubaanse regering niet meewerkt.",
    "rubriek": "Buitenland",
    "score": 8.4,
    "verified_at": "2026-12-28T07:32:38.181016+00:00",
@@ -3373,29 +3396,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137593713933127803"
-    }
-   ]
-  },
-  {
-   "id": "c23543",
-   "headline_nl": "VN-chef Guterres stapt na tien jaar op als secretaris-generaal",
-   "summary_nl": "VN-secretaris-generaal Antonio Guterres stopt na een ambtstermijn van tien jaar. Volgens AFP laat hij onopgeloste conflicten en een verzwakte op regels gebaseerde wereldorde achter.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-28T11:04:06.288994+00:00",
-   "posted_at": "2026-12-28T05:43:08+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137424088876417308"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137503901133725737"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2137503496702189660"
     }
    ]
   }
