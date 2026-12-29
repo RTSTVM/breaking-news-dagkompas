@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-29T13:09:33.222305+00:00",
+ "generated": "2026-12-29T13:20:05.952011+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-29T09:47:02.879260+00:00",
-   "summary": "De Verenigde Staten hebben luchtaanvallen op Cuba uitgevoerd, waarbij volgens de Amerikaanse overheid een wapenfabriek is getroffen. Het Verenigd Koninkrijk kan de Amerikaanse militaire actie niet steunen, de EU roept op tot terughoudendheid en Slowakije blokkeert een gezamenlijke EU-verklaring. De VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen en wereldwijde beurzen zijn grotendeels lager gesloten.",
-   "count": 17,
+   "updated": "2026-12-29T13:14:33.428774+00:00",
+   "summary": "De Verenigde Staten hebben luchtaanvallen uitgevoerd op Cuba; volgens de Amerikaanse overheid is een wapenfabriek getroffen met F-35-gevechtsvliegtuigen, en de Amerikaanse luchtvaartautoriteit FAA heeft de beperkingen op het Cubaanse luchtruim met 19 uur verlengd. Het Verenigd Koninkrijk zegt de Amerikaanse militaire acties niet te kunnen steunen, en de Cubaanse president Díaz-Canel beschuldigt de VS ervan Cuba te willen uitroeien. Experts betwijfelen de Amerikaanse stelling dat het Cubaanse dronenprogramma een bedreiging vormde, en de VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen.",
+   "count": 18,
    "updates": [
+    {
+     "cluster_id": "c24047",
+     "time": "2026-12-29T13:14:33.428774+00:00",
+     "headline": "Amerikaanse staatsobligaties dalen na aanval op Cuba",
+     "text": "Amerikaanse staatsobligaties zijn in waarde gedaald nu beleggers zich zorgen maken over de overheidsfinanciën en inflatie na de Amerikaanse aanval op Cuba. Bloomberg meldt dat de daling over de hele rentecurve te zien is.",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://x.com/business/status/2137762801468776456"
+      },
+      {
+       "name": "WSJ Markets",
+       "url": "https://x.com/wsjmarkets/status/2137898519667044447"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c24168",
      "time": "2026-12-29T09:47:02.879260+00:00",
