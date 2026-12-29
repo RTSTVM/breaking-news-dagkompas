@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-29T16:07:22.233682+00:00",
+ "generated": "2026-12-29T16:12:36.753328+00:00",
  "news": [
   {
    "id": "c24358",
-   "headline_nl": "WK darts: Bunting leidt Van Barneveld in derde ronde",
-   "summary_nl": "Bunting heeft de eerste set gewonnen in de derde ronde van het WK darts tegen Van Barneveld, die een gemiddelde van 104,5 gooide. De wedstrijd is nog bezig.",
+   "headline_nl": "WK darts: Bunting loopt uit op Van Barneveld in derde ronde",
+   "summary_nl": "Bunting heeft zijn voorsprong op Raymond van Barneveld in de derde ronde van het WK darts uitgebreid na een tweede beslissende set. Hij staat nu duidelijk voor op zijn tegenstander.",
    "rubriek": "Sport",
    "score": 5.2,
    "verified_at": "2026-12-29T15:56:56.979123+00:00",
@@ -21,6 +21,10 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2137940778164842679"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137944755325575622"
     }
    ]
   },
@@ -40,6 +44,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137938891151712733"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137943825565745429"
     }
    ]
   },
@@ -109,6 +117,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2137928661340704771"
+    }
+   ]
+  },
+  {
+   "id": "c24312",
+   "headline_nl": "Genoa en Napoli bereiken akkoord over huur van Lorenzo Lucca",
+   "summary_nl": "Genoa heeft een mondeling akkoord bereikt met Napoli om spits Lorenzo Lucca op huurbasis over te nemen. Napoli heeft groen licht gegeven voor de overgang.",
+   "rubriek": "Sport",
+   "score": 3.0,
+   "verified_at": "2026-12-29T16:12:36.753328+00:00",
+   "posted_at": "2026-12-29T14:16:14+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2137915601309843808"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2137942885697982793"
     }
    ]
   },
@@ -239,6 +266,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137921429584658729"
+    }
+   ]
+  },
+  {
+   "id": "c24233",
+   "headline_nl": "Max Verstappen zesde jaar op rij verkozen tot beste coureur door teambazen",
+   "summary_nl": "Max Verstappen is door de teambazen van de Formule 1 voor de zesde keer op rij uitgeroepen tot beste coureur. Hij blijft daarmee een van de dominante namen in de F1.",
+   "rubriek": "Sport",
+   "score": 4.3,
+   "verified_at": "2026-12-29T16:12:36.753328+00:00",
+   "posted_at": "2026-12-29T11:55:29+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137880178692944357"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2137939447555694598"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2137943352406393127"
     }
    ]
   },
@@ -3362,48 +3412,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2137326435790451093"
-    }
-   ]
-  },
-  {
-   "id": "c23367",
-   "headline_nl": "Chris Huizinga na valpartij voorlopig tweede op NK allround",
-   "summary_nl": "Chris Huizinga is op het NK allround na een val van de fiets voorlopig tweede. Het toernooi is nog niet afgelopen.",
-   "rubriek": "Sport",
-   "score": 4.6,
-   "verified_at": "2026-12-27T20:10:48.356675+00:00",
-   "posted_at": "2026-12-27T17:03:08+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137232828349796395"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137278056913932665"
-    }
-   ]
-  },
-  {
-   "id": "c23364",
-   "headline_nl": "Daniel Hagari benoemd tot nationale woordvoerder en hoofd publieke diplomatie van Israël",
-   "summary_nl": "Premier Gadi Eisenkot heeft oud-IDF-woordvoerder Daniel Hagari benoemd tot nationale woordvoerder van Israël. Hagari krijgt ook de leiding over de Directie Nationale Publieke Diplomatie.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-27T19:50:12.624283+00:00",
-   "posted_at": "2026-12-27T17:00:52+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2137232258063114511"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2137273578743611616"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2137275733504659920"
     }
    ]
   }
