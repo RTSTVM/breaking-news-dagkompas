@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-29T17:15:10.637579+00:00",
+ "generated": "2026-12-29T19:28:39.887920+00:00",
  "videos": [
+  {
+   "date": "2026-12-29",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c24375",
+   "headline_nl": "Vance treft naar verwachting Israëlische veiligheidsadviseur over Iran-oorlog",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "duration_s": 30,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-29/item_5_192834.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-29/item_5_192834.jpg",
+   "produced_at": "2026-12-29T19:28:39.887866+00:00"
+  },
   {
    "date": "2026-12-29",
    "position": 4,
@@ -715,18 +728,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_2_091303.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_2_091303.jpg",
    "produced_at": "2026-12-16T09:13:10.877029+00:00"
-  },
-  {
-   "date": "2026-12-16",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c16276",
-   "headline_nl": "Putin verwacht Donbas tegen juni te veroveren en pas dan te onderhandelen",
-   "rubriek": "Buitenland",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_1_024552.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_1_024552.jpg",
-   "produced_at": "2026-12-16T02:45:58.537432+00:00"
   }
  ],
  "show": {
