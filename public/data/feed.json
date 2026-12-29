@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-29T16:17:58.424857+00:00",
+ "generated": "2026-12-29T16:23:13.978470+00:00",
  "news": [
+  {
+   "id": "c24387",
+   "headline_nl": "Vijf AI- en techtopmannen moeten op 9 februari getuigen voor Amerikaans Huis",
+   "summary_nl": "Een Amerikaanse Huiscommissie houdt op 9 februari een hoorzitting over de veiligheid van AI- en techtechnologie, waarvoor vijf CEO's zijn uitgenodigd. Het gaat om topmannen van OpenAI, Anthropic, Alphabet, Meta Platforms en SpaceX.",
+   "rubriek": "Tech",
+   "score": 4.3,
+   "verified_at": "2026-12-29T16:23:13.978470+00:00",
+   "posted_at": "2026-12-29T16:02:49+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2137942424089756109"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137947013576634557"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137946258685739139"
+    }
+   ]
+  },
   {
    "id": "c24358",
    "headline_nl": "WK darts: Bunting leidt 2-0 in sets tegen Van Barneveld in derde ronde",
@@ -3389,33 +3412,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137254861146108199"
-    }
-   ]
-  },
-  {
-   "id": "c23369",
-   "headline_nl": "Geheim rapport: Amerikaanse luchtmacht was niet voorbereid op oorlog met Iran",
-   "summary_nl": "Volgens een geheim rapport dat de New York Times onthulde, verbruikte de luchtmacht in minder dan zes weken twee keer zoveel munitie als Central Command had voorspeld. Het rapport stelt dat de Verenigde Staten slecht voorbereid waren op de oorlog met Iran.",
-   "rubriek": "Buitenland",
-   "score": 6.1,
-   "verified_at": "2026-12-27T17:46:08.638880+00:00",
-   "posted_at": "2026-12-27T17:17:07+00:00",
-   "sources": [
-    {
-     "name": "Kaitlan Collins",
-     "url": "https://x.com/kaitlancollins/status/2137237099782820101"
-    },
-    {
-     "name": "Maggie Haberman",
-     "url": "https://x.com/maggienyt/status/2137242427425464694"
-    },
-    {
-     "name": "Maggie Haberman",
-     "url": "https://x.com/maggienyt/status/2137243474604724256"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2137326435790451093"
     }
    ]
   }

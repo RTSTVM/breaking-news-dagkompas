@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-29T16:20:44.654873+00:00",
+ "generated": "2026-12-29T16:25:59.972253+00:00",
  "articles": [
+  {
+   "id": "c24387",
+   "headline": "Vijf AI- en techtopmannen moeten op 9 februari getuigen voor Amerikaans Huis",
+   "rubriek": "Tech",
+   "lead": "Vijf topmannen van grote AI- en techbedrijven moeten op 9 februari voor een Amerikaanse Huiscommissie verschijnen. Het gaat om een hoorzitting over de veiligheid van hun technologie.",
+   "body": "De Energy and Commerce Committee van het Huis van Afgevaardigden houdt de hoorzitting. Uitgenodigd zijn Dario Amodei van Anthropic, Sundar Pichai van Alphabet, Mark Zuckerberg van Meta, Sam Altman van OpenAI en Elon Musk van SpaceX. Volgens CNBC hebben de bedrijfsleiders toegezegd te komen.\n\nDemocraat Frank Pallone, de aankomende voorzitter van de commissie, maakte de plannen bekend. \"Het Amerikaanse volk wil dat het Congres spelregels voor AI vaststelt, en wij zijn klaar om sterke, afdwingbare vangrails te leveren\", zegt hij in een verklaring. Op 9 februari hoort de commissie volgens hem rechtstreeks de leiders van 's lands toonaangevende AI-bedrijven.\n\nPallone vindt dat het Congres de plicht heeft om regels voor AI op te stellen. Hij hoopt dat de bedrijven daar een constructieve rol in spelen.\n\nDe Democraten nemen zondag de macht over in het Congres. Na hun overwinning in de tussentijdse verkiezingen van 2026, met ruime meerderheden in Huis en Senaat, beloofden ze toezicht te houden op AI-leiders en de snel groeiende technologie te reguleren. Donald Trump en de Republikeinen verzetten zich de afgelopen bijna twee jaar grotendeels tegen oproepen voor ingrijpende nieuwe wetten.\n\nIn december presenteerde Hakeem Jeffries, de verwachte voorzitter van het Huis, een AI-'bill of rights'. Daarin staan de prioriteiten van de Democraten in het Huis: betere AI-veiligheid, sterkere bescherming van werknemers en betere cyberbeveiliging.\n\nEen ontmoeting tussen politiek en techtoppers is niet nieuw. In 2023 hield toenmalig Senaatsleider Chuck Schumer meerdere briefings en 'insight forums', ook met Musk, Altman, Zuckerberg en Pichai. Die leidden tot een 'roadmap' voor AI-beleid, maar niet tot wetgeving.",
+   "published_at": "2026-12-29T16:02:49+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2137942424089756109"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137947013576634557"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137946258685739139"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24387.jpg",
+    "credit": "Deadline",
+    "credit_url": "https://deadline.com/2026/12/ai-hearing-house-democrats-1237259573/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T16:25:59.959091+00:00"
+  },
   {
    "id": "c24358",
    "headline": "WK darts: Van Barneveld speelt tegen Bunting",
@@ -17444,34 +17476,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T21:29:40.796274+00:00"
-  },
-  {
-   "id": "c20162",
-   "headline": "Ziggo groeit weer met ESPN en wil mogelijk ook Formule 1 aanbieden",
-   "rubriek": "Tech",
-   "lead": "Kabelaar Ziggo groeit weer, dankzij het sportaanbod van ESPN. Het bedrijf zou bovendien overwegen om de Formule 1 straks opnieuw in het pakket op te nemen.",
-   "body": "Ziggo meldt groei met ESPN. Het sportpakket zorgt er voor het bedrijf weer voor dat het aantal klanten toeneemt.\n\nDe kabelaar kijkt mogelijk ook naar uitbreiding van het sportaanbod. Er is een kans dat de Formule 1 terugkeert in het pakket van Ziggo.",
-   "published_at": "2026-12-21T20:36:02+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2135112078394343730"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2135150563755004228"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/28680795/pexels-photo-28680795.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Philipp Fahlbusch",
-    "credit_url": "https://www.pexels.com/@philipp-fahlbusch-2985340",
-    "pexels_id": 28680795,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T23:18:18.142934+00:00"
   }
  ]
 }
