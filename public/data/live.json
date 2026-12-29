@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-29T18:08:19.475682+00:00",
+ "generated": "2026-12-29T18:13:31.018786+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-29T17:52:19.603120+00:00",
-   "summary": "President Trump gaf de opdracht tot een aanval op een marinewerf in Havana, na maanden oplopende spanningen, en in steden van New York tot Seoul zijn demonstranten de straat op gegaan. China en Rusland hebben de Amerikaanse aanvallen in de VN-Veiligheidsraad scherp veroordeeld, maar het is nog onduidelijk of de Raad tot een gezamenlijk standpunt komt. De Russische president Poetin heeft de Cubaanse leider Díaz-Canel zijn stevige solidariteit uitgesproken.",
-   "count": 22,
+   "updated": "2026-12-29T18:13:19.618114+00:00",
+   "summary": "Mensenrechtenorganisaties melden meer arrestaties en intimidatie op Cuba na de Amerikaanse militaire aanval in Havana. President Trump gaf de opdracht tot die aanval op een marinewerf in Havana, en China en Rusland veroordeelden de Amerikaanse aanvallen in de VN-Veiligheidsraad. Het Verenigd Koninkrijk kan de Amerikaanse militaire acties niet steunen, en de VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen.",
+   "count": 23,
    "updates": [
+    {
+     "cluster_id": "c24404",
+     "time": "2026-12-29T18:13:19.618114+00:00",
+     "headline": "Mensenrechtengroepen zien meer arrestaties op Cuba na Amerikaanse aanval",
+     "text": "Mensenrechtenorganisaties melden een toename van arrestaties en intimidatie in Cuba na de Amerikaanse militaire aanval in Havana. Het gaat om een ontwikkeling binnen de bredere crisis rond de Amerikaanse acties tegen Cuba.",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://x.com/business/status/2137952301377573001"
+      },
+      {
+       "name": "AFP News Agency",
+       "url": "https://x.com/afp/status/2137973969781150054"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c24378",
      "time": "2026-12-29T17:52:19.603120+00:00",
