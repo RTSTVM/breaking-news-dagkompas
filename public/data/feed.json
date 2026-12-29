@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T03:00:00.611802+00:00",
+ "generated": "2026-12-29T03:10:21.582763+00:00",
  "news": [
   {
    "id": "c23976",
@@ -40,6 +40,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137686845978784177"
+    }
+   ]
+  },
+  {
+   "id": "c23958",
+   "headline_nl": "Netanyahu weigert de officiële ambtswoning van de premier te verlaten",
+   "summary_nl": "Volgens Haaretz weigert premier Netanyahu zijn officiële ambtswoning te verlaten, die eigendom is van de staat. Het bericht geeft geen details over een termijn of mogelijke gevolgen.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2026-12-29T03:05:06.080061+00:00",
+   "posted_at": "2026-12-28T21:45:08+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2137666180605255886"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2137746391510270218"
     }
    ]
   },
@@ -3421,29 +3440,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2137032163857977629"
-    }
-   ]
-  },
-  {
-   "id": "c23098",
-   "headline_nl": "Moord op regisseur Pier Paolo Pasolini wordt 51 jaar later opnieuw onderzocht",
-   "summary_nl": "The Hollywood Reporter meldt dat de gewelddadige dood van de Italiaanse filmmaker Pasolini opnieuw wordt onderzocht. De zaak dateert uit 1975.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.15,
-   "verified_at": "2026-12-27T12:09:23.462865+00:00",
-   "posted_at": "2026-12-27T01:00:07+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2136990477056639257"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/politicoeurope/status/2137156556299145663"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2137232089426633061"
     }
    ]
   }
