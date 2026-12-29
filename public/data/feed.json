@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:12:58.792860+00:00",
+ "generated": "2026-12-29T10:18:08.510372+00:00",
  "news": [
   {
    "id": "c24168",
@@ -78,6 +78,25 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2137836022880698706"
+    }
+   ]
+  },
+  {
+   "id": "c24097",
+   "headline_nl": "Politie neemt honderden kilo's vuurwerk in beslag bij grootschalige grenscontrole",
+   "summary_nl": "Bij een grootschalige grenscontrole heeft de politie honderden kilo's vuurwerk in beslag genomen. Een video van de actie is door NU.nl gepubliceerd.",
+   "rubriek": "Binnenland",
+   "score": 4.2,
+   "verified_at": "2026-12-29T10:18:08.510372+00:00",
+   "posted_at": "2026-12-29T06:40:50+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137800997267226683"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137854824695705833"
     }
    ]
   },
@@ -288,6 +307,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137686845978784177"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137854030181253323"
     }
    ]
   },
@@ -3397,25 +3420,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2137251190102442459"
-    }
-   ]
-  },
-  {
-   "id": "c23195",
-   "headline_nl": "Israël doodt leiders Hamas en Hezbollah in zwaarste aanvallen sinds Eisenkot",
-   "summary_nl": "Israël heeft volgens NU.nl meerdere leiders van Hamas en Hezbollah gedood bij de belangrijkste aanvallen sinds de aanstelling van Eisenkot. De gevolgen voor de escalatie in de regio zijn nog onduidelijk.",
-   "rubriek": "Buitenland",
-   "score": 7.4,
-   "verified_at": "2026-12-27T12:14:32.090025+00:00",
-   "posted_at": "2026-12-27T09:28:27+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137118402816639335"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2137158504691519517"
     }
    ]
   }
