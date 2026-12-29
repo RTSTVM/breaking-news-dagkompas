@@ -69,6 +69,29 @@
      "posted_at": "2026-12-29T16:27:09+00:00"
     }
    ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c24291",
+   "headline_nl": "Oekraïne en Rusland ruilen 700 krijgsgevangenen voor de jaarwisseling",
+   "summary_nl": "Oekraïne en Rusland gaan voor de jaarwisseling 700 krijgsgevangenen uitwisselen. Intussen gaan de Russische aanvallen door.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "chosen_at": "2026-12-29T17:00:00.237633+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2137907024356667473",
+     "posted_at": "2026-12-29T13:42:09+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137956084673634604",
+     "posted_at": "2026-12-29T16:57:06+00:00"
+    }
+   ]
   }
  ]
 }
