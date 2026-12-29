@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-29T15:09:55.310158+00:00",
+ "generated": "2026-12-29T15:15:11.171901+00:00",
  "news": [
+  {
+   "id": "c24313",
+   "headline_nl": "Eén dode en vijf gewonden bij schietpartij bij Sikh-tempel in Californië",
+   "summary_nl": "Bij een schietpartij bij een Sikh-tempel in San Joaquin County in Noord-Californië is één persoon overleden en zijn vijf anderen gewond. De politie meldt dat er niets wijst op een gerichte aanval op de Sikh-gemeenschap.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2026-12-29T15:15:11.171901+00:00",
+   "posted_at": "2026-12-29T14:23:54+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2137917530857443381"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137928661340704771"
+    }
+   ]
+  },
   {
    "id": "c24275",
    "headline_nl": "Duizenden wenslantaarns verlichten de hemel boven Athene",
@@ -3361,33 +3380,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137211296957268376"
-    }
-   ]
-  },
-  {
-   "id": "c23331",
-   "headline_nl": "ISS-astronauten herstellen koelsysteem deels tijdens tweede ruimtewandeling",
-   "summary_nl": "Twee astronauten hebben tijdens hun tweede ruimtewandeling het defecte koelsysteem van het ISS gedeeltelijk gerepareerd. Het is nog onduidelijk of de reparatie volledig wordt afgerond.",
-   "rubriek": "Tech",
-   "score": 4.95,
-   "verified_at": "2026-12-27T16:38:20.504898+00:00",
-   "posted_at": "2026-12-27T15:20:09+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137206908985508283"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2137224476278600182"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137296360269299929"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137330185359761740"
     }
    ]
   }
