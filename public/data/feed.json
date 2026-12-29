@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T09:00:16.031041+00:00",
+ "generated": "2026-12-29T09:05:29.069032+00:00",
  "news": [
   {
    "id": "c24134",
@@ -36,6 +36,25 @@
     {
      "name": "Stephen Stapczynski",
      "url": "https://x.com/sstapczynski/status/2137805362392863046"
+    }
+   ]
+  },
+  {
+   "id": "c24101",
+   "headline_nl": "Bitcoin-ETF's in VS trekken 148 miljoen dollar aan, ether-ETF's verliezen",
+   "summary_nl": "Amerikaanse spot-bitcoin-ETF's kenden op 28 december netto instroom van 148 miljoen dollar, met BlackRock als grootste aanjager via het IBIT-fonds. Spot-ether-ETF's zagen juist een netto uitstroom van ruim 9 miljoen dollar.",
+   "rubriek": "Economie",
+   "score": 3.95,
+   "verified_at": "2026-12-29T09:05:29.069032+00:00",
+   "posted_at": "2026-12-29T06:57:28+00:00",
+   "sources": [
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2137805183228825991"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137836022880698706"
     }
    ]
   },
@@ -158,6 +177,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2137828801312592130"
+    }
+   ]
+  },
+  {
+   "id": "c24011",
+   "headline_nl": "Jeff Deutchman vertrekt als president van filmstudio Neon",
+   "summary_nl": "Jeff Deutchman stapt op als president van Neon, het filmbedrijf achter onder meer grote arthouse-films. Over zijn opvolger en de reden van vertrek is nog niets bekendgemaakt.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-29T09:05:29.069032+00:00",
+   "posted_at": "2026-12-29T02:10:28+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2137732955175100851"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/screendaily/status/2137837055262724389"
     }
    ]
   },
@@ -3366,60 +3404,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137197393204449643"
-    }
-   ]
-  },
-  {
-   "id": "c23182",
-   "headline_nl": "WK darten gaat na kerstpauze verder; deze Nederlanders spelen vandaag",
-   "summary_nl": "Het WK darten wordt na de kerstpauze hervat en een aantal Nederlandse deelnemers komt vandaag in actie. Het speelschema is bekendgemaakt.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-27T12:24:47.541303+00:00",
-   "posted_at": "2026-12-27T08:49:16+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137108539667574845"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137161157194498241"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137167865623281955"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137169035716342208"
-    }
-   ]
-  },
-  {
-   "id": "c23183",
-   "headline_nl": "Jenning de Boo wint 500 meter op NK sprint na sleutelbeenbreuk",
-   "summary_nl": "Jenning de Boo heeft de 500 meter gewonnen op het NK sprint, zijn rentree na een sleutelbeenbreuk. Het NK allround en sprint gaat verder met de overige afstanden.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-27T10:52:27.856591+00:00",
-   "posted_at": "2026-12-27T08:49:09+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137108512618557866"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137132179285070120"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137134879754076394"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137137500707557883"
     }
    ]
   }
