@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:18:08.510372+00:00",
+ "generated": "2026-12-29T10:23:22.844314+00:00",
  "news": [
   {
    "id": "c24168",
@@ -26,8 +26,8 @@
   },
   {
    "id": "c24134",
-   "headline_nl": "Inlogproblemen bij meerdere banken; BNG meldt security-incident",
-   "summary_nl": "Klanten van meerdere banken kunnen nog niet inloggen. BNG Bank meldt een security-incident als oorzaak van de problemen.",
+   "headline_nl": "Meerdere banken in Nederland en België offline uit vrees voor cyberaanvallen",
+   "summary_nl": "Naast Nederlandse banken zijn nu ook Belgische banken offline gehaald uit voorzorg tegen cyberaanvallen. Het is nog onduidelijk hoe lang de storingen zullen duren.",
    "rubriek": "Economie",
    "score": 7.45,
    "verified_at": "2026-12-29T08:24:13.108202+00:00",
@@ -40,6 +40,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2137825486541627602"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137856447086035269"
     }
    ]
   },
