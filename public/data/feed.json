@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:54:29.515320+00:00",
+ "generated": "2026-12-29T20:59:37.610056+00:00",
  "news": [
   {
    "id": "c24511",
@@ -159,6 +159,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137967379426554085"
+    }
+   ]
+  },
+  {
+   "id": "c24418",
+   "headline_nl": "Vuurwerkverbod zorgt voor lege verkooppunten aan de Duitse grens",
+   "summary_nl": "Het vuurwerkverbod leidt aan de Duitse grens tot opvallende taferelen, waar verkooppunten vrijwel leeg zijn. De Telegraaf doet verslag van de situatie ter plaatse.",
+   "rubriek": "Binnenland",
+   "score": 4.8,
+   "verified_at": "2026-12-29T20:59:37.610056+00:00",
+   "posted_at": "2026-12-29T17:04:09+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137957858830352863"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138016455450931534"
     }
    ]
   },
@@ -383,8 +402,8 @@
   },
   {
    "id": "c24354",
-   "headline_nl": "VS verdedigen Cuba-aanval in VN; China en Rusland veroordelen die scherp",
-   "summary_nl": "Tijdens een spoedvergadering van de VN-Veiligheidsraad veroordeelden China en Rusland de Amerikaanse bombardementen op Cuba. De Amerikaanse gezant verdedigde de aanvallen.",
+   "headline_nl": "VS verdedigen Cuba-aanval in VN; 31 landen veroordelen aanval",
+   "summary_nl": "VN-ambassadeur Mike Waltz verdedigde de Amerikaanse aanvallen op Cuba in de Algemene Vergadering van de VN. Volgens Bloomberg veroordeelden 31 landen de aanval, alleen Colombia niet, terwijl China en Rusland de aanval scherp veroordeelden.",
    "rubriek": "Buitenland",
    "score": 7.4,
    "verified_at": "2026-12-29T17:00:00.237633+00:00",
@@ -3393,25 +3412,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2137491670593863993"
-    }
-   ]
-  },
-  {
-   "id": "c23498",
-   "headline_nl": "Amerikaans oorlogsschip gesignaleerd voor de kust van Cuba",
-   "summary_nl": "De Financial Times meldt dat een Amerikaans oorlogsschip is waargenomen voor de kust van Cuba. Dit gebeurt terwijl de Witte Huis-retoriek richting Havana steeds feller wordt.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-28T08:49:41.317310+00:00",
-   "posted_at": "2026-12-28T02:10:00+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2137370452330729904"
-    },
-    {
-     "name": "MercoPress",
-     "url": "https://x.com/mercopressnews/status/2137469099483750420"
     }
    ]
   }
