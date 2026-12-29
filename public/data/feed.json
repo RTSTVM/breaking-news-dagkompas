@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-29T19:10:18.729399+00:00",
+ "generated": "2026-12-29T19:15:38.750548+00:00",
  "news": [
+  {
+   "id": "c24479",
+   "headline_nl": "Donnarumma op de bank bij Man City; Rulli start na technische beslissing",
+   "summary_nl": "Gianluigi Donnarumma zit vanavond op de bank bij Manchester City, volgens journalist Fabrizio Romano een technische keuze. Geronimo Rulli krijgt de voorkeur als doelman in de basis.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-29T19:15:38.750548+00:00",
+   "posted_at": "2026-12-29T19:02:18+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2137987591790367232"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2137990299444011258"
+    }
+   ]
+  },
   {
    "id": "c24457",
    "headline_nl": "Rechter in New York blokkeert tijdelijk handel in perpetuals op Kalshi en Coinbase",
@@ -186,6 +205,29 @@
    ]
   },
   {
+   "id": "c24375",
+   "headline_nl": "Vance treft naar verwachting Israëlische veiligheidsadviseur over Iran-oorlog",
+   "summary_nl": "Volgens verslaggever Barak Ravid komt Amerikaans vicepresident Vance dinsdag naar verwachting bijeen met de Israëlische nationale veiligheidsadviseur Nitzan Alon. Het overleg gaat over de verdere aanpak van de oorlog met Iran en andere regionale kwesties.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-29T19:15:38.750548+00:00",
+   "posted_at": "2026-12-29T15:48:22+00:00",
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2137939296988324025"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2137938789091664087"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2137990813099434037"
+    }
+   ]
+  },
+  {
    "id": "c24371",
    "headline_nl": "Poetin toont 'stevige solidariteit' met Cubaanse leider na Amerikaanse aanvallen",
    "summary_nl": "De Russische president Vladimir Poetin heeft in gesprek met de Cubaanse leider Miguel Díaz-Canel zijn 'stevige solidariteit' uitgesproken. Het gesprek vond een dag plaats na Amerikaanse militaire aanvallen op het eiland.",
@@ -247,6 +289,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137982703513272717"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2137989315766464657"
     }
    ]
   },
@@ -3350,60 +3396,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2137358150319624345"
-    }
-   ]
-  },
-  {
-   "id": "c23459",
-   "headline_nl": "Drie verdachten na poging tot moord in Poortugaal; gewonde man reed woning binnen",
-   "summary_nl": "Na het binnenrijden van een woning in Poortugaal door een gewonde man (39) zijn drie personen aangehouden die verdacht worden van poging tot moord. Het incident zou mogelijk zijn gebeurd om een bedreigde dochter te beschermen.",
-   "rubriek": "Binnenland",
-   "score": 5.25,
-   "verified_at": "2026-12-27T23:16:23.341016+00:00",
-   "posted_at": "2026-12-27T22:34:21+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2137316181107183618"
-    },
-    {
-     "name": "Politie Eenheid Rotterdam",
-     "url": "https://x.com/pol_rotterdam/status/2137325672456425547"
-    },
-    {
-     "name": "Politie Eenheid Rotterdam",
-     "url": "https://x.com/pol_rotterdam/status/2137325669675614560"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137328365744824730"
-    }
-   ]
-  },
-  {
-   "id": "c23458",
-   "headline_nl": "Littler wint van Scott Williams met 4-2 en gaat door naar de laatste 16 van WK darts",
-   "summary_nl": "Titelverdediger Luke Littler won in de derde ronde van het WK darts met 4-2 van Scott Williams, met een gemiddelde van boven de 102. Hij plaatst zich daarmee voor de laatste zestien.",
-   "rubriek": "Sport",
-   "score": 4.8,
-   "verified_at": "2026-12-27T23:16:23.341016+00:00",
-   "posted_at": "2026-12-27T22:28:38+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137314742939099644"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137316841861079169"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137318541892243952"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137321270207271421"
     }
    ]
   }
