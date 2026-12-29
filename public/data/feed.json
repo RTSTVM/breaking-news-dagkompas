@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:06:34.784196+00:00",
+ "generated": "2026-12-29T14:11:55.133012+00:00",
  "news": [
   {
    "id": "c24262",
@@ -59,6 +59,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2137911879544586676"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137914033588085155"
     }
    ]
   },
@@ -338,6 +342,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137907789280215191"
+    }
+   ]
+  },
+  {
+   "id": "c24150",
+   "headline_nl": "China's steun aan Cuba komt onder druk te staan na Amerikaanse aanvallen",
+   "summary_nl": "Bloomberg schrijft dat China's steun aan Cuba na de Amerikaanse aanvallen op de proef wordt gesteld. Peking staat voor de vraag hoe ver het die steun wil laten gaan.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-29T14:11:55.133012+00:00",
+   "posted_at": "2026-12-29T08:54:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137834523047924019"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2137913345521205302"
     }
    ]
   },
@@ -3377,25 +3400,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/adsportwereld/status/2137232978074021967"
-    }
-   ]
-  },
-  {
-   "id": "c23315",
-   "headline_nl": "Visagist onderbreekt per ongeluk live-uitzending NOS Journaal",
-   "summary_nl": "Tijdens een live-uitzending van het NOS Journaal kwam een visagist per ongeluk in beeld en onderbrak de uitzending. Het incident leidde tot beperkte publieke aandacht.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.4,
-   "verified_at": "2026-12-27T14:54:41.493755+00:00",
-   "posted_at": "2026-12-27T14:33:36+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137195194185338967"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137199810503442532"
     }
    ]
   }
