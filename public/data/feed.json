@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:49:30.750399+00:00",
+ "generated": "2026-12-29T18:54:42.162184+00:00",
  "news": [
   {
    "id": "c24454",
@@ -59,6 +59,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2137973969781150054"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2137983501169242560"
     }
    ]
   },
@@ -270,6 +274,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2137944755325575622"
+    }
+   ]
+  },
+  {
+   "id": "c24349",
+   "headline_nl": "Six Flags sloopt achtbaan X2 na hersenletsel-claims",
+   "summary_nl": "Six Flags Magic Mountain gaat de X2-achtbaan slopen nadat claims over hersenletsel tot de sluiting hebben geleid. De baan was al gesloten.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-29T18:54:42.162184+00:00",
+   "posted_at": "2026-12-29T15:05:13+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2137927928755470578"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137983273397559570"
     }
    ]
   },
@@ -3381,25 +3404,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2137315632357998995"
-    }
-   ]
-  },
-  {
-   "id": "c23452",
-   "headline_nl": "Emma Watson studeert af in Oxford met masteropleiding creatief schrijven",
-   "summary_nl": "Actrice Emma Watson is afgestudeerd aan de universiteit van Oxford met een masteropleiding creatief schrijven. Ze start tegelijk een poëziepublicatie op Substack.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-28T00:02:21.032710+00:00",
-   "posted_at": "2026-12-27T22:01:39+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2137307952004640941"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2137337146734231569"
     }
    ]
   }
