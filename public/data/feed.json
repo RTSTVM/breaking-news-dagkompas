@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-29T08:19:01.000781+00:00",
+ "generated": "2026-12-29T08:24:13.108202+00:00",
  "news": [
+  {
+   "id": "c24134",
+   "headline_nl": "Inlogproblemen bij meerdere banken; BNG meldt security-incident",
+   "summary_nl": "Klanten van meerdere banken kunnen nog niet inloggen. BNG Bank meldt een security-incident als oorzaak van de problemen.",
+   "rubriek": "Economie",
+   "score": 7.45,
+   "verified_at": "2026-12-29T08:24:13.108202+00:00",
+   "posted_at": "2026-12-29T08:10:10+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137823478141030469"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2137825486541627602"
+    }
+   ]
+  },
   {
    "id": "c24102",
    "headline_nl": "Trump claimt controle over Hormuz; ook Qatarese LNG-tanker aangevallen",
@@ -93,6 +112,10 @@
     {
      "name": "Institute for the Study of War",
      "url": "https://x.com/thestudyofwar/status/2137770786161082440"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2137824715846635668"
     }
    ]
   },
@@ -3374,25 +3397,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137137500707557883"
-    }
-   ]
-  },
-  {
-   "id": "c23171",
-   "headline_nl": "Profwielrenner tijdens training door automobilist tot bloedens toe geslagen",
-   "summary_nl": "Een profwielrenner is tijdens een training tot bloedens toe geslagen door een automobilist. De renner benadrukt in een reactie dat wielrenners ook gewoon mensen zijn.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-27T08:23:36.228708+00:00",
-   "posted_at": "2026-12-27T08:06:19+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137097731680223326"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137100308236963922"
     }
    ]
   },
