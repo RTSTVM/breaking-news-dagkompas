@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-29T04:42:35.929194+00:00",
+ "generated": "2026-12-29T04:47:40.548305+00:00",
  "news": [
+  {
+   "id": "c24042",
+   "headline_nl": "Iran houdt vast aan zeven voorwaarden voor gesprekken met VS, ondanks economische druk",
+   "summary_nl": "Iran heeft in antwoord op een brief van de Amerikaanse vicepresident en minister van Financiën zijn zeven voorwaarden voor hervatting van onderhandelingen herhaald. Teheran blijft onwillig toe te geven, ook al neemt de economische druk toe.",
+   "rubriek": "Buitenland",
+   "score": 7.4,
+   "verified_at": "2026-12-29T04:47:40.548305+00:00",
+   "posted_at": "2026-12-29T04:03:05+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137761295663251704"
+    },
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/thestudyofwar/status/2137770786161082440"
+    }
+   ]
+  },
   {
    "id": "c24005",
    "headline_nl": "Vanke-aandelen op recordlaag na plan voor herstructurering schuld van 1,9 mld dollar",
@@ -1520,8 +1539,8 @@
   },
   {
    "id": "c23564",
-   "headline_nl": "Elf mensen vermist na instorting flatgebouw in Duitsland",
-   "summary_nl": "In Duitsland zijn elf mensen vermist na de instorting van een flatgebouw. De politie ontving meldingen van een explosie voorafgaand aan de instorting.",
+   "headline_nl": "Tien vermisten nog onder puin van flat in Leverkusen; zoektocht loopt tegen de tijd",
+   "summary_nl": "In Leverkusen worden nog tien mensen vermist onder het puin van een ingestort flatgebouw. Hulpdiensten zoeken met spoed naar overlevenden.",
    "rubriek": "Buitenland",
    "score": 6.05,
    "verified_at": "2026-12-28T07:06:42.874413+00:00",
@@ -3425,25 +3444,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2137089590754177197"
-    }
-   ]
-  },
-  {
-   "id": "c23124",
-   "headline_nl": "Hackers met AI-tools vallen meer dan 50 Chinese betaalinstellingen aan",
-   "summary_nl": "Hackers die AI-tools gebruiken, hebben de afwikkelingsrekeningen van meer dan 50 Chinese betaaldienstverleners aangevallen. Een bedrijf verloor daarbij naar verluidt meerdere miljoenen yuan.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-27T17:14:43.302614+00:00",
-   "posted_at": "2026-12-27T03:48:04+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137156603686383872"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/techcrunch/status/2137233320157020436"
     }
    ]
   }
