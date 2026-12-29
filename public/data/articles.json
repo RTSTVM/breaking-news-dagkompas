@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T15:07:49.239027+00:00",
+ "generated": "2026-12-29T15:13:10.512171+00:00",
  "articles": [
   {
    "id": "c24275",
@@ -452,6 +452,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T15:02:38.171367+00:00"
+  },
+  {
+   "id": "c24181",
+   "headline": "Claude Desktop controleerde toetsaanslagen en antivirus; Anthropic stopt 'experiment'",
+   "rubriek": "Tech",
+   "lead": "Anthropic heeft een test stopgezet waarmee de Windows-app Claude Desktop toetsaanslagen telde en controleerde welke antivirussoftware draaide. Onafhankelijke ontwikkelaars ontdekten de verborgen controles; critici spraken van spyware.",
+   "body": "De ontwikkelaars achter LiteLoaderCC, een onofficiële tool om Claude Desktop aan te passen, publiceerden hun bevindingen eerste kerstdag. Ze hadden een versleuteld onderdeel in de Windows-app ontleed, intern \"Umber Finch\" genoemd. Offline voerde dat onderdeel 153 systeemvragen uit en maakte het een rapport met 136 velden. Een instelling om de test uit te zetten vonden ze niet.\n\nDe app kon onder meer nagaan of de realtimebescherming van Windows Defender actief was, welke netwerkpoorten openstonden en of de harde schijf versleuteld was. Ook kon het onderdeel de naam van de computerbeheerder opzoeken, zien of de app in een virtuele machine draaide en toetsenbord- en muisactiviteit tellen in intervallen van vijf seconden. Samen kunnen zulke gegevens een digitale vingerafdruk vormen waarmee een computer herkenbaar blijft, ook na een wissel van account.\n\nAnthropic bepaalde op afstand welke controles de app uitvoerde. In één live Windowssessie zagen de onderzoekers dat de server 26 controles opvroeg. Dat betekent dat de offline test niet bewijst dat Anthropic alle 136 velden van gebruikers ontving. Beveiligingsbedrijf Alias Robotics trof bovendien op een Mac een kopie van het onderdeel aan die byte voor byte overeenkwam met de Windowsversie.\n\nAnthropic-medewerker Addy Osmani bevestigde op X dat het bedrijf de software had ingezet. Volgens hem was het een test op een deel van de accounts om accountfarms en doorverkoop van toegang tot Claude op te sporen, wat tegen het beleid is. \"Het las je chats niet en we hebben de test uitgezet\", schreef hij. Ontwikkelaar Hesam noemde het op X \"letterlijk de definitie van spyware\".\n\nOp dinsdag liet Anthropic weten dat de test tussen 15 en 27 december draaide op minder dan 10 procent van de Free-, Pro-, Max- en Ultra-accounts. Team- en Enterprise-accounts deden niet mee. Het bedrijf zegt dat de test geen chats, documenten of getypte tekst las en dat de verzamelde data worden verwijderd. De test kwam er omdat er meer accounts waren die toegang doorverkochten aan geblokkeerde gebruikers en aan gebruikers in niet-ondersteunde regio's. \"We zoeken manieren om bij vergelijkbare tests transparanter te zijn naar gebruikers\", schreef Anthropic.\n\nGergely Orosz, auteur van de nieuwsbrief The Pragmatic Engineer, vergeleek de tool met spyware en zei Claude een week te hebben verwijderd. CrowdStrike-topman George Kurtz waarschuwde op X nog scherper. Het aandeel Anthropic won dinsdagochtend ongeveer 2 procent en maakte daarmee het grootste deel van het verlies van de dag ervoor goed.",
+   "published_at": "2026-12-29T10:00:02+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137851126938800227"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137851126699676012"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137927197562183890"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24181.png",
+    "credit": "Decrypt",
+    "credit_url": "https://x.com/decryptmedia/status/2137851126938800227",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T15:13:10.500135+00:00"
   },
   {
    "id": "c24174",
@@ -17436,38 +17468,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T20:42:45.826431+00:00"
-  },
-  {
-   "id": "c20108",
-   "headline": "Nvidia-topman Jensen Huang excuses aan personeel na weken van onrust",
-   "rubriek": "Tech",
-   "lead": "Nvidia-topman Jensen Huang heeft zijn medewerkers excuses aangeboden voor de weken van onrust bij het chipbedrijf. In een kerstbrief belooft hij 'onvermoeibaar' te werken om hun vertrouwen terug te winnen.",
-   "body": "\"De afgelopen weken waren ongelooflijk zwaar voor jullie en vernederend voor mij. Ik heb jullie teleurgesteld\", schrijft Huang in de e-mail die maandag naar het personeel ging. Hij zegt diepe spijt te hebben van zijn persoonlijke tekortkomingen en van de pijn die die het personeel deden. Zijn terugkeer bij het bedrijf noemt hij een voorrecht dat hij niet als vanzelfsprekend ziet.\n\nHuang werd bijna een maand geleden opnieuw aangesteld als topman van Nvidia. Ook in zijn eerste gesprek met medewerkers na die terugkeer zei hij hen teleurgesteld te hebben. Eerder deze maand sprak hij spijt uit tijdens hoorzittingen in het Amerikaanse Congres, zowel openbaar als achter gesloten deuren.\n\nIn de brief kijkt Huang ook terug op het jaar. Hij noemt de RTX Spark, die volgens hem de pc opnieuw heeft uitgevonden, en Vera, de losstaande cpu van Nvidia. Het bedrijf leverde de eerste co-packaged silicon photonics, en Vera Rubin, de nieuwste generatie AI-fabrieken, draait op volle productie.\n\nHij benadrukt dat Nvidia een open AI-ecosysteem bouwt, met modellen voor onder meer agents, robotica, zelfrijdende auto's, klimaat en biologie. Open moet volgens hem ook veilig betekenen. Nvidia maakte de veiligheidstechnologie OpenShell voor agents openbaar en wil met beleidsmakers samenwerken. De zelfrijdende technologie rijdt mee in auto's van Mercedes-Benz, en de robotica draait in machines van Caterpillar en in fabrieken van Siemens.\n\nVoor het nieuwe jaar noemt Huang DSX POD en Kyber Galaxy, die Nvidia volgens hem naar nieuwe terreinen brengen, van AI-fabrieken op aarde tot rekenkracht in de ruimte. Nvidia groeide in 33 jaar van een kleine startup uit tot essentiële infrastructuur, schrijft hij. Daarop rekenen nu ook de Amerikaanse overheid en vertrouwde partners wereldwijd. Die verantwoordelijkheid vraagt de hoogste standaard van iedereen, 'en het meest van mij'.\n\nNvidia versterkt daarom de bescherming van zijn technologie, met nieuw toezicht vanuit de raad van bestuur en nieuw leiderschap voor compliance, beveiliging en inlichtingen. 'Er is nog meer te doen', aldus Huang. Hij sluit af met de woorden 'I'm all in'.\n\nHet aandeel Nvidia staat ruim 40 procent lager dan het recordniveau van oktober. Vorige week won de koers 11 procent, waarmee een deel van het verlies werd goedgemaakt.",
-   "published_at": "2026-12-21T18:54:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135086415260049584"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135103064465912212"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135106174131245470"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20108.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html?taid=6b298832ee45b30001adf525&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T20:21:48.245015+00:00"
   }
  ]
 }

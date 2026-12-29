@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T15:04:39.109326+00:00",
+ "generated": "2026-12-29T15:09:55.310158+00:00",
  "news": [
   {
    "id": "c24275",
@@ -350,6 +350,29 @@
    ]
   },
   {
+   "id": "c24181",
+   "headline_nl": "Claude Desktop controleerde toetsaanslagen en antivirus; Anthropic stopt 'experiment'",
+   "summary_nl": "Ontwikkelaars ontdekten dat de Claude Desktop-app toetsaanslagen en muisbewegingen kon tellen en controleerde of antivirussoftware draaide. Anthropic zegt het experiment te hebben stopgezet.",
+   "rubriek": "Tech",
+   "score": 5.2,
+   "verified_at": "2026-12-29T15:09:55.310158+00:00",
+   "posted_at": "2026-12-29T10:00:02+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137851126938800227"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137851126699676012"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2137927197562183890"
+    }
+   ]
+  },
+  {
    "id": "c24174",
    "headline_nl": "Cees Grimbergen (75) zwaait af als presentator van Met het oog op morgen",
    "summary_nl": "Presentator Cees Grimbergen stopt bij het programma Met het oog op morgen. Hij blikt met enige weemoed terug op zijn werk.",
@@ -411,6 +434,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137907789280215191"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137927747443794423"
     }
    ]
   },
@@ -3361,33 +3388,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2137330185359761740"
-    }
-   ]
-  },
-  {
-   "id": "c23328",
-   "headline_nl": "Manchester United wint 2-0 van Nottingham Forest en klimt uit de onderste drie",
-   "summary_nl": "Tielemans en Rashford zorgden na rust voor de 2-0 zege van Manchester United op Nottingham Forest in de Premier League. Het is de eerste clean sheet van United in de competitie dit seizoen.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-27T15:25:47.220420+00:00",
-   "posted_at": "2026-12-27T15:15:47+00:00",
-   "sources": [
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2137205813605495102"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2137207519801921917"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137224001978019993"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2137226254344749390"
     }
    ]
   }
