@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-29T19:15:38.750548+00:00",
+ "generated": "2026-12-29T19:20:49.196276+00:00",
  "news": [
+  {
+   "id": "c24482",
+   "headline_nl": "Van Gerwen speelt tegen Joyce om laatste plek in de WK-darts laatste 16",
+   "summary_nl": "Michael van Gerwen neemt het op tegen Ryan Joyce in de derde ronde van het WK darts, met de laatste plek in de laatste 16 als inzet. De uitslag van de wedstrijd is nog niet bekend.",
+   "rubriek": "Sport",
+   "score": 5.45,
+   "verified_at": "2026-12-29T19:20:49.196276+00:00",
+   "posted_at": "2026-12-29T19:13:03+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2137990296172703992"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2137991577007972359"
+    }
+   ]
+  },
   {
    "id": "c24479",
    "headline_nl": "Donnarumma op de bank bij Man City; Rulli start na technische beslissing",
@@ -17,6 +36,10 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2137990299444011258"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2137991786224030179"
     }
    ]
   },
@@ -316,6 +339,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2137987056680804821"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2137991354324062395"
     }
    ]
   },
@@ -1086,6 +1113,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137927747443794423"
+    }
+   ]
+  },
+  {
+   "id": "c24154",
+   "headline_nl": "Kazachstan start eerste strategische bitcoin-minproject voor staatsreserve",
+   "summary_nl": "Kazachstan is gestart met een eerste strategisch crypto-minproject, waarbij het gedolven bitcoin naar de staatscryptoreserve gaat. Vice-premier Madiyev maakte de start bekend volgens Qazinform.",
+   "rubriek": "Tech",
+   "score": 4.2,
+   "verified_at": "2026-12-29T19:20:49.196276+00:00",
+   "posted_at": "2026-12-29T08:57:11+00:00",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/coindesk/status/2137930391268798547"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137991353489310044"
     }
    ]
   },
@@ -3350,52 +3396,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2137383741366604147"
-    }
-   ]
-  },
-  {
-   "id": "c23466",
-   "headline_nl": "Zus van Savannah Guthrie spreekt over intimidatie sinds verdwijning moeder Nancy",
-   "summary_nl": "De zus van tv-presentatrice Savannah Guthrie zegt dat zij al sinds de verdwijning van hun moeder Nancy Guthrie onophoudelijk wordt lastiggevallen. De familie zoekt nog steeds naar haar.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.2,
-   "verified_at": "2026-12-28T01:19:06.597498+00:00",
-   "posted_at": "2026-12-27T22:52:59+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2137320869357887972"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2137356200106754076"
-    }
-   ]
-  },
-  {
-   "id": "c23461",
-   "headline_nl": "Rechtbank schort intrekking licentie omroep ON! tijdelijk op",
-   "summary_nl": "De rechtbank heeft het besluit om de licentie van omroep ON! in te trekken tijdelijk opgeschort. De intrekking wordt daardoor voorlopig niet uitgevoerd.",
-   "rubriek": "Binnenland",
-   "score": 6.2,
-   "verified_at": "2026-12-27T22:45:25.265070+00:00",
-   "posted_at": "2026-12-27T22:36:58+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2137316962720158093"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137316840451739823"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137325171807506587"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137358150319624345"
     }
    ]
   }
