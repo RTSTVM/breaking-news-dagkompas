@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:54:08.329639+00:00",
+ "generated": "2026-12-29T17:59:23.917695+00:00",
  "articles": [
   {
    "id": "c24430",
@@ -178,6 +178,34 @@
    },
    "version": 2,
    "written_at": "2026-12-29T16:31:16.605622+00:00"
+  },
+  {
+   "id": "c24360",
+   "headline": "Astronauten vervangen pomp in koelsysteem ISS met succes",
+   "rubriek": "Tech",
+   "lead": "Twee astronauten hebben dinsdag tijdens een ruimtewandeling de kapotte koelpomp van het internationale ruimtestation ISS vervangen. Dat meldt NASA. Het was de derde ruimtewandeling voor deze reparatie.",
+   "body": "De Amerikaan Anil Menon en de Canadees Joshua Kutryk stapten rond 13.10 uur Nederlandse tijd naar buiten. Na ongeveer drie uur meldde de vluchtleiding in Houston dat al het werk aan de vervangende pompmodule klaar was. Zodra de ammoniaktank weer in het systeem is aangesloten, kan de pomp opnieuw worden gestart.\n\nDe pomp van een van de twee koelsystemen van het ISS viel op 21 december onverwachts uit. Die koelsystemen houden de temperatuur aan boord onder controle. Het ruimtestation bleef volgens NASA stabiel en operationeel, omdat de tweede koellus gewoon werkte.\n\nOm de koelvraag te verlagen, liet de grondcontrole niet-essentiële apparatuur uitschakelen. Daarbij gaven de teams voorrang aan levensondersteuning, cruciale elektrische systemen en wetenschappelijke apparatuur, onder meer vriezers waarin onderzoeksmonsters worden bewaard. NASA benadrukt dat het herstel van beide lussen nodig is voor voldoende reserve bij veilige operaties.\n\nDe eerste ruimtewandeling vond plaats op kerstavond en duurde 6 uur en 20 minuten. Menon en Kutryk konden de klus toen niet afmaken, omdat een klem vastzat die de connector van een koelleiding op zijn plek houdt. Op 27 december waren ze 6 uur en 9 minuten buiten. Toen koppelden ze de defecte pomp los, verwijderden die en schroefden de vervanging vast.\n\nTijdens de wandeling van dinsdag borgden de twee de kapotte pompmodule en maakten ze de laatste opruimtaken af. Voor Menon was het zijn achtste ruimtewandeling, voor Kutryk zijn vijfde. In totaal was het de 289e ruimtewandeling om het ISS te bouwen, te verbeteren of te repareren.\n\nOp dit moment zitten zeven astronauten aan boord van het ISS: drie Amerikanen, drie Russen en één Canadees. Het station draait op 370 tot 460 kilometer hoogte om de aarde. Mensen zijn er sinds november 2000 onafgebroken aanwezig. Rond 2030 moet het verouderde laboratorium uit zijn baan worden geduwd en in een van de oceanen neerstorten.",
+   "published_at": "2026-12-29T15:24:45+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2137932842680389811"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137970188796534953"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24360.jpg",
+    "credit": "Euronews",
+    "credit_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T17:59:23.904103+00:00"
   },
   {
    "id": "c24354",
@@ -17450,34 +17478,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T00:50:06.564372+00:00"
-  },
-  {
-   "id": "c20254",
-   "headline": "Neymar verlengt contract bij Santos met een jaar",
-   "rubriek": "Sport",
-   "lead": "Neymar heeft bij Santos een nieuw contract getekend voor één jaar. De Braziliaanse aanvaller blijft daarmee bij de club waar hij zijn loopbaan begon en speelt in de Copa Libertadores.",
-   "body": "De 34-jarige Neymar verlengt zijn verblijf in het Estádio Vila Belmiro met een seizoen. Santos wilde de topscorer aller tijden van Brazilië graag behouden, ondanks het blessureleed dat hem ook dit jaar parten speelde.\n\nDe club wijst op de cijfers van de spits. In 2026 kwam Neymar tot 33 wedstrijden. In 22 daarvan was hij rechtstreeks betrokken bij een doelpunt.\n\nSantos maakt ook duidelijk wat het met de verlenging wil bereiken. 'Op voor die vierde titel', laat de club weten. Daarmee verwijst Santos naar de drie prijzen die Neymar eerder met de ploeg won.\n\nIn 2010 pakte hij met Santos de Braziliaanse beker. In het seizoen 2010/11 volgde de Copa Libertadores, een jaar later gevolgd door de Recopa Sudamericana. Een jaar daarna vertrok Neymar voor bijna honderd miljoen euro naar Barcelona.",
-   "published_at": "2026-12-22T00:01:46+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2135163850353938511"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135276932258234418"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20254.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/neymar-gaat-jaar-langer-door-bij-santos",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T07:34:51.810412+00:00"
   }
  ]
 }

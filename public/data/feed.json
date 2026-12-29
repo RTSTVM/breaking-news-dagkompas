@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:52:19.603120+00:00",
+ "generated": "2026-12-29T17:57:34.819895+00:00",
  "news": [
   {
    "id": "c24430",
@@ -140,6 +140,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2137948548024988050"
+    }
+   ]
+  },
+  {
+   "id": "c24360",
+   "headline_nl": "Astronauten vervangen pomp in koelsysteem ISS met succes",
+   "summary_nl": "NASA meldt dat astronauten de defecte koelpomp in het internationale ruimtestation ISS succesvol hebben vervangen. Het koelsysteem was eerder uitgevallen en de spoedreparatie is hiermee afgerond.",
+   "rubriek": "Tech",
+   "score": 3.55,
+   "verified_at": "2026-12-29T17:57:34.819895+00:00",
+   "posted_at": "2026-12-29T15:24:45+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2137932842680389811"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137970188796534953"
     }
    ]
   },
@@ -3373,33 +3392,6 @@
     {
      "name": "MercoPress",
      "url": "https://x.com/mercopressnews/status/2137444185829523913"
-    }
-   ]
-  },
-  {
-   "id": "c23439",
-   "headline_nl": "Beau Greaves eerste vrouw ooit bij laatste 16 WK darts na zege op Drayton",
-   "summary_nl": "Beau Greaves heeft Jack Drayton met 4-2 verslagen en is daarmee de eerste vrouw die de laatste zestien van het WK darts bereikt. Ze speelt in de volgende ronde tegen Rob Cross.",
-   "rubriek": "Sport",
-   "score": 4.25,
-   "verified_at": "2026-12-27T22:09:12.700447+00:00",
-   "posted_at": "2026-12-27T21:07:43+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137294377579901042"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137296555237327346"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137297287697092826"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137298782572212548"
     }
    ]
   }
