@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:25:06.196974+00:00",
+ "generated": "2026-12-29T13:30:08.702228+00:00",
  "news": [
   {
    "id": "c24262",
@@ -40,6 +40,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137892823500263889"
+    }
+   ]
+  },
+  {
+   "id": "c24236",
+   "headline_nl": "Discountketen Poundstretcher in insolventie; duizenden banen in gevaar",
+   "summary_nl": "De Britse discountketen Poundstretcher is in het Verenigd Koninkrijk een insolventieprocedure gestart. Duizenden banen staan daardoor op het spel.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-29T13:30:08.702228+00:00",
+   "posted_at": "2026-12-29T12:03:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137882086715306442"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2137902972948410784"
     }
    ]
   },
@@ -951,6 +970,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2137647328043368486"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2137903510821753058"
     }
    ]
   },
@@ -3381,25 +3404,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2137215925958926358"
-    }
-   ]
-  },
-  {
-   "id": "c23302",
-   "headline_nl": "Finland bevestigt: object dat luchtruim schond was Russische Kh-101-kruisraket",
-   "summary_nl": "De Finse politie heeft bevestigd dat het object dat Finse gevechtsvliegtuigen op 23 december neerschoten een Russische Kh-101-kruisraket was. Eerder schatte ISW in dat de raket het Finse luchtruim waarschijnlijk niet per ongeluk schond.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-27T21:43:30.772780+00:00",
-   "posted_at": "2026-12-27T14:00:03+00:00",
-   "sources": [
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/thestudyofwar/status/2137186751533945273"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2137302043480011030"
     }
    ]
   }
