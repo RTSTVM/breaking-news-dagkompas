@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:32:14.521482+00:00",
+ "generated": "2026-12-29T22:37:22.958909+00:00",
  "articles": [
   {
    "id": "c24551",
@@ -32,6 +32,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T22:22:02.306513+00:00"
+  },
+  {
+   "id": "c24546",
+   "headline": "Gary Anderson licht mediaboycot op WK darts toe",
+   "rubriek": "Sport",
+   "lead": "Darter Gary Anderson heeft uitleg gegeven over zijn opvallende mediaboycot tijdens het WK darts. Dat meldden Nederlandse sportmedia op dinsdagavond.",
+   "body": "Anderson houdt zich op het WK op het gebied van media opvallend afzijdig. Die boycot viel op, en de Schot heeft nu zelf tekst en uitleg gegeven over zijn keuze.\n\nWat de reden van de boycot precies is, staat niet in de korte berichten waarin de uitleg werd aangekondigd.",
+   "published_at": "2026-12-29T21:47:07+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2138029070977819073"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138037800091992187"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8762621/pexels-photo-8762621.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Kevin  Malik",
+    "credit_url": "https://www.pexels.com/@kevin-malik",
+    "pexels_id": 8762621,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T22:37:22.941688+00:00"
   },
   {
    "id": "c24540",
@@ -17440,34 +17468,6 @@
    },
    "version": 2,
    "written_at": "2026-12-22T10:41:03.033520+00:00"
-  },
-  {
-   "id": "c20366",
-   "headline": "Bitcoin-ETF's verliezen 217 miljoen dollar, ether-fondsen trekken 26,6 miljoen aan",
-   "rubriek": "Economie",
-   "lead": "Amerikaanse spot-bitcoin-ETF's zagen op maandag 21 december per saldo 217 miljoen dollar het fonds verlaten. Spot-ether-ETF's trokken juist 26,6 miljoen dollar aan.",
-   "body": "De uitstroom bij de bitcoinfondsen kwam uit op 216,6 miljoen dollar. Bitcoin zelf stond rond het moment van de cijfers in de buurt van 45.500 dollar.\n\nOndanks de uitstroom was er één fonds met een instroom. Grayscale's Bitcoin Mini Trust (BTC) noteerde de grootste instroom van alle afzonderlijke fondsen: 8,68 miljoen dollar.\n\nBij ether was het beeld anders. De Amerikaanse spot-ether-ETF's haalden 26,62 miljoen dollar aan nieuw geld op. Het is de derde handelsdag op rij met een netto instroom voor deze fondsen. Ether stond rond 1.475 dollar.",
-   "published_at": "2026-12-22T05:45:20+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2135250315087696214"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135300956182941798"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/5980599/pexels-photo-5980599.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "kaboompics",
-    "credit_url": "https://www.pexels.com/@karola-g",
-    "pexels_id": 5980599,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T09:13:01.319623+00:00"
   }
  ]
 }
