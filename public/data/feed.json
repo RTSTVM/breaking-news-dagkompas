@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:38:23.667650+00:00",
+ "generated": "2026-12-29T14:43:39.704085+00:00",
  "news": [
   {
    "id": "c24262",
@@ -86,6 +86,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2137902972948410784"
+    }
+   ]
+  },
+  {
+   "id": "c24239",
+   "headline_nl": "Twee verdachten gijzeling Pompekliniek blijven veertien dagen langer vast",
+   "summary_nl": "De rechter heeft de voorlopige hechtenis van twee verdachten van de gijzeling in de Pompekliniek met veertien dagen verlengd. Het gaat om een zaak die veel aandacht heeft gekregen.",
+   "rubriek": "Binnenland",
+   "score": 4.15,
+   "verified_at": "2026-12-29T14:43:39.704085+00:00",
+   "posted_at": "2026-12-29T11:59:35+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137881213847150908"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2137921429584658729"
     }
    ]
   },
@@ -374,8 +393,8 @@
   },
   {
    "id": "c24134",
-   "headline_nl": "Storingen bij banken in Nederland en België; DNB adviseert contant geld in huis",
-   "summary_nl": "Meerdere banken in Nederland en België zijn offline uit vrees voor cyberaanvallen. De Nederlandsche Bank volgt de storingen nauwlettend en adviseert mensen om contant geld in huis te hebben.",
+   "headline_nl": "Storingen bij banken in Nederland en België; gemeenten kunnen leefgeld niet betalen",
+   "summary_nl": "Door de storingen bij banken in Nederland en België kunnen gemeenten geen leefgeld uitbetalen aan mensen in schuldhulp. DNB adviseert intussen contant geld in huis te hebben.",
    "rubriek": "Economie",
    "score": 7.45,
    "verified_at": "2026-12-29T08:24:13.108202+00:00",
@@ -3381,33 +3400,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137207445252452554"
-    }
-   ]
-  },
-  {
-   "id": "c23321",
-   "headline_nl": "Femke Kok wint 1000 meter op NK sprint na diskwalificatie; Daleman leidt",
-   "summary_nl": "Femke Kok herstelde zich na haar diskwalificatie op de 500 meter door de 1000 meter op het NK sprint te winnen. Angel Daleman staat op dit moment aan de leiding van het toernooi.",
-   "rubriek": "Sport",
-   "score": 6.25,
-   "verified_at": "2026-12-27T15:41:27.546841+00:00",
-   "posted_at": "2026-12-27T14:53:45+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137200266604589213"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137210279658147972"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137223504516763876"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2137232978074021967"
     }
    ]
   }
