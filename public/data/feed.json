@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-29T16:23:13.978470+00:00",
+ "generated": "2026-12-29T16:28:24.049733+00:00",
  "news": [
+  {
+   "id": "c24385",
+   "headline_nl": "Relatie Timothy en Michaël uit B&B Vol Liefde is gestrand",
+   "summary_nl": "Het koppel Timothy en Michaël uit B&B Vol Liefde is uit elkaar, meldt RTL Nieuws. De precieze reden is nog niet bekend.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2026-12-29T16:28:24.049733+00:00",
+   "posted_at": "2026-12-29T16:05:05+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2137942994980597870"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2137947964555358282"
+    }
+   ]
+  },
   {
    "id": "c24387",
    "headline_nl": "Vijf AI- en techtopmannen moeten op 9 februari getuigen voor Amerikaans Huis",
@@ -21,6 +40,29 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2137946258685739139"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2137948598101045359"
+    }
+   ]
+  },
+  {
+   "id": "c24371",
+   "headline_nl": "Poetin toont 'stevige solidariteit' met Cubaanse leider na Amerikaanse aanvallen",
+   "summary_nl": "De Russische president Vladimir Poetin heeft in gesprek met de Cubaanse leider Miguel Díaz-Canel zijn 'stevige solidariteit' uitgesproken. Het gesprek vond een dag plaats na Amerikaanse militaire aanvallen op het eiland.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-29T16:28:24.049733+00:00",
+   "posted_at": "2026-12-29T15:39:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137936446015025490"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2137948548024988050"
     }
    ]
   },
@@ -2535,8 +2577,8 @@
   },
   {
    "id": "c23564",
-   "headline_nl": "Tien vermisten nog onder puin van flat in Leverkusen; zoektocht loopt tegen de tijd",
-   "summary_nl": "In Leverkusen worden nog tien mensen vermist onder het puin van een ingestort flatgebouw. Hulpdiensten zoeken met spoed naar overlevenden.",
+   "headline_nl": "Tien vermisten nog onder puin Leverkusen; bewoner mogelijk betrokken bij explosie",
+   "summary_nl": "Onder het puin van het ingestorte flatgebouw in Leverkusen worden nog tien mensen vermist. Een bewoner van het gebouw was mogelijk betrokken bij een explosie, meldt NU.nl.",
    "rubriek": "Buitenland",
    "score": 6.05,
    "verified_at": "2026-12-28T07:06:42.874413+00:00",
@@ -3370,48 +3412,6 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/thr/status/2137281211861266886"
-    }
-   ]
-  },
-  {
-   "id": "c23375",
-   "headline_nl": "Jenning de Boo leidt in NK sprint; Joep Wennemars wint 1000 meter",
-   "summary_nl": "Jenning de Boo kwam op het NK sprint in een spannende titelstrijd terug en leidt het klassement. Joep Wennemars won de 1000 meter.",
-   "rubriek": "Sport",
-   "score": 5.25,
-   "verified_at": "2026-12-27T19:29:29.662124+00:00",
-   "posted_at": "2026-12-27T17:28:46+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137239279172550861"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2137268237700112483"
-    }
-   ]
-  },
-  {
-   "id": "c23374",
-   "headline_nl": "Van der Poel slaat wereldbekerveldrit in Namen over en traint stevig",
-   "summary_nl": "Mathieu van der Poel is niet aan de start verschenen van de wereldbekerveldrit in Namen. Hij werkte in plaats daarvan af met een stevige trainingsrit.",
-   "rubriek": "Sport",
-   "score": 3.2,
-   "verified_at": "2026-12-27T17:56:26.323385+00:00",
-   "posted_at": "2026-12-27T17:24:45+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/wielerflits/status/2137238265497321622"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137245031807238614"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137254861146108199"
     }
    ]
   }

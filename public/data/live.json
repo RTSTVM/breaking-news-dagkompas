@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-29T16:23:23.854192+00:00",
+ "generated": "2026-12-29T16:28:50.986761+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-29T14:11:55.133012+00:00",
-   "summary": "De Verenigde Staten hebben afgelopen nacht luchtaanvallen op Cuba uitgevoerd, waaronder op de haven van Havana, en de Amerikaanse luchtvaartautoriteit FAA heeft het verbod op Amerikaanse vluchten naar het Cubaanse luchtruim met 19 uur verlengd. Het Verenigd Koninkrijk kan de Amerikaanse militaire actie niet steunen, en drie grote landen in Amerika hebben gezamenlijk kritiek geuit. De VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen, terwijl de Cubaanse president Díaz-Canel de VS beschuldigt van de wil Cuba uit te roeien en experts Trumps stelling over een Cubaanse dronendreiging in twijfel trekken.",
-   "count": 19,
+   "updated": "2026-12-29T16:28:24.049733+00:00",
+   "summary": "De Verenigde Staten hebben Cuba afgelopen nacht aangevallen, waaronder de haven van Havana, en de Russische president Poetin heeft de Cubaanse leider Díaz-Canel zijn solidariteit uitgesproken. Het Verenigd Koninkrijk kan de Amerikaanse militaire acties niet steunen, en drie grote landen in Amerika hebben gezamenlijk kritiek geuit. De VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen, en Democraten kondigden aan op 3 januari een resolutie in te dienen om de militaire acties te stoppen.",
+   "count": 20,
    "updates": [
+    {
+     "cluster_id": "c24371",
+     "time": "2026-12-29T16:28:24.049733+00:00",
+     "headline": "Poetin toont 'stevige solidariteit' met Cubaanse leider na Amerikaanse aanvallen",
+     "text": "De Russische president Vladimir Poetin heeft in gesprek met de Cubaanse leider Miguel Díaz-Canel zijn 'stevige solidariteit' uitgesproken. Het gesprek vond een dag plaats na Amerikaanse militaire aanvallen op het eiland.",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://x.com/business/status/2137936446015025490"
+      },
+      {
+       "name": "NRC",
+       "url": "https://x.com/nrc/status/2137948548024988050"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c24150",
      "time": "2026-12-29T14:11:55.133012+00:00",
