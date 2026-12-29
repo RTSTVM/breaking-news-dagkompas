@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-29T17:47:19.468084+00:00",
+ "generated": "2026-12-29T17:52:34.607372+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-29T17:00:00.237633+00:00",
-   "summary": "Na Amerikaanse luchtaanvallen op Cuba, die president Trump had bevolen, veroordelen China en Rusland de aanvallen scherp in een noodvergadering van de VN-Veiligheidsraad. Het Verenigd Koninkrijk zegt de Amerikaanse militaire acties niet te kunnen steunen, en Poetin heeft zijn solidariteit met de Cubaanse leider Díaz-Canel uitgesproken. Díaz-Canel beschuldigt de Verenigde Staten ervan Cuba te willen uitroeien, en de Amerikaanse luchtvaartautoriteit FAA heeft de beperkingen op het Cubaanse luchtruim met 19 uur verlengd.",
-   "count": 21,
+   "updated": "2026-12-29T17:52:19.603120+00:00",
+   "summary": "President Trump gaf de opdracht tot een aanval op een marinewerf in Havana, na maanden oplopende spanningen, en in steden van New York tot Seoul zijn demonstranten de straat op gegaan. China en Rusland hebben de Amerikaanse aanvallen in de VN-Veiligheidsraad scherp veroordeeld, maar het is nog onduidelijk of de Raad tot een gezamenlijk standpunt komt. De Russische president Poetin heeft de Cubaanse leider Díaz-Canel zijn stevige solidariteit uitgesproken.",
+   "count": 22,
    "updates": [
+    {
+     "cluster_id": "c24378",
+     "time": "2026-12-29T17:52:19.603120+00:00",
+     "headline": "Wereldwijd protesten tegen Amerikaanse aanvallen op Cuba",
+     "text": "In steden van New York tot Seoul zijn demonstranten de straat op gegaan om de Amerikaanse aanvallen op Cuba te veroordelen. President Trump gaf de opdracht tot een aanval op een marinewerf in Havana na maanden oplopende spanningen.",
+     "sources": [
+      {
+       "name": "AFP News Agency",
+       "url": "https://x.com/afp/status/2137939917552427195"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://x.com/euronews/status/2137968273715233152"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c24354",
      "time": "2026-12-29T17:00:00.237633+00:00",
