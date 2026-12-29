@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T00:12:27.640288+00:00",
+ "generated": "2026-12-29T00:17:35.739990+00:00",
  "articles": [
   {
    "id": "c23975",
@@ -1102,6 +1102,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-28T14:53:57.110434+00:00"
+  },
+  {
+   "id": "c23728",
+   "headline": "IDF kondigt nieuwe benoemingen aan, waaronder eerste vrouwelijke chef Artillerie",
+   "rubriek": "Buitenland",
+   "lead": "Legerchef Eyal Zamir heeft een nieuwe reeks benoemingen in het Israëlische leger aangekondigd. Voor het eerst komt een vrouw aan het hoofd van het Artillerie-korps.",
+   "body": "Luitenant-generaal Eyal Zamir, chef-staf van het Israëlische leger, maakte een nieuwe lijst met topbenoemingen bekend. Het gaat om een herschikking van hoge commandoposten.\n\nDe belangrijkste verandering is de komst van de eerste vrouw ooit als chef van het Artillerie-korps. Ook krijgt de minister van Defensie een nieuwe militair secretaris.\n\nDaarnaast benoemt Zamir een nieuwe commandant voor de divisie op de Westelijke Jordaanoever. De lijst moet nog worden goedgekeurd.",
+   "published_at": "2026-12-28T13:30:39+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2137541743142719665"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2137703923397837227"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8310452/pexels-photo-8310452.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Михаил Крамор",
+    "credit_url": "https://www.pexels.com/@vantik93",
+    "pexels_id": 8310452,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T00:17:35.723238+00:00"
   },
   {
    "id": "c23715",
@@ -17462,38 +17490,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T15:42:54.913511+00:00"
-  },
-  {
-   "id": "c19860",
-   "headline": "Bitmine bezit 5 procent van alle ether na 76 weken aankopen",
-   "rubriek": "Economie",
-   "lead": "Bitmine bezit nu 5 procent van alle ether die bestaat. Het bedrijf kocht vorige week nog 6.548 ether bij en komt daarmee op 6.115.953 ETH, na 76 weken achter elkaar kopen.",
-   "body": "Bitmine Immersion Technologies heeft het doel bereikt waarmee het in juni 2025 begon. Het totale aanbod van ether bedraagt 122,3 miljoen munten. De ruim 6,1 miljoen ETH van Bitmine zijn daarvan 5 procent. De aankoop van vorige week was zo'n 9,9 miljoen dollar waard.\n\nVolgens topman Tom Lee, executive chairman van Bitmine, viel de drempel in de afgelopen week. Hij wijst erop dat het bedrijf er 17 maanden over deed sinds de start van de ethereumstrategie op 30 juni 2025. Bitmine kocht in al die tijd 76 weken achter elkaar ether. Volgens Lee heeft geen enkel beursgenoteerd bedrijf ter wereld zo consequent crypto gekocht. Een week eerder stond Bitmine op 4,99 procent van het aanbod. Lee had eerder gezegd bij 5 procent te stoppen.\n\nBij een koers van rond 1.485 dollar zijn de ethervoorraden ruim 9,1 miljard dollar waard. Rekent het bedrijf zelf met 1.518 dollar per ETH, de koers op 20 december, dan komt het totaal aan crypto, cash en andere beleggingen op 9,8 miljard dollar. Daarin zitten naast de ether ook 216 bitcoin, 211 miljoen dollar aan cash en verhandelbare effecten, een belang van 180 miljoen dollar in Beast Industries en een belang van 54 miljoen dollar in Eightco Holdings.\n\nBitmine heeft 5.227.037 ETH in staking gezet, goed voor 7,9 miljard dollar. Een deel loopt via MAVAN, het eigen stakingplatform van het bedrijf. Dat is volgens Bitmine inmiddels ook open voor institutionele beleggers. Staat alle ether in staking, dan verwacht Bitmine een opbrengst van 240 miljoen dollar op jaarbasis, uitgaand van een rendement van 2,59 procent over zeven dagen.\n\nOok kocht Bitmine vorige week 10.276 eigen preferente aandelen terug (BMNP, 9,5 procent). De gemiddelde prijs was 94,51 dollar per aandeel, samen 971.217 dollar.\n\nLee zegt dat Bitmine klaarstaat om initiatieven van Ethereum en de gemeenschap te steunen die de veiligheidsmarge ten opzichte van AI op peil houden. Bitmine is volgens hem daarom hoofdinvesteerder in onder meer Ethlabs en EthSystems.",
-   "published_at": "2026-12-21T13:39:09+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2135007287727342078"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2135007167652712591"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2135020005154578835"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19860.jpg",
-    "credit": "Wu Blockchain (Colin Wu)",
-    "credit_url": "https://www.prnewswire.com/in/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-116-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-8-billion-302972664.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T14:34:44.325975+00:00"
   }
  ]
 }
