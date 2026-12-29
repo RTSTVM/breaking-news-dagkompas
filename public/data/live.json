@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-29T22:02:01.935257+00:00",
+ "generated": "2026-12-29T22:07:22.129327+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-29T20:33:26.861464+00:00",
-   "summary": "President Trump gaf de opdracht tot een aanval op een marinewerf in Havana, waarna in steden wereldwijd is gedemonstreerd tegen het Amerikaanse optreden. Tijdens een spoedvergadering van de VN-Veiligheidsraad veroordeelden China en Rusland de Amerikaanse bombardementen, terwijl het Verenigd Koninkrijk de militaire acties niet kan steunen. Flightradar24 meldt dat er vandaag pas het tweede vertrek uit Havana was, terwijl er normaal dagelijks 20 tot 30 vliegtuigen vertrekken.",
-   "count": 24,
+   "updated": "2026-12-29T22:07:02.074733+00:00",
+   "summary": "De Amerikaanse luchtvaartautoriteit FAA heeft het luchtruimverbod boven Cuba opnieuw verruimd, met uitzondering van Guantánamo Bay en het omliggende luchtruim, voor 24 uur vanwege lopende militaire activiteiten. Volgens Bloomberg veroordeelden 31 landen in de VN de Amerikaanse aanval op Cuba, terwijl VN-ambassadeur Mike Waltz die aanval verdedigde en China en Rusland deze scherp veroordeelden. Flightradar24 meldt dat er vandaag pas het tweede vertrek uit Havana was, terwijl er normaal dagelijks 20 tot 30 vliegtuigen vertrekken.",
+   "count": 25,
    "updates": [
+    {
+     "cluster_id": "c24526",
+     "time": "2026-12-29T22:07:02.074733+00:00",
+     "headline": "FAA beperkt luchtruimverbod Cuba opnieuw; Guantánamo en omgeving 24 uur gemeden",
+     "text": "De Amerikaanse luchtvaartautoriteit FAA heeft het luchtruimverbod boven Cuba opnieuw verruimd, met uitzondering van Guantánamo Bay en het omliggende luchtruim. Die beperking geldt voor 24 uur vanwege lopende militaire activiteiten.",
+     "sources": [
+      {
+       "name": "Flightradar24",
+       "url": "https://x.com/flightradar24/status/2138015624588820509"
+      },
+      {
+       "name": "AirNav Radar",
+       "url": "https://x.com/airnavradar/status/2138033106389180873"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c24511",
      "time": "2026-12-29T20:33:26.861464+00:00",
