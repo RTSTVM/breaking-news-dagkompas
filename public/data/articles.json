@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:14:42.431302+00:00",
+ "generated": "2026-12-29T18:20:03.927492+00:00",
  "articles": [
   {
    "id": "c24430",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T17:43:30.364544+00:00"
+  },
+  {
+   "id": "c24404",
+   "headline": "Mensenrechtengroepen zien meer arrestaties op Cuba na Amerikaanse aanval",
+   "rubriek": "Buitenland",
+   "lead": "Mensenrechtenorganisaties zien op Cuba meer arrestaties en intimidatie sinds de Amerikaanse militaire aanval in Havana. Volgens ngo's zijn meerdere oppositiefiguren aangehouden.",
+   "body": "Sinds de Amerikaanse aanval in Havana nemen aanhoudingen en intimidatie toe in het hele land. Dat melden mensenrechtengroepen die de situatie op Cuba volgen.\n\nVolgens ngo's hield Cuba na de aanval verschillende oppositiefiguren aan. Namen of aantallen staan niet in de meldingen.\n\nDe arrestaties maken deel uit van de bredere crisis rond de Amerikaanse acties tegen Cuba.",
+   "published_at": "2026-12-29T16:42:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137952301377573001"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2137973969781150054"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/7296757/pexels-photo-7296757.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "kaboompics",
+    "credit_url": "https://www.pexels.com/@karola-g",
+    "pexels_id": 7296757,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T18:19:52.249337+00:00"
   },
   {
    "id": "c24397",
@@ -322,6 +350,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T15:44:29.597352+00:00"
+  },
+  {
+   "id": "c24337",
+   "headline": "Anthropic schakelt verborgen fraudetest in Claude uit na spyware-verwijten",
+   "rubriek": "Tech",
+   "lead": "Anthropic heeft een verborgen fraudetest in Claude uitgeschakeld nadat er beschuldigingen van spionagesoftware waren. De dataverzamelaar draaide bij minder dan 10 procent van de gebruikers.",
+   "body": "Het bedrijf haalde het mechanisme voor apparaatherkenning uit Claude Desktop en verwijdert alle data die tijdens de test is verzameld. Alleen als de wet bewaren verplicht, blijven gegevens staan. Dezelfde functie zat ook in de iOS- en Android-apps van Claude. Daar is de scanner eveneens uitgezet. Bij komende updates verdwijnt hij helemaal.\n\nVolgens Anthropic was de module onderdeel van een experiment tegen fraude, dat liep van 15 tot 27 december. Het ging om minder dan 10 procent van de gebruikers met een Free-, Pro-, Max- of Ultra-abonnement. Team, Enterprise, API, Claude for Government, installaties van derden en gebruikers van de Claude Code-terminal deden niet mee.\n\nDe scanner heet Umber Finch en zat versleuteld in Claude Desktop voor Windows en macOS. Een Chinese softwareontwikkelaar ontdekte hem. Anthropic zegt de module te hebben ingevoerd vanwege toenemend misbruik van accounts. Het gaat onder meer om het massaal aanmaken van nepaccounts en het doorverkopen daarvan aan geblokkeerde gebruikers of mensen in regio's waar Claude niet beschikbaar is.\n\nAnthropic geeft toe dat de code breder was dan de test nodig had. Het bedrijf zegt dat de software geen gesprekken, documenten of ingetypte tekst las en geen controle had over de computers van gebruikers. \"Hoewel het onze bedoeling was alleen beperkte gegevens te verzamelen om misbruik te voorkomen, was deze code breder dan de test vereiste en kon ze toegang geven tot data die wij niet hebben verzameld\", aldus het bedrijf.\n\nAnthropic-medewerker Addy Osmani bood excuses aan voor de uitgebreide dataverzameling. Hij erkende dat het fout was om hier niet openlijk over te communiceren en zoveel gegevens te verzamelen. Volgens hem tastte dat het vertrouwen van gebruikers in het bedrijf aan.\n\nIn oudere versies van de app staat de code nog, maar die is inactief. Gebruikers kunnen die code kwijtraken door Claude Code bij te werken naar versie 20.3155.2. Op macOS en Windows gebeurt dat automatisch. Linux-gebruikers die Claude Code met apt installeerden, moeten zelf een update uitvoeren.",
+   "published_at": "2026-12-29T14:43:26+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2137922446741176334"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2137974804682535180"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24337.jpg",
+    "credit": "BleepingComputer",
+    "credit_url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T18:20:03.913890+00:00"
   },
   {
    "id": "c24331",
@@ -17422,62 +17478,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T14:39:29.375214+00:00"
-  },
-  {
-   "id": "c20261",
-   "headline": "Australië waarschuwt voor golf van oplichting na datadiefstallen bij cyberaanvallen",
-   "rubriek": "Tech",
-   "lead": "Australië maakt zich op voor een golf van oplichting. Minister van Cyberveiligheid Tony Burke waarschuwt dat criminelen gestolen persoonsgegevens uit recente cyberaanvallen kunnen misbruiken.",
-   "body": "Volgens Burke krijgt Australië de komende maanden te maken met meer oplichting. Criminelen proberen daarbij gebruik te maken van de grote hoeveelheden gegevens en persoonlijke informatie die bij de huidige reeks cyberaanvallen zijn buitgemaakt.\n\nDe minister waarschuwt dat de gestolen data een volgende aanvalsgolf kunnen voeden. Met die gegevens kunnen oplichters hun pogingen gerichter en geloofwaardiger maken.",
-   "published_at": "2026-12-22T00:12:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135166444002296003"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2135197941975716220"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/41223938/pexels-photo-41223938.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Rafael Minguet Delgado",
-    "credit_url": "https://www.pexels.com/@thales13",
-    "pexels_id": 41223938,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T02:23:22.001730+00:00"
-  },
-  {
-   "id": "c20257",
-   "headline": "Britney Spears vraagt fans Justin Timberlake met rust te laten rond nieuwe documentaire",
-   "rubriek": "Cultuur en leven",
-   "lead": "Britney Spears vraagt haar volgers om Justin Timberlake met rust te laten. Aanleiding is de documentaireserie 'Timberlake', waarin ook hun relatie uitgebreid aan bod komt. Ze zegt spijt te hebben van haar memoires.",
-   "body": "Spears deed dat maandagavond in een lange Instagram-post. \"Ik wou dat mensen hem met rust lieten\", schreef ze. Ze noemde de serie \"baanbrekend en verdrietig op alle niveaus\" en vroeg haar volgers te stoppen met het afkraken van Timberlake.\n\nOver haar boek 'The Woman in Me' uit 2023 zei Spears dat ze het \"voor zakelijke doeleinden\" schreef, in een \"extreem kwetsbare, gevoelige periode\". Ze denkt dat ze zulke gevoelige onderwerpen beter niet met de wereld had kunnen delen. Over de abortus die ze in het boek beschreef, schreef ze dat ze zelf een keuze had kunnen maken. De media moeten Timberlake volgens haar dus niet in zulke beschamende situaties brengen. Ook schreef ze dat ze zielsveel van zijn familie en zijn moeder houdt. Pogingen van de media om hen tegen elkaar uit te spelen noemde ze \"nogal dom\" en \"niet grappig\".\n\nDe vierdelige serie van Apple TV startte op 11 december en verschijnt wekelijks in afleveringen. Regisseur Fisher Stevens volgde Timberlake drie jaar. Voor het eerst spreekt de zanger over veel onderdelen van zijn leven en carrière, onder meer over zijn relatie met Spears van 1999 tot 2002 en de ophef rond de Super Bowl-show met Janet Jackson. Jackson zegt in de serie dat Timberlake daarna \"zeer oneerlijk\" werd behandeld en dat hij daar nog steeds last van heeft.\n\nSpears werkte niet mee aan de serie, al komt ze er wel uitgebreid in ter sprake. Stevens zegt dat hij erover nadacht, maar haar er bewust niet in wilde betrekken. Hij wilde haar niet meer uitbuiten dan al gebeurd is en voelt veel medeleven met wat ze heeft meegemaakt. Haar verhaal zou de film volgens hem op een rare manier hebben overgenomen.\n\nIn haar boek schreef Spears dat Timberlake niet blij was met de zwangerschap en dat ze er volgens hem te jong voor waren. Timberlake reageert daar in de serie op. Veel van wat in het boek staat, is volgens hem niet zoals het gebeurde. Hij noemt die tijd \"extreem beangstigend\" en zegt dat ze er allebei erg emotioneel over waren. Over hun relatie zegt hij: \"We waren jong en verliefd.\"",
-   "published_at": "2026-12-22T00:05:22+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2135164757309297043"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135174470788583491"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20257.jpg",
-    "credit": "The Hollywood Reporter",
-    "credit_url": "https://www.hollywoodreporter.com/tv/tv-news/britney-spears-justin-timberlake-doc-response-1236781762/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T00:50:06.564372+00:00"
   }
  ]
 }
