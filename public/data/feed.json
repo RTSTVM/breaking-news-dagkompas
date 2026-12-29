@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:41:13.151020+00:00",
+ "generated": "2026-12-29T21:46:25.637710+00:00",
  "news": [
   {
    "id": "c24511",
@@ -1144,6 +1144,25 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2137965753546502455"
+    }
+   ]
+  },
+  {
+   "id": "c24177",
+   "headline_nl": "Noord-Korea stal recordbedrag van 6,95 miljard dollar aan crypto, zegt Seoul",
+   "summary_nl": "De Zuid-Koreaanse inlichtingendienst NIS becijfert de crypto-diefstallen door Noord-Koreaanse hackers op een record van 6,95 miljard dollar. De jaarlijkse dreigingsanalyse noemt onder meer de Binance-overval van oktober.",
+   "rubriek": "Tech",
+   "score": 4.5,
+   "verified_at": "2026-12-29T21:46:25.637710+00:00",
+   "posted_at": "2026-12-29T09:45:00+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137847341721809155"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138027966013555178"
     }
    ]
   },
@@ -3381,33 +3400,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2137498822586585250"
-    }
-   ]
-  },
-  {
-   "id": "c23501",
-   "headline_nl": "Singapore klaagt 7 bedrijven en 5 personen aan wegens smokkel van Nvidia-chips",
-   "summary_nl": "De Singaporese autoriteiten hebben zeven bedrijven en vijf personen aangeklaagd wegens het smokkelen van Nvidia-chips. Eerder was al een strafrechtelijke aanklacht tegen het bedrijf Megaspeed ingediend.",
-   "rubriek": "Tech",
-   "score": 5.3,
-   "verified_at": "2026-12-28T02:55:50.883943+00:00",
-   "posted_at": "2026-12-28T02:39:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137377767469559884"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2137380411495846111"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137385554589176271"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2137400024824701047"
     }
    ]
   }

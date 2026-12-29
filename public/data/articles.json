@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:45:29.794361+00:00",
+ "generated": "2026-12-29T21:50:43.180332+00:00",
  "articles": [
   {
    "id": "c24511",
@@ -1442,6 +1442,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T15:13:10.500135+00:00"
+  },
+  {
+   "id": "c24177",
+   "headline": "Noord-Korea stal recordbedrag van 6,95 miljard dollar aan crypto, zegt Seoul",
+   "rubriek": "Tech",
+   "lead": "Noord-Koreaanse hackers hebben dit jaar een recordbedrag van 6,95 miljard dollar aan cryptovaluta buitgemaakt. Dat becijfert de Zuid-Koreaanse inlichtingendienst NIS in zijn jaarlijkse analyse van cyberdreigingen.",
+   "body": "Het is volgens de dienst het hoogste bedrag dat Noord-Koreaanse hackers in één jaar aan crypto hebben gestolen. De cijfers staan in de jaarlijkse dreigingsanalyse van de National Intelligence Service (NIS), de inlichtingendienst van Zuid-Korea.\n\nIn die analyse komt ook de Binance-overval van oktober voor. Ook de Amerikaanse opsporingsdienst FBI bracht die overval eerder in verband met hackgroepen van het Noord-Koreaanse regime.",
+   "published_at": "2026-12-29T09:45:00+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137847341721809155"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138027966013555178"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24177.jpg",
+    "credit": "Decrypt",
+    "credit_url": "https://x.com/decryptmedia/status/2137847341721809155",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T21:50:43.166603+00:00"
   },
   {
    "id": "c24174",
@@ -17438,34 +17466,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T07:08:58.378668+00:00"
-  },
-  {
-   "id": "c20358",
-   "headline": "Europese autoverkopen stijgen tiende maand op rij in november",
-   "rubriek": "Economie",
-   "lead": "De autoverkopen in West-Europa zijn in november met 7,3 procent gestegen, de tiende stijging op rij. Toch staan Europese fabrikanten onder druk van Chinese concurrenten en de overstap naar elektrisch rijden.",
-   "body": "In november kwamen in West-Europa (de EU, de Efta-landen en het Verenigd Koninkrijk) 1.158.280 nieuwe auto's op de weg. Dat blijkt uit cijfers van Acea, de Europese brancheorganisatie van autofabrikanten. In de eerste elf maanden van het jaar steeg de markt met 6,1 procent tot 12.840.123 geregistreerde auto's.\n\nGroeiende verkopen betekenen niet dat het goed gaat met de Europese autobouwers. Registraties laten alleen zien hoeveel nieuwe auto's zijn gekocht, niet hoeveel winst bedrijven maken, hoe vol hun fabrieken zitten of hoe goed ze kunnen concurreren met nieuwe spelers. Een fabrikant kan dus meer verkopen en tegelijk marktaandeel verliezen.\n\nDat gebeurt bij Stellantis, de groep achter onder meer Fiat, Peugeot, Citroën, Opel, Jeep en Alfa Romeo. In november registreerde het concern 138.706 auto's in West-Europa, 0,1 procent minder dan een jaar eerder. Het marktaandeel zakte daardoor van 12,9 naar 12 procent. Over de eerste elf maanden verkocht Stellantis 1.817.083 auto's, 3,2 procent meer dan vorig jaar. Dat is minder dan de marktgroei van 6,1 procent, dus het aandeel daalde van 14,6 naar 14,2 procent.\n\nDe vraag naar elektrische auto's blijft groeien, al verschilt dat sterk per land en blijven hybride aandrijvingen populair. Fabrikanten moeten zwaar investeren in accu's, software en nieuwe productieplatforms. Tegelijk kunnen ze hun auto's met traditionele motoren niet van de ene op de andere dag laten vallen. Ze moeten elektrische auto's aanbieden die qua prijs, actieradius en prestaties concurrerend zijn, en daar genoeg aan overhouden.\n\nDaar komt de opmars van Chinese merken bij, zoals BYD en MG. Zij winnen terrein in Europa dankzij scherpe prijzen en groeiende technologische kracht, vooral bij accu's en geëlektrificeerde auto's. Ze dringen inmiddels ook door in het hybridesegment, waar Europese merken lang sterk stonden.",
-   "published_at": "2026-12-22T05:18:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135243449154572481"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2135290592800444506"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20358.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/12/22/europes-auto-market-grows-industry-in-competitiveness-crisis",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T08:31:38.379832+00:00"
   }
  ]
 }
