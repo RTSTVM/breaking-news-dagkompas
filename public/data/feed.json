@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-29T17:36:39.789270+00:00",
+ "generated": "2026-12-29T17:42:00.174562+00:00",
  "news": [
+  {
+   "id": "c24430",
+   "headline_nl": "FIA-baas Ben Sulayem pleit voor grens aan salarissen van Formule 1-coureurs",
+   "summary_nl": "FIA-president Mohammed Ben Sulayem wil een grens aan de salarissen in de Formule 1. Volgens hem verdienen sommige coureurs buitensporige bedragen.",
+   "rubriek": "Sport",
+   "score": 3.2,
+   "verified_at": "2026-12-29T17:42:00.174562+00:00",
+   "posted_at": "2026-12-29T17:20:55+00:00",
+   "sources": [
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2137962077033574805"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2137965641277542711"
+    }
+   ]
+  },
   {
    "id": "c24397",
    "headline_nl": "Russische aanvallen op Zaporizjzja intensiveren; frontlinie nadert de stad",
@@ -708,8 +727,8 @@
   },
   {
    "id": "c24181",
-   "headline_nl": "Claude Desktop controleerde toetsaanslagen en antivirus; Anthropic stopt 'experiment'",
-   "summary_nl": "Ontwikkelaars ontdekten dat de Claude Desktop-app toetsaanslagen en muisbewegingen kon tellen en controleerde of antivirussoftware draaide. Anthropic zegt het experiment te hebben stopgezet.",
+   "headline_nl": "Anthropic erkent dat spionagesoftware in Claude Desktop ook op smartphones zat",
+   "summary_nl": "Anthropic geeft toe dat de verborgen software in Claude Desktop ook op smartphones van gebruikers aanwezig was. Het bedrijf had eerder het gebruik als 'experiment' omschreven en stopt ermee.",
    "rubriek": "Tech",
    "score": 5.2,
    "verified_at": "2026-12-29T15:09:55.310158+00:00",
@@ -726,6 +745,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2137927197562183890"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137965753546502455"
     }
    ]
   },
@@ -3389,25 +3412,6 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2137277947375411563"
-    }
-   ]
-  },
-  {
-   "id": "c23399",
-   "headline_nl": "Amerikaanse Congresleden waarschuwen tegen militaire actie tegen Cuba",
-   "summary_nl": "Steeds meer Amerikaanse politici waarschuwen tegen een militaire aanval op Cuba. De zorgen groeien nu de VS hun militaire middelen in de regio uitbreiden.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-27T22:55:45.117146+00:00",
-   "posted_at": "2026-12-27T18:45:00+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137258461671158094"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2137319940919095512"
     }
    ]
   }
