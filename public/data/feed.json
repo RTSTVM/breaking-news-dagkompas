@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-29T04:32:17.633085+00:00",
+ "generated": "2026-12-29T04:37:21.933942+00:00",
  "news": [
+  {
+   "id": "c24005",
+   "headline_nl": "Vanke-aandelen op recordlaag na plan voor herstructurering schuld van 1,9 mld dollar",
+   "summary_nl": "Het Chinese vastgoedbedrijf China Vanke wil obligaties ter waarde van 13 miljard yuan (ongeveer 1,9 miljard dollar) herstructureren. De aandelen bereikten daarop een nieuw dieptepunt.",
+   "rubriek": "Economie",
+   "score": 5.3,
+   "verified_at": "2026-12-29T04:37:21.933942+00:00",
+   "posted_at": "2026-12-29T01:57:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137729581121442193"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2137768403112726800"
+    }
+   ]
+  },
   {
    "id": "c23976",
    "headline_nl": "Drie grote landen in Amerika keren zich gezamenlijk tegen Amerikaans optreden tegen Cuba",
@@ -337,8 +356,8 @@
   },
   {
    "id": "c23866",
-   "headline_nl": "Amerikaanse Congresleden reageren verontwaardigd op Trumps aanvallen op Cuba",
-   "summary_nl": "Meerdere Amerikaanse wetgevers uiten verontwaardiging over de Cubaanse aanvallen van president Trump. De kritiek richt zich op het ontbreken van overleg en de gevolgen van de acties.",
+   "headline_nl": "Democraten willen resolutie om militaire vijandelijkheden tegen Cuba te stoppen",
+   "summary_nl": "Congresleden reageren verontwaardigd op de Amerikaanse aanvallen op Cuba. Hakeem Jeffries, die naar verwachting Speaker wordt, kondigt aan dat de Democraten op 3 januari een resolutie indienen om alle militaire acties te stoppen.",
    "rubriek": "Buitenland",
    "score": 7.15,
    "verified_at": "2026-12-28T20:08:51.267656+00:00",
@@ -3425,29 +3444,6 @@
     {
      "name": "TechCrunch",
      "url": "https://x.com/techcrunch/status/2137233320157020436"
-    }
-   ]
-  },
-  {
-   "id": "c23098",
-   "headline_nl": "Moord op regisseur Pier Paolo Pasolini wordt 51 jaar later opnieuw onderzocht",
-   "summary_nl": "The Hollywood Reporter meldt dat de gewelddadige dood van de Italiaanse filmmaker Pasolini opnieuw wordt onderzocht. De zaak dateert uit 1975.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.15,
-   "verified_at": "2026-12-27T12:09:23.462865+00:00",
-   "posted_at": "2026-12-27T01:00:07+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2136990477056639257"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/politicoeurope/status/2137156556299145663"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2137232089426633061"
     }
    ]
   }

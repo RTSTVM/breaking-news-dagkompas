@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-29T04:36:46.095826+00:00",
+ "generated": "2026-12-29T04:41:57.884320+00:00",
  "articles": [
+  {
+   "id": "c24005",
+   "headline": "Vanke-aandelen op recordlaag na plan voor herstructurering schuld van 1,9 mld dollar",
+   "rubriek": "Economie",
+   "lead": "De aandelen van het Chinese vastgoedbedrijf China Vanke zijn op een recordlaag beland. Het bedrijf wil obligaties ter waarde van 13 miljard yuan (circa 1,9 miljard dollar) herstructureren.",
+   "body": "China Vanke maakte dinsdag bekend dat het een ingrijpende herstructurering overweegt van 13 binnenlandse obligaties. Samen zijn die goed voor 13 miljard yuan. Beleggers reageerden direct: het aandeel zakte naar het laagste niveau ooit.\n\nHet bedrijf krijgt zijn nieuwste plan om de schuld uit te stellen moeilijk goedgekeurd door schuldeisers. Vanke wil daarom de obligaties herstructureren. Het vastgoedbedrijf, dat steun heeft van de staat, vraagt obligatiehouders om akkoord te gaan.\n\nDe druk op de liquiditeit van de ontwikkelaar loopt op. Het aandeel van China Vanke is dit jaar al met meer dan 53 procent gedaald, terwijl het bedrijf worstelt met zijn schuldherstructurering.",
+   "published_at": "2026-12-29T01:57:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2137729581121442193"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2137768403112726800"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24005.jpg",
+    "credit": "Nikkei Asia",
+    "credit_url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T04:41:57.869964+00:00"
+  },
   {
    "id": "c23976",
    "headline": "Drie grote landen in Amerika keren zich gezamenlijk tegen Amerikaans optreden tegen Cuba",
@@ -17462,34 +17490,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-21T15:26:50.860146+00:00"
-  },
-  {
-   "id": "c19870",
-   "headline": "OpenAI laat bedrijven en onderzoekers onuitgebrachte AI-modellen gebruiken in nieuw programma",
-   "rubriek": "Tech",
-   "lead": "OpenAI heeft een nieuw programma gelanceerd waarmee geselecteerde bedrijven en onderzoekers toegang krijgen tot geavanceerde AI-modellen die niet breed beschikbaar zijn. Het programma heet Voyager.",
-   "body": "Voyager moet organisaties helpen bij het oplossen van hardnekkige problemen, zegt OpenAI. Het bedrijf wil samen met partners geleidelijk nieuwe mogelijkheden introduceren, beveiligingsmaatregelen aanscherpen en risico's en prestaties beoordelen. Partners krijgen toegang voor specifieke toepassingen, afhankelijk van het probleem dat ze willen oplossen. Wat het bedrijf daarvan leert, bepaalt volgens OpenAI hoe het de toegang later uitbreidt.\n\nIn het programma komt een nieuw model beschikbaar: GPT-Ada. Intern is dat model volgens OpenAI al 'transformatief' gebleken. Het bedrijf noemt vooruitgang bij chipontwerp, robotica, software engineering en het ontwerpen van animaties en games. Bij robotica helpt het model robots leren van feedback en omgaan met objecten en taken die ze nog nooit zijn tegengekomen. Dat probleem houdt het vakgebied al jaren bezig.\n\nOpenAI zegt dat GPT-Ada uitgebreid is getest op veiligheid, ook door externe partijen, en ingebouwde beveiligingen heeft. De geavanceerde mogelijkheden vragen volgens het bedrijf om 'bijzondere zorg'. Daarom beperkt OpenAI de uitrol. Verbeteringen in chipontwerp en kerneloptimalisatie kunnen de ontwikkeling van toekomstige AI-systemen sterk versnellen, schrijft het bedrijf. Vooruitgang in robotica en fysieke techniek vraagt om steeds hogere eisen aan veiligheid en betrouwbaarheid.\n\nAMD, Epic Games, Shopify, Higgsfield AI en Diode Computers testten GPT-Ada al vóór de lancering van Voyager. Deelnemers krijgen later ook toegang tot nieuwe modellen en functies. OpenAI wil 'een deel' van die mogelijkheden naar zijn publiek beschikbare producten brengen.\n\nOpenAI strijdt met concurrent Anthropic om zakelijke klanten. De lancering valt samen met kritiek op Anthropic, dat vrijdag nieuwe beveiligingsmaatregelen aankondigde. Mede-oprichter Sam McCandlish zei dat het bedrijf zijn volgende Opus-model blokkeert voor onderzoek naar pretraining, de eerste fase van het bouwen van AI-modellen. Zo wil Anthropic onveilige of oncontroleerbare doorbraken voorkomen.\n\nElon Musk en Hugging Face-topman Clément Delangue noemen de beperkingen schadelijk. Delangue schreef op X dat het besluit de wereld onveiliger maakt, omdat extreme macht en capaciteiten bij steeds minder partijen komen te liggen. Volgens hem treft het legitiem onderzoek en bedrijven, terwijl kwaadwillenden de beveiligingen gemakkelijk omzeilen.",
-   "published_at": "2026-12-21T13:48:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135009407318610340"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135010369391231162"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c19870.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html?taid=6b292ef905846800012f630a&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-21T14:03:18.216113+00:00"
   }
  ]
 }
