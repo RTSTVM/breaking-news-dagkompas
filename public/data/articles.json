@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:25:06.978188+00:00",
+ "generated": "2026-12-29T21:30:15.888999+00:00",
  "articles": [
   {
    "id": "c24511",
@@ -494,6 +494,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T17:59:23.904103+00:00"
+  },
+  {
+   "id": "c24362",
+   "headline": "Liverpool kampt met ziektegolf en blessures; Van Dijk en Gravenberch onzeker",
+   "rubriek": "Sport",
+   "lead": "Liverpool kampt met een ziektegolf en meerdere blessures. Ook Ryan Gravenberch en Virgil van Dijk vallen daardoor onder de categorie onzeker.",
+   "body": "De selectie van Liverpool wordt geplaagd door ziekte en geblesseerde spelers. Onder hen zijn de Oranje-internationals Ryan Gravenberch en Virgil van Dijk.\n\nWanneer beide spelers terugkeren, is nog altijd niet duidelijk.\n\nDe situatie in de selectie is zo onzeker dat de uitspraak 'Het is onmogelijk om te zeggen wie er kan spelen' valt.",
+   "published_at": "2026-12-29T15:24:11+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2137932700413579621"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138022353825079541"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/35781790/pexels-photo-35781790.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "hayati ilker ergün",
+    "credit_url": "https://www.pexels.com/@hayatiilker",
+    "pexels_id": 35781790,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-29T21:30:15.872983+00:00"
   },
   {
    "id": "c24354",
@@ -17438,34 +17466,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T08:31:38.379832+00:00"
-  },
-  {
-   "id": "c20342",
-   "headline": "VS-Huis stemt zonder tegenstemmen in met anti-ASML-wet over chipmachine-export",
-   "rubriek": "Tech",
-   "lead": "Het Amerikaanse Huis van Afgevaardigden heeft met 331 stemmen voor en geen enkele tegen een wet aangenomen die de export van geavanceerde chips en chipmachines aan banden legt. Ook ASML valt eronder.",
-   "body": "De Export Controls Modernization Act of 2026 moet de export van geavanceerde halfgeleiders en chipproductieapparatuur naar zorgwekkende landen beperken. Aanleiding is de groeiende zorg in beide Amerikaanse partijen dat AI-chips via omwegen in China terechtkomen. De Senaat stemde zondag unaniem in, het Huis volgde maandag.\n\nDe wet wordt van kracht als president Donald Trump hem tekent. Door de grote meerderheid kan het Congres een eventueel veto ook terzijde schuiven.\n\nVolgens Kyodo News raakt de wet Japanse bedrijven als Tokyo Electron en het Nederlandse ASML, wiens machines onmisestbaar zijn voor de productie van chips. Een onderdeel van het pakket, de MATCH Act, verplicht bondgenoten om exportregels in te voeren die aansluiten bij de Amerikaanse. Zijn die maatregelen onvoldoende, dan kunnen de Amerikaanse exportregels ook voor die landen gaan gelden.\n\nDe MATCH Act verbiedt in principe de export van zogeheten chokepoint-apparatuur naar zorgwekkende landen. Dat is apparatuur die deze landen zelf niet in voldoende volumes en met vergelijkbare prestaties kunnen maken. Ook het onderhoud van zulke machines in die landen vergt straks een vergunning.\n\nDe wet verbiedt verder de export van geavanceerde chips naar die landen. Voor andere chipproducten komt een vergunningplicht en het Congres krijgt meer toezicht. Bedrijven moeten bovendien locatieverificatie en andere beveiligingsmaatregelen bouwen, zodat chips niet illegaal kunnen worden doorgesluisd.\n\nEuropees Raadsvoorzitter Antonio Costa riep in een verklaring op tot verzet. De Europese Unie blijft zich volgens hem keren tegen elke toepassing van de wet die de EU en haar lidstaten schaadt. China is eveneens tegen. Het ministerie van Handel dreigde eerder deze maand volgens Chinese media met tegenmaatregelen als chipexporten worden beperkt.",
-   "published_at": "2026-12-22T04:22:34+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2135229486916583598"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2135256163763597510"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20342.jpg",
-    "credit": "Kyodo News",
-    "credit_url": "https://english.kyodonews.net/articles/-/95271",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T06:17:50.736187+00:00"
   }
  ]
 }

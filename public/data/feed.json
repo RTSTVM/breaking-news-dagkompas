@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:20:37.495632+00:00",
+ "generated": "2026-12-29T21:25:45.662829+00:00",
  "news": [
   {
    "id": "c24511",
@@ -397,6 +397,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2137989315766464657"
+    }
+   ]
+  },
+  {
+   "id": "c24362",
+   "headline_nl": "Liverpool kampt met ziektegolf en blessures; Van Dijk en Gravenberch onzeker",
+   "summary_nl": "Liverpool heeft te maken met een ziektegolf en meerdere blessures, waaronder Ryan Gravenberch en Virgil van Dijk. Het is nog onduidelijk wanneer de Oranje-internationals weer terugkeren.",
+   "rubriek": "Sport",
+   "score": 4.15,
+   "verified_at": "2026-12-29T21:25:45.662829+00:00",
+   "posted_at": "2026-12-29T15:24:11+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2137932700413579621"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138022353825079541"
     }
    ]
   },
@@ -3389,29 +3408,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2137400024824701047"
-    }
-   ]
-  },
-  {
-   "id": "c23500",
-   "headline_nl": "Trump noemt Federal Reserve 'gevaarlijkste vijand' van de VS en wil lagere rente",
-   "summary_nl": "Trump heeft de Federal Reserve bestempeld als de 'gevaarlijkste vijand' van de Verenigde Staten en pleit voor lagere rentetarieven. De uitspraak werd gemeld door CNBC.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-28T10:12:33.938074+00:00",
-   "posted_at": "2026-12-28T02:33:39+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2137376402924019890"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2137398149165556066"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2137491670593863993"
     }
    ]
   }
