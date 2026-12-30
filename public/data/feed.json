@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-30T10:49:47.876676+00:00",
+ "generated": "2026-12-30T10:54:58.307560+00:00",
  "news": [
+  {
+   "id": "c24803",
+   "headline_nl": "Russië beschiet stroom- en watervoorziening Oekraïne vlak voor tweedaags staakt-het-vuren",
+   "summary_nl": "Russische aanvallen troffen de elektriciteits- en watervoorziening in Oekraïne, enkele uren voordat een tweedaags staakt-het-vuren ingaat. De Financial Times meldt dit als eerste bericht over de aanvallen.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-30T10:54:58.307560+00:00",
+   "posted_at": "2026-12-30T10:02:58+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138214253857218776"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138225600493998358"
+    }
+   ]
+  },
   {
    "id": "c24796",
    "headline_nl": "Spandoek tegen Kevin De Bruyne bij Napoli, PSV-target krijgt vernietigende boodschap",
@@ -315,6 +334,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2138179531395719338"
+    }
+   ]
+  },
+  {
+   "id": "c24606",
+   "headline_nl": "Japanse gemeente Miyazaki roept ophef uit over plan voor dagelijkse monitoring van buitenlanders",
+   "summary_nl": "In Miyazaki, Japan, is veel commotie ontstaan over een plan om buitenlanders dagelijks te monitoren. Het plan leidt tot discussie over privacy en behandeling van vreemdelingen.",
+   "rubriek": "Buitenland",
+   "score": 3.6,
+   "verified_at": "2026-12-30T10:54:58.307560+00:00",
+   "posted_at": "2026-12-30T02:13:06+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138096008055975954"
+    },
+    {
+     "name": "Kyodo News",
+     "url": "https://x.com/kyodo_english/status/2138226023867224328"
     }
    ]
   },
@@ -3358,44 +3396,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2137576039098294340"
-    }
-   ]
-  },
-  {
-   "id": "c23736",
-   "headline_nl": "Remco Evenepoel verkent kasseien van Parijs-Roubaix",
-   "summary_nl": "Remco Evenepoel heeft de kasseistroken van Parijs-Roubaix verkend, ook al zegt hij er niet echt aan te starten. Het beeld komt van Sporza.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-28T14:52:59.184497+00:00",
-   "posted_at": "2026-12-28T13:38:22+00:00",
-   "sources": [
-    {
-     "name": "Sporza",
-     "url": "https://x.com/sporza/status/2137543685462225156"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/wielerflits/status/2137561420757709090"
-    }
-   ]
-  },
-  {
-   "id": "c23728",
-   "headline_nl": "IDF kondigt nieuwe benoemingen aan, waaronder eerste vrouwelijke chef Artillerie",
-   "summary_nl": "Commandant Eyal Zamir heeft een nieuwe ronde van benoemingen in het Israëlische leger aangekondigd. Die omvat de eerste vrouw ooit aan het hoofd van het Artillerie-korps, een nieuwe militair secretaris van de defensieminister en een commandant voor de divisie op de Westelijke Jordaanoever.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-29T00:16:43.086004+00:00",
-   "posted_at": "2026-12-28T13:30:39+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2137541743142719665"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2137703923397837227"
     }
    ]
   }
