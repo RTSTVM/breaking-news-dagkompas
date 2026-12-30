@@ -79,6 +79,34 @@
      "posted_at": "2026-12-30T14:08:02+00:00"
     }
    ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c24864",
+   "headline_nl": "Iran beschuldigt Israël van aanslag op chemiewapenexpert bij Teheran",
+   "summary_nl": "Iraanse media, met Tasnim als bron, leggen de schuld van de autobomaanslag van 20 december bij het 'Zionistische regime'. Het is de eerste keer dat Iran Israël openlijk verantwoordelijk houdt voor deze moord op Reza Shahrabi Farahani.",
+   "rubriek": "Buitenland",
+   "score": 5.6,
+   "chosen_at": "2026-12-30T14:24:11.571262+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2138242718077776266",
+     "posted_at": "2026-12-30T11:56:05+00:00"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2138245342856700370",
+     "posted_at": "2026-12-30T12:06:31+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138277701047775672",
+     "posted_at": "2026-12-30T14:15:05+00:00"
+    }
+   ]
   }
  ]
 }
