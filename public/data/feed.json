@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T19:12:54.118180+00:00",
+ "generated": "2026-12-30T19:18:03.082243+00:00",
  "news": [
   {
    "id": "c25118",
@@ -59,6 +59,25 @@
     {
      "name": "The Hollywood Reporter",
      "url": "https://x.com/thr/status/2138341025630576894"
+    }
+   ]
+  },
+  {
+   "id": "c25107",
+   "headline_nl": "Haaland spot met amateurvoetballer die zijn sportieve kerstvoornemens deelde",
+   "summary_nl": "Erling Haaland reageerde met een grap op een Nederlandse amateurvoetballer die zijn sportieve voornemens na Kerstmis deelde. Het bericht ging viral op sociale media.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2026-12-30T19:18:03.082243+00:00",
+   "posted_at": "2026-12-30T18:06:54+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138336039253008865"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2138352285512003690"
     }
    ]
   },
@@ -1111,6 +1130,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138277145415676243"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138352912673747249"
     }
    ]
   },
@@ -3345,25 +3368,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2137897125107347558"
-    }
-   ]
-  },
-  {
-   "id": "c24102",
-   "headline_nl": "Trump claimt controle over Hormuz; ook Qatarese LNG-tanker aangevallen",
-   "summary_nl": "Trump zegt dat de VS 'totale controle' hebben over de Straat van Hormuz, waar Iran volgens hem in zijn 'laatste fase' zit. Volgens Bloomberg-verslaggever Stapczynski is het minstens de zesde LNG-tanker die deze maand in het gebied wordt aangevallen.",
-   "rubriek": "Buitenland",
-   "score": 7.75,
-   "verified_at": "2026-12-29T07:06:42.785030+00:00",
-   "posted_at": "2026-12-29T06:58:11+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2137805849703657870"
-    },
-    {
-     "name": "Stephen Stapczynski",
-     "url": "https://x.com/sstapczynski/status/2137805362392863046"
     }
    ]
   }
