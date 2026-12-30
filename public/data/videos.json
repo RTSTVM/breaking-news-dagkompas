@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-30T11:05:21.780364+00:00",
+ "generated": "2026-12-30T12:50:32.604094+00:00",
  "videos": [
+  {
+   "date": "2026-12-30",
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c24623",
+   "headline_nl": "Mijnwerkers bevrijd na Russische aanval op Kryvyi Rih",
+   "rubriek": "Buitenland",
+   "score": 7.05,
+   "duration_s": 31,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/item_2_125027.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/item_2_125027.jpg",
+   "produced_at": "2026-12-30T12:50:32.604039+00:00"
+  },
   {
    "date": "2026-12-30",
    "position": 1,
@@ -717,18 +730,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_4_132133.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_4_132133.jpg",
    "produced_at": "2026-12-16T13:21:41.019119+00:00"
-  },
-  {
-   "date": "2026-12-16",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c16519",
-   "headline_nl": "GGD's door het hele land schrappen soa-testafspraken na mogelijk datalek",
-   "rubriek": "Binnenland",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_3_115418.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_3_115418.jpg",
-   "produced_at": "2026-12-16T11:54:23.670327+00:00"
   }
  ],
  "show": {
