@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-30T03:08:09.433111+00:00",
+ "generated": "2026-12-30T03:13:20.244234+00:00",
  "articles": [
+  {
+   "id": "c24593",
+   "headline": "Pentagon: China verbetert vermogen tot gecombineerde invasie van Taiwan",
+   "rubriek": "Buitenland",
+   "lead": "China is het afgelopen jaar beter geworden in gecombineerde operaties te land, ter zee en in de lucht. Die zijn nodig voor een invasie van Taiwan, staat in het jaarlijkse Pentagon-rapport over de Chinese krijgsmacht.",
+   "body": "Het Chinese leger liet vorig jaar meer kunde zien bij operaties waarin lucht-, zee- en landmacht samenwerken. Het gaat om precies het type operaties dat nodig is voor een invasie over de Straat van Taiwan. Dat concludeert het Amerikaanse ministerie van Defensie in zijn jaarlijkse beoordeling van de Chinese strijdkrachten.\n\nHet Pentagon waarschuwt ook voor het risico op crises. In het China Military Power Report 2026 staat dat de groeiende militaire capaciteiten en operationele activiteit van China de kans vergroten op crises waarbij de Verenigde Staten en regionale bondgenoten en partners betrokken raken.\n\nTegelijk benadrukt het rapport dat Washington geen confrontatie zoekt. Het doel van de VS is volgens het document 'niet conflict, maar een duurzame vrede, gesteund door kracht, voorzichtigheid en een gunstige machtsbalans'.\n\nHet rapport verscheen dinsdag.",
+   "published_at": "2026-12-30T01:27:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138084419789279347"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138088949180432808"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138108759713181828"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/35372365/pexels-photo-35372365.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Alexander Popadin",
+    "credit_url": "https://www.pexels.com/@irrabagon",
+    "pexels_id": 35372365,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-30T03:13:20.227523+00:00"
+  },
   {
    "id": "c24584",
    "headline": "Kim Jong-un keurt Amerikaanse aanval op Cuba af, maar voelt 'goede gevoelens' voor Trump",
@@ -17432,34 +17464,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T19:24:34.047936+00:00"
-  },
-  {
-   "id": "c20419",
-   "headline": "SAP neemt AI-planningsbedrijf Pigment over om achterstand in AI in te lopen",
-   "rubriek": "Tech",
-   "lead": "SAP voert exclusieve gesprekken om het Franse planningsbedrijf Pigment over te nemen. Het Duitse softwarebedrijf wil met de deal een grotere rol spelen in kunstmatige intelligentie.",
-   "body": "Pigment maakt software voor bedrijfsplanning. Financiële teams krijgen een AI-agent die snel antwoorden en dashboards levert om bedrijfsdata te analyseren. De software koppelt aan de boekhoud-, verkoop- en hr-systemen van klanten. Ook populaire chatbots zoals Claude van Anthropic en ChatGPT van OpenAI kunnen de informatie opvragen.\n\nDe voorwaarden zijn in de verklaring van dinsdag niet genoemd. Volgens een anonieme ingewijde die niet openlijk over de zaak mocht praten, bedraagt de koopprijs 3 miljard dollar. Dat zou de duurste overname van SAP zijn sinds de aankoop van Qualtrics voor 8 miljard dollar in 2019. SAP en Pigment wilden niet reageren.\n\nSAP heeft tientallen miljarden dollars uitgegeven aan de opbouw van zijn cloudaanbod. Het aandeel daalde dit jaar ongeveer 9 procent, na een daling van 12 procent in 2025. Dat past in een bredere uitverkoop van traditionele softwarebedrijven. Beleggers vrezen dat AI veel van hun waarde overneemt.\n\nPigment haalde in oktober 250 miljoen dollar op, tegen een waardering van 2,3 miljard dollar. Nvidia zegde toe te investeren. Het bedrijf zei toen meer dan 100 miljoen dollar aan jaarlijkse omzet te draaien. Klanten zijn onder meer Anthropic, Uber en Unilever.\n\nÉléonore Crespo en Romain Niccoli richtten het Parijse bedrijf in 2019 op. Ze leiden het samen als co-CEO en blijven dat na de overname doen. SAP wil zijn eigen planningsproducten integreren met die van Pigment.\n\nSAP-topman Christian Klein zei in oktober tegen analisten dat de 400 miljoen gebruikers van het bedrijf de assistent Joule Work kunnen gebruiken. Hoeveel van hen dat echt doen, zei hij niet. SAP kondigde Joule in 2023 aan. Na de eerste versie erkende het management dat de software beter moest. Analisten van JPMorgan Chase schreven vorige maand dat SAP steeds positiever is over de nieuwste versie en dat hun checks bij klanten en partners wijzen op een verbeterd AI-product. Ze verhoogden toen hun advies voor het aandeel naar het equivalent van kopen.\n\nDe overname moet in de eerste helft van 2027 rondkomen.",
-   "published_at": "2026-12-22T07:42:23+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2135279770388599127"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135306897699844308"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20419.jpg",
-    "credit": "CNBC",
-    "credit_url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html?taid=6b2a29dfbf10a80001e93b6f&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T09:39:26.172398+00:00"
   }
  ]
 }

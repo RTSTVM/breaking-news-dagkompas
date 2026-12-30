@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-30T03:04:52.489534+00:00",
+ "generated": "2026-12-30T03:10:02.425042+00:00",
  "news": [
+  {
+   "id": "c24593",
+   "headline_nl": "Pentagon: China verbetert vermogen tot gecombineerde invasie van Taiwan",
+   "summary_nl": "Het jaarlijkse Pentagon-rapport over de Chinese krijgsmacht stelt dat China in het afgelopen jaar beter is geworden in gecombineerde lucht-, zee- en landoperaties. Die capaciteiten zijn nodig voor een mogelijke invasie over de Straat van Taiwan.",
+   "rubriek": "Buitenland",
+   "score": 4.9,
+   "verified_at": "2026-12-30T03:10:02.425042+00:00",
+   "posted_at": "2026-12-30T01:27:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138084419789279347"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138088949180432808"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138108759713181828"
+    }
+   ]
+  },
   {
    "id": "c24584",
    "headline_nl": "Kim Jong-un keurt Amerikaanse aanval op Cuba af, maar voelt 'goede gevoelens' voor Trump",
@@ -3357,33 +3380,6 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2137449695027122673"
-    }
-   ]
-  },
-  {
-   "id": "c23582",
-   "headline_nl": "Angel Daleman (19) voor het eerst Nederlands kampioen sprint",
-   "summary_nl": "Angel Daleman heeft het NK sprint gewonnen en is voor het eerst Nederlands kampioen sprint. Hij is daarmee de jongste sprintkampioen ooit.",
-   "rubriek": "Sport",
-   "score": 4.85,
-   "verified_at": "2026-12-28T15:08:41.930625+00:00",
-   "posted_at": "2026-12-28T07:23:30+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137449345221804386"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137565775221109005"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137577185409929450"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137590737176846374"
     }
    ]
   }
