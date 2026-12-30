@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T16:03:36.031742+00:00",
+ "generated": "2026-12-30T16:08:49.309275+00:00",
  "news": [
   {
    "id": "c25016",
@@ -17,6 +17,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2138300974997664092"
+    }
+   ]
+  },
+  {
+   "id": "c25013",
+   "headline_nl": "Cyberproblemen bij banken houden aan; Ayvens-klanten kunnen weer geld overmaken",
+   "summary_nl": "De cyberproblemen bij banken houden aan, meldt NU.nl. Klanten van Ayvens kunnen inmiddels weer geld overmaken.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-30T16:08:49.309275+00:00",
+   "posted_at": "2026-12-30T15:39:05+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138298839606214997"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138304885296644190"
     }
    ]
   },
@@ -3289,33 +3308,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2137768403112726800"
-    }
-   ]
-  },
-  {
-   "id": "c23976",
-   "headline_nl": "Drie grote landen in Amerika keren zich gezamenlijk tegen Amerikaans optreden tegen Cuba",
-   "summary_nl": "Drie grote landen in Amerika uiten gezamenlijk kritiek op de Amerikaanse aanval op Cuba. Ze wijzen daarmee Trumps invloedssfeer in de regio af.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-29T02:44:32.996045+00:00",
-   "posted_at": "2026-12-28T22:57:22+00:00",
-   "sources": [
-    {
-     "name": "Yaroslav Trofimov",
-     "url": "https://x.com/yarotrof/status/2137684362091175983"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137740924268486904"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137744680666218938"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137799542921695526"
     }
    ]
   }
