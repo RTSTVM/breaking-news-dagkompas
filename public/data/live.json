@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-30T11:57:41.794965+00:00",
+ "generated": "2026-12-30T12:03:09.483268+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-30T02:49:29.921235+00:00",
-   "summary": "De Verenigde Staten hebben een marinewerf in Havana aangevallen na maanden van oplopende spanningen. Volgens Bloomberg veroordeelden 31 landen in de VN-Algemene Vergadering de aanval, terwijl VN-ambassadeur Mike Waltz die verdedigde. De Amerikaanse luchtvaartautoriteit FAA heeft het luchtruimverbod boven Cuba verlengd, met uitzondering van Guantánamo Bay, en vanuit Havana vertrekken nauwelijks vluchten.",
-   "count": 26,
+   "updated": "2026-12-30T12:02:41.944169+00:00",
+   "summary": "De VS voerden een aanval uit op een marinewerf in Havana na maanden oplopende spanningen, en de FAA heeft het luchtruimverbod boven Cuba verruimd met uitzondering van Guantánamo Bay. Volgens Flightradar24 vertrok er vandaag pas het tweede vliegtuig uit Havana, terwijl dat er normaal 20 tot 30 zijn. In de VN veroordeelden 31 landen de aanval, waaronder China en Rusland scherp, en het Verenigd Koninkrijk kan de Amerikaanse militaire acties niet steunen.",
+   "count": 27,
    "updates": [
+    {
+     "cluster_id": "c24566",
+     "time": "2026-12-30T12:02:41.944169+00:00",
+     "headline": "Trump kreeg Israëlische inlichtingen over Cubaanse drone-dreiging; Netanyahu ontkent kennis",
+     "text": "Netanyahu ontkent dat hij op de hoogte was van een Cubaanse dreiging tegen de VS of dat hij Trump hierover heeft ingelicht. Eerder werd gemeld dat Trump Israëlische inlichtingen over de drone-dreiging had gezien.",
+     "sources": [
+      {
+       "name": "Haaretz",
+       "url": "https://x.com/haaretzcom/status/2138073869592215905"
+      },
+      {
+       "name": "The Times of Israel",
+       "url": "https://x.com/timesofisrael/status/2138242281971069405"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c24584",
      "time": "2026-12-30T02:49:29.921235+00:00",

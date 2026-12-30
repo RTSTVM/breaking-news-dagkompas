@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:57:30.712107+00:00",
+ "generated": "2026-12-30T12:02:41.944169+00:00",
  "news": [
   {
    "id": "c24820",
@@ -587,6 +587,29 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/wsjmarkets/status/2138208693330071634"
+    }
+   ]
+  },
+  {
+   "id": "c24566",
+   "headline_nl": "Trump kreeg Israëlische inlichtingen over Cubaanse drone-dreiging; Netanyahu ontkent kennis",
+   "summary_nl": "Netanyahu ontkent dat hij op de hoogte was van een Cubaanse dreiging tegen de VS of dat hij Trump hierover heeft ingelicht. Eerder werd gemeld dat Trump Israëlische inlichtingen over de drone-dreiging had gezien.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "verified_at": "2026-12-30T12:02:41.944169+00:00",
+   "posted_at": "2026-12-29T23:02:25+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138073869592215905"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138217309231513959"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2138242281971069405"
     }
    ]
   },
@@ -3397,25 +3420,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137601622557495335"
-    }
-   ]
-  },
-  {
-   "id": "c23753",
-   "headline_nl": "Amerikaanse gasprijs daalt door warmere weersverwachtingen",
-   "summary_nl": "De Amerikaanse termijnprijs voor aardgas is gedaald nadat weersvoorspellingen een zachtere periode aankondigen. Lagere verwachte vraag naar verwarming drukt de prijs.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-28T18:34:42.387963+00:00",
-   "posted_at": "2026-12-28T14:30:27+00:00",
-   "sources": [
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/wsjmarkets/status/2137556792649437609"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137616335878177234"
     }
    ]
   }
