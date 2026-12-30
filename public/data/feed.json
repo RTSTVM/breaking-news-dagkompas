@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:55:31.247250+00:00",
+ "generated": "2026-12-30T13:00:42.492732+00:00",
  "news": [
   {
    "id": "c24900",
@@ -17,6 +17,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138254229496123446"
+    }
+   ]
+  },
+  {
+   "id": "c24896",
+   "headline_nl": "Club Brugge ontslaat Ivan Leko; Alfred Schreuder keert per direct terug",
+   "summary_nl": "Club Brugge heeft coach Ivan Leko ontslagen. Alfred Schreuder wordt per direct zijn opvolger als trainer.",
+   "rubriek": "Sport",
+   "score": 5.2,
+   "verified_at": "2026-12-30T13:00:42.492732+00:00",
+   "posted_at": "2026-12-30T12:25:20+00:00",
+   "sources": [
+    {
+     "name": "Sporza",
+     "url": "https://x.com/sporza/status/2138250082117906630"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138257890678866373"
     }
    ]
   },
@@ -3389,33 +3408,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2137612078500225187"
-    }
-   ]
-  },
-  {
-   "id": "c23793",
-   "headline_nl": "Stubb: Finland beslist over verdere maatregelen na erkenning Russische raket",
-   "summary_nl": "Putin heeft in een telefoongesprek met de Finse president Stubb erkend dat een Russische raket het Finse luchtruim schond. Finland gaat nu bepalen welke verdere maatregelen het neemt.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-28T16:12:34.928420+00:00",
-   "posted_at": "2026-12-28T15:34:42+00:00",
-   "sources": [
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2137572959644729397"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137580853756617211"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137584805667803259"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137584660309745675"
     }
    ]
   }
