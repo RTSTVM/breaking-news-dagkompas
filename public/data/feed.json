@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-30T20:41:37.931915+00:00",
+ "generated": "2026-12-30T20:46:49.621827+00:00",
  "news": [
+  {
+   "id": "c25151",
+   "headline_nl": "Ross Smith wint van Stephen Bunting en bereikt kwartfinale WK darts",
+   "summary_nl": "Ross Smith won met 4-2 van Stephen Bunting op het WK darts en plaatst zich voor de kwartfinale, zijn eerste op het WK. Bunting is uitgeschakeld.",
+   "rubriek": "Sport",
+   "score": 4.65,
+   "verified_at": "2026-12-30T20:46:49.621827+00:00",
+   "posted_at": "2026-12-30T19:10:15+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2138351978803835199"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2138358114160165293"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2138361946818637824"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2138365893931303234"
+    }
+   ]
+  },
   {
    "id": "c25146",
    "headline_nl": "Filmproducent en miljardair Sidney Kimmel overleden op 98-jarige leeftijd",
@@ -174,6 +201,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2138323514377773093"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2138375598066323561"
     }
    ]
   },
@@ -3365,33 +3396,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2137913345521205302"
-    }
-   ]
-  },
-  {
-   "id": "c24134",
-   "headline_nl": "Storingen bij banken in Nederland en België; gemeenten kunnen leefgeld niet betalen",
-   "summary_nl": "Door de storingen bij banken in Nederland en België kunnen gemeenten geen leefgeld uitbetalen aan mensen in schuldhulp. DNB adviseert intussen contant geld in huis te hebben.",
-   "rubriek": "Economie",
-   "score": 7.45,
-   "verified_at": "2026-12-29T08:24:13.108202+00:00",
-   "posted_at": "2026-12-29T08:10:10+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137823478141030469"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137825486541627602"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137856447086035269"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137877615360848046"
     }
    ]
   }
