@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:13:53.936629+00:00",
+ "generated": "2026-12-30T14:19:00.978939+00:00",
  "news": [
   {
    "id": "c24933",
@@ -426,6 +426,25 @@
    ]
   },
   {
+   "id": "c24735",
+   "headline_nl": "Hans Teeuwen boos op NPO Start over uitzending van zijn show",
+   "summary_nl": "Cabaretier Hans Teeuwen uit zijn onvrede over de beschikbaarheid van zijn show op NPO Start. Hij vraagt het publiek de show daar niet te bekijken.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-30T14:19:00.978939+00:00",
+   "posted_at": "2026-12-30T08:03:02+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138184069288427878"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138277145415676243"
+    }
+   ]
+  },
+  {
    "id": "c24731",
    "headline_nl": "Russische LNG-tankers varen leeg, dagen voor Europees verbod",
    "summary_nl": "De Arctic LNG-vloot van Novatek ligt zonder bestemming, dagen voor het EU-verbod op Russisch LNG. Het gasproject van Poetin lijkt in ernstige problemen te verkeren.",
@@ -840,8 +859,8 @@
   },
   {
    "id": "c24577",
-   "headline_nl": "Santos-doelman Diógenes (25) overleden na bootongeval; lichaam gevonden",
-   "summary_nl": "Het lichaam van Santos-doelman Diógenes is gevonden na een bootongeval in Brazilië. Ook zijn zoontje en zijn moeder kwamen om het leven.",
+   "headline_nl": "Santos-doelman Diógenes en drie familieleden omgekomen bij bootongeval Brazilië",
+   "summary_nl": "Santos FC bevestigt dat doelman Diógenes (25) is overleden bij een dodelijk bootongeval in Brazilië. Ook zijn elfmaandse zoontje, zijn moeder en de kindermeisje zijn om het leven gekomen.",
    "rubriek": "Sport",
    "score": 4.85,
    "verified_at": "2026-12-30T06:30:43.699700+00:00",
@@ -3353,33 +3372,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2137628427331026985"
-    }
-   ]
-  },
-  {
-   "id": "c23868",
-   "headline_nl": "Amy Poehler's comedyserie 'Dig' krijgt tweede seizoen bij Peacock",
-   "summary_nl": "Streamingdienst Peacock heeft de komedieserie 'Dig' met Amy Poehler verlengd voor een tweede seizoen. De serie kreeg sinds de première 709 miljoen gekeken minuten.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.2,
-   "verified_at": "2026-12-28T18:08:25.373507+00:00",
-   "posted_at": "2026-12-28T18:00:09+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2137610524166885554"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2137609785340022821"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2137609581471903782"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2137609562903789981"
     }
    ]
   }
