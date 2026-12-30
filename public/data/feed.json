@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:17:58.910260+00:00",
+ "generated": "2026-12-30T21:23:09.894824+00:00",
  "news": [
   {
    "id": "c25197",
@@ -17,6 +17,25 @@
     {
      "name": "Flightradar24",
      "url": "https://x.com/flightradar24/status/2138383735913697770"
+    }
+   ]
+  },
+  {
+   "id": "c25149",
+   "headline_nl": "Federale aanklagers onderzoeken ex-WilmerHale-advocaat om Chinese spionage",
+   "summary_nl": "Federale aanklagers in de VS onderzoeken een voormalige advocaat van WilmerHale wegens een vermeende rol in Chinese spionage tegen Amerikaanse functionarissen. Het kantoor had de advocaat eerder ontslagen.",
+   "rubriek": "Buitenland",
+   "score": 4.3,
+   "verified_at": "2026-12-30T21:23:09.894824+00:00",
+   "posted_at": "2026-12-30T19:12:01+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138352426465829339"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138384900327710738"
     }
    ]
   },
@@ -1385,8 +1404,8 @@
   },
   {
    "id": "c24703",
-   "headline_nl": "Wattimena egaliseert tegen Humphries op WK darts: 1-1 in sets",
-   "summary_nl": "Wattimena heeft de tweede set gewonnen en staat daarmee gelijk aan Humphries op het WK darts. De wedstrijd is nog gaande.",
+   "headline_nl": "Humphries neemt de controle over tegen Wattimena op WK darts",
+   "summary_nl": "Luke Humphries heeft de controle over zijn WK-darts-partij tegen Jermaine Wattimena overgenomen na een finish van 167. De wedstrijd is nog bezig.",
    "rubriek": "Sport",
    "score": 4.45,
    "verified_at": "2026-12-30T10:03:18.512309+00:00",
@@ -3385,29 +3404,6 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2137858168466313389"
-    }
-   ]
-  },
-  {
-   "id": "c24158",
-   "headline_nl": "NIBC: klanten hebben weer toegang tot spaarrekening na cyberdreiging",
-   "summary_nl": "Klanten van NIBC kunnen weer inloggen op hun spaarrekening, nadat de bank het spaarplatform offline had gehaald vanwege verhoogde cyberactiviteit. De bank heeft de toegang hersteld.",
-   "rubriek": "Economie",
-   "score": 6.45,
-   "verified_at": "2026-12-29T13:51:01.166495+00:00",
-   "posted_at": "2026-12-29T09:06:15+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137837592775193039"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137907789280215191"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137927747443794423"
     }
    ]
   }
