@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:24:01.780157+00:00",
+ "generated": "2026-12-30T10:29:08.966146+00:00",
  "news": [
   {
    "id": "c24796",
@@ -17,6 +17,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138213075564081299"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138219749352071560"
     }
    ]
   },
@@ -177,6 +181,25 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2138213144803635530"
+    }
+   ]
+  },
+  {
+   "id": "c24655",
+   "headline_nl": "Grote steden zien vooralsnog minder vuurwerkoverlast",
+   "summary_nl": "Grote Nederlandse steden melden tot nu toe minder overlast door vuurwerk dan in voorgaande jaren. De definitieve cijfers zijn nog niet bekend.",
+   "rubriek": "Binnenland",
+   "score": 4.8,
+   "verified_at": "2026-12-30T10:29:08.966146+00:00",
+   "posted_at": "2026-12-30T05:12:13+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138141082336854419"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138218845118640323"
     }
    ]
   },
@@ -3377,25 +3400,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2137585240377786767"
-    }
-   ]
-  },
-  {
-   "id": "c23717",
-   "headline_nl": "Influencer Dee verwacht derde kindje",
-   "summary_nl": "Influencer Dee (29) is opnieuw in verwachting. Ze laat weten dat de zomer van 2027 de geboorte van haar derde kind moet brengen.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-28T13:34:37.286680+00:00",
-   "posted_at": "2026-12-28T13:06:01+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137535541318996025"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137540741173801221"
     }
    ]
   }
