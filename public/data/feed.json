@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-30T19:28:40.166949+00:00",
+ "generated": "2026-12-30T19:33:53.174472+00:00",
  "news": [
+  {
+   "id": "c25146",
+   "headline_nl": "Filmproducent en miljardair Sidney Kimmel overleden op 98-jarige leeftijd",
+   "summary_nl": "Sidney Kimmel, miljardair, filmproducent en filantroop, is op 98-jarige leeftijd overleden. Hij was bekend van zijn werk in de Amerikaanse filmindustrie en zijn grote donaties aan goede doelen.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.6,
+   "verified_at": "2026-12-30T19:33:53.174472+00:00",
+   "posted_at": "2026-12-30T19:06:42+00:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2138351088164049276"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138357016913657859"
+    }
+   ]
+  },
   {
    "id": "c25118",
    "headline_nl": "Mason Mount ontbreekt bij Manchester United; Pochettino: blessure van enkele weken",
@@ -3349,25 +3368,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2137882551964278891"
-    }
-   ]
-  },
-  {
-   "id": "c24120",
-   "headline_nl": "Moore Threads presenteert nieuwe chips voor AI-modeltraining",
-   "summary_nl": "Het Chinese chipbedrijf Moore Threads heeft nieuwe processors onthuld die bedoeld zijn voor het trainen van AI-modellen. Het past in de bredere Chinese inspanning om minder afhankelijk te worden van Amerikaanse chiptechnologie.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-29T13:09:18.057448+00:00",
-   "posted_at": "2026-12-29T07:41:19+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2137816218283212841"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137897125107347558"
     }
    ]
   }
