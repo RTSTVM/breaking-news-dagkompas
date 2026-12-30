@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-30T12:39:47.893166+00:00",
+ "generated": "2026-12-30T12:44:55.747580+00:00",
  "news": [
+  {
+   "id": "c24900",
+   "headline_nl": "Twee jongeren aangehouden na steekwapenvondst bij onderzoek naar dood Ben (39)",
+   "summary_nl": "Bij het onderzoek naar de dood van Ben (39), die zijn dochter probeerde te beschermen, is een steekwapen gevonden. Twee jongeren zijn in verband daarmee aangehouden.",
+   "rubriek": "Binnenland",
+   "score": 4.2,
+   "verified_at": "2026-12-30T12:44:55.747580+00:00",
+   "posted_at": "2026-12-30T12:29:24+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138251104571850964"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138254229496123446"
+    }
+   ]
+  },
   {
    "id": "c24886",
    "headline_nl": "Datalek bij Efteling: gegevens van gasten en medewerkers buitgemaakt",
@@ -412,8 +431,8 @@
   },
   {
    "id": "c24623",
-   "headline_nl": "Meer dan 220 mijnwerkers vast onder de grond bij Kryvyi Rih na Russische energieaanvallen",
-   "summary_nl": "Reddingswerkers proberen 223 mijnwerkers te bevrijden die ondergronds vastzitten nadat Russische aanvallen op energie-infrastructuur een stadsbrede stroomstoring veroorzaakten. Het is onduidelijk hoeveel mijnwerkers er uiteindelijk gered kunnen worden.",
+   "headline_nl": "Mijnwerkers bevrijd na Russische aanval op Kryvyi Rih",
+   "summary_nl": "De mijnwerkers die na Russische energieaanvallen vast zaten in een mijn bij Kryvyi Rih zijn bevrijd. Het aantal slachtoffers en eventuele gewonden is nog niet bekend.",
    "rubriek": "Buitenland",
    "score": 7.05,
    "verified_at": "2026-12-30T09:06:11.527025+00:00",
@@ -430,6 +449,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2138203716616409527"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138254333384835303"
     }
    ]
   },
@@ -3401,25 +3424,6 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2137581689039651008"
-    }
-   ]
-  },
-  {
-   "id": "c23784",
-   "headline_nl": "Anthropic verwijdert systeemscanner uit Claude-app na kritiek",
-   "summary_nl": "Anthropic heeft de systeemscanner uit zijn Claude-app gehaald na veel kritiek. Het bericht van BleepingComputer geeft verder weinig details over de reden.",
-   "rubriek": "Tech",
-   "score": 3.95,
-   "verified_at": "2026-12-28T19:00:56.833017+00:00",
-   "posted_at": "2026-12-28T15:24:09+00:00",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/bleepincomputer/status/2137570306826834363"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2137624058741002727"
     }
    ]
   }
