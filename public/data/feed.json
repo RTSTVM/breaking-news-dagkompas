@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-30T16:40:27.113515+00:00",
+ "generated": "2026-12-30T16:51:06.889640+00:00",
  "news": [
+  {
+   "id": "c25026",
+   "headline_nl": "Anderson rolt Gurney opzij en plaatst zich voor kwartfinale WK darts",
+   "summary_nl": "Peter Wright-opvolger Luke Anderson, tweevoudig wereldkampioen, heeft Daryl Gurney met gemiddeld bijna 101 gewonnen op het WK darts in Alexandra Palace. Daarmee plaatst hij zich voor de kwartfinale.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-30T16:45:42.668499+00:00",
+   "posted_at": "2026-12-30T16:01:46+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2138304548179517945"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2138308232472871046"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2138312000971145655"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2138312816851333220"
+    }
+   ]
+  },
   {
    "id": "c25016",
    "headline_nl": "Patti Smith-concertdocumentaire 'Year of Horses' krijgt distributeur Magnolia",
@@ -144,8 +171,8 @@
   },
   {
    "id": "c24954",
-   "headline_nl": "Eerste fase gevangenenruil Oekraïne-Rusland: elk 350 krijgsgevangenen vrijgelaten",
-   "summary_nl": "Oekraïne en Rusland hebben elk 350 krijgsgevangenen uitgewisseld als eerste fase van de ruil voor de jaarwisseling. Twee weken eerder was er al de grootste gevangenenruil van de oorlog, en de rest van de geplande ruil moet nog volgen.",
+   "headline_nl": "350 Russische en Oekraïense gevangenen uitgewisseld in grootste ruil van de oorlog",
+   "summary_nl": "Rusland en Oekraïne hebben elk 350 krijgsgevangenen vrijgelaten in de grootste uitwisseling sinds het begin van de oorlog. Het is de eerste fase van de ruil.",
    "rubriek": "Buitenland",
    "score": 7.4,
    "verified_at": "2026-12-30T14:50:22.816157+00:00",
@@ -162,6 +189,10 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2138298930999984516"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138313950940860885"
     }
    ]
   },
@@ -3305,25 +3336,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2138220896703644091"
-    }
-   ]
-  },
-  {
-   "id": "c24011",
-   "headline_nl": "Jeff Deutchman vertrekt als president van filmstudio Neon",
-   "summary_nl": "Jeff Deutchman stapt op als president van Neon, het filmbedrijf achter onder meer grote arthouse-films. Over zijn opvolger en de reden van vertrek is nog niets bekendgemaakt.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-29T09:05:29.069032+00:00",
-   "posted_at": "2026-12-29T02:10:28+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2137732955175100851"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/screendaily/status/2137837055262724389"
     }
    ]
   }
