@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:16:25.047675+00:00",
+ "generated": "2026-12-30T13:21:37.427582+00:00",
  "news": [
   {
    "id": "c24923",
@@ -55,6 +55,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138257890678866373"
+    }
+   ]
+  },
+  {
+   "id": "c24887",
+   "headline_nl": "China zal waarschijnlijk kleine tegenmaatregelen nemen tegen Amerikaanse chipbeperkingen",
+   "summary_nl": "De Amerikaanse chipbeperkingen gaan dit weekend in. China zal naar verwachting slechts kleine tegenmaatregelen nemen.",
+   "rubriek": "Economie",
+   "score": 5.1,
+   "verified_at": "2026-12-30T13:21:37.427582+00:00",
+   "posted_at": "2026-12-30T12:15:06+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138247504428753066"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138262418765799668"
     }
    ]
   },
@@ -3373,33 +3392,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2137660109887328640"
-    }
-   ]
-  },
-  {
-   "id": "c23827",
-   "headline_nl": "EU roept op tot terughoudendheid over Cuba; Slowakije blokkeert gezamenlijke verklaring",
-   "summary_nl": "De EU-landen roepen op tot terughoudendheid na de Amerikaanse luchtaanvallen op Cuba. Slowakije heeft een gezamenlijke verklaring van de EU geblokkeerd.",
-   "rubriek": "Buitenland",
-   "score": 7.4,
-   "verified_at": "2026-12-28T16:54:51.905537+00:00",
-   "posted_at": "2026-12-28T16:33:26+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2137587741361586223"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137592708013375587"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2137596481167097963"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2137643029003448437"
     }
    ]
   }
