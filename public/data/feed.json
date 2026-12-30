@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:55:36.536436+00:00",
+ "generated": "2026-12-30T15:00:50.256825+00:00",
  "news": [
   {
    "id": "c24954",
@@ -258,6 +258,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138277701047775672"
+    }
+   ]
+  },
+  {
+   "id": "c24869",
+   "headline_nl": "BNG Bank nog steeds niet bereikbaar; gemeenten bedenken uitwijkplan voor uitkeringen",
+   "summary_nl": "De cyberproblemen bij BNG Bank zijn nog niet opgelost. Sommige gemeenten bereiden een uitwijkplan voor om uitkeringen toch te kunnen betalen.",
+   "rubriek": "Economie",
+   "score": 5.05,
+   "verified_at": "2026-12-30T15:00:50.256825+00:00",
+   "posted_at": "2026-12-30T11:54:05+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138242217139429595"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138286797712986160"
     }
    ]
   },
@@ -3325,33 +3344,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2137646535768670540"
-    }
-   ]
-  },
-  {
-   "id": "c23911",
-   "headline_nl": "Díaz-Canel beschuldigt VS ervan Cuba te willen uitroeien",
-   "summary_nl": "In een videoboodschap beschuldigt de Cubaanse president Díaz-Canel de Verenigde Staten ervan Cuba te willen uitroeien. De uitspraak volgt op de Amerikaanse luchtaanvallen op het eiland.",
-   "rubriek": "Buitenland",
-   "score": 7.4,
-   "verified_at": "2026-12-28T21:36:59.967660+00:00",
-   "posted_at": "2026-12-28T19:30:11+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137632219480899904"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137663142259765673"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137692657568637072"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137756622130704867"
     }
    ]
   }

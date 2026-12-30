@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-30T14:38:52.384226+00:00",
+ "generated": "2026-12-30T15:01:44.279292+00:00",
  "videos": [
+  {
+   "date": "2026-12-30",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c24865",
+   "headline_nl": "Eisenkot ontkent akkoord over terugtrekking uit Syrisch gebied",
+   "rubriek": "Buitenland",
+   "score": 5.6,
+   "duration_s": 28,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/item_5_150138.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/item_5_150138.jpg",
+   "produced_at": "2026-12-30T15:01:44.279239+00:00"
+  },
   {
    "date": "2026-12-30",
    "position": 4,
@@ -720,18 +733,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_1_013159.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_1_013159.jpg",
    "produced_at": "2026-12-17T01:32:06.762593+00:00"
-  },
-  {
-   "date": "2026-12-16",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c16371",
-   "headline_nl": "Amerikaanse wetgevers twijfelen aan onafhankelijkheid TikTok van ByteDance",
-   "rubriek": "Tech",
-   "duration_s": 36,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_6_133949.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_6_133949.jpg",
-   "produced_at": "2026-12-16T13:40:08.714192+00:00"
   }
  ],
  "show": {
