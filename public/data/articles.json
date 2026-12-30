@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:16:52.316480+00:00",
+ "generated": "2026-12-30T17:22:08.458699+00:00",
  "articles": [
   {
    "id": "c25026",
@@ -924,6 +924,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-30T10:15:45.537966+00:00"
+  },
+  {
+   "id": "c24785",
+   "headline": "Analyse: 61 nieuwe accounts zetten 17.000 dollar in vlak voor Amerikaanse aanval op Cuba",
+   "rubriek": "Buitenland",
+   "lead": "Zestig nieuwe accounts op het voorspellingsplatform Polymarket wedden samen zo'n 17.000 dollar op een Amerikaanse aanval op Cuba, vlak voor die aanval kwam. Analysebureau BETINT vermoedt voorkennis.",
+   "body": "Het gaat om 61 recent aangemaakte accounts op Polymarket. Volgens het rapport van BETINT zetten zij samen ongeveer 17.000 dollar (16.000 euro) in. Als de weddenschappen uitkomen, betaalt dat naar verwachting circa 143.000 dollar (134.000 euro) uit. De inzetten vielen voor het offensief van maandag.\n\nOpvallend is dat 43 van de accounts binnen een uur na het openen hun eerste weddenschap plaatsten. Bij veel accounts bleef het bij die ene gok.\n\nEén geval springt eruit. Een account zette 5.000 dollar in op een Amerikaanse aanval op Cuba voor het einde van het jaar. Dat leverde een winst op van 46.670 dollar (43.770 euro).\n\nBETINT zegt dat de transacties passen bij mogelijk gebruik van vertrouwelijke informatie over nationale veiligheid. Het bureau pleit voor een grondig onderzoek. Tegelijk erkent het dat het de houders van de accounts niet kon identificeren. Ook kan het niet bewijzen dat zij toegang hadden tot geheime informatie.\n\nPolymarket is een platform waarop mensen wedden op politieke, economische en geopolitieke gebeurtenissen. Het staat niet voor het eerst midden in zo'n discussie. Op 18 december oordeelde een Amerikaanse jury dat legermilitair Gannon Ken Van Dyke zich schuldig maakte aan wire fraud. Hij verdiende meer dan 400.000 dollar (375.000 euro) met weddenschappen rond de gevangenneming van de toenmalige Venezolaanse president Nicolás Maduro in januari 2026. Van vier andere aanklachten sprak de jury hem vrij, onder meer die over het gebruik van militaire geheimen voor persoonlijk gewin.",
+   "published_at": "2026-12-30T09:25:30+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138204823761608976"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138321380882137120"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24785.jpg",
+    "credit": "Euronews",
+    "credit_url": "https://www.euronews.com/2026/12/30/prediction-market-bets-on-us-attack-on-cuba-draw-scrutiny-over-possible-leaks",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-30T17:22:08.448688+00:00"
   },
   {
    "id": "c24764",
@@ -17446,38 +17474,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T19:19:18.163638+00:00"
-  },
-  {
-   "id": "c20926",
-   "headline": "Israëlische soldaten doden 15-jarige Palestijn bij inval in Tubas",
-   "rubriek": "Buitenland",
-   "lead": "Israëlische soldaten hebben tijdens een inval in Tubas op de Westelijke Jordaanoever een Palestijn doodgeschoten. Het Israëlische leger zegt dat hij een explosief naar de troepen gooide. Palestijnse media noemen hem een 15-jarige jongen.",
-   "body": "Het incident vond maandagavond plaats in Tubas, een stad op de Westelijke Jordaanoever. Volgens het Israëlische leger trad een Palestijn de soldaten tijdens de inval gewelddadig tegemoet. Hij zou een explosief naar hen hebben gegooid. De troepen schoten hem dood.\n\nPalestijnse media identificeren het slachtoffer als de 15-jarige Muhammad Razzaq. Zij melden dat het leger zijn lichaam in beslag heeft genomen.\n\nDat de jongen een explosief gooide, is de lezing van het Israëlische leger. Een onafhankelijke bevestiging daarvan staat niet in de berichten.",
-   "published_at": "2026-12-22T18:37:31+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2135444640564166659"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135544701621018880"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/18421307/pexels-photo-18421307.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Rodolfo Gaion",
-    "credit_url": "https://www.pexels.com/@gaion",
-    "pexels_id": 18421307,
-    "origin": "pexels"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_4_131229.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-23/item_4_131229.jpg",
-    "duration_s": 34
-   },
-   "version": 2,
-   "written_at": "2026-12-23T01:24:30.912784+00:00"
   }
  ]
 }

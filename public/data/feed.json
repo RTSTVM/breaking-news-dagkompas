@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:12:02.801711+00:00",
+ "generated": "2026-12-30T17:17:21.193427+00:00",
  "news": [
   {
    "id": "c25026",
@@ -698,6 +698,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138316951264923912"
+    }
+   ]
+  },
+  {
+   "id": "c24785",
+   "headline_nl": "Analyse: 61 nieuwe accounts zetten 17.000 dollar in vlak voor Amerikaanse aanval op Cuba",
+   "summary_nl": "Een analyse van BETINT wijst op 61 recent aangemaakte accounts die samen circa 17.000 dollar op weddenschappen zetten vlak voor de Amerikaanse aanval op Cuba. Dat versterkt het vermoeden dat vertrouwelijke militaire informatie is gebruikt bij het plaatsen van de weddenschappen.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "verified_at": "2026-12-30T17:17:21.193427+00:00",
+   "posted_at": "2026-12-30T09:25:30+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138204823761608976"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138321380882137120"
     }
    ]
   },
@@ -3321,33 +3340,6 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2137828801312592130"
-    }
-   ]
-  },
-  {
-   "id": "c24014",
-   "headline_nl": "Coinbase bevestigt verlies van 87,5 miljoen dollar door Solana-storingsfout",
-   "summary_nl": "Coinbase heeft in een onderzoeksrapport bevestigd dat ongeveer 87,5 miljoen dollar aan bedrijfsgeld is verloren door misbruik van een fout bij Solana-stortingen. De aanvaller testte de systemen al sinds mei 2025.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-30T03:30:30.160964+00:00",
-   "posted_at": "2026-12-29T02:30:41+00:00",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2137881334232007005"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2138026586674696349"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2138114233141547210"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2138220896703644091"
     }
    ]
   }
