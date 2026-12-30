@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:03:27.838039+00:00",
+ "generated": "2026-12-30T14:08:32.995725+00:00",
  "news": [
   {
    "id": "c24933",
@@ -40,6 +40,29 @@
    ]
   },
   {
+   "id": "c24932",
+   "headline_nl": "Vreugdevuren in Scheveningen en Duindorp al een dag eerder aangestoken vanwege wind",
+   "summary_nl": "De vreugdevuren in Scheveningen en Duindorp zijn vanwege de harde wind een dag eerder dan gepland aangestoken. Het gaat om een lokaal bericht met beperkte maatschappelijke gevolgen.",
+   "rubriek": "Binnenland",
+   "score": 4.5,
+   "verified_at": "2026-12-30T14:08:32.995725+00:00",
+   "posted_at": "2026-12-30T13:15:23+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138262676862103834"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138274717236691277"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138273905424937448"
+    }
+   ]
+  },
+  {
    "id": "c24923",
    "headline_nl": "Wapen gevonden na dodelijke steekpartij in Poortugaal",
    "summary_nl": "Na een dodelijke steekpartij in Poortugaal is een wapen gevonden. Beelden van de vondst zijn door De Telegraaf gepubliceerd.",
@@ -55,6 +78,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138261334265307201"
+    },
+    {
+     "name": "Politie Eenheid Rotterdam",
+     "url": "https://x.com/pol_rotterdam/status/2138273953189867866"
     }
    ]
   },
@@ -93,6 +120,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138257890678866373"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138274898350858393"
     }
    ]
   },
@@ -3357,33 +3388,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/fabrizioromano/status/2137611207704265161"
-    }
-   ]
-  },
-  {
-   "id": "c23863",
-   "headline_nl": "Luchtruim rond Cuba vrijwel leeg na Amerikaanse aanval; vliegtuigen omzeilen eiland",
-   "summary_nl": "Vergelijking van radarbeelden toont dat het luchtruim boven Cuba in een week tijd sterk is leeggelopen. Honderden vliegtuigen vliegen nu om het eiland heen, waardoor er een grote leegte in het Caribisch gebied ontstaat.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-28T19:16:52.675870+00:00",
-   "posted_at": "2026-12-28T17:44:49+00:00",
-   "sources": [
-    {
-     "name": "AirNav Radar",
-     "url": "https://x.com/airnavradar/status/2137605704504471812"
-    },
-    {
-     "name": "AirNav Radar",
-     "url": "https://x.com/airnavradar/status/2137614933248418154"
-    },
-    {
-     "name": "Flightradar24",
-     "url": "https://x.com/flightradar24/status/2137627961566101747"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2137637653214335481"
     }
    ]
   }
