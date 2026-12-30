@@ -130,6 +130,29 @@
      "posted_at": "2026-12-30T14:45:07+00:00"
     }
    ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c24764",
+   "headline_nl": "Stellantis verkoopt belang in Amerikaans batterijjointventure aan Samsung SDI voor 812 mln dollar",
+   "summary_nl": "Stellantis gaat akkoord met de verkoop van zijn belang in een Amerikaanse batterijjointventure aan Samsung SDI. De transactie is naar verluidt 812 miljoen dollar waard.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "chosen_at": "2026-12-30T14:55:36.536436+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138193888737177735",
+     "posted_at": "2026-12-30T08:42:03+00:00"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2138285432949313547",
+     "posted_at": "2026-12-30T14:45:49+00:00"
+    }
+   ]
   }
  ]
 }
