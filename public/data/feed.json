@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-30T12:13:33.562918+00:00",
+ "generated": "2026-12-30T12:18:47.032775+00:00",
  "news": [
+  {
+   "id": "c24886",
+   "headline_nl": "Datalek bij Efteling: gegevens van gasten en medewerkers buitgemaakt",
+   "summary_nl": "Bij een datalek bij het Efteling zijn persoonsgegevens van gasten en medewerkers buitgemaakt. Hackers zouden gegevens van bezoekers hebben gekopieerd.",
+   "rubriek": "Binnenland",
+   "score": 6.05,
+   "verified_at": "2026-12-30T12:18:47.032775+00:00",
+   "posted_at": "2026-12-30T12:13:33+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138247114979168543"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138247310186266655"
+    }
+   ]
+  },
   {
    "id": "c24878",
    "headline_nl": "Verstappen door collega-coureurs verkozen tot beste F1-coureur van 2026",
@@ -17,6 +36,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138246910620090633"
+    }
+   ]
+  },
+  {
+   "id": "c24843",
+   "headline_nl": "Nottingham Forest start gesprekken met Sporting over Maxi Araujo",
+   "summary_nl": "Nottingham Forest is in gesprek gegaan met Sporting over linksback Maxi Araujo. Er is nog geen akkoord.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-30T12:18:47.032775+00:00",
+   "posted_at": "2026-12-30T11:07:47+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2138230565530640392"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2138247766623056268"
     }
    ]
   },
@@ -3370,48 +3408,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2137607813761270147"
-    }
-   ]
-  },
-  {
-   "id": "c23769",
-   "headline_nl": "Nederland: Amerikaanse aanval op Cuba moeilijk te rijmen met internationaal recht",
-   "summary_nl": "Het Nederlandse kabinet vindt de Amerikaanse aanval op Cuba moeilijk te rijmen met het internationaal recht, meldt NRC. Het standpunt volgt op de Amerikaanse militaire actie tegen Havana.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-28T15:35:15.102021+00:00",
-   "posted_at": "2026-12-28T14:54:10+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137562759042609462"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137572025589772605"
-    }
-   ]
-  },
-  {
-   "id": "c23766",
-   "headline_nl": "FAA verlengt verbod op Amerikaanse vluchten naar Cubaans luchtruim met 19 uur",
-   "summary_nl": "De Amerikaanse luchtvaartautoriteit FAA heeft de beperkingen op het Cubaanse luchtruim met 19 uur verlengd na de aanvallen op de haven van Havana. Amerikaanse luchtvaartmaatschappijen en Amerikaans geregistreerde toestellen mogen tot 09.00 uur ET het Cubaanse luchtruim niet in.",
-   "rubriek": "Buitenland",
-   "score": 5.4,
-   "verified_at": "2026-12-28T22:54:25.998420+00:00",
-   "posted_at": "2026-12-28T14:41:33+00:00",
-   "sources": [
-    {
-     "name": "Flightradar24",
-     "url": "https://x.com/flightradar24/status/2137559583073992914"
-    },
-    {
-     "name": "Flightradar24",
-     "url": "https://x.com/flightradar24/status/2137586022821122417"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2137681222683750676"
     }
    ]
   }
