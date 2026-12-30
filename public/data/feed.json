@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:06:43.932708+00:00",
+ "generated": "2026-12-30T17:12:02.801711+00:00",
  "news": [
   {
    "id": "c25026",
@@ -458,8 +458,8 @@
   },
   {
    "id": "c24869",
-   "headline_nl": "BNG Bank nog steeds niet bereikbaar; gemeenten bedenken uitwijkplan voor uitkeringen",
-   "summary_nl": "De cyberproblemen bij BNG Bank zijn nog niet opgelost. Sommige gemeenten bereiden een uitwijkplan voor om uitkeringen toch te kunnen betalen.",
+   "headline_nl": "BNG Bank nog steeds offline; mensen in bijstand hebben geen geld meer voor eten",
+   "summary_nl": "De BNG Bank is nog steeds niet bereikbaar door de cyberdreiging, en gemeenten zoeken naar uitwijkoplossingen voor uitkeringen. Volgens De Telegraaf hebben de allerarmsten inmiddels geen geld meer om eten te kopen.",
    "rubriek": "Economie",
    "score": 5.05,
    "verified_at": "2026-12-30T15:00:50.256825+00:00",
@@ -472,6 +472,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2138286797712986160"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138320019301810447"
     }
    ]
   },
