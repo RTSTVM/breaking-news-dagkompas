@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-30T08:46:59.516611+00:00",
+ "generated": "2026-12-30T08:52:10.158833+00:00",
  "articles": [
+  {
+   "id": "c24760",
+   "headline": "NIBC haalt spaarplatform opnieuw offline vanwege verhoogde cyberactiviteit",
+   "rubriek": "Economie",
+   "lead": "NIBC heeft zijn spaarplatform woensdagochtend opnieuw uit de lucht gehaald vanwege verhoogde cyberactiviteit. Klanten kunnen tijdelijk niet inloggen op hun spaarrekening of een nieuwe spaarrekening openen.",
+   "body": "De bank noemt het een preventieve maatregel om een mogelijk beveiligingsincident te voorkomen. Dat meldt NIBC woensdagochtend in een update op de eigen website. Volgens de bank kunnen klanten daardoor tijdelijk niet bij hun spaarrekening.\n\nHet is niet de eerste keer. NIBC legde het platform dinsdag ook al tijdelijk plat. Ook toen noemde de bank dat een voorzorgsmaatregel tegen een mogelijk veiligheidsincident.\n\nNIBC is niet de enige bank met problemen. Dinsdag kregen ook BNG, de bank voor overheden, en de particuliere spaarbank Ayvens Bank te maken met cyberproblemen.\n\nBij Ayvens Bank kunnen klanten sindsdien niet meer inloggen. NWB Bank beperkte uit voorzorg tijdelijk het betalingsverkeer. Dat is nu alleen op werkdagen beschikbaar.\n\nBij BNG Bank is de dienstverlening nog niet hersteld. Daardoor kunnen meerdere gemeenten geen uitkeringen of leefgeld overmaken naar mensen.",
+   "published_at": "2026-12-30T08:36:52+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138192584874791131"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138194691954823377"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24760.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6421330/nibc-haalt-opnieuw-spaarplatform-uit-de-lucht-wegens-verhoogde-cyberactiviteit.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-30T08:52:10.142999+00:00"
+  },
   {
    "id": "c24651",
    "headline": "Brand verwoest loods met caravans en boten in Gorredijk; brandweerman lichtgewond",
@@ -17442,38 +17470,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T13:05:45.128133+00:00"
-  },
-  {
-   "id": "c20474",
-   "headline": "Oekraïne zet voor het eerst eigen ballistische raket FP-7 in tegen Russisch militair doel",
-   "rubriek": "Buitenland",
-   "lead": "Oekraïne heeft voor het eerst een zelfgemaakte ballistische raket ingezet tegen Rusland. President Zelensky meldt dat de FP-7 op 22 december met succes een Russisch militair doelwit raakte.",
-   "body": "De FP-7 is volledig in Oekraïne ontwikkeld en geproduceerd. Volgens Zelensky werd de raket vandaag gebruikt tegen een Russisch militair doel. \"Oekraïens FP-7, onze ballistische raket, is vandaag ingezet tegen een Russisch militair doelwit. Succesvol\", zei hij.\n\nDe president spreekt van de eerste honderd procent effectieve aanval met een eigen ballistische raket. Hij bedankte de ontwikkelaars, de producenten en de militairen voor hun precisie.\n\nWelk doelwit precies is geraakt, maakte Zelensky niet bekend. Volgens Yaroslav Trofimov, die hierover berichtte, raakte de aanval naar verluidt een Russische basis in de regio Cherson, zo'n 65 kilometer van de frontlinie. Dat is niet officieel bevestigd.\n\nTrofimov noemt de grote vraag hoe snel Oekraïne de productie kan opschalen en wat het effectieve bereik van de raket is. Daarover zijn geen cijfers gegeven.\n\nDe aankondiging komt op een dag waarop Rusland Oekraïne volgens de luchtmacht in de nacht met 154 drones aanviel, onder wie 112 straalaangedreven exemplaren. Eerder, op 21 december, zei Zelensky dat hij elke aanval waardeert op Russische lanceerplaatsen voor drones en ballistische raketten, en op de Russische oliesector.",
-   "published_at": "2026-12-22T09:17:27+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2135303694971207781"
-    },
-    {
-     "name": "Yaroslav Trofimov",
-     "url": "https://x.com/yarotrof/status/2135305236054949928"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20474.png",
-    "credit": "The Kyiv Independent",
-    "credit_url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": {
-    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_3_093548.mp4",
-    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-22/item_3_093548.jpg",
-    "duration_s": 34
-   },
-   "version": 2,
-   "written_at": "2026-12-22T09:28:58.032373+00:00"
   }
  ]
 }
