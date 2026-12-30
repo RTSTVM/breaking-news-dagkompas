@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-30T05:13:18.746680+00:00",
+ "generated": "2026-12-30T05:18:28.749103+00:00",
  "news": [
+  {
+   "id": "c24651",
+   "headline_nl": "Loods met caravans en boten in Gorredijk door brand verwoest",
+   "summary_nl": "In het Friese dorp Gorredijk is een loods met caravans en boten afgebrand. De oorzaak van de brand is nog niet bekend.",
+   "rubriek": "Binnenland",
+   "score": 3.85,
+   "verified_at": "2026-12-30T05:18:28.749103+00:00",
+   "posted_at": "2026-12-30T05:12:07+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138141119825481990"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138141057212625134"
+    }
+   ]
+  },
   {
    "id": "c24593",
    "headline_nl": "Pentagon: China verbetert vermogen tot gecombineerde invasie van Taiwan",
@@ -480,6 +499,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2138043642397012048"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138141198212874267"
     }
    ]
   },
@@ -3365,25 +3388,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2137500078679945674"
-    }
-   ]
-  },
-  {
-   "id": "c23604",
-   "headline_nl": "Tiger Woods wil volop terugkeren naar de majors",
-   "summary_nl": "Golfer Tiger Woods (51) zegt dat hij niets liever wil dan terugkeren op de majors. Het is een sportief nieuwsfeit zonder Nederlandse of Belgische betrokkenheid.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-28T09:05:16.157010+00:00",
-   "posted_at": "2026-12-28T08:46:10+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137470148139257938"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137472885455208893"
     }
    ]
   }
