@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-30T13:26:52.022844+00:00",
+ "generated": "2026-12-30T13:32:13.127198+00:00",
  "news": [
+  {
+   "id": "c24937",
+   "headline_nl": "Griekspoor en Van de Zandschulp melden zich af voor Davis Cup-duel met Brazilië",
+   "summary_nl": "Tennissers Tallon Griekspoor en Botic van de Zandschulp zijn niet beschikbaar voor het Davis Cup-duel van Nederland tegen Brazilië. Het is nog onduidelijk wie hen vervangt.",
+   "rubriek": "Sport",
+   "score": 5.0,
+   "verified_at": "2026-12-30T13:32:13.127198+00:00",
+   "posted_at": "2026-12-30T13:20:18+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138263912449486880"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2138265153401438482"
+    }
+   ]
+  },
   {
    "id": "c24923",
    "headline_nl": "Wapen gevonden na dodelijke steekpartij in Poortugaal",
@@ -334,6 +353,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138259280046280912"
+    }
+   ]
+  },
+  {
+   "id": "c24731",
+   "headline_nl": "Russische LNG-tankers varen leeg, dagen voor Europees verbod",
+   "summary_nl": "De Arctic LNG-vloot van Novatek ligt zonder bestemming, dagen voor het EU-verbod op Russisch LNG. Het gasproject van Poetin lijkt in ernstige problemen te verkeren.",
+   "rubriek": "Economie",
+   "score": 4.8,
+   "verified_at": "2026-12-30T13:32:13.127198+00:00",
+   "posted_at": "2026-12-30T07:59:31+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2138183184516808853"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138264860580319502"
     }
    ]
   },
@@ -3354,44 +3392,6 @@
     {
      "name": "Farnaz Fassihi",
      "url": "https://x.com/farnazfassihi/status/2137648111287722036"
-    }
-   ]
-  },
-  {
-   "id": "c23852",
-   "headline_nl": "Wereldwijde aandelen dalen na Amerikaanse luchtaanvallen op Cuba en chipexportbeperkingen",
-   "summary_nl": "Wereldwijde beurzen zijn maandag grotendeels lager gesloten nadat president Trump luchtaanvallen op Cuba had bevolen. Tegelijkertijd liet hij brede Amerikaanse beperkingen op chipexport toe, wat de spanningen met China kan vergroten.",
-   "rubriek": "Economie",
-   "score": 7.15,
-   "verified_at": "2026-12-28T21:42:19.471077+00:00",
-   "posted_at": "2026-12-28T17:30:10+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137602019003105400"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/wsjmarkets/status/2137664302089695352"
-    }
-   ]
-  },
-  {
-   "id": "c23838",
-   "headline_nl": "Oekraïens leger waarschuwt voor grote Russische aanval met zeventig raketten",
-   "summary_nl": "Het Oekraïense leger waarschuwt dat het Kremlin binnen 48 uur een grote aanval voorbereidt met ongeveer 70 raketten en honderden drones. Het is de nieuwste dreiging in de oorlog.",
-   "rubriek": "Buitenland",
-   "score": 7.0,
-   "verified_at": "2026-12-28T21:26:43.157057+00:00",
-   "posted_at": "2026-12-28T17:04:44+00:00",
-   "sources": [
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/politicoeurope/status/2137595616737779789"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2137660109887328640"
     }
    ]
   }
