@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-30T02:44:29.782078+00:00",
+ "generated": "2026-12-30T02:49:42.431329+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-29T22:07:02.074733+00:00",
-   "summary": "De Amerikaanse luchtvaartautoriteit FAA heeft het luchtruimverbod boven Cuba opnieuw verruimd, met uitzondering van Guantánamo Bay en het omliggende luchtruim, voor 24 uur vanwege lopende militaire activiteiten. Volgens Bloomberg veroordeelden 31 landen in de VN de Amerikaanse aanval op Cuba, terwijl VN-ambassadeur Mike Waltz die aanval verdedigde en China en Rusland deze scherp veroordeelden. Flightradar24 meldt dat er vandaag pas het tweede vertrek uit Havana was, terwijl er normaal dagelijks 20 tot 30 vliegtuigen vertrekken.",
-   "count": 25,
+   "updated": "2026-12-30T02:49:29.921235+00:00",
+   "summary": "De Verenigde Staten hebben een marinewerf in Havana aangevallen na maanden van oplopende spanningen. Volgens Bloomberg veroordeelden 31 landen in de VN-Algemene Vergadering de aanval, terwijl VN-ambassadeur Mike Waltz die verdedigde. De Amerikaanse luchtvaartautoriteit FAA heeft het luchtruimverbod boven Cuba verlengd, met uitzondering van Guantánamo Bay, en vanuit Havana vertrekken nauwelijks vluchten.",
+   "count": 26,
    "updates": [
+    {
+     "cluster_id": "c24584",
+     "time": "2026-12-30T02:49:29.921235+00:00",
+     "headline": "Kim Jong-un keurt Amerikaanse aanval op Cuba af, maar voelt 'goede gevoelens' voor Trump",
+     "text": "De Noord-Koreaanse leider Kim Jong-un noemt de Amerikaanse aanval op Cuba een misstap, maar zegt tegelijk 'goede gevoelens' over president Trump te hebben. Dat meldt Nikkei Asia op basis van Noord-Koreaanse staatsmedia.",
+     "sources": [
+      {
+       "name": "Nikkei Asia",
+       "url": "https://x.com/nikkeiasia/status/2138094171223150748"
+      },
+      {
+       "name": "Bloomberg",
+       "url": "https://x.com/business/status/2138104802701689205"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c24526",
      "time": "2026-12-29T22:07:02.074733+00:00",
