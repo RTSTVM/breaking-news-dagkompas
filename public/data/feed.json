@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-30T10:54:58.307560+00:00",
+ "generated": "2026-12-30T11:00:20.532417+00:00",
  "news": [
+  {
+   "id": "c24820",
+   "headline_nl": "Jongen (17) op fatbike aangehouden om vermeende aanrandingen in Haarlem",
+   "summary_nl": "In Haarlem is een 17-jarige jongen op een fatbike aangehouden op verdenking van meerdere aanrandingen. RTL Nieuws meldt het bericht zonder verdere details over slachtoffers of het verloop van het onderzoek.",
+   "rubriek": "Binnenland",
+   "score": 3.85,
+   "verified_at": "2026-12-30T11:00:20.532417+00:00",
+   "posted_at": "2026-12-30T10:44:44+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138224765186064495"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138227424248598899"
+    }
+   ]
+  },
   {
    "id": "c24803",
    "headline_nl": "Russië beschiet stroom- en watervoorziening Oekraïne vlak voor tweedaags staakt-het-vuren",
@@ -17,6 +36,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138225600493998358"
+    },
+    {
+     "name": "FT Europe",
+     "url": "https://x.com/ftbrussels/status/2138227601961320636"
     }
    ]
   },
@@ -3377,25 +3400,6 @@
     {
      "name": "The Kyiv Independent",
      "url": "https://x.com/kyivindependent/status/2137574816634810801"
-    }
-   ]
-  },
-  {
-   "id": "c23741",
-   "headline_nl": "Amerikaans handelstekort in november onverwacht naar record gestegen",
-   "summary_nl": "Het Amerikaanse handelstekort op goederen is in november onverwacht uitgelopen tot een record. Volgens Bloomberg komt dit door een aanhoudende sterke stijging van de invoer van kapitaalgoederen.",
-   "rubriek": "Economie",
-   "score": 4.15,
-   "verified_at": "2026-12-28T15:51:15.582277+00:00",
-   "posted_at": "2026-12-28T13:42:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137544612847689942"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2137576039098294340"
     }
    ]
   }
