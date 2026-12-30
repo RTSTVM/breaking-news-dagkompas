@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-30T17:48:09.090992+00:00",
+ "generated": "2026-12-30T17:53:53.861485+00:00",
  "articles": [
+  {
+   "id": "c25093",
+   "headline": "Luke Littler deelt beelden van Martin Schindler op sociale media",
+   "rubriek": "Sport",
+   "lead": "Luke Littler heeft op sociale media opvallende beelden van collega-darter Martin Schindler gedeeld. Het bericht over de actie gaat vergezeld van de vraag: 'Stel je voor dat Luke Littler dat zou doen?'",
+   "body": "Littler plaatste de beelden van Schindler op sociale media. Het gaat om de Engelse dartser Luke Littler en de Duitse darter Martin Schindler.\n\nDe uitspraak 'Stel je voor dat Luke Littler dat zou doen?' staat centraal in de berichtgeving over de gedeelde beelden.",
+   "published_at": "2026-12-30T17:31:54+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138327230375768397"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2138329755422261690"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/12150231/pexels-photo-12150231.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "El Jundi",
+    "credit_url": "https://www.pexels.com/@talal",
+    "pexels_id": 12150231,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-30T17:53:19.257445+00:00"
+  },
   {
    "id": "c25050",
    "headline": "Dune: Part Three passeert 400 miljoen dollar wereldwijde opbrengst",
@@ -56,6 +84,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-30T17:42:59.178408+00:00"
+  },
+  {
+   "id": "c25028",
+   "headline": "SpaceX-medewerkers trainden eigen AI met Anthropic-modellen tot toegang werd geblokkeerd",
+   "rubriek": "Tech",
+   "lead": "Medewerkers van SpaceX gebruikten naar verluidt jarenlang Claude van Anthropic om hun eigen concurrerende AI-chatbot Grok te trainen. Anthropic sneed de toegang af, en het aandeel SpaceX zakte woensdag ruim 3 procent.",
+   "body": "Volgens huidige en voormalige medewerkers bleven SpaceX-ingenieurs meer dan een jaar lang manieren vinden om Claude te gebruiken, ook nadat Anthropic de toegang herhaaldelijk blokkeerde. Soms deden ze dat via persoonlijke accounts, soms via diensten van derden. Ze vergeleken hoe Claude en Grok vragen beantwoordden en voerden de antwoorden van Claude vervolgens als trainingsmateriaal aan Grok.\n\nEén project had als doel een miljoen voorbeelden te verzamelen van Claude die programmeertaken uitvoert. Dit werkwijze heet distillatie: AI-bedrijven leren daarmee kleinere, goedkopere modellen na te doen wat krachtigere modellen al goed kunnen. Anthropic verbiedt concurrenten om antwoorden van Claude te gebruiken om rivaliserende modellen te trainen.\n\nIn november stapten Anthropic-bestuurders met hun klachten rechtstreeks naar de top van SpaceX. Daarop schakelde SpaceX intern de toegang van medewerkers uit en stopte het projecten waar honderden mensen aan werkten. In een interne mededeling stond dat de toegang \"met onmiddellijke ingang\" werd uitgeschakeld. Ook Tesla-medewerkers verloren even hun toegang, maar kregen Claude enkele dagen later terug. De SpaceX-ingenieurs die bij de projecten betrokken waren, raakten hem naar verluidt blijvend kwijt. Anthropic kreeg bovendien het recht om te controleren hoe SpaceX zijn modellen gebruikt.\n\nAnthropic sprak eerder al over vergelijkbare praktijken. In februari beschuldigde het bedrijf de Chinese AI-labs DeepSeek, Moonshot AI en MiniMax ervan via ongeveer 24.000 frauduleuze accounts meer dan 16 miljoen uitwisselingen met Claude te hebben gegenereerd.\n\nHet aandeel SpaceX, dat onder de ticker SPCX op de Nasdaq noteert, zakte woensdag tot $148,91 en stond later op $149,78. Dat is een daling van 3,06 procent op de dag. SpaceX nam in februari xAI over, de ontwikkelaar van Grok.\n\nDe twee bedrijven zijn ook zakelijk met elkaar verbonden. In mei sprak Anthropic af alle rekencapaciteit van het datacenter Colossus 1 van SpaceX te huren. Daarmee krijgt het toegang tot ruim 220.000 Nvidia-chips om de vraag van betalende Claude-abonnees op te vangen.",
+   "published_at": "2026-12-30T16:09:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138306386362609966"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2138331219251118140"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c25028.jpg",
+    "credit": "Decrypt",
+    "credit_url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok?utm_source=twitter&utm_medium=social&utm_campaign=auto",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-30T17:53:53.848036+00:00"
   },
   {
    "id": "c25026",
@@ -17418,62 +17474,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T21:22:44.480463+00:00"
-  },
-  {
-   "id": "c21003",
-   "headline": "Avengers: Doomsday passeert 1 miljard dollar wereldwijd in zes dagen",
-   "rubriek": "Cultuur en leven",
-   "lead": "Avengers: Doomsday heeft in zes dagen wereldwijd 1 miljard dollar opgehaald. Alleen Avengers: Endgame was sneller. Spider-Man: Brand New Day deed er evenveel dagen over.",
-   "body": "De Marvel-film van de broers Russo stond maandag op 1,08 miljard dollar. Die dag bracht de film wereldwijd 102,7 miljoen dollar op. Doomsday is daarmee de zesde film van 2026 die de grens van een miljard haalt en staat op de vierde plek van het jaar. Endgame haalde die mijlpaal in 2019 in vijf dagen.\n\nIn Noord-Amerika zette de film maandag naar schatting 47,2 miljoen dollar om. Dat is net meer dan de 47 miljoen van Spider-Man: Brand New Day op de eerste maandag na de release op 31 juli. In Noord-Amerika staat de teller op 412,5 miljoen dollar, internationaal op 667,7 miljoen. China voert de lijst aan met 123,6 miljoen dollar, gevolgd door het Verenigd Koninkrijk (62,9 miljoen), India (44,6 miljoen), Mexico (44,3 miljoen) en Brazilië (31 miljoen).\n\nDoomsday, met Robert Downey Jr. als Doctor Doom, is de 66e film ooit met een miljard dollar aan opbrengsten en de 40e van Disney. De film haalt al meer op dan The Super Mario Galaxy Movie en Michael, twee andere miljardenfilms van dit jaar. Binnen een dag of twee moet Toy Story 5 (1,15 miljard) eraan geloven. Daarboven staan dit jaar alleen The Odyssey (1,8 miljard) en Spider-Man: Brand New Day (2,5 miljard).\n\nDe start was ook in Noord-Amerika recordbrekend. Het openingsweekend was het grootste ooit, boven de 360 miljoen dollar van Brand New Day. Vrijdag leverde met 180 miljoen dollar de beste openingsdag ooit op, na 75 miljoen dollar aan voorvertoningen op donderdag. Samen met Dune: Part Three zorgde Doomsday voor een recordweekend van 462 miljoen dollar voor alle films bij elkaar.\n\nDe post-creditsscène is nu in alle zalen te zien. Die was eerst alleen te zien in premium-formaten onder de naam Infinity Vision. Fans klaagden op sociale media dat ze extra moesten betalen voor een kort fragment. \"We hebben de fans gehoord\", zei Andrew Cripps, hoofd wereldwijde distributie bij Disney. \"Marvel-fans zijn fanatiek. Ze willen zeker weten dat ze alles zien.\" Alle bedragen zijn niet gecorrigeerd voor inflatie.",
-   "published_at": "2026-12-22T20:50:03+00:00",
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2135477994374475903"
-    },
-    {
-     "name": "Screen International",
-     "url": "https://x.com/screendaily/status/2135485651189698700"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21003.jpg",
-    "credit": "The Hollywood Reporter",
-    "credit_url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-grosses-1-billion-box-office-spider-man-1236782468/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T21:28:04.707976+00:00"
-  },
-  {
-   "id": "c20978",
-   "headline": "Trump benoemt Jarrod Agen tot communicatiedirecteur van het Witte Huis",
-   "rubriek": "Buitenland",
-   "lead": "President Trump heeft Jarrod Agen aangewezen als nieuwe communicatiedirecteur van het Witte Huis. Hij volgt Steven Cheung op, die eerder deze maand zijn vertrek aankondigde.",
-   "body": "Agen is nu nog directeur van de National Energy Dominance Council. Een medewerker van het Witte Huis bevestigde de benoeming. Axios meldde het nieuws als eerste. Agen komt in een herziene communicatieploeg: Mike Waltz begint op 1 januari als woordvoerder van het Witte Huis.\n\nDie functie was vacant sinds Katie Zacharia in oktober na vijf dagen opstapte. De twee nieuwe gezichten gaan de boodschap van de president bepalen en uitdragen. Dat gebeurt op het moment dat de Democraten in januari de controle krijgen over beide Huizen van het Congres.\n\nCheung kondigt eerder deze maand aan dat hij begin 2027 het Witte Huis verlaat voor de private sector. Hij werkt al ongeveer tien jaar voor Trump, binnen en buiten het Witte Huis. In 2016 sloot hij aan bij Trumps eerste campagne als hoofd rapid response. Bij de succesvolle campagne van 2024 was hij communicatiedirecteur, en die rol hield hij sinds het begin van Trumps tweede termijn.\n\nCheung noemt Agen een communicatieprofessional met veel slagkracht, die hij al bijna twintig jaar kent. \"Hij heeft de president in de eerste en tweede termijn voortreffelijk gediend en zal in deze cruciale periode fantastisch werk leveren als communicatiedirecteur\", zei Cheung tegen Axios. Agen reageerde op X met: \"Tough act to follow!\" Hij bedankte zijn langjarige vriend Cheung.\n\nAgen (49) begon zijn loopbaan in de kabelnieuwswereld. Volgens zijn biografie op de site van het Witte Huis werkte hij bij MSNBC tijdens de presidentsverkiezingen van 2000 en na de aanslagen van 11 september. Daarna bekleedde hij communicatiefuncties bij verschillende federale instanties. Vervolgens was hij communicatiedirecteur en later stafchef van de Michiganse gouverneur Rick Snyder. In die rol hielp hij de aanpak van de watercrisis in Flint te coördineren.\n\nIn Trumps eerste termijn was Agen onderstafchef en communicatiedirecteur van vicepresident Mike Pence. In 2019 vertrok hij naar defensiebedrijf Lockheed Martin, waar hij een hoge communicatiefunctie kreeg. In 2025 keerde hij terug in de regering. Hij is ook adviseur van minister van Binnenlandse Zaken Doug Burgum.",
-   "published_at": "2026-12-22T20:10:00+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135467912949563750"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135475671858380807"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20978.jpg",
-    "credit": "TheWrap",
-    "credit_url": "https://www.thewrap.com/media-platforms/politics/trump-jarrod-agen-white-house-communications-director/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T20:46:52.327088+00:00"
   }
  ]
 }

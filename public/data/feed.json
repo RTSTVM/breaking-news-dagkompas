@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:44:06.420351+00:00",
+ "generated": "2026-12-30T17:49:18.368258+00:00",
  "news": [
   {
    "id": "c25093",
@@ -55,6 +55,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2138326817865961883"
+    }
+   ]
+  },
+  {
+   "id": "c25028",
+   "headline_nl": "SpaceX-medewerkers trainden eigen AI met Anthropic-modellen tot toegang werd geblokkeerd",
+   "summary_nl": "Medewerkers van SpaceX zouden Anthropic-AI-modellen hebben gebruikt om concurrerende producten te trainen, meldt Bloomberg. Anthropic heeft de toegang daarop afgesneden.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2026-12-30T17:49:18.368258+00:00",
+   "posted_at": "2026-12-30T16:09:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138306386362609966"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2138331219251118140"
     }
    ]
   },
@@ -3313,25 +3332,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137852757633540222"
-    }
-   ]
-  },
-  {
-   "id": "c24077",
-   "headline_nl": "Nederlanders kiezen steeds vaker voor cava in plaats van champagne",
-   "summary_nl": "Champagne verliest terrein in Nederland, terwijl consumenten steeds vaker kiezen voor cava. Het bericht komt van NU.nl.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.95,
-   "verified_at": "2026-12-29T07:48:04.660937+00:00",
-   "posted_at": "2026-12-29T05:36:40+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137784846705463769"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137815827185311828"
     }
    ]
   }
