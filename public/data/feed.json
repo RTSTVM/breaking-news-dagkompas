@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:01:40.360162+00:00",
+ "generated": "2026-12-30T07:06:49.246727+00:00",
  "news": [
   {
    "id": "c24651",
@@ -17,6 +17,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138141057212625134"
+    }
+   ]
+  },
+  {
+   "id": "c24639",
+   "headline_nl": "Democraten dringen er bij Israël op aan Palestijns-Amerikaan vrij te laten",
+   "summary_nl": "Democratische politici roepen Israël op een Palestijns-Amerikaanse man die is vastgehouden onmiddellijk vrij te laten. Het bericht komt van Haaretz en er is nog geen besluit bekend.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2026-12-30T07:06:49.246727+00:00",
+   "posted_at": "2026-12-30T04:15:06+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138126706682601691"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2138168726679675124"
     }
    ]
   },
@@ -3369,25 +3388,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2137483422373429476"
-    }
-   ]
-  },
-  {
-   "id": "c23617",
-   "headline_nl": "Chinese banken verscherpen controle op directe betaalsystemen na cyberaanvallen",
-   "summary_nl": "Meerdere Chinese banken en bedrijven beperken de toegang tot directe betaalsystemen na een reeks cyberaanvallen die kwetsbaarheden in financiële software misbruikten. Volgens bronnen liep dat op tot miljoenen yuan aan verliezen.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-28T10:43:33.373456+00:00",
-   "posted_at": "2026-12-28T09:18:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137478173042291043"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137498665195601998"
     }
    ]
   }
