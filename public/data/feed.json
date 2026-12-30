@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-30T19:02:21.478763+00:00",
+ "generated": "2026-12-30T19:07:29.911137+00:00",
  "news": [
   {
    "id": "c25118",
-   "headline_nl": "Mason Mount ontbreekt in selectie Manchester United; Andrey Santos start",
-   "summary_nl": "Mason Mount staat niet in de selectie van Manchester United voor de wedstrijd van vandaag. Andrey Santos krijgt een basisplaats.",
+   "headline_nl": "Mason Mount ontbreekt bij Manchester United; Pochettino: blessure van enkele weken",
+   "summary_nl": "Pochettino bevestigt dat Mason Mount enkele weken uitvalt. Andrey Santos start in de wedstrijd tegen Brighton op Old Trafford.",
    "rubriek": "Sport",
    "score": 3.6,
    "verified_at": "2026-12-30T18:41:36.406750+00:00",
@@ -17,6 +17,10 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/fabrizioromano/status/2138343558117556226"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2138350156047323369"
     }
    ]
   },
@@ -78,6 +82,10 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2138343220257988723"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2138349419204313216"
     }
    ]
   },
@@ -116,6 +124,10 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2138326817865961883"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138350348372783451"
     }
    ]
   },
@@ -445,6 +457,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138281388566536453"
+    }
+   ]
+  },
+  {
+   "id": "c24919",
+   "headline_nl": "Mongolië introniseert 11-jarige jongen als hoogste boeddhistische leider; China eist respect",
+   "summary_nl": "Mongolië heeft een 11-jarige jongen als hoogste boeddhistische leider geïnstalleerd. China dringt er nu op aan dat Mongolië zijn standpunt over de Dalai Lama serieus neemt en zich verzet tegen 'externe inmenging'.",
+   "rubriek": "Buitenland",
+   "score": 5.35,
+   "verified_at": "2026-12-30T19:07:29.911137+00:00",
+   "posted_at": "2026-12-30T13:00:32+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2138258938780844073"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138350349765181620"
     }
    ]
   },
@@ -1556,8 +1587,8 @@
   },
   {
    "id": "c24573",
-   "headline_nl": "Amerikaanse futures lager nu kerstrally wankelt; markt wacht op Fed-notulen",
-   "summary_nl": "Futures op de S&P 500 staan lager omdat de kerstrally aan kracht verliest. Beleggers bereiden zich voor op de publicatie van de notulen van de Federal Reserve.",
+   "headline_nl": "Fed publiceert notulen van decembervergadering; Amerikaanse futures lager",
+   "summary_nl": "De Federal Reserve heeft de notulen van de vergadering van 8 en 9 december gepubliceerd. Beleggers wachtten op deze notulen terwijl de kerstrally op Wall Street wankelde.",
    "rubriek": "Economie",
    "score": 5.2,
    "verified_at": "2026-12-30T09:47:47.055175+00:00",
@@ -1570,6 +1601,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/wsjmarkets/status/2138208693330071634"
+    },
+    {
+     "name": "Federal Reserve",
+     "url": "https://x.com/federalreserve/status/2138349777398256080"
     }
    ]
   },
@@ -3325,29 +3360,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2137836022880698706"
-    }
-   ]
-  },
-  {
-   "id": "c24097",
-   "headline_nl": "Politie neemt honderden kilo's vuurwerk in beslag bij grootschalige grenscontrole",
-   "summary_nl": "Bij een grootschalige grenscontrole heeft de politie honderden kilo's vuurwerk in beslag genomen. Een video van de actie is door NU.nl gepubliceerd.",
-   "rubriek": "Binnenland",
-   "score": 4.2,
-   "verified_at": "2026-12-29T10:18:08.510372+00:00",
-   "posted_at": "2026-12-29T06:40:50+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137800997267226683"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137854824695705833"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2137873281978167768"
     }
    ]
   }
