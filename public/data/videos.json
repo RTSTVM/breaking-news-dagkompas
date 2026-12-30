@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-30T14:18:54.496672+00:00",
+ "generated": "2026-12-30T14:35:45.188925+00:00",
  "videos": [
+  {
+   "date": "2026-12-30",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c24864",
+   "headline_nl": "Iran beschuldigt Israël van aanslag op chemiewapenexpert bij Teheran",
+   "rubriek": "Buitenland",
+   "score": 5.6,
+   "duration_s": 36,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/item_4_143538.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/item_4_143538.jpg",
+   "produced_at": "2026-12-30T14:35:45.188870+00:00"
+  },
   {
    "date": "2026-12-30",
    "position": 3,
@@ -719,18 +732,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_6_133949.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_6_133949.jpg",
    "produced_at": "2026-12-16T13:40:08.714192+00:00"
-  },
-  {
-   "date": "2026-12-16",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c16419",
-   "headline_nl": "Trump: Putin wil vredesdeal, Zelensky niet, stelt hij na afsluiting G20-top",
-   "rubriek": "Buitenland",
-   "duration_s": 33,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_5_133510.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-16/item_5_133510.jpg",
-   "produced_at": "2026-12-16T13:35:15.851341+00:00"
   }
  ],
  "show": {
