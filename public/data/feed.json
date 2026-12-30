@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:15:54.964757+00:00",
+ "generated": "2026-12-30T11:21:08.341948+00:00",
  "news": [
   {
    "id": "c24820",
@@ -330,6 +330,10 @@
     {
      "name": "The Times of Israel",
      "url": "https://x.com/timesofisrael/status/2138168726679675124"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138232397367742713"
     }
    ]
   },
@@ -858,6 +862,33 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2138002850684739991"
+    }
+   ]
+  },
+  {
+   "id": "c24492",
+   "headline_nl": "Tottenham en Brighton spelen 1-1; Marmoush scoorde na zijn rentree",
+   "summary_nl": "Tottenham en Brighton staan op 1-1 volgens FT. Marmoush maakte na zijn rentree de openingstreffer voor Tottenham.",
+   "rubriek": "Sport",
+   "score": 5.0,
+   "verified_at": "2026-12-30T11:21:08.341948+00:00",
+   "posted_at": "2026-12-29T19:35:28+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2137995939516383274"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138023306364412414"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138160019921072477"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2138232422097371519"
     }
    ]
   },
@@ -3377,33 +3408,6 @@
     {
      "name": "Christopher Miller",
      "url": "https://x.com/christopherjm/status/2137556481432224164"
-    }
-   ]
-  },
-  {
-   "id": "c23745",
-   "headline_nl": "Andrew Gilding wint van Archie Self en plaatst zich voor laatste 16 WK darts",
-   "summary_nl": "Andrew Gilding heeft Archie Self met 4-2 verslagen in de derde ronde van het WK darts. Hij bereikt voor het eerst de laatste 16 van dit toernooi.",
-   "rubriek": "Sport",
-   "score": 3.75,
-   "verified_at": "2026-12-28T15:19:25.712036+00:00",
-   "posted_at": "2026-12-28T14:05:55+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137550616377356337"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137555379785515114"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137561046009229482"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2137566784584663457"
     }
    ]
   }
