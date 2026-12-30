@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:44:36.931358+00:00",
+ "generated": "2026-12-30T10:49:47.876676+00:00",
  "news": [
   {
    "id": "c24796",
@@ -181,6 +181,25 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2138213144803635530"
+    }
+   ]
+  },
+  {
+   "id": "c24694",
+   "headline_nl": "Taiwan reageert scherp op Trump: eiland zou deel van China zijn",
+   "summary_nl": "Taiwan wijst opmerkingen van de Amerikaanse president af waarin het eiland als onderdeel van China wordt beschreven. Taipei benadrukt de eigen zelfstandigheid en de spanningen rond de Straat van Taiwan nemen daarmee verder toe.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-30T10:49:47.876676+00:00",
+   "posted_at": "2026-12-30T06:27:48+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138160102376907014"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138224088292245966"
     }
    ]
   },
@@ -3377,33 +3396,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2137703923397837227"
-    }
-   ]
-  },
-  {
-   "id": "c23715",
-   "headline_nl": "Strategy koopt deze week geen bitcoin en haalt 300 miljoen dollar op voor inkoop van aandelen",
-   "summary_nl": "Uit een recente SEC-melding blijkt dat Strategy tussen 21 en 27 december geen bitcoin kocht of verkocht. Het bedrijf verkocht voor 300 miljoen dollar aan MSTR-aandelen en gebruikte 242,6 miljoen dollar om STRC-aandelen terug te kopen.",
-   "rubriek": "Economie",
-   "score": 4.95,
-   "verified_at": "2026-12-28T15:24:40.795827+00:00",
-   "posted_at": "2026-12-28T13:06:09+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2137535632197218317"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2137535577297940905"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137569530566091081"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2137585240377786767"
     }
    ]
   }

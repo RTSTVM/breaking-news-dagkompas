@@ -1,4 +1,28 @@
 {
  "date": "2026-12-30",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c24694",
+   "headline_nl": "Taiwan reageert scherp op Trump: eiland zou deel van China zijn",
+   "summary_nl": "Taiwan wijst opmerkingen van de Amerikaanse president af waarin het eiland als onderdeel van China wordt beschreven. Taipei benadrukt de eigen zelfstandigheid en de spanningen rond de Straat van Taiwan nemen daarmee verder toe.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "chosen_at": "2026-12-30T10:49:47.876676+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138160102376907014",
+     "posted_at": "2026-12-30T06:27:48+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138224088292245966",
+     "posted_at": "2026-12-30T10:42:03+00:00"
+    }
+   ]
+  }
+ ]
 }
