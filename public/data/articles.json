@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:28:33.594276+00:00",
+ "generated": "2026-12-30T03:34:02.469361+00:00",
  "articles": [
   {
    "id": "c24593",
@@ -2470,6 +2470,32 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-29T05:17:47.270691+00:00"
+  },
+  {
+   "id": "c24014",
+   "headline": "Coinbase bevestigt verlies van 87,5 miljoen dollar door Solana-storingsfout",
+   "rubriek": "Tech",
+   "lead": "Coinbase heeft in een onderzoeksrapport bevestigd dat het zo'n 87,5 miljoen dollar aan bedrijfsgeld verloor door een fout in de verwerking van Solana-stortingen. De aanvaller testte de systemen al sinds mei 2025.",
+   "body": "Het rapport gaat over het incident van 25 december. Aanvallers misbruikten een fout in het platform en maakten volgens Coinbase naar schatting 87,5 miljoen dollar aan bedrijfsgeld buit. Eerder had de beurs nog geen verliesbedrag genoemd.\n\nOp de dag van de aanval liet Coinbase Support weten dat de aanvallers geen toegang hadden tot systemen of accounts. Een klein deel van het bedrijfsgeld verdween via een bug in het platform. Die bug is inmiddels verholpen. Coinbase zegt de verantwoordelijken op te sporen en te proberen het geld terug te halen. Klantgeld werd niet geraakt.\n\nHet analysebedrijf BitOK kwam eerder op 87,56 miljoen dollar. Volgens die analyse voerde de aanvaller 340 voorbereidende handelingen uit via 164 walletadressen en zijn er minstens 57 Coinbase-accounts aan de dader gekoppeld. De tests liepen ook langs andere beurzen, waaronder Kraken en KuCoin. Er is geen aanwijzing dat die zijn gehackt. In december deed de aanvaller 150 handelingen die BitOK omschrijft als oefenrondes. Twee dagen voor de aanval stortte hij 400.000 dollar en haalde er 97 seconden later 396.000 dollar weer af.\n\nDe truc draaide om token-accounts op Solana, waarin tokens staan met een vermelde eigenaar. Volgens BitOK maakte de aanvaller lege USDC-accounts aan en wees die toe aan Coinbase. Daarna sloot hij ze, opende ze op hetzelfde adres opnieuw onder een andere eigenaar en schoof het geld binnen één blok heen en weer. Coinbase lijkt stortingen te hebben bijgeschreven op basis van verouderde gegevens over wie de eigenaar was, schrijft BitOK. Coinbase heeft die verklaring niet bevestigd. \"De transacties waren echt\", aldus BitOK. \"De stortingen niet.\"\n\nZo'n 409.000 dollar werd volgens BitOK steeds opnieuw gebruikt voor 460 schijnstortingen met een waarde van bijna 177,9 miljoen dollar. Coinbase schreef er minstens 227 bij. Bijna 98 procent van het geschatte verlies ging binnen 35 minuten de deur uit. Zo'n 86,3 miljoen dollar kwam terecht op 44 Ethereum-adressen, in ETH en de stablecoin DAI. BitOK vond geen bewijs voor gestolen privésleutels of ongeautoriseerde toegang tot interne systemen van Coinbase.\n\nCoinbase deelde de details van de bug en de werkwijze van de aanvaller met Crypto-ISAC, een samenwerkingsverband van de sector, en met enkele beurzen die geen lid zijn. Beveiligingschef Jeff Lunglhofer zegt dat de openbare details volgen zodra vaststaat dat er elders in de sector geen kwetsbaarheden meer liggen.\n\nVoor Coinbase is het niet de eerste klap. In mei 2025 werd bekend dat criminelen supportmedewerkers in het buitenland hadden omgekocht om klantgegevens te stelen. De beurs weigerde toen een afpersingseis van 20 miljoen dollar en stelde datzelfde bedrag beschikbaar als beloning. De kosten van de opruiming schatte Coinbase op maximaal 400 miljoen dollar.",
+   "published_at": "2026-12-29T02:30:41+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137881334232007005"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2138026586674696349"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2138114233141547210"
+    }
+   ],
+   "image": null,
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-30T03:34:02.452412+00:00"
   },
   {
    "id": "c24011",
@@ -17436,34 +17462,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T09:39:14.860455+00:00"
-  },
-  {
-   "id": "c20429",
-   "headline": "Van Duijvenbode en Barney clashen voor WK darts, net als bij zijn WK-debuut",
-   "rubriek": "Sport",
-   "lead": "Dirk van Duijvenbode neemt het in de tweede ronde van het WK darts op tegen Raymond van Barneveld. Het is de openingspartij van de dinsdagavond in Alexandra Palace.",
-   "body": "Het is een Nederlandse onderlinge strijd. Van Duijvenbode trapt de avond af tegen Barney, die door de organisatie van de PDC een dartsicoon wordt genoemd.\n\nVoor Van Duijvenbode is het geen onbekend scenario. Ook bij zijn WK-debuut liep hij tegen zijn jeugdidool aan. Nu staat hij hem opnieuw tegenover zich.\n\n\"Barney is altijd goed tegen Nederlanders\", luidt de waarschuwing in de aanloop naar het duel.",
-   "published_at": "2026-12-22T07:51:53+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2135282161112829960"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135454072992129233"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c20429.jpg",
-    "credit": "AD Sportwereld",
-    "credit_url": "https://www.ad.nl/darts/dirk-van-duijvenbode-clasht-net-als-bij-wk-debuut-met-jeugdidool-barney-is-altijd-goed-tegen-nederlanders~a81f6e21/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T19:24:34.047936+00:00"
   }
  ]
 }

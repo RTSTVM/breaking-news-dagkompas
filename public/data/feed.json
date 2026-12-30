@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:25:21.600867+00:00",
+ "generated": "2026-12-30T03:30:30.160964+00:00",
  "news": [
   {
    "id": "c24593",
@@ -1920,6 +1920,29 @@
    ]
   },
   {
+   "id": "c24014",
+   "headline_nl": "Coinbase bevestigt verlies van 87,5 miljoen dollar door Solana-storingsfout",
+   "summary_nl": "Coinbase heeft in een onderzoeksrapport bevestigd dat ongeveer 87,5 miljoen dollar aan bedrijfsgeld is verloren door misbruik van een fout bij Solana-stortingen. De aanvaller testte de systemen al sinds mei 2025.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2026-12-30T03:30:30.160964+00:00",
+   "posted_at": "2026-12-29T02:30:41+00:00",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2137881334232007005"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2138026586674696349"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2138114233141547210"
+    }
+   ]
+  },
+  {
    "id": "c24011",
    "headline_nl": "Jeff Deutchman vertrekt als president van filmstudio Neon",
    "summary_nl": "Jeff Deutchman stapt op als president van Neon, het filmbedrijf achter onder meer grote arthouse-films. Over zijn opvolger en de reden van vertrek is nog niets bekendgemaakt.",
@@ -3353,33 +3376,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137493956388606191"
-    }
-   ]
-  },
-  {
-   "id": "c23581",
-   "headline_nl": "Trump: VS voeren 'extreem goede' gesprekken met Cuba",
-   "summary_nl": "President Trump zegt dat de Verenigde Staten in 'extreem goede' gesprekken zijn met Cuba. Eerder benadrukte minister Rubio dat Washington wil onderhandelen, maar opnieuw zal aanvallen als Havana niet meewerkt.",
-   "rubriek": "Buitenland",
-   "score": 8.4,
-   "verified_at": "2026-12-28T07:32:38.181016+00:00",
-   "posted_at": "2026-12-28T07:23:30+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137449347386130542"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137450017673932910"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2137450014528217156"
-    },
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2137449695027122673"
     }
    ]
   }
