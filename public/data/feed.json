@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:33:20.681059+00:00",
+ "generated": "2026-12-30T17:38:37.547825+00:00",
  "news": [
   {
    "id": "c25050",
@@ -17,6 +17,25 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2138323514377773093"
+    }
+   ]
+  },
+  {
+   "id": "c25034",
+   "headline_nl": "Díaz-Canel: Cuba 'zal niet knielen voor het keizerrijk'",
+   "summary_nl": "De Cubaanse president Miguel Díaz-Canel zegt dat Cuba niet voor het imperium zal buigen. De uitspraak volgt op de aanhoudende Amerikaanse druk op Havana.",
+   "rubriek": "Buitenland",
+   "score": 6.4,
+   "verified_at": "2026-12-30T17:38:37.547825+00:00",
+   "posted_at": "2026-12-30T16:14:41+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2138307799650111965"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2138326817865961883"
     }
    ]
   },
@@ -217,8 +236,8 @@
   },
   {
    "id": "c24954",
-   "headline_nl": "350 Russische en Oekraïense gevangenen uitgewisseld in grootste ruil van de oorlog",
-   "summary_nl": "Rusland en Oekraïne hebben elk 350 krijgsgevangenen vrijgelaten in de grootste uitwisseling sinds het begin van de oorlog. Het is de eerste fase van de ruil.",
+   "headline_nl": "Eerste fase grootste gevangenenruil Rusland-Oekraïne: 350 per kant; laatste ruil 7 januari",
+   "summary_nl": "Rusland en Oekraïne hebben in de eerste fase van de nieuwjaarsruil elk 350 gevangenen uitgewisseld. De laatste ruil staat voorlopig gepland op 7 januari, waarmee het totaal op 2.200 per kant zou komen.",
    "rubriek": "Buitenland",
    "score": 7.4,
    "verified_at": "2026-12-30T14:50:22.816157+00:00",
@@ -3317,29 +3336,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2137894943909703793"
-    }
-   ]
-  },
-  {
-   "id": "c24047",
-   "headline_nl": "Amerikaanse staatsobligaties dalen na aanval op Cuba",
-   "summary_nl": "Amerikaanse staatsobligaties zijn in waarde gedaald nu beleggers zich zorgen maken over de overheidsfinanciën en inflatie na de Amerikaanse aanval op Cuba. Bloomberg meldt dat de daling over de hele rentecurve te zien is.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-29T13:14:33.428774+00:00",
-   "posted_at": "2026-12-29T04:09:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137762801468776456"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/wsjmarkets/status/2137898519667044447"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137959094887600507"
     }
    ]
   }
