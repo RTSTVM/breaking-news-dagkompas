@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:18:47.032775+00:00",
+ "generated": "2026-12-30T12:24:00.521760+00:00",
  "news": [
   {
    "id": "c24886",
@@ -437,6 +437,25 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2138236405876752832"
+    }
+   ]
+  },
+  {
+   "id": "c24618",
+   "headline_nl": "Bomcycloon voorspeld met meer regen dan half jaar normaal in Los Angeles",
+   "summary_nl": "Een krachtige storm zou in Los Angeles in korte tijd meer dan de helft van de jaarlijkse neerslag brengen. Het weerbericht waarschuwt voor natte omstandigheden rond de jaarwisseling.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-30T12:24:00.521760+00:00",
+   "posted_at": "2026-12-30T03:04:57+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138109052962169137"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138249002952818812"
     }
    ]
   },
@@ -3389,25 +3408,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2137624058741002727"
-    }
-   ]
-  },
-  {
-   "id": "c23775",
-   "headline_nl": "Gecontroleerde sloop in Istanbul mislukt: gebouw valt op snelweg, niemand gewond",
-   "summary_nl": "Bij een gecontroleerde sloop in Istanbul kantelde een elf verdiepingen hoog gebouw richting een snelweg en beschadigde meerdere voertuigen. Er vielen geen doden of gewonden.",
-   "rubriek": "Binnenland",
-   "score": 5.35,
-   "verified_at": "2026-12-28T17:58:03.620408+00:00",
-   "posted_at": "2026-12-28T15:06:35+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137565882314297636"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2137607813761270147"
     }
    ]
   }
