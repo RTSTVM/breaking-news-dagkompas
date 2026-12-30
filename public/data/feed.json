@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T19:07:29.911137+00:00",
+ "generated": "2026-12-30T19:12:54.118180+00:00",
  "news": [
   {
    "id": "c25118",
@@ -21,6 +21,25 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2138350156047323369"
+    }
+   ]
+  },
+  {
+   "id": "c25115",
+   "headline_nl": "Brits echtpaar krijgt voorwaardelijke straf voor 84 honden in erbarmelijke omstandigheden",
+   "summary_nl": "Een Brits echtpaar heeft voorwaardelijke straffen gekregen voor dierenmishandeling. Het gezin hield 84 honden, onder wie 80 Springer Spaniels, in erbarmelijke omstandigheden.",
+   "rubriek": "Buitenland",
+   "score": 3.35,
+   "verified_at": "2026-12-30T19:12:54.118180+00:00",
+   "posted_at": "2026-12-30T18:15:24+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2138338176406098410"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138351347749794075"
     }
    ]
   },
@@ -1605,6 +1624,10 @@
     {
      "name": "Federal Reserve",
      "url": "https://x.com/federalreserve/status/2138349777398256080"
+    },
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/nicktimiraos/status/2138351388040294757"
     }
    ]
   },
@@ -3341,25 +3364,6 @@
     {
      "name": "Stephen Stapczynski",
      "url": "https://x.com/sstapczynski/status/2137805362392863046"
-    }
-   ]
-  },
-  {
-   "id": "c24101",
-   "headline_nl": "Bitcoin-ETF's in VS trekken 148 miljoen dollar aan, ether-ETF's verliezen",
-   "summary_nl": "Amerikaanse spot-bitcoin-ETF's kenden op 28 december netto instroom van 148 miljoen dollar, met BlackRock als grootste aanjager via het IBIT-fonds. Spot-ether-ETF's zagen juist een netto uitstroom van ruim 9 miljoen dollar.",
-   "rubriek": "Economie",
-   "score": 3.95,
-   "verified_at": "2026-12-29T09:05:29.069032+00:00",
-   "posted_at": "2026-12-29T06:57:28+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2137805183228825991"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://x.com/decryptmedia/status/2137836022880698706"
     }
    ]
   }
