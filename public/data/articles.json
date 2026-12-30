@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T15:02:55.639485+00:00",
+ "generated": "2026-12-30T15:08:06.055219+00:00",
  "articles": [
   {
    "id": "c24954",
@@ -414,6 +414,34 @@
    "written_at": "2026-12-30T14:51:44.770018+00:00"
   },
   {
+   "id": "c24845",
+   "headline": "Paus Leo XIV pleit voor gesprekken tussen VS en Cuba na luchtaanvallen",
+   "rubriek": "Buitenland",
+   "lead": "Paus Leo XIV dringt aan op gesprekken tussen de Verenigde Staten en Cuba. Het is zijn eerste reactie op de Amerikaanse luchtaanvallen op het eiland eerder deze week.",
+   "body": "De paus deed zijn oproep woensdag. Hij vraagt om spoedig overleg tussen Washington en Havana, nadat het Amerikaanse leger het eiland had aangevallen.\n\nLeo XIV stelt daarbij twee eisen. Het welzijn van het Cubaanse volk moet volgens hem voorop staan. Ook moet de nationale soevereiniteit van Cuba worden gerespecteerd.\n\nEerder had de paus zich niet over de kwestie uitgelaten. Zijn woensdagse oproep is de eerste keer dat hij zich uitspreekt over de luchtaanvallen.",
+   "published_at": "2026-12-30T11:12:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138231639104700657"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138288737180074316"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24845.jpg",
+    "credit": "Euronews",
+    "credit_url": "https://x.com/euronews/status/2138288737180074316",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-30T15:08:06.041107+00:00"
+  },
+  {
    "id": "c24843",
    "headline": "Nottingham Forest start gesprekken met Sporting over Maxi Araujo",
    "rubriek": "Sport",
@@ -661,7 +689,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/item_6_150417.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/item_6_150417.jpg",
+    "duration_s": 37
+   },
    "version": 2,
    "written_at": "2026-12-30T14:57:38.083144+00:00"
   },
@@ -17450,34 +17482,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T18:28:03.397935+00:00"
-  },
-  {
-   "id": "c20815",
-   "headline": "VS houden militaire oefeningen bij marinebasis Guantanamo, Havana vreest invasie",
-   "rubriek": "Buitenland",
-   "lead": "Het Amerikaanse leger voert trainingsoefeningen uit bij zijn marinebasis op Cuba. De communistische regering in Havana zegt zich voor te bereiden op een mogelijke gewapende invasie.",
-   "body": "Amerikaanse troepen houden oefeningen in de buurt van Cuba. Dat liet het Amerikaanse leger dinsdag weten. De trainingen vinden plaats nabij de marinebasis die de Verenigde Staten op het eiland hebben.\n\nDe oefeningen komen op een gespannen moment. Washington voert de druk op Havana op en dringt erop aan dat de Cubaanse regering het veld ruimt.\n\nDe Cubaanse leiding zegt zich schrap te zetten voor een mogelijke gewapende invasie.",
-   "published_at": "2026-12-22T16:03:05+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135405776017428538"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2135456738161647650"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/8079185/pexels-photo-8079185.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Art Guzman",
-    "credit_url": "https://www.pexels.com/@artguz",
-    "pexels_id": 8079185,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T19:35:09.134962+00:00"
   }
  ]
 }

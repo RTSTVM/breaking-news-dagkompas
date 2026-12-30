@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-30T15:01:02.166557+00:00",
+ "generated": "2026-12-30T15:06:29.412431+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-30T12:02:41.944169+00:00",
-   "summary": "De VS voerden een aanval uit op een marinewerf in Havana na maanden oplopende spanningen, en de FAA heeft het luchtruimverbod boven Cuba verruimd met uitzondering van Guantánamo Bay. Volgens Flightradar24 vertrok er vandaag pas het tweede vliegtuig uit Havana, terwijl dat er normaal 20 tot 30 zijn. In de VN veroordeelden 31 landen de aanval, waaronder China en Rusland scherp, en het Verenigd Koninkrijk kan de Amerikaanse militaire acties niet steunen.",
-   "count": 27,
+   "updated": "2026-12-30T15:06:02.324420+00:00",
+   "summary": "Paus Leo XIV roept de Verenigde Staten en Cuba op tot overleg na de Amerikaanse luchtaanvallen op een marinewerf in Havana. Volgens Bloomberg veroordeelden 31 landen de aanval in de VN, terwijl de Amerikaanse VN-ambassadeur Mike Waltz de aanvallen verdedigde. De Amerikaanse luchtvaartautoriteit FAA heeft het luchtruimverbod boven Cuba verruimd, met uitzondering van Guantánamo Bay, en er vertrekken nauwelijks vliegtuigen uit Havana.",
+   "count": 28,
    "updates": [
+    {
+     "cluster_id": "c24845",
+     "time": "2026-12-30T15:06:02.324420+00:00",
+     "headline": "Paus Leo XIV pleit voor gesprekken tussen VS en Cuba na luchtaanvallen",
+     "text": "Paus Leo XIV roept de Verenigde Staten en Cuba op tot overleg. Het is zijn eerste reactie op de Amerikaanse luchtaanvallen van deze week.",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://x.com/business/status/2138231639104700657"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://x.com/euronews/status/2138288737180074316"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c24566",
      "time": "2026-12-30T12:02:41.944169+00:00",

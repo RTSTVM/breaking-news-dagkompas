@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-30T15:01:44.279292+00:00",
+ "generated": "2026-12-30T15:07:28.286192+00:00",
  "videos": [
+  {
+   "date": "2026-12-30",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c24764",
+   "headline_nl": "Stellantis verkoopt belang in Amerikaans batterijjointventure aan Samsung SDI voor 812 mln dollar",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "duration_s": 37,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/item_6_150417.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/item_6_150417.jpg",
+   "produced_at": "2026-12-30T15:04:25.222227+00:00"
+  },
   {
    "date": "2026-12-30",
    "position": 5,
@@ -721,26 +734,14 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_2_034037.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_2_034037.jpg",
    "produced_at": "2026-12-17T03:40:42.784043+00:00"
-  },
-  {
-   "date": "2026-12-17",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c17447",
-   "headline_nl": "EU-leiders willen laatste twee toetredingsclusters Oekraïne en Moldavië voor eind jaar openen",
-   "rubriek": "Buitenland",
-   "duration_s": 34,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_1_013159.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_1_013159.jpg",
-   "produced_at": "2026-12-17T01:32:06.762593+00:00"
   }
  ],
  "show": {
   "date": "2026-12-30",
   "title": "Breaking News - de uitzending",
-  "duration_s": 230,
-  "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/uitzending_143840.mp4",
-  "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/uitzending_143840.jpg",
-  "produced_at": "2026-12-30T14:38:52.384183+00:00"
+  "duration_s": 225,
+  "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/uitzending_150717.mp4",
+  "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-30/uitzending_150717.jpg",
+  "produced_at": "2026-12-30T15:07:28.286140+00:00"
  }
 }

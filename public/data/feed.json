@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T15:00:50.256825+00:00",
+ "generated": "2026-12-30T15:06:02.324420+00:00",
  "news": [
   {
    "id": "c24954",
@@ -296,6 +296,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138285255979147620"
+    }
+   ]
+  },
+  {
+   "id": "c24845",
+   "headline_nl": "Paus Leo XIV pleit voor gesprekken tussen VS en Cuba na luchtaanvallen",
+   "summary_nl": "Paus Leo XIV roept de Verenigde Staten en Cuba op tot overleg. Het is zijn eerste reactie op de Amerikaanse luchtaanvallen van deze week.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-30T15:06:02.324420+00:00",
+   "posted_at": "2026-12-30T11:12:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138231639104700657"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138288737180074316"
     }
    ]
   },
@@ -3317,33 +3336,6 @@
     {
      "name": "WielerFlits",
      "url": "https://x.com/wielerflits/status/2137842630725628376"
-    }
-   ]
-  },
-  {
-   "id": "c23929",
-   "headline_nl": "HBO-serie Harry Potter trekt bijna 47 miljoen kijkers wereldwijd",
-   "summary_nl": "De nieuwe HBO-serie Harry Potter heeft in de eerste drie dagen naar schatting 46,8 tot bijna 47 miljoen kijkers wereldwijd getrokken. Het is een recordstart voor de kerstrelease.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.35,
-   "verified_at": "2026-12-28T20:19:17.873247+00:00",
-   "posted_at": "2026-12-28T20:13:59+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2137643294163132517"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2137643244318290213"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2137645039463579942"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137646535768670540"
     }
    ]
   }
