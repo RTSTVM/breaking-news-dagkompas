@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:25:39.486848+00:00",
+ "generated": "2026-12-30T06:30:43.699700+00:00",
  "news": [
   {
    "id": "c24651",
@@ -86,6 +86,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138104802701689205"
+    }
+   ]
+  },
+  {
+   "id": "c24577",
+   "headline_nl": "Bootongeluk Brazilië: moeder, baby en oppas dood; Santos-keeper vermist",
+   "summary_nl": "Bij een bootongeluk in Brazilië zijn een moeder, haar 11 maanden oude zoon en een oppas om het leven gekomen. Ploeggenoot Neymar is volgens AD Sportwereld eveneens vermist.",
+   "rubriek": "Sport",
+   "score": 4.85,
+   "verified_at": "2026-12-30T06:30:43.699700+00:00",
+   "posted_at": "2026-12-29T23:29:47+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2138054904534954459"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2138159749493612659"
     }
    ]
   },
@@ -3373,25 +3392,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2137523074459189290"
-    }
-   ]
-  },
-  {
-   "id": "c23608",
-   "headline_nl": "Onverwacht vertrek Israëlische topbankier drukt Tel Avivse aandelen",
-   "summary_nl": "Het onverwachte vertrek van een topbankier in Israël heeft de aandelen in Tel Aviv doen dalen. Het is nog onduidelijk wat de precieze reden van het vertrek is.",
-   "rubriek": "Economie",
-   "score": 5.8,
-   "verified_at": "2026-12-28T10:48:45.935061+00:00",
-   "posted_at": "2026-12-28T09:04:53+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2137474861198893235"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2137500078679945674"
     }
    ]
   }
