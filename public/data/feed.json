@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:28:07.912833+00:00",
+ "generated": "2026-12-30T23:33:19.523291+00:00",
  "news": [
   {
    "id": "c25249",
@@ -55,6 +55,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2138404825993973764"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2138416410061627649"
     }
    ]
   },
@@ -154,6 +158,25 @@
     {
      "name": "Flightradar24",
      "url": "https://x.com/flightradar24/status/2138383735913697770"
+    }
+   ]
+  },
+  {
+   "id": "c25195",
+   "headline_nl": "Verstappen trekt veel aandacht in de VS en zorgt voor primeur richting 24 Uur van Daytona",
+   "summary_nl": "Max Verstappen veroorzaakt veel belangstelling in Amerika in aanloop naar de 24 Uur van Daytona. Volgens Telesport levert zijn aanwezigheid nu al een primeur op voor de race.",
+   "rubriek": "Sport",
+   "score": 3.15,
+   "verified_at": "2026-12-30T23:33:19.523291+00:00",
+   "posted_at": "2026-12-30T20:59:27+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2138379461531680967"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138416653830377907"
     }
    ]
   },
@@ -3349,25 +3372,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2137881893752447035"
-    }
-   ]
-  },
-  {
-   "id": "c24204",
-   "headline_nl": "Eisenkot staat voor de opgave om geweldadige protesten in Israël te bedwingen",
-   "summary_nl": "The Times of Israel meldt in een liveblog dat minister Eisenkot onder druk staat om de golf van gewelddadige protesten in Israël te stoppen. De ontwikkelingen zijn nog gaande.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-29T17:52:19.603120+00:00",
-   "posted_at": "2026-12-29T11:00:59+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2137866463104860171"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2137968169675321540"
     }
    ]
   }
