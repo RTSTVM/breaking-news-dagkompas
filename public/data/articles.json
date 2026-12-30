@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T09:23:00.964230+00:00",
+ "generated": "2026-12-30T09:28:17.913900+00:00",
  "articles": [
   {
    "id": "c24760",
@@ -212,6 +212,38 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-30T07:55:25.731219+00:00"
+  },
+  {
+   "id": "c24601",
+   "headline": "Twee F-16-gevechtsjets botsen op taxibaan in Arizona",
+   "rubriek": "Buitenland",
+   "lead": "Twee F-16-gevechtsjets zijn dinsdag op een taxibaan van Tucson International Airport in Arizona op elkaar gebotst. Beide piloten kwamen er volgens een woordvoerder van de Amerikaanse luchtmacht zonder zichtbaar letsel vanaf.",
+   "body": "De straaljagers raakten elkaar op de taxibaan, dus nog voor de start of na de landing. Het toestel dat achter reed, raakte de staart van het toestel ervoor. Dat meldt een woordvoerder van de Amerikaanse luchtmacht.\n\nBeide piloten wisten op tijd uit de toestellen te komen. Volgens de woordvoerder hebben ze geen zichtbare verwondingen.\n\nNa de botsing braken er brandjes uit. Volgens lokale media bluste de brandweer die. Onbevestigde beelden op sociale media tonen twee F-16's op het platform, bedekt met wat blusschuim lijkt te zijn.\n\nEen later bericht spreekt van Taiwanese F-16's die tijdens een trainingsmissie in de Verenigde Staten met elkaar in botsing kwamen.",
+   "published_at": "2026-12-30T02:11:27+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138095590198448159"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138153096262082766"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138203884854419596"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c24601.jpg",
+    "credit": "South China Morning Post",
+    "credit_url": "https://x.com/scmpnews/status/2138095590198448159",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-30T09:28:17.900837+00:00"
   },
   {
    "id": "c24593",
@@ -17442,34 +17474,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-22T11:11:56.689502+00:00"
-  },
-  {
-   "id": "c20494",
-   "headline": "US-futures lager na vierdaagse rally, Congres beperkt AI-chipexport naar China",
-   "rubriek": "Economie",
-   "lead": "Amerikaanse aandelenfutures wijzen op een lagere opening van Wall Street na vier dagen stijging. Het Congres wil de toegang van China tot AI-chips beperken, wat het risico op vergelding door Peking vergroot.",
-   "body": "De futures op de Amerikaanse beurzen staan in het rood. Daarmee dreigt een einde te komen aan een rally van vier handelsdagen op Wall Street.\n\nAanleiding is een stap van het Amerikaanse Congres. Dat wil beperken in hoeverre China kan beschikken over chips voor kunstmatige intelligentie. Beleggers houden rekening met het risico dat Peking daar met tegenmaatregelen op reageert.\n\nDe maatregelen drukken ook de koersen van chipbedrijven. Aandelen in de sector staan onder druk door de Amerikaanse exportbeperkingen.",
-   "published_at": "2026-12-22T09:48:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2135311395268780509"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2135328733544235227"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/40342986/pexels-photo-40342986.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Ivan Chumak",
-    "credit_url": "https://www.pexels.com/@iohichu",
-    "pexels_id": 40342986,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-22T11:12:02.210514+00:00"
   }
  ]
 }
