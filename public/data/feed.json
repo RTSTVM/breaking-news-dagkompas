@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-30T15:42:46.838692+00:00",
+ "generated": "2026-12-30T15:48:00.624786+00:00",
  "news": [
+  {
+   "id": "c25001",
+   "headline_nl": "New York finaliseert stablecoinregels in lijn met de Amerikaanse GENIUS Act",
+   "summary_nl": "De Amerikaanse toezichthouder NYDFS heeft zijn regels voor stablecoins afgerond om aan te sluiten bij de GENIUS Act, die over 19 dagen ingaat. De toezichthouder wil het kader snel laten certificeren door de federale overheid.",
+   "rubriek": "Economie",
+   "score": 5.35,
+   "verified_at": "2026-12-30T15:48:00.624786+00:00",
+   "posted_at": "2026-12-30T15:22:53+00:00",
+   "sources": [
+    {
+     "name": "Eleanor Terrett",
+     "url": "https://x.com/eleanorterrett/status/2138294760280297746"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://x.com/coindesk/status/2138300326671528016"
+    }
+   ]
+  },
   {
    "id": "c24992",
    "headline_nl": "Vlucht MX1677 meldt noodcode 7700 bij nadering op Orlando",
@@ -3297,29 +3316,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137854030181253323"
-    }
-   ]
-  },
-  {
-   "id": "c23958",
-   "headline_nl": "Netanyahu weigert de officiële ambtswoning van de premier te verlaten",
-   "summary_nl": "Volgens Haaretz weigert premier Netanyahu zijn officiële ambtswoning te verlaten, die eigendom is van de staat. Het bericht geeft geen details over een termijn of mogelijke gevolgen.",
-   "rubriek": "Buitenland",
-   "score": 4.95,
-   "verified_at": "2026-12-29T03:05:06.080061+00:00",
-   "posted_at": "2026-12-28T21:45:08+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2137666180605255886"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2137746391510270218"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2137809616398414079"
     }
    ]
   }
