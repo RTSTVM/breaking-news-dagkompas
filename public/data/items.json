@@ -107,6 +107,29 @@
      "posted_at": "2026-12-30T14:15:05+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c24865",
+   "headline_nl": "Eisenkot ontkent akkoord over terugtrekking uit Syrisch gebied",
+   "summary_nl": "De Israëlische premier Eisenkot wijst een bericht van de hand dat hij heeft ingestemd met een terugtrekking uit Syrisch grondgebied. Hij zegt wel open te staan voor gesprekken met Damascus.",
+   "rubriek": "Buitenland",
+   "score": 5.6,
+   "chosen_at": "2026-12-30T14:50:22.816157+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2138242148914872775",
+     "posted_at": "2026-12-30T11:53:49+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138285255979147620",
+     "posted_at": "2026-12-30T14:45:07+00:00"
+    }
+   ]
   }
  ]
 }
