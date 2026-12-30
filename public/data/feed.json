@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-30T15:16:37.866861+00:00",
+ "generated": "2026-12-30T15:21:53.169238+00:00",
  "news": [
+  {
+   "id": "c24992",
+   "headline_nl": "Vlucht MX1677 meldt noodcode 7700 bij nadering op Orlando",
+   "summary_nl": "Vliegtuig MX1677 van Windsor Locks naar Orlando heeft squawk 7700 ingesteld, de internationale noodcode, tijdens de nadering op Orlando. De reden van de melding en de situatie aan boord zijn nog niet bekend.",
+   "rubriek": "Buitenland",
+   "score": 4.25,
+   "verified_at": "2026-12-30T15:21:53.169238+00:00",
+   "posted_at": "2026-12-30T15:08:12+00:00",
+   "sources": [
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2138291066222878854"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/airnavradar/status/2138294152400183754"
+    }
+   ]
+  },
   {
    "id": "c24966",
    "headline_nl": "Soros geeft Open Society Foundations controle over zijn familiekantoor",
@@ -189,6 +208,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138279016972841417"
+    }
+   ]
+  },
+  {
+   "id": "c24891",
+   "headline_nl": "Wall Street-banken profiteren van groei in handel en leverage voor hedgefondsen",
+   "summary_nl": "Grote Amerikaanse banken boeken winst door sterk toegenomen zaken rond de afhandeling van handel en leverage voor hedgefondsen. Dat blijkt uit een analyse van Bloomberg.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-30T15:21:53.169238+00:00",
+   "posted_at": "2026-12-30T12:18:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138248247009267875"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138293286787772419"
     }
    ]
   },
@@ -483,6 +521,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138211808305467548"
+    },
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/breakingdefense/status/2138294043683569795"
     }
    ]
   },
@@ -731,6 +773,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2138201460470931804"
+    }
+   ]
+  },
+  {
+   "id": "c24706",
+   "headline_nl": "Oorlog Oekraïne: tijdelijk staakt van aanvallen, maar geen zicht op langetermijnakkoord",
+   "summary_nl": "Partijen hebben afgesproken tijdelijk aanvallen te staken, maar er is nog geen vooruitgang richting een duurzaam staakt-het-vuren of een einde aan de oorlog. Euronews noemt het de bloedigste Europese oorlog sinds de Tweede Wereldoorlog.",
+   "rubriek": "Buitenland",
+   "score": 5.1,
+   "verified_at": "2026-12-30T15:21:53.169238+00:00",
+   "posted_at": "2026-12-30T07:05:23+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138169561803272431"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2138293639084175629"
     }
    ]
   },
@@ -3259,83 +3320,6 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2137672658481234063"
-    }
-   ]
-  },
-  {
-   "id": "c23955",
-   "headline_nl": "Stroomstoring PI Rotterdam De Schie hersteld; incident afgerond, geen gewonden",
-   "summary_nl": "De stroom in de gehele PI is weer ingeschakeld en de voorziening is stabiel. De hulpdiensten hebben het terrein verlaten en het incident is overgedragen aan de PI.",
-   "rubriek": "Binnenland",
-   "score": 4.9,
-   "verified_at": "2026-12-28T22:18:24.100301+00:00",
-   "posted_at": "2026-12-28T21:38:30+00:00",
-   "sources": [
-    {
-     "name": "Politie Eenheid Rotterdam",
-     "url": "https://x.com/pol_rotterdam/status/2137664514367914442"
-    },
-    {
-     "name": "Politie Eenheid Rotterdam",
-     "url": "https://x.com/pol_rotterdam/status/2137664512484323722"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137672901784461743"
-    },
-    {
-     "name": "Politie Eenheid Rotterdam",
-     "url": "https://x.com/pol_rotterdam/status/2137693255651447205"
-    }
-   ]
-  },
-  {
-   "id": "c23950",
-   "headline_nl": "VS haalt CXMT van Pentagon-lijst met Chinese militaire bedrijven",
-   "summary_nl": "Het Pentagon heeft het Chinese chipbedrijf CXMT van zijn lijst met Chinese militaire bedrijven gehaald, blijkt uit een officieel bericht. Het besluit kan gevolgen hebben voor de handelsrelatie tussen de VS en China in de chipsector.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-28T21:57:56.704489+00:00",
-   "posted_at": "2026-12-28T21:28:54+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137662098612392324"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2137668160023130298"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137708440587784693"
-    }
-   ]
-  },
-  {
-   "id": "c23943",
-   "headline_nl": "VN-Veiligheidsraad houdt dinsdag spoedzitting over Cuba",
-   "summary_nl": "De VN-Veiligheidsraad komt dinsdag in spoedzitting bijeen over de situatie rond Cuba na de Amerikaanse aanvallen. Het bericht verwijst naar een liveblog van het Reformatorisch Dagblad.",
-   "rubriek": "Buitenland",
-   "score": 7.0,
-   "verified_at": "2026-12-28T21:42:19.471077+00:00",
-   "posted_at": "2026-12-28T21:01:37+00:00",
-   "sources": [
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2137655229269315648"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137663913097306242"
-    },
-    {
-     "name": "Farnaz Fassihi",
-     "url": "https://x.com/farnazfassihi/status/2137682100392255586"
-    },
-    {
-     "name": "Farnaz Fassihi",
-     "url": "https://x.com/farnazfassihi/status/2137681987695714382"
     }
    ]
   }
