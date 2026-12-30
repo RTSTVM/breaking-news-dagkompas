@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:49:17.279965+00:00",
+ "generated": "2026-12-30T21:54:25.804733+00:00",
  "news": [
   {
    "id": "c25197",
@@ -565,6 +565,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2138332197882941625"
+    }
+   ]
+  },
+  {
+   "id": "c24963",
+   "headline_nl": "Ex-aartsbisschop van Rabat beschuldigd van seksueel geweld door minstens vijf vrouwen",
+   "summary_nl": "Minstens vijf vrouwen beschuldigen de inmiddels afgetreden aartsbisschop van Rabat van seksueel geweld en ongepast gedrag. De kardinaal ontkent alle beschuldigingen.",
+   "rubriek": "Buitenland",
+   "score": 4.6,
+   "verified_at": "2026-12-30T21:54:25.804733+00:00",
+   "posted_at": "2026-12-30T14:15:15+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138277741409563058"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138392674432659713"
     }
    ]
   },
@@ -3385,25 +3404,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2138240693969604751"
-    }
-   ]
-  },
-  {
-   "id": "c24174",
-   "headline_nl": "Cees Grimbergen (75) zwaait af als presentator van Met het oog op morgen",
-   "summary_nl": "Presentator Cees Grimbergen stopt bij het programma Met het oog op morgen. Hij blikt met enige weemoed terug op zijn werk.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.95,
-   "verified_at": "2026-12-29T10:43:58.065346+00:00",
-   "posted_at": "2026-12-29T09:37:17+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137845400732098630"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137861259454226783"
     }
    ]
   }
