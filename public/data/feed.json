@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-30T23:23:00.262884+00:00",
+ "generated": "2026-12-30T23:28:07.912833+00:00",
  "news": [
+  {
+   "id": "c25249",
+   "headline_nl": "Duizenden kilo's vuurwerk gevonden in bedrijfspand van 68-jarige man",
+   "summary_nl": "In een bedrijfspand van een 68-jarige man zijn duizenden kilo's vuurwerk aangetroffen. De politie onderzoekt de zaak, die volgens De Telegraaf tientallen mensen in gevaar heeft gebracht.",
+   "rubriek": "Binnenland",
+   "score": 4.2,
+   "verified_at": "2026-12-30T23:28:07.912833+00:00",
+   "posted_at": "2026-12-30T23:17:02+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138414084823351595"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138415118706766227"
+    }
+   ]
+  },
   {
    "id": "c25236",
    "headline_nl": "Lloyds-topman Charlie Nunn geridderd in Britse New Year Honours",
@@ -3349,25 +3368,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2137968169675321540"
-    }
-   ]
-  },
-  {
-   "id": "c24206",
-   "headline_nl": "Zweeds fraudeonderzoek raakt ook Ajax-transfer",
-   "summary_nl": "In Zweden loopt een grootschalig fraudeonderzoek, en ook een transfer naar Ajax wordt onder de loep genomen. Het onderzoek is nog in een vroeg stadium.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-29T11:14:57.252767+00:00",
-   "posted_at": "2026-12-29T10:57:44+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137865646469775658"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137868742285464058"
     }
    ]
   }
