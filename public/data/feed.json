@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T07:20:53.381868+00:00",
+ "generated": "2026-12-31T07:26:09.559106+00:00",
  "news": [
+  {
+   "id": "c25375",
+   "headline_nl": "ASN Bank legt openen van nieuwe rekeningen stil en haalt diensten offline door cyberdreiging",
+   "summary_nl": "ASN Bank heeft het openen van nieuwe rekeningen tijdelijk stilgelegd vanwege cyberaanvallen. Eerder haalde de bank al diensten offline vanwege de cyberdreiging.",
+   "rubriek": "Tech",
+   "score": 7.05,
+   "verified_at": "2026-12-31T07:26:09.559106+00:00",
+   "posted_at": "2026-12-31T07:15:09+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138534407472316469"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138536045767442623"
+    }
+   ]
+  },
   {
    "id": "c25353",
    "headline_nl": "Touringcar verongelukt in Turkije: 23 doden en 25 gewonden",
@@ -174,6 +193,25 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2138502187030389057"
+    }
+   ]
+  },
+  {
+   "id": "c25280",
+   "headline_nl": "Bitcoin boven 50.000 dollar; ontwikkelaars naderen akkoord over beveiligingsupgrade",
+   "summary_nl": "Bitcoin herstelde op de laatste handelsdag van 2026 naar boven de 50.000 dollar. Ontwikkelaars van het netwerk komen volgens Bloomberg dichter bij een consensus over een verbeterd beveiligingspad voor de oorspronkelijke cryptovaluta.",
+   "rubriek": "Economie",
+   "score": 4.95,
+   "verified_at": "2026-12-31T07:26:09.559106+00:00",
+   "posted_at": "2026-12-31T01:30:18+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138447624336240868"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2138535469000388758"
     }
    ]
   },
@@ -3350,56 +3388,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2137983273397559570"
-    }
-   ]
-  },
-  {
-   "id": "c24347",
-   "headline_nl": "Politie schiet twee agressieve honden dood na bijtincident",
-   "summary_nl": "Na een bijtincident heeft de politie twee agressieve honden doodgeschoten. Er is verder niets bekend over het incident.",
-   "rubriek": "Binnenland",
-   "score": 4.2,
-   "verified_at": "2026-12-29T15:56:56.979123+00:00",
-   "posted_at": "2026-12-29T15:04:38+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2137927779421401422"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137938891151712733"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137943825565745429"
-    }
-   ]
-  },
-  {
-   "id": "c24345",
-   "headline_nl": "Google: hack Gemini 4-broncode is 'materieel', oorzaak blijft onbekend",
-   "summary_nl": "Google zegt dat de diefstal van de Gemini 4-broncode materieel was, maar geeft niet aan waarom. De FBI onderzoekt de zaak.",
-   "rubriek": "Tech",
-   "score": 4.55,
-   "verified_at": "2026-12-29T15:41:23.604887+00:00",
-   "posted_at": "2026-12-29T15:00:45+00:00",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/bleepincomputer/status/2137926805772275716"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/bleepincomputer/status/2137927421022122245"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137934935528759622"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137945230007566622"
     }
    ]
   }
