@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T22:22:00.915619+00:00",
+ "generated": "2026-12-31T22:27:05.878930+00:00",
  "news": [
+  {
+   "id": "c25738",
+   "headline_nl": "Agent lichtgewond door vuurwerk in Puttershoek; politie onderzoekt toedracht",
+   "summary_nl": "Rond 21.25 uur is vuurwerk gericht op agenten aan de Oranjelaan Westzijde in Puttershoek. Een agent raakte hierbij lichtgewond, en de politie doet onderzoek naar de toedracht.",
+   "rubriek": "Binnenland",
+   "score": 5.25,
+   "verified_at": "2026-12-31T22:27:05.878930+00:00",
+   "posted_at": "2026-12-31T21:33:35+00:00",
+   "sources": [
+    {
+     "name": "Politie Eenheid Rotterdam",
+     "url": "https://x.com/pol_rotterdam/status/2138750439323828728"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138761596629295173"
+    }
+   ]
+  },
   {
    "id": "c25731",
    "headline_nl": "Trump benoemt Zeldin tot waarnemend VN-ambassadeur en laat hem ook EPA-baan behouden",
@@ -45,8 +64,8 @@
   },
   {
    "id": "c25723",
-   "headline_nl": "Persoon overleden bij vuurwerkincident in Oldenzaal",
-   "summary_nl": "Bij een vuurwerkincident in Oldenzaal is een persoon om het leven gekomen. Meer details over de toedracht zijn nog niet bekend.",
+   "headline_nl": "Slachtoffer vuurwerkongeluk Oldenzaal is 40-jarige man",
+   "summary_nl": "Bij een vuurwerkincident in Oldenzaal is een persoon overleden. Het slachtoffer blijkt een 40-jarige man te zijn.",
    "rubriek": "Binnenland",
    "score": 5.85,
    "verified_at": "2026-12-31T20:59:38.006018+00:00",
@@ -3321,29 +3340,6 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2138236486705184910"
-    }
-   ]
-  },
-  {
-   "id": "c24796",
-   "headline_nl": "Spandoek tegen Kevin De Bruyne bij Napoli, PSV-target krijgt vernietigende boodschap",
-   "summary_nl": "Tijdens de wedstrijd van Napoli kreeg Kevin De Bruyne een vernietigend spandoek te zien met de tekst 'Je hebt niets begrepen van Napels'. De Belgische middenvelder wordt in verband gebracht met een transfer naar PSV.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-30T10:03:18.512309+00:00",
-   "posted_at": "2026-12-30T09:48:30+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2138210610512859154"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138213075564081299"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138219749352071560"
     }
    ]
   }
