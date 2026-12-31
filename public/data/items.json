@@ -48,6 +48,29 @@
      "posted_at": "2026-12-31T08:14:45+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c25441",
+   "headline_nl": "Man schiet negenjarig Roma-meisje dood in Hongarije na racistische berichten",
+   "summary_nl": "In Hongarije is een negenjarig Roma-meisje doodgeschoten door een man die eerder racistische berichten had geplaatst. De zaak roept zorgen op over racisme en geweld tegen Roma in het land.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "chosen_at": "2026-12-31T10:32:45.074975+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138569721456841173",
+     "posted_at": "2026-12-31T09:35:28+00:00"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138582648393982251",
+     "posted_at": "2026-12-31T10:26:50+00:00"
+    }
+   ]
   }
  ]
 }
