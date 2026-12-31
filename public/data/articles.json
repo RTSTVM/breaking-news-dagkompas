@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:01:55.429486+00:00",
+ "generated": "2026-12-31T18:07:07.190938+00:00",
  "articles": [
   {
    "id": "c25640",
@@ -28,6 +28,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-31T17:41:37.192433+00:00"
+  },
+  {
+   "id": "c25632",
+   "headline": "Sydney begroet 2027 met vuurwerk boven de haven",
+   "rubriek": "Cultuur en leven",
+   "lead": "Sydney heeft 2027 ingeluid met vuurwerk boven de haven. De Australische havenstad was een van de eerste grote steden ter wereld die het nieuwe jaar verwelkomde.",
+   "body": "Vrijdagochtend vroeg, lokale tijd, lichtte het vuurwerk de hemel boven Sydney op. De show werd omschreven als spectaculair.\n\nSydney noemt zichzelf de nieuwjaarshoofdstad van de wereld. Dankzij de ligging in een van de eerste tijdzones die het nieuwe jaar bereiken, is de stad traditioneel een van de eerste grote steden die 2027 begroetten.",
+   "published_at": "2026-12-31T16:49:54+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2138679049723506803"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138695775865483315"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c25632.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/afp/status/2138679049723506803",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-31T18:07:07.176968+00:00"
   },
   {
    "id": "c25618",
@@ -17408,34 +17436,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-23T20:01:42.068533+00:00"
-  },
-  {
-   "id": "c21681",
-   "headline": "Palo Alto Networks doet overname om beveiligingslekken sneller te dichten",
-   "rubriek": "Tech",
-   "lead": "Palo Alto Networks neemt het Israëlische beveiligingsbedrijf Terra Security over. Met de aankoop wil het concern organisaties helpen om kwetsbaarheden te dichten voordat AI-aanvallers er misbruik van maken.",
-   "body": "Palo Alto Networks maakte woensdag bekend dat het Terra Security koopt. Het bedrijf noemt de overnamesom niet. Het Israëlische techmedium Calcalist meldt dat de prijs 550 miljoen dollar bedraagt. Haaretz schreef over een deal van meer dan 450 miljoen dollar.\n\nTerra Security maakt beveiligingsproducten waarmee bedrijven hun netwerken en webapplicaties op de proef kunnen stellen. Daarvoor combineert de startup AI-agenten en mensen. Zij bootsen cyberaanvallen na om zwakke plekken op te sporen. Het idee is dat een bedrijf een lek dicht voordat een kwaadwillende het kan gebruiken.\n\nDe overname moet Palo Alto helpen zich te verdedigen tegen cyberaanvallen die steeds vaker door AI worden aangestuurd. Die aanvallen namen de afgelopen maanden toe door de komst en verspreiding van opensource hackingtools.\n\nPalo Alto levert beveiligingsproducten en -technologie aan grote bedrijven. Het concern wil de software van Terra inbouwen in zijn eigen pakket aan producten.\n\nCEO Nikesh Arora zegt dat Terra organisaties zal helpen om kwetsbaarheden die te misbruiken zijn te vinden en te herstellen, voordat AI-aanvallers ze als wapen kunnen inzetten.",
-   "published_at": "2026-12-23T18:15:04+00:00",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://x.com/techcrunch/status/2135801377121091721"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2135899521926205884"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21681.webp",
-    "credit": "TechCrunch",
-    "credit_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/?utm_medium=organic_social&utm_source=TWITTER",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-24T00:57:27.684713+00:00"
   }
  ]
 }
