@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T00:35:07.846650+00:00",
+ "generated": "2026-12-31T00:40:18.040830+00:00",
  "news": [
+  {
+   "id": "c25269",
+   "headline_nl": "Goudprijs daalt sterkst sinds 2013; Indiase leningsector onder druk",
+   "summary_nl": "De goudprijs kende de grootste daling sinds 2013, wat de booming leningsector in India in gevaar kan brengen. Leningen met goud als onderpand worden daardoor risicovoller.",
+   "rubriek": "Economie",
+   "score": 3.55,
+   "verified_at": "2026-12-31T00:40:18.040830+00:00",
+   "posted_at": "2026-12-31T00:28:08+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2138431978798010794"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138433216591610275"
+    }
+   ]
+  },
   {
    "id": "c25257",
    "headline_nl": "Rose Parade in Pasadena verplaatst naar 2 januari; organisatie noemt 1 januari onveilig",
@@ -3357,25 +3376,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2137943352406393127"
-    }
-   ]
-  },
-  {
-   "id": "c24230",
-   "headline_nl": "Winterstorm aan Amerikaanse noordoostkust eist drie levens; westkust bereidt zich voor",
-   "summary_nl": "Bij stormen in het noordoosten van de VS zijn drie mensen omgekomen, meldt de BBC. Aan de Amerikaanse westkust worden de komende dagen eveneens zware weersomstandigheden verwacht.",
-   "rubriek": "Buitenland",
-   "score": 4.6,
-   "verified_at": "2026-12-29T17:15:46.157990+00:00",
-   "posted_at": "2026-12-29T11:48:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137878311569133982"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2137960007459107242"
     }
    ]
   }
