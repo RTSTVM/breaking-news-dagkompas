@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-31T18:24:41.818280+00:00",
+ "generated": "2026-12-31T18:29:47.927550+00:00",
  "news": [
+  {
+   "id": "c25650",
+   "headline_nl": "Filmstudio A24 koopt Los Feliz Theatre in Los Angeles; heropening in 2027",
+   "summary_nl": "Filmstudio A24 heeft het Los Feliz Theatre in Los Angeles overgenomen. De bioscoop sluit voor renovatie en gaat in 2027 weer open.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2026-12-31T18:29:47.927550+00:00",
+   "posted_at": "2026-12-31T17:34:50+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2138690357395341406"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138696573915930782"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2138703535273324824"
+    }
+   ]
+  },
   {
    "id": "c25640",
    "headline_nl": "Bitcoin-ontwikkelaars publiceren drie conceptvoorstellen voor Waystone-upgrade",
@@ -3325,25 +3348,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2138228121039941765"
-    }
-   ]
-  },
-  {
-   "id": "c24655",
-   "headline_nl": "Grote steden zien vooralsnog minder vuurwerkoverlast",
-   "summary_nl": "Grote Nederlandse steden melden tot nu toe minder overlast door vuurwerk dan in voorgaande jaren. De definitieve cijfers zijn nog niet bekend.",
-   "rubriek": "Binnenland",
-   "score": 4.8,
-   "verified_at": "2026-12-30T10:29:08.966146+00:00",
-   "posted_at": "2026-12-30T05:12:13+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2138141082336854419"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2138218845118640323"
     }
    ]
   }
