@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T02:37:44.005778+00:00",
+ "generated": "2026-12-31T02:42:52.279491+00:00",
  "news": [
   {
    "id": "c25285",
@@ -254,6 +254,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138427933609857244"
+    }
+   ]
+  },
+  {
+   "id": "c25201",
+   "headline_nl": "Arsenal wint met 2-1 bij Fulham en overwintert als koploper van de Premier League",
+   "summary_nl": "Arsenal heeft met 2-1 gewonnen bij Fulham in de Premier League. Daarmee eindigt de club 2026 bovenaan de competitietabel.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2026-12-31T02:42:52.279491+00:00",
+   "posted_at": "2026-12-30T21:21:50+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138385348472254759"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2138463904636567878"
     }
    ]
   },
@@ -3353,33 +3372,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137892823500263889"
-    }
-   ]
-  },
-  {
-   "id": "c24241",
-   "headline_nl": "NEC: Dick Schreuder vertrekt naar Sporting Kansas City, Christian Titz opvolger",
-   "summary_nl": "Dick Schreuder verlaat NEC voor Sporting Kansas City. NEC heeft de 55-jarige Christian Titz aangesteld als zijn opvolger.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-29T14:06:34.784196+00:00",
-   "posted_at": "2026-12-29T12:06:03+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137882841052536883"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2137911879544586676"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137914033588085155"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2137918865984373159"
     }
    ]
   }
