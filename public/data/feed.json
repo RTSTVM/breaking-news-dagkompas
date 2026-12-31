@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T11:45:08.663485+00:00",
+ "generated": "2026-12-31T11:50:18.690253+00:00",
  "news": [
   {
    "id": "c25481",
@@ -162,6 +162,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2138561568321290347"
+    }
+   ]
+  },
+  {
+   "id": "c25399",
+   "headline_nl": "Politie neemt 3.000 kilo vuurwerk in beslag in Wateringen",
+   "summary_nl": "De politie heeft in Wateringen zo'n 3.000 kilo vuurwerk in beslag genomen, zo meldt NU.nl met video. Het gaat om een actie rond de jaarwisseling.",
+   "rubriek": "Binnenland",
+   "score": 4.85,
+   "verified_at": "2026-12-31T11:50:18.690253+00:00",
+   "posted_at": "2026-12-31T08:06:22+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138547297461968963"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138602567533834565"
     }
    ]
   },
@@ -3333,33 +3352,6 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2138002850684739991"
-    }
-   ]
-  },
-  {
-   "id": "c24492",
-   "headline_nl": "Tottenham en Brighton spelen 1-1; Marmoush scoorde na zijn rentree",
-   "summary_nl": "Tottenham en Brighton staan op 1-1 volgens FT. Marmoush maakte na zijn rentree de openingstreffer voor Tottenham.",
-   "rubriek": "Sport",
-   "score": 5.0,
-   "verified_at": "2026-12-30T11:21:08.341948+00:00",
-   "posted_at": "2026-12-29T19:35:28+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2137995939516383274"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138023306364412414"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138160019921072477"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/skysportsnews/status/2138232422097371519"
     }
    ]
   }
