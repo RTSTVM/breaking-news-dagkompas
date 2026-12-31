@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:35:50.188528+00:00",
+ "generated": "2026-12-31T21:40:59.881503+00:00",
  "news": [
   {
    "id": "c25731",
@@ -285,6 +285,29 @@
     {
      "name": "The Information",
      "url": "https://x.com/theinformation/status/2138711868436791488"
+    }
+   ]
+  },
+  {
+   "id": "c25609",
+   "headline_nl": "Iran bereidt zich voor op 'geen oorlog, geen vrede', maar hernieuwde gevechten dreigen",
+   "summary_nl": "Iran lijkt zich in te stellen op een status quo waarin er geen oorlog en geen vrede is. Tegelijkertijd dreigen hernieuwde gevechten met de VS en Israël.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-31T21:40:59.881503+00:00",
+   "posted_at": "2026-12-31T16:01:00+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138666743673373078"
+    },
+    {
+     "name": "Farnaz Fassihi",
+     "url": "https://x.com/farnazfassihi/status/2138751307355914559"
+    },
+    {
+     "name": "Farnaz Fassihi",
+     "url": "https://x.com/farnazfassihi/status/2138750975296831813"
     }
    ]
   },
@@ -3321,33 +3344,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138309697857798229"
-    }
-   ]
-  },
-  {
-   "id": "c24794",
-   "headline_nl": "Turkije heeft S-400's het land uit, weg vrij voor F-35-aankoop",
-   "summary_nl": "Turkije zegt dat de Russische S-400-luchtverdedigingssystemen het land uit zijn. Daarmee lijkt de weg vrij voor de aankoop van F-35-gevechtsjets uit de Verenigde Staten.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-30T09:58:07.199440+00:00",
-   "posted_at": "2026-12-30T09:41:49+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2138208927653482877"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138211808305467548"
-    },
-    {
-     "name": "Breaking Defense",
-     "url": "https://x.com/breakingdefense/status/2138294043683569795"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2138372137966600408"
     }
    ]
   }
