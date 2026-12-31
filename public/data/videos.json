@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-31T13:31:01.645660+00:00",
+ "generated": "2026-12-31T13:38:54.215681+00:00",
  "videos": [
+  {
+   "date": "2026-12-31",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c25315",
+   "headline_nl": "Trump tekent decreet dat geldoverboekingen naar Somalië verbiedt",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "duration_s": 36,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_6_133848.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_6_133848.jpg",
+   "produced_at": "2026-12-31T13:38:54.215628+00:00"
+  },
   {
    "date": "2026-12-31",
    "position": 5,
@@ -727,18 +740,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_2_120726.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_2_120726.jpg",
    "produced_at": "2026-12-18T12:07:30.599700+00:00"
-  },
-  {
-   "date": "2026-12-18",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c18521",
-   "headline_nl": "Krimbrug weer open voor treinverkeer na Oekraïense aanval",
-   "rubriek": "Buitenland",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_1_113043.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_1_113043.jpg",
-   "produced_at": "2026-12-18T11:30:50.190540+00:00"
   }
  ],
  "show": {
