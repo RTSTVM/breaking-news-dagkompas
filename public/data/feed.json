@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:00:47.689974+00:00",
+ "generated": "2026-12-31T19:05:52.279845+00:00",
  "news": [
   {
    "id": "c25678",
@@ -105,6 +105,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138676504795938838"
+    }
+   ]
+  },
+  {
+   "id": "c25616",
+   "headline_nl": "Anthropic bevestigt mislukte cyberaanvallen na inbraak bij Google AI",
+   "summary_nl": "Anthropic heeft bevestigd dat er cyberaanvallen op het bedrijf zijn mislukt, in aanloop naar een datalek bij Google AI. Het gaat om een recente ontwikkeling in het cyberdreigingsbeeld rond AI-bedrijven.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2026-12-31T19:05:52.279845+00:00",
+   "posted_at": "2026-12-31T16:14:27+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2138670129051246876"
+    },
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2138711868436791488"
     }
    ]
   },
@@ -323,6 +342,25 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2138640915929387200"
+    }
+   ]
+  },
+  {
+   "id": "c25497",
+   "headline_nl": "Analisten: Trumps herhaalde uitspraken over Taiwan wekken zorgen over Amerikaanse defensie",
+   "summary_nl": "Volgens analisten leiden de herhaalde uitspraken van president Trump over Taiwan tot onrust over de Amerikaanse defensiepositie in de regio. Het gaat om zorgen over de geloofwaardigheid van het Amerikaanse beleid ten opzichte van China.",
+   "rubriek": "Buitenland",
+   "score": 4.15,
+   "verified_at": "2026-12-31T19:05:52.279845+00:00",
+   "posted_at": "2026-12-31T11:38:19+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138600637667725501"
+    },
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/thestudyofwar/status/2138711801168855083"
     }
    ]
   },
@@ -3302,52 +3340,6 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/politicoeurope/status/2138218707100795161"
-    }
-   ]
-  },
-  {
-   "id": "c24712",
-   "headline_nl": "Huizenprijzen in het Verenigd Koninkrijk dalen vierde maand op rij",
-   "summary_nl": "De huizenprijzen in het Verenigd Koninkrijk zijn in december voor de vierde maand achter elkaar gedaald, aldus een van de grootste hypotheekverstrekkers van het land. Bloomberg meldt de cijfers als teken van een aanhoudende afkoeling op de Britse woningmarkt.",
-   "rubriek": "Economie",
-   "score": 5.0,
-   "verified_at": "2026-12-30T09:16:36.178632+00:00",
-   "posted_at": "2026-12-30T07:24:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138174260350689613"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2138201460470931804"
-    }
-   ]
-  },
-  {
-   "id": "c24706",
-   "headline_nl": "Rusland beschuldigt Oekraïne van schending van Nieuwjaarsbestand",
-   "summary_nl": "Rusland zegt dat Oekraïne zich niet aan het Nieuwjaarsbestand houdt, midden in het tweede 48-uurs staakt-het-vuren. Het is onduidelijk of het bestand standhoudt.",
-   "rubriek": "Buitenland",
-   "score": 5.1,
-   "verified_at": "2026-12-30T15:21:53.169238+00:00",
-   "posted_at": "2026-12-30T07:05:23+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138169561803272431"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/barakravid/status/2138293639084175629"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138295291501506743"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2138360794354004151"
     }
    ]
   }

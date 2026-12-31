@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:03:49.365033+00:00",
+ "generated": "2026-12-31T19:09:22.505198+00:00",
  "articles": [
   {
    "id": "c25678",
@@ -144,6 +144,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-31T16:50:22.325406+00:00"
+  },
+  {
+   "id": "c25616",
+   "headline": "Anthropic bevestigt mislukte cyberaanvallen na inbraak bij Google AI",
+   "rubriek": "Tech",
+   "lead": "Anthropic is rond dezelfde tijd als Google doelwit geweest van cyberaanvallen. Die liepen stuk, bevestigt het bedrijf. Bij Google stalen hackers wel code van twee Gemini-modellen.",
+   "body": "Anthropic zegt dat de pogingen om binnen te komen zijn mislukt. Het bedrijf ziet geen aanwijzingen dat er iets is gestolen. Het gaat om de broncode, klant- en medewerkersgegevens, AI-modellen en modelgewichten. Dat melden bronnen die bekend zijn met het incident.\n\nCEO Dario Amodei bevestigde de aanvallen op X. \"We zijn deze week niet gehackt, maar wie een aanval doorstaat en wie ten prooi valt, kan veel met geluk te maken hebben. Onze beveiliging moet de komende tijd veel, veel sterker worden\", schreef hij. Anthropic verschuift al maanden een deel van zijn topmensen op AI-gebied naar beveiliging. In januari gaat dat sneller. In 2027 wordt beveiliging de eerste prioriteit.\n\nAmodei vindt dat democratische landen hun voorsprong op autocratische landen in AI moeten behouden. Maar die voorsprong is volgens hem niets waard als intellectueel eigendom en AI-modellen kunnen worden gestolen. Hij wil daarom flink meer investeren in beveiliging, ook als dat de ontwikkeling van modellen vertraagt. De hele sector moet dat tegelijk doen, vindt hij: een \"Race to the Top\" op beveiliging. Ook steunt hij wetgeving die de beschikbare rekenkracht voor AI-onderzoek koppelt aan beveiligingsnormen.\n\nGoogle maakte dinsdag bekend dat het was gehackt. Een aanvaller misbruikte een kwetsbaarheid rond de inloggegevens van een medewerker en kreeg zo toegang tot een cloudtestomgeving. De inbraak vond plaats op 24 en 25 december. De hacker stal code van twee openbaar beschikbare AI-modellen: Gemini 4 Hydrogen en Gemini 4 Carbon.\n\nGoogle zag ook meerdere pogingen om toegang te krijgen tot AI-modellen, ze via distillatie na te bouwen of modelcode te stelen, bij Google en andere AI-bedrijven. Het bedrijf roept op tot meer samenwerking en het delen van dreigingsinformatie. Of dezelfde aanvaller achter de aanvallen op Google en Anthropic zit, is niet vastgesteld.\n\nDistillatie is op zich een legitieme techniek om AI-modellen te trainen. Aanvallers misbruiken haar door een geavanceerder model steeds opnieuw vragen te stellen en met de antwoorden hun eigen model te trainen, voor een fractie van de ontwikkelkosten. In september beschuldigden Amerikaanse cyber- en inlichtingendiensten zes Chinese AI-bedrijven van distillatieaanvallen op grote schaal. Zij haalden miljarden tokens uit modellen van Anthropic, OpenAI, Google en xAI. In oktober kreeg het AI-codeerplatform OpenCode te maken met een datalek dat is gekoppeld aan een distillatieaanval. Daarbij lagen API-sleutels van gebruikers open, met meldingen van onbevoegde afschrijvingen tot gevolg.\n\nBeveiligingsexperts zeggen dat vergelijkbare inbraken waarschijnlijk zijn en mogelijk al hebben plaatsgevonden zonder dat het publiek het weet. Volgens hen laat de Google-hack zien hoe waardevol AI-technologie voor aanvallers is geworden. Google noch Anthropic heeft gemeld of bij de aanvallen op hun systemen AI-gestuurde hulpmiddelen zijn gebruikt.",
+   "published_at": "2026-12-31T16:14:27+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2138670129051246876"
+    },
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2138711868436791488"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c25616.jpg",
+    "credit": "BleepingComputer",
+    "credit_url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-31T19:09:09.176458+00:00"
   },
   {
    "id": "c25584",
@@ -424,6 +452,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-31T14:21:44.263054+00:00"
+  },
+  {
+   "id": "c25497",
+   "headline": "Analisten: Trumps herhaalde uitspraken over Taiwan wekken zorgen over Amerikaanse defensie",
+   "rubriek": "Buitenland",
+   "lead": "Analisten maken zich zorgen over de Amerikaanse defensie door herhaalde uitspraken van president Trump over Taiwan. Op 26 december noemde hij het eiland in een bericht op Truth Social deel van “China”.",
+   "body": "De uitspraken van Trump over Taiwan wekken onrust over de Amerikaanse defensiepositie in de regio. Analisten wijzen erop dat hij zich er herhaaldelijk over uitlaat.\n\nOp 26 december schreef Trump op Truth Social over Taiwan als onderdeel van “China”. Volgens het Institute for the Study of War breekt hij daarmee met het langjarige Amerikaanse beleid. Het instituut stelt ook dat hij daarmee de Taiwanese soevereiniteit ondermijnt.\n\nVolgens dezelfde analyse verzwakken zulke uitspraken van Amerikaanse functionarissen de Amerikaanse afschrikking van de Volksrepubliek China.",
+   "published_at": "2026-12-31T11:38:19+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138600637667725501"
+    },
+    {
+     "name": "Institute for the Study of War",
+     "url": "https://x.com/thestudyofwar/status/2138711801168855083"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c25497.jpg",
+    "credit": "Institute for the Study of War",
+    "credit_url": "https://x.com/thestudyofwar/status/2138711801168855083",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-31T19:09:22.491657+00:00"
   },
   {
    "id": "c25490",
@@ -17368,66 +17424,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-23T22:22:23.160928+00:00"
-  },
-  {
-   "id": "c21744",
-   "headline": "Nieuwe M. Night Shyamalan-film in 2028; Animal Friends zonder releasedatum",
-   "rubriek": "Cultuur en leven",
-   "lead": "Warner Bros. brengt in september 2028 een nieuwe, nog titelloze film van M. Night Shyamalan uit. De komedie Animal Friends met Ryan Reynolds verdwijnt van de releasekalender en heeft voorlopig geen datum meer.",
-   "body": "Shyamalan schrijft en regisseert de film zelf. De studio plant de bioscooprelease op 22 september 2028. Over het verhaal en de cast is nog niets bekend. De film wordt geproduceerd door Shyamalan en Ashwin Rajan voor Blinding Edge Pictures, samen met Marc Bienstock. Eerder maakten Shyamalan en Warner Bros. al Remain, een romantische thriller met Jake Gyllenhaal en Phoebe Dynevor, gebaseerd op het boek dat hij samen met Nicholas Sparks schreef. Die film draait vanaf 5 februari in de bioscoop.\n\nAnimal Friends stond nog op 22 januari 2027 gepland, maar is nu helemaal van de kalender gehaald. De film heeft een lange weg afgelegd. Hij begon bij Sony en verhuisde in 2024 naar Warner Bros., nadat de deal met producent Legendary daar was afgelopen. Sindsdien had hij zes releasedata, waaronder 10 oktober 2025 en 1 mei 2026.\n\nPeter Atencio regisseert de film, op basis van een script van Kevin Burrows en Matt Mider. Naast Reynolds spelen Jason Momoa, Aubrey Plaza, Dan Levy, Lil Rel Howery, Addison Rae en Ellie Bamber mee. Het verhaal draait om twee voortvluchtige dieren die door Amerika trekken om de ranch te vinden die ooit hun thuis was. Ze worden achtervolgd door een DEA-agent en een boswachter van de dienst voor vis en wildlife.\n\nOok andere films schuiven op of krijgen een datum. The Revenge of La Llorona, een horrorvervolg binnen het Conjuring-universum, schuift van februari naar 21 mei 2027. Santiago Menghini regisseert de film, met onder meer Raymond Cruz, Monica Raymund en Jay Hernandez. Op die datum verschijnen ook Bad Fairies van Warner Bros. en de live-action How to Train Your Dragon 2 van Universal.\n\nDe psychologische drama Nasty van regisseur Mary Bronstein komt op 17 september 2027 uit. Jenna Ortega, Rose Byrne en Justin Long spelen de hoofdrollen. De film gaat over een getalenteerde sporter die strijdt om een plek in het Olympische team en daarbij steeds meer spanning ervaart met haar coach. Isabella Jarosz schreef het script.\n\nDit zijn de eerste releasedata die Warner Bros. bekendmaakt sinds Skydance Paramount in oktober de overname van Warner Bros. Discovery afrondde.",
-   "published_at": "2026-12-23T20:00:06+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2135827847537430846"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2135827808928883100"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2135840856095494338"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21744.jpg",
-    "credit": "Deadline",
-    "credit_url": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-23T21:00:01.266027+00:00"
-  },
-  {
-   "id": "c21731",
-   "headline": "Trump: Eisenkot en Netanyahu zijn 'als tweeling' wat betreft Iran",
-   "rubriek": "Buitenland",
-   "lead": "President Trump noemt de eerste ontmoeting met de Israëlische premier Eisenkot 'uitstekend'. Over Iran zijn Eisenkot en Netanyahu volgens hem 'als een tweeling'. Een aanval op Iran is volgens Trump niet aanstaande.",
-   "body": "Trump zegt dat het gesprek met Eisenkot niet beter had kunnen verlopen. Dat vertelde hij in een exclusief interview. Het was de eerste ontmoeting tussen de twee sinds Eisenkot premier is.\n\nIran nam het grootste deel van de bijeenkomst in beslag. Israëlische functionarissen spreken van een open en gedetailleerd gesprek. Volgens een ingewijde bron zei Trump in de zaal dat de Verenigde Staten en Israël vastberaden moeten optreden tegen Iran.\n\nTrump bevestigde dat. 'Iran mag geen chemisch wapen hebben. Het mag geen massavernietigingswapen hebben', zei hij. 'Maar op dit moment liggen de Iraanse leiders op sterven. We staan paraat, maar er is niets dringends.' Een aanval overweegt hij wel. 'Ik overweeg het. Maar er gebeurt niets snel', aldus de president.\n\nTrump zegt ook geen groot verschil te zien tussen Eisenkot en Netanyahu als het om Iran gaat. 'Eisenkot is hetzelfde als Bibi als het om Iran gaat. Dezelfde aanpak. Een zeer harde lijn dat Iran geen kernwapen mag hebben. Op het gebied van Iran zijn ze als een tweeling.'\n\nNa de ontmoeting spraken beide landen af het Israëlisch-Amerikaanse strategische overleg over Iran te hervatten. Nationaal veiligheidsadviseur Nitzan Alon reist de komende weken naar Washington voor gesprekken met zijn Amerikaanse collega's. Een Israëlische topfunctionaris zegt dat beide kanten een gezamenlijk actieplan willen opstellen en van daaruit verder willen.",
-   "published_at": "2026-12-23T19:52:14+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2135825831783965018"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/barakravid/status/2135827405419810899"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21731.jpg",
-    "credit": "Barak Ravid",
-    "credit_url": "https://www.mako.co.il/news-world/2026_q4/Article-02bc32c33f3a2a1033.htm?utm_source=AndroidNews12&utm_medium=Share",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-23T20:07:05.057708+00:00"
   }
  ]
 }
