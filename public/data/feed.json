@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T04:30:57.219763+00:00",
+ "generated": "2026-12-31T04:36:01.631080+00:00",
  "news": [
   {
    "id": "c25312",
@@ -289,6 +289,25 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/fabrizioromano/status/2138402325051933128"
+    }
+   ]
+  },
+  {
+   "id": "c25217",
+   "headline_nl": "Trump tekent wet die Chinese auto's 15 jaar lang verbiedt in de VS",
+   "summary_nl": "President Trump heeft een wet getekend die de invoer en productie van Chinese voertuigen in de VS voor de komende 15 jaar verbiedt. Het Congres had de wetgeving eerder naar hem gestuurd.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-31T04:36:01.631080+00:00",
+   "posted_at": "2026-12-30T22:00:11+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2138394745395134514"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138492906268737771"
     }
    ]
   },
@@ -3357,29 +3376,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2137925933994754150"
-    }
-   ]
-  },
-  {
-   "id": "c24269",
-   "headline_nl": "China koopt minstens tien ladingen Amerikaanse sojabonen; 2026-doel lijkt gehaald",
-   "summary_nl": "China heeft deze week minstens tien ladingen Amerikaanse sojabonen gekocht, volgens Bloomberg. Daarmee lijkt Peking zijn toezegging uit de handelsovereenkomst van 2026 na te komen.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-29T17:52:19.603120+00:00",
-   "posted_at": "2026-12-29T12:55:56+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2137895391223808429"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137968164679885272"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138147083110486312"
     }
    ]
   }
