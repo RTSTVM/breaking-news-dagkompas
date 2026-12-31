@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T20:54:30.549236+00:00",
+ "generated": "2026-12-31T20:59:38.006018+00:00",
  "news": [
+  {
+   "id": "c25723",
+   "headline_nl": "Persoon overleden bij vuurwerkincident in Oldenzaal",
+   "summary_nl": "Bij een vuurwerkincident in Oldenzaal is een persoon om het leven gekomen. Meer details over de toedracht zijn nog niet bekend.",
+   "rubriek": "Binnenland",
+   "score": 5.85,
+   "verified_at": "2026-12-31T20:59:38.006018+00:00",
+   "posted_at": "2026-12-31T20:49:43+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138739400959742222"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138740236230234201"
+    }
+   ]
+  },
   {
    "id": "c25699",
    "headline_nl": "Politie en brandweer met glas en vuurwerk bekogeld door grote groep",
@@ -3333,25 +3352,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2138312442757190065"
-    }
-   ]
-  },
-  {
-   "id": "c24754",
-   "headline_nl": "Britse financiering voor nieuwe Franse taskforce tegen migrantenbootjes",
-   "summary_nl": "Het Verenigd Koninkrijk financiert een nieuwe Franse taskforce die de oversteek van migranten in kleine bootjes naar Engeland moet tegengaan. De BBC meldt dat de maatregel is aangekondigd als onderdeel van de aanpak van de migratieroute over het Kanaal.",
-   "rubriek": "Buitenland",
-   "score": 5.3,
-   "verified_at": "2026-12-30T14:50:22.816157+00:00",
-   "posted_at": "2026-12-30T08:29:51+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2138190816782831962"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138284385296142528"
     }
    ]
   }
