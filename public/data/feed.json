@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T08:43:52.632851+00:00",
+ "generated": "2026-12-31T08:49:03.160373+00:00",
  "news": [
   {
    "id": "c25375",
@@ -247,6 +247,10 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/wsjmarkets/status/2138548495434850800"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2138556625786933693"
     }
    ]
   },
@@ -285,6 +289,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138489957782004050"
+    }
+   ]
+  },
+  {
+   "id": "c25271",
+   "headline_nl": "Rechter wijst verzoek Google, Meta en TikTok af om Californische jeugdwet te blokkeren",
+   "summary_nl": "Een Amerikaanse rechter heeft het verzoek van Google, Meta en TikTok afgewezen om een Californische wet over sociale media voor jongeren tegen te houden. De techbedrijven hadden geprobeerd de wet via de rechter buiten werking te stellen.",
+   "rubriek": "Tech",
+   "score": 5.55,
+   "verified_at": "2026-12-31T08:49:03.160373+00:00",
+   "posted_at": "2026-12-31T00:43:06+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2138435745056498153"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/nationafrica/status/2138555759269175322"
     }
    ]
   },
@@ -3369,29 +3392,6 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/barakravid/status/2138038254939369796"
-    }
-   ]
-  },
-  {
-   "id": "c24371",
-   "headline_nl": "Poetin toont 'stevige solidariteit' met Cubaanse leider na Amerikaanse aanvallen",
-   "summary_nl": "De Russische president Vladimir Poetin heeft in gesprek met de Cubaanse leider Miguel Díaz-Canel zijn 'stevige solidariteit' uitgesproken. Het gesprek vond een dag plaats na Amerikaanse militaire aanvallen op het eiland.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-29T16:28:24.049733+00:00",
-   "posted_at": "2026-12-29T15:39:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137936446015025490"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137948548024988050"
-    },
-    {
-     "name": "POLITICO Europe",
-     "url": "https://x.com/politicoeurope/status/2137974416784994397"
     }
    ]
   }
