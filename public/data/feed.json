@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:44:15.047291+00:00",
+ "generated": "2026-12-31T20:49:19.715884+00:00",
  "news": [
   {
    "id": "c25699",
@@ -709,6 +709,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138706378172801450"
+    }
+   ]
+  },
+  {
+   "id": "c25440",
+   "headline_nl": "Spaarplatform NIBC blijft donderdag dicht vanwege cyberdreiging",
+   "summary_nl": "Spaarplatform NIBC blijft donderdag gesloten vanwege een cyberdreiging. Het bedrijf heeft nog niet laten weten wanneer de dienstverlening weer volledig beschikbaar is.",
+   "rubriek": "Economie",
+   "score": 6.45,
+   "verified_at": "2026-12-31T20:49:19.715884+00:00",
+   "posted_at": "2026-12-31T09:35:29+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138569723914625341"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138730695249817948"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138737421869302011"
     }
    ]
   },
@@ -1536,6 +1559,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2138682982139625534"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138738254337736821"
     }
    ]
   },
@@ -3325,25 +3352,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138284385296142528"
-    }
-   ]
-  },
-  {
-   "id": "c24751",
-   "headline_nl": "Reckitt betaalt tot 425 miljoen dollar om rechtszaken over babyvoeding te schikken",
-   "summary_nl": "Reckitt Benckiser wil tot 425 miljoen dollar betalen om het grootste deel van de rechtszaken over zijn gespecialiseerde babyvoeding te regelen. Het bericht komt van Bloomberg.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-30T14:13:53.936629+00:00",
-   "posted_at": "2026-12-30T08:24:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138189360587534659"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2138275925993091177"
     }
    ]
   }
