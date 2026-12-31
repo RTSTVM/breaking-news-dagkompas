@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T14:00:01.272514+00:00",
+ "generated": "2026-12-31T14:05:10.350197+00:00",
  "news": [
+  {
+   "id": "c25558",
+   "headline_nl": "Daniel Farke verlengt contract bij Leeds United tot juni 2029",
+   "summary_nl": "Trainer Daniel Farke heeft zijn contract bij Leeds United verlengd tot juni 2029. Dat melden meerdere journalisten en Sky Sports News.",
+   "rubriek": "Sport",
+   "score": 3.65,
+   "verified_at": "2026-12-31T14:05:10.350197+00:00",
+   "posted_at": "2026-12-31T14:01:00+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2138637135557321064"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2138636543015485940"
+    }
+   ]
+  },
   {
    "id": "c25534",
    "headline_nl": "Thibaut Courtois raakt geblesseerd en valt ongeveer drie weken uit bij Real Madrid",
@@ -3317,33 +3336,6 @@
     {
      "name": "Yaroslav Trofimov",
      "url": "https://x.com/yarotrof/status/2138181601804550245"
-    }
-   ]
-  },
-  {
-   "id": "c24573",
-   "headline_nl": "Fed publiceert notulen van decembervergadering; Amerikaanse futures lager",
-   "summary_nl": "De Federal Reserve heeft de notulen van de vergadering van 8 en 9 december gepubliceerd. Beleggers wachtten op deze notulen terwijl de kerstrally op Wall Street wankelde.",
-   "rubriek": "Economie",
-   "score": 5.2,
-   "verified_at": "2026-12-30T09:47:47.055175+00:00",
-   "posted_at": "2026-12-29T23:11:08+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2138050212698460619"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/wsjmarkets/status/2138208693330071634"
-    },
-    {
-     "name": "Federal Reserve",
-     "url": "https://x.com/federalreserve/status/2138349777398256080"
-    },
-    {
-     "name": "Nick Timiraos",
-     "url": "https://x.com/nicktimiraos/status/2138351388040294757"
     }
    ]
   }
