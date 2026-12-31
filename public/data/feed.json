@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:54:55.465604+00:00",
+ "generated": "2026-12-31T14:00:01.272514+00:00",
  "news": [
   {
    "id": "c25534",
@@ -170,6 +170,25 @@
    ]
   },
   {
+   "id": "c25471",
+   "headline_nl": "Ukraine en Rusland wisselen 350 krijgsgevangenen uit in tweede fase jaarwisselingsruil",
+   "summary_nl": "Oekraïne heeft 350 krijgsgevangenen teruggekregen uit Russische gevangenschap, meldt The Kyiv Independent. Het Russische defensieministerie bevestigt dat er evenveel mensen naar Rusland zijn teruggekeerd.",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "verified_at": "2026-12-31T14:00:01.272514+00:00",
+   "posted_at": "2026-12-31T10:33:56+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2138584431447445845"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138635840418992195"
+    }
+   ]
+  },
+  {
    "id": "c25474",
    "headline_nl": "Van der Poel voegt GP Sven Nys in Baal toe aan crossprogramma",
    "summary_nl": "Mathieu van der Poel heeft op het laatste moment besloten de GP Sven Nys in Baal te rijden, die morgen wordt verreden. Het is een toevoeging aan zijn veldritprogramma.",
@@ -277,6 +296,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138626490606445055"
+    }
+   ]
+  },
+  {
+   "id": "c25421",
+   "headline_nl": "EU-voorzitterschap gaat op 1 januari van Ierland naar Litouwen",
+   "summary_nl": "Het Raadsvoorzitterschap van de EU wordt op 1 januari overgedragen van Ierland aan Litouwen. Ierland bedankt voor zijn leiderschap in de afgelopen zes maanden.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-31T14:00:01.272514+00:00",
+   "posted_at": "2026-12-31T09:00:04+00:00",
+   "sources": [
+    {
+     "name": "EU Council",
+     "url": "https://x.com/eucouncil/status/2138560812520206604"
+    },
+    {
+     "name": "António Costa",
+     "url": "https://x.com/eucopresident/status/2138635078678806710"
     }
    ]
   },
@@ -3306,52 +3344,6 @@
     {
      "name": "Nick Timiraos",
      "url": "https://x.com/nicktimiraos/status/2138351388040294757"
-    }
-   ]
-  },
-  {
-   "id": "c24566",
-   "headline_nl": "Trump kreeg Israëlische inlichtingen over Cubaanse drone-dreiging; Netanyahu ontkent kennis",
-   "summary_nl": "Netanyahu ontkent dat hij op de hoogte was van een Cubaanse dreiging tegen de VS of dat hij Trump hierover heeft ingelicht. Eerder werd gemeld dat Trump Israëlische inlichtingen over de drone-dreiging had gezien.",
-   "rubriek": "Buitenland",
-   "score": 6.4,
-   "verified_at": "2026-12-30T12:02:41.944169+00:00",
-   "posted_at": "2026-12-29T23:02:25+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138073869592215905"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138217309231513959"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2138242281971069405"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2138304334429352359"
-    }
-   ]
-  },
-  {
-   "id": "c24557",
-   "headline_nl": "Nederlander (34) crasht met auto na vlucht voor vuurwerkcontrole",
-   "summary_nl": "Een 34-jarige Nederlander is met zijn auto verongelukt nadat hij probeerde weg te rijden voor een vuurwerkcontrole. Meer details zijn nog niet bekend.",
-   "rubriek": "Binnenland",
-   "score": 4.0,
-   "verified_at": "2026-12-29T23:04:06.577558+00:00",
-   "posted_at": "2026-12-29T22:18:38+00:00",
-   "sources": [
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2138037002289426626"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138046574336913756"
     }
    ]
   }
