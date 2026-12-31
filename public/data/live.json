@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-31T08:12:46.337041+00:00",
+ "generated": "2026-12-31T08:18:04.616923+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-30T17:38:37.547825+00:00",
-   "summary": "De Verenigde Staten hebben Cuba aangevallen, waaronder een marinewerf in Havana, na maanden oplopende spanningen. Volgens Bloomberg veroordeelden 31 landen de aanval, terwijl VN-ambassadeur Waltz deze verdedigde, en paus Leo XIV roept beide partijen op tot overleg. Een analyse van BETINT wijst op 61 recent aangemaakte accounts die vlak voor de aanval circa 17.000 dollar op weddenschappen zetten, wat het vermoeden versterkt dat vertrouwelijke informatie is gebruikt, maar dit is nog niet bevestigd.",
-   "count": 30,
+   "updated": "2026-12-31T08:17:46.481962+00:00",
+   "summary": "De Verenigde Staten hebben deze week luchtaanvallen uitgevoerd op een marinewerf in Havana na maanden van oplopende spanningen, en de VS verdedigden die aanval in de VN, waar 31 landen haar veroordeelden. Volgens een CIA-analyse die CNN aanhaalt, spreken de beweringen van Trump over Cubaanse drones tegen, terwijl Netanyahu ontkent van een Cubaanse dreiging op de hoogte te zijn geweest. Een analyse van BETINT wijst op een vermoeden dat vertrouwelijke informatie is gebruikt bij weddenschappen vlak voor de aanval, maar dat is niet bevestigd.",
+   "count": 31,
    "updates": [
+    {
+     "cluster_id": "c25266",
+     "time": "2026-12-31T08:17:46.481962+00:00",
+     "headline": "CIA-analyse spreekt Trumps claims over Cubaanse drones tegen",
+     "text": "Een recente CIA-analyse weerlegt volgens CNN de beweringen van Trump over een gevaar van Cubaanse drones. De analyse zet de rechtvaardiging voor de Amerikaanse aanvallen op Cuba verder onder druk.",
+     "sources": [
+      {
+       "name": "NU.nl",
+       "url": "https://x.com/nunl/status/2138501607239061553"
+      },
+      {
+       "name": "De Telegraaf",
+       "url": "https://x.com/telegraaf/status/2138548820040356299"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c25034",
      "time": "2026-12-30T17:38:37.547825+00:00",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T08:12:39.604948+00:00",
+ "generated": "2026-12-31T08:17:46.481962+00:00",
  "news": [
   {
    "id": "c25375",
@@ -210,8 +210,8 @@
   },
   {
    "id": "c25282",
-   "headline_nl": "Olieprijs herstelt door zorgen over nieuwe Amerikaanse aanvallen",
-   "summary_nl": "De olieprijs stijgt weer na zorgen dat de Verenigde Staten opnieuw militaire aanvallen uitvoeren. Beleggers houden rekening met mogelijke verstoringen van de aanvoer.",
+   "headline_nl": "Olieprijs stijgt meer dan 4% nu Trump een nieuwe aanval op Iran overweegt",
+   "summary_nl": "De olieprijs is met meer dan 4 procent gestegen na berichten dat president Trump nieuwe aanvallen op Iran overweegt. Beleggers vrezen dat de spanningen in het Midden-Oosten de olietoevoer verstoren.",
    "rubriek": "Economie",
    "score": 5.2,
    "verified_at": "2026-12-31T05:12:07.538503+00:00",
@@ -224,6 +224,10 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2138502187030389057"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2138548495434850800"
     }
    ]
   },
@@ -289,6 +293,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138492621974577551"
+    }
+   ]
+  },
+  {
+   "id": "c25266",
+   "headline_nl": "CIA-analyse spreekt Trumps claims over Cubaanse drones tegen",
+   "summary_nl": "Een recente CIA-analyse weerlegt volgens CNN de beweringen van Trump over een gevaar van Cubaanse drones. De analyse zet de rechtvaardiging voor de Amerikaanse aanvallen op Cuba verder onder druk.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2026-12-31T08:17:46.481962+00:00",
+   "posted_at": "2026-12-31T00:21:18+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138501607239061553"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138548820040356299"
     }
    ]
   },
@@ -3369,25 +3392,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2137989315766464657"
-    }
-   ]
-  },
-  {
-   "id": "c24362",
-   "headline_nl": "Liverpool kampt met ziektegolf en blessures; Van Dijk en Gravenberch onzeker",
-   "summary_nl": "Liverpool heeft te maken met een ziektegolf en meerdere blessures, waaronder Ryan Gravenberch en Virgil van Dijk. Het is nog onduidelijk wanneer de Oranje-internationals weer terugkeren.",
-   "rubriek": "Sport",
-   "score": 4.15,
-   "verified_at": "2026-12-29T21:25:45.662829+00:00",
-   "posted_at": "2026-12-29T15:24:11+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2137932700413579621"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138022353825079541"
     }
    ]
   }
