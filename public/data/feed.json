@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:09:59.211310+00:00",
+ "generated": "2026-12-31T21:15:09.137756+00:00",
  "news": [
   {
    "id": "c25723",
@@ -1532,6 +1532,29 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2138661456036200731"
+    }
+   ]
+  },
+  {
+   "id": "c25272",
+   "headline_nl": "Amerikaanse staatsrente eindigt 2026 voor het eerst sinds 2001 boven 5 procent",
+   "summary_nl": "De benchmarkrente op de Amerikaanse schatkistpapieren dreigt dit jaar boven de 5 procent uit te komen, voor het eerst sinds 2001. Dat is het gevolg van inflatiezorgen en hogere rentes, en het sluit een jaar met een stijgende rente af.",
+   "rubriek": "Economie",
+   "score": 5.15,
+   "verified_at": "2026-12-31T21:15:09.137756+00:00",
+   "posted_at": "2026-12-31T00:42:04+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138435483998798101"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138583480216764913"
+    },
+    {
+     "name": "Nick Timiraos",
+     "url": "https://x.com/nicktimiraos/status/2138744422670204935"
     }
    ]
   },
@@ -3329,25 +3352,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138341102025687053"
-    }
-   ]
-  },
-  {
-   "id": "c24759",
-   "headline_nl": "SK Hynix investeert ruim 7 miljard dollar in chipmachines van ASML",
-   "summary_nl": "De Zuid-Koreaanse chipfabrikant SK Hynix gaat ongeveer 7 miljard dollar uitgeven aan chipproductieapparatuur van het Nederlandse ASML. Het is een grote order voor het Eindhovense bedrijf.",
-   "rubriek": "Economie",
-   "score": 4.9,
-   "verified_at": "2026-12-30T10:13:41.465028+00:00",
-   "posted_at": "2026-12-30T08:39:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138193133963776080"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138215388521337112"
     }
    ]
   }
