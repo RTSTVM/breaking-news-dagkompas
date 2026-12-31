@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-31T13:27:51.057878+00:00",
+ "generated": "2026-12-31T13:31:01.645660+00:00",
  "videos": [
+  {
+   "date": "2026-12-31",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c25304",
+   "headline_nl": "Koperprijs stijgt na Amerikaanse importheffing van 15% op geraffineerd koper",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "duration_s": 38,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_5_133056.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_5_133056.jpg",
+   "produced_at": "2026-12-31T13:31:01.645602+00:00"
+  },
   {
    "date": "2026-12-31",
    "position": 4,
@@ -726,18 +739,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_1_113043.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_1_113043.jpg",
    "produced_at": "2026-12-18T11:30:50.190540+00:00"
-  },
-  {
-   "date": "2026-12-17",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c17021",
-   "headline_nl": "Beschuldigde oplichter die contact met Iran vormde, sprak met Vance en Bessent",
-   "rubriek": "Buitenland",
-   "duration_s": 34,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_6_131033.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_6_131033.jpg",
-   "produced_at": "2026-12-17T13:10:42.489665+00:00"
   }
  ],
  "show": {
