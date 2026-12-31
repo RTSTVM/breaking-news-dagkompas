@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T01:16:14.856341+00:00",
+ "generated": "2026-12-31T01:21:16.265216+00:00",
  "news": [
   {
    "id": "c25269",
@@ -208,6 +208,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138427933609857244"
+    }
+   ]
+  },
+  {
+   "id": "c25199",
+   "headline_nl": "Pentagon: China boekt vooruitgang in militaire capaciteiten, zorgen over Taiwan groeien",
+   "summary_nl": "Volgens een nieuw Pentagon-rapport versterkt China zijn militaire capaciteiten. Die ontwikkeling voedt de zorgen over een mogelijke escalatie rond Taiwan.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "verified_at": "2026-12-31T01:21:16.265216+00:00",
+   "posted_at": "2026-12-30T21:19:04+00:00",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2138384396705001752"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138443024862466193"
     }
    ]
   },
@@ -3353,29 +3372,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2137921429584658729"
-    }
-   ]
-  },
-  {
-   "id": "c24233",
-   "headline_nl": "Max Verstappen zesde jaar op rij verkozen tot beste coureur door teambazen",
-   "summary_nl": "Max Verstappen is door de teambazen van de Formule 1 voor de zesde keer op rij uitgeroepen tot beste coureur. Hij blijft daarmee een van de dominante namen in de F1.",
-   "rubriek": "Sport",
-   "score": 4.3,
-   "verified_at": "2026-12-29T16:12:36.753328+00:00",
-   "posted_at": "2026-12-29T11:55:29+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137880178692944357"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2137939447555694598"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137943352406393127"
     }
    ]
   }
