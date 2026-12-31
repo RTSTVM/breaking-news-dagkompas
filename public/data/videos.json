@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-31T13:20:26.153426+00:00",
+ "generated": "2026-12-31T13:27:51.057878+00:00",
  "videos": [
+  {
+   "date": "2026-12-31",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c25199",
+   "headline_nl": "Pentagon: China boekt vooruitgang in militaire capaciteiten, zorgen over Taiwan groeien",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_4_132745.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_4_132745.jpg",
+   "produced_at": "2026-12-31T13:27:51.057812+00:00"
+  },
   {
    "date": "2026-12-31",
    "position": 3,
@@ -725,18 +738,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_6_131033.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_6_131033.jpg",
    "produced_at": "2026-12-17T13:10:42.489665+00:00"
-  },
-  {
-   "date": "2026-12-17",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c17596",
-   "headline_nl": "Bank of England houdt rente ongewijzigd op 4 procent",
-   "rubriek": "Economie",
-   "duration_s": 26,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_5_122654.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_5_122654.jpg",
-   "produced_at": "2026-12-17T12:27:00.448997+00:00"
   }
  ],
  "show": {

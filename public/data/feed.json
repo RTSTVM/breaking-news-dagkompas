@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T13:23:49.395694+00:00",
+ "generated": "2026-12-31T13:29:07.493725+00:00",
  "news": [
+  {
+   "id": "c25534",
+   "headline_nl": "Thibaut Courtois raakt geblesseerd en valt ongeveer drie weken uit bij Real Madrid",
+   "summary_nl": "Real Madrid meldde donderdag een blessure van doelman Thibaut Courtois. De Belgische keeper zal naar verwachting ongeveer drie weken niet inzetbaar zijn.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2026-12-31T13:29:07.493725+00:00",
+   "posted_at": "2026-12-31T13:06:23+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138622796628422692"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2138628108530159654"
+    }
+   ]
+  },
   {
    "id": "c25518",
    "headline_nl": "China schrapt jaarwisselingsevenementen; Xi schetst 'grootse blauwdruk' voor 2027",
@@ -246,6 +265,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2138615149514916059"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138626490606445055"
     }
    ]
   },
@@ -3321,33 +3344,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2138051269814104302"
-    }
-   ]
-  },
-  {
-   "id": "c24553",
-   "headline_nl": "Rechter: betaalde vroege toegang tot Trump's Truth Social-posts waarschijnlijk ongrondwettig",
-   "summary_nl": "Een federale rechter oordeelde dat Trump waarschijnlijk de Grondwet schond door Wall Street-bedrijven tot 100.000 dollar per maand te laten betalen voor vroege toegang tot zijn Truth Social-posts. Het Witte Huis zegt in beroep te gaan tegen de uitspraak.",
-   "rubriek": "Tech",
-   "score": 5.15,
-   "verified_at": "2026-12-29T22:38:15.399168+00:00",
-   "posted_at": "2026-12-29T22:10:33+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2138034967196397575"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138040432949076092"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138044405613223958"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2138046230617797025"
     }
    ]
   }
