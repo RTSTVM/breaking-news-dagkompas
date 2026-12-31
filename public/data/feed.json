@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T06:24:22.897796+00:00",
+ "generated": "2026-12-31T06:29:33.578661+00:00",
  "news": [
+  {
+   "id": "c25353",
+   "headline_nl": "Touringcar verongelukt in Turkije: 23 doden en 25 gewonden",
+   "summary_nl": "In Turkije is een touringcar verongelukt waarbij 23 mensen om het leven kwamen en 25 mensen gewond raakten. Over de oorzaak van het ongeluk is nog niets bekend.",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "verified_at": "2026-12-31T06:29:33.578661+00:00",
+   "posted_at": "2026-12-31T06:11:50+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2138518471516291180"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138521346778824900"
+    }
+   ]
+  },
   {
    "id": "c25324",
    "headline_nl": "Trump schrapt handelsvoordelen AGOA voor Rwanda en Zuid-Afrika per 1 januari",
@@ -3369,33 +3388,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2137974804682535180"
-    }
-   ]
-  },
-  {
-   "id": "c24331",
-   "headline_nl": "Tibor Del Grosso wint wereldbekerveldrit Besançon; Thibau Nys geeft op",
-   "summary_nl": "Tibor Del Grosso won het loodzware moddergevecht in de wereldbekerveldrit in Besançon. Thibau Nys had een zware dag en moest de race vroeg opgeven.",
-   "rubriek": "Sport",
-   "score": 4.1,
-   "verified_at": "2026-12-29T15:25:36.916788+00:00",
-   "posted_at": "2026-12-29T14:39:00+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/wielerflits/status/2137921331626668313"
-    },
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/wielerflits/status/2137929903656055226"
-    },
-    {
-     "name": "Sporza",
-     "url": "https://x.com/sporza/status/2137930944153805151"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137932529357214151"
     }
    ]
   }
