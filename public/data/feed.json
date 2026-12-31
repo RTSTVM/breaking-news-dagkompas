@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T17:32:31.989243+00:00",
+ "generated": "2026-12-31T17:37:41.161746+00:00",
  "news": [
+  {
+   "id": "c25640",
+   "headline_nl": "Bitcoin-ontwikkelaars publiceren drie conceptvoorstellen voor Waystone-upgrade",
+   "summary_nl": "Bitcoin-ontwikkelaars hebben drie concept-BIP's gepubliceerd voor de Waystone-cryptografie-upgrade. De voorstellen omvatten een nieuw Pay-to-Merkle-Root-outputtype, een Wayscript-uitbreiding met secp521r1 Schnorr- en SHRINCS-handtekeningen, en een aanpassing van BIP 340 voor secp521r1.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-31T17:37:41.161746+00:00",
+   "posted_at": "2026-12-31T17:12:10+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138684652319555856"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2138689139273015351"
+    }
+   ]
+  },
   {
    "id": "c25618",
    "headline_nl": "B&B vol liefde-deelneemster Nisha Tara en Lieske zijn niet meer samen",
@@ -3333,29 +3352,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138191429851652417"
-    }
-   ]
-  },
-  {
-   "id": "c24639",
-   "headline_nl": "Democraten dringen er bij Israël op aan Palestijns-Amerikaan vrij te laten",
-   "summary_nl": "Democratische politici roepen Israël op een Palestijns-Amerikaanse man die is vastgehouden onmiddellijk vrij te laten. Het bericht komt van Haaretz en er is nog geen besluit bekend.",
-   "rubriek": "Buitenland",
-   "score": 4.55,
-   "verified_at": "2026-12-30T07:06:49.246727+00:00",
-   "posted_at": "2026-12-30T04:15:06+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138126706682601691"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2138168726679675124"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138232397367742713"
     }
    ]
   }
