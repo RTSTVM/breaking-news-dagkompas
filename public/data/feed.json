@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T22:27:05.878930+00:00",
+ "generated": "2026-12-31T22:32:15.269690+00:00",
  "news": [
+  {
+   "id": "c25747",
+   "headline_nl": "Trump verhoogt importheffing op Canadese auto's en onderdelen naar 35%",
+   "summary_nl": "De Amerikaanse president Trump heeft de importheffing op Canadese auto's verhoogd naar 35 procent. Dat treft ook de onderdelen die uit Canada komen.",
+   "rubriek": "Economie",
+   "score": 7.4,
+   "verified_at": "2026-12-31T22:32:15.269690+00:00",
+   "posted_at": "2026-12-31T21:54:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138755591321371008"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138763300221468742"
+    }
+   ]
+  },
   {
    "id": "c25738",
    "headline_nl": "Agent lichtgewond door vuurwerk in Puttershoek; politie onderzoekt toedracht",
@@ -3313,33 +3332,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138504941094244786"
-    }
-   ]
-  },
-  {
-   "id": "c24803",
-   "headline_nl": "Russische aanvallen op Oekraïne: 8 doden en 56 gewonden voor staakt-het-vuren",
-   "summary_nl": "Russische aanvallen hebben in Oekraïne stroom, verwarming en water uitgeschakeld, uren voor het tweedaagse staakt-het-vuren rond Oud en Nieuw. Volgens de autoriteiten zijn er 8 doden en 56 gewonden gevallen.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-30T10:54:58.307560+00:00",
-   "posted_at": "2026-12-30T10:02:58+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2138214253857218776"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138225600493998358"
-    },
-    {
-     "name": "FT Europe",
-     "url": "https://x.com/ftbrussels/status/2138227601961320636"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2138236486705184910"
     }
    ]
   }
