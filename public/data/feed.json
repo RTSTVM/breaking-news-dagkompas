@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T04:15:33.397969+00:00",
+ "generated": "2026-12-31T04:20:44.993592+00:00",
  "news": [
   {
    "id": "c25312",
@@ -40,6 +40,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2138483896287125928"
+    }
+   ]
+  },
+  {
+   "id": "c25274",
+   "headline_nl": "Rio de Janeiro kampt met stroomuitval en hoogste hitte-alarm voor oudejaarsavond",
+   "summary_nl": "De Braziliaanse megastad heeft het hoogste hitte-alarm afgekondigd, nu temperaturen tot 40,7 graden hebben bereikt. Het energieverbruik piekt op recordniveaus, waardoor er stroomuitval optreedt.",
+   "rubriek": "Buitenland",
+   "score": 4.2,
+   "verified_at": "2026-12-31T04:20:44.993592+00:00",
+   "posted_at": "2026-12-31T01:00:31+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2138440126787166226"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138489957782004050"
     }
    ]
   },
@@ -3357,29 +3376,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138147083110486312"
-    }
-   ]
-  },
-  {
-   "id": "c24262",
-   "headline_nl": "Destinus hoeft niet te vrezen voor vervolging om rol in Oekraïneoorlog",
-   "summary_nl": "Het Nederlandse defensiebedrijf Destinus hoeft volgens NU.nl geen vervolging te vrezen voor zijn rol in de oorlog in Oekraïne. Het bedrijf was eerder in het nieuws vanwege zijn betrokkenheid bij de oorlog.",
-   "rubriek": "Economie",
-   "score": 4.55,
-   "verified_at": "2026-12-29T13:14:33.428774+00:00",
-   "posted_at": "2026-12-29T12:40:49+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137891589275984222"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2137899534797951256"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2137933444919198105"
     }
    ]
   }
