@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-31T09:13:18.269583+00:00",
+ "generated": "2026-12-31T10:37:32.634042+00:00",
  "videos": [
+  {
+   "date": "2026-12-31",
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c25441",
+   "headline_nl": "Man schiet negenjarig Roma-meisje dood in Hongarije na racistische berichten",
+   "rubriek": "Buitenland",
+   "score": 6.55,
+   "duration_s": 24,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_2_103722.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_2_103722.jpg",
+   "produced_at": "2026-12-31T10:37:32.633977+00:00"
+  },
   {
    "date": "2026-12-31",
    "position": 1,
@@ -723,18 +736,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_4_112729.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_4_112729.jpg",
    "produced_at": "2026-12-17T11:27:35.388504+00:00"
-  },
-  {
-   "date": "2026-12-17",
-   "position": 3,
-   "presenter": "Chris",
-   "cluster_id": "c17625",
-   "headline_nl": "Werkloosheid stijgt tot hoogste niveau sinds voorjaar 2021",
-   "rubriek": "Economie",
-   "duration_s": 30,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_3_091211.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_3_091211.jpg",
-   "produced_at": "2026-12-17T09:12:18.538081+00:00"
   }
  ],
  "show": {
