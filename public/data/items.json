@@ -71,6 +71,173 @@
      "posted_at": "2026-12-31T10:26:50+00:00"
     }
    ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c25257",
+   "headline_nl": "Rose Parade in Pasadena verplaatst naar 2 januari; organisatie noemt 1 januari onveilig",
+   "summary_nl": "De organisatie van de Rose Parade heeft het evenement uitgesteld van vrijdag 1 januari naar zaterdag 2 januari. Volgens de organisatoren is 1 januari 'geen veilige of haalbare optie' vanwege de hevige regen in Los Angeles.",
+   "rubriek": "Buitenland",
+   "score": 5.85,
+   "chosen_at": "2026-12-31T13:03:06.876033+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138422189070463051",
+     "posted_at": "2026-12-30T23:49:14+00:00"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138426054431633883",
+     "posted_at": "2026-12-31T00:04:36+00:00"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2138427346197557578",
+     "posted_at": "2026-12-31T00:09:44+00:00"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2138428278092542407",
+     "posted_at": "2026-12-31T00:13:26+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138436994690654552",
+     "posted_at": "2026-12-31T00:48:04+00:00"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2138460703509852183",
+     "posted_at": "2026-12-31T02:22:17+00:00"
+    }
+   ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c25199",
+   "headline_nl": "Pentagon: China boekt vooruitgang in militaire capaciteiten, zorgen over Taiwan groeien",
+   "summary_nl": "Volgens een nieuw Pentagon-rapport versterkt China zijn militaire capaciteiten. Die ontwikkeling voedt de zorgen over een mogelijke escalatie rond Taiwan.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "chosen_at": "2026-12-31T13:03:06.876033+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://x.com/nikkeiasia/status/2138384396705001752",
+     "posted_at": "2026-12-30T21:19:04+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138443024862466193",
+     "posted_at": "2026-12-31T01:12:02+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2138511082914226331",
+     "posted_at": "2026-12-31T05:42:28+00:00"
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c25304",
+   "headline_nl": "Koperprijs stijgt na Amerikaanse importheffing van 15% op geraffineerd koper",
+   "summary_nl": "De koperprijs steeg sterk nadat de Verenigde Staten aankondigden vanaf 1 januari een heffing van 15% te gaan heffen op importen van geraffineerd koper. De maatregel kan de koperhandel en de prijzen wereldwijd beïnvloeden.",
+   "rubriek": "Economie",
+   "score": 5.55,
+   "chosen_at": "2026-12-31T13:03:06.876033+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138476251891294400",
+     "posted_at": "2026-12-31T03:24:04+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138494371037171826",
+     "posted_at": "2026-12-31T04:36:04+00:00"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138496120900759985",
+     "posted_at": "2026-12-31T04:43:01+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138539780417724556",
+     "posted_at": "2026-12-31T07:36:30+00:00"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2138540536747249897",
+     "posted_at": "2026-12-31T07:39:30+00:00"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138559297277640810",
+     "posted_at": "2026-12-31T08:54:03+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138575176715415728",
+     "posted_at": "2026-12-31T09:57:09+00:00"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138592029127155721",
+     "posted_at": "2026-12-31T11:04:07+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138601257363263642",
+     "posted_at": "2026-12-31T11:40:47+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2138620197988679749",
+     "posted_at": "2026-12-31T12:56:03+00:00"
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c25315",
+   "headline_nl": "Trump tekent decreet dat geldoverboekingen naar Somalië verbiedt",
+   "summary_nl": "President Trump heeft een executive order getekend die geldoverboekingen naar Somalië verbiedt. Het is de nieuwste stap van het bestuur die migranten uit dat land specifiek aanpakt.",
+   "rubriek": "Buitenland",
+   "score": 5.8,
+   "chosen_at": "2026-12-31T13:03:06.876033+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138487576151425294",
+     "posted_at": "2026-12-31T04:09:03+00:00"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/nationafrica/status/2138495776108265805",
+     "posted_at": "2026-12-31T04:41:39+00:00"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/nationafrica/status/2138502442224599454",
+     "posted_at": "2026-12-31T05:08:08+00:00"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/nationafrica/status/2138580926238261604",
+     "posted_at": "2026-12-31T10:20:00+00:00"
+    }
+   ]
   }
  ]
 }
