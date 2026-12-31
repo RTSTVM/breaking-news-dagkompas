@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:16:18.380092+00:00",
+ "generated": "2026-12-31T12:21:36.899160+00:00",
  "news": [
   {
    "id": "c25506",
@@ -21,6 +21,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2138608496098566251"
+    }
+   ]
+  },
+  {
+   "id": "c25490",
+   "headline_nl": "Zuid-Californië: evacuaties en gesloten snelwegen door El Niño-storms",
+   "summary_nl": "Autoriteiten in Californië hebben evacuaties bevolen en snelwegen en populaire toeristische attracties gesloten vanwege door El Niño aangedreven stormen. De zware winterstorm treft de hele staat, met sneeuw in de bergen.",
+   "rubriek": "Buitenland",
+   "score": 5.25,
+   "verified_at": "2026-12-31T12:21:36.899160+00:00",
+   "posted_at": "2026-12-31T11:19:59+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2138596021101879407"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138609892604682740"
     }
    ]
   },
@@ -3329,25 +3348,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138030047390818513"
-    }
-   ]
-  },
-  {
-   "id": "c24526",
-   "headline_nl": "FAA beperkt luchtruimverbod Cuba opnieuw; Guantánamo en omgeving 24 uur gemeden",
-   "summary_nl": "De Amerikaanse luchtvaartautoriteit FAA heeft het luchtruimverbod boven Cuba opnieuw verruimd, met uitzondering van Guantánamo Bay en het omliggende luchtruim. Die beperking geldt voor 24 uur vanwege lopende militaire activiteiten.",
-   "rubriek": "Buitenland",
-   "score": 5.35,
-   "verified_at": "2026-12-29T22:07:02.074733+00:00",
-   "posted_at": "2026-12-29T20:53:41+00:00",
-   "sources": [
-    {
-     "name": "Flightradar24",
-     "url": "https://x.com/flightradar24/status/2138015624588820509"
-    },
-    {
-     "name": "AirNav Radar",
-     "url": "https://x.com/airnavradar/status/2138033106389180873"
     }
    ]
   }
