@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:41:26.164263+00:00",
+ "generated": "2026-12-31T14:46:37.229524+00:00",
  "news": [
   {
    "id": "c25568",
@@ -55,6 +55,10 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/fabrizioromano/status/2138628108530159654"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138646431418159265"
     }
    ]
   },
@@ -555,6 +559,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138536358700257305"
+    }
+   ]
+  },
+  {
+   "id": "c25369",
+   "headline_nl": "Naam Limburgse baby na aangifte gewijzigd omdat vader verkeerde uitspraak opmerkt",
+   "summary_nl": "Een Limburgs kindje kreeg een week na de aangifte een nieuwe naam, omdat de vader merkte dat die steeds verkeerd werd uitgesproken. De Telegraaf meldt het verhaal.",
+   "rubriek": "Binnenland",
+   "score": 2.95,
+   "verified_at": "2026-12-31T14:46:37.229524+00:00",
+   "posted_at": "2026-12-31T06:49:31+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138527958469939428"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138647579126571029"
     }
    ]
   },
@@ -3313,25 +3336,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138135756656738798"
-    }
-   ]
-  },
-  {
-   "id": "c24584",
-   "headline_nl": "Kim Jong-un keurt Amerikaanse aanval op Cuba af, maar voelt 'goede gevoelens' voor Trump",
-   "summary_nl": "De Noord-Koreaanse leider Kim Jong-un noemt de Amerikaanse aanval op Cuba een misstap, maar zegt tegelijk 'goede gevoelens' over president Trump te hebben. Dat meldt Nikkei Asia op basis van Noord-Koreaanse staatsmedia.",
-   "rubriek": "Buitenland",
-   "score": 4.95,
-   "verified_at": "2026-12-30T02:49:29.921235+00:00",
-   "posted_at": "2026-12-30T00:51:35+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2138094171223150748"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138104802701689205"
     }
    ]
   }
