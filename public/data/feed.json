@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:31:58.839765+00:00",
+ "generated": "2026-12-31T12:37:09.266260+00:00",
  "news": [
   {
    "id": "c25512",
@@ -17,6 +17,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138612224377655420"
+    }
+   ]
+  },
+  {
+   "id": "c25510",
+   "headline_nl": "Donyell Malen komt tot akkoord over verbeterd contract bij AS Roma",
+   "summary_nl": "Volgens transferjournalist Fabrizio Romano heeft de Nederlandse aanvaller ingestemd met een nieuwe deal bij AS Roma, met een hoger salaris. Malen wordt door de club als onmisbaar gezien na een sterk 2026.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2026-12-31T12:37:09.266260+00:00",
+   "posted_at": "2026-12-31T12:12:24+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2138609214914261457"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138613105391190395"
     }
    ]
   },
@@ -586,6 +605,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138555244988563760"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138614327196131383"
     }
    ]
   },
@@ -3321,33 +3344,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138051216663888062"
-    }
-   ]
-  },
-  {
-   "id": "c24550",
-   "headline_nl": "Littler wint van Cor Dekker met 4-1 en speelt kwartfinale tegen Rob Cross",
-   "summary_nl": "Wereldkampioen Luke Littler heeft Cor Dekker met 4-1 verslagen op het WK darts en is doorgegaan naar de kwartfinale. Op Nieuwjaarsdag neemt hij het op tegen Rob Cross.",
-   "rubriek": "Sport",
-   "score": 4.65,
-   "verified_at": "2026-12-29T23:09:15.066044+00:00",
-   "posted_at": "2026-12-29T22:02:02+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2138032822824972409"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2138034344870519243"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2138035640281239620"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2138038877617115534"
     }
    ]
   }
