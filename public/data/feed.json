@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T19:42:06.405969+00:00",
+ "generated": "2026-12-31T19:47:10.543296+00:00",
  "news": [
+  {
+   "id": "c25688",
+   "headline_nl": "Politie houdt mensen aan na bekogeling met vuurwerk en glas in Dokkum",
+   "summary_nl": "In Dokkum zijn arrestaties verricht na een bekogeling met vuurwerk en glas. Video's van de politie-inzet zijn gedeeld door NU.nl.",
+   "rubriek": "Binnenland",
+   "score": 5.25,
+   "verified_at": "2026-12-31T19:47:10.543296+00:00",
+   "posted_at": "2026-12-31T19:00:51+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138712004734890417"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138723038023549216"
+    }
+   ]
+  },
   {
    "id": "c25685",
    "headline_nl": "Everton doet bod op Espanyol-spits Roberto Fernández van 35 miljoen euro",
@@ -48,6 +67,10 @@
     {
      "name": "Deadline",
      "url": "https://x.com/deadline/status/2138709950931382471"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138722084507242658"
     }
    ]
   },
@@ -3325,29 +3348,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138264860580319502"
-    }
-   ]
-  },
-  {
-   "id": "c24723",
-   "headline_nl": "Gekantelde vrachtwagen op A12 richting Arnhem: verkeer omgeleid bij Veenendaal",
-   "summary_nl": "Het verkeer richting Arnhem wordt bij afrit Veenendaal van de A12 omgeleid nadat een vrachtwagen is gekanteld en de vangrail heeft beschadigd. Rijkswaterstaat verwacht dat de berging tot in de middag duurt.",
-   "rubriek": "Binnenland",
-   "score": 5.5,
-   "verified_at": "2026-12-30T09:11:27.129024+00:00",
-   "posted_at": "2026-12-30T07:39:23+00:00",
-   "sources": [
-    {
-     "name": "Rijkswaterstaat Verkeersinformatie",
-     "url": "https://x.com/rwsverkeersinfo/status/2138178120184381478"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138200196295061966"
-    },
-    {
-     "name": "Rijkswaterstaat Verkeersinformatie",
-     "url": "https://x.com/rwsverkeersinfo/status/2138204487760146657"
     }
    ]
   }
