@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T11:08:54.449915+00:00",
+ "generated": "2026-12-31T11:14:06.940156+00:00",
  "news": [
   {
    "id": "c25481",
@@ -281,6 +281,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138525087892471812"
+    }
+   ]
+  },
+  {
+   "id": "c25331",
+   "headline_nl": "China verlengt tariefverlichting voor sommige Canadese landbouwproducten met twee jaar",
+   "summary_nl": "China verlengt de tariefverlichting voor bepaalde Canadese landbouwimporten met nog eens twee jaar. Dit is een uitvoering van een handelsakkoord uit november dat de handel tussen beide landen moet bevorderen.",
+   "rubriek": "Economie",
+   "score": 3.9,
+   "verified_at": "2026-12-31T11:14:06.940156+00:00",
+   "posted_at": "2026-12-31T05:06:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138501919270211987"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138593194267095429"
     }
    ]
   },
@@ -3353,33 +3372,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/fabrizioromano/status/2138004430897520923"
-    }
-   ]
-  },
-  {
-   "id": "c24457",
-   "headline_nl": "CFTC gaat in beroep tegen rechterlijk verbod op handel in perpetuals Kalshi en Coinbase",
-   "summary_nl": "Een Amerikaanse rechter heeft de handel in aandelen-perpetuals op Kalshi, Coinbase en Bitnomial tijdelijk geblokkeerd omdat de producten waarschijnlijk onder SEC-regels vallen. De toezichthouder CFTC heeft aangekondigd tegen die uitspraak in beroep te gaan.",
-   "rubriek": "Economie",
-   "score": 4.8,
-   "verified_at": "2026-12-29T18:59:52.403048+00:00",
-   "posted_at": "2026-12-29T18:12:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2137974950594023884"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2137985290023387286"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/eleanorterrett/status/2138004107885482398"
-    },
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2138011303260426455"
     }
    ]
   }
