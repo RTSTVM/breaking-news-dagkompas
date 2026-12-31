@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:28:43.153759+00:00",
+ "generated": "2026-12-31T15:33:57.996008+00:00",
  "articles": [
   {
    "id": "c25584",
@@ -428,6 +428,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-31T10:49:38.614304+00:00"
+  },
+  {
+   "id": "c25462",
+   "headline": "Anthropic roept AI-bedrijven op meer te investeren in cyberbeveiliging",
+   "rubriek": "Tech",
+   "lead": "Anthropic heeft een cyberaanval afgeslagen, zegt topman Dario Amodei. Hij roept de hele AI-sector op meer in beveiliging te investeren, ook als dat de ontwikkeling van nieuwe modellen vertraagt.",
+   "body": "Anthropic is niet gehackt bij de aanvallen van deze week. Dat schreef topman Dario Amodei woensdag op X. Hij zei erbij dat het bedrijf zijn interne beveiliging gaat versterken. Het opsporen en voorkomen van cyberaanvallen kan volgens hem nog steeds 'veel geluk' vergen.\n\nDe aankondiging komt een dag nadat Google een inbraak meldde. Hackers stalen eind december code van twee AI-modellen die het techbedrijf aan het testen was. Google schreef in een blogbericht dat er geen aanwijzingen zijn voor manipulatie van de modellen, betrokkenheid van eigen medewerkers of ongeautoriseerde toegang tot gegevens van klanten, gebruikers of training.\n\nAmodei zei dat Anthropic in 2027 veiligheid voorop blijft stellen. Hij blijft naar eigen zeggen geloven dat democratieën in de ontwikkeling van AI voor moeten blijven op autocratieën. Daarvoor moet de sector volgens hem de investeringen in beveiliging flink opvoeren, ook als dat de modelontwikkeling vertraagt. 'De hele industrie moet dit tegelijk doen', aldus Amodei. Hij pleit voor een 'race to the top' op het gebied van beveiliging.\n\nSella Nevo, oprichtend directeur van het RAND Center on AI, Security, and Technology, waarschuwt dat vergelijkbare aanvallen elders onopgemerkt kunnen zijn gebleven. Nevo werkte eerder bij Google. 'We weten niet altijd wanneer er gehackt wordt. Het kan andere labs ook zijn overkomen, maar die hebben het dan niet opgemerkt', zei hij.\n\nCyberaanvallen waarbij AI wordt ingezet, komen wereldwijd steeds vaker voor. In november meldden de Europese Commissie en autoriteiten in het Verenigd Koninkrijk en Canada aanvallen op hun systemen die ze aan AI-tools koppelden. Ook supermarkten in Frankrijk en Australië werden de afgelopen maanden getroffen. Eerder deze maand haalden meerdere Amerikaanse staten hun websites voor werkloosheidsuitkeringen offline na cyberaanvallen.",
+   "published_at": "2026-12-31T10:19:56+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138580911658512431"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2138658185980330381"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c25462.jpg",
+    "credit": "Euronews",
+    "credit_url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-31T15:33:57.981024+00:00"
   },
   {
    "id": "c25457",
@@ -17412,34 +17440,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-23T20:33:24.690565+00:00"
-  },
-  {
-   "id": "c21623",
-   "headline": "Parijs-Roubaix zoekt nieuwe datum na vervroegde Franse presidentsverkiezingen",
-   "rubriek": "Sport",
-   "lead": "Parijs-Roubaix moet waarschijnlijk uitwijken naar een andere datum. De Franse presidentsverkiezingen zijn een week vervroegd en vallen daardoor samen met de geplande kasseiklassieker.",
-   "body": "Verschillende Franse politieke partijen overlegden de afgelopen weken over een nieuwe verkiezingsdatum. Ze besloten de eerste ronde een week naar voren te halen. Zo valt de tweede ronde niet op 2 mei, direct na de Dag van de Arbeid. Binnen de regering vreest men voor demonstraties en manifestaties op 1 mei, die de campagne zouden kunnen verstoren.\n\nDat heeft gevolgen voor de wielerkalender. De mannen- en vrouwenrace van Parijs-Roubaix staan nu nog gepland op zondag 11 april, traditioneel een week na de Ronde van Vlaanderen. Op een verkiezingsdag moeten wegen toegankelijk blijven voor mensen die willen stemmen. Dat maakt een koers over die wegen organisatorisch lastig.\n\nNaar verluidt liggen er twee scenario's op tafel. Het eerste is Parijs-Roubaix een week opschuiven naar 18 april. De Amstel Gold Race zou dan de plek tussen de twee kasseimonumenten innemen. De twee koersen wisselden in 2022 al eens van datum, ook toen vanwege de Franse presidentsverkiezingen. Een dergelijke oplossing wordt voor de editie van 2027 overwogen, maar de UCI moet er eerst mee instemmen.\n\nHet tweede scenario is om beide races een dag te vervroegen naar zaterdag 10 april. Dat brengt logistieke uitdagingen met zich mee, omdat de koers dan nog maar één dag voor de verkiezingen plaatsvindt.",
-   "published_at": "2026-12-23T16:15:52+00:00",
-   "sources": [
-    {
-     "name": "WielerFlits",
-     "url": "https://x.com/wielerflits/status/2135771382545785310"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2135838544409067921"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21623.jpg",
-    "credit": "WielerFlits",
-    "credit_url": "https://www.wielerflits.nl/nieuws/franse-presidentsverkiezingen-vallen-nu-samen-met-parijs-roubaix-op-zoek-naar-nieuwe-datum/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-23T20:49:14.667044+00:00"
   }
  ]
 }

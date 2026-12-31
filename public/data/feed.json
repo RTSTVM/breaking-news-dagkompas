@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:28:05.235690+00:00",
+ "generated": "2026-12-31T15:33:10.310871+00:00",
  "news": [
   {
    "id": "c25584",
@@ -55,6 +55,10 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/skysportsnews/status/2138636543015485940"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138658137100144903"
     }
    ]
   },
@@ -311,6 +315,25 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2138586608182214919"
+    }
+   ]
+  },
+  {
+   "id": "c25462",
+   "headline_nl": "Anthropic roept AI-bedrijven op meer te investeren in cyberbeveiliging",
+   "summary_nl": "Anthropic heeft AI-bedrijven gevraagd meer te investeren in cyberbeveiliging, zelfs als dat de ontwikkeling van nieuwe modellen vertraagt. De oproep volgt op eerdere waarschuwingen over hackpogingen en kwetsbaarheden in AI-systemen.",
+   "rubriek": "Tech",
+   "score": 5.2,
+   "verified_at": "2026-12-31T15:33:10.310871+00:00",
+   "posted_at": "2026-12-31T10:19:56+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138580911658512431"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://x.com/decryptmedia/status/2138658185980330381"
     }
    ]
   },
@@ -3305,25 +3328,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2138179531395719338"
-    }
-   ]
-  },
-  {
-   "id": "c24606",
-   "headline_nl": "Japanse gemeente Miyazaki roept ophef uit over plan voor dagelijkse monitoring van buitenlanders",
-   "summary_nl": "In Miyazaki, Japan, is veel commotie ontstaan over een plan om buitenlanders dagelijks te monitoren. Het plan leidt tot discussie over privacy en behandeling van vreemdelingen.",
-   "rubriek": "Buitenland",
-   "score": 3.6,
-   "verified_at": "2026-12-30T10:54:58.307560+00:00",
-   "posted_at": "2026-12-30T02:13:06+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138096008055975954"
-    },
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2138226023867224328"
     }
    ]
   }
