@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:06:53.504953+00:00",
+ "generated": "2026-12-31T05:12:07.538503+00:00",
  "news": [
   {
    "id": "c25324",
@@ -17,6 +17,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138496648141480006"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/nationafrica/status/2138501812219208099"
     }
    ]
   },
@@ -36,6 +40,10 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2138495776108265805"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/nationafrica/status/2138502442224599454"
     }
    ]
   },
@@ -101,6 +109,25 @@
     {
      "name": "Nikkei Asia",
      "url": "https://x.com/nikkeiasia/status/2138483896287125928"
+    }
+   ]
+  },
+  {
+   "id": "c25282",
+   "headline_nl": "Olieprijs herstelt door zorgen over nieuwe Amerikaanse aanvallen",
+   "summary_nl": "De olieprijs stijgt weer na zorgen dat de Verenigde Staten opnieuw militaire aanvallen uitvoeren. Beleggers houden rekening met mogelijke verstoringen van de aanvoer.",
+   "rubriek": "Economie",
+   "score": 5.2,
+   "verified_at": "2026-12-31T05:12:07.538503+00:00",
+   "posted_at": "2026-12-31T01:32:48+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2138448252835905615"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138502187030389057"
     }
    ]
   },
@@ -3357,25 +3384,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2137928661340704771"
-    }
-   ]
-  },
-  {
-   "id": "c24312",
-   "headline_nl": "Genoa en Napoli bereiken akkoord over huur van Lorenzo Lucca",
-   "summary_nl": "Genoa heeft een mondeling akkoord bereikt met Napoli om spits Lorenzo Lucca op huurbasis over te nemen. Napoli heeft groen licht gegeven voor de overgang.",
-   "rubriek": "Sport",
-   "score": 3.0,
-   "verified_at": "2026-12-29T16:12:36.753328+00:00",
-   "posted_at": "2026-12-29T14:16:14+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2137915601309843808"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2137942885697982793"
     }
    ]
   }

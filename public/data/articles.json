@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:10:39.654671+00:00",
+ "generated": "2026-12-31T05:15:52.156662+00:00",
  "articles": [
   {
    "id": "c25324",
@@ -144,6 +144,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-31T01:56:29.852912+00:00"
+  },
+  {
+   "id": "c25282",
+   "headline": "Olieprijs herstelt door zorgen over nieuwe Amerikaanse aanvallen",
+   "rubriek": "Economie",
+   "lead": "De olieprijs veert terug. Beleggers maken zich zorgen over nieuwe Amerikaanse aanvallen, en die zorgen duwen de prijs weer omhoog.",
+   "body": "Olie wordt weer duurder. Na eerdere verliezen trekt de prijs aan door de vrees dat de Verenigde Staten opnieuw militair ingrijpen.\n\nIran speelt daarbij een rol. Beleggers houden rekening met een nieuwe aanval rond het land, en dat werkt door op de oliemarkt.",
+   "published_at": "2026-12-31T01:32:48+00:00",
+   "sources": [
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2138448252835905615"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2138502187030389057"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/38150961/pexels-photo-38150961.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Александр Лич",
+    "credit_url": "https://www.pexels.com/@lich",
+    "pexels_id": 38150961,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-31T05:15:52.140806+00:00"
   },
   {
    "id": "c25274",
@@ -17416,34 +17444,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-23T15:24:00.270058+00:00"
-  },
-  {
-   "id": "c21306",
-   "headline": "Japanse tennisser krijgt langste schorsing ooit in het tennis",
-   "rubriek": "Sport",
-   "lead": "De Japanse tennisser Akira Santillan is voor zeven jaar geschorst wegens dopingovertredingen. Het is de zwaarste straf die het internationale integriteitsbureau ITIA ooit oplegde.",
-   "body": "De 29-jarige Santillan kreeg de schorsing van de ITIA, het internationale integriteitsbureau in het tennis. Volgens de organisatie is een schorsing van in totaal zeven jaar de zwaarste sanctie die ze ooit voor dopingovertredingen heeft opgelegd.\n\nDe overtredingen omvatten onder meer het gebruik van clenbuterol, een verboden prestatiebevorderend middel. Ook diende Santillan zichzelf intraveneuze injecties toe. Na een lange procedure ging hij akkoord met de schorsing.\n\nSantillan moet bovendien zijn resultaten, ranglijstpunten en prijzengeld inleveren uit de periode van 26 september 2019 tot en met 25 februari 2020.\n\nDe tennisser bereikte in 2017 zijn hoogste positie op de wereldranglijst: nummer 144. Santillan heeft ook een Australisch paspoort. Hij kwam van 2010 tot 2015 en van 2017 tot 2025 uit voor Australië.",
-   "published_at": "2026-12-23T09:02:10+00:00",
-   "sources": [
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2135662236152500723"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2135667740044099799"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21306.jpg",
-    "credit": "AD Sportwereld",
-    "credit_url": "https://www.ad.nl/tennis/japanner-loopt-tegen-de-lamp-en-krijgt-langste-schorsing-ooit-in-tennis~aca554ae/?slug_rd=1",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-23T09:35:35.980470+00:00"
   }
  ]
 }
