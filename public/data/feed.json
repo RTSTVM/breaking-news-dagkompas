@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T15:17:45.323822+00:00",
+ "generated": "2026-12-31T15:22:53.544386+00:00",
  "news": [
+  {
+   "id": "c25584",
+   "headline_nl": "Onderzoek: 2026 was een somber jaar voor vrouwelijke regisseurs in film",
+   "summary_nl": "Volgens het Annenberg Inclusion Initiative was 2026 een 'somber' jaar voor vrouwelijke filmregisseurs. Deadline meldt de bevindingen van het onderzoek.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.95,
+   "verified_at": "2026-12-31T15:22:53.544386+00:00",
+   "posted_at": "2026-12-31T15:00:11+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138651438134006203"
+    },
+    {
+     "name": "Screen International",
+     "url": "https://x.com/screendaily/status/2138655869231325672"
+    }
+   ]
+  },
   {
    "id": "c25568",
    "headline_nl": "BNG Bank: dienstverlening pas maandag weer hersteld",
@@ -452,6 +471,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2138579625001279880"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/nationafrica/status/2138656422720327990"
     }
    ]
   },
@@ -3301,33 +3324,6 @@
     {
      "name": "Kyodo News",
      "url": "https://x.com/kyodo_english/status/2138226023867224328"
-    }
-   ]
-  },
-  {
-   "id": "c24601",
-   "headline_nl": "Twee F-16-gevechtsjets botsen op taxibaan in Arizona",
-   "summary_nl": "Twee Amerikaanse F-16-straaljagers zijn op een taxibaan in Arizona met elkaar in botsing gekomen. Er zijn in de berichten geen meldingen van gewonden genoemd.",
-   "rubriek": "Buitenland",
-   "score": 5.0,
-   "verified_at": "2026-12-30T09:27:00.916496+00:00",
-   "posted_at": "2026-12-30T02:11:27+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138095590198448159"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138153096262082766"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2138203884854419596"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138215385463652837"
     }
    ]
   }
