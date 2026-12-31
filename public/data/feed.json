@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-31T00:09:19.600659+00:00",
+ "generated": "2026-12-31T00:14:31.114139+00:00",
  "news": [
+  {
+   "id": "c25257",
+   "headline_nl": "Rose Parade in Pasadena verplaatst naar 2 januari; organisatie noemt 1 januari onveilig",
+   "summary_nl": "De organisatie van de Rose Parade heeft het evenement uitgesteld van vrijdag 1 januari naar zaterdag 2 januari. Volgens de organisatoren is 1 januari 'geen veilige of haalbare optie' vanwege de hevige regen in Los Angeles.",
+   "rubriek": "Buitenland",
+   "score": 5.85,
+   "verified_at": "2026-12-31T00:14:31.114139+00:00",
+   "posted_at": "2026-12-30T23:49:14+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138422189070463051"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138426054431633883"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2138427346197557578"
+    }
+   ]
+  },
   {
    "id": "c25249",
    "headline_nl": "Duizenden kilo's vuurwerk gevonden in bedrijfspand van 68-jarige man",
@@ -737,6 +760,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138322996540342600"
+    }
+   ]
+  },
+  {
+   "id": "c24972",
+   "headline_nl": "Goudprijs zakt naar vijfweekse dieptepunt; zilver verliest 1,28 procent",
+   "summary_nl": "De goudprijs daalde vroeg in de handel tot 3.520,80 dollar, het laagste niveau in vijf weken. Zilver verloor 1,28 procent tot 40,55 dollar per ounce, terwijl beleggers wachten op de Fed-notulen.",
+   "rubriek": "Economie",
+   "score": 4.2,
+   "verified_at": "2026-12-31T00:14:31.114139+00:00",
+   "posted_at": "2026-12-30T14:25:16+00:00",
+   "sources": [
+    {
+     "name": "Kitco News",
+     "url": "https://x.com/kitconewsnow/status/2138280263209611427"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2138426706859839799"
     }
    ]
   },
@@ -3338,44 +3380,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2137930864252051775"
-    }
-   ]
-  },
-  {
-   "id": "c24210",
-   "headline_nl": "Chauffeur van bus die van viaduct in Rotterdam stortte was onwel achter het stuur",
-   "summary_nl": "Een bus is van een viaduct in Rotterdam gestort. Volgens NU.nl was de chauffeur onwel achter het stuur geraakt.",
-   "rubriek": "Binnenland",
-   "score": 5.45,
-   "verified_at": "2026-12-29T12:06:39.215384+00:00",
-   "posted_at": "2026-12-29T11:10:01+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137868739953451486"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2137881862437814546"
-    }
-   ]
-  },
-  {
-   "id": "c24208",
-   "headline_nl": "Koreaanse popster Rain onder vuur om Oudjaarsoptreden in Myanmar",
-   "summary_nl": "Critici vragen de Zuid-Koreaanse popster Rain om een geplande Oudjaarsoptreden in Myanmar af te gelasten. Zij stellen dat het optreden de misdaden van het door het leger gesteunde bewind witwast.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.6,
-   "verified_at": "2026-12-29T12:06:39.215384+00:00",
-   "posted_at": "2026-12-29T11:06:10+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2137867768212984200"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2137881893752447035"
     }
    ]
   }
