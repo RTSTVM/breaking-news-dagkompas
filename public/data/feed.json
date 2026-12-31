@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:52:19.680575+00:00",
+ "generated": "2026-12-31T19:57:25.524156+00:00",
  "news": [
   {
    "id": "c25688",
@@ -71,6 +71,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138722084507242658"
+    }
+   ]
+  },
+  {
+   "id": "c25656",
+   "headline_nl": "Overname van Everton door Friedkin Group vordert; afronding gepland voor zomer 2027",
+   "summary_nl": "De overname van voetbalclub Everton verloopt volgens Sky Sports goed, met als doel de afronding vóór het zomertransfervenster van 2027. De eigenaren, The Friedkin Group, kregen bij de start van het verkoopproces veel belangstelling.",
+   "rubriek": "Sport",
+   "score": 3.55,
+   "verified_at": "2026-12-31T19:57:25.524156+00:00",
+   "posted_at": "2026-12-31T17:52:19+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2138694903974527128"
+    },
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2138694757882667482"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138724736070775053"
     }
    ]
   },
@@ -476,6 +499,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138630643474931721"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138725441657512160"
     }
    ]
   },
@@ -3329,25 +3356,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138352912673747249"
-    }
-   ]
-  },
-  {
-   "id": "c24731",
-   "headline_nl": "Russische LNG-tankers varen leeg, dagen voor Europees verbod",
-   "summary_nl": "De Arctic LNG-vloot van Novatek ligt zonder bestemming, dagen voor het EU-verbod op Russisch LNG. Het gasproject van Poetin lijkt in ernstige problemen te verkeren.",
-   "rubriek": "Economie",
-   "score": 4.8,
-   "verified_at": "2026-12-30T13:32:13.127198+00:00",
-   "posted_at": "2026-12-30T07:59:31+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2138183184516808853"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138264860580319502"
     }
    ]
   }
