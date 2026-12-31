@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T14:31:08.973555+00:00",
+ "generated": "2026-12-31T14:36:13.450100+00:00",
  "news": [
+  {
+   "id": "c25568",
+   "headline_nl": "BNG Bank: dienstverlening pas maandag weer hersteld",
+   "summary_nl": "De dienstverlening van BNG Bank is nog niet hersteld en blijft tot maandag beperkt. Het bericht geeft geen oorzaak van de storing.",
+   "rubriek": "Economie",
+   "score": 5.45,
+   "verified_at": "2026-12-31T14:36:13.450100+00:00",
+   "posted_at": "2026-12-31T14:24:24+00:00",
+   "sources": [
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2138642430870118701"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138643921802531291"
+    }
+   ]
+  },
   {
    "id": "c25558",
    "headline_nl": "Daniel Farke verlengt contract bij Leeds United tot juni 2029",
@@ -647,6 +666,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138525087892471812"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138644352683352372"
     }
    ]
   },
@@ -3309,33 +3332,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138104802701689205"
-    }
-   ]
-  },
-  {
-   "id": "c24577",
-   "headline_nl": "Santos-doelman Diógenes en drie familieleden omgekomen bij bootongeval Brazilië",
-   "summary_nl": "Santos FC bevestigt dat doelman Diógenes (25) is overleden bij een dodelijk bootongeval in Brazilië. Ook zijn elfmaandse zoontje, zijn moeder en de kindermeisje zijn om het leven gekomen.",
-   "rubriek": "Sport",
-   "score": 4.85,
-   "verified_at": "2026-12-30T06:30:43.699700+00:00",
-   "posted_at": "2026-12-29T23:29:47+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2138054904534954459"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2138159749493612659"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138183559919653268"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138193751252037690"
     }
    ]
   }
