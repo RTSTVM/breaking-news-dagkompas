@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-31T10:42:48.730666+00:00",
+ "generated": "2026-12-31T13:20:26.153426+00:00",
  "videos": [
+  {
+   "date": "2026-12-31",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c25257",
+   "headline_nl": "Rose Parade in Pasadena verplaatst naar 2 januari; organisatie noemt 1 januari onveilig",
+   "rubriek": "Buitenland",
+   "score": 5.85,
+   "duration_s": 35,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_3_132020.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_3_132020.jpg",
+   "produced_at": "2026-12-31T13:20:26.153358+00:00"
+  },
   {
    "date": "2026-12-31",
    "position": 2,
@@ -724,18 +737,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_5_122654.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_5_122654.jpg",
    "produced_at": "2026-12-17T12:27:00.448997+00:00"
-  },
-  {
-   "date": "2026-12-17",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c17806",
-   "headline_nl": "EU legt TikTok boete van 1,9 miljard euro op wegens verslavende functies",
-   "rubriek": "Tech",
-   "duration_s": 37,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_4_112729.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_4_112729.jpg",
-   "produced_at": "2026-12-17T11:27:35.388504+00:00"
   }
  ],
  "show": {
