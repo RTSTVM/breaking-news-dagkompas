@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:57:56.609310+00:00",
+ "generated": "2026-12-31T15:03:09.015539+00:00",
  "articles": [
   {
    "id": "c25568",
@@ -428,6 +428,34 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-31T12:12:01.001957+00:00"
+  },
+  {
+   "id": "c25458",
+   "headline": "Datalek bij recruitmentleverancier treft ook Odido; sollicitantgegevens mogelijk buitgemaakt",
+   "rubriek": "Tech",
+   "lead": "Na de NS en meerdere andere organisaties is nu ook telecombedrijf Odido getroffen door een datalek bij recruitmentleverancier Ubeeo. Gegevens van sollicitanten zijn mogelijk in handen van hackers gekomen.",
+   "body": "Ubeeo meldt dat een onbevoegde partij op 24 december toegang kreeg tot een deel van het netwerk. Het bedrijf ontdekte dat dezelfde dag. Na de ontdekking schakelde Ubeeo naar eigen zeggen direct externe deskundigen in.\n\nBij Waterschap Rivierenland zijn mogelijk namen, adressen, contactgegevens, geboortedata, nationaliteiten en cv's buitgemaakt. Het gaat alleen om recente sollicitaties. Het waterschap werkt sinds begin 2026 met Ubeeo. Van sollicitaties van vóór 2026 staan geen gegevens in het systeem, laat het waterschap weten.\n\nOok zorginstelling Zuidwester is getroffen. Die organisatie is actief in Zeeland, Zuid-Holland en Noord-Brabant. Daar zijn mogelijk ook zakelijke gegevens van gebruikers gelekt: namen, functies en contactgegevens. Criminelen kunnen zulke informatie gebruiken om gerichte oplichtingsmails te versturen.\n\nEerder deze week meldde ook de NS een datalek. Hackers konden daar de gegevens inzien van tienduizenden sollicitanten en mensen die interesse hadden in een baan bij het spoorbedrijf.",
+   "published_at": "2026-12-31T10:05:59+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138577400057196624"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138650736133083395"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c25458.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6421443/gegevens-van-sollicitanten-mogelijk-in-handen-van-hackers-na-datalek.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-31T15:03:08.999546+00:00"
   },
   {
    "id": "c25455",
@@ -17412,42 +17440,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T02:19:22.207866+00:00"
-  },
-  {
-   "id": "c21610",
-   "headline": "Man Lok Leung verrast Luke Woodhouse en is door naar derde ronde WK darts",
-   "rubriek": "Sport",
-   "lead": "Man Lok Leung heeft op het WK darts wereldnummer 19 Luke Woodhouse uitgeschakeld. De Hongkongse darter won de tweede ronde na vijf sets en staat voor het eerst in de derde ronde.",
-   "body": "Het werd een spannende partij. Leung pakte de eerste set nadat hij met 2-0 achter had gestaan. Woodhouse sloeg terug en won de tweede set met 3-0, waarmee hij de stand gelijktrok.\n\nIn de derde set miste Woodhouse drie darts om af te dwingen dat er een beslissende leg kwam. Leung maakte er korte metten mee en gooide een 116-checkout, waarmee hij op 2-1 kwam. Eerder in die set had Woodhouse nog een checkout van 134 uit de kast getrokken om gelijk te komen.\n\nLeung trok uiteindelijk aan het langste eind. In de beslissende vijfde set won hij met 4-2.\n\nVoor Leung is het een primeur: nog nooit haalde hij de derde ronde van het WK. In de eerste ronde had hij al Richard Veenstra verslagen. Bij zijn WK-debuut in 2024 schakelde hij Gian van Veen uit, maar daarna strandde hij in de tweede ronde.\n\nTwee andere Aziatische spelers haalden eerder de laatste 32 van het WK: Paolo Nebrida uit de Filipijnen en Seigo Asada uit Japan. Leung kan dat record na Kerst aanscherpen. In de derde ronde treft hij Ryan Searle of Cameron Crabtree.\n\nAziatische spelers lieten zich op dit WK sowieso van hun beste kant zien. Nebrida, Christian Perez, Haruki Muramatsu, Ryuta Arihara en Nitin Kumar haalden de tweede ronde, maar kwamen daarna niet verder.",
-   "published_at": "2026-12-23T15:56:46+00:00",
-   "sources": [
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135766573038088228"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135770659632324896"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135773192044068891"
-    },
-    {
-     "name": "PDC Darts",
-     "url": "https://x.com/officialpdc/status/2135776216263123447"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21610.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/sport-overig/6420840/hongkongse-darter-leung-schrijft-geschiedenis-door-derde-ronde-wk-te-halen.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-23T17:51:22.819563+00:00"
   }
  ]
 }

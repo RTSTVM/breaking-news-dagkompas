@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:57:01.928068+00:00",
+ "generated": "2026-12-31T15:02:06.180318+00:00",
  "news": [
   {
    "id": "c25568",
@@ -311,6 +311,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138607657170649391"
+    }
+   ]
+  },
+  {
+   "id": "c25458",
+   "headline_nl": "Datalek bij recruitmentleverancier treft ook Odido; sollicitantgegevens mogelijk buitgemaakt",
+   "summary_nl": "Naast eerdere getroffen partijen is nu ook telecombedrijf Odido getroffen door het datalek bij een recruitmentleverancier. Gegevens van sollicitanten zijn mogelijk in handen van hackers gekomen.",
+   "rubriek": "Tech",
+   "score": 5.45,
+   "verified_at": "2026-12-31T15:02:06.180318+00:00",
+   "posted_at": "2026-12-31T10:05:59+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138577400057196624"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138650736133083395"
     }
    ]
   },
@@ -3305,29 +3324,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138215385463652837"
-    }
-   ]
-  },
-  {
-   "id": "c24593",
-   "headline_nl": "Pentagon: China verbetert vermogen tot gecombineerde invasie van Taiwan",
-   "summary_nl": "Het jaarlijkse Pentagon-rapport over de Chinese krijgsmacht stelt dat China in het afgelopen jaar beter is geworden in gecombineerde lucht-, zee- en landoperaties. Die capaciteiten zijn nodig voor een mogelijke invasie over de Straat van Taiwan.",
-   "rubriek": "Buitenland",
-   "score": 4.9,
-   "verified_at": "2026-12-30T03:10:02.425042+00:00",
-   "posted_at": "2026-12-30T01:27:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138084419789279347"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138088949180432808"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138108759713181828"
     }
    ]
   }
