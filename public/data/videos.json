@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-30T15:07:28.286192+00:00",
+ "generated": "2026-12-31T09:13:18.269583+00:00",
  "videos": [
+  {
+   "date": "2026-12-31",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c25353",
+   "headline_nl": "Touringcar verongelukt in Turkije: 23 doden en 25 gewonden",
+   "rubriek": "Buitenland",
+   "score": 6.45,
+   "duration_s": 34,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_1_091311.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_1_091311.jpg",
+   "produced_at": "2026-12-31T09:13:18.269519+00:00"
+  },
   {
    "date": "2026-12-30",
    "position": 6,
@@ -722,18 +735,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_3_091211.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_3_091211.jpg",
    "produced_at": "2026-12-17T09:12:18.538081+00:00"
-  },
-  {
-   "date": "2026-12-17",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c17339",
-   "headline_nl": "Zelensky noemt Trumps uitspraken over Poetin en Oekraïne 'onzin'",
-   "rubriek": "Buitenland",
-   "duration_s": 39,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_2_034037.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-17/item_2_034037.jpg",
-   "produced_at": "2026-12-17T03:40:42.784043+00:00"
   }
  ],
  "show": {

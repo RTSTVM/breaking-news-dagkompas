@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T09:11:44.343030+00:00",
+ "generated": "2026-12-31T09:16:55.271908+00:00",
  "articles": [
   {
    "id": "c25403",
@@ -141,9 +141,41 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_1_091311.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-31/item_1_091311.jpg",
+    "duration_s": 34
+   },
    "version": 2,
    "written_at": "2026-12-31T06:32:27.181638+00:00"
+  },
+  {
+   "id": "c25350",
+   "headline": "Vervroegd vreugdevuur in Scheveningen al voor jaarwisseling in beeld gebracht",
+   "rubriek": "Binnenland",
+   "lead": "In Scheveningen is de grote brandstapel voor de jaarwisseling een nacht eerder dan gepland in vlammen opgegaan. Van het vervroegde vreugdevuur zijn beelden verschenen.",
+   "body": "Het vreugdevuur aan de kust van Scheveningen werd al aangestoken voordat het nieuwe jaar begon. De brandstapel, een gigantische constructie, ging een nacht eerder in vlammen op.\n\nOp video is te zien hoe groot het vuur is. De beelden tonen een indrukwekkende vuurzee op de plek waar de stapel stond.",
+   "published_at": "2026-12-31T06:04:16+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138516567491043570"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138563794322280555"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c25350.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/333709/video/indrukwekkende-beelden-van-vervroegd-vreugdevuur-in-scheveningen.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2026-12-31T09:16:55.255846+00:00"
   },
   {
    "id": "c25334",
@@ -17404,34 +17436,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-23T12:05:59.751899+00:00"
-  },
-  {
-   "id": "c21428",
-   "headline": "Nico O'Reilly staat op het punt een nieuw contract bij Manchester City te tekenen",
-   "rubriek": "Sport",
-   "lead": "Nico O'Reilly staat op het punt zijn contract bij Manchester City te verlengen. De verdediger ligt nu vast tot medio 2030, maar daar komt volgens Britse media spoedig een jaar bij.",
-   "body": "O'Reilly is een product van de eigen jeugdopleiding van Manchester City. Hij debuteerde onder Pep Guardiola en werd vorig seizoen verkozen tot beste speler van de club. De verlenging is nog niet officieel bevestigd.\n\nEnzo Maresca werd ernaar gevraagd in aanloop naar het duel met Newcastle United op Boxing Day. Over de speler zelf was hij kort: O'Reilly is een topspeler, dat liet hij vorig seizoen en dit seizoen zien. Aan het begin van het seizoen had hij last van een blessure, maar inmiddels is hij weer honderd procent fit.\n\nOver een nieuw contract sprak Maresca uitgebreider. Volgens hem is het belangrijk voor de club dat O'Reilly uit de eigen opleiding komt. De speler komt uit de stad zelf, de club houdt van hem en hij houdt van de club. Maresca noemt het een perfecte match tussen club en speler. Ook de supporters houden van O'Reilly, zei hij.",
-   "published_at": "2026-12-23T11:45:45+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2135703401493299401"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2135726663287574933"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21428.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/o-reilly-verbindt-toekomst-aan-manchester-city-met-fonkelnieuw-contract",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-23T13:29:13.808226+00:00"
   }
  ]
 }
