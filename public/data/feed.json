@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-31T04:05:07.974554+00:00",
+ "generated": "2026-12-31T04:10:18.322882+00:00",
  "news": [
+  {
+   "id": "c25312",
+   "headline_nl": "Recordaantal meldingen van incidenten tegen journalisten bij Persveilig",
+   "summary_nl": "Persveilig registreerde een recordaantal meldingen van incidenten tegen journalisten. Het aandeel meldingen van vrouwelijke journalisten is verder gestegen.",
+   "rubriek": "Binnenland",
+   "score": 4.3,
+   "verified_at": "2026-12-31T04:10:18.322882+00:00",
+   "posted_at": "2026-12-31T04:03:08+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138486083067297848"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138486348289835299"
+    }
+   ]
+  },
   {
    "id": "c25285",
    "headline_nl": "Chinese industrie krimpt derde maand op rij; economische vertraging breidt zich uit",
@@ -3361,29 +3380,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2137933444919198105"
-    }
-   ]
-  },
-  {
-   "id": "c24246",
-   "headline_nl": "Femke Kok krijgt alsnog ticket voor EK sprint ondanks diskwalificatie op NK",
-   "summary_nl": "Femke Kok heeft alsnog een startbewijs voor het EK sprint gekregen, ondanks haar diskwalificatie op het NK. Eerder was alleen sprake van een aanwijsplek.",
-   "rubriek": "Sport",
-   "score": 3.55,
-   "verified_at": "2026-12-29T12:27:43.347806+00:00",
-   "posted_at": "2026-12-29T12:16:59+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2137885590095827286"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2137886488708645305"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2137892823500263889"
     }
    ]
   }
