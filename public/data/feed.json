@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T09:45:56.172453+00:00",
+ "generated": "2026-12-31T09:51:09.106557+00:00",
  "news": [
   {
    "id": "c25415",
@@ -484,6 +484,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2138415118706766227"
+    }
+   ]
+  },
+  {
+   "id": "c25242",
+   "headline_nl": "Wall Street-futures en Amerikaanse staatsrente zakken op laatste handelsdag van 2026",
+   "summary_nl": "Aandelenfutures en Amerikaanse staatsobligaties verliezen terrein nu de olieprijs stijgt op de laatste handelsdag van 2026. Beleggers blijven voorzichtig voor de start van het nieuwe jaar.",
+   "rubriek": "Economie",
+   "score": 5.0,
+   "verified_at": "2026-12-31T09:51:09.106557+00:00",
+   "posted_at": "2026-12-30T23:07:59+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2138411808364917084"
+    },
+    {
+     "name": "WSJ Markets",
+     "url": "https://x.com/wsjmarkets/status/2138572802726715861"
     }
    ]
   },
@@ -3353,33 +3372,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2138009070070378948"
-    }
-   ]
-  },
-  {
-   "id": "c24397",
-   "headline_nl": "Russische aanvallen op Zaporizjzja intensiveren; frontlinie nadert de stad",
-   "summary_nl": "Volgens lokale autoriteiten kan het aantal Russische aanvallen in de regio Zaporizjzja oplopen tot 5.000 per week, met drones, raketten en andere wapens. De stad, van voor de oorlog ruim 700.000 inwoners, ligt nu nog maar 15 kilometer van de grijze zone.",
-   "rubriek": "Buitenland",
-   "score": 5.15,
-   "verified_at": "2026-12-29T17:36:39.789270+00:00",
-   "posted_at": "2026-12-29T16:36:05+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2137950801658032351"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2137950799204413841"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2137950796863951023"
-    },
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/thestudyofwar/status/2137964370898690143"
     }
    ]
   }
