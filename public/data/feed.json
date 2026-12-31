@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:39:29.810787+00:00",
+ "generated": "2026-12-31T13:44:34.436743+00:00",
  "news": [
   {
    "id": "c25534",
@@ -353,6 +353,25 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2138561568321290347"
+    }
+   ]
+  },
+  {
+   "id": "c25401",
+   "headline_nl": "Drie IDF-commandanten onderzocht om gebruik Palestijnen als menselijk schild",
+   "summary_nl": "Het Israëlische leger onderzoekt drie commandanten naar het mogelijk inzetten van Palestijnen als menselijk schild in Gaza. Het onderzoek richt zich op de vraag of de militaire regels zijn geschonden.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-31T13:44:34.436743+00:00",
+   "posted_at": "2026-12-31T08:15:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138549491410071852"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138631189787214155"
     }
    ]
   },
@@ -3333,25 +3352,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138046574336913756"
-    }
-   ]
-  },
-  {
-   "id": "c24555",
-   "headline_nl": "Golden State haalt Anthony Davis binnen in ruil die Draymond Green naar Washington brengt",
-   "summary_nl": "Anthony Davis verhuist van Washington naar Golden State in een grote ruil, waarbij Draymond Green, Moses Moody en Kristaps Porzingis de andere kant op gaan. Meerdere Amerikaanse media meldden de deal op dinsdag.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-29T23:24:56.010348+00:00",
-   "posted_at": "2026-12-29T22:15:49+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2138036291220414557"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2138051269814104302"
     }
    ]
   }
