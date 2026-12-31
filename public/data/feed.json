@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:51:16.315297+00:00",
+ "generated": "2026-12-31T21:56:27.706813+00:00",
  "news": [
   {
    "id": "c25731",
@@ -21,6 +21,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138748796527870206"
+    }
+   ]
+  },
+  {
+   "id": "c25727",
+   "headline_nl": "Virginia roept noodtoestand uit vanwege toenemende AI-cyberaanvallen",
+   "summary_nl": "De Amerikaanse staat Virginia heeft de noodtoestand afgekondigd na een reeks steeds ernstigere cyberaanvallen waarbij AI wordt ingezet. Het is nog niet duidelijk welke aanvallen precies de aanleiding vormen.",
+   "rubriek": "Tech",
+   "score": 6.05,
+   "verified_at": "2026-12-31T21:56:27.706813+00:00",
+   "posted_at": "2026-12-31T20:57:09+00:00",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://x.com/bleepincomputer/status/2138741269346017468"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2138754839341404163"
     }
    ]
   },
@@ -3325,29 +3344,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2138219749352071560"
-    }
-   ]
-  },
-  {
-   "id": "c24792",
-   "headline_nl": "Gdańsk biedt excuses na Wehrmacht-marsje op kerst-tram; medewerkers ontslagen",
-   "summary_nl": "In Gdańsk speelde een kersttram het berucht nazilied af, waarna de stad excuses aanbood. Medewerkers die hierbij betrokken waren, zijn ontslagen.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-30T14:55:36.536436+00:00",
-   "posted_at": "2026-12-30T09:43:03+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138209241869722042"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138286513423007745"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138309697857798229"
     }
    ]
   }
