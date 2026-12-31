@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:59:38.006018+00:00",
+ "generated": "2026-12-31T21:04:42.070420+00:00",
  "news": [
   {
    "id": "c25723",
@@ -17,6 +17,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2138740236230234201"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138742374503227764"
     }
    ]
   },
@@ -235,6 +239,25 @@
     {
      "name": "The Information",
      "url": "https://x.com/theinformation/status/2138711868436791488"
+    }
+   ]
+  },
+  {
+   "id": "c25596",
+   "headline_nl": "Ronald Koeman duikt op oudjaarsdag onverwacht op bij FC Barcelona",
+   "summary_nl": "Oud-trainer Ronald Koeman heeft op oudjaarsdag een verrassingsbezoek gebracht aan FC Barcelona, meldt De Telegraaf. Het is niet bekend wat het doel van het bezoek was.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2026-12-31T21:04:42.070420+00:00",
+   "posted_at": "2026-12-31T15:22:14+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138656987395084294"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138741238249717897"
     }
    ]
   },
@@ -3325,33 +3348,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138215388521337112"
-    }
-   ]
-  },
-  {
-   "id": "c24760",
-   "headline_nl": "NIBC haalt spaarplatform opnieuw offline vanwege verhoogde cyberactiviteit",
-   "summary_nl": "NIBC heeft zijn spaarplatform opnieuw uit de lucht gehaald vanwege verhoogde cyberactiviteit. Klanten kunnen tijdelijk niet bij hun spaargeld, en het is nog onduidelijk wanneer de dienst weer beschikbaar is.",
-   "rubriek": "Economie",
-   "score": 6.7,
-   "verified_at": "2026-12-30T08:50:38.965696+00:00",
-   "posted_at": "2026-12-30T08:36:52+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138192584874791131"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138194691954823377"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138211007856070968"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2138312442757190065"
     }
    ]
   }
