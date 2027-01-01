@@ -23,6 +23,39 @@
      "posted_at": "2027-01-01T07:25:16+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c25805",
+   "headline_nl": "Politie: honderden aanhoudingen in nieuwjaarsnacht, wel minder 112-meldingen",
+   "summary_nl": "De politie maakt de balans op van de nieuwjaarsnacht en meldt honderden aanhoudingen. Er kwamen tegelijk beduidend minder 112-meldingen binnen dan vorig jaar.",
+   "rubriek": "Binnenland",
+   "score": 6.45,
+   "chosen_at": "2027-01-01T12:39:22.215480+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138837894034821253",
+     "posted_at": "2027-01-01T03:21:06+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138880898711839110",
+     "posted_at": "2027-01-01T06:11:59+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138967571256758710",
+     "posted_at": "2027-01-01T11:56:23+00:00"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138976862424449044",
+     "posted_at": "2027-01-01T12:33:18+00:00"
+    }
+   ]
   }
  ]
 }
