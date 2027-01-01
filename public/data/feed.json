@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-01T10:44:51.680147+00:00",
+ "generated": "2027-01-01T10:49:59.684596+00:00",
  "news": [
+  {
+   "id": "c25939",
+   "headline_nl": "Israëlische politie zet flitsgranaten in bij rechtse rellen; beelden tonen protocolbreuk",
+   "summary_nl": "Beelden van Haaretz laten zien dat de politie flitsgranaten inzette tegen rechtse demonstranten, in strijd met het protocol. Volgens The Times of Israel vroeg een hoge politiecommandant vooraf waar de ouders van de betogers waren.",
+   "rubriek": "Buitenland",
+   "score": 5.45,
+   "verified_at": "2027-01-01T10:49:59.684596+00:00",
+   "posted_at": "2027-01-01T10:41:38+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138949631308357803"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2138948757580300610"
+    }
+   ]
+  },
   {
    "id": "c25904",
    "headline_nl": "Nieuwjaarsbestand Rusland-Oekraïne: zes doden door Russische drones, meldt Oekraïne",
@@ -334,6 +353,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138778714200494412"
+    }
+   ]
+  },
+  {
+   "id": "c25759",
+   "headline_nl": "Nederland luidt 2027 in tijdens eerste jaarwisseling met vuurwerkverbod",
+   "summary_nl": "Nederland begint het nieuwe jaar 2027 met een vuurwerkverbod, voor het eerst tijdens een jaarwisseling. Het verbod geldt voor de viering van oudejaarsavond en nieuwjaarsnacht.",
+   "rubriek": "Binnenland",
+   "score": 6.45,
+   "verified_at": "2027-01-01T10:49:59.684596+00:00",
+   "posted_at": "2026-12-31T23:12:14+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138775263974396383"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138948642442805594"
     }
    ]
   },
@@ -3294,48 +3332,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138322996540342600"
-    }
-   ]
-  },
-  {
-   "id": "c24972",
-   "headline_nl": "Goudprijs zakt naar vijfweekse dieptepunt; zilver verliest 1,28 procent",
-   "summary_nl": "De goudprijs daalde vroeg in de handel tot 3.520,80 dollar, het laagste niveau in vijf weken. Zilver verloor 1,28 procent tot 40,55 dollar per ounce, terwijl beleggers wachten op de Fed-notulen.",
-   "rubriek": "Economie",
-   "score": 4.2,
-   "verified_at": "2026-12-31T00:14:31.114139+00:00",
-   "posted_at": "2026-12-30T14:25:16+00:00",
-   "sources": [
-    {
-     "name": "Kitco News",
-     "url": "https://x.com/kitconewsnow/status/2138280263209611427"
-    },
-    {
-     "name": "WSJ Markets",
-     "url": "https://x.com/wsjmarkets/status/2138426706859839799"
-    }
-   ]
-  },
-  {
-   "id": "c24966",
-   "headline_nl": "Soros geeft Open Society Foundations controle over zijn familiekantoor",
-   "summary_nl": "George Soros heeft de Open Society Foundations zeggenschap gegeven over zijn family office. Het is een belangrijke stap in de overdracht van zijn vermogen en invloed.",
-   "rubriek": "Economie",
-   "score": 4.95,
-   "verified_at": "2026-12-30T15:11:29.570917+00:00",
-   "posted_at": "2026-12-30T14:22:02+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2138279447937560696"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138291283995004949"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2138332197882941625"
     }
    ]
   }
