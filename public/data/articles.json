@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:49:25.234191+00:00",
+ "generated": "2027-01-01T21:54:33.502013+00:00",
  "articles": [
   {
    "id": "c26145",
@@ -476,6 +476,34 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-01T16:36:05.512615+00:00"
+  },
+  {
+   "id": "c26049",
+   "headline": "Hezbollah-aanhangers vallen militairen en politie aan bij protesten in Beiroet; 24 gewonden",
+   "rubriek": "Buitenland",
+   "lead": "Bij anti-regeringsprotesten in Beiroet zijn tijdens oudejaarsnacht 24 leden van de veiligheidsdiensten gewond geraakt. Aanhangers van Hezbollah vielen militairen en politie aan.",
+   "body": "De protesten in de Libanese hoofdstad richtten zich tegen de regering. In de nacht van 31 december liep de situatie uit de hand toen aanhangers van Hezbollah soldaten en agenten aanvielen.\n\nDe Libanese regering meldt dat 24 veiligheidsmedewerkers gewond raakten.",
+   "published_at": "2027-01-01T14:27:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139005488121405752"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139115730238853128"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/11359898/pexels-photo-11359898.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Viviana Ceballos",
+    "credit_url": "https://www.pexels.com/@viviana-ceballos-1480481",
+    "pexels_id": 11359898,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-01T21:54:33.487790+00:00"
   },
   {
    "id": "c26047",
@@ -17428,34 +17456,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-25T11:13:51.055164+00:00"
-  },
-  {
-   "id": "c22440",
-   "headline": "Nationale ID-nummers mogelijk gelekt bij hack van Japans overheidsportaal",
-   "rubriek": "Tech",
-   "lead": "Bij een hack van het Japanse overheidsportaal voor houders van de My Number-kaart zijn mogelijk persoonsgegevens van ongeveer 300.000 mensen gelekt, onder wie nationale ID-nummers. Dat zei digitaal minister Toshiharu Furukawa vrijdag.",
-   "body": "De onbevoegde toegang tot het elektronische aanvraagsysteem van Mynaportal werd afgelopen zaterdag ontdekt. Dezelfde dag blokkeerden de autoriteiten het externe verkeer. Zo kregen ze ruimte om te onderzoeken wat de gevolgen zijn, ook voor mogelijke datalekken.\n\nHet systeem ligt sindsdien uit voorzorg stil. Daardoor zijn sommige diensten niet beschikbaar. Zo kunnen mensen hun verhuizing niet doorgeven via een aanvraag voor een adreswijziging.\n\nBehalve nationale ID-nummers kunnen ook andere persoonsgegevens van de ongeveer 300.000 betrokkenen zijn buitgemaakt. Het gaat om mensen met een My Number-kaart, de Japanse nationale identiteitskaart.",
-   "published_at": "2026-12-25T05:47:55+00:00",
-   "sources": [
-    {
-     "name": "Kyodo News",
-     "url": "https://x.com/kyodo_english/status/2136338127128252525"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2136357719661478089"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22440.jpg",
-    "credit": "Kyodo News",
-    "credit_url": "https://english.kyodonews.net/articles/-/95602",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-25T07:14:39.125262+00:00"
   }
  ]
 }

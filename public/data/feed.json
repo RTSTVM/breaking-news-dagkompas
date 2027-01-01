@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:46:58.234054+00:00",
+ "generated": "2027-01-01T21:52:02.656200+00:00",
  "news": [
   {
    "id": "c26145",
@@ -378,6 +378,25 @@
     {
      "name": "Tennis TV",
      "url": "https://x.com/tennistv/status/2139036983401791609"
+    }
+   ]
+  },
+  {
+   "id": "c26049",
+   "headline_nl": "Hezbollah-aanhangers vallen militairen en politie aan bij protesten in Beiroet; 24 gewonden",
+   "summary_nl": "Bij protesten in Beiroet met oudejaarsnacht zijn volgens de Libanese regering 24 veiligheidsmedewerkers gewond geraakt. De aanhangers van Hezbollah vielen militairen en politie aan.",
+   "rubriek": "Buitenland",
+   "score": 5.6,
+   "verified_at": "2027-01-01T21:52:02.656200+00:00",
+   "posted_at": "2027-01-01T14:27:03+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139005488121405752"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139115730238853128"
     }
    ]
   },
@@ -3313,29 +3332,6 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2138813710005305743"
-    }
-   ]
-  },
-  {
-   "id": "c25272",
-   "headline_nl": "Amerikaanse staatsrente eindigt 2026 voor het eerst sinds 2001 boven 5 procent",
-   "summary_nl": "De benchmarkrente op de Amerikaanse schatkistpapieren dreigt dit jaar boven de 5 procent uit te komen, voor het eerst sinds 2001. Dat is het gevolg van inflatiezorgen en hogere rentes, en het sluit een jaar met een stijgende rente af.",
-   "rubriek": "Economie",
-   "score": 5.15,
-   "verified_at": "2026-12-31T21:15:09.137756+00:00",
-   "posted_at": "2026-12-31T00:42:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138435483998798101"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138583480216764913"
-    },
-    {
-     "name": "Nick Timiraos",
-     "url": "https://x.com/nicktimiraos/status/2138744422670204935"
     }
    ]
   }
