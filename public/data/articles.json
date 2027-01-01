@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:44:06.935331+00:00",
+ "generated": "2027-01-01T18:49:22.529453+00:00",
  "articles": [
   {
    "id": "c26091",
@@ -272,6 +272,34 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-01T18:03:30.652655+00:00"
+  },
+  {
+   "id": "c26031",
+   "headline": "SBU arresteert barista die door Rusland zou zijn gerekruteerd om soldaten te vergiftigen",
+   "rubriek": "Buitenland",
+   "lead": "De Oekraïense veiligheidsdienst SBU heeft een 19-jarige barista gearresteerd. Volgens de dienst werd zij door Rusland gerekruteerd om gif in de koffie van Oekraïense militairen te doen.",
+   "body": "De vrouw werkte als barista. Volgens de SBU moest zij een chemisch gif door de drankjes mengen van soldaten die bij haar bestelden.\n\nDe dienst zegt dat in feite elke klant in militair uniform een doelwit had kunnen worden. De SBU stelt dat Rusland haar daarvoor had geronnen.\n\nDe vrouw is opgepakt. Het gaat om een verdenking van de SBU.",
+   "published_at": "2027-01-01T13:58:27+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2138998290070876369"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139069145765335054"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c26031.jpg",
+    "credit": "The Kyiv Independent",
+    "credit_url": "https://x.com/kyivindependent/status/2138998290070876369",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-01T18:49:22.516696+00:00"
   },
   {
    "id": "c26030",
@@ -17444,34 +17472,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T19:04:02.520446+00:00"
-  },
-  {
-   "id": "c22304",
-   "headline": "Serious Request verbreekt eigen record: 18,6 miljoen euro voor Brandwonden Stichting",
-   "rubriek": "Binnenland",
-   "lead": "Serious Request heeft 18,6 miljoen euro opgehaald voor de Nederlandse Brandwonden Stichting. Daarmee verbreekt de actie het eigen record, dankzij een enorme eindsprint op kerstavond.",
-   "body": "De dj's Barend van Deelen, Wijnand Speelman en Nellie Benner maakten dit jaar radio vanuit het Glazen Huis in Arnhem. Met de actie werd geld ingezameld voor kinderen met ernstige brandwonden.\n\nDe verwachtingen waren vanaf het begin hoog. Na één dag stond de teller al op ruim 4,2 miljoen euro, slechts 100.000 euro minder dan op hetzelfde moment vorig jaar.\n\nTwee uur voor de bekendmaking van de eindopbrengst stond het bedrag op 14.429.906 euro. In de laatste uren kwam daar ruim 4 miljoen euro bij. Aan het einde van de actie loopt de opbrengst vaak flink op, omdat dan veel inzamelingsacties worden afgerond.\n\nHet vorige record stond op 18.423.566 euro. Dat haalden Van Deelen, Sophie Hijlkema en Mart Meijer vorig jaar op voor Spieren voor Spieren. In de maanden na die actie kwam er nog zo'n 400.000 euro bij. Ook de opbrengst van dit jaar kan de komende maanden nog oplopen.\n\n3FM Serious Request bestaat sinds 2004 en vindt elk jaar plaats in de week voor Kerst. Elke editie draait om één goed doel. Eerder werkte de actie onder meer samen met het Rode Kruis, het Wereld Natuur Fonds, Het Vergeten Kind, Stichting ALS Nederland en Stichting Metakids.",
-   "published_at": "2026-12-24T18:36:28+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136169152922468479"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2136173773174854088"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22304.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/media/6420943/serious-request-haalt-recordbedrag-op-na-enorme-eindsprint-op-kerstavond.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-24T19:04:09.817762+00:00"
   }
  ]
 }
