@@ -1,6 +1,33 @@
 {
- "generated": "2027-01-01T20:24:37.750988+00:00",
+ "generated": "2027-01-01T20:29:46.694916+00:00",
  "news": [
+  {
+   "id": "c26145",
+   "headline_nl": "WK darts: Humphries loopt uit naar 4-1 in sets tegen Gilding in kwartfinale",
+   "summary_nl": "Luke Humphries wint opnieuw een set en staat op 4-1 in sets tegen Gilding in de kwartfinale van het WK darts in Alexandra Palace. Hij is op weg naar een plek in de halve finale.",
+   "rubriek": "Sport",
+   "score": 5.0,
+   "verified_at": "2027-01-01T20:29:46.694916+00:00",
+   "posted_at": "2027-01-01T19:38:53+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139083962806890748"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139086270156431423"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139087911580848291"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139087781053804903"
+    }
+   ]
+  },
   {
    "id": "c26141",
    "headline_nl": "Rose Bowl voor het eerst in 125 jaar uitgesteld door zware regen in Californië",
@@ -343,6 +370,25 @@
     {
      "name": "Tennis TV",
      "url": "https://x.com/tennistv/status/2139036983401791609"
+    }
+   ]
+  },
+  {
+   "id": "c26047",
+   "headline_nl": "Anthropic excuseert zich voor delen van chatgegevens en locatie met externe leverancier",
+   "summary_nl": "Anthropic heeft zich verontschuldigd voor het delen van chat- en locatiegegevens met een externe leverancier, na twee privacyincidenten die de afgelopen dagen naar buiten kwamen. Het bedrijf laat zijn datapraktijken en leveranciersbanden doorlichten.",
+   "rubriek": "Tech",
+   "score": 4.95,
+   "verified_at": "2027-01-01T20:29:46.694916+00:00",
+   "posted_at": "2027-01-01T14:23:32+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2139004602980643080"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139094575041974728"
     }
    ]
   },
@@ -3282,52 +3328,6 @@
     {
      "name": "Nick Timiraos",
      "url": "https://x.com/nicktimiraos/status/2138744422670204935"
-    }
-   ]
-  },
-  {
-   "id": "c25269",
-   "headline_nl": "Goudprijs daalt sterkst sinds 2013; Indiase leningsector onder druk",
-   "summary_nl": "De goudprijs kende de grootste daling sinds 2013, wat de booming leningsector in India in gevaar kan brengen. Leningen met goud als onderpand worden daardoor risicovoller.",
-   "rubriek": "Economie",
-   "score": 3.55,
-   "verified_at": "2026-12-31T00:40:18.040830+00:00",
-   "posted_at": "2026-12-31T00:28:08+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2138431978798010794"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138433216591610275"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2138485340423762408"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138492621974577551"
-    }
-   ]
-  },
-  {
-   "id": "c25266",
-   "headline_nl": "CIA-analyse spreekt Trumps claims over Cubaanse drones tegen",
-   "summary_nl": "Een recente CIA-analyse weerlegt volgens CNN de beweringen van Trump over een gevaar van Cubaanse drones. De analyse zet de rechtvaardiging voor de Amerikaanse aanvallen op Cuba verder onder druk.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-31T08:17:46.481962+00:00",
-   "posted_at": "2026-12-31T00:21:18+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138501607239061553"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138548820040356299"
     }
    ]
   }

@@ -1,6 +1,42 @@
 {
- "generated": "2027-01-01T20:27:49.107435+00:00",
+ "generated": "2027-01-01T20:33:16.752269+00:00",
  "articles": [
+  {
+   "id": "c26145",
+   "headline": "WK darts: Humphries loopt uit naar 4-1 in sets tegen Gilding in kwartfinale",
+   "rubriek": "Sport",
+   "lead": "Luke Humphries staat op het WK darts op het randje van de halve finale. In de kwartfinale tegen Andrew Gilding loopt hij uit naar 4-1 in sets.",
+   "body": "Humphries begon niet zonder tegenslag. Gilding pakte de tweede set na een sensationele finish van 156. Daarmee nam hij de controle over die set.\n\nDaarna liet Humphries twee darts liggen voor een voorsprong van twee sets. Gilding profiteerde en maakte er 1-1 van.\n\nTussendoor haalde Humphries de Wickes Big Fish binnen. Het is de tiende van dit wereldkampioenschap.\n\nDe doorslag leek te vallen in de vierde set. Gilding faalde op de dubbel en Humphries strafte dat af: 3-1. Daarna won de voormalig wereldkampioen ook de vijfde set. Drie sets op rij leverden hem een 4-1 voorsprong op.\n\nHumphries heeft nu nog één set nodig voor een plek in de halve finale.",
+   "published_at": "2027-01-01T19:38:53+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139083962806890748"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139086270156431423"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139087911580848291"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139087781053804903"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c26145.jpg",
+    "credit": "PDC Darts",
+    "credit_url": "https://x.com/officialpdc/status/2139083962806890748",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-01T20:33:07.827585+00:00"
+  },
   {
    "id": "c26141",
    "headline": "Rose Bowl voor het eerst in 125 jaar uitgesteld door zware regen in Californië",
@@ -440,6 +476,34 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-01T16:36:05.512615+00:00"
+  },
+  {
+   "id": "c26047",
+   "headline": "Anthropic excuseert zich voor delen van chatgegevens en locatie met externe leverancier",
+   "rubriek": "Tech",
+   "lead": "Anthropic heeft zich verontschuldigd voor het delen van chat- en locatiegegevens met een externe leverancier. Het bedrijf laat zijn datapraktijken en leveranciersbanden doorlichten na twee privacyincidenten in een week.",
+   "body": "Anthropic maakte de afgelopen dagen twee privacyincidenten bekend. Technologiechef Rahul Patil zegt dat het bedrijf bij een controle van zijn privacypraktijken en anti-fraudesystemen fouten heeft gevonden. Welke fouten dat zijn, liet hij in zijn bericht op het X-account van het bedrijf open. Anthropic gaat nu zijn dataverzameling en zijn relaties met leveranciers laten doorlichten.\n\nIn een aparte mededeling van 31 december liet het bedrijf weten dat het per ongeluk gegevens van zijn AI-dienst Claude heeft gedeeld met Sift, een externe leverancier voor fraudepreventie. Het ging om titels van chats, projecten en artifacts. In beperkte gevallen kwamen daar ook locatiegegevens van mobiele apparaten bij.\n\nChattitels zijn meestal korte samenvattingen die Claude automatisch maakt. Soms bevatten ze de prompt van een gebruiker woordelijk. Volledige gesprekken zijn volgens Anthropic niet gedeeld.\n\nDe locatiegegevens betreffen gebruikers die de Claude-app toegang tot de locatie van hun toestel hadden gegeven. Sift kan die in beperkte gevallen hebben verzameld via versies van de app die tussen september 2025 en juli 2026 verschenen.\n\n\"We lossen het probleem op voor alle gebruikers en Sift werkt met ons samen om de betreffende gegevens snel uit de eigen systemen te verwijderen\", liet het bedrijf weten.\n\nPatil kondigt verder aan dat Anthropic een set privacyprincipes publiceert en de bevindingen van de leverancierscontrole openbaar maakt. Het bedrijf schrapt onnodige dataverzameling en investeert meer in personeel en infrastructuur om vergelijkbare problemen te voorkomen.",
+   "published_at": "2027-01-01T14:23:32+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2139004602980643080"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139094575041974728"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c26047.jpg",
+    "credit": "CNBC",
+    "credit_url": "https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html?taid=6b37b6e40d9618000110eeed&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-01T20:33:16.744327+00:00"
   },
   {
    "id": "c26048",
@@ -17392,66 +17456,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-25T07:14:39.125262+00:00"
-  },
-  {
-   "id": "c22435",
-   "headline": "Paus Leo XIV bidt voor 'vrede van Kerst' tijdens kerstmis en zegen Urbi et Orbi",
-   "rubriek": "Buitenland",
-   "lead": "Paus Leo XIV heeft in zijn kerstzegen Urbi et Orbi gebeden voor burgerslachtoffers in Gaza, Soedan, Oekraïne en andere oorlogsgebieden. Hij riep op tot een einde aan de 'duisternis van de mensheid'.",
-   "body": "De paus sprak vrijdag vanaf de loggia boven het Sint-Pietersplein in Rome, voor een menigte van duizenden mensen. 'De baby Jezus wordt geboren in de somberheid van de nacht om de duisternis van onze wereld te verlichten', zei hij. 'Maar hoe hardnekkig is de duisternis, hoe sterk omringt ze ons nog.'\n\nLeo noemde de burgerslachtoffers in Oekraïne 'steeds talrijker'. Zijn toespraak viel samen met een tweedaagse kerstbestand in Oekraïne dat begon af te brokkelen. Over Gaza sprak hij van 'onvoldoende humanitaire hulp'. In Soedan wees hij op de 'schijnbaar eindeloze oorlog'. Ook stond hij stil bij de 'duisternis en kou' die kinderen in oorlogsgebieden ondergaan.\n\nDe paus wenste de aanwezigen in tien talen een zalig kerstfeest, waaronder Duits, Spaans, Portugees, Pools, Arabisch, Chinees en Latijn. Vlak voor de zegen verraste hij de gelovigen op het plein met een rondrit in de pausmobiel.\n\nEerder op de dag hield Leo een preek tijdens de kerstmis in de Sint-Pietersbasiliek. Daar waarschuwde hij voor de 'steeds complexere en dringendere' uitdagingen van kunstmatige intelligentie en pleitte hij voor een menselijkere vorm van technologische vooruitgang. Volgens hem hebben oorlogen, het onrecht dat armen blijven ondergaan en het geweld tegen de kleinsten hun wortels in het niet erkennen van het menselijk gezicht, in minachting voor de mens en in de ontkenning van menselijke waardigheid.\n\nDe geboorte van Jezus vormt volgens de paus een tegenwicht voor de neiging om menselijk leven ondergeschikt te maken aan economische belangen en machtsstreven. Eerder noemde hij AI al de grootste uitdaging voor de mensheid. In zijn eerste encycliek, 'Magnifica Humanitas', pleitte hij in mei voor stevige regulering van AI. Ontwikkelaars moeten het algemeen belang volgens hem boven winst stellen.\n\nTijdens de avondmis op kerstavond riep de paus gelovigen op om de betekenis van Christus' geboorte opnieuw te ontdekken. Ze moeten zich inzetten voor de mensheid, 'vooral waar die gewond en vernederd is'. In Bethlehem vierden inwoners het feest met hoop op een betere toekomst na jaren van oorlog.",
-   "published_at": "2026-12-25T05:30:12+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136333668868124875"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136431851107479839"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2136454367402426871"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22435.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-25T13:37:17.008567+00:00"
-  },
-  {
-   "id": "c22426",
-   "headline": "Japan betaalt tot 10,3 miljard dollar voor Amerikaanse militaire aanwezigheid",
-   "rubriek": "Buitenland",
-   "lead": "Japan betaalt de komende vijf jaar tot ongeveer 1,66 biljoen yen (10,3 miljard dollar) om Amerikaanse troepen te huisvesten. Dat is een record, meldt de Japanse regering.",
-   "body": "De bijdrage, in het Engels 'host nation support' genoemd, geldt voor de boekjaren 2027 tot en met 2031. De afspraak loopt tot maart 2032. In de vorige periode van vijf jaar lag het bedrag op ongeveer 1,1 biljoen yen. Japan verhoogt zijn bijdrage nu met meer dan 50 procent.\n\nDe regering maakte het bedrag vrijdag bekend. Het geld dekt ook de bouw van een nieuw hoofdkwartier voor de Amerikaanse strijdkrachten in Japan.\n\nDe aankondiging komt op een moment dat Washington de druk op bondgenoten opvoert. De Verenigde Staten willen dat die een groter deel van de kosten van defensie en regionale veiligheid dragen.\n\nMinister van Buitenlandse Zaken Toshimitsu Motegi legde de keuze uit aan de pers. Volgens hem wordt de veiligheidssituatie in de regio steeds uitdagender. Daarom is het volgens hem essentieel dat er een stabiele Amerikaanse militaire aanwezigheid in Japan blijft. Ook wil Tokio de afschrikking en het reactievermogen van de Japans-Amerikaanse alliantie versterken.",
-   "published_at": "2026-12-25T05:09:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2136328346527023236"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2136341770212704404"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/41421392/pexels-photo-41421392.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Guy  Seela",
-    "credit_url": "https://www.pexels.com/@guy-seela-320382141",
-    "pexels_id": 41421392,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-25T06:08:10.856737+00:00"
   }
  ]
 }
