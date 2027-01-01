@@ -56,6 +56,75 @@
      "posted_at": "2027-01-01T12:33:18+00:00"
     }
    ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c25858",
+   "headline_nl": "Litouwen neemt per 1 januari het voorzitterschap van de Raad van de EU over",
+   "summary_nl": "Litouwen begint vandaag aan zijn voorzitterschap van de Raad van de Europese Unie voor de komende zes maanden. De EU Council kondigde het begin aan en noemde de prioriteiten van het programma.",
+   "rubriek": "Buitenland",
+   "score": 5.95,
+   "chosen_at": "2027-01-01T13:00:07.658543+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "EU Council",
+     "url": "https://x.com/eucouncil/status/2138900533943394709",
+     "posted_at": "2027-01-01T07:30:00+00:00"
+    },
+    {
+     "name": "António Costa",
+     "url": "https://x.com/eucopresident/status/2138908684982075497",
+     "posted_at": "2027-01-01T08:02:24+00:00"
+    }
+   ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c25914",
+   "headline_nl": "VAE: diplomatie met Iran blijft 'beste weg' naar een oplossing",
+   "summary_nl": "Een hoge Emiraatse functionaris stelt dat diplomatie de beste manier is om tot een oplossing met Iran te komen. De uitspraak komt op een moment van aanhoudende spanningen in de regio.",
+   "rubriek": "Buitenland",
+   "score": 5.95,
+   "chosen_at": "2027-01-01T13:00:07.658543+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2138934765940252727",
+     "posted_at": "2027-01-01T09:46:02+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138957182561407178",
+     "posted_at": "2027-01-01T11:15:06+00:00"
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c25855",
+   "headline_nl": "Jaar na brand Crans-Montana herdenken overlevenden de 41 doden",
+   "summary_nl": "Overlevenden komen in de sneeuw bijeen op de plek van de brand in het skioord Crans-Montana, een jaar na de tragedie van oudejaarsnacht. Bij de brand, die uitbrak tijdens een nieuwjaarsfeest, kwamen 41 feestgangers om het leven.",
+   "rubriek": "Buitenland",
+   "score": 5.5,
+   "chosen_at": "2027-01-01T13:00:07.658543+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2138894910866485333",
+     "posted_at": "2027-01-01T07:07:40+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138958922870292811",
+     "posted_at": "2027-01-01T11:22:01+00:00"
+    }
+   ]
   }
  ]
 }
