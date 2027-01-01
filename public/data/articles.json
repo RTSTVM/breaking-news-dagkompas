@@ -1,6 +1,38 @@
 {
- "generated": "2027-01-01T09:17:07.291672+00:00",
+ "generated": "2027-01-01T09:22:19.674195+00:00",
  "articles": [
+  {
+   "id": "c25895",
+   "headline": "Rabobank neemt maatregelen tegen cyberdreiging; spaarrekening openen niet mogelijk",
+   "rubriek": "Economie",
+   "lead": "Rabobank laat klanten tijdelijk geen spaarrekening meer openen, aanpassen of sluiten. De bank neemt die voorzorgsmaatregel vanwege een verhoogde dreiging van cybercriminaliteit in de financiële sector.",
+   "body": "Dat geldt voor bestaande en nieuwe klanten. Andere diensten blijven gewoon beschikbaar, zoals het opnemen en inleggen van spaargeld.\n\n\"De veiligheid van de persoonsgegevens en het geld van haar klanten staat bij Rabobank voorop\", zegt de bank in een verklaring. Rabobank investeert naar eigen zeggen voortdurend in cybersecurity, volgt de ontwikkelingen nauwlettend en neemt waar nodig aanvullende voorzorgsmaatregelen.\n\nDe bank verwijst naar een waarschuwing van het Nationaal Cyber Security Centrum (NCSC). Die dienst zei twee dagen eerder een toename van verdachte activiteit in de financiële sector te zien. Cybercriminelen zouden met AI razendsnel grote aantallen nepaccounts proberen aan te maken. Zo willen ze illegaal toegang krijgen tot de systemen van banken. De aanvallers gebruiken daarvoor verschillende IP-adressen, vaak uit meerdere landen en soms vanaf één apparaat.\n\nRabobank is niet de enige bank die ingrijpt. Donderdag legde ASN Bank al het openen van nieuwe rekeningen stil. Daar ging het alleen om mensen die nog geen klant waren.\n\nDe afgelopen week haalden meer banken uit voorzorg diensten offline. Ayvens Bank en NIBC zetten bepaalde systemen uit vanwege cyberdreigingen. Verschillende Belgische banken deden hetzelfde.\n\nBij BNG Bank was wel sprake van een daadwerkelijk veiligheidsincident. Gemeenten kregen daardoor problemen met het uitvoeren van betalingen. Veel Nederlandse gemeenten gebruiken BNG Bank voor hun betalingen.",
+   "published_at": "2027-01-01T09:08:51+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138925411044327510"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138927475270779346"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138927675687223307"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c25895.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/economie/6421523/rabobank-laat-klanten-tijdelijk-geen-spaarrekening-openen-vanwege-cyberdreiging.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-01T09:22:19.660514+00:00"
+  },
   {
    "id": "c25858",
    "headline": "Litouwen neemt per 1 januari het voorzitterschap van de Raad van de EU over",
@@ -17402,34 +17434,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-25T15:04:15.096702+00:00"
-  },
-  {
-   "id": "c21983",
-   "headline": "Oud-UFC-vechter Dustin Poirier kampt met blijvende hersenschade",
-   "rubriek": "Sport",
-   "lead": "Oud-UFC-vechter Dustin Poirier (37) heeft permanente hersenschade, zegt hij zelf. Dat is 17 maanden nadat hij stopte met mixed martial arts. Hij herleidt zijn klachten tot UFC 211 in mei.",
-   "body": "Poirier sloot in juli 2025 een carrière van zestien jaar af. Hij won 30 van zijn 41 gevechten. Nu vertelt de Amerikaan dat hij kampt met blijvende schade aan zijn brein.\n\nHij kreeg last van stemmingswisselingen en werd wagenziek tijdens het autorijden. Een neuroloog onderzocht hem. Dat vertelt Poirier in de podcast RIDEOUT: The Other Side of Hard.\n\nVolgens Poirier communiceren zijn beide hersenhelften onvoldoende met elkaar. Het septum, het middendeel van zijn brein, is beschadigd, waarschijnlijk door een trauma. \"Nu heb ik onherstelbare hersenschade\", zegt hij.\n\nPoirier stond drie keer tegenover Conor McGregor. In 2014 verloor hij van de Ier. Zeven jaar later nam hij twee keer revanche. In het laatste duel liep McGregor een beenbreuk op, waardoor hij jarenlang niet vocht.",
-   "published_at": "2026-12-24T08:45:51+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "url": "https://x.com/bbcsport/status/2136020519040508311"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136070707805065310"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c21983.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/sport-overig/6420915/mcgregor-rivaal-poirier-heeft-permanente-hersenschade-na-ufc-carriere.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-24T12:09:23.082474+00:00"
   }
  ]
 }

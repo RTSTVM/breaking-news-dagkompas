@@ -1,6 +1,29 @@
 {
- "generated": "2027-01-01T09:16:50.586875+00:00",
+ "generated": "2027-01-01T09:21:57.105727+00:00",
  "news": [
+  {
+   "id": "c25895",
+   "headline_nl": "Rabobank neemt maatregelen tegen cyberdreiging; spaarrekening openen niet mogelijk",
+   "summary_nl": "Rabobank heeft maatregelen genomen vanwege een cyberdreiging, waardoor het op dit moment niet mogelijk is om een spaarrekening te openen. Het is nog onduidelijk hoe lang de maatregelen duren en of klantgegevens zijn getroffen.",
+   "rubriek": "Economie",
+   "score": 7.05,
+   "verified_at": "2027-01-01T09:21:57.105727+00:00",
+   "posted_at": "2027-01-01T09:08:51+00:00",
+   "sources": [
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138925411044327510"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138927475270779346"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138927675687223307"
+    }
+   ]
+  },
   {
    "id": "c25858",
    "headline_nl": "Litouwen neemt per 1 januari het voorzitterschap van de Raad van de EU over",
@@ -3301,33 +3324,6 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2138265153401438482"
-    }
-   ]
-  },
-  {
-   "id": "c24932",
-   "headline_nl": "Vreugdevuren in Scheveningen en Duindorp al een dag eerder aangestoken vanwege wind",
-   "summary_nl": "De vreugdevuren in Scheveningen en Duindorp zijn vanwege de harde wind een dag eerder dan gepland aangestoken. Het gaat om een lokaal bericht met beperkte maatschappelijke gevolgen.",
-   "rubriek": "Binnenland",
-   "score": 4.5,
-   "verified_at": "2026-12-30T14:08:32.995725+00:00",
-   "posted_at": "2026-12-30T13:15:23+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138262676862103834"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2138274717236691277"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138273905424937448"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138281388566536453"
     }
    ]
   }
