@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-01T06:17:07.744358+00:00",
+ "generated": "2027-01-01T06:22:18.952268+00:00",
  "news": [
+  {
+   "id": "c25831",
+   "headline_nl": "Europese steden vieren jaarwisseling met vuurwerk en lichtshows",
+   "summary_nl": "In Parijs, Madrid, Rome, Londen en Berlijn kwamen menigten samen bij bekende bezienswaardigheden om 2027 in te luiden. Vuurwerk en lichtshows verlichtten de nachtelijke hemel boven het continent.",
+   "rubriek": "Cultuur en leven",
+   "score": 5.0,
+   "verified_at": "2027-01-01T06:22:18.952268+00:00",
+   "posted_at": "2027-01-01T05:25:15+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138869136247697813"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138882128314065322"
+    }
+   ]
+  },
   {
    "id": "c25805",
    "headline_nl": "Onrustige nieuwjaarsnacht met vuurwerkmitrailleurs en molotovcocktails op meerdere plekken",
@@ -3317,29 +3336,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138251102734660081"
-    }
-   ]
-  },
-  {
-   "id": "c24864",
-   "headline_nl": "Iran beschuldigt Israël van aanslag op chemiewapenexpert bij Teheran",
-   "summary_nl": "Iraanse media, met Tasnim als bron, leggen de schuld van de autobomaanslag van 20 december bij het 'Zionistische regime'. Het is de eerste keer dat Iran Israël openlijk verantwoordelijk houdt voor deze moord op Reza Shahrabi Farahani.",
-   "rubriek": "Buitenland",
-   "score": 5.6,
-   "verified_at": "2026-12-30T14:24:11.571262+00:00",
-   "posted_at": "2026-12-30T11:56:05+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2138242718077776266"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2138245342856700370"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138277701047775672"
     }
    ]
   }
