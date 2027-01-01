@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:28:03.485185+00:00",
+ "generated": "2027-01-01T16:33:09.044925+00:00",
  "news": [
   {
    "id": "c26087",
@@ -90,6 +90,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2139020629479244179"
+    }
+   ]
+  },
+  {
+   "id": "c26055",
+   "headline_nl": "Zwitserland wint United Cup-ontmoeting tegen Polen na gemengd dubbel in Perth",
+   "summary_nl": "Zwitserland heeft Polen verslagen in de revanche van de finale van 2026 op de United Cup in Perth. Bencic en Paul wisten het gemengd dubbel te winnen en beslisten daarmee de ontmoeting.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2027-01-01T16:33:09.044925+00:00",
+   "posted_at": "2027-01-01T14:37:28+00:00",
+   "sources": [
+    {
+     "name": "Tennis TV",
+     "url": "https://x.com/tennistv/status/2139008108009558072"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2139036421637759243"
     }
    ]
   },
@@ -764,6 +783,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2139019691926437999"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139036616534474812"
     }
    ]
   },
@@ -3305,29 +3328,6 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/fabrizioromano/status/2138463904636567878"
-    }
-   ]
-  },
-  {
-   "id": "c25199",
-   "headline_nl": "Pentagon: China boekt vooruitgang in militaire capaciteiten, zorgen over Taiwan groeien",
-   "summary_nl": "Volgens een nieuw Pentagon-rapport versterkt China zijn militaire capaciteiten. Die ontwikkeling voedt de zorgen over een mogelijke escalatie rond Taiwan.",
-   "rubriek": "Buitenland",
-   "score": 5.5,
-   "verified_at": "2026-12-31T01:21:16.265216+00:00",
-   "posted_at": "2026-12-30T21:19:04+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2138384396705001752"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2138443024862466193"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2138511082914226331"
     }
    ]
   }
