@@ -1,6 +1,19 @@
 {
- "generated": "2027-01-01T13:08:46.724594+00:00",
+ "generated": "2027-01-01T13:13:20.175004+00:00",
  "videos": [
+  {
+   "date": "2027-01-01",
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c25914",
+   "headline_nl": "VAE: diplomatie met Iran blijft 'beste weg' naar een oplossing",
+   "rubriek": "Buitenland",
+   "score": 5.95,
+   "duration_s": 32,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_4_131314.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_4_131314.jpg",
+   "produced_at": "2027-01-01T13:13:20.174950+00:00"
+  },
   {
    "date": "2027-01-01",
    "position": 3,
@@ -731,18 +744,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_6_133204.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_6_133204.jpg",
    "produced_at": "2026-12-18T13:32:10.792047+00:00"
-  },
-  {
-   "date": "2026-12-18",
-   "position": 5,
-   "presenter": "Chris",
-   "cluster_id": "c18462",
-   "headline_nl": "Ajax eindigt als zeventiende in competitiefase Conference League",
-   "rubriek": "Sport",
-   "duration_s": 29,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_5_132913.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_5_132913.jpg",
-   "produced_at": "2026-12-18T13:29:19.230779+00:00"
   }
  ],
  "show": {
