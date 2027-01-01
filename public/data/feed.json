@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-01T09:52:56.479496+00:00",
+ "generated": "2027-01-01T09:58:12.091866+00:00",
  "news": [
+  {
+   "id": "c25904",
+   "headline_nl": "Nieuwjaarsbestand Rusland-Oekraïne: Oekraïne meldt ruim 5.700 schendingen",
+   "summary_nl": "Oekraïne meldt dat Rusland het tweede door de VS bemiddelde feestbestand meer dan 5.700 keer heeft geschonden. Volgens berichten kwamen in het afgelopen etmaal minstens zes mensen om het leven en raakten vijftien gewond.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2027-01-01T09:58:12.091866+00:00",
+   "posted_at": "2027-01-01T09:38:19+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2138932826443510166"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2138936145564074222"
+    }
+   ]
+  },
   {
    "id": "c25895",
    "headline_nl": "Rabobank neemt maatregelen tegen cyberdreiging; spaarrekening openen niet mogelijk",
@@ -185,6 +204,10 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2138887595216027818"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138936800538169657"
     }
    ]
   },
@@ -3305,25 +3328,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138270153460658215"
-    }
-   ]
-  },
-  {
-   "id": "c24937",
-   "headline_nl": "Griekspoor en Van de Zandschulp melden zich af voor Davis Cup-duel met Brazilië",
-   "summary_nl": "Tennissers Tallon Griekspoor en Botic van de Zandschulp zijn niet beschikbaar voor het Davis Cup-duel van Nederland tegen Brazilië. Het is nog onduidelijk wie hen vervangt.",
-   "rubriek": "Sport",
-   "score": 5.0,
-   "verified_at": "2026-12-30T13:32:13.127198+00:00",
-   "posted_at": "2026-12-30T13:20:18+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138263912449486880"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2138265153401438482"
     }
    ]
   }
