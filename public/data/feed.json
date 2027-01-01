@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-01T19:12:48.982028+00:00",
+ "generated": "2027-01-01T19:17:58.913630+00:00",
  "news": [
+  {
+   "id": "c26141",
+   "headline_nl": "Rose Bowl voor het eerst in 125 jaar uitgesteld door zware regen in Californië",
+   "summary_nl": "De Rose Bowl, een van de bekendste American football-wedstrijden, is vanwege hevige regen in Californië uitgesteld tot zaterdag. Het is de eerste keer in de 125-jarige geschiedenis van de wedstrijd dat deze wordt uitgesteld.",
+   "rubriek": "Sport",
+   "score": 4.25,
+   "verified_at": "2027-01-01T19:17:58.913630+00:00",
+   "posted_at": "2027-01-01T19:09:49+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2139077545798897952"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2139076646619525239"
+    }
+   ]
+  },
   {
    "id": "c26131",
    "headline_nl": "Koninklijke Nederlandse Golffederatie getroffen door cyberaanval; persoonsgegevens leden gelekt",
@@ -703,6 +722,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2139004926084747279"
+    }
+   ]
+  },
+  {
+   "id": "c25921",
+   "headline_nl": "Inge de Bruijn blikt terug op haar zwemcarrière en mist een gezin",
+   "summary_nl": "Zwemlegende Inge de Bruijn kijkt in een interview terug op haar succes en een zware periode in haar leven. Ze zegt het jammer te vinden dat ze geen gezin heeft gekregen.",
+   "rubriek": "Sport",
+   "score": 3.55,
+   "verified_at": "2027-01-01T19:17:58.913630+00:00",
+   "posted_at": "2027-01-01T09:56:09+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138937312209760565"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2139077097272283560"
     }
    ]
   },
@@ -3298,52 +3336,6 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2138668771220836531"
-    }
-   ]
-  },
-  {
-   "id": "c25244",
-   "headline_nl": "Fenerbahçe wil AZ-spits Mexx Meerdink direct naar Süper Lig halen",
-   "summary_nl": "Fenerbahçe heeft bij AZ aangeklopt voor Mexx Meerdink, zo meldt De Telegraaf. De Turkse club wil de spits meteen overnemen.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-31T08:43:52.632851+00:00",
-   "posted_at": "2026-12-30T23:06:44+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138411494513492416"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138555133856506156"
-    }
-   ]
-  },
-  {
-   "id": "c25243",
-   "headline_nl": "Woolworths: hack kost honderden miljoenen; online winkelen hervat eind januari",
-   "summary_nl": "De Australische supermarktketen Woolworths loopt honderden miljoenen mis door de cyberaanval. Het bedrijf verwacht online winkelen vóór eind januari weer te kunnen hervatten.",
-   "rubriek": "Economie",
-   "score": 4.35,
-   "verified_at": "2026-12-31T01:51:55.017189+00:00",
-   "posted_at": "2026-12-30T23:06:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138411326988845451"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2138450523439116631"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138465183617978728"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138549954394157141"
     }
    ]
   }
