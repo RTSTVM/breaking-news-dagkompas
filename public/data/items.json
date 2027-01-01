@@ -1,4 +1,28 @@
 {
  "date": "2027-01-01",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c25857",
+   "headline_nl": "EU-verbod op Russisch LNG gaat vandaag in; export van Yamal al vertraagd",
+   "summary_nl": "Het verbod van de Europese Unie op Russische LNG-import is vandaag van kracht geworden. Volgens analist Stephen Stapczynski is de export van de Yamal LNG-fabriek de afgelopen weken al vertraagd.",
+   "rubriek": "Economie",
+   "score": 6.55,
+   "chosen_at": "2027-01-01T07:28:46.662272+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Stephen Stapczynski",
+     "url": "https://x.com/sstapczynski/status/2138896027482755503",
+     "posted_at": "2027-01-01T07:12:06+00:00"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138899342895256002",
+     "posted_at": "2027-01-01T07:25:16+00:00"
+    }
+   ]
+  }
+ ]
 }

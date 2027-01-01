@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-01T07:23:42.729787+00:00",
+ "generated": "2027-01-01T07:28:46.662272+00:00",
  "news": [
+  {
+   "id": "c25857",
+   "headline_nl": "EU-verbod op Russisch LNG gaat vandaag in; export van Yamal al vertraagd",
+   "summary_nl": "Het verbod van de Europese Unie op Russische LNG-import is vandaag van kracht geworden. Volgens analist Stephen Stapczynski is de export van de Yamal LNG-fabriek de afgelopen weken al vertraagd.",
+   "rubriek": "Economie",
+   "score": 6.55,
+   "verified_at": "2027-01-01T07:28:46.662272+00:00",
+   "posted_at": "2027-01-01T07:12:06+00:00",
+   "sources": [
+    {
+     "name": "Stephen Stapczynski",
+     "url": "https://x.com/sstapczynski/status/2138896027482755503"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138899342895256002"
+    }
+   ]
+  },
   {
    "id": "c25853",
    "headline_nl": "Gemengd dubbel beslist eerste ontmoeting van United Cup",
@@ -3309,29 +3328,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2138293286787772419"
-    }
-   ]
-  },
-  {
-   "id": "c24887",
-   "headline_nl": "China zal waarschijnlijk kleine tegenmaatregelen nemen tegen Amerikaanse chipbeperkingen",
-   "summary_nl": "De Amerikaanse chipbeperkingen gaan dit weekend in. China zal naar verwachting slechts kleine tegenmaatregelen nemen.",
-   "rubriek": "Economie",
-   "score": 5.1,
-   "verified_at": "2026-12-30T13:21:37.427582+00:00",
-   "posted_at": "2026-12-30T12:15:06+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138247504428753066"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138262418765799668"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138409060034593068"
     }
    ]
   }
