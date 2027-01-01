@@ -1,4 +1,53 @@
 {
  "date": "2027-01-02",
- "items": []
+ "items": [
+  {
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c26185",
+   "headline_nl": "VS en Israël voeren nieuwe aanvallen op Iran uit; Iran vuurt raketten af op Israël",
+   "summary_nl": "Trump meldt op Truth Social dat de VS de Islamitische Republiek Iran in de nacht aanvielen met raketten, vliegtuigen en drones. Het Israëlische leger meldt daarop de lancering van ballistische raketten uit Iran en waarschuwt burgers in centraal Israël om schuilkelders op te zoeken.",
+   "rubriek": "Buitenland",
+   "score": 8.0,
+   "chosen_at": "2027-01-01T23:25:05.184031+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2139138123460132920",
+     "posted_at": "2027-01-01T23:14:06+00:00"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2139140537995411784",
+     "posted_at": "2027-01-01T23:23:42+00:00"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2139139811852067047",
+     "posted_at": "2027-01-01T23:20:49+00:00"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139139606670967169",
+     "posted_at": "2027-01-01T23:20:00+00:00"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139139401246523695",
+     "posted_at": "2027-01-01T23:19:11+00:00"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2139139375745429932",
+     "posted_at": "2027-01-01T23:19:05+00:00"
+    },
+    {
+     "name": "Wu Blockchain (Colin Wu)",
+     "url": "https://x.com/wublockchain/status/2139139573091577944",
+     "posted_at": "2027-01-01T23:19:52+00:00"
+    }
+   ]
+  }
+ ]
 }
