@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:34:19.102667+00:00",
+ "generated": "2027-01-01T10:39:29.711735+00:00",
  "articles": [
   {
    "id": "c25904",
@@ -88,6 +88,34 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-01T10:23:51.827365+00:00"
+  },
+  {
+   "id": "c25875",
+   "headline": "Marco Rente tekent contract in China",
+   "rubriek": "Sport",
+   "lead": "Marco Rente verlaat FC Groningen en heeft een contract getekend in China. De Duitse verdediger gaat naar Shanghai Shenhua.",
+   "body": "De transfer is definitief. Rente laat Groningen na een kleine vier jaar achter zich. Zijn contract in de Euroborg liep volgende zomer af, dus de club houdt er een vergoeding aan over. Naar verluidt betaalt Shanghai Shenhua ruim drie ton.\n\nDaarmee sluit de Duitser zesenhalf jaar in Nederland af. In 2023 nam Groningen hem over van Heracles Almelo. In het groen-wit kwam hij tot 114 wedstrijden, met negen goals en negen assists.\n\nDit seizoen speelde Rente nog twaalf wedstrijden, waarvan zeven als basisspeler. Hij stond een tijdje als centrale verdediger in het veld, terwijl Jorg Schreuders rechts achterin de voorkeur kreeg.\n\nGroningen heeft nog meer opties voor de verdediging. Rechts achterin kunnen ook Tyrique Mercera en Hans Hateboer spelen. In het centrum zijn Hateboer, Thijmen Blokzijl, Márk Csinger en Elvis van der Laan beschikbaar.",
+   "published_at": "2027-01-01T08:09:57+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2138910584494333982"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138945687127523811"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c25875.webp",
+    "credit": "Voetbal International",
+    "credit_url": "https://www.vi.nl/nieuws/groningen-zwaait-uit-rente-op-weg-naar-china",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-01T10:39:29.696840+00:00"
   },
   {
    "id": "c25860",
@@ -17398,34 +17426,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T11:02:25.075643+00:00"
-  },
-  {
-   "id": "c22006",
-   "headline": "Singapore: mogelijke AI-hack treft zorggroep, gegevens van 1,1 miljoen inwoners blootgesteld",
-   "rubriek": "Tech",
-   "lead": "Bij zorggroep NHG Health in Singapore zijn mogelijk de gegevens van ongeveer 1,1 miljoen mensen bekeken door hackers. Gezondheidsminister Ong Ye Kung vermoedt dat de aanvallers AI-tools gebruikten.",
-   "body": "Namen, contactgegevens, identiteitskaartnummers, leeftijden en administratieve codes voor chronische ziekten kunnen zonder toestemming zijn ingezien. Dat melden NHG Health en Synapxe, de IT-leverancier van de Singaporese publieke zorg, in een gezamenlijke verklaring van donderdag. Medische dossiers en financiële gegevens zijn volgens beide organisaties niet blootgesteld.\n\nDe inbreuk werd op 22 december ontdekt tijdens een controle op cyberdreigingen. Het IT-team zag ongebruikelijke toegang en dook in oude logbestanden. Daaruit bleek dat de aanvallers in augustus en september 2026 drie keer in het klantrelatiesysteem van NHG Health zaten. Ze kwamen binnen via een applicatie voor feedbackenquêtes, waarmee de zorggroep contact houdt met patiënten en inwoners.\n\nVolgens het onderzoek ging het om een zwakke plek in de applicatie, in combinatie met misbruik van een sessiesleutel. Daardoor was de activiteit van de aanvallers moeilijk te onderscheiden van normaal gebruik. Het getroffen systeem draait in een externe cloudomgeving, losgekoppeld van de systemen met medische dossiers en financiële gegevens.\n\nOng schreef op Facebook dat onderzoekers geen aanwijzingen vonden dat gegevens zijn aangepast of buitgemaakt. Er is ook geen losgeld geëist. Volgens hem wijst dat op een opportunistische aanval waarbij AI-tools zijn gebruikt om kwetsbaarheden uit te buiten. De minister bood excuses aan. Welke AI-tools zijn ingezet, hebben de autoriteiten niet gemeld.\n\nBij de applicatie zijn meerdere leveranciers betrokken: NTT, Avanade, Microsoft, Sitecore en Vercel. Ong zei niet in wiens software de vermoedelijke kwetsbaarheid zat. Sinds een beveiligingsupdate in oktober zijn er geen nieuwe inbraken vastgesteld.\n\nDe minister waarschuwde dat AI-aanvallen zorg- en overheidssystemen kwetsbaarder maken. Volgens hem kan een digitale verdedigingslinie waar veel partijen maandenlang aan bouwden, worden doorbroken door een enkele aanvaller met een krachtige, breed beschikbare AI-tool. Het ministerie van Volksgezondheid verhoogt daarom de frequentie van beveiligingsupdates en gaat zelf AI inzetten voor penetratietests.\n\nHet datalek is gemeld bij het Cyber Security Agency, de gegevensbeschermingsautoriteit PDPC en de politie. NHG Health waarschuwt patiënten alert te zijn op mogelijke identiteitsfraude en phishing.",
-   "published_at": "2026-12-24T09:31:06+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2136031903509889099"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/bleepincomputer/status/2136199228405830131"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22006.jpg",
-    "credit": "BleepingComputer",
-    "credit_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-24T20:46:34.699321+00:00"
   }
  ]
 }
