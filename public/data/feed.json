@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:55:25.530096+00:00",
+ "generated": "2027-01-01T18:00:32.427324+00:00",
  "news": [
   {
    "id": "c26091",
@@ -198,6 +198,25 @@
     {
      "name": "Tennis TV",
      "url": "https://x.com/tennistv/status/2139036983401791609"
+    }
+   ]
+  },
+  {
+   "id": "c26048",
+   "headline_nl": "Pochettino wil focus op voetbal, niet op contracten; dankbaar voor steun van Pogba",
+   "summary_nl": "Trainer Mauricio Pochettino zegt zich op dit moment te willen concentreren op het voetbal en niet op contractkwesties. Hij is ook dankbaar voor de steun van Paul Pogba.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2027-01-01T18:00:32.427324+00:00",
+   "posted_at": "2027-01-01T14:20:03+00:00",
+   "sources": [
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2139003723275964420"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2139058109314453611"
     }
    ]
   },
@@ -3333,33 +3352,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2138553100206215644"
-    }
-   ]
-  },
-  {
-   "id": "c25221",
-   "headline_nl": "VS-instanties dringen aan op snellere overstap naar post-quantumcryptografie",
-   "summary_nl": "De NSA, CISA en NIST hebben op 30 december een gezamenlijke verklaring uitgebracht. Daarin waarschuwen ze dat bepaalde cryptografische methoden kwetsbaar zijn en roepen ze op tot een versnelde migratie naar post-quantumbeveiliging.",
-   "rubriek": "Tech",
-   "score": 3.55,
-   "verified_at": "2026-12-30T22:51:46.894537+00:00",
-   "posted_at": "2026-12-30T22:08:18+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2138396787870454030"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2138406779025338401"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2138455138134007874"
-    },
-    {
-     "name": "Eleanor Terrett",
-     "url": "https://x.com/eleanorterrett/status/2138462029442629739"
     }
    ]
   }
