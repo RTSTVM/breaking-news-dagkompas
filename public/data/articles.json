@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:12:31.858664+00:00",
+ "generated": "2027-01-01T20:17:39.843293+00:00",
  "articles": [
   {
    "id": "c26141",
@@ -84,6 +84,34 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-01T20:12:29.193986+00:00"
+  },
+  {
+   "id": "c26131",
+   "headline": "Koninklijke Nederlandse Golffederatie getroffen door cyberaanval; persoonsgegevens leden gelekt",
+   "rubriek": "Sport",
+   "lead": "De Koninklijke Nederlandse Golffederatie is getroffen door een cyberaanval. Daarbij zijn persoonsgegevens van leden gelekt.",
+   "body": "De golfbond is het doelwit geworden van een cyberaanval. Gegevens van leden van de federatie zijn daardoor buitgemaakt en op straat komen te liggen.\n\nDe federatie behartigt de belangen van golfers en golfclubs in Nederland. Leden van de bond zijn dus direct geraakt door het datalek.",
+   "published_at": "2027-01-01T18:44:47+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2139070348494561547"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139074251973963929"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/36740854/pexels-photo-36740854.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Nathan Thomas",
+    "credit_url": "https://www.pexels.com/@nathanthomas",
+    "pexels_id": 36740854,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-01T20:17:39.826503+00:00"
   },
   {
    "id": "c26126",
@@ -17424,38 +17452,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-25T06:08:10.856737+00:00"
-  },
-  {
-   "id": "c22405",
-   "headline": "Koud kerstweer in Sydney na nachtelijke regen, geen strandfeest",
-   "rubriek": "Buitenland",
-   "lead": "Sydney beleefde op eerste kerstdag de koudste kerst in jaren. Na zware regen op kerstavond werden inwoners wakker met kil weer, en er zijn waarschuwingen voor gevaarlijke wind en veel regen.",
-   "body": "Normaal vieren inwoners van Sydney Kerstmis midden in de zomer, met barbecues en zeevruchten op het strand. Dit jaar werd het anders. Op vrijdag was het de koudste eerste kerstdag in de stad sinds 2012.\n\nHet kwik kwam uit op 17 graden, maar door de wind voelde het als 13 graden, aldus het Australische weerbureau Bureau of Meteorology. Op kerstavond had het urenlang zwaar geregend.\n\nOok het strand bleef niet leeg. Zwemmers in kerstmutsen en zwembroek hielden zich vast aan de relingen op Bronte Beach, waar de harde wind vroeg op de dag hoge golven opjoeg. Toeristen worstelden met de wind terwijl ze selfies maakten voor de kolkende branding.\n\n\"Dit is het meest ongewone kerstweer dat ik ooit heb meegemaakt\", zei inwoner Kelenyi Attila. \"Vorig jaar was het echt een stuk warmer.\" Reddingszwemmer Anne De Groot van Bronte Beach zei: \"Het weer is iets wat je in het leven niet kunt beheersen. Bij zulk stormweer besef je hoe krachtig de natuur is, en dat maakt je nederig.\"\n\nTen noorden van Sydney waarschuwde het weerbureau voor krachtige wind tot stormkracht en een zware zuidelijke deining. Het sprak van gevaarlijke omstandigheden in de branding en riep mensen op uit de buurt van het water te blijven.\n\nDoor de harde wind zitten in delen van de stad duizenden huishoudens zonder stroom. Energiebedrijf Ausgrid meldt storingen in heel Sydney.\n\nDe kou volgt vlak na een hittegolf. Een paar weken eerder liep de temperatuur in delen van Nieuw-Zuid-Wales op tot bijna 40 graden. Dat werd toegeschreven aan een zogeheten hittekoepel, die vrees voor bosbranden veroorzaakte.",
-   "published_at": "2026-12-25T03:21:42+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136301328993288526"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136436805134061779"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2136529055935840287"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22405.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-25T18:33:32.909990+00:00"
   }
  ]
 }
