@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:37:32.100642+00:00",
+ "generated": "2027-01-01T06:42:41.184017+00:00",
  "news": [
   {
    "id": "c25831",
@@ -17,6 +17,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138882128314065322"
+    }
+   ]
+  },
+  {
+   "id": "c25825",
+   "headline_nl": "Tientallen gewonden, onder wie zes in kritieke toestand, na explosie bij nieuwjaarsvuur in Frankrijk",
+   "summary_nl": "Bij een grote explosie tijdens nieuwjaarsvuurwerk in Frankrijk zijn tientallen mensen gewond geraakt. Zes van hen verkeren in kritieke toestand; de oorzaak en het verloop van het incident zijn nog onduidelijk.",
+   "rubriek": "Buitenland",
+   "score": 6.85,
+   "verified_at": "2027-01-01T06:42:41.184017+00:00",
+   "posted_at": "2027-01-01T05:07:21+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138864631976226896"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138887595216027818"
     }
    ]
   },
@@ -3309,33 +3328,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138247310186266655"
-    }
-   ]
-  },
-  {
-   "id": "c24878",
-   "headline_nl": "Verstappen door collega-coureurs verkozen tot beste F1-coureur van 2026",
-   "summary_nl": "Max Verstappen is ook door zijn collega's gekozen tot beste Formule 1-coureur van 2026, voor de zesde keer op rij. Het is de tweede keer dat hij dit jaar wordt bekroond.",
-   "rubriek": "Sport",
-   "score": 3.5,
-   "verified_at": "2026-12-30T12:13:33.562918+00:00",
-   "posted_at": "2026-12-30T12:04:48+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2138244910738268213"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138246910620090633"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2138250153861480926"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138251102734660081"
     }
    ]
   }
