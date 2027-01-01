@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T19:07:36.287181+00:00",
+ "generated": "2027-01-01T19:12:48.982028+00:00",
  "news": [
   {
    "id": "c26131",
@@ -36,6 +36,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2139071741938860421"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139075278718599462"
     }
    ]
   },
@@ -841,6 +845,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2138945105188778190"
+    }
+   ]
+  },
+  {
+   "id": "c25893",
+   "headline_nl": "Elon Musk haalt eigen deadline niet voor volledige AI-film 'Odyssey'",
+   "summary_nl": "Elon Musk heeft de deadline die hij had gesteld voor de release van een volledige AI-film, 'Odyssey', niet gehaald. Volgens The Hollywood Reporter is de film dus nog niet uit.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2027-01-01T19:12:48.982028+00:00",
+   "posted_at": "2027-01-01T09:00:07+00:00",
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://x.com/thr/status/2138923212402778550"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2139075948242739558"
     }
    ]
   },
@@ -3321,25 +3344,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138549954394157141"
-    }
-   ]
-  },
-  {
-   "id": "c25236",
-   "headline_nl": "Lloyds-topman Charlie Nunn geridderd in Britse New Year Honours",
-   "summary_nl": "Charlie Nunn, de topman van Lloyds Bank, is in de jaarlijkse New Year Honours-lijst van het Verenigd Koninkrijk tot ridder geslagen. Op dezelfde lijst staan onder meer oud-Formule 1-wereldkampioen Lando Norris en Paralympiër Sarah Storey.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-30T22:57:05.159504+00:00",
-   "posted_at": "2026-12-30T22:45:09+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138406060624916552"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2138407789781266915"
     }
    ]
   }
