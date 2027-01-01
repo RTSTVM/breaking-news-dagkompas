@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-01T19:02:30.118196+00:00",
+ "generated": "2027-01-01T19:07:36.287181+00:00",
  "news": [
+  {
+   "id": "c26131",
+   "headline_nl": "Koninklijke Nederlandse Golffederatie getroffen door cyberaanval; persoonsgegevens leden gelekt",
+   "summary_nl": "De Koninklijke Nederlandse Golffederatie is getroffen door een cyberaanval. Persoonsgegevens van leden zijn daarbij gelekt.",
+   "rubriek": "Sport",
+   "score": 5.85,
+   "verified_at": "2027-01-01T19:07:36.287181+00:00",
+   "posted_at": "2027-01-01T18:44:47+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2139070348494561547"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139074251973963929"
+    }
+   ]
+  },
   {
    "id": "c26126",
    "headline_nl": "Trans dartster Noa-Lynn van Leuven verblijft op psychiatrische afdeling",
@@ -3321,33 +3340,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2138407789781266915"
-    }
-   ]
-  },
-  {
-   "id": "c25233",
-   "headline_nl": "Netflix trekt met NFL-kerstwedstrijd recordaantal van 36 miljoen kijkers",
-   "summary_nl": "De kerstwedstrijd van de NFL tussen Bills en Broncos op Netflix trok 36 miljoen kijkers, de hoogste score ooit voor een NFL-kerstwedstrijd op het platform. Netflix noemt het een recordrijke maand voor de streamingdienst.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-30T22:46:37.561274+00:00",
-   "posted_at": "2026-12-30T22:40:14+00:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2138405255071355115"
-    },
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2138404825993973764"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2138416410061627649"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://x.com/thr/status/2138424020311896534"
     }
    ]
   }
