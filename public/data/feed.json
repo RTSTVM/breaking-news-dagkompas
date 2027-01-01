@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-01T16:38:17.107971+00:00",
+ "generated": "2027-01-01T16:43:23.256768+00:00",
  "news": [
+  {
+   "id": "c26089",
+   "headline_nl": "Sundowns-spits Arthur Sales (24) overleden aan hoofdletsel na training",
+   "summary_nl": "De Braziliaanse spits Arthur Sales van Mamelodi Sundowns is 24 jaar oud overleden. Hij zou overleden zijn aan hoofdletsel dat hij opliep tijdens een training.",
+   "rubriek": "Sport",
+   "score": 4.35,
+   "verified_at": "2027-01-01T16:43:23.256768+00:00",
+   "posted_at": "2027-01-01T16:18:38+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2139033567858700689"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139039310955323835"
+    }
+   ]
+  },
   {
    "id": "c26087",
    "headline_nl": "Pools MMA-kampioen Marcin Rozalski (48) overleden",
@@ -63,6 +82,25 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/adsportwereld/status/2139020022966309169"
+    }
+   ]
+  },
+  {
+   "id": "c26062",
+   "headline_nl": "Zware El Niño-stormen teisteren Zuid-Californië; tweede tornado dreigt bij Los Angeles",
+   "summary_nl": "Zware stormen treffen Zuid-Californië en er is al een tornado gemeld. Een tweede, krachtige storm dreigt nu ook bij Los Angeles een tornado te veroorzaken.",
+   "rubriek": "Buitenland",
+   "score": 4.45,
+   "verified_at": "2027-01-01T16:43:23.256768+00:00",
+   "posted_at": "2027-01-01T15:00:58+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139014021437108402"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2139038945908335101"
     }
    ]
   },
@@ -473,6 +511,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2138996449073332234"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2139039038078435684"
     }
    ]
   },
@@ -3294,44 +3336,6 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2138503414552097082"
-    }
-   ]
-  },
-  {
-   "id": "c25205",
-   "headline_nl": "Chinese beurs op weg naar slechtste jaar sinds 2022",
-   "summary_nl": "De Chinese aandelenmarkt zit op weg naar het zwakste jaar sinds 2022. CNBC geeft een vooruitblik op wat beleggers in 2027 kunnen verwachten.",
-   "rubriek": "Economie",
-   "score": 3.9,
-   "verified_at": "2026-12-31T00:19:43.861356+00:00",
-   "posted_at": "2026-12-30T21:30:05+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2138387170020704346"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138427933609857244"
-    }
-   ]
-  },
-  {
-   "id": "c25201",
-   "headline_nl": "Arsenal wint met 2-1 bij Fulham en overwintert als koploper van de Premier League",
-   "summary_nl": "Arsenal heeft met 2-1 gewonnen bij Fulham in de Premier League. Daarmee eindigt de club 2026 bovenaan de competitietabel.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-31T02:42:52.279491+00:00",
-   "posted_at": "2026-12-30T21:21:50+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138385348472254759"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2138463904636567878"
     }
    ]
   }
