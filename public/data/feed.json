@@ -1,6 +1,29 @@
 {
- "generated": "2027-01-01T15:25:36.269177+00:00",
+ "generated": "2027-01-01T15:30:49.180710+00:00",
  "news": [
+  {
+   "id": "c26065",
+   "headline_nl": "Van der Poel wint GP Sven Nys solo en boekt 28e zege op rij",
+   "summary_nl": "Mathieu van der Poel heeft de veldrit GP Sven Nys in Baal van start tot finish solo gewonnen. Het is zijn 28e overwinning op rij.",
+   "rubriek": "Sport",
+   "score": 5.35,
+   "verified_at": "2027-01-01T15:30:49.180710+00:00",
+   "posted_at": "2027-01-01T15:18:36+00:00",
+   "sources": [
+    {
+     "name": "Sporza",
+     "url": "https://x.com/sporza/status/2139018458100908138"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139018944732098903"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2139020022966309169"
+    }
+   ]
+  },
   {
    "id": "c26030",
    "headline_nl": "Lucinda Brand wint veldrit in Baal en boekt 100e overwinning",
@@ -44,6 +67,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2139000356784755101"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2139020106386616650"
     }
    ]
   },
@@ -629,6 +656,10 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138958922870292811"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2139019691926437999"
     }
    ]
   },
@@ -3281,33 +3312,6 @@
     {
      "name": "Barak Ravid",
      "url": "https://x.com/barakravid/status/2138386177983909931"
-    }
-   ]
-  },
-  {
-   "id": "c25162",
-   "headline_nl": "Manchester United wint 2-0 van Sunderland; Fernandes scoort op assist van Rashford",
-   "summary_nl": "Manchester United heeft Sunderland in de Premier League met 2-0 verslagen. Het is de tweede overwinning op rij voor United, voor het eerst sinds mei.",
-   "rubriek": "Sport",
-   "score": 4.8,
-   "verified_at": "2026-12-30T21:28:28.874404+00:00",
-   "posted_at": "2026-12-30T19:32:04+00:00",
-   "sources": [
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2138357732646293990"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2138357471039099374"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2138363269689864446"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2138363000570482927"
     }
    ]
   }
