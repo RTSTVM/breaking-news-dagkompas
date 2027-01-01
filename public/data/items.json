@@ -125,6 +125,34 @@
      "posted_at": "2027-01-01T11:22:01+00:00"
     }
    ]
+  },
+  {
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c26070",
+   "headline_nl": "Amerikaanse inlichtingenchefs waarschuwen Congres voor groeiende Cubaanse dronecapaciteit",
+   "summary_nl": "In een nieuwe brief aan het Amerikaanse Congres waarschuwen inlichtingenchefs voor de groeiende dronecapaciteiten van Cuba. De volledige brief is door Axios gepubliceerd.",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "chosen_at": "2027-01-01T15:56:57.057705+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139022009954693178",
+     "posted_at": "2027-01-01T15:32:42+00:00"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139021662779838839",
+     "posted_at": "2027-01-01T15:31:20+00:00"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2139026829193118128",
+     "posted_at": "2027-01-01T15:51:51+00:00"
+    }
+   ]
   }
  ]
 }

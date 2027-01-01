@@ -1,14 +1,31 @@
 {
- "generated": "2027-01-01T15:51:56.863680+00:00",
+ "generated": "2027-01-01T15:57:13.981510+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2027-01-01T01:20:59.058666+00:00",
-   "summary": "{\"samenvatting\": \"De Verenigde Staten hebben een marinewerf in Havana aangevallen, en de FAA heeft het luchtruimverbod boven Cuba verruimd met uitzondering van Guantánamo Bay en het omliggende luchtruim. Volgens CNN spreekt een recente CIA-analyse Trumps beweringen over Cubaanse drones tegen, en Netanyahu ontkent dat hij op de hoogte was van een Cubaanse dreiging of Trump daarover heeft ingelicht. Volgens Bloomberg veroord",
-   "count": 32,
+   "updated": "2027-01-01T15:56:57.057705+00:00",
+   "summary": "De Verenigde Staten hebben een marinewerf in Havana aangevallen na maanden oplopende spanningen, en de FAA heeft het luchtruimverbod boven Cuba verruimd, met uitzondering van Guantánamo Bay en het omliggende luchtruim gedurende 24 uur. Volgens CNN weerlegt een recente CIA-analyse de beweringen van Trump over een dronedreiging vanuit Cuba. Paus Leo XIV heeft de Verenigde Staten en Cuba opgeroepen tot overleg.",
+   "count": 33,
    "updates": [
+    {
+     "cluster_id": "c26070",
+     "time": "2027-01-01T15:56:57.057705+00:00",
+     "headline": "Amerikaanse inlichtingenchefs waarschuwen Congres voor groeiende Cubaanse dronecapaciteit",
+     "text": "In een nieuwe brief aan het Amerikaanse Congres waarschuwen inlichtingenchefs voor de groeiende dronecapaciteiten van Cuba. De volledige brief is door Axios gepubliceerd.",
+     "sources": [
+      {
+       "name": "Barak Ravid",
+       "url": "https://x.com/barakravid/status/2139022009954693178"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://x.com/cnbc/status/2139026829193118128"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c25754",
      "time": "2027-01-01T01:20:59.058666+00:00",
