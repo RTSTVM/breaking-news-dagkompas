@@ -1,6 +1,33 @@
 {
- "generated": "2027-01-01T22:28:03.918547+00:00",
+ "generated": "2027-01-01T22:33:08.534248+00:00",
  "news": [
+  {
+   "id": "c26162",
+   "headline_nl": "Littler wint 5-3 van Cross en bereikt halve finale WK darts",
+   "summary_nl": "Regerend wereldkampioen Luke Littler heeft in de kwartfinale van het WK darts Rob Cross met 5-3 verslagen. Hij wacht nu in de halve finale op de winnaar van de partij tussen Humphries en Gilding.",
+   "rubriek": "Sport",
+   "score": 5.65,
+   "verified_at": "2027-01-01T22:33:08.534248+00:00",
+   "posted_at": "2027-01-01T21:05:29+00:00",
+   "sources": [
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139105756867592415"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139108929426608488"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139114066287169801"
+    },
+    {
+     "name": "PDC Darts",
+     "url": "https://x.com/officialpdc/status/2139116672812196284"
+    }
+   ]
+  },
   {
    "id": "c26145",
    "headline_nl": "Humphries wint kwartfinale WK darts van Gilding met 5-1 en bereikt halve finale",
@@ -3305,25 +3332,6 @@
     {
      "name": "WSJ Markets",
      "url": "https://x.com/wsjmarkets/status/2138535469000388758"
-    }
-   ]
-  },
-  {
-   "id": "c25274",
-   "headline_nl": "Rio de Janeiro kampt met stroomuitval en hoogste hitte-alarm voor oudejaarsavond",
-   "summary_nl": "De Braziliaanse megastad heeft het hoogste hitte-alarm afgekondigd, nu temperaturen tot 40,7 graden hebben bereikt. Het energieverbruik piekt op recordniveaus, waardoor er stroomuitval optreedt.",
-   "rubriek": "Buitenland",
-   "score": 4.2,
-   "verified_at": "2026-12-31T04:20:44.993592+00:00",
-   "posted_at": "2026-12-31T01:00:31+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2138440126787166226"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138489957782004050"
     }
    ]
   }
