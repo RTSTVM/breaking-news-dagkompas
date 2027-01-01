@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-01T06:12:02.499971+00:00",
+ "generated": "2027-01-01T06:17:07.744358+00:00",
  "news": [
+  {
+   "id": "c25805",
+   "headline_nl": "Onrustige nieuwjaarsnacht met vuurwerkmitrailleurs en molotovcocktails op meerdere plekken",
+   "summary_nl": "Op verschillende plekken in Nederland verliep de nieuwjaarsnacht onrustig, met vuurwerkmitrailleurs en molotovcocktails. De politie en hulpdiensten hadden in meerdere gemeenten te maken met geweld en vernielingen.",
+   "rubriek": "Binnenland",
+   "score": 6.45,
+   "verified_at": "2027-01-01T06:17:07.744358+00:00",
+   "posted_at": "2027-01-01T03:21:06+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138837894034821253"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138880898711839110"
+    }
+   ]
+  },
   {
    "id": "c25761",
    "headline_nl": "Staatsloterij-hoofdprijs van 30 miljoen euro gevallen in Delft en Utrecht",
@@ -3321,33 +3340,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138277701047775672"
-    }
-   ]
-  },
-  {
-   "id": "c24869",
-   "headline_nl": "BNG Bank nog steeds offline; storing niet voor jaarwisseling opgelost",
-   "summary_nl": "De storing bij BNG Bank is niet voor de jaarwisseling opgelost, waardoor het spaarplatform offline blijft. Mensen in de bijstand hebben daardoor geen geld meer voor eten.",
-   "rubriek": "Economie",
-   "score": 5.05,
-   "verified_at": "2026-12-30T15:00:50.256825+00:00",
-   "posted_at": "2026-12-30T11:54:05+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138242217139429595"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2138286797712986160"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138320019301810447"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138341406275948658"
     }
    ]
   }
