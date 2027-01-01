@@ -1,6 +1,34 @@
 {
- "generated": "2027-01-01T13:04:26.800817+00:00",
+ "generated": "2027-01-01T13:09:42.934470+00:00",
  "articles": [
+  {
+   "id": "c25999",
+   "headline": "Oudejaarsconferences Claudia de Breij en Guido Weijers zorgen voor kijkcijfer-laagterecord",
+   "rubriek": "Cultuur en leven",
+   "lead": "De oudejaarsconferences van Claudia de Breij en Guido Weijers hebben een laagterecord neergezet in lineaire kijkcijfers. De conference van De Breij trok 1,4 miljoen kijkers.",
+   "body": "De lineaire kijkcijfers van de oudejaarsconferences zijn nog nooit zo laag geweest. De Breij haalde 1,4 miljoen kijkers. Daarmee was haar conference het tweede best bekeken programma van oudejaarsavond.\n\nAan kop stond de Top 2000 op NPO 3. Die trok ruim 1,4 miljoen kijkers, exclusief uitgesteld kijken, en was daarmee het best bekeken programma van 31 december.\n\nDe cijfers steken schraal af bij die van vorig jaar. De oudejaarsconference van Peter Pannekoek trok toen ruim 2,1 miljoen kijkers op NPO 1. Dat is bijna evenveel als De Breij en Weijers dit jaar samen. Inclusief uitgesteld kijken liep het aantal van Pannekoek op tot ruim 3,3 miljoen. Het was de best bekeken oudejaarsconference in jaren.\n\nDe Breij stond in 2022 voor het laatst met de oudejaarsconference op NPO 1. Die werd destijds door 2,3 miljoen mensen bekeken, inclusief uitgesteld kijken. De conference van Micha Wertheim trok in 2023 zo'n 1,3 miljoen kijkers. Die van Pieter Derks kwam in 2024 op zo'n 2,6 miljoen.",
+   "published_at": "2027-01-01T12:44:43+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138979735459733886"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138983983044006235"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c25999.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/media/6421547/oudejaarsconference-claudia-de-breij-trekt-14-miljoen-kijkers.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-01T13:09:42.917672+00:00"
+  },
   {
    "id": "c25990",
    "headline": "Parma haalt Joel Zwarts van CSKA Sofia als nieuwe spits",
@@ -545,7 +573,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_3_130841.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_3_130841.jpg",
+    "duration_s": 30
+   },
    "version": 2,
    "written_at": "2027-01-01T08:05:55.260759+00:00"
   },
@@ -17410,34 +17442,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T18:43:38.985719+00:00"
-  },
-  {
-   "id": "c22157",
-   "headline": "Union Berlin viert kerst met 28.500 supporters in het stadion",
-   "rubriek": "Sport",
-   "lead": "Union Berlin vierde woensdagavond kerst met zijn supporters in het eigen stadion. Zo'n 28.500 fans kwamen samen om een lichtje aan te steken en kerstliederen te zingen.",
-   "body": "Het gezamenlijk kerstfeest in het stadion is bij Union Berlin een vaste traditie. De supporters zien saamhorigheid als een van de kernwaarden van de club, en die was woensdagavond goed zichtbaar.\n\nDe tribunes zaten vol met rood-witte sjaals. Op het veld stonden geen voetballers, maar fans. Zij droegen kerstmutsen en zongen samen kerstliederen. Elk van de 28.500 aanwezigen stak een lichtje aan.\n\nDe traditie begon in 2003. Toen zette een groep van 89 anonieme supporters het initiatief op. In de jaren daarna groeide het evenement uit tot een groot spektakel. De editie van dit jaar is tot nu toe het hoogtepunt.",
-   "published_at": "2026-12-24T13:52:43+00:00",
-   "sources": [
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2136097742384402794"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136227922419810457"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22157.webp",
-    "credit": "Voetbal International",
-    "credit_url": "https://www.vi.nl/nieuws/indrukwekkend-duizenden-fans-van-union-berlin-vieren-samen-kerst-in-stadion",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-24T22:40:02.064106+00:00"
   }
  ]
 }

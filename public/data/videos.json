@@ -1,6 +1,19 @@
 {
- "generated": "2027-01-01T12:52:39.702384+00:00",
+ "generated": "2027-01-01T13:08:46.724594+00:00",
  "videos": [
+  {
+   "date": "2027-01-01",
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c25858",
+   "headline_nl": "Litouwen neemt per 1 januari het voorzitterschap van de Raad van de EU over",
+   "rubriek": "Buitenland",
+   "score": 5.95,
+   "duration_s": 30,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_3_130841.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_3_130841.jpg",
+   "produced_at": "2027-01-01T13:08:46.724540+00:00"
+  },
   {
    "date": "2027-01-01",
    "position": 2,
@@ -730,18 +743,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_5_132913.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_5_132913.jpg",
    "produced_at": "2026-12-18T13:29:19.230779+00:00"
-  },
-  {
-   "date": "2026-12-18",
-   "position": 4,
-   "presenter": "Anna",
-   "cluster_id": "c18657",
-   "headline_nl": "Japan herziet defensiestrategie; China waarschuwt Tokio voor kernwapens",
-   "rubriek": "Buitenland",
-   "duration_s": 36,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_4_132542.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_4_132542.jpg",
-   "produced_at": "2026-12-18T13:25:50.224160+00:00"
   }
  ],
  "show": {
