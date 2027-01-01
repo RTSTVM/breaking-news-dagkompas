@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:54:21.831437+00:00",
+ "generated": "2027-01-01T07:59:29.558815+00:00",
  "news": [
   {
    "id": "c25857",
@@ -74,6 +74,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2138901762467594660"
+    }
+   ]
+  },
+  {
+   "id": "c25833",
+   "headline_nl": "Californisch Hooggerechtshof wijst verzoek Newsom om gratie voor ter dood veroordeelden af",
+   "summary_nl": "Het Hooggerechtshof van Californië heeft een verzoek van gouverneur Gavin Newsom om ter dood veroordeelde gevangenen gratie te verlenen afgewezen. Daarmee blijven de veroordelingen en de mogelijke executies in de staat van kracht.",
+   "rubriek": "Buitenland",
+   "score": 4.95,
+   "verified_at": "2027-01-01T07:59:29.558815+00:00",
+   "posted_at": "2027-01-01T05:45:07+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138874138563334396"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138907270259810575"
     }
    ]
   },
@@ -3301,25 +3320,6 @@
     {
      "name": "Politie Eenheid Rotterdam",
      "url": "https://x.com/pol_rotterdam/status/2138273953189867866"
-    }
-   ]
-  },
-  {
-   "id": "c24900",
-   "headline_nl": "Twee jongeren aangehouden na steekwapenvondst bij onderzoek naar dood Ben (39)",
-   "summary_nl": "Bij het onderzoek naar de dood van Ben (39), die zijn dochter probeerde te beschermen, is een steekwapen gevonden. Twee jongeren zijn in verband daarmee aangehouden.",
-   "rubriek": "Binnenland",
-   "score": 4.2,
-   "verified_at": "2026-12-30T12:44:55.747580+00:00",
-   "posted_at": "2026-12-30T12:29:24+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138251104571850964"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138254229496123446"
     }
    ]
   }
