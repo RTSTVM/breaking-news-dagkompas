@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T03:18:06.045796+00:00",
+ "generated": "2027-01-01T03:23:13.838757+00:00",
  "news": [
   {
    "id": "c25761",
@@ -36,6 +36,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138806193040531669"
+    }
+   ]
+  },
+  {
+   "id": "c25750",
+   "headline_nl": "Nieuwe Amerikaanse wetten tegen Chinese auto's en chips raken mogelijk robot- en dronebedrijven",
+   "summary_nl": "Het Amerikaanse Congres stuurt nieuwe wetten naar president Trump die Chinese auto's en chips aan banden leggen. Analisten waarschuwen dat Amerikaanse robot- en dronestartups schade kunnen ondervinden als Peking met tegenmaatregelen reageert, omdat China het overgrote deel van de wereldproductie van zeldzame-aardemagneten levert.",
+   "rubriek": "Tech",
+   "score": 4.55,
+   "verified_at": "2027-01-01T03:23:13.838757+00:00",
+   "posted_at": "2026-12-31T22:00:18+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://x.com/theinformation/status/2138757162482426212"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138836226891477272"
     }
    ]
   },
@@ -3329,25 +3348,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138341406275948658"
-    }
-   ]
-  },
-  {
-   "id": "c24865",
-   "headline_nl": "Eisenkot ontkent akkoord over terugtrekking uit Syrisch gebied",
-   "summary_nl": "De Israëlische premier Eisenkot wijst een bericht van de hand dat hij heeft ingestemd met een terugtrekking uit Syrisch grondgebied. Hij zegt wel open te staan voor gesprekken met Damascus.",
-   "rubriek": "Buitenland",
-   "score": 5.6,
-   "verified_at": "2026-12-30T14:50:22.816157+00:00",
-   "posted_at": "2026-12-30T11:53:49+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2138242148914872775"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138285255979147620"
     }
    ]
   }
