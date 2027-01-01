@@ -1,6 +1,19 @@
 {
- "generated": "2027-01-01T13:24:05.901271+00:00",
+ "generated": "2027-01-01T16:09:59.104678+00:00",
  "videos": [
+  {
+   "date": "2027-01-01",
+   "position": 6,
+   "presenter": "Anna",
+   "cluster_id": "c26070",
+   "headline_nl": "Amerikaanse inlichtingenchefs waarschuwen Congres voor groeiende Cubaanse dronecapaciteit",
+   "rubriek": "Buitenland",
+   "score": 5.55,
+   "duration_s": 34,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_6_160941.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_6_160941.jpg",
+   "produced_at": "2027-01-01T16:09:59.104619+00:00"
+  },
   {
    "date": "2027-01-01",
    "position": 5,
@@ -733,18 +746,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_2_091651.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_2_091651.jpg",
    "produced_at": "2026-12-19T09:16:58.881453+00:00"
-  },
-  {
-   "date": "2026-12-19",
-   "position": 1,
-   "presenter": "Chris",
-   "cluster_id": "c19165",
-   "headline_nl": "Roemenië meldt drone-aanvallen op drie vrachtschepen in Zwarte Zee",
-   "rubriek": "Buitenland",
-   "duration_s": 35,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_1_004001.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_1_004001.jpg",
-   "produced_at": "2026-12-19T00:40:06.682145+00:00"
   }
  ],
  "show": {
