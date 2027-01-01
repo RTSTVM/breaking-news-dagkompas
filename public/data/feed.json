@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:13:43.001796+00:00",
+ "generated": "2027-01-01T10:18:52.963239+00:00",
  "news": [
   {
    "id": "c25904",
@@ -40,6 +40,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138927675687223307"
+    }
+   ]
+  },
+  {
+   "id": "c25889",
+   "headline_nl": "Van der Poel alsnog aan de start van veldrit GP Sven Nys",
+   "summary_nl": "Mathieu van der Poel staat toch op de startlijst van de veldrit GP Sven Nys, als nieuwjaarsverrassing. De Telegraaf meldt het nieuws.",
+   "rubriek": "Sport",
+   "score": 3.95,
+   "verified_at": "2027-01-01T10:18:52.963239+00:00",
+   "posted_at": "2027-01-01T08:52:49+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138921374911463526"
+    },
+    {
+     "name": "WielerFlits",
+     "url": "https://x.com/wielerflits/status/2138942055087006143"
     }
    ]
   },
@@ -208,6 +227,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2138936800538169657"
+    }
+   ]
+  },
+  {
+   "id": "c25821",
+   "headline_nl": "Taylor Swift verrast publiek bij Rockin' New Year's Eve met speciale boodschap",
+   "summary_nl": "Zangeres Taylor Swift heeft het publiek bij het New Year's Rockin' Eve-evenement verrast met een speciale boodschap. Het betreft een lichte entertainmentgebeurtenis zonder maatschappelijke impact.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.6,
+   "verified_at": "2027-01-01T10:18:52.963239+00:00",
+   "posted_at": "2027-01-01T04:34:52+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138856458460819713"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138941475119329482"
     }
    ]
   },
@@ -3294,44 +3332,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138313950940860885"
-    }
-   ]
-  },
-  {
-   "id": "c24958",
-   "headline_nl": "Igone de Jongh vindt praten over huwelijk met Thijs Römer nog lastig",
-   "summary_nl": "Igone de Jongh geeft aan dat het voor haar nog steeds moeilijk is om over een huwelijk met Thijs Römer te praten. Het bericht komt van NU.nl.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-30T14:34:43.470766+00:00",
-   "posted_at": "2026-12-30T13:50:58+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138271632334450723"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138280906716500277"
-    }
-   ]
-  },
-  {
-   "id": "c24933",
-   "headline_nl": "Israëlische gezant in VAE dreigt ontslag na terugroeping door Lapid",
-   "summary_nl": "Lapid heeft ambassadeur Yossi Shelley in de Verenigde Arabische Emiraten teruggeroepen voor 'consultaties'. Volgens The Times of Israel staat zijn positie daarmee op de tocht.",
-   "rubriek": "Buitenland",
-   "score": 4.35,
-   "verified_at": "2026-12-30T13:53:02.250790+00:00",
-   "posted_at": "2026-12-30T13:23:27+00:00",
-   "sources": [
-    {
-     "name": "The Times of Israel",
-     "url": "https://x.com/timesofisrael/status/2138264707593089396"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138270153460658215"
     }
    ]
   }
