@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-01T16:58:52.568926+00:00",
+ "generated": "2027-01-01T17:04:01.369746+00:00",
  "news": [
+  {
+   "id": "c26091",
+   "headline_nl": "Sneeuw blijft liggen in het zuiden; Rijkswaterstaat waarschuwt voor gladheid",
+   "summary_nl": "Bij Eindhoven blijft de sneeuw liggen nu de temperatuur richting het vriespunt daalt, en dat zal naar verwachting op steeds meer plaatsen in het zuiden gebeuren. Rijkswaterstaat adviseert weggebruikers de komende uren rekening te houden met gladheid en hun rijgedrag aan te passen.",
+   "rubriek": "Binnenland",
+   "score": 6.1,
+   "verified_at": "2027-01-01T17:04:01.369746+00:00",
+   "posted_at": "2027-01-01T16:35:07+00:00",
+   "sources": [
+    {
+     "name": "Rijkswaterstaat Verkeersinformatie",
+     "url": "https://x.com/rwsverkeersinfo/status/2139037716239335691"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139044228084666679"
+    }
+   ]
+  },
   {
    "id": "c26089",
    "headline_nl": "Sundowns-spits Arthur Sales (24) overleden aan hoofdletsel na training",
@@ -67,6 +86,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2139026829193118128"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2139044032797917325"
     }
    ]
   },
@@ -3317,29 +3340,6 @@
     {
      "name": "Eleanor Terrett",
      "url": "https://x.com/eleanorterrett/status/2138462029442629739"
-    }
-   ]
-  },
-  {
-   "id": "c25218",
-   "headline_nl": "Pochettino: Manchester United werkt hard aan transfers voor januari",
-   "summary_nl": "Trainer Mauricio Pochettino zegt dat Manchester United actief bezig is met januari-transfers en dat er verschillende doelwitten in beeld zijn. Hij hoopt dat er snel nieuws volgt.",
-   "rubriek": "Sport",
-   "score": 4.4,
-   "verified_at": "2026-12-30T22:30:55.468276+00:00",
-   "posted_at": "2026-12-30T22:08:00+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2138396712427561151"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2138400754704781528"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2138402325051933128"
     }
    ]
   }
