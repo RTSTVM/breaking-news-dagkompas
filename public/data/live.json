@@ -1,14 +1,31 @@
 {
- "generated": "2027-01-01T01:15:58.924052+00:00",
+ "generated": "2027-01-01T01:21:16.052021+00:00",
  "topics": [
   {
    "id": "de-aanval-op-cuba",
    "title": "De aanval op Cuba",
    "since": "2026-12-28T07:23:30+00:00",
-   "updated": "2026-12-31T08:17:46.481962+00:00",
-   "summary": "De Verenigde Staten hebben deze week luchtaanvallen uitgevoerd op een marinewerf in Havana na maanden van oplopende spanningen, en de VS verdedigden die aanval in de VN, waar 31 landen haar veroordeelden. Volgens een CIA-analyse die CNN aanhaalt, spreken de beweringen van Trump over Cubaanse drones tegen, terwijl Netanyahu ontkent van een Cubaanse dreiging op de hoogte te zijn geweest. Een analyse van BETINT wijst op een vermoeden dat vertrouwelijke informatie is gebruikt bij weddenschappen vlak voor de aanval, maar dat is niet bevestigd.",
-   "count": 31,
+   "updated": "2027-01-01T01:20:59.058666+00:00",
+   "summary": "{\"samenvatting\": \"De Verenigde Staten hebben een marinewerf in Havana aangevallen, en de FAA heeft het luchtruimverbod boven Cuba verruimd met uitzondering van Guantánamo Bay en het omliggende luchtruim. Volgens CNN spreekt een recente CIA-analyse Trumps beweringen over Cubaanse drones tegen, en Netanyahu ontkent dat hij op de hoogte was van een Cubaanse dreiging of Trump daarover heeft ingelicht. Volgens Bloomberg veroord",
+   "count": 32,
    "updates": [
+    {
+     "cluster_id": "c25754",
+     "time": "2027-01-01T01:20:59.058666+00:00",
+     "headline": "Trump: Israël waarschuwde dat Cuba Mar-a-Lago als doelwit kan nemen",
+     "text": "Trump zegt dat Israël hem heeft gewaarschuwd dat Cuba zijn landgoed Mar-a-Lago als doelwit zou kunnen nemen. Het is de nieuwste wending in de spanningen tussen de VS en Cuba.",
+     "sources": [
+      {
+       "name": "The Times of Israel",
+       "url": "https://x.com/timesofisrael/status/2138769461565907330"
+      },
+      {
+       "name": "Haaretz",
+       "url": "https://x.com/haaretzcom/status/2138806193040531669"
+      }
+     ],
+     "kind": "update"
+    },
     {
      "cluster_id": "c25266",
      "time": "2026-12-31T08:17:46.481962+00:00",

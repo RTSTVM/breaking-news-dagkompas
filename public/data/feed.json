@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:15:57.618743+00:00",
+ "generated": "2027-01-01T01:20:59.058666+00:00",
  "news": [
   {
    "id": "c25761",
@@ -17,6 +17,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138778714200494412"
+    }
+   ]
+  },
+  {
+   "id": "c25754",
+   "headline_nl": "Trump: Israël waarschuwde dat Cuba Mar-a-Lago als doelwit kan nemen",
+   "summary_nl": "Trump zegt dat Israël hem heeft gewaarschuwd dat Cuba zijn landgoed Mar-a-Lago als doelwit zou kunnen nemen. Het is de nieuwste wending in de spanningen tussen de VS en Cuba.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2027-01-01T01:20:59.058666+00:00",
+   "posted_at": "2026-12-31T22:49:10+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2138769461565907330"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138806193040531669"
     }
    ]
   },
@@ -44,6 +63,25 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2138777358085628340"
+    }
+   ]
+  },
+  {
+   "id": "c25742",
+   "headline_nl": "Kiefer Sutherland aangeklaagd voor batterij na vermeende aanval op Uber-chauffeur",
+   "summary_nl": "Acteur Kiefer Sutherland krijgt aanklachten wegens mishandeling, onder meer batterij, na een vermeende aanval op een Uber-chauffeur. Hij kan bij een veroordeling een gevangenisstraf krijgen.",
+   "rubriek": "Cultuur en leven",
+   "score": 4.2,
+   "verified_at": "2027-01-01T01:20:59.058666+00:00",
+   "posted_at": "2026-12-31T21:47:03+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138753829936230898"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2138805124646449650"
     }
    ]
   },
@@ -1122,6 +1160,10 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2138656422720327990"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/nationafrica/status/2138806160165933103"
     }
    ]
   },
@@ -3302,44 +3344,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138285255979147620"
-    }
-   ]
-  },
-  {
-   "id": "c24845",
-   "headline_nl": "Paus Leo XIV pleit voor gesprekken tussen VS en Cuba na luchtaanvallen",
-   "summary_nl": "Paus Leo XIV roept de Verenigde Staten en Cuba op tot overleg. Het is zijn eerste reactie op de Amerikaanse luchtaanvallen van deze week.",
-   "rubriek": "Buitenland",
-   "score": 6.15,
-   "verified_at": "2026-12-30T15:06:02.324420+00:00",
-   "posted_at": "2026-12-30T11:12:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138231639104700657"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138288737180074316"
-    }
-   ]
-  },
-  {
-   "id": "c24843",
-   "headline_nl": "Nottingham Forest start gesprekken met Sporting over Maxi Araujo",
-   "summary_nl": "Nottingham Forest is in gesprek gegaan met Sporting over linksback Maxi Araujo. Er is nog geen akkoord.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-30T12:18:47.032775+00:00",
-   "posted_at": "2026-12-30T11:07:47+00:00",
-   "sources": [
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/skysportsnews/status/2138230565530640392"
-    },
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2138247766623056268"
     }
    ]
   }
