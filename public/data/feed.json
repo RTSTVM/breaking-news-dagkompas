@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-01T07:59:29.558815+00:00",
+ "generated": "2027-01-01T08:04:40.178546+00:00",
  "news": [
+  {
+   "id": "c25858",
+   "headline_nl": "Litouwen neemt per 1 januari het voorzitterschap van de Raad van de EU over",
+   "summary_nl": "Litouwen begint vandaag aan zijn voorzitterschap van de Raad van de Europese Unie voor de komende zes maanden. De EU Council kondigde het begin aan en noemde de prioriteiten van het programma.",
+   "rubriek": "Buitenland",
+   "score": 5.95,
+   "verified_at": "2027-01-01T08:04:40.178546+00:00",
+   "posted_at": "2027-01-01T07:30:00+00:00",
+   "sources": [
+    {
+     "name": "EU Council",
+     "url": "https://x.com/eucouncil/status/2138900533943394709"
+    },
+    {
+     "name": "António Costa",
+     "url": "https://x.com/eucopresident/status/2138908684982075497"
+    }
+   ]
+  },
   {
    "id": "c25857",
    "headline_nl": "EU-verbod op Russisch LNG gaat vandaag in; export van Yamal al vertraagd",
@@ -3297,29 +3316,6 @@
     {
      "name": "Financial Times",
      "url": "https://x.com/ft/status/2138350349765181620"
-    }
-   ]
-  },
-  {
-   "id": "c24923",
-   "headline_nl": "Wapen gevonden na dodelijke steekpartij in Poortugaal",
-   "summary_nl": "Na een dodelijke steekpartij in Poortugaal is een wapen gevonden. Beelden van de vondst zijn door De Telegraaf gepubliceerd.",
-   "rubriek": "Binnenland",
-   "score": 4.8,
-   "verified_at": "2026-12-30T13:16:25.047675+00:00",
-   "posted_at": "2026-12-30T12:58:34+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138258443471393008"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138261334265307201"
-    },
-    {
-     "name": "Politie Eenheid Rotterdam",
-     "url": "https://x.com/pol_rotterdam/status/2138273953189867866"
     }
    ]
   }
