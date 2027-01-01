@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:59:49.382569+00:00",
+ "generated": "2027-01-01T15:04:54.314832+00:00",
  "news": [
   {
    "id": "c26030",
@@ -186,6 +186,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138965316969361480"
+    }
+   ]
+  },
+  {
+   "id": "c25971",
+   "headline_nl": "3FM-dj Barend van Deelen vraagt vriendin Hannah ten huwelijk",
+   "summary_nl": "3FM-dj Barend van Deelen (38) heeft zijn vriendin Hannah ten huwelijk gevraagd. Het verlovingsmoment werd bekendgemaakt door De Telegraaf.",
+   "rubriek": "Cultuur en leven",
+   "score": 3.0,
+   "verified_at": "2027-01-01T15:04:54.314832+00:00",
+   "posted_at": "2027-01-01T11:39:50+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138963406619078730"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139012662243557691"
     }
    ]
   },
@@ -3285,25 +3304,6 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2138363000570482927"
-    }
-   ]
-  },
-  {
-   "id": "c25159",
-   "headline_nl": "VS werken aan nieuwe ronde vredesgesprekken Rusland-Oekraïne in januari, zegt Kremlin",
-   "summary_nl": "Het Kremlin meldt dat de Verenigde Staten werken aan een nieuwe onderhandelingsronde over een vredesakkoord tussen Rusland en Oekraïne in januari. Over de inhoud en de deelnemers is nog weinig bekend.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-31T06:24:22.897796+00:00",
-   "posted_at": "2026-12-30T19:28:58+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2138356692899221741"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2138520726944526589"
     }
    ]
   }
