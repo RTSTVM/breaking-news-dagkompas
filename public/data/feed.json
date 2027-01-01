@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:33:51.289347+00:00",
+ "generated": "2027-01-01T07:39:00.541854+00:00",
  "news": [
   {
    "id": "c25857",
@@ -55,6 +55,25 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2138900561718120511"
+    }
+   ]
+  },
+  {
+   "id": "c25848",
+   "headline_nl": "Dode bij ongeluk op A15 bij Herwijnen; vijf inzittenden andere auto opgepakt",
+   "summary_nl": "Bij een ongeluk op de A15 bij Herwijnen is een persoon om het leven gekomen. Vijf inzittenden van de andere betrokken auto zijn door de politie aangehouden.",
+   "rubriek": "Binnenland",
+   "score": 4.85,
+   "verified_at": "2027-01-01T07:39:00.541854+00:00",
+   "posted_at": "2027-01-01T06:31:32+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138885818219475117"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138901762467594660"
     }
    ]
   },
@@ -3301,33 +3320,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138254229496123446"
-    }
-   ]
-  },
-  {
-   "id": "c24896",
-   "headline_nl": "Club Brugge ontslaat Ivan Leko; Alfred Schreuder keert per direct terug",
-   "summary_nl": "Club Brugge heeft coach Ivan Leko ontslagen. Alfred Schreuder wordt per direct zijn opvolger als trainer.",
-   "rubriek": "Sport",
-   "score": 5.2,
-   "verified_at": "2026-12-30T13:00:42.492732+00:00",
-   "posted_at": "2026-12-30T12:25:20+00:00",
-   "sources": [
-    {
-     "name": "Sporza",
-     "url": "https://x.com/sporza/status/2138250082117906630"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138257890678866373"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138274898350858393"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138279016972841417"
     }
    ]
   }

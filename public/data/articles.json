@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:35:01.859708+00:00",
+ "generated": "2027-01-01T07:40:10.754956+00:00",
  "articles": [
   {
    "id": "c25857",
@@ -25,7 +25,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_1_073507.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_1_073507.jpg",
+    "duration_s": 32
+   },
    "version": 2,
    "written_at": "2027-01-01T07:29:48.929301+00:00"
   },
@@ -84,6 +88,34 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-01T07:35:01.851997+00:00"
+  },
+  {
+   "id": "c25848",
+   "headline": "Dode bij ongeluk op A15 bij Herwijnen; vijf inzittenden andere auto opgepakt",
+   "rubriek": "Binnenland",
+   "lead": "Bij een ongeluk op de A15 bij Herwijnen is in de nacht een persoon om het leven gekomen. De politie heeft vijf inzittenden van de andere betrokken auto aangehouden.",
+   "body": "Het ongeluk gebeurde rond 03.15 uur. De auto waarin het slachtoffer zat, belandde op de kop in het water naast de snelweg. De bestuurder of inzittende overleed ter plaatse. De identiteit van het slachtoffer is niet bekendgemaakt.\n\nIn de tweede auto die de politie aantrof, zat niemand meer. Agenten gingen op zoek naar de inzittenden. Ze troffen uiteindelijk vijf personen aan in Herwijnen. \"Tijdens de zoektocht naar de inzittenden van het andere voertuig hebben we uiteindelijk vijf personen aangetroffen in Herwijnen. Zij zijn aangehouden\", zegt een woordvoerder van de politie.\n\nDe politie onderzoekt wie de tweede auto bestuurde en hoe het ongeluk kon gebeuren.",
+   "published_at": "2027-01-01T06:31:32+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138885818219475117"
+    },
+    {
+     "name": "RTL Nieuws",
+     "url": "https://x.com/rtlnieuws/status/2138901762467594660"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/4267620/pexels-photo-4267620.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "112 Uttar Pradesh",
+    "credit_url": "https://www.pexels.com/@112-uttar-pradesh-2709195",
+    "pexels_id": 4267620,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-01T07:40:10.738510+00:00"
   },
   {
    "id": "c25831",
@@ -17398,34 +17430,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-24T08:37:57.182623+00:00"
-  },
-  {
-   "id": "c21970",
-   "headline": "Drones zorgen voor spectaculaire lichtshow in Hongkong",
-   "rubriek": "Cultuur en leven",
-   "lead": "Een groep drones heeft in Hongkong een spectaculaire lichtshow neergezet. De show hoort bij de kerstsfeer in de stad, waar ook hoge kerstbomen en andere lichtdisplays te zien zijn.",
-   "body": "Drones kleurden de lucht boven Hongkong in een lichtshow die veel indruk maakte. Het spektakel viel samen met de kerstdagen.\n\nIn de stad hing een feestelijke sfeer. Naast de dronevoorstelling lichtten ook torenhoge kerstbomen en andere lichtdisplays de stad op.",
-   "published_at": "2026-12-24T08:14:23+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2136012597296054769"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2136040167408611613"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/35439843/pexels-photo-35439843.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "++ LiN",
-    "credit_url": "https://www.pexels.com/@lin-2156561570",
-    "pexels_id": 35439843,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-24T10:16:03.369186+00:00"
   }
  ]
 }

@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-31T13:42:12.927070+00:00",
+ "generated": "2027-01-01T07:35:12.359366+00:00",
  "videos": [
+  {
+   "date": "2027-01-01",
+   "position": 1,
+   "presenter": "Chris",
+   "cluster_id": "c25857",
+   "headline_nl": "EU-verbod op Russisch LNG gaat vandaag in; export van Yamal al vertraagd",
+   "rubriek": "Economie",
+   "score": 6.55,
+   "duration_s": 32,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_1_073507.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-01/item_1_073507.jpg",
+   "produced_at": "2027-01-01T07:35:12.359311+00:00"
+  },
   {
    "date": "2026-12-31",
    "position": 6,
@@ -728,18 +741,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_3_131608.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_3_131608.jpg",
    "produced_at": "2026-12-18T13:16:14.162710+00:00"
-  },
-  {
-   "date": "2026-12-18",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c18717",
-   "headline_nl": "Oekraïne opent alle zes EU-onderhandelingsclusters; focus verschuift naar rechtsstaat",
-   "rubriek": "Buitenland",
-   "duration_s": 39,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_2_120726.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-18/item_2_120726.jpg",
-   "produced_at": "2026-12-18T12:07:30.599700+00:00"
   }
  ],
  "show": {
