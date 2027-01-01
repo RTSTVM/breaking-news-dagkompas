@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:40:39.255057+00:00",
+ "generated": "2027-01-01T23:45:48.566140+00:00",
  "news": [
   {
    "id": "c26185",
@@ -79,6 +79,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2139116672812196284"
+    }
+   ]
+  },
+  {
+   "id": "c26150",
+   "headline_nl": "Gevangenisstraf Brendan Dassey verlaagd naar twaalf jaar",
+   "summary_nl": "De straf van Brendan Dassey, bekend van de Netflix-serie Making a Murderer, is verlaagd naar twaalf jaar. Dassey zit al jaren vast voor zijn betrokkenheid bij de moord op Teresa Halbach.",
+   "rubriek": "Buitenland",
+   "score": 4.35,
+   "verified_at": "2027-01-01T23:45:48.566140+00:00",
+   "posted_at": "2027-01-01T20:04:10+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139090326732054936"
+    },
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2139144868370989219"
     }
    ]
   },
@@ -3313,33 +3332,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2138620148617466038"
-    }
-   ]
-  },
-  {
-   "id": "c25304",
-   "headline_nl": "Koperprijs stijgt na Amerikaanse importheffing van 15% op geraffineerd koper",
-   "summary_nl": "De koperprijs steeg sterk nadat de Verenigde Staten aankondigden vanaf 1 januari een heffing van 15% te gaan heffen op importen van geraffineerd koper. De maatregel kan de koperhandel en de prijzen wereldwijd beïnvloeden.",
-   "rubriek": "Economie",
-   "score": 5.55,
-   "verified_at": "2026-12-31T04:46:21.304292+00:00",
-   "posted_at": "2026-12-31T03:24:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138476251891294400"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138494371037171826"
-    },
-    {
-     "name": "Financial Times",
-     "url": "https://x.com/ft/status/2138496120900759985"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138539780417724556"
     }
    ]
   }
