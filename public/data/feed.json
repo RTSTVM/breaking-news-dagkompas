@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:30:49.180710+00:00",
+ "generated": "2027-01-01T15:36:00.167202+00:00",
  "news": [
   {
    "id": "c26065",
@@ -259,6 +259,25 @@
    ]
   },
   {
+   "id": "c25965",
+   "headline_nl": "Duizenden mensen duiken de zee in voor nieuwjaarsduik in Scheveningen",
+   "summary_nl": "Op nieuwjaarsdag stormden duizenden mensen de zee in tijdens de traditionele nieuwjaarsduik in Scheveningen. Beelden van de duik zijn te zien in een video van NU.nl.",
+   "rubriek": "Binnenland",
+   "score": 4.0,
+   "verified_at": "2027-01-01T15:36:00.167202+00:00",
+   "posted_at": "2027-01-01T11:31:35+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138961330577006728"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139021449276878901"
+    }
+   ]
+  },
+  {
    "id": "c25954",
    "headline_nl": "Britse rookwet gaat vrijdag in: nieuwe generatie mag nooit legaal tabak kopen",
    "summary_nl": "In het Verenigd Koninkrijk treedt vrijdag een nieuwe wet in werking die een generatie jongvolwassenen voor altijd de legale aankoop van sigaretten ontzegt. De maatregel is bedoeld om het roken onder jongeren terug te dringen.",
@@ -279,8 +298,8 @@
   },
   {
    "id": "c25951",
-   "headline_nl": "Overleden persoon aangetroffen in vakantiewoning op Ameland; verdachte aangehouden",
-   "summary_nl": "In een vakantiewoning op Ameland is een overleden persoon aangetroffen. Een verdachte is opgepakt.",
+   "headline_nl": "Overleden 66-jarige vrouw aangetroffen in vakantiewoning op Ameland; man aangehouden",
+   "summary_nl": "In een vakantiewoning op Ameland is het lichaam van een 66-jarige vrouw aangetroffen. Een man is opgepakt in verband met het overlijden.",
    "rubriek": "Binnenland",
    "score": 3.6,
    "verified_at": "2027-01-01T12:39:22.215480+00:00",
@@ -293,6 +312,10 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138977640014917956"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139022609417208274"
     }
    ]
   },
@@ -3285,33 +3308,6 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/adsportwereld/status/2138567742391484920"
-    }
-   ]
-  },
-  {
-   "id": "c25183",
-   "headline_nl": "Trump: 'niets acuuts' met Iran, maar Teheran gedraagt zich slecht",
-   "summary_nl": "Trump zei tegen verslaggevers in Mar-a-Lago dat er 'niets acuut' speelt rond Iran, maar dat het land zich niet goed gedraagt. Of hij grootschalige aanvallen hervat, blijft daarmee open.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-31T00:19:43.861356+00:00",
-   "posted_at": "2026-12-30T20:17:33+00:00",
-   "sources": [
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/barakravid/status/2138368999201149170"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/barakravid/status/2138368915717935349"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/barakravid/status/2138381397253382560"
-    },
-    {
-     "name": "Barak Ravid",
-     "url": "https://x.com/barakravid/status/2138386177983909931"
     }
    ]
   }
