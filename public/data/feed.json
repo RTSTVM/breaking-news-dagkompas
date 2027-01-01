@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:30:16.249904+00:00",
+ "generated": "2027-01-01T23:35:26.136186+00:00",
  "news": [
   {
    "id": "c26185",
@@ -106,6 +106,25 @@
     {
      "name": "PDC Darts",
      "url": "https://x.com/officialpdc/status/2139087781053804903"
+    }
+   ]
+  },
+  {
+   "id": "c26142",
+   "headline_nl": "Bart Hoolwerf vindt plezier terug na olympische teleurstelling",
+   "summary_nl": "Schaatser Bart Hoolwerf vertelt dat hij na zijn teleurstelling op de Olympische Spelen zijn geluk heeft teruggevonden. Hij wil het plezier in zijn sport niet meer kwijtraken.",
+   "rubriek": "Sport",
+   "score": 2.9,
+   "verified_at": "2027-01-01T23:35:26.136186+00:00",
+   "posted_at": "2027-01-01T19:10:17+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2139076762692616489"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139142598606389697"
     }
    ]
   },
@@ -3321,33 +3340,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138539780417724556"
-    }
-   ]
-  },
-  {
-   "id": "c25285",
-   "headline_nl": "Chinese industrie krimpt derde maand op rij; economische vertraging breidt zich uit",
-   "summary_nl": "De Chinese industriële bedrijvigheid is ook in december gekrompen, voor de derde maand op rij. Volgens Bloomberg en CNBC zet de economische vertraging door zonder nieuwe steunmaatregelen.",
-   "rubriek": "Economie",
-   "score": 5.3,
-   "verified_at": "2026-12-31T01:51:55.017189+00:00",
-   "posted_at": "2026-12-31T01:41:47+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138450580779463028"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2138450511758065944"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2138483896287125928"
-    },
-    {
-     "name": "Stephen Stapczynski",
-     "url": "https://x.com/sstapczynski/status/2138536685600428252"
     }
    ]
   }
