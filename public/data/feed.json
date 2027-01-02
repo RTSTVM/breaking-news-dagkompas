@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T10:13:54.301967+00:00",
+ "generated": "2027-01-02T10:19:01.667041+00:00",
  "news": [
   {
    "id": "c26329",
@@ -63,6 +63,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2139301036070195321"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2139304291521163534"
     }
    ]
   },
@@ -82,6 +86,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2139285875032821904"
+    }
+   ]
+  },
+  {
+   "id": "c26277",
+   "headline_nl": "Axios-onthulling: hoe Trump het besluit nam om Iran opnieuw aan te vallen",
+   "summary_nl": "Verslaggever Barak Ravid van Axios beschrijft in een eigen verhaal hoe Trump tot een nieuwe aanval op Iran besloot. Het verhaal gaat over de weg terug naar oorlog tussen de VS en Iran.",
+   "rubriek": "Buitenland",
+   "score": 7.75,
+   "verified_at": "2027-01-02T10:19:01.667041+00:00",
+   "posted_at": "2027-01-02T07:04:29+00:00",
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139256497653588089"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2139303472344215559"
     }
    ]
   },
@@ -3326,33 +3349,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138594786412023962"
-    }
-   ]
-  },
-  {
-   "id": "c25407",
-   "headline_nl": "Brits vrouw naar Epstein-ranch in New Mexico getrafficked, volgens onderzoek",
-   "summary_nl": "Een nieuw onderzoek beweert dat een Britse vrouw is getrafficked naar het ranch van Jeffrey Epstein in New Mexico. Het onderzoek past in het bredere rapport over gemiste kansen om het misbruik door Epstein te onderzoeken.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-12-31T10:17:04.875774+00:00",
-   "posted_at": "2026-12-31T08:20:00+00:00",
-   "sources": [
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/nationafrica/status/2138550726288888294"
-    },
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2138579625001279880"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/nationafrica/status/2138656422720327990"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/nationafrica/status/2138806160165933103"
     }
    ]
   },
