@@ -1,6 +1,19 @@
 {
- "generated": "2027-01-02T03:54:29.147315+00:00",
+ "generated": "2027-01-02T04:54:44.256598+00:00",
  "videos": [
+  {
+   "date": "2027-01-02",
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c26199",
+   "headline_nl": "VS gebruikten MOAB-bunkerbom bij openingsaanval op Iran",
+   "rubriek": "Buitenland",
+   "score": 8.0,
+   "duration_s": 39,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-02/item_5_045210.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-02/item_5_045210.jpg",
+   "produced_at": "2027-01-02T04:54:44.256541+00:00"
+  },
   {
    "date": "2027-01-02",
    "position": 4,
@@ -738,18 +751,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-20/item_1_155647.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-20/item_1_155647.jpg",
    "produced_at": "2026-12-20T15:56:55.778811+00:00"
-  },
-  {
-   "date": "2026-12-19",
-   "position": 6,
-   "presenter": "Anna",
-   "cluster_id": "c19246",
-   "headline_nl": "Trump overweegt ontmoeting met Kim Jong Un en dreigt met troepenterugtrekking Zuid-Korea",
-   "rubriek": "Buitenland",
-   "duration_s": 33,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_6_131547.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-19/item_6_131547.jpg",
-   "produced_at": "2026-12-19T13:15:52.962872+00:00"
   }
  ],
  "show": {
