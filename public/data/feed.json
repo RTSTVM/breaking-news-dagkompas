@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-02T16:55:30.817538+00:00",
+ "generated": "2027-01-02T17:00:57.913172+00:00",
  "news": [
+  {
+   "id": "c26516",
+   "headline_nl": "Liverpool wint met 2-1 van Coventry",
+   "summary_nl": "Liverpool heeft met 2-1 gewonnen van Coventry, meldt journalist Fabrizio Romano. Het duel is afgelopen.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2027-01-02T17:00:57.913172+00:00",
+   "posted_at": "2027-01-02T16:51:54+00:00",
+   "sources": [
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2139404326149718505"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2139404518630801878"
+    }
+   ]
+  },
   {
    "id": "c26498",
    "headline_nl": "Lazio begint het nieuwe jaar rampzalig",
@@ -3425,29 +3444,6 @@
     {
      "name": "The Information",
      "url": "https://x.com/theinformation/status/2138711868436791488"
-    }
-   ]
-  },
-  {
-   "id": "c25609",
-   "headline_nl": "Iran bereidt zich voor op 'geen oorlog, geen vrede', maar hernieuwde gevechten dreigen",
-   "summary_nl": "Iran lijkt zich in te stellen op een status quo waarin er geen oorlog en geen vrede is. Tegelijkertijd dreigen hernieuwde gevechten met de VS en Israël.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-31T21:40:59.881503+00:00",
-   "posted_at": "2026-12-31T16:01:00+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138666743673373078"
-    },
-    {
-     "name": "Farnaz Fassihi",
-     "url": "https://x.com/farnazfassihi/status/2138751307355914559"
-    },
-    {
-     "name": "Farnaz Fassihi",
-     "url": "https://x.com/farnazfassihi/status/2138750975296831813"
     }
    ]
   }
