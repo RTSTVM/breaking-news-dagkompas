@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:18:50.334585+00:00",
+ "generated": "2027-01-02T14:24:02.170183+00:00",
  "news": [
   {
    "id": "c26432",
@@ -21,6 +21,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2139362909201281457"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139365521778712935"
     }
    ]
   },
@@ -3236,25 +3240,6 @@
    ]
   },
   {
-   "id": "c25499",
-   "headline_nl": "Nieuw-Zeeland begroet 2027 met vuurwerkshow",
-   "summary_nl": "Nieuw-Zeeland was een van de eerste landen die het nieuwe jaar inluidden, met een grote vuurwerkshow. Het beeldmateriaal is door NU.nl gepubliceerd.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.8,
-   "verified_at": "2026-12-31T14:20:38.754075+00:00",
-   "posted_at": "2026-12-31T11:42:43+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138601742581305403"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2138640915929387200"
-    }
-   ]
-  },
-  {
    "id": "c25497",
    "headline_nl": "Analisten: Trumps herhaalde uitspraken over Taiwan wekken zorgen over Amerikaanse defensie",
    "summary_nl": "Volgens analisten leiden de herhaalde uitspraken van president Trump over Taiwan tot onrust over de Amerikaanse defensiepositie in de regio. Het gaat om zorgen over de geloofwaardigheid van het Amerikaanse beleid ten opzichte van China.",
@@ -3396,6 +3381,25 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138676796258398438"
+    }
+   ]
+  },
+  {
+   "id": "c25369",
+   "headline_nl": "Naam Limburgse baby na aangifte gewijzigd omdat vader verkeerde uitspraak opmerkt",
+   "summary_nl": "Een Limburgs kindje kreeg een week na de aangifte een nieuwe naam, omdat de vader merkte dat die steeds verkeerd werd uitgesproken. De Telegraaf meldt het verhaal.",
+   "rubriek": "Binnenland",
+   "score": 2.95,
+   "verified_at": "2026-12-31T14:46:37.229524+00:00",
+   "posted_at": "2026-12-31T06:49:31+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138527958469939428"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138647579126571029"
     }
    ]
   }
