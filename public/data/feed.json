@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-02T09:37:35.286968+00:00",
+ "generated": "2027-01-02T09:42:45.214580+00:00",
  "news": [
+  {
+   "id": "c26320",
+   "headline_nl": "Topfavoriet Xandra Velzeboer meldt zich af voor NK shorttrack wegens ziekte",
+   "summary_nl": "Shorttrackster Xandra Velzeboer haakt op het laatste moment af voor het NK shorttrack vanwege ziekte. Zij gold als een van de favorieten voor de titel.",
+   "rubriek": "Sport",
+   "score": 5.25,
+   "verified_at": "2027-01-02T09:42:45.214580+00:00",
+   "posted_at": "2027-01-02T09:36:41+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139295400901185882"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2139294802554322948"
+    }
+   ]
+  },
   {
    "id": "c26297",
    "headline_nl": "Evangeline Lilly en man na 16 jaar uit elkaar",
@@ -40,6 +59,25 @@
    ]
   },
   {
+   "id": "c26266",
+   "headline_nl": "Cyprus lijkt doelwit van Iraanse aanval",
+   "summary_nl": "Cyprus lijkt het doelwit te zijn geweest van een aanval vanuit Iran, aldus Yaroslav Trofimov. Details over de aard en omvang van de aanval zijn nog onduidelijk.",
+   "rubriek": "Buitenland",
+   "score": 7.45,
+   "verified_at": "2027-01-02T09:42:45.214580+00:00",
+   "posted_at": "2027-01-02T06:35:04+00:00",
+   "sources": [
+    {
+     "name": "Yaroslav Trofimov",
+     "url": "https://x.com/yarotrof/status/2139249096632467899"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2139294351452750129"
+    }
+   ]
+  },
+  {
    "id": "c26264",
    "headline_nl": "Olieprijs stijgt sterk, bitcoin keldert na aanvallen op Iran",
    "summary_nl": "Na de nieuwe aanvallen op Iran is de olieprijs scherp gestegen en is de bitcoinkoers gedaald. Beleggers reageren daarmee op de verwachte escalatie in het Midden-Oosten.",
@@ -55,6 +93,10 @@
     {
      "name": "Javier Blas",
      "url": "https://x.com/javierblas/status/2139275451227050419"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139295398057419252"
     }
    ]
   },
@@ -3326,44 +3368,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138602567533834565"
-    }
-   ]
-  },
-  {
-   "id": "c25369",
-   "headline_nl": "Naam Limburgse baby na aangifte gewijzigd omdat vader verkeerde uitspraak opmerkt",
-   "summary_nl": "Een Limburgs kindje kreeg een week na de aangifte een nieuwe naam, omdat de vader merkte dat die steeds verkeerd werd uitgesproken. De Telegraaf meldt het verhaal.",
-   "rubriek": "Binnenland",
-   "score": 2.95,
-   "verified_at": "2026-12-31T14:46:37.229524+00:00",
-   "posted_at": "2026-12-31T06:49:31+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138527958469939428"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138647579126571029"
-    }
-   ]
-  },
-  {
-   "id": "c25366",
-   "headline_nl": "Manchester United herpakt zich na dieptepunt: spelers 'vertrouwen elkaar'",
-   "summary_nl": "Manchester United komt na een historisch dieptepunt weer overeind, zo melden spelers en de club. Het team zegt elkaar te vertrouwen.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-31T12:11:02.777749+00:00",
-   "posted_at": "2026-12-31T06:43:16+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138526384397946924"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2138607639714308165"
     }
    ]
   }
