@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:34:41.249029+00:00",
+ "generated": "2027-01-02T12:39:56.319099+00:00",
  "news": [
   {
    "id": "c26383",
@@ -3132,25 +3132,6 @@
    ]
   },
   {
-   "id": "c25510",
-   "headline_nl": "Donyell Malen komt tot akkoord over verbeterd contract bij AS Roma",
-   "summary_nl": "Volgens transferjournalist Fabrizio Romano heeft de Nederlandse aanvaller ingestemd met een nieuwe deal bij AS Roma, met een hoger salaris. Malen wordt door de club als onmisbaar gezien na een sterk 2026.",
-   "rubriek": "Sport",
-   "score": 4.0,
-   "verified_at": "2026-12-31T12:37:09.266260+00:00",
-   "posted_at": "2026-12-31T12:12:24+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2138609214914261457"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138613105391190395"
-    }
-   ]
-  },
-  {
    "id": "c25507",
    "headline_nl": "Menigten in Hongkong verzamelen zich bij terugkeer van het vuurwerk",
    "summary_nl": "In Hongkong zijn veel mensen op de been voor de jaarwisseling, nu het vuurwerk weer terug is. Het verslag beschrijft een sfeer die volgens de bron 'geweldig' is.",
@@ -3372,6 +3353,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138676796258398438"
+    }
+   ]
+  },
+  {
+   "id": "c25401",
+   "headline_nl": "Drie IDF-commandanten onderzocht om gebruik Palestijnen als menselijk schild",
+   "summary_nl": "Het Israëlische leger onderzoekt drie commandanten naar het mogelijk inzetten van Palestijnen als menselijk schild in Gaza. Het onderzoek richt zich op de vraag of de militaire regels zijn geschonden.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-31T13:44:34.436743+00:00",
+   "posted_at": "2026-12-31T08:15:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138549491410071852"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138631189787214155"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138677839951970313"
     }
    ]
   }
