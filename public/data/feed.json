@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T17:00:57.913172+00:00",
+ "generated": "2027-01-02T17:06:11.025604+00:00",
  "news": [
   {
    "id": "c26516",
@@ -485,6 +485,25 @@
    ]
   },
   {
+   "id": "c26374",
+   "headline_nl": "Brandstof wordt duurder na nieuwe aanvallen op Iran",
+   "summary_nl": "Na de nieuwe aanvallen op Iran stijgen de brandstofprijzen, waardoor tanken dit weekend duurder wordt. Het prijsverloop hangt af van hoe de spanningen in het Midden-Oosten zich ontwikkelen.",
+   "rubriek": "Economie",
+   "score": 6.05,
+   "verified_at": "2027-01-02T17:06:11.025604+00:00",
+   "posted_at": "2027-01-02T11:48:36+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139328000751546798"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139406401487171848"
+    }
+   ]
+  },
+  {
    "id": "c26372",
    "headline_nl": "Grote luchtvaartmaatschappijen schrappen vluchten naar en door het Midden-Oosten",
    "summary_nl": "Meerdere grote Europese luchtvaartmaatschappijen hebben vluchten door het Midden-Oosten opgeschort, en Qatar Airways heeft vluchten naar onder meer Londen en Parijs geschrapt en vluchten naar Irak, Koeweit, Bahrein, Amman en Beiroet opgeschort. Brussel waarschuwt voor ernstige gevolgen voor de energiezekerheid en de Europese industrie.",
@@ -865,8 +884,8 @@
   },
   {
    "id": "c26266",
-   "headline_nl": "Projectielen onderschept bij Cyprus; Britse luchtmachtbasis mogelijk doelwit",
-   "summary_nl": "Bij Cyprus zijn projectielen onderschept, en de Britse luchtmachtbasis op het eiland lijkt mogelijk doelwit te zijn. De aanval wordt in verband gebracht met Iran.",
+   "headline_nl": "Iran bevestigt aanval op Britse luchtmachtbasis op Cyprus",
+   "summary_nl": "Iran heeft bevestigd dat het de Britse luchtmachtbasis op Cyprus heeft aangevallen, nadat eerder projectielen bij Cyprus waren onderschept. De gevolgen van de aanval zijn nog niet bekend.",
    "rubriek": "Buitenland",
    "score": 7.45,
    "verified_at": "2027-01-02T09:42:45.214580+00:00",
@@ -3425,25 +3444,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138695775865483315"
-    }
-   ]
-  },
-  {
-   "id": "c25616",
-   "headline_nl": "Anthropic bevestigt mislukte cyberaanvallen na inbraak bij Google AI",
-   "summary_nl": "Anthropic heeft bevestigd dat er cyberaanvallen op het bedrijf zijn mislukt, in aanloop naar een datalek bij Google AI. Het gaat om een recente ontwikkeling in het cyberdreigingsbeeld rond AI-bedrijven.",
-   "rubriek": "Tech",
-   "score": 4.95,
-   "verified_at": "2026-12-31T19:05:52.279845+00:00",
-   "posted_at": "2026-12-31T16:14:27+00:00",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/bleepincomputer/status/2138670129051246876"
-    },
-    {
-     "name": "The Information",
-     "url": "https://x.com/theinformation/status/2138711868436791488"
     }
    ]
   }
