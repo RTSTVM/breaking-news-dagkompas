@@ -1,6 +1,33 @@
 {
- "generated": "2027-01-02T15:11:10.423850+00:00",
+ "generated": "2027-01-02T15:16:37.913997+00:00",
  "news": [
+  {
+   "id": "c26477",
+   "headline_nl": "Trump: nieuwe aanvallen op Iran zijn 'massaal en verwoestend'; Iran wilde hem doden",
+   "summary_nl": "President Trump zei in Mar-a-Lago dat de nieuwe aanvallen op Iran veel groter zijn dan de operatie Epic Fury van vorig jaar, waarbij de VS vliegtuigen, raketten, drones en marine-eenheden inzetten. Hij beweert dat Iran zijn moord als 'groot regimedoel' heeft aangemerkt en dat Iran ook andere Amerikaanse politici en NAVO- en G7-toppen als doelwit had.",
+   "rubriek": "Buitenland",
+   "score": 7.4,
+   "verified_at": "2027-01-02T15:16:37.913997+00:00",
+   "posted_at": "2027-01-02T15:10:37+00:00",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2139379493466997115"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2139378839130189853"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2139379219100561842"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139379634911244589"
+    }
+   ]
+  },
   {
    "id": "c26458",
    "headline_nl": "Trump: VS gaat door tot Iraanse 'oorlogsmachine' vernietigd is; Vance afwezig",
@@ -90,6 +117,10 @@
     {
      "name": "Tesla",
      "url": "https://x.com/tesla/status/2139376219221086460"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2139378982457905219"
     }
    ]
   },
@@ -3405,25 +3436,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2138658185980330381"
-    }
-   ]
-  },
-  {
-   "id": "c25452",
-   "headline_nl": "5.000 drones vormen grootste droneshow ooit in Hongkong",
-   "summary_nl": "In Hongkong zijn 5.000 drones tegelijk de lucht in gegaan voor wat de grootste droneshow ooit moet zijn. Een video van de show is door NU.nl gepubliceerd.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.2,
-   "verified_at": "2026-12-31T18:40:04.497997+00:00",
-   "posted_at": "2026-12-31T09:55:58+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138574878118650338"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138706378172801450"
     }
    ]
   }
