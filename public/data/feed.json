@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T16:29:37.776216+00:00",
+ "generated": "2027-01-02T16:34:43.032550+00:00",
  "news": [
   {
    "id": "c26498",
@@ -67,6 +67,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2139379634911244589"
+    }
+   ]
+  },
+  {
+   "id": "c26471",
+   "headline_nl": "Anis Hadj Moussa reist mee met Feyenoord naar trainingskamp in de Algarve",
+   "summary_nl": "Feyenoord-speler Anis Hadj Moussa gaat mee met de ploeg naar het trainingskamp in de Algarve. Het gaat om een bericht over de selectie zonder sportieve gevolgen.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2027-01-02T16:34:43.032550+00:00",
+   "posted_at": "2027-01-02T15:09:49+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2139378636855861479"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139397947410252117"
     }
    ]
   },
@@ -393,6 +412,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2139388286997074359"
+    },
+    {
+     "name": "MercoPress",
+     "url": "https://x.com/mercopressnews/status/2139398818643025990"
     }
    ]
   },
@@ -3425,25 +3448,6 @@
     {
      "name": "Farnaz Fassihi",
      "url": "https://x.com/farnazfassihi/status/2138750975296831813"
-    }
-   ]
-  },
-  {
-   "id": "c25596",
-   "headline_nl": "Ronald Koeman duikt op oudjaarsdag onverwacht op bij FC Barcelona",
-   "summary_nl": "Oud-trainer Ronald Koeman heeft op oudjaarsdag een verrassingsbezoek gebracht aan FC Barcelona, meldt De Telegraaf. Het is niet bekend wat het doel van het bezoek was.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-31T21:04:42.070420+00:00",
-   "posted_at": "2026-12-31T15:22:14+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138656987395084294"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138741238249717897"
     }
    ]
   }
