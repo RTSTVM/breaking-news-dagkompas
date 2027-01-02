@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:45:06.184726+00:00",
+ "generated": "2027-01-02T12:50:21.812680+00:00",
  "news": [
   {
    "id": "c26408",
@@ -3140,25 +3140,6 @@
    ]
   },
   {
-   "id": "c25518",
-   "headline_nl": "China schrapt jaarwisselingsevenementen; Xi schetst 'grootse blauwdruk' voor 2027",
-   "summary_nl": "China heeft verschillende evenementen voor oudejaarsavond geannuleerd. Tegelijk schetste president Xi Jinping in zijn jaarwisselingsboodschap een 'grootse blauwdruk' voor 2027.",
-   "rubriek": "Buitenland",
-   "score": 5.2,
-   "verified_at": "2026-12-31T12:47:31.749316+00:00",
-   "posted_at": "2026-12-31T12:34:26+00:00",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://x.com/nikkeiasia/status/2138614759004029121"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138616678174822715"
-    }
-   ]
-  },
-  {
    "id": "c25507",
    "headline_nl": "Menigten in Hongkong verzamelen zich bij terugkeer van het vuurwerk",
    "summary_nl": "In Hongkong zijn veel mensen op de been voor de jaarwisseling, nu het vuurwerk weer terug is. Het verslag beschrijft een sfeer die volgens de bron 'geweldig' is.",
@@ -3380,6 +3361,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138676796258398438"
+    }
+   ]
+  },
+  {
+   "id": "c25401",
+   "headline_nl": "Drie IDF-commandanten onderzocht om gebruik Palestijnen als menselijk schild",
+   "summary_nl": "Het Israëlische leger onderzoekt drie commandanten naar het mogelijk inzetten van Palestijnen als menselijk schild in Gaza. Het onderzoek richt zich op de vraag of de militaire regels zijn geschonden.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-31T13:44:34.436743+00:00",
+   "posted_at": "2026-12-31T08:15:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138549491410071852"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138631189787214155"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138677839951970313"
     }
    ]
   }
