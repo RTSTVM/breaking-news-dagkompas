@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T16:19:11.276948+00:00",
+ "generated": "2027-01-02T16:24:28.467643+00:00",
  "news": [
   {
    "id": "c26498",
@@ -113,6 +113,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2139394991185433000"
+    }
+   ]
+  },
+  {
+   "id": "c26462",
+   "headline_nl": "Marijke Groenewoud wint derde nationale marathontitel op rij",
+   "summary_nl": "Marijke Groenewoud heeft de Nederlandse marathontitel voor de derde keer op rij gewonnen en daarmee een hattrick voltooid. Het is een bevestiging van haar positie in de Nederlandse lange-afstandsloopsport.",
+   "rubriek": "Sport",
+   "score": 5.4,
+   "verified_at": "2027-01-02T16:24:28.467643+00:00",
+   "posted_at": "2027-01-02T14:48:55+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139373376116339160"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2139380643012227094"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2139396378816102741"
     }
    ]
   },
@@ -3421,25 +3444,6 @@
     {
      "name": "Voetbal International",
      "url": "https://x.com/vi_nl/status/2138741238249717897"
-    }
-   ]
-  },
-  {
-   "id": "c25589",
-   "headline_nl": "Massale stroomstoringen in Oekraïne op oudejaarsavond na Russische aanvallen op energie",
-   "summary_nl": "Oekraïners zitten op oudejaarsavond zonder stroom nadat Rusland energie-infrastructuur heeft beschoten vlak voor een staakt-het-vuren. De situatie is volgens de eerste vice-minister van Energie het ergst in de hoofdstad en in frontregio's.",
-   "rubriek": "Buitenland",
-   "score": 7.05,
-   "verified_at": "2026-12-31T20:02:33.515888+00:00",
-   "posted_at": "2026-12-31T15:05:39+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2138652811227247098"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138725790816546888"
     }
    ]
   }
