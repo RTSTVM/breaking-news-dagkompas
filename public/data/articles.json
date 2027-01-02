@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:40:51.761579+00:00",
+ "generated": "2027-01-02T13:46:02.515314+00:00",
  "articles": [
   {
    "id": "c26414",
@@ -476,6 +476,34 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-02T10:10:30.284381+00:00"
+  },
+  {
+   "id": "c26307",
+   "headline": "Negen doden bij geweld in Gopalganj; Hasina-aanhangers botsen met veiligheidstroepen",
+   "rubriek": "Buitenland",
+   "lead": "In Gopalganj, het thuisdistrict van de verbannen Sheikh Hasina, zijn negen mensen om het leven gekomen bij botsingen tussen veiligheidstroepen en haar aanhangers. Dat gebeurde enkele dagen na haar mislukte poging om terug te keren uit ballingschap.",
+   "body": "De confrontaties vonden plaats in Gopalganj, het district waar Hasina vandaan komt. Eerder op de dag ging nog het bericht rond dat er zes doden en tientallen gewonden waren gevallen. Later steeg het dodental naar negen.\n\nDe minister van Binnenlandse Zaken van Bangladesh verdedigt het geweld van de veiligheidstroepen tegen de aanhangers van de afgezette premier. De autoriteiten hebben aangekondigd de veiligheidsoperaties voort te zetten.\n\nHet geweld volgt op de mislukte poging van Hasina om vanuit haar ballingschap terug te keren naar Bangladesh.",
+   "published_at": "2027-01-02T08:45:37+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139281951789895802"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139355041379086633"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c26307.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/afp/status/2139281951789895802",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-02T13:46:02.501578+00:00"
   },
   {
    "id": "c26297",
@@ -17492,34 +17520,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-26T18:33:34.004581+00:00"
-  },
-  {
-   "id": "c22798",
-   "headline": "Coinbase bevestigt kerstdag-exploit met 80 miljoen dollar aan cryptoopnames",
-   "rubriek": "Tech",
-   "lead": "Coinbase bevestigt dat aanvallers op eerste kerstdag een kwetsbaarheid in het platform misbruikten om bedrijfsgeld buit te maken. Het ging om opnames van naar schatting 80 miljoen dollar aan cryptovaluta.",
-   "body": "Vrijdagochtend meldde blockchainonderzoeker MLM op Telegram dat er in enkele uren ongeveer 80 miljoen dollar aan crypto bij Coinbase was opgenomen. Het ging vooral om USDC, een stablecoin gekoppeld aan de dollar, en om wat Coinbase Wrapped Bitcoin (cbBTC). Analyseplatform Lookonchain telde later 40 wallets, mogelijk in handen van dezelfde partij, die samen meer dan 86 miljoen dollar hadden opgenomen. Dat was meer dan 80 miljoen USDC en 115,5 cbBTC ter waarde van 5,76 miljoen dollar.\n\nHet grootste deel van het geld werd daarna omgewisseld voor 41.791 ETH, op dat moment ongeveer 66,79 miljoen dollar waard, en 18,68 miljoen DAI.\n\nCoinbase erkent dat aanvallers een bug in het platform uitbuitten. \"Er was geen toegang tot systemen of accounts van Coinbase. Via een bug in het platform is een klein bedrag aan bedrijfsgeld weggenomen\", schreef Coinbase Support op X. Volgens het bedrijf is de bug verholpen, jaagt het op de daders en probeert het de middelen terug te halen. Klantengeld en de bedrijfsvoering zijn niet geraakt.\n\nSecuritychef Jeff Lunglhofer zegt dat de kwetsbaarheid zat in de manier waarop Coinbase stortingen verwerkt. Het bedrijf ontdekte de bug eerder op de ochtend. Hij bedankte iedereen die op eerste kerstdag meehielp. Coinbase noemt het gestolen bedrag klein, maar zegt niet hoeveel het precies is. Ook zegt het bedrijf niet of de opnames aan de bug zijn gekoppeld.\n\nOp 30 september had Coinbase 8,6 miljard dollar aan kasgeld en kasequivalenten. In het derde kwartaal was de omzet ongeveer 1,2 miljard dollar. Als alle gemelde 86 miljoen dollar met de exploit samenhangt, gaat het om ongeveer 1 procent van die kaspositie.\n\nOnderzoeker Darcy meldde zaterdag dat ongeveer 604.095 USDC vanaf adressen van de vermoedelijke aanvaller naar zes stortingsadressen bij beurs Bybit ging. Dat gebeurde in 17 transacties op onder meer Ethereum en Base. Volgens Darcy stemde hij met Bybit af om het geld te bevriezen en volgt hij de crypto verder. Hij zegt ook dat de voorbereidingen voor de aanval mogelijk meer dan twee maanden eerder begonnen.\n\nEerder deze week maakte Coinbase al een datalek bekend na een cyberaanval op identiteitsverifieerder AU10TIX. Daarbij lagen namen, gegevens van identiteitsbewijzen en links naar ingestuurde beelden op straat.",
-   "published_at": "2026-12-26T06:09:22+00:00",
-   "sources": [
-    {
-     "name": "Wu Blockchain (Colin Wu)",
-     "url": "https://x.com/wublockchain/status/2136705913700614408"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://x.com/bleepincomputer/status/2136847715002675609"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22798.jpg",
-    "credit": "BleepingComputer",
-    "credit_url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-26T15:39:21.997082+00:00"
   }
  ]
 }

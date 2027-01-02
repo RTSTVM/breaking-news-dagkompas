@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:36:54.659204+00:00",
+ "generated": "2027-01-02T13:42:06.446098+00:00",
  "news": [
   {
    "id": "c26414",
@@ -41,8 +41,8 @@
   },
   {
    "id": "c26408",
-   "headline_nl": "Brighton leidt 1-0 tegen Manchester United; De Cuyper maakt doelpunt",
-   "summary_nl": "Maxim De Cuyper heeft Brighton op voorsprong gezet tegen Manchester United, met doelman Senne Lammens gepasseerd. De wedstrijd is nog gaande.",
+   "headline_nl": "Brighton leidt 2-1 tegen Manchester United; Struijk maakte de 1-1",
+   "summary_nl": "Brighton & Hove Albion staat na de 2-1 van Kadioglu en Hinshelwood voor in de wedstrijd tegen Manchester United. Nederlander Pascal Struijk maakte eerder de 1-1 voor United door een voorzet van Mbeumo te verzilveren.",
    "rubriek": "Sport",
    "score": 5.4,
    "verified_at": "2027-01-02T12:45:06.184726+00:00",
@@ -362,6 +362,25 @@
     {
      "name": "AD Sportwereld",
      "url": "https://x.com/adsportwereld/status/2139304291521163534"
+    }
+   ]
+  },
+  {
+   "id": "c26307",
+   "headline_nl": "Negen doden bij geweld in Gopalganj; Hasina-aanhangers botsen met veiligheidstroepen",
+   "summary_nl": "Bij confrontaties tussen veiligheidstroepen en aanhangers van de verbannen Sheikh Hasina zijn in haar thuisdistrict Gopalganj negen mensen omgekomen. Het geweld volgt op haar mislukte poging om terug te keren uit ballingschap.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2027-01-02T13:42:06.446098+00:00",
+   "posted_at": "2027-01-02T08:45:37+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139281951789895802"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139355041379086633"
     }
    ]
   },
@@ -3365,25 +3384,6 @@
     {
      "name": "António Costa",
      "url": "https://x.com/eucopresident/status/2138635078678806710"
-    }
-   ]
-  },
-  {
-   "id": "c25406",
-   "headline_nl": "Israël bereidt terugtrekking VN-macht UNIFIL uit zuid-Libanon voor",
-   "summary_nl": "Het mandaat van de VN-vredesmacht UNIFIL loopt vanavond af. Het Israëlische leger zegt zich voor te bereiden op een geleidelijke terugtrekking van de ongeveer 7.500 waarnemers uit zuid-Libanon.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-31T16:45:43.433923+00:00",
-   "posted_at": "2026-12-31T08:19:31+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2138550607153672589"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138676796258398438"
     }
    ]
   }
