@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T07:18:31.092195+00:00",
+ "generated": "2027-01-02T07:23:37.828875+00:00",
  "news": [
   {
    "id": "c26229",
@@ -237,6 +237,25 @@
     {
      "name": "Flightradar24",
      "url": "https://x.com/flightradar24/status/2139212183154405386"
+    }
+   ]
+  },
+  {
+   "id": "c26187",
+   "headline_nl": "Littler twijfelt of hij meedoet aan Premier League Darts",
+   "summary_nl": "Darts-speler Luke Littler laat weten dat hij de Premier League Darts mogelijk overslaat. Hij zegt: 'Misschien wil ik het niet'.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2027-01-02T07:23:37.828875+00:00",
+   "posted_at": "2027-01-01T23:51:19+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139147489412350406"
+    },
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2139260083687026844"
     }
    ]
   },
@@ -3345,33 +3364,6 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2138607639714308165"
-    }
-   ]
-  },
-  {
-   "id": "c25365",
-   "headline_nl": "Dodental lawines in Indiaas Kashmir stijgt naar 72; minstens tien mensen vermist",
-   "summary_nl": "Het dodental door de lawines die Kashmiri bergdorpen hebben bedolven, is opgelopen tot 72. Reddingswerkers proberen ondanks extreem weer overlevenden te bereiken, en minstens tien mensen worden nog vermist.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-31T10:17:04.875774+00:00",
-   "posted_at": "2026-12-31T06:39:04+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2138558686289100991"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2138578662035259500"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138585166067253443"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138591473863925926"
     }
    ]
   }
