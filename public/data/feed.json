@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T11:05:45.276102+00:00",
+ "generated": "2027-01-02T11:10:56.780485+00:00",
  "news": [
   {
    "id": "c26347",
@@ -3086,29 +3086,6 @@
    ]
   },
   {
-   "id": "c25481",
-   "headline_nl": "WK darts: Alan Soutar moet diensten bij brandweer ruilen om kwartfinale te spelen",
-   "summary_nl": "Darter Alan Soutar moet zijn diensten bij de brandweer ruilen om de kwartfinale van het WK darts te kunnen spelen. Hij heeft zich op de kwartfinale voorbereid, maar zijn werkrooster vormt een probleem.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-31T11:08:54.449915+00:00",
-   "posted_at": "2026-12-31T10:54:43+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2138589662604075204"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138591806015049737"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138596693130064317"
-    }
-   ]
-  },
-  {
    "id": "c25480",
    "headline_nl": "Liveblog: oliebollenrijen en eerste jaarwisseling-viering in Nederland",
    "summary_nl": "De Telegraaf brengt live verslag van de jaarwisseling, met flinke rijen bij oliebollenkramen in Nederland. Het land dat als eerste oud en nieuw viert, wordt eveneens genoemd.",
@@ -3372,6 +3349,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138676796258398438"
+    }
+   ]
+  },
+  {
+   "id": "c25401",
+   "headline_nl": "Drie IDF-commandanten onderzocht om gebruik Palestijnen als menselijk schild",
+   "summary_nl": "Het Israëlische leger onderzoekt drie commandanten naar het mogelijk inzetten van Palestijnen als menselijk schild in Gaza. Het onderzoek richt zich op de vraag of de militaire regels zijn geschonden.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-31T13:44:34.436743+00:00",
+   "posted_at": "2026-12-31T08:15:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138549491410071852"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138631189787214155"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138677839951970313"
     }
    ]
   }
