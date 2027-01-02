@@ -109,6 +109,29 @@
      "posted_at": "2027-01-02T02:17:20+00:00"
     }
    ]
+  },
+  {
+   "position": 4,
+   "presenter": "Anna",
+   "cluster_id": "c26229",
+   "headline_nl": "Iran meldt aanval op kernlocatie Fordow, geen stralingsgevaar",
+   "summary_nl": "Iran zegt dat de kernlocatie Fordow is aangevallen, maar benadrukt dat er geen gevaar voor straling is. Het is nog onduidelijk welke schade is ontstaan.",
+   "rubriek": "Buitenland",
+   "score": 8.0,
+   "chosen_at": "2027-01-02T03:37:48.570658+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Stephen Stapczynski",
+     "url": "https://x.com/sstapczynski/status/2139199736355946512",
+     "posted_at": "2027-01-02T03:18:56+00:00"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2139202425622086051",
+     "posted_at": "2027-01-02T03:29:37+00:00"
+    }
+   ]
   }
  ]
 }

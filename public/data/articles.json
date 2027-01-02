@@ -1,6 +1,34 @@
 {
- "generated": "2027-01-02T03:37:28.495499+00:00",
+ "generated": "2027-01-02T03:42:36.070258+00:00",
  "articles": [
+  {
+   "id": "c26229",
+   "headline": "Iran meldt aanval op kernlocatie Fordow, geen stralingsgevaar",
+   "rubriek": "Buitenland",
+   "lead": "Iran zegt dat de kernlocatie Fordow is aangevallen. Volgens het land bestaat er geen gevaar voor straling.",
+   "body": "Iran meldt dat de nucleaire faciliteit bij Fordow getroffen is door een aanval. Het land spreekt van een luchtaanval op de locatie.\n\nTegelijk benadrukt Iran dat er geen stralingsgevaar is. Het gaat om een bewering van de Iraanse autoriteiten zelf.",
+   "published_at": "2027-01-02T03:18:56+00:00",
+   "sources": [
+    {
+     "name": "Stephen Stapczynski",
+     "url": "https://x.com/sstapczynski/status/2139199736355946512"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2139202425622086051"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/16705829/pexels-photo-16705829.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Wolfgang Weiser",
+    "credit_url": "https://www.pexels.com/@wolfgang-weiser-467045605",
+    "pexels_id": 16705829,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-02T03:42:36.054087+00:00"
+  },
   {
    "id": "c26221",
    "headline": "Meerdere vliegtuigen squawken noodcode 7700 nabij Doha, mogelijk door laag brandstofpeil",
@@ -17472,34 +17500,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-25T11:39:18.612028+00:00"
-  },
-  {
-   "id": "c22514",
-   "headline": "Jake Paul na bokspartij: 'Ik heb gewonnen, toch?'",
-   "rubriek": "Sport",
-   "lead": "Jake Paul heeft zich uitgelaten over zijn knock-out in de boksring. In een video vraagt hij na afloop aan een verpleegkundige: 'Ik heb gewonnen, toch?'",
-   "body": "Op beelden is te zien hoe de bokser na de partij met een verpleegkundige praat. Daarin stelt hij de vraag of hij heeft gewonnen.\n\nLater gaf Paul een update over hoe het met hem gaat na de knock-out. Zijn omschrijving was kort: 'Dit is pijnlijk.'",
-   "published_at": "2026-12-25T09:57:58+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136401054770102515"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2136474054835970355"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22514.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/333556/video/jake-paul-tegen-verpleegkundige-na-bokspartij-ik-heb-gewonnen-toch.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-25T14:58:56.268093+00:00"
   }
  ]
 }

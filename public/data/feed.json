@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-02T03:32:43.876250+00:00",
+ "generated": "2027-01-02T03:37:48.570658+00:00",
  "news": [
+  {
+   "id": "c26229",
+   "headline_nl": "Iran meldt aanval op kernlocatie Fordow, geen stralingsgevaar",
+   "summary_nl": "Iran zegt dat de kernlocatie Fordow is aangevallen, maar benadrukt dat er geen gevaar voor straling is. Het is nog onduidelijk welke schade is ontstaan.",
+   "rubriek": "Buitenland",
+   "score": 8.0,
+   "verified_at": "2027-01-02T03:37:48.570658+00:00",
+   "posted_at": "2027-01-02T03:18:56+00:00",
+   "sources": [
+    {
+     "name": "Stephen Stapczynski",
+     "url": "https://x.com/sstapczynski/status/2139199736355946512"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://x.com/timesofisrael/status/2139202425622086051"
+    }
+   ]
+  },
   {
    "id": "c26221",
    "headline_nl": "Meerdere vliegtuigen squawken noodcode 7700 nabij Doha, mogelijk door laag brandstofpeil",
@@ -98,6 +117,10 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2139198767530172643"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2139203038422155454"
     }
    ]
   },
@@ -3329,25 +3352,6 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2138593194267095429"
-    }
-   ]
-  },
-  {
-   "id": "c25325",
-   "headline_nl": "Arbeloa zegt zeker te zijn van zijn positie bij Fulham na tien wedstrijden zonder zege",
-   "summary_nl": "Fulham-coach Álvaro Arbeloa zegt er vertrouwen in te hebben dat hij ook voor de eerstvolgende wedstrijd de leiding heeft. Hij benadrukt dat hij in zijn spelers blijft geloven, ondanks een reeks van tien wedstrijden zonder overwinning.",
-   "rubriek": "Sport",
-   "score": 3.6,
-   "verified_at": "2026-12-31T12:31:58.839765+00:00",
-   "posted_at": "2026-12-31T04:46:00+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2138496871874335176"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/skysportsnews/status/2138612603450474651"
     }
    ]
   }
