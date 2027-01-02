@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:03:12.925147+00:00",
+ "generated": "2027-01-02T14:08:30.341278+00:00",
  "news": [
   {
    "id": "c26432",
@@ -1486,6 +1486,10 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2139289477780516913"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139361164643430457"
     }
    ]
   },
@@ -3205,29 +3209,6 @@
    ]
   },
   {
-   "id": "c25558",
-   "headline_nl": "Daniel Farke verlengt contract bij Leeds United tot juni 2029",
-   "summary_nl": "Trainer Daniel Farke heeft zijn contract bij Leeds United verlengd tot juni 2029. Dat melden meerdere journalisten en Sky Sports News.",
-   "rubriek": "Sport",
-   "score": 3.65,
-   "verified_at": "2026-12-31T14:05:10.350197+00:00",
-   "posted_at": "2026-12-31T14:01:00+00:00",
-   "sources": [
-    {
-     "name": "Fabrizio Romano",
-     "url": "https://x.com/fabrizioromano/status/2138637135557321064"
-    },
-    {
-     "name": "Sky Sports News",
-     "url": "https://x.com/skysportsnews/status/2138636543015485940"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138658137100144903"
-    }
-   ]
-  },
-  {
    "id": "c25507",
    "headline_nl": "Menigten in Hongkong verzamelen zich bij terugkeer van het vuurwerk",
    "summary_nl": "In Hongkong zijn veel mensen op de been voor de jaarwisseling, nu het vuurwerk weer terug is. Het verslag beschrijft een sfeer die volgens de bron 'geweldig' is.",
@@ -3392,6 +3373,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2138709088393433371"
+    }
+   ]
+  },
+  {
+   "id": "c25406",
+   "headline_nl": "Israël bereidt terugtrekking VN-macht UNIFIL uit zuid-Libanon voor",
+   "summary_nl": "Het mandaat van de VN-vredesmacht UNIFIL loopt vanavond af. Het Israëlische leger zegt zich voor te bereiden op een geleidelijke terugtrekking van de ongeveer 7.500 waarnemers uit zuid-Libanon.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-31T16:45:43.433923+00:00",
+   "posted_at": "2026-12-31T08:19:31+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2138550607153672589"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138676796258398438"
     }
    ]
   }
