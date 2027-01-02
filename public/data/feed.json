@@ -1,10 +1,29 @@
 {
- "generated": "2027-01-02T00:58:03.035251+00:00",
+ "generated": "2027-01-02T01:03:09.644724+00:00",
  "news": [
   {
+   "id": "c26197",
+   "headline_nl": "Amerikaanse Democraten willen oorlog met Iran wettelijk aan banden leggen",
+   "summary_nl": "Na nieuwe Amerikaanse aanvallen op Iran beloven Democraten het vermogen van het Witte Huis om eenzijdig oorlog te voeren te beperken zodra ze zondag het Congres overnemen. Ze willen daarvoor een nieuwe wet.",
+   "rubriek": "Buitenland",
+   "score": 7.15,
+   "verified_at": "2027-01-02T01:03:09.644724+00:00",
+   "posted_at": "2027-01-02T00:57:04+00:00",
+   "sources": [
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2139164826282684529"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139164034695864527"
+    }
+   ]
+  },
+  {
    "id": "c26185",
-   "headline_nl": "Iran beschiet Israël met ballistische raketten; burgers mogen schuilkelders verlaten",
-   "summary_nl": "Na ruim een uur sirenes heeft het Israëlische Home Front Command laten weten dat burgers de schuilkelders mogen verlaten, maar dichtbij moeten blijven. Er zijn volgens de autoriteiten geen meldingen van directe slachtoffers of grote schade.",
+   "headline_nl": "IDF: nieuwe Iraanse ballistische raketaanval op centraal Israël",
+   "summary_nl": "Het Israëlische leger meldt een nieuwe Iraanse ballistische raketaanval op centraal Israël en verwacht dat sirenes binnen enkele minuten afgaan. Het verloop van de aanval is nog onduidelijk.",
    "rubriek": "Buitenland",
    "score": 8.0,
    "verified_at": "2027-01-01T23:25:05.184031+00:00",
@@ -3313,33 +3332,6 @@
     {
      "name": "AFP News Agency",
      "url": "https://x.com/afp/status/2138647720344555700"
-    }
-   ]
-  },
-  {
-   "id": "c25312",
-   "headline_nl": "Recordaantal meldingen van incidenten tegen journalisten bij Persveilig",
-   "summary_nl": "Persveilig registreerde een recordaantal meldingen van incidenten tegen journalisten. Het aandeel meldingen van vrouwelijke journalisten is verder gestegen.",
-   "rubriek": "Binnenland",
-   "score": 4.3,
-   "verified_at": "2026-12-31T04:10:18.322882+00:00",
-   "posted_at": "2026-12-31T04:03:08+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2138486083067297848"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138486348289835299"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138571091874283794"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138653889029115916"
     }
    ]
   }
