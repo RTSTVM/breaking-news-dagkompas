@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:29:22.770013+00:00",
+ "generated": "2027-01-02T12:34:41.249029+00:00",
  "news": [
   {
    "id": "c26383",
@@ -36,6 +36,10 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2139326350712558043"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2139338703545790844"
     }
    ]
   },
@@ -3128,29 +3132,6 @@
    ]
   },
   {
-   "id": "c25512",
-   "headline_nl": "Michael van Gerwen reageert op verrassende WK-exit: 'Het mocht niet zo zijn'",
-   "summary_nl": "Darter Michael van Gerwen heeft voor het eerst gereageerd op zijn verrassende uitschakeling op het WK darts. Hij zegt dat de uitschakeling niet had mogen gebeuren.",
-   "rubriek": "Sport",
-   "score": 4.55,
-   "verified_at": "2026-12-31T12:31:58.839765+00:00",
-   "posted_at": "2026-12-31T12:14:12+00:00",
-   "sources": [
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2138609664988164245"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138612224377655420"
-    },
-    {
-     "name": "Telesport",
-     "url": "https://x.com/telesport/status/2138662318137381218"
-    }
-   ]
-  },
-  {
    "id": "c25510",
    "headline_nl": "Donyell Malen komt tot akkoord over verbeterd contract bij AS Roma",
    "summary_nl": "Volgens transferjournalist Fabrizio Romano heeft de Nederlandse aanvaller ingestemd met een nieuwe deal bij AS Roma, met een hoger salaris. Malen wordt door de club als onmisbaar gezien na een sterk 2026.",
@@ -3372,6 +3353,25 @@
     {
      "name": "António Costa",
      "url": "https://x.com/eucopresident/status/2138635078678806710"
+    }
+   ]
+  },
+  {
+   "id": "c25406",
+   "headline_nl": "Israël bereidt terugtrekking VN-macht UNIFIL uit zuid-Libanon voor",
+   "summary_nl": "Het mandaat van de VN-vredesmacht UNIFIL loopt vanavond af. Het Israëlische leger zegt zich voor te bereiden op een geleidelijke terugtrekking van de ongeveer 7.500 waarnemers uit zuid-Libanon.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2026-12-31T16:45:43.433923+00:00",
+   "posted_at": "2026-12-31T08:19:31+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2138550607153672589"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2138676796258398438"
     }
    ]
   }
