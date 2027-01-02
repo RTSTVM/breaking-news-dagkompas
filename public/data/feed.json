@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T10:03:32.335727+00:00",
+ "generated": "2027-01-02T10:08:40.843054+00:00",
  "news": [
   {
    "id": "c26329",
@@ -40,6 +40,25 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2139298365057777697"
+    }
+   ]
+  },
+  {
+   "id": "c26309",
+   "headline_nl": "Mike Maignan slaat muren, kluisjes en tv's kapot uit frustratie",
+   "summary_nl": "Volgens Voetbal International heeft AC Milan-doelman Mike Maignan muren, kluisjes en zelfs televisies kapotgeslagen om stoom af te blazen. Het gaat om een incident zonder Nederlandse of Belgische betrokkenheid.",
+   "rubriek": "Sport",
+   "score": 2.95,
+   "verified_at": "2027-01-02T10:08:40.843054+00:00",
+   "posted_at": "2027-01-02T08:57:50+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2139285025321537991"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139301036070195321"
     }
    ]
   },
@@ -3349,29 +3368,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138676796258398438"
-    }
-   ]
-  },
-  {
-   "id": "c25401",
-   "headline_nl": "Drie IDF-commandanten onderzocht om gebruik Palestijnen als menselijk schild",
-   "summary_nl": "Het Israëlische leger onderzoekt drie commandanten naar het mogelijk inzetten van Palestijnen als menselijk schild in Gaza. Het onderzoek richt zich op de vraag of de militaire regels zijn geschonden.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-31T13:44:34.436743+00:00",
-   "posted_at": "2026-12-31T08:15:05+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138549491410071852"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138631189787214155"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138677839951970313"
     }
    ]
   }
