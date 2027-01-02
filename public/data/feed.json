@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T10:44:58.410101+00:00",
+ "generated": "2027-01-02T10:50:06.053641+00:00",
  "news": [
   {
    "id": "c26332",
@@ -3155,33 +3155,6 @@
    ]
   },
   {
-   "id": "c25473",
-   "headline_nl": "Johan Cruijff verkozen tot beste speler ooit in zeventig jaar Eredivisie",
-   "summary_nl": "Johan Cruijff is verkozen tot de beste speler uit de geschiedenis van de Eredivisie, ter gelegenheid van zeventig jaar competitie. Meerdere media maken de uitslag vandaag bekend.",
-   "rubriek": "Sport",
-   "score": 3.95,
-   "verified_at": "2026-12-31T10:48:18.606544+00:00",
-   "posted_at": "2026-12-31T10:31:11+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138583741295468963"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2138584504742650172"
-    },
-    {
-     "name": "AD Sportwereld",
-     "url": "https://x.com/adsportwereld/status/2138584459255722261"
-    },
-    {
-     "name": "Voetbal International",
-     "url": "https://x.com/vi_nl/status/2138586608182214919"
-    }
-   ]
-  },
-  {
    "id": "c25462",
    "headline_nl": "Anthropic roept AI-bedrijven op meer te investeren in cyberbeveiliging",
    "summary_nl": "Anthropic heeft AI-bedrijven gevraagd meer te investeren in cyberbeveiliging, zelfs als dat de ontwikkeling van nieuwe modellen vertraagt. De oproep volgt op eerdere waarschuwingen over hackpogingen en kwetsbaarheden in AI-systemen.",
@@ -3380,6 +3353,29 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138676796258398438"
+    }
+   ]
+  },
+  {
+   "id": "c25401",
+   "headline_nl": "Drie IDF-commandanten onderzocht om gebruik Palestijnen als menselijk schild",
+   "summary_nl": "Het Israëlische leger onderzoekt drie commandanten naar het mogelijk inzetten van Palestijnen als menselijk schild in Gaza. Het onderzoek richt zich op de vraag of de militaire regels zijn geschonden.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-31T13:44:34.436743+00:00",
+   "posted_at": "2026-12-31T08:15:05+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138549491410071852"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138631189787214155"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2138677839951970313"
     }
    ]
   }
