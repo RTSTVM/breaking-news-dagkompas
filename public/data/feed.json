@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:37:30.329889+00:00",
+ "generated": "2027-01-02T15:42:48.069488+00:00",
  "news": [
   {
    "id": "c26477",
@@ -25,6 +25,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2139379634911244589"
+    }
+   ]
+  },
+  {
+   "id": "c26464",
+   "headline_nl": "Trump zegt zonder bewijs dat Iran VS binnen 24 uur zou aanvallen met kernwapen",
+   "summary_nl": "Trump stelt zonder onderbouwing dat Iran de VS binnen 24 uur na het verkrijgen van een kernwapen zou aanvallen, zo meldt Bloomberg. De uitspraak komt tijdens de oplopende militaire confrontatie tussen de VS, Israël en Iran.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2027-01-02T15:42:48.069488+00:00",
+   "posted_at": "2027-01-02T14:52:46+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139374345696793012"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139385150219657317"
     }
    ]
   },
@@ -3417,25 +3436,6 @@
     {
      "name": "Institute for the Study of War",
      "url": "https://x.com/thestudyofwar/status/2138711801168855083"
-    }
-   ]
-  },
-  {
-   "id": "c25452",
-   "headline_nl": "5.000 drones vormen grootste droneshow ooit in Hongkong",
-   "summary_nl": "In Hongkong zijn 5.000 drones tegelijk de lucht in gegaan voor wat de grootste droneshow ooit moet zijn. Een video van de show is door NU.nl gepubliceerd.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.2,
-   "verified_at": "2026-12-31T18:40:04.497997+00:00",
-   "posted_at": "2026-12-31T09:55:58+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138574878118650338"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138706378172801450"
     }
    ]
   }
