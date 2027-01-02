@@ -1,6 +1,33 @@
 {
- "generated": "2027-01-02T10:39:48.430230+00:00",
+ "generated": "2027-01-02T10:44:58.410101+00:00",
  "news": [
+  {
+   "id": "c26332",
+   "headline_nl": "EU-voorzitter Costa roept partijen in Midden-Oosten op tot terughoudendheid",
+   "summary_nl": "EU-voorzitter António Costa noemt de escalatie in het Midden-Oosten een bedreiging voor vrede en stabiliteit in de regio en wereldwijd. Hij roept alle partijen op tot maximale terughoudendheid en een terugkeer naar diplomatieke gesprekken over het Iraanse nucleaire en ballistische programma.",
+   "rubriek": "Buitenland",
+   "score": 6.2,
+   "verified_at": "2027-01-02T10:44:58.410101+00:00",
+   "posted_at": "2027-01-02T10:02:03+00:00",
+   "sources": [
+    {
+     "name": "António Costa",
+     "url": "https://x.com/eucopresident/status/2139301185177731121"
+    },
+    {
+     "name": "António Costa",
+     "url": "https://x.com/eucopresident/status/2139303810975580440"
+    },
+    {
+     "name": "António Costa",
+     "url": "https://x.com/eucopresident/status/2139305368752718199"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139309831895032135"
+    }
+   ]
+  },
   {
    "id": "c26329",
    "headline_nl": "Lehecka wint van Tsitsipas in beslissende set bij United Cup in Sydney",
@@ -174,6 +201,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2139295398057419252"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://x.com/cnbc/status/2139309603745665528"
     }
    ]
   },
@@ -3349,29 +3380,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138676796258398438"
-    }
-   ]
-  },
-  {
-   "id": "c25401",
-   "headline_nl": "Drie IDF-commandanten onderzocht om gebruik Palestijnen als menselijk schild",
-   "summary_nl": "Het Israëlische leger onderzoekt drie commandanten naar het mogelijk inzetten van Palestijnen als menselijk schild in Gaza. Het onderzoek richt zich op de vraag of de militaire regels zijn geschonden.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-31T13:44:34.436743+00:00",
-   "posted_at": "2026-12-31T08:15:05+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138549491410071852"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138631189787214155"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138677839951970313"
     }
    ]
   }
