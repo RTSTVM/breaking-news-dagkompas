@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-02T15:42:48.069488+00:00",
+ "generated": "2027-01-02T15:48:04.818253+00:00",
  "news": [
+  {
+   "id": "c26491",
+   "headline_nl": "Trump beschuldigt Iran van leugens over kernwapens en chemische en biologische wapens",
+   "summary_nl": "Trump zei dat Iran liegt over het afzien van kernwapens en beweerde dat Iran chemische en biologische wapens heeft ontwikkeld, inclusief een geplande aerosolaanval op de VS. Hij noemde de economische druk op Iran ongekend.",
+   "rubriek": "Buitenland",
+   "score": 7.15,
+   "verified_at": "2027-01-02T15:48:04.818253+00:00",
+   "posted_at": "2027-01-02T15:44:56+00:00",
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139387476573601898"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139387561785037199"
+    }
+   ]
+  },
   {
    "id": "c26477",
    "headline_nl": "Trump: nieuwe aanvallen op Iran zijn 'massaal en verwoestend'; Iran wilde hem doden",
@@ -25,6 +44,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2139379634911244589"
+    }
+   ]
+  },
+  {
+   "id": "c26465",
+   "headline_nl": "Hegseth: VS maakt een einde aan oorlog met Iran 'door die af te maken'",
+   "summary_nl": "Minister van Defensie Hegseth verwerpt 'domme oorlogen' en stelt dat de VS de oorlog met Iran beëindigen door overwinning. De uitspraak volgt op de hernieuwde Amerikaans-Israëlische luchtaanvallen op Iran.",
+   "rubriek": "Buitenland",
+   "score": 7.75,
+   "verified_at": "2027-01-02T15:48:04.818253+00:00",
+   "posted_at": "2027-01-02T15:02:43+00:00",
+   "sources": [
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2139377163778629754"
+    },
+    {
+     "name": "Kaitlan Collins",
+     "url": "https://x.com/kaitlancollins/status/2139376848760983719"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139387107395137670"
     }
    ]
   },
@@ -3394,48 +3436,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138745836825690550"
-    }
-   ]
-  },
-  {
-   "id": "c25507",
-   "headline_nl": "Menigten in Hongkong verzamelen zich bij terugkeer van het vuurwerk",
-   "summary_nl": "In Hongkong zijn veel mensen op de been voor de jaarwisseling, nu het vuurwerk weer terug is. Het verslag beschrijft een sfeer die volgens de bron 'geweldig' is.",
-   "rubriek": "Cultuur en leven",
-   "score": 4.65,
-   "verified_at": "2026-12-31T23:23:19.964067+00:00",
-   "posted_at": "2026-12-31T12:10:14+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138608669923434544"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138692482531561607"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138776761424810297"
-    }
-   ]
-  },
-  {
-   "id": "c25497",
-   "headline_nl": "Analisten: Trumps herhaalde uitspraken over Taiwan wekken zorgen over Amerikaanse defensie",
-   "summary_nl": "Volgens analisten leiden de herhaalde uitspraken van president Trump over Taiwan tot onrust over de Amerikaanse defensiepositie in de regio. Het gaat om zorgen over de geloofwaardigheid van het Amerikaanse beleid ten opzichte van China.",
-   "rubriek": "Buitenland",
-   "score": 4.15,
-   "verified_at": "2026-12-31T19:05:52.279845+00:00",
-   "posted_at": "2026-12-31T11:38:19+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138600637667725501"
-    },
-    {
-     "name": "Institute for the Study of War",
-     "url": "https://x.com/thestudyofwar/status/2138711801168855083"
     }
    ]
   }
