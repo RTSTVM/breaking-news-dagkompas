@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T11:32:18.962823+00:00",
+ "generated": "2027-01-02T11:37:30.939407+00:00",
  "articles": [
   {
    "id": "c26360",
@@ -498,6 +498,30 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-02T03:47:47.999651+00:00"
+  },
+  {
+   "id": "c26214",
+   "headline": "Vluchten op Dubai International hervatten, maar achterstand en omleidingen blijven",
+   "rubriek": "Buitenland",
+   "lead": "Op Dubai International stijgen en landen weer vluchten, nadat het luchthavenverkeer eerder stillag. De achterstand is groot en sommige toestellen wijken uit naar andere luchthavens.",
+   "body": "Het vliegverkeer op Dubai International is weer op gang gekomen. Eerder kwamen de operaties op de luchthaven tot stilstand. Nu landen en vertrekken er weer toestellen.\n\nDe achterstand is nog niet weg. Veel vliegtuigen wachten om te kunnen landen, en het wegwerken van die rij duurt nog even. Een aantal vluchten wordt omgeleid naar alternatieve luchthavens.",
+   "published_at": "2027-01-02T02:12:38+00:00",
+   "sources": [
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2139183052677173410"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c26214.jpg",
+    "credit": "Flightradar24",
+    "credit_url": "https://x.com/flightradar24/status/2139183052677173410",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-02T11:37:30.922887+00:00"
   },
   {
    "id": "c26204",
@@ -17488,34 +17512,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-26T02:51:56.208851+00:00"
-  },
-  {
-   "id": "c22732",
-   "headline": "Verenigd Koninkrijk verbiedt sponsordeals met gokbedrijven zonder Britse licentie",
-   "rubriek": "Economie",
-   "lead": "Gokbedrijven zonder Britse vergunning mogen in het Verenigd Koninkrijk vanaf augustus 2027 geen sponsordeals meer sluiten met sportteams. De Britse regering wil klanten beschermen tegen ongereguleerde aanbieders.",
-   "body": "Het verbod gaat in augustus 2027 in. Dan begint voor de meeste sportteams het nieuwe seizoen, onder meer voor de voetbalclubs in de Premier League. Het geldt voor alle sportteams. Voor langlopende contracten komen geen uitzonderingen: het maakt niet uit wanneer een team de afspraken met een sponsor heeft gemaakt.\n\nDe Britse overheid pakt al langer gokbedrijven aan die buiten het land zijn gevestigd. Die bedrijven mogen in het Verenigd Koninkrijk niet actief zijn. Toch kunnen ze hun naamsbekendheid vergroten door gebruik te maken van Britse atleten en sportteams.\n\nEerder was al besloten dat Premier League-clubs geen gokbedrijven meer op de voorkant van hun shirts mogen laten zien. Daardoor moesten ongeveer tien teams op zoek naar een nieuwe sponsor. Een aantal van hen heeft die nog altijd niet gevonden.\n\nHet nieuwe verbod treft naar verwachting nog meer teams. Crystal Palace en Sunderland hebben bijvoorbeeld gokbedrijven op de mouwen van hun shirts staan.\n\nCultuurminister Lisa Nandy legt uit waarom de regering ingrijpt. \"Miljoenen Britten houden ervan om op sportwedstrijden in te zetten. Maar deze bedrijven zonder vergunning houden zich niet aan de regels. Ze dragen geen verantwoordelijkheid en garanderen niet dat je wordt uitbetaald.\"",
-   "published_at": "2026-12-26T00:12:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2136615993958928534"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136757249271795874"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22732.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/economie/6421027/britten-zetten-volgende-stap-in-strijd-tegen-gokbedrijven.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-26T09:45:18.204006+00:00"
   }
  ]
 }

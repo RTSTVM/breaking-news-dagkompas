@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T11:31:58.315596+00:00",
+ "generated": "2027-01-02T11:37:11.999048+00:00",
  "news": [
   {
    "id": "c26360",
@@ -17,6 +17,10 @@
     {
      "name": "Fabrizio Romano",
      "url": "https://x.com/fabrizioromano/status/2139321797502009535"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139324225613672806"
     }
    ]
   },
@@ -239,6 +243,10 @@
     {
      "name": "POLITICO Europe",
      "url": "https://x.com/politicoeurope/status/2139294351452750129"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2139324599875584236"
     }
    ]
   },
@@ -389,6 +397,25 @@
     {
      "name": "ATP Tour",
      "url": "https://x.com/atptour/status/2139204297959321895"
+    }
+   ]
+  },
+  {
+   "id": "c26214",
+   "headline_nl": "Vluchten op Dubai International hervatten, maar achterstand en omleidingen blijven",
+   "summary_nl": "Flightradar24 meldt dat er weer vluchten opstijgen en landen op Dubai International, na een eerdere stilstand van het luchthavenverkeer. Het inhaalwerk duurt nog even en sommige toestellen worden naar alternatieve luchthavens omgeleid.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2027-01-02T11:37:11.999048+00:00",
+   "posted_at": "2027-01-02T02:12:38+00:00",
+   "sources": [
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2139183052677173410"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/nationafrica/status/2139323821081628845"
     }
    ]
   },
@@ -3353,29 +3380,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138676796258398438"
-    }
-   ]
-  },
-  {
-   "id": "c25401",
-   "headline_nl": "Drie IDF-commandanten onderzocht om gebruik Palestijnen als menselijk schild",
-   "summary_nl": "Het Israëlische leger onderzoekt drie commandanten naar het mogelijk inzetten van Palestijnen als menselijk schild in Gaza. Het onderzoek richt zich op de vraag of de militaire regels zijn geschonden.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-31T13:44:34.436743+00:00",
-   "posted_at": "2026-12-31T08:15:05+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138549491410071852"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138631189787214155"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138677839951970313"
     }
    ]
   }
