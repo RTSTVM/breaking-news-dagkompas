@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:19:01.837068+00:00",
+ "generated": "2027-01-02T12:24:12.129635+00:00",
  "news": [
   {
    "id": "c26383",
@@ -101,6 +101,10 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2139321916871541072"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139335943614050519"
     }
    ]
   },
@@ -3227,29 +3231,6 @@
    ]
   },
   {
-   "id": "c25490",
-   "headline_nl": "Zuid-Californië: evacuaties, gesloten snelwegen en Disneyland sluit vroeg door El Niño-storms",
-   "summary_nl": "Door aanhoudende zware El Niño-storms en overstromingen in Zuid-Californië zijn er evacuaties en zijn snelwegen gesloten. Disneyland sluit uitzonderlijk vroeg de deuren om de veiligheid van medewerkers en bezoekers te waarborgen.",
-   "rubriek": "Buitenland",
-   "score": 5.25,
-   "verified_at": "2026-12-31T12:21:36.899160+00:00",
-   "posted_at": "2026-12-31T11:19:59+00:00",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://x.com/cnbc/status/2138596021101879407"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138609892604682740"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2138752284213592377"
-    }
-   ]
-  },
-  {
    "id": "c25471",
    "headline_nl": "Ukraine en Rusland wisselen 350 krijgsgevangenen uit in tweede fase jaarwisselingsruil",
    "summary_nl": "Oekraïne heeft 350 krijgsgevangenen teruggekregen uit Russische gevangenschap, meldt The Kyiv Independent. Het Russische defensieministerie bevestigt dat er evenveel mensen naar Rusland zijn teruggekeerd.",
@@ -3372,6 +3353,25 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2138709088393433371"
+    }
+   ]
+  },
+  {
+   "id": "c25421",
+   "headline_nl": "EU-voorzitterschap gaat op 1 januari van Ierland naar Litouwen",
+   "summary_nl": "Het Raadsvoorzitterschap van de EU wordt op 1 januari overgedragen van Ierland aan Litouwen. Ierland bedankt voor zijn leiderschap in de afgelopen zes maanden.",
+   "rubriek": "Buitenland",
+   "score": 3.55,
+   "verified_at": "2026-12-31T14:00:01.272514+00:00",
+   "posted_at": "2026-12-31T09:00:04+00:00",
+   "sources": [
+    {
+     "name": "EU Council",
+     "url": "https://x.com/eucouncil/status/2138560812520206604"
+    },
+    {
+     "name": "António Costa",
+     "url": "https://x.com/eucopresident/status/2138635078678806710"
     }
    ]
   }
