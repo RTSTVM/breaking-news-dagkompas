@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-02T11:58:14.364522+00:00",
+ "generated": "2027-01-02T12:03:27.245499+00:00",
  "news": [
+  {
+   "id": "c26383",
+   "headline_nl": "Live: NK shorttrack zonder Xandra Velzeboer, Van 't Wout favoriet bij mannen",
+   "summary_nl": "Het Nederlands kampioenschap shorttrack is aan de gang. Xandra Velzeboer ontbreekt wegens ziekte, terwijl Jens van 't Wout bij de mannen als topfavoriet geldt.",
+   "rubriek": "Sport",
+   "score": 4.85,
+   "verified_at": "2027-01-02T12:03:27.245499+00:00",
+   "posted_at": "2027-01-02T11:56:11+00:00",
+   "sources": [
+    {
+     "name": "Telesport",
+     "url": "https://x.com/telesport/status/2139329906836209738"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139330977147036149"
+    }
+   ]
+  },
   {
    "id": "c26372",
    "headline_nl": "Grote luchtvaartmaatschappijen schrappen vluchten naar en door het Midden-Oosten",
@@ -44,6 +63,25 @@
    ]
   },
   {
+   "id": "c26359",
+   "headline_nl": "Dalot en Martinez keren terug bij Manchester United; Shaw en Santos ontbreken",
+   "summary_nl": "Manchester United heeft Dalot en Martinez weer beschikbaar voor de wedstrijd, meldt Simon Stone. Luke Shaw is niet fit en Andrey Santos is geschorst.",
+   "rubriek": "Sport",
+   "score": 4.8,
+   "verified_at": "2027-01-02T12:03:27.245499+00:00",
+   "posted_at": "2027-01-02T11:16:03+00:00",
+   "sources": [
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2139319805962244329"
+    },
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2139330893223207061"
+    }
+   ]
+  },
+  {
    "id": "c26356",
    "headline_nl": "Israël voert grootschalige aanval uit op Iraanse verrijkingsfabriek Natanz",
    "summary_nl": "Het Israëlische leger meldt een grootschalige aanval op Natanz, Iran's grootste uraniumverrijkingsfabriek. De aanval maakt deel uit van de hernieuwde militaire campagne van de VS en Israël tegen Iran.",
@@ -63,6 +101,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2139321916871541072"
+    }
+   ]
+  },
+  {
+   "id": "c26353",
+   "headline_nl": "FC Utrecht haalt Rafik El Arguioui terug van SC Cambuur",
+   "summary_nl": "FC Utrecht haalt middenvelder Rafik El Arguioui (21) terug naar Stadion Galgenwaard. Voor SC Cambuur is het een tegenvaller, omdat de speler na een sterke eerste seizoenshelft vertrekt.",
+   "rubriek": "Sport",
+   "score": 3.6,
+   "verified_at": "2027-01-02T12:03:27.245499+00:00",
+   "posted_at": "2027-01-02T11:00:24+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2139315869729861649"
+    },
+    {
+     "name": "AD Sportwereld",
+     "url": "https://x.com/adsportwereld/status/2139331210635874409"
     }
    ]
   },
@@ -3319,67 +3376,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138706378172801450"
-    }
-   ]
-  },
-  {
-   "id": "c25440",
-   "headline_nl": "Spaarplatform NIBC blijft donderdag dicht vanwege cyberdreiging",
-   "summary_nl": "Spaarplatform NIBC blijft donderdag gesloten vanwege een cyberdreiging. Het bedrijf heeft nog niet laten weten wanneer de dienstverlening weer volledig beschikbaar is.",
-   "rubriek": "Economie",
-   "score": 6.45,
-   "verified_at": "2026-12-31T20:49:19.715884+00:00",
-   "posted_at": "2026-12-31T09:35:29+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138569723914625341"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138730695249817948"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2138737421869302011"
-    }
-   ]
-  },
-  {
-   "id": "c25433",
-   "headline_nl": "India weigert certificering voor Robert Eggers' film 'Werwulf'",
-   "summary_nl": "De Indiase filmkeuringsinstantie heeft de film 'Werwulf' van regisseur Robert Eggers geen certificering verleend. De reden van de weigering is in het bericht niet uitgebreid toegelicht.",
-   "rubriek": "Cultuur en leven",
-   "score": 2.6,
-   "verified_at": "2026-12-31T18:50:25.884628+00:00",
-   "posted_at": "2026-12-31T09:29:38+00:00",
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://x.com/deadline/status/2138568251982712929"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://x.com/thewrap/status/2138709088393433371"
-    }
-   ]
-  },
-  {
-   "id": "c25421",
-   "headline_nl": "EU-voorzitterschap gaat op 1 januari van Ierland naar Litouwen",
-   "summary_nl": "Het Raadsvoorzitterschap van de EU wordt op 1 januari overgedragen van Ierland aan Litouwen. Ierland bedankt voor zijn leiderschap in de afgelopen zes maanden.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-31T14:00:01.272514+00:00",
-   "posted_at": "2026-12-31T09:00:04+00:00",
-   "sources": [
-    {
-     "name": "EU Council",
-     "url": "https://x.com/eucouncil/status/2138560812520206604"
-    },
-    {
-     "name": "António Costa",
-     "url": "https://x.com/eucopresident/status/2138635078678806710"
     }
    ]
   }
