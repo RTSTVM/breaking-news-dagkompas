@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T07:23:37.828875+00:00",
+ "generated": "2027-01-02T07:28:44.469851+00:00",
  "news": [
   {
    "id": "c26229",
@@ -256,6 +256,10 @@
     {
      "name": "Telesport",
      "url": "https://x.com/telesport/status/2139260083687026844"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139261118149259687"
     }
    ]
   },
@@ -3284,33 +3288,6 @@
    ]
   },
   {
-   "id": "c25375",
-   "headline_nl": "ASN Bank legt openen van nieuwe rekeningen stil en haalt diensten offline door cyberdreiging",
-   "summary_nl": "ASN Bank heeft het openen van nieuwe rekeningen tijdelijk stilgelegd vanwege cyberaanvallen. Eerder haalde de bank al diensten offline vanwege de cyberdreiging.",
-   "rubriek": "Tech",
-   "score": 7.05,
-   "verified_at": "2026-12-31T07:26:09.559106+00:00",
-   "posted_at": "2026-12-31T07:15:09+00:00",
-   "sources": [
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2138534407472316469"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138536045767442623"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138545106625986577"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138672611009728587"
-    }
-   ]
-  },
-  {
    "id": "c25380",
    "headline_nl": "Van Barneveld uitgeschakeld op WK darts",
    "summary_nl": "Raymond van Barneveld is uitgeschakeld op het WK darts. Hij zegt de hele nacht wakker te hebben gelegen na zijn vroege exit.",
@@ -3364,6 +3341,33 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2138607639714308165"
+    }
+   ]
+  },
+  {
+   "id": "c25365",
+   "headline_nl": "Dodental lawines in Indiaas Kashmir stijgt naar 72; minstens tien mensen vermist",
+   "summary_nl": "Het dodental door de lawines die Kashmiri bergdorpen hebben bedolven, is opgelopen tot 72. Reddingswerkers proberen ondanks extreem weer overlevenden te bereiken, en minstens tien mensen worden nog vermist.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-31T10:17:04.875774+00:00",
+   "posted_at": "2026-12-31T06:39:04+00:00",
+   "sources": [
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2138558686289100991"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2138578662035259500"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138585166067253443"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138591473863925926"
     }
    ]
   }
