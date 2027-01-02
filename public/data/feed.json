@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-02T10:50:06.053641+00:00",
+ "generated": "2027-01-02T10:55:20.404950+00:00",
  "news": [
+  {
+   "id": "c26347",
+   "headline_nl": "Coco Gauff wint met 6-1, 6-1 van Putintseva; VS leidt 1-0 tegen Kazachstan",
+   "summary_nl": "Coco Gauff is met 6-1, 6-1 gewonnen van Yulia Putintseva in het United Cup-duel in Perth. Hiermee staat de VS met 1-0 voor op Kazachstan.",
+   "rubriek": "Sport",
+   "score": 4.0,
+   "verified_at": "2027-01-02T10:55:20.404950+00:00",
+   "posted_at": "2027-01-02T10:48:05+00:00",
+   "sources": [
+    {
+     "name": "Tennis TV",
+     "url": "https://x.com/tennistv/status/2139313404430954633"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2139312771649192440"
+    }
+   ]
+  },
   {
    "id": "c26332",
    "headline_nl": "EU-voorzitter Costa roept partijen in Midden-Oosten op tot terughoudendheid",
@@ -3353,29 +3372,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138676796258398438"
-    }
-   ]
-  },
-  {
-   "id": "c25401",
-   "headline_nl": "Drie IDF-commandanten onderzocht om gebruik Palestijnen als menselijk schild",
-   "summary_nl": "Het Israëlische leger onderzoekt drie commandanten naar het mogelijk inzetten van Palestijnen als menselijk schild in Gaza. Het onderzoek richt zich op de vraag of de militaire regels zijn geschonden.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-31T13:44:34.436743+00:00",
-   "posted_at": "2026-12-31T08:15:05+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138549491410071852"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138631189787214155"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138677839951970313"
     }
    ]
   }

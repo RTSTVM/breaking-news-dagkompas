@@ -1,6 +1,34 @@
 {
- "generated": "2027-01-02T10:51:23.669640+00:00",
+ "generated": "2027-01-02T10:56:34.001289+00:00",
  "articles": [
+  {
+   "id": "c26347",
+   "headline": "Coco Gauff wint met 6-1, 6-1 van Putintseva; VS leidt 1-0 tegen Kazachstan",
+   "rubriek": "Sport",
+   "lead": "Coco Gauff is sterk aan haar tennisjaar begonnen. Ze versloeg Yulia Putintseva in Perth met 6-1, 6-1 en bezorgde de Verenigde Staten een 1-0 voorsprong op Kazachstan in de United Cup.",
+   "body": "Gauff opende de ploegenwedstrijd tegen Kazachstan en liet haar tegenstandster weinig ruimte. Beide sets eindigden in 6-1. Voor Gauff was het de eerste wedstrijd van haar seizoen 2027.\n\nDe partij werd gespeeld in Perth, waar de United Cup wordt gehouden. Door de zege staat de VS met 1-0 voor in het duel met Kazachstan.",
+   "published_at": "2027-01-02T10:48:05+00:00",
+   "sources": [
+    {
+     "name": "Tennis TV",
+     "url": "https://x.com/tennistv/status/2139313404430954633"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2139312771649192440"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c26347.jpg",
+    "credit": "Tennis TV",
+    "credit_url": "https://x.com/tennistv/status/2139313404430954633",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-02T10:56:33.987441+00:00"
+  },
   {
    "id": "c26332",
    "headline": "EU-voorzitter Costa roept partijen in Midden-Oosten op tot terughoudendheid",
@@ -33,7 +61,11 @@
     "pexels_id": null,
     "origin": "bron"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-02/item_6_105228.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-02/item_6_105228.jpg",
+    "duration_s": 33
+   },
    "version": 2,
    "written_at": "2027-01-02T10:46:19.150830+00:00"
   },
@@ -17480,34 +17512,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-26T07:58:00.931862+00:00"
-  },
-  {
-   "id": "c22716",
-   "headline": "Gijzeling gaande in tbs-kliniek Pompestichting in Nijmegen",
-   "rubriek": "Binnenland",
-   "lead": "In de tbs-kliniek van de Pompestichting in Nijmegen is een gijzeling aan de gang. De politie is met een grote inzet aanwezig.",
-   "body": "De politie is met meerdere eenheden bij de kliniek en kan op dit moment geen verdere informatie delen. Het gaat om de Pompekliniek, een zwaarbeveiligde tbs-instelling van de Pompestichting.\n\nVolgens de Gelderlander zijn er inmiddels onderhandelaars het pand binnengegaan.\n\nEerder waren er al incidenten bij de kliniek. In juni 2022 ontsnapten twee tbs'ers. Volgens de Inspectie Justitie en Veiligheid was het toezicht onvoldoende en was de beveiliging van het terrein niet op orde. De Pompestichting kwam daarna met een verbeterplan.\n\nIn maart 2024 wist de politie een ontsnapping van een tbs'er uit de instelling ternauwernood te voorkomen.",
-   "published_at": "2026-12-25T22:30:38+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2136590471061176705"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136593030345785742"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22716.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/binnenland/6421013/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-25T22:48:05.231683+00:00"
   }
  ]
 }
