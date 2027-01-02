@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T08:46:09.872150+00:00",
+ "generated": "2027-01-02T08:51:19.930081+00:00",
  "news": [
   {
    "id": "c26264",
@@ -44,6 +44,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2139276380118364641"
+    }
+   ]
+  },
+  {
+   "id": "c26240",
+   "headline_nl": "Democraten in VS roepen op tot afzetting van Trump om oorlog met Iran",
+   "summary_nl": "Democratische politici noemen de oorlog met Iran illegaal en eisen de afzetting van president Trump. Het is nog onduidelijk of die oproep breed wordt gedragen in het Congres.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2027-01-02T08:51:19.930081+00:00",
+   "posted_at": "2027-01-02T04:08:58+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139212329174638761"
+    },
+    {
+     "name": "RD.nl (Reformatorisch Dagblad)",
+     "url": "https://x.com/refdag/status/2139281728829366284"
     }
    ]
   },
@@ -330,8 +349,8 @@
   },
   {
    "id": "c26185",
-   "headline_nl": "Iran slaat terug op Israël en op VS-posities in Koeweit, Qatar, VAE en Saudi-Arabië",
-   "summary_nl": "Iran reageert op de hernieuwde VS-Israëlische aanvallen met aanvallen op Israëlische doelen en op Amerikaanse posities en andere locaties in Koeweit, Qatar, de Verenigde Arabische Emiraten en Saudi-Arabië. Dat meldt het Iraanse staatsnieuwsagentschap IRNA.",
+   "headline_nl": "Iran slaat terug op Israël en VS-posities; Amerikaanse ambassades in Saudi-Arabië en Irak doelwit",
+   "summary_nl": "Iran heeft opnieuw aanvallen uitgevoerd op Israël en op Amerikaanse posities in de Golfregio. Ook de Amerikaanse ambassades in Saudi-Arabië en Irak zijn doelwit van vergeldingsaanvallen.",
    "rubriek": "Buitenland",
    "score": 8.0,
    "verified_at": "2027-01-01T23:25:05.184031+00:00",
@@ -3349,25 +3368,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138647579126571029"
-    }
-   ]
-  },
-  {
-   "id": "c25366",
-   "headline_nl": "Manchester United herpakt zich na dieptepunt: spelers 'vertrouwen elkaar'",
-   "summary_nl": "Manchester United komt na een historisch dieptepunt weer overeind, zo melden spelers en de club. Het team zegt elkaar te vertrouwen.",
-   "rubriek": "Sport",
-   "score": 4.2,
-   "verified_at": "2026-12-31T12:11:02.777749+00:00",
-   "posted_at": "2026-12-31T06:43:16+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138526384397946924"
-    },
-    {
-     "name": "Simon Stone",
-     "url": "https://x.com/sistoney67/status/2138607639714308165"
     }
    ]
   }
