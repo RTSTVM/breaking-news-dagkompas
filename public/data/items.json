@@ -132,6 +132,34 @@
      "posted_at": "2027-01-02T03:29:37+00:00"
     }
    ]
+  },
+  {
+   "position": 5,
+   "presenter": "Chris",
+   "cluster_id": "c26199",
+   "headline_nl": "VS gebruikten MOAB-bunkerbom bij openingsaanval op Iran",
+   "summary_nl": "Bij de openingsaanval op Iran heeft de Amerikaanse luchtmacht volgens een hoge militaire bron de GBU-43 (MOAB) ingezet, een bom die voor het eerst in tien jaar werd gebruikt. De vorige keer was in 2017 in Afghanistan, tegen een ondergronds IS-complex.",
+   "rubriek": "Buitenland",
+   "score": 8.0,
+   "chosen_at": "2027-01-02T04:13:51.551609+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139167377858154541",
+     "posted_at": "2027-01-02T01:10:21+00:00"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139167207678521514",
+     "posted_at": "2027-01-02T01:09:40+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2139211608781897830",
+     "posted_at": "2027-01-02T04:06:06+00:00"
+    }
+   ]
   }
  ]
 }

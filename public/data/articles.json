@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T04:13:10.810868+00:00",
+ "generated": "2027-01-02T04:18:35.101973+00:00",
  "articles": [
   {
    "id": "c26229",
@@ -170,6 +170,38 @@
    "written_at": "2027-01-02T03:01:46.954213+00:00"
   },
   {
+   "id": "c26199",
+   "headline": "VS gebruikten MOAB-bunkerbom bij openingsaanval op Iran",
+   "rubriek": "Buitenland",
+   "lead": "Het Amerikaanse leger heeft bij de openingsaanval op Iran de GBU-43/B MOAB ingezet, de 'moeder aller bommen'. Volgens een hoge militaire bron is de bom voor het eerst in tien jaar gebruikt.",
+   "body": "De Amerikaanse luchtmacht gebruikte de Massive Ordnance Air Blast-bom tijdens de eerste uren van de hernieuwde aanvallen op Iran. Dat zegt een hoge functionaris van het Amerikaanse leger. De bom staat bekend als de 'moeder aller bommen' en geldt naar verluid als de zwaarste niet-nucleaire bom in het Amerikaanse arsenaal.\n\nHet doelwit was een Iraans eiland in de Straat van Hormuz. Volgens het Amerikaanse Centrale Commando (Centcom) gebruikte de Iraanse Revolutionaire Garde dat eiland om buurlanden en de commerciële scheepvaart in de Straat van Hormuz te bedreigen. Centcom deelde op X een video van de aanval.\n\nDe bom weegt bijna tienduizend kilo en is gemaakt om grote schade aan te richten. Hij werd in 2003 ontwikkeld, tijdens de Tweede Golfoorlog in Irak.\n\nVoor zover bekend is de MOAB maar één keer eerder ingezet. Dat gebeurde in 2017 in Afghanistan, tegen een ondergronds complex van IS. Sindsdien werd de bom niet meer gebruikt in een conflict.",
+   "published_at": "2027-01-02T01:09:40+00:00",
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139167377858154541"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139167207678521514"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2139211608781897830"
+    }
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/19237305/pexels-photo-19237305.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "credit": "Alejandro Henriquez",
+    "credit_url": "https://www.pexels.com/@alejandro-henriquez-558322658",
+    "pexels_id": 19237305,
+    "origin": "pexels"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-02T04:18:21.434925+00:00"
+  },
+  {
    "id": "c26197",
    "headline": "Amerikaanse Democraten willen oorlog met Iran wettelijk aan banden leggen",
    "rubriek": "Buitenland",
@@ -232,6 +264,42 @@
    },
    "version": 2,
    "written_at": "2027-01-02T02:31:09.512786+00:00"
+  },
+  {
+   "id": "c26194",
+   "headline": "Iran, Irak en Israël sluiten luchtruim; vliegverkeer Midden-Oosten zeer uitgedund",
+   "rubriek": "Buitenland",
+   "lead": "Het luchtruim boven Iran, Irak en Israël is vrijwel leeg. De drie landen hebben hun luchtruim gesloten na Amerikaanse en Israëlische aanvallen op Iran en de Iraanse vergelding.",
+   "body": "Vliegtuigen mijden het gebied. Honderden toestellen vliegen door smalle corridors ten noorden en ten zuiden van de regio. Boven Israël, Irak en Iran is het op de radar nagenoeg stil.\n\nDe gevolgen zijn ook bij Tel Aviv zichtbaar. Vluchten wijken uit, omdat Israël zijn luchtruim sluit na de aanvallen op Iran en de Iraanse reactie daarop.\n\nVolgens de laatste overzichten gelden deze beperkingen. Iran houdt zijn luchtruim dicht tot 2 januari 08.30 uur UTC. Irak volgt tot 2 januari 22.57 uur UTC. Israël laat alleen verkeer toe met voorafgaande toestemming, tot 2 januari 23.59 uur UTC.\n\nDe sluitingen kunnen worden verlengd, gezien de snel veranderende situatie. Een vergelijking met een week eerder, op hetzelfde tijdstip, laat een groot verschil in het vliegverkeer boven het Midden-Oosten zien.",
+   "published_at": "2027-01-02T00:45:39+00:00",
+   "sources": [
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/airnavradar/status/2139161775543074822"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/airnavradar/status/2139161335422189998"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/airnavradar/status/2139161163426394557"
+    },
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2139212183154405386"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c26194.jpg",
+    "credit": "AirNav Radar",
+    "credit_url": "https://x.com/airnavradar/status/2139161775543074822",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-02T04:18:35.088088+00:00"
   },
   {
    "id": "c26185",
@@ -17452,62 +17520,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-25T12:40:44.884857+00:00"
-  },
-  {
-   "id": "c22551",
-   "headline": "Koningin Camilla mist kerstdienst in Sandringham vanwege griep",
-   "rubriek": "Cultuur en leven",
-   "lead": "Koningin Camilla mist vrijdag de traditionele kerstdienst van de Britse koninklijke familie in Sandringham. Ze herstelt van griep, zo meldt Buckingham Palace.",
-   "body": "De koningin zou de dienst op eerste kerstdag niet bijwonen. Volgens het paleis knapt ze op van een \"seizoensgebonden griepvirus\".\n\nDe kerstdienst in Sandringham is een vast onderdeel van de kerst van de koninklijke familie. Het paleis maakte de afwezigheid van Camilla bekend in een verklaring.",
-   "published_at": "2026-12-25T11:39:26+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2136426590317777335"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136426751546851555"
-    }
-   ],
-   "image": {
-    "url": "https://images.pexels.com/photos/6234109/pexels-photo-6234109.jpeg?auto=compress&cs=tinysrgb&w=1280",
-    "credit": "Anastasia  Shuraeva",
-    "credit_url": "https://www.pexels.com/@anastasia-shuraeva",
-    "pexels_id": 6234109,
-    "origin": "pexels"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-25T11:49:32.256531+00:00"
-  },
-  {
-   "id": "c22546",
-   "headline": "Paus Leo XIV: mensheid kan wonden die zij zelf veroorzaakte niet zelf helen",
-   "rubriek": "Buitenland",
-   "lead": "Tijdens de kerstnachtmis in de Sint-Pietersbasiliek zei paus Leo XIV dat de mensheid telkens machteloos staat tegenover de wonden van fouten, onrecht en bedrog die zij zelf veroorzaakte.",
-   "body": "De paus stelde dat de mensheid zich in de geschiedenis herhaaldelijk \"machteloos om de wonden te helen van fouten, onrecht en bedrog die zij zelf heeft veroorzaakt\" heeft bevonden. In zijn preek riep hij gelovigen op de betekenis van de geboorte van Christus opnieuw te ontdekken. Ze moeten zich volgens hem inzetten voor de mensheid, \"vooral waar die gewond en vernederd is\".\n\nLeo XIV haalde het boek Jesaja aan. Hij schetste de tijd waarin de profetie over de geboorte van een kind dat vrede en gerechtigheid brengt werd uitgesproken. Toen bedreigde de uitbreiding van Assyrië de veiligheid van Jeruzalem en omliggende gebieden. Dat zorgde voor onzekerheid en angst bij de bevolking en haar leiders. Die situatie klinkt volgens de paus door in de problemen van nu.\n\n\"Deze heilige nacht herinnert ons eraan dat we niet langer alleen zijn, dat de Heer met ons is en dat we met zijn hulp de knopen van ons heden kunnen gaan ontwarren\", zei hij. Ook verwees hij naar Paulus VI en het beginsel van universele broederschap. Daarbij benadrukte hij het belang van rechtvaardigheid, matiging en solidariteit. Hij sloot af met de woorden: \"Moge deze vrede van Kerstmis vandaag groeien en zich over de hele wereld verspreiden.\"\n\nOp eerste kerstdag sprak de paus ook de kerstzegen uit. Hij pleitte daarin voor een \"ontwaken van ons geweten\", gezien het tempo van de technologische vooruitgang en de opkomst van kunstmatige intelligentie. \"Laten we wakker worden, laten we opstaan en ons opnieuw bewust worden van wat het betekent om mens te zijn en met menselijkheid te handelen\", zei hij. Naar schatting 25.000 mensen stonden op het Sint-Pietersplein.\n\nLeo veroordeelde de \"duisternis\" van de oorlogen in de wereld en wees op het lijden van burgers in Soedan, Oekraïne en Gaza. In Gaza komt volgens hem te weinig hulp binnen. In verschillende conflicten wereldwijd vinden volgens de paus ernstige schendingen van het internationaal humanitair recht plaats. Details noemde hij niet.",
-   "published_at": "2026-12-25T11:25:22+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2136423051256295915"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136442112572817605"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22546.jpg",
-    "credit": "Euronews",
-    "credit_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-urges-service-to-a-wounded-and-humiliated-humanity-at-christmas-night-mass",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-25T12:51:04.720437+00:00"
   }
  ]
 }

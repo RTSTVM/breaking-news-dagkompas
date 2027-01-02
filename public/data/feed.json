@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T04:08:39.101445+00:00",
+ "generated": "2027-01-02T04:13:51.551609+00:00",
  "news": [
   {
    "id": "c26229",
@@ -125,6 +125,29 @@
    ]
   },
   {
+   "id": "c26199",
+   "headline_nl": "VS gebruikten MOAB-bunkerbom bij openingsaanval op Iran",
+   "summary_nl": "Bij de openingsaanval op Iran heeft de Amerikaanse luchtmacht volgens een hoge militaire bron de GBU-43 (MOAB) ingezet, een bom die voor het eerst in tien jaar werd gebruikt. De vorige keer was in 2017 in Afghanistan, tegen een ondergronds IS-complex.",
+   "rubriek": "Buitenland",
+   "score": 8.0,
+   "verified_at": "2027-01-02T04:13:51.551609+00:00",
+   "posted_at": "2027-01-02T01:09:40+00:00",
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139167377858154541"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139167207678521514"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2139211608781897830"
+    }
+   ]
+  },
+  {
    "id": "c26197",
    "headline_nl": "Amerikaanse Democraten willen oorlog met Iran wettelijk aan banden leggen",
    "summary_nl": "Na nieuwe Amerikaanse aanvallen op Iran beloven Democraten het vermogen van het Witte Huis om eenzijdig oorlog te voeren te beperken zodra ze zondag het Congres overnemen. Ze willen daarvoor een nieuwe wet.",
@@ -175,6 +198,33 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2139200281296425373"
+    }
+   ]
+  },
+  {
+   "id": "c26194",
+   "headline_nl": "Iran, Irak en Israël sluiten luchtruim; vliegverkeer Midden-Oosten zeer uitgedund",
+   "summary_nl": "Flightradar24 meldt luchtruimsluitingen voor Iran, Irak en Israël, die tot 2 januari duren. Verlenging van de sluitingen wordt niet uitgesloten gezien de snel veranderende situatie.",
+   "rubriek": "Buitenland",
+   "score": 7.45,
+   "verified_at": "2027-01-02T04:13:51.551609+00:00",
+   "posted_at": "2027-01-02T00:45:39+00:00",
+   "sources": [
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/airnavradar/status/2139161775543074822"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/airnavradar/status/2139161335422189998"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/airnavradar/status/2139161163426394557"
+    },
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2139212183154405386"
     }
    ]
   },
@@ -3314,52 +3364,6 @@
     {
      "name": "De Telegraaf",
      "url": "https://x.com/telegraaf/status/2138563794322280555"
-    }
-   ]
-  },
-  {
-   "id": "c25334",
-   "headline_nl": "Persoon overleden bij steekpartij in Vollenhove; twee verdachten aangehouden",
-   "summary_nl": "Bij een steekpartij in Vollenhove is een persoon overleden. De politie heeft twee verdachten aangehouden.",
-   "rubriek": "Binnenland",
-   "score": 4.2,
-   "verified_at": "2026-12-31T06:44:58.863650+00:00",
-   "posted_at": "2026-12-31T05:22:38+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138506092149616649"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138525087892471812"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138644352683352372"
-    }
-   ]
-  },
-  {
-   "id": "c25333",
-   "headline_nl": "Harde wind tijdens jaarwisseling; her en der vuurwerkshows verplaatst",
-   "summary_nl": "Stevige wind bepaalt de jaarwisseling, en op diverse plaatsen zijn vuurwerkshows verplaatst. Eerder werd al harde wind, regen en mogelijk hagel verwacht.",
-   "rubriek": "Binnenland",
-   "score": 5.65,
-   "verified_at": "2026-12-31T17:27:16.214361+00:00",
-   "posted_at": "2026-12-31T05:14:41+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138504091231781011"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138555056387440754"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2138686153553223694"
     }
    ]
   }
