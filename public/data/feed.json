@@ -1,6 +1,33 @@
 {
- "generated": "2027-01-02T12:39:56.319099+00:00",
+ "generated": "2027-01-02T12:45:06.184726+00:00",
  "news": [
+  {
+   "id": "c26408",
+   "headline_nl": "Brighton leidt 1-0 tegen Manchester United; De Cuyper maakt doelpunt",
+   "summary_nl": "Maxim De Cuyper heeft Brighton op voorsprong gezet tegen Manchester United, met doelman Senne Lammens gepasseerd. De wedstrijd is nog gaande.",
+   "rubriek": "Sport",
+   "score": 5.4,
+   "verified_at": "2027-01-02T12:45:06.184726+00:00",
+   "posted_at": "2027-01-02T12:38:32+00:00",
+   "sources": [
+    {
+     "name": "Voetbal International",
+     "url": "https://x.com/vi_nl/status/2139341188725723206"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2139341186938593650"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2139340982521098680"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2139340886764839259"
+    }
+   ]
+  },
   {
    "id": "c26383",
    "headline_nl": "Live: NK shorttrack zonder Xandra Velzeboer, Van 't Wout favoriet bij mannen",
@@ -3353,29 +3380,6 @@
     {
      "name": "Euronews",
      "url": "https://x.com/euronews/status/2138676796258398438"
-    }
-   ]
-  },
-  {
-   "id": "c25401",
-   "headline_nl": "Drie IDF-commandanten onderzocht om gebruik Palestijnen als menselijk schild",
-   "summary_nl": "Het Israëlische leger onderzoekt drie commandanten naar het mogelijk inzetten van Palestijnen als menselijk schild in Gaza. Het onderzoek richt zich op de vraag of de militaire regels zijn geschonden.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-31T13:44:34.436743+00:00",
-   "posted_at": "2026-12-31T08:15:05+00:00",
-   "sources": [
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138549491410071852"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138631189787214155"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138677839951970313"
     }
    ]
   }
