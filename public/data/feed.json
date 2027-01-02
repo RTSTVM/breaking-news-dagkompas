@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-02T11:37:11.999048+00:00",
+ "generated": "2027-01-02T11:47:38.493626+00:00",
  "news": [
+  {
+   "id": "c26372",
+   "headline_nl": "Grote luchtvaartmaatschappijen schrappen vluchten naar en door het Midden-Oosten",
+   "summary_nl": "Meerdere grote Europese luchtvaartmaatschappijen hebben vluchten door het Midden-Oosten opgeschort, en Qatar Airways heeft vluchten naar onder meer Londen en Parijs geschrapt en vluchten naar Irak, Koeweit, Bahrein, Amman en Beiroet opgeschort. Brussel waarschuwt voor ernstige gevolgen voor de energiezekerheid en de Europese industrie.",
+   "rubriek": "Buitenland",
+   "score": 7.4,
+   "verified_at": "2027-01-02T11:47:38.493626+00:00",
+   "posted_at": "2027-01-02T11:42:03+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://x.com/euronews/status/2139326988217131481"
+    },
+    {
+     "name": "Daily Nation",
+     "url": "https://x.com/nationafrica/status/2139326350712558043"
+    }
+   ]
+  },
   {
    "id": "c26360",
    "headline_nl": "Rafael Benítez wordt nieuwe trainer van Ipswich Town tot 2029",
@@ -63,6 +82,25 @@
     {
      "name": "José Morgado",
      "url": "https://x.com/josemorgado/status/2139312771649192440"
+    }
+   ]
+  },
+  {
+   "id": "c26340",
+   "headline_nl": "Oekraïne: Russische aanvallen na nieuwjaarswapenstilstand doden 16 mensen, waaronder kind",
+   "summary_nl": "Na het aflopen van de nieuwjaarswapenstilstand beschuldigen Rusland en Oekraïne elkaar van schendingen. Kyiv meldt dat Russische aanvallen zaterdag 16 mensen hebben gedood, onder wie een kind.",
+   "rubriek": "Buitenland",
+   "score": 4.55,
+   "verified_at": "2027-01-02T11:42:24.275548+00:00",
+   "posted_at": "2027-01-02T10:25:39+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2139307125037736387"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139325866802897084"
     }
    ]
   },
@@ -421,8 +459,8 @@
   },
   {
    "id": "c26204",
-   "headline_nl": "IDF bevestigt poging om Khamenei te doden bij aanval op Mashhad; resultaat onderzocht",
-   "summary_nl": "Een woordvoerder van het Israëlische leger bevestigt dat Israël in de nacht een aanslag probeerde te plegen op de Iraanse opperleider Mojtaba Khamenei in de stad Mashhad. De resultaten van de aanval worden nog onderzocht.",
+   "headline_nl": "Sterke aanwijzingen dat Khamenei in getroffen gebouw was bij aanval op Mashhad",
+   "summary_nl": "Na de Israëlische aanval op Mashhad zijn er sterke aanwijzingen dat Khamenei zich in het getroffen gebouw bevond. De IDF had eerder al bevestigd dat een poging om hem te doden was gedaan en dat het resultaat werd onderzocht.",
    "rubriek": "Buitenland",
    "score": 8.35,
    "verified_at": "2027-01-02T02:25:29.309233+00:00",
@@ -3342,44 +3380,6 @@
     {
      "name": "TheWrap",
      "url": "https://x.com/thewrap/status/2138709088393433371"
-    }
-   ]
-  },
-  {
-   "id": "c25421",
-   "headline_nl": "EU-voorzitterschap gaat op 1 januari van Ierland naar Litouwen",
-   "summary_nl": "Het Raadsvoorzitterschap van de EU wordt op 1 januari overgedragen van Ierland aan Litouwen. Ierland bedankt voor zijn leiderschap in de afgelopen zes maanden.",
-   "rubriek": "Buitenland",
-   "score": 3.55,
-   "verified_at": "2026-12-31T14:00:01.272514+00:00",
-   "posted_at": "2026-12-31T09:00:04+00:00",
-   "sources": [
-    {
-     "name": "EU Council",
-     "url": "https://x.com/eucouncil/status/2138560812520206604"
-    },
-    {
-     "name": "António Costa",
-     "url": "https://x.com/eucopresident/status/2138635078678806710"
-    }
-   ]
-  },
-  {
-   "id": "c25406",
-   "headline_nl": "Israël bereidt terugtrekking VN-macht UNIFIL uit zuid-Libanon voor",
-   "summary_nl": "Het mandaat van de VN-vredesmacht UNIFIL loopt vanavond af. Het Israëlische leger zegt zich voor te bereiden op een geleidelijke terugtrekking van de ongeveer 7.500 waarnemers uit zuid-Libanon.",
-   "rubriek": "Buitenland",
-   "score": 6.8,
-   "verified_at": "2026-12-31T16:45:43.433923+00:00",
-   "posted_at": "2026-12-31T08:19:31+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2138550607153672589"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138676796258398438"
     }
    ]
   }

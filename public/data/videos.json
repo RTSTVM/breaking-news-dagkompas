@@ -1,6 +1,19 @@
 {
- "generated": "2027-01-02T10:56:06.099899+00:00",
+ "generated": "2027-01-02T11:44:53.144302+00:00",
  "videos": [
+  {
+   "date": "2027-01-02",
+   "position": 7,
+   "presenter": "Chris",
+   "cluster_id": "c26356",
+   "headline_nl": "Israël voert grootschalige aanval uit op Iraanse verrijkingsfabriek Natanz",
+   "rubriek": "Buitenland",
+   "score": 8.4,
+   "duration_s": 33,
+   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-02/item_7_114447.mp4",
+   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-02/item_7_114447.jpg",
+   "produced_at": "2027-01-02T11:44:53.144244+00:00"
+  },
   {
    "date": "2027-01-02",
    "position": 6,
@@ -740,18 +753,6 @@
    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-21/item_1_082526.mp4",
    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-21/item_1_082526.jpg",
    "produced_at": "2026-12-21T08:25:31.399486+00:00"
-  },
-  {
-   "date": "2026-12-20",
-   "position": 2,
-   "presenter": "Anna",
-   "cluster_id": "c19465",
-   "headline_nl": "Burnham wil mogelijk schikken over Lords-hervorming; spanning met koning",
-   "rubriek": "Buitenland",
-   "duration_s": 34,
-   "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-20/item_2_160237.mp4",
-   "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2026-12-20/item_2_160237.jpg",
-   "produced_at": "2026-12-20T16:02:41.766616+00:00"
   }
  ],
  "show": {

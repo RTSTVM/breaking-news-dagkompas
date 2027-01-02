@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T11:42:35.589721+00:00",
+ "generated": "2027-01-02T11:47:51.117007+00:00",
  "articles": [
   {
    "id": "c26360",
@@ -57,7 +57,11 @@
     "pexels_id": 16705852,
     "origin": "pexels"
    },
-   "video": null,
+   "video": {
+    "video_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-02/item_7_114447.mp4",
+    "thumb_url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/2027-01-02/item_7_114447.jpg",
+    "duration_s": 33
+   },
    "version": 2,
    "written_at": "2027-01-02T11:27:14.060424+00:00"
   },
@@ -88,6 +92,34 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-02T10:56:33.987441+00:00"
+  },
+  {
+   "id": "c26340",
+   "headline": "Oekraïne: Russische aanvallen na nieuwjaarswapenstilstand doden 16 mensen, waaronder kind",
+   "rubriek": "Buitenland",
+   "lead": "Na het einde van de nieuwjaarswapenstilstand beschuldigen Rusland en Oekraïne elkaar van schendingen. Kyiv meldt dat Russische aanvallen zaterdag 16 mensen hebben gedood, onder wie een kind.",
+   "body": "De wapenstilstand rond de jaarwisseling is voorbij. Rusland en Oekraïne wijzen nu over en weer naar de ander en zeggen dat de tegenpartij de afspraak heeft geschonden.\n\nOekraïne meldt dat Russische aanvallen op zaterdag 16 doden hebben geëist. Onder de slachtoffers zit een kind.\n\nEerder op de dag sprak de Oekraïense generale staf over een lager aantal slachtoffers. Rusland zou in het afgelopen etmaal drie mensen hebben gedood en meer dan twintig hebben verwond, ondanks de wapenstilstand.\n\nVolgens de generale staf voerde Rusland in die periode geen grote raketaanvallen uit. Wel zou het land de wapenstilstand 9.775 keer hebben geschonden. Dat gebeurde onder meer met drones en met aanvallen op woonplaatsen.",
+   "published_at": "2027-01-02T10:25:39+00:00",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://x.com/kyivindependent/status/2139307125037736387"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139325866802897084"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c26340.jpg",
+    "credit": "AFP News Agency",
+    "credit_url": "https://x.com/afp/status/2139325866802897084",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-02T11:47:51.086618+00:00"
   },
   {
    "id": "c26332",
@@ -17480,38 +17512,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-26T05:34:28.915432+00:00"
-  },
-  {
-   "id": "c22750",
-   "headline": "Russische raketaanval op Kiev direct na einde kerstbestand; 11 gewonden",
-   "rubriek": "Buitenland",
-   "lead": "Rusland heeft Kiev in de nacht van 26 december aangevallen met raketten, enkele uren nadat het kerstbestand was afgelopen. Minstens elf mensen raakten gewond, meldt het lokale militaire bestuur.",
-   "body": "De aanval begon kort na middernacht. Vanaf 00.05 uur klonken meerdere explosies in de stad. Burgemeester Vitali Klitsjko waarschuwde inwoners om in de schuilkelder te blijven terwijl er raketten naderden. Om 02.15 uur volgde een tweede aanvalsgolf. Volgens Oekraïense autoriteiten ging het onder meer om ballistische raketten.\n\nHet militaire bestuur van Kiev meldt dat een vijf verdiepingen tellend woongebouw in het district Desnjanski beschadigd raakte. Ook werd kritieke infrastructuur getroffen. Een verslaggever ter plaatse zag dat stroom en water uitvielen. Klitsjko zei later dat de aanval op een infrastructuurlocatie de watervoorziening verstoorde op de linkeroever en in delen van de rechteroever.\n\nHet bestand, onderhandeld door de Verenigde Staten, liep op 25 december om 23.01 uur af. Het had toen 48 uur geduurd. De nieuwe aanval kwam dus ongeveer een uur later. Eerder hadden Europese leiders van vijf landen en de EU-instellingen gezegd dat het bestand verlengd kon worden.\n\nIn de meeste Oekraïense steden hield het bestand grotendeels stand. Aan het front ging het geweld volgens Oekraïense militairen wel door. Op eerste kerstdag kwam daarbij minstens één persoon om en raakten vijf mensen gewond in de regio's Zaporizja en Cherson. Ook op de eerste dag van het bestand waren er schendingen met meerdere slachtoffers. Dat gebeurde ondanks een door de VS geleid toezicht op de naleving.\n\nHet Russische ministerie van Defensie beschuldigde op zijn beurt Oekraïne van schending van het bestand. Volgens Moskou lanceerde Oekraïne op 24 december 337 drones, die door de Russische luchtverdediging zouden zijn neergehaald. Die bewering is niet onafhankelijk te controleren.\n\nVoor het bestand inging, trof Rusland Oekraïne met massale raket- en drone-aanvallen. In Kiev vielen toen minstens zeven doden en 30 gewonden. Volgens president Zelensky waren energie-, water- en transportinfrastructuur het doelwit, vooral in de hoofdstad. Daardoor vielen stroom, verwarming en water uit.\n\nNog twee bestanden staan gepland: van 30 december tot 1 januari voor Nieuwjaar en van 5 tot 7 januari voor het kerstfeest zoals dat traditioneel in Rusland wordt gevierd.",
-   "published_at": "2026-12-26T02:42:12+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2136653935955878212"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2136653782192681189"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2136653780338827325"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22750.jpg",
-    "credit": "The Kyiv Independent",
-    "credit_url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-26T02:51:56.208851+00:00"
   }
  ]
 }
