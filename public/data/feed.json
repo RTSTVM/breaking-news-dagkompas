@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T04:54:38.841761+00:00",
+ "generated": "2027-01-02T04:59:43.582126+00:00",
  "news": [
   {
    "id": "c26229",
@@ -21,6 +21,10 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2139206325443674354"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139223052227400029"
     }
    ]
   },
@@ -919,6 +923,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138983983044006235"
+    }
+   ]
+  },
+  {
+   "id": "c25991",
+   "headline_nl": "Raúl Castro roept Cubanen op tot eenheid na Amerikaanse luchtaanval op haven Havana",
+   "summary_nl": "In zijn nieuwjaarsboodschap riep de Cubaanse oud-president Raúl Castro het volk op tot eenheid en zei hij vertrouwen te hebben dat Cuba alle obstakels zal overwinnen. Het is zijn eerste publieke verklaring sinds een Amerikaanse luchtaanval op de haven van Havana.",
+   "rubriek": "Buitenland",
+   "score": 5.15,
+   "verified_at": "2027-01-02T04:59:43.582126+00:00",
+   "posted_at": "2027-01-01T12:17:22+00:00",
+   "sources": [
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2138972850467864926"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139055474922184776"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2139223496098206104"
     }
    ]
   },
@@ -3345,25 +3372,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138530078980002172"
-    }
-   ]
-  },
-  {
-   "id": "c25350",
-   "headline_nl": "Vervroegd vreugdevuur in Scheveningen al voor jaarwisseling in beeld gebracht",
-   "summary_nl": "NU.nl toont beelden van een vreugdevuur in Scheveningen dat al voor de jaarwisseling is aangestoken. De video laat zien hoe indrukwekkend het vuur is.",
-   "rubriek": "Binnenland",
-   "score": 4.0,
-   "verified_at": "2026-12-31T09:14:59.058419+00:00",
-   "posted_at": "2026-12-31T06:04:16+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138516567491043570"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138563794322280555"
     }
    ]
   }
