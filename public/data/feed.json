@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T16:39:55.054377+00:00",
+ "generated": "2027-01-02T16:45:06.284136+00:00",
  "news": [
   {
    "id": "c26498",
@@ -40,6 +40,25 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2139387561785037199"
+    }
+   ]
+  },
+  {
+   "id": "c26476",
+   "headline_nl": "Burnham: VK niet betrokken bij aanvallen op Iran en pleit voor economische druk",
+   "summary_nl": "De Britse premier Andy Burnham zegt dat het VK niet betrokken was bij de nieuwe aanvallen op Iran en die niet steunt. Na een telefoongesprek met Trump pleit hij voor aanhoudende economische druk, omdat nieuwe militaire actie levens kost en de kans op onderhandelingen verkleint.",
+   "rubriek": "Buitenland",
+   "score": 6.8,
+   "verified_at": "2027-01-02T16:45:06.284136+00:00",
+   "posted_at": "2027-01-02T15:12:06+00:00",
+   "sources": [
+    {
+     "name": "POLITICO Europe",
+     "url": "https://x.com/politicoeurope/status/2139379211378839627"
+    },
+    {
+     "name": "Jake Sherman",
+     "url": "https://x.com/jakesherman/status/2139401354766332370"
     }
    ]
   },
@@ -3425,29 +3444,6 @@
     {
      "name": "The Information",
      "url": "https://x.com/theinformation/status/2138711868436791488"
-    }
-   ]
-  },
-  {
-   "id": "c25609",
-   "headline_nl": "Iran bereidt zich voor op 'geen oorlog, geen vrede', maar hernieuwde gevechten dreigen",
-   "summary_nl": "Iran lijkt zich in te stellen op een status quo waarin er geen oorlog en geen vrede is. Tegelijkertijd dreigen hernieuwde gevechten met de VS en Israël.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-31T21:40:59.881503+00:00",
-   "posted_at": "2026-12-31T16:01:00+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138666743673373078"
-    },
-    {
-     "name": "Farnaz Fassihi",
-     "url": "https://x.com/farnazfassihi/status/2138751307355914559"
-    },
-    {
-     "name": "Farnaz Fassihi",
-     "url": "https://x.com/farnazfassihi/status/2138750975296831813"
     }
    ]
   }
