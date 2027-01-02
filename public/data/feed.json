@@ -1,6 +1,29 @@
 {
- "generated": "2027-01-02T03:22:06.720586+00:00",
+ "generated": "2027-01-02T03:27:25.363749+00:00",
  "news": [
+  {
+   "id": "c26221",
+   "headline_nl": "Meerdere vliegtuigen squawken noodcode 7700 nabij Doha, mogelijk door laag brandstofpeil",
+   "summary_nl": "Flightradar24 meldt opnieuw twee toestellen met de noodcode 7700 in de buurt van Doha, waaronder Emirates-vlucht EK32 van Londen naar Dubai. Mogelijk speelt weinig brandstof een rol, in een regio waar het luchtverkeer door de spanningen rond Iran verstoord is.",
+   "rubriek": "Buitenland",
+   "score": 5.85,
+   "verified_at": "2027-01-02T03:27:25.363749+00:00",
+   "posted_at": "2027-01-02T02:56:20+00:00",
+   "sources": [
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2139194048158085321"
+    },
+    {
+     "name": "Flightradar24",
+     "url": "https://x.com/flightradar24/status/2139196113601110386"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/airnavradar/status/2139198213894680680"
+    }
+   ]
+  },
   {
    "id": "c26204",
    "headline_nl": "VS en Israël: Khamenei waarschijnlijk gedood bij aanval, nog niet bevestigd",
@@ -71,6 +94,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2139164034695864527"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139198767530172643"
     }
    ]
   },
@@ -94,6 +121,10 @@
     {
      "name": "BBC News (World)",
      "url": "https://x.com/bbcworld/status/2139184343985643751"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2139200281296425373"
     }
    ]
   },
@@ -3317,29 +3348,6 @@
     {
      "name": "Sky Sports News",
      "url": "https://x.com/skysportsnews/status/2138612603450474651"
-    }
-   ]
-  },
-  {
-   "id": "c25324",
-   "headline_nl": "Trump schrapt handelsvoordelen AGOA voor Rwanda en Zuid-Afrika per 1 januari",
-   "summary_nl": "Het Witte Huis laat weten dat Rwanda en Zuid-Afrika per 1 januari hun status als begunstigde van het AGOA-handelsprogramma verliezen, omdat zij niet aan de eisen voldoen. Hierdoor verliezen beide landen het recht op invoer van goederen naar de VS zonder invoerrechten.",
-   "rubriek": "Economie",
-   "score": 5.8,
-   "verified_at": "2026-12-31T04:51:35.292086+00:00",
-   "posted_at": "2026-12-31T04:45:06+00:00",
-   "sources": [
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/nationafrica/status/2138497281712341487"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138496648141480006"
-    },
-    {
-     "name": "Daily Nation",
-     "url": "https://x.com/nationafrica/status/2138501812219208099"
     }
    ]
   }
