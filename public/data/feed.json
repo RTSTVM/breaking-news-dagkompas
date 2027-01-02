@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T11:16:08.014020+00:00",
+ "generated": "2027-01-02T11:21:25.009186+00:00",
  "news": [
   {
    "id": "c26347",
@@ -1258,8 +1258,8 @@
   },
   {
    "id": "c25991",
-   "headline_nl": "Raúl Castro roept Cubanen op tot eenheid na Amerikaanse luchtaanval op haven Havana",
-   "summary_nl": "In zijn nieuwjaarsboodschap riep de Cubaanse oud-president Raúl Castro het volk op tot eenheid en zei hij vertrouwen te hebben dat Cuba alle obstakels zal overwinnen. Het is zijn eerste publieke verklaring sinds een Amerikaanse luchtaanval op de haven van Havana.",
+   "headline_nl": "Cuba erkent drones in scheepswerf Havana die door VS werd gebombardeerd",
+   "summary_nl": "Het Cubaanse leger erkent dat in de scheepswerf in Havana tientallen lucht- en zeedrones werden ontwikkeld. Het land stelt dat de toestellen alleen defensief waren, na het Amerikaanse bombardement op de werf.",
    "rubriek": "Buitenland",
    "score": 5.15,
    "verified_at": "2027-01-02T04:59:43.582126+00:00",
@@ -1276,6 +1276,10 @@
     {
      "name": "South China Morning Post",
      "url": "https://x.com/scmpnews/status/2139223496098206104"
+    },
+    {
+     "name": "AFP News Agency",
+     "url": "https://x.com/afp/status/2139320830895006059"
     }
    ]
   },
@@ -3319,25 +3323,6 @@
    ]
   },
   {
-   "id": "c25422",
-   "headline_nl": "Israëlisch defensieministerie test verbeterd Iron Dome-luchtverdedigingssysteem",
-   "summary_nl": "Het Israëlische defensieministerie heeft een test afgerond van het korteafstandssysteem Iron Dome. Volgens het ministerie zijn er lessen uit de recente oorlog en nieuwe capaciteiten in verwerkt.",
-   "rubriek": "Buitenland",
-   "score": 3.95,
-   "verified_at": "2026-12-31T11:19:18.409312+00:00",
-   "posted_at": "2026-12-31T08:59:36+00:00",
-   "sources": [
-    {
-     "name": "Emanuel (Mannie) Fabian",
-     "url": "https://x.com/manniefabian/status/2138560692324106336"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://x.com/haaretzcom/status/2138594786412023962"
-    }
-   ]
-  },
-  {
    "id": "c25406",
    "headline_nl": "Israël bereidt terugtrekking VN-macht UNIFIL uit zuid-Libanon voor",
    "summary_nl": "Het mandaat van de VN-vredesmacht UNIFIL loopt vanavond af. Het Israëlische leger zegt zich voor te bereiden op een geleidelijke terugtrekking van de ongeveer 7.500 waarnemers uit zuid-Libanon.",
@@ -3376,6 +3361,25 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138677839951970313"
+    }
+   ]
+  },
+  {
+   "id": "c25399",
+   "headline_nl": "Politie neemt 3.000 kilo vuurwerk in beslag in Wateringen",
+   "summary_nl": "De politie heeft in Wateringen zo'n 3.000 kilo vuurwerk in beslag genomen, zo meldt NU.nl met video. Het gaat om een actie rond de jaarwisseling.",
+   "rubriek": "Binnenland",
+   "score": 4.85,
+   "verified_at": "2026-12-31T11:50:18.690253+00:00",
+   "posted_at": "2026-12-31T08:06:22+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138547297461968963"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138602567533834565"
     }
    ]
   }
