@@ -1,6 +1,25 @@
 {
- "generated": "2027-01-02T08:20:14.731505+00:00",
+ "generated": "2027-01-02T08:25:26.742333+00:00",
  "news": [
+  {
+   "id": "c26264",
+   "headline_nl": "Olieprijs stijgt sterk, bitcoin keldert na aanvallen op Iran",
+   "summary_nl": "Na de nieuwe aanvallen op Iran is de olieprijs scherp gestegen en is de bitcoinkoers gedaald. Beleggers reageren daarmee op de verwachte escalatie in het Midden-Oosten.",
+   "rubriek": "Economie",
+   "score": 6.8,
+   "verified_at": "2027-01-02T08:25:26.742333+00:00",
+   "posted_at": "2027-01-02T06:20:16+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2139245370551234904"
+    },
+    {
+     "name": "Javier Blas",
+     "url": "https://x.com/javierblas/status/2139275451227050419"
+    }
+   ]
+  },
   {
    "id": "c26263",
    "headline_nl": "Demonstrant gooit rode verf op schilderij 'Starry Night' uit protest tegen Gaza",
@@ -3345,33 +3364,6 @@
     {
      "name": "Simon Stone",
      "url": "https://x.com/sistoney67/status/2138607639714308165"
-    }
-   ]
-  },
-  {
-   "id": "c25365",
-   "headline_nl": "Dodental lawines in Indiaas Kashmir stijgt naar 72; minstens tien mensen vermist",
-   "summary_nl": "Het dodental door de lawines die Kashmiri bergdorpen hebben bedolven, is opgelopen tot 72. Reddingswerkers proberen ondanks extreem weer overlevenden te bereiken, en minstens tien mensen worden nog vermist.",
-   "rubriek": "Buitenland",
-   "score": 5.75,
-   "verified_at": "2026-12-31T10:17:04.875774+00:00",
-   "posted_at": "2026-12-31T06:39:04+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2138558686289100991"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2138578662035259500"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138585166067253443"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138591473863925926"
     }
    ]
   }
