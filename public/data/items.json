@@ -48,6 +48,67 @@
      "posted_at": "2027-01-01T23:19:52+00:00"
     }
    ]
+  },
+  {
+   "position": 2,
+   "presenter": "Anna",
+   "cluster_id": "c26193",
+   "headline_nl": "VS en Israël openen nieuwe aanvalsgolf op Iran; twee doden in Mashhad",
+   "summary_nl": "De VS en Israël hebben een nieuwe golf aanvallen op Iran uitgevoerd, waarbij het conflict opnieuw is opgelaaid. Volgens Iraanse media zijn bij een aanval op Mashhad twee mensen omgekomen en zijn twintig gewond geraakt.",
+   "rubriek": "Buitenland",
+   "score": 8.65,
+   "chosen_at": "2027-01-02T02:25:29.309233+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139161853846831478",
+     "posted_at": "2027-01-02T00:48:24+00:00"
+    },
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/breakingdefense/status/2139161258574102585",
+     "posted_at": "2027-01-02T00:46:02+00:00"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2139185115183866219",
+     "posted_at": "2027-01-02T02:20:50+00:00"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2139184343985643751",
+     "posted_at": "2027-01-02T02:17:46+00:00"
+    }
+   ]
+  },
+  {
+   "position": 3,
+   "presenter": "Chris",
+   "cluster_id": "c26204",
+   "headline_nl": "Israël heeft sterke aanwijzingen dat Khamenei in aangevallen complex was",
+   "summary_nl": "Een Israëlische functionaris zegt dat er sterke aanwijzingen zijn dat opperleider Mojtaba Khamenei zich in het aangevallen complex bevond. Of hij is gedood, is nog niet vastgesteld.",
+   "rubriek": "Buitenland",
+   "score": 8.35,
+   "chosen_at": "2027-01-02T02:25:29.309233+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2139172330131570773",
+     "posted_at": "2027-01-02T01:30:02+00:00"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139184774321164486",
+     "posted_at": "2027-01-02T02:19:28+00:00"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139184235290214417",
+     "posted_at": "2027-01-02T02:17:20+00:00"
+    }
+   ]
   }
  ]
 }

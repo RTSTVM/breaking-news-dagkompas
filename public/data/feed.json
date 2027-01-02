@@ -1,6 +1,29 @@
 {
- "generated": "2027-01-02T02:20:21.595401+00:00",
+ "generated": "2027-01-02T02:30:46.449092+00:00",
  "news": [
+  {
+   "id": "c26204",
+   "headline_nl": "Israël heeft sterke aanwijzingen dat Khamenei in aangevallen complex was",
+   "summary_nl": "Een Israëlische functionaris zegt dat er sterke aanwijzingen zijn dat opperleider Mojtaba Khamenei zich in het aangevallen complex bevond. Of hij is gedood, is nog niet vastgesteld.",
+   "rubriek": "Buitenland",
+   "score": 8.35,
+   "verified_at": "2027-01-02T02:25:29.309233+00:00",
+   "posted_at": "2027-01-02T01:30:02+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://x.com/ft/status/2139172330131570773"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139184774321164486"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139184235290214417"
+    }
+   ]
+  },
   {
    "id": "c26197",
    "headline_nl": "Amerikaanse Democraten willen oorlog met Iran wettelijk aan banden leggen",
@@ -17,6 +40,29 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2139164034695864527"
+    }
+   ]
+  },
+  {
+   "id": "c26193",
+   "headline_nl": "VS en Israël openen nieuwe aanvalsgolf op Iran; twee doden in Mashhad",
+   "summary_nl": "De VS en Israël hebben een nieuwe golf aanvallen op Iran uitgevoerd, waarbij het conflict opnieuw is opgelaaid. Volgens Iraanse media zijn bij een aanval op Mashhad twee mensen omgekomen en zijn twintig gewond geraakt.",
+   "rubriek": "Buitenland",
+   "score": 8.65,
+   "verified_at": "2027-01-02T02:25:29.309233+00:00",
+   "posted_at": "2027-01-02T00:46:02+00:00",
+   "sources": [
+    {
+     "name": "Breaking Defense",
+     "url": "https://x.com/breakingdefense/status/2139161258574102585"
+    },
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2139185115183866219"
+    },
+    {
+     "name": "BBC News (World)",
+     "url": "https://x.com/bbcworld/status/2139184343985643751"
     }
    ]
   },
@@ -3290,48 +3336,6 @@
     {
      "name": "Daily Nation",
      "url": "https://x.com/nationafrica/status/2138580926238261604"
-    }
-   ]
-  },
-  {
-   "id": "c25313",
-   "headline_nl": "Een jaar na brand in Crans-Montana: overlevenden bereiden zich voor op herdenking",
-   "summary_nl": "Overlevenden van de brand in bar Le Constellation in Crans-Montana bereiden zich voor op de eerste verjaardag van de ramp. De brand brak in de vroege uren van 1 januari 2026 uit tijdens een nieuwjaarsfeest, vooral met tieners en jongvolwassenen.",
-   "rubriek": "Buitenland",
-   "score": 4.75,
-   "verified_at": "2026-12-31T08:43:52.632851+00:00",
-   "posted_at": "2026-12-31T04:07:13+00:00",
-   "sources": [
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2138487113142386775"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138555244988563760"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138614327196131383"
-    }
-   ]
-  },
-  {
-   "id": "c25314",
-   "headline_nl": "Al Jazeera-cameraman gedood bij drone-aanval in Soedan; tientallen gewonden",
-   "summary_nl": "Bij een drone-aanval op een Soedanese stad nabij de Ethiopische grens zijn drie mensen om het leven gekomen, onder wie een cameraman van Al Jazeera. Volgens een mensenrechtenorganisatie raakten tientallen mensen gewond.",
-   "rubriek": "Buitenland",
-   "score": 5.8,
-   "verified_at": "2026-12-31T14:51:46.775484+00:00",
-   "posted_at": "2026-12-31T04:05:47+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2138486750951436755"
-    },
-    {
-     "name": "AFP News Agency",
-     "url": "https://x.com/afp/status/2138647720344555700"
     }
    ]
   }
