@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T05:19:37.463394+00:00",
+ "generated": "2027-01-02T05:24:49.484572+00:00",
  "articles": [
   {
    "id": "c26229",
@@ -304,6 +304,34 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-02T04:18:35.088088+00:00"
+  },
+  {
+   "id": "c26186",
+   "headline": "JetBlue-toestel maakt noodlanding met ingeklapt neuswiel; luchthaven Fort Lauderdale dicht",
+   "rubriek": "Buitenland",
+   "lead": "Bij de landing op de luchthaven van Fort Lauderdale in Florida is het neuswiel van een JetBlue-toestel ingeklapt. De luchthaven is volgens eigen zeggen tot nader order gesloten.",
+   "body": "Het incident gebeurde tijdens de landing van een vliegtuig van JetBlue Airways. Het neuswiel klapte daarbij in. Door het voorval ging de luchthaven van Fort Lauderdale dicht. Hoe lang de sluiting duurt, is niet aangegeven: de luchthaven spreekt van 'tot nader order'.\n\nVolgens vluchtvolgdienst AirNav Radar gaat het om een Airbus A320 met registratie N536JB. De dienst deelt een vergelijking met een eerder voorval. In september 2005 kreeg een JetBlue-toestel van hetzelfde type, de Airbus A320 met dezelfde registratie, ook te maken met een neuswielprobleem. Die beelden liggen 21 jaar uit elkaar.",
+   "published_at": "2027-01-01T23:45:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139145920134389891"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/airnavradar/status/2139229861931557158"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c26186.jpg",
+    "credit": "AirNav Radar",
+    "credit_url": "https://x.com/airnavradar/status/2139229861931557158",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-02T05:24:49.471537+00:00"
   },
   {
    "id": "c26185",
@@ -17492,34 +17520,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-25T12:30:23.168241+00:00"
-  },
-  {
-   "id": "c22559",
-   "headline": "Datalek bij Menzis, Zilveren Kruis en Dela: ook betaalgegevens van honderdduizenden verzekerden ingezien",
-   "rubriek": "Tech",
-   "lead": "Hackers hebben bij zorgverzekeraars Menzis en Zilveren Kruis en uitvaartverzekeraar Dela gegevens van honderdduizenden klanten kunnen inzien. Het gaat ook om betaalgegevens.",
-   "body": "Bij Zilveren Kruis zijn gegevens van 87.000 klanten ingezien. Dat bevestigt een woordvoerder van de verzekeraar na een bericht van het AD. Het gaat om klanten die hun premie niet automatisch laten afschrijven, maar elke maand zelf overmaken.\n\nDe hackers konden onder meer het e-mailadres, het relatienummer en het betaalde bedrag van deze klanten bekijken. Volgens de woordvoerder zijn er geen medische gegevens en geen rekeningnummers ingezien.\n\nOok Menzis meldt het datalek. Het gaat daar om een lek via toeleverancier Serrala. Mogelijk zijn gegevens van 115.000 klanten ingezien. Bij uitvaartverzekeraar Dela konden de hackers gegevens bekijken van rond de 35.000 klanten.\n\nDe verzekeraars zeggen dat het lek inmiddels is gedicht. Ze waarschuwen hun klanten om extra alert te zijn op phishing en andere verdachte e-mails.",
-   "published_at": "2026-12-25T12:06:26+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2136433382548447352"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136449659627246077"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22559.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/tech/6420992/hackers-zien-betaalgegevens-in-van-honderdduizenden-verzekerden.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-25T13:16:39.867377+00:00"
   }
  ]
 }

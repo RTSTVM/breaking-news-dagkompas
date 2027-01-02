@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T05:15:15.010954+00:00",
+ "generated": "2027-01-02T05:20:26.146664+00:00",
  "news": [
   {
    "id": "c26229",
@@ -229,6 +229,25 @@
     {
      "name": "Flightradar24",
      "url": "https://x.com/flightradar24/status/2139212183154405386"
+    }
+   ]
+  },
+  {
+   "id": "c26186",
+   "headline_nl": "JetBlue-toestel maakt noodlanding met ingeklapt neuswiel; luchthaven Fort Lauderdale dicht",
+   "summary_nl": "Een vliegtuig van JetBlue kreeg bij de landing in Fort Lauderdale (Florida) een ingeklapt neuswiel. De luchthaven is tot nader order gesloten.",
+   "rubriek": "Buitenland",
+   "score": 4.9,
+   "verified_at": "2027-01-02T05:20:26.146664+00:00",
+   "posted_at": "2027-01-01T23:45:05+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139145920134389891"
+    },
+    {
+     "name": "AirNav Radar",
+     "url": "https://x.com/airnavradar/status/2139229861931557158"
     }
    ]
   },
@@ -3345,33 +3364,6 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138591473863925926"
-    }
-   ]
-  },
-  {
-   "id": "c25353",
-   "headline_nl": "Touringcar verongelukt in Turkije: 23 doden en 25 gewonden",
-   "summary_nl": "In Turkije is een touringcar verongelukt waarbij 23 mensen om het leven kwamen en 25 mensen gewond raakten. Over de oorzaak van het ongeluk is nog niets bekend.",
-   "rubriek": "Buitenland",
-   "score": 6.45,
-   "verified_at": "2026-12-31T06:29:33.578661+00:00",
-   "posted_at": "2026-12-31T06:11:50+00:00",
-   "sources": [
-    {
-     "name": "BBC News (World)",
-     "url": "https://x.com/bbcworld/status/2138518471516291180"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138521346778824900"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138522270066679812"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138530078980002172"
     }
    ]
   }
