@@ -193,6 +193,34 @@
      "posted_at": "2027-01-02T10:36:25+00:00"
     }
    ]
+  },
+  {
+   "position": 7,
+   "presenter": "Chris",
+   "cluster_id": "c26356",
+   "headline_nl": "Israël voert grootschalige aanval uit op Iraanse verrijkingsfabriek Natanz",
+   "summary_nl": "Het Israëlische leger meldt een grootschalige aanval op Natanz, Iran's grootste uraniumverrijkingsfabriek. De aanval maakt deel uit van de hernieuwde militaire campagne van de VS en Israël tegen Iran.",
+   "rubriek": "Buitenland",
+   "score": 8.4,
+   "chosen_at": "2027-01-02T11:26:39.901816+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2139317757015416998",
+     "posted_at": "2027-01-02T11:07:54+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139321976883761316",
+     "posted_at": "2027-01-02T11:24:40+00:00"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139321916871541072",
+     "posted_at": "2027-01-02T11:24:26+00:00"
+    }
+   ]
   }
  ]
 }

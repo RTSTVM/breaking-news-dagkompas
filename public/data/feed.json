@@ -1,6 +1,48 @@
 {
- "generated": "2027-01-02T11:21:25.009186+00:00",
+ "generated": "2027-01-02T11:26:39.901816+00:00",
  "news": [
+  {
+   "id": "c26360",
+   "headline_nl": "Rafael Benítez wordt nieuwe trainer van Ipswich Town tot 2029",
+   "summary_nl": "Ipswich Town heeft de ervaren Rafael Benítez aangesteld als manager, met een contract tot de zomer van 2029. Hij moet de club van degradatie uit de Premier League redden.",
+   "rubriek": "Sport",
+   "score": 4.8,
+   "verified_at": "2027-01-02T11:26:39.901816+00:00",
+   "posted_at": "2027-01-02T11:19:58+00:00",
+   "sources": [
+    {
+     "name": "Sky Sports News",
+     "url": "https://x.com/skysportsnews/status/2139320793053990978"
+    },
+    {
+     "name": "Fabrizio Romano",
+     "url": "https://x.com/fabrizioromano/status/2139321797502009535"
+    }
+   ]
+  },
+  {
+   "id": "c26356",
+   "headline_nl": "Israël voert grootschalige aanval uit op Iraanse verrijkingsfabriek Natanz",
+   "summary_nl": "Het Israëlische leger meldt een grootschalige aanval op Natanz, Iran's grootste uraniumverrijkingsfabriek. De aanval maakt deel uit van de hernieuwde militaire campagne van de VS en Israël tegen Iran.",
+   "rubriek": "Buitenland",
+   "score": 8.4,
+   "verified_at": "2027-01-02T11:26:39.901816+00:00",
+   "posted_at": "2027-01-02T11:07:54+00:00",
+   "sources": [
+    {
+     "name": "Emanuel (Mannie) Fabian",
+     "url": "https://x.com/manniefabian/status/2139317757015416998"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139321976883761316"
+    },
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139321916871541072"
+    }
+   ]
+  },
   {
    "id": "c26347",
    "headline_nl": "Coco Gauff wint met 6-1, 6-1 van Putintseva; VS leidt 1-0 tegen Kazachstan",
@@ -3094,33 +3136,6 @@
    ]
   },
   {
-   "id": "c25480",
-   "headline_nl": "Liveblog: oliebollenrijen en eerste jaarwisseling-viering in Nederland",
-   "summary_nl": "De Telegraaf brengt live verslag van de jaarwisseling, met flinke rijen bij oliebollenkramen in Nederland. Het land dat als eerste oud en nieuw viert, wordt eveneens genoemd.",
-   "rubriek": "Binnenland",
-   "score": 3.6,
-   "verified_at": "2026-12-31T11:24:29.888898+00:00",
-   "posted_at": "2026-12-31T10:51:06+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138588753815830639"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138595397094302139"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138630643474931721"
-    },
-    {
-     "name": "NRC",
-     "url": "https://x.com/nrc/status/2138725441657512160"
-    }
-   ]
-  },
-  {
    "id": "c25471",
    "headline_nl": "Ukraine en Rusland wisselen 350 krijgsgevangenen uit in tweede fase jaarwisselingsruil",
    "summary_nl": "Oekraïne heeft 350 krijgsgevangenen teruggekregen uit Russische gevangenschap, meldt The Kyiv Independent. Het Russische defensieministerie bevestigt dat er evenveel mensen naar Rusland zijn teruggekeerd.",
@@ -3361,25 +3376,6 @@
     {
      "name": "Haaretz",
      "url": "https://x.com/haaretzcom/status/2138677839951970313"
-    }
-   ]
-  },
-  {
-   "id": "c25399",
-   "headline_nl": "Politie neemt 3.000 kilo vuurwerk in beslag in Wateringen",
-   "summary_nl": "De politie heeft in Wateringen zo'n 3.000 kilo vuurwerk in beslag genomen, zo meldt NU.nl met video. Het gaat om een actie rond de jaarwisseling.",
-   "rubriek": "Binnenland",
-   "score": 4.85,
-   "verified_at": "2026-12-31T11:50:18.690253+00:00",
-   "posted_at": "2026-12-31T08:06:22+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138547297461968963"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138602567533834565"
     }
    ]
   }
