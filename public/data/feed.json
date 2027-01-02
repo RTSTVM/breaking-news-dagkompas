@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:00:46.825666+00:00",
+ "generated": "2027-01-02T15:05:48.312991+00:00",
  "news": [
   {
    "id": "c26458",
@@ -86,6 +86,10 @@
     {
      "name": "CNBC",
      "url": "https://x.com/cnbc/status/2139372944945983595"
+    },
+    {
+     "name": "Tesla",
+     "url": "https://x.com/tesla/status/2139376219221086460"
     }
    ]
   },
@@ -711,6 +715,29 @@
     {
      "name": "RD.nl (Reformatorisch Dagblad)",
      "url": "https://x.com/refdag/status/2139281728829366284"
+    }
+   ]
+  },
+  {
+   "id": "c26231",
+   "headline_nl": "VS: Iran versnelt ontwikkeling van chemische kopkoppen voor raketten",
+   "summary_nl": "Volgens een gezamenlijke verklaring van DNI Clayton en CIA-directeur Ratcliffe versnelt Iran de ontwikkeling van kopkoppen gevuld met chemische wapens. Het doel is om binnen enkele maanden raketten te ontwikkelen die deze middelen kunnen afleveren.",
+   "rubriek": "Buitenland",
+   "score": 6.15,
+   "verified_at": "2027-01-02T15:05:48.312991+00:00",
+   "posted_at": "2027-01-02T03:33:44+00:00",
+   "sources": [
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139243406694240482"
+    },
+    {
+     "name": "Barak Ravid",
+     "url": "https://x.com/barakravid/status/2139244457212187078"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://x.com/business/status/2139376936631591128"
     }
    ]
   },
@@ -3378,33 +3405,6 @@
     {
      "name": "Decrypt",
      "url": "https://x.com/decryptmedia/status/2138658185980330381"
-    }
-   ]
-  },
-  {
-   "id": "c25458",
-   "headline_nl": "Datalek bij sollicitatieplatform treft ook Odido; ShinyHunters eist losgeld",
-   "summary_nl": "Een hack van een groot sollicitatieplatform raakt ook Odido, waarbij sollicitantgegevens mogelijk zijn buitgemaakt. De hackersgroep ShinyHunters eist losgeld voor de gestolen data.",
-   "rubriek": "Tech",
-   "score": 5.45,
-   "verified_at": "2026-12-31T15:02:06.180318+00:00",
-   "posted_at": "2026-12-31T10:05:59+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138577400057196624"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138650736133083395"
-    },
-    {
-     "name": "RTL Nieuws",
-     "url": "https://x.com/rtlnieuws/status/2138664912096485460"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138685419893952972"
     }
    ]
   },
