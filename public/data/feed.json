@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T16:45:06.284136+00:00",
+ "generated": "2027-01-02T16:50:17.665828+00:00",
  "news": [
   {
    "id": "c26498",
@@ -3410,25 +3410,6 @@
    ]
   },
   {
-   "id": "c25618",
-   "headline_nl": "B&B vol liefde-deelneemster Nisha Tara en Lieske zijn niet meer samen",
-   "summary_nl": "Nisha Tara bevestigt dat zij en Lieske niet langer een relatie hebben. Het gaat om een persoonlijk nieuwsbericht over een bekende Nederlander.",
-   "rubriek": "Cultuur en leven",
-   "score": 3.4,
-   "verified_at": "2026-12-31T16:45:43.433923+00:00",
-   "posted_at": "2026-12-31T16:21:37+00:00",
-   "sources": [
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2138671929963782457"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138676504795938838"
-    }
-   ]
-  },
-  {
    "id": "c25616",
    "headline_nl": "Anthropic bevestigt mislukte cyberaanvallen na inbraak bij Google AI",
    "summary_nl": "Anthropic heeft bevestigd dat er cyberaanvallen op het bedrijf zijn mislukt, in aanloop naar een datalek bij Google AI. Het gaat om een recente ontwikkeling in het cyberdreigingsbeeld rond AI-bedrijven.",
@@ -3444,6 +3425,29 @@
     {
      "name": "The Information",
      "url": "https://x.com/theinformation/status/2138711868436791488"
+    }
+   ]
+  },
+  {
+   "id": "c25609",
+   "headline_nl": "Iran bereidt zich voor op 'geen oorlog, geen vrede', maar hernieuwde gevechten dreigen",
+   "summary_nl": "Iran lijkt zich in te stellen op een status quo waarin er geen oorlog en geen vrede is. Tegelijkertijd dreigen hernieuwde gevechten met de VS en Israël.",
+   "rubriek": "Buitenland",
+   "score": 5.75,
+   "verified_at": "2026-12-31T21:40:59.881503+00:00",
+   "posted_at": "2026-12-31T16:01:00+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://x.com/scmpnews/status/2138666743673373078"
+    },
+    {
+     "name": "Farnaz Fassihi",
+     "url": "https://x.com/farnazfassihi/status/2138751307355914559"
+    },
+    {
+     "name": "Farnaz Fassihi",
+     "url": "https://x.com/farnazfassihi/status/2138750975296831813"
     }
    ]
   }
