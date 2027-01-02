@@ -221,6 +221,34 @@
      "posted_at": "2027-01-02T11:24:26+00:00"
     }
    ]
+  },
+  {
+   "position": 8,
+   "presenter": "Anna",
+   "cluster_id": "c26388",
+   "headline_nl": "Iran meldt 161 doden door aanvallen van VS en Israël",
+   "summary_nl": "Het aantal doden door de Amerikaans-Israëlische aanvallen op Iran is volgens NRC opgelopen tot 161. Eerder meldde het ministerie 97 doden en 389 gewonden.",
+   "rubriek": "Buitenland",
+   "score": 8.6,
+   "chosen_at": "2027-01-02T15:53:20.667439+00:00",
+   "produced": false,
+   "sources": [
+    {
+     "name": "Haaretz",
+     "url": "https://x.com/haaretzcom/status/2139333116007428588",
+     "posted_at": "2027-01-02T12:08:56+00:00"
+    },
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139337809810890758",
+     "posted_at": "2027-01-02T12:27:35+00:00"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2139388286997074359",
+     "posted_at": "2027-01-02T15:48:10+00:00"
+    }
+   ]
   }
  ]
 }

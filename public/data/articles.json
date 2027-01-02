@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:50:25.877322+00:00",
+ "generated": "2027-01-02T15:55:37.927865+00:00",
  "articles": [
   {
    "id": "c26491",
@@ -432,6 +432,34 @@
    "video": null,
    "version": 2,
    "written_at": "2027-01-02T12:49:55.967667+00:00"
+  },
+  {
+   "id": "c26388",
+   "headline": "Iran meldt 161 doden door aanvallen van VS en Israël",
+   "rubriek": "Buitenland",
+   "lead": "Bij de Amerikaans-Israëlische aanvallen op Iran zijn volgens de Iraanse autoriteiten inmiddels 161 doden gevallen. Eerder op de dag sprak het Iraanse ministerie van Volksgezondheid nog van 97 doden.",
+   "body": "Het dodental loopt snel op. Het Iraanse ministerie van Volksgezondheid meldde eerder 97 doden en 389 gewonden, naar aanleiding van de aanvallen van de Verenigde Staten en Israël op verschillende plaatsen in Iran. Later meldden de Iraanse autoriteiten 161 doden en ruim 380 gewonden.\n\nOok buiten Iran zijn slachtoffers gevallen. In buurland Irak kwamen 42 mensen om het leven. Wie achter de aanvallen op Irak zit, is niet duidelijk. Bij Iraanse vergeldingsacties in de regio vielen eveneens doden: 12 in Saoedi-Arabië, drie in Koeweit en één in Dubai.\n\nOp Cyprus waren eerder explosies te horen. Bij de Britse luchtmachtbasis RAF Akrotiri zijn zaterdag twee projectielen onderschept, melden de autoriteiten op het eiland. Een derde projectiel zou in zee zijn terechtgekomen. De Cypriotische nieuwssite Philenews schrijft dat er ook puin op het terrein van de basis zou zijn gevallen. Er zijn geen berichten over schade of slachtoffers.\n\nDe Britse premier Andy Burnham liet eerder weten dat het Verenigd Koninkrijk niet betrokken is bij de aanvallen en ze ook niet steunt. Cyprus is onderdeel van de Europese Unie.",
+   "published_at": "2027-01-02T12:08:56+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2139337809810890758"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2139388286997074359"
+    }
+   ],
+   "image": {
+    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c26388.jpg",
+    "credit": "NU.nl",
+    "credit_url": "https://www.nu.nl/midden-oostenconflict/6421608/vs-weet-nog-niet-of-iraanse-leider-omgekomen-is-frans-fregat-naar-middellandse-zee.html",
+    "pexels_id": null,
+    "origin": "bron"
+   },
+   "video": null,
+   "version": 2,
+   "written_at": "2027-01-02T15:55:37.912281+00:00"
   },
   {
    "id": "c26383",
@@ -17516,34 +17544,6 @@
    "video": null,
    "version": 2,
    "written_at": "2026-12-26T15:28:44.656233+00:00"
-  },
-  {
-   "id": "c22905",
-   "headline": "Auto van realityster NinoChello belandt in sloot bij Apeldoorn",
-   "rubriek": "Cultuur en leven",
-   "lead": "De auto van realityster NinoChello is in een sloot bij Apeldoorn beland. Volgens een eerste melding zijn alle betrokkenen met de schrik vrijgekomen.",
-   "body": "Het voertuig van NinoChello, de 19-jarige Nino van der Meijde, is in Apeldoorn in het water terechtgekomen. Het gaat om een BMW. Van het voertuig in de sloot is een video verschenen.\n\nAlle betrokkenen zijn er zonder ernstige gevolgen van afgekomen. Zij kwamen met de schrik vrij.",
-   "published_at": "2026-12-26T12:25:18+00:00",
-   "sources": [
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2136800519553249415"
-    },
-    {
-     "name": "De Telegraaf",
-     "url": "https://x.com/telegraaf/status/2136810703482732978"
-    }
-   ],
-   "image": {
-    "url": "https://pub-8a27ee6ca02643a388d010b5e8313de2.r2.dev/artikelfoto/c22905.jpg",
-    "credit": "NU.nl",
-    "credit_url": "https://www.nu.nl/333578/video/auto-van-realityster-ninochello-in-sloot-beland-in-apeldoorn.html",
-    "pexels_id": null,
-    "origin": "bron"
-   },
-   "video": null,
-   "version": 2,
-   "written_at": "2026-12-26T13:09:44.627850+00:00"
   }
  ]
 }
