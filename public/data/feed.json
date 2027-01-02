@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:34:22.853676+00:00",
+ "generated": "2027-01-02T14:39:35.769668+00:00",
  "news": [
   {
    "id": "c26432",
@@ -3187,25 +3187,6 @@
    ]
   },
   {
-   "id": "c25568",
-   "headline_nl": "BNG Bank: dienstverlening pas maandag weer hersteld",
-   "summary_nl": "De dienstverlening van BNG Bank is nog niet hersteld en blijft tot maandag beperkt. Het bericht geeft geen oorzaak van de storing.",
-   "rubriek": "Economie",
-   "score": 5.45,
-   "verified_at": "2026-12-31T14:36:13.450100+00:00",
-   "posted_at": "2026-12-31T14:24:24+00:00",
-   "sources": [
-    {
-     "name": "RD.nl (Reformatorisch Dagblad)",
-     "url": "https://x.com/refdag/status/2138642430870118701"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138643921802531291"
-    }
-   ]
-  },
-  {
    "id": "c25566",
    "headline_nl": "Tim Klijn vervangt Mattie Valk als voice-over van Gerard Joling in RTL-soap",
    "summary_nl": "Tim Klijn neemt de rol van voice-over van Gerard Joling in de realitysoap over van Mattie Valk. Het gaat om de stem van Joling in de RTL-serie.",
@@ -3408,6 +3389,29 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138647579126571029"
+    }
+   ]
+  },
+  {
+   "id": "c25333",
+   "headline_nl": "Harde wind tijdens jaarwisseling; her en der vuurwerkshows verplaatst",
+   "summary_nl": "Stevige wind bepaalt de jaarwisseling, en op diverse plaatsen zijn vuurwerkshows verplaatst. Eerder werd al harde wind, regen en mogelijk hagel verwacht.",
+   "rubriek": "Binnenland",
+   "score": 5.65,
+   "verified_at": "2026-12-31T17:27:16.214361+00:00",
+   "posted_at": "2026-12-31T05:14:41+00:00",
+   "sources": [
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138504091231781011"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2138555056387440754"
+    },
+    {
+     "name": "NRC",
+     "url": "https://x.com/nrc/status/2138686153553223694"
     }
    ]
   }
