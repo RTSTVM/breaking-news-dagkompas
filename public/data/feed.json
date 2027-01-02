@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T03:37:48.570658+00:00",
+ "generated": "2027-01-02T03:43:02.324189+00:00",
  "news": [
   {
    "id": "c26229",
@@ -40,6 +40,29 @@
     {
      "name": "AirNav Radar",
      "url": "https://x.com/airnavradar/status/2139198213894680680"
+    }
+   ]
+  },
+  {
+   "id": "c26220",
+   "headline_nl": "Arthur Fery wint van Blancaneaux met dubbele bagel; Groot-Brittannië leidt 2-0 in United Cup",
+   "summary_nl": "De Brit Arthur Fery versloeg de Fransman Geoffrey Blancaneaux in Sydney met 6-0, 6-0. Groot-Brittannië staat hiermee 2-0 voor in de ontmoeting in de United Cup, het dubbelspel moet nog worden gespeeld.",
+   "rubriek": "Sport",
+   "score": 4.4,
+   "verified_at": "2027-01-02T03:43:02.324189+00:00",
+   "posted_at": "2027-01-02T02:49:05+00:00",
+   "sources": [
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2139192465353826396"
+    },
+    {
+     "name": "José Morgado",
+     "url": "https://x.com/josemorgado/status/2139192225456128004"
+    },
+    {
+     "name": "ATP Tour",
+     "url": "https://x.com/atptour/status/2139204297959321895"
     }
    ]
   },
@@ -3333,25 +3356,6 @@
     {
      "name": "NRC",
      "url": "https://x.com/nrc/status/2138686153553223694"
-    }
-   ]
-  },
-  {
-   "id": "c25331",
-   "headline_nl": "China verlengt tariefverlichting voor sommige Canadese landbouwproducten met twee jaar",
-   "summary_nl": "China verlengt de tariefverlichting voor bepaalde Canadese landbouwimporten met nog eens twee jaar. Dit is een uitvoering van een handelsakkoord uit november dat de handel tussen beide landen moet bevorderen.",
-   "rubriek": "Economie",
-   "score": 3.9,
-   "verified_at": "2026-12-31T11:14:06.940156+00:00",
-   "posted_at": "2026-12-31T05:06:03+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138501919270211987"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://x.com/scmpnews/status/2138593194267095429"
     }
    ]
   }
