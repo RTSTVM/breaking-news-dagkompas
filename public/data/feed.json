@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T09:17:03.856272+00:00",
+ "generated": "2027-01-02T09:22:16.528161+00:00",
  "news": [
   {
    "id": "c26297",
@@ -980,6 +980,10 @@
     {
      "name": "Bloomberg",
      "url": "https://x.com/business/status/2139161768584741266"
+    },
+    {
+     "name": "De Telegraaf",
+     "url": "https://x.com/telegraaf/status/2139289477780516913"
     }
    ]
   },
@@ -3238,25 +3242,6 @@
    ]
   },
   {
-   "id": "c25415",
-   "headline_nl": "Nissan wil aandelen verkopen om miljardenschuld af te lossen",
-   "summary_nl": "Nissan heeft aangekondigd nieuwe aandelen te willen verkopen om zijn miljardenschuld af te lossen. Eerder werd al gemeld dat het autoconcern deze stap overwoog.",
-   "rubriek": "Economie",
-   "score": 5.3,
-   "verified_at": "2026-12-31T09:20:09.180952+00:00",
-   "posted_at": "2026-12-31T08:39:04+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://x.com/business/status/2138555524643803152"
-    },
-    {
-     "name": "NU.nl",
-     "url": "https://x.com/nunl/status/2138564860921188691"
-    }
-   ]
-  },
-  {
    "id": "c25407",
    "headline_nl": "Brits vrouw naar Epstein-ranch in New Mexico getrafficked, volgens onderzoek",
    "summary_nl": "Een nieuw onderzoek beweert dat een Britse vrouw is getrafficked naar het ranch van Jeffrey Epstein in New Mexico. Het onderzoek past in het bredere rapport over gemiste kansen om het misbruik door Epstein te onderzoeken.",
@@ -3360,6 +3345,25 @@
     {
      "name": "NU.nl",
      "url": "https://x.com/nunl/status/2138647579126571029"
+    }
+   ]
+  },
+  {
+   "id": "c25366",
+   "headline_nl": "Manchester United herpakt zich na dieptepunt: spelers 'vertrouwen elkaar'",
+   "summary_nl": "Manchester United komt na een historisch dieptepunt weer overeind, zo melden spelers en de club. Het team zegt elkaar te vertrouwen.",
+   "rubriek": "Sport",
+   "score": 4.2,
+   "verified_at": "2026-12-31T12:11:02.777749+00:00",
+   "posted_at": "2026-12-31T06:43:16+00:00",
+   "sources": [
+    {
+     "name": "NU.nl",
+     "url": "https://x.com/nunl/status/2138526384397946924"
+    },
+    {
+     "name": "Simon Stone",
+     "url": "https://x.com/sistoney67/status/2138607639714308165"
     }
    ]
   }
