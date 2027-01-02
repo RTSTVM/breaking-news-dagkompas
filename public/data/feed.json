@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:58:00.499027+00:00",
+ "generated": "2027-01-02T14:03:12.925147+00:00",
  "news": [
   {
    "id": "c26432",
@@ -87,8 +87,8 @@
   },
   {
    "id": "c26408",
-   "headline_nl": "Brighton en Manchester United staan 2-2; Mbeumo scoort kort na rust",
-   "summary_nl": "Manchester United heeft de score gelijkgetrokken met een kopbal van Bryan Mbeumo, zes minuten na rust. De stand tegen Brighton is 2-2.",
+   "headline_nl": "Brighton voert op 3-2 tegen Manchester United; Diego Gómez scoort",
+   "summary_nl": "Brighton staat in de Premier League voor de derde keer vandaag voor, na een schot van Diego Gómez in de verre hoek. Manchester United moet de gelijkmaker nog zoeken.",
    "rubriek": "Sport",
    "score": 5.4,
    "verified_at": "2027-01-02T12:45:06.184726+00:00",
@@ -681,8 +681,8 @@
   },
   {
    "id": "c26204",
-   "headline_nl": "IDF zegt dat Iraanse opperleider Khamenei doelwit was van aanvallen",
-   "summary_nl": "Een Israëlische militaire woordvoerder zegt dat Israël tijdens de aanvallen Iraanse opperleider Mojtaba Khamenei als doelwit had. Eerder waren er sterke aanwijzingen dat hij aanwezig was in het getroffen gebouw bij Mashhad.",
+   "headline_nl": "Iraanse IRGC-chef zegt dat opperleider Mojtaba Khamenei leeft",
+   "summary_nl": "Volgens een interview van de IRGC-chef met een Iraans medium leeft Mojtaba Khamenei nog. Eerder meldden Israëlische bronnen dat hij en de opperleider zijn gedood.",
    "rubriek": "Buitenland",
    "score": 8.35,
    "verified_at": "2027-01-02T02:25:29.309233+00:00",
@@ -3289,25 +3289,6 @@
    ]
   },
   {
-   "id": "c25471",
-   "headline_nl": "Ukraine en Rusland wisselen 350 krijgsgevangenen uit in tweede fase jaarwisselingsruil",
-   "summary_nl": "Oekraïne heeft 350 krijgsgevangenen teruggekregen uit Russische gevangenschap, meldt The Kyiv Independent. Het Russische defensieministerie bevestigt dat er evenveel mensen naar Rusland zijn teruggekeerd.",
-   "rubriek": "Buitenland",
-   "score": 6.55,
-   "verified_at": "2026-12-31T14:00:01.272514+00:00",
-   "posted_at": "2026-12-31T10:33:56+00:00",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://x.com/kyivindependent/status/2138584431447445845"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://x.com/euronews/status/2138635840418992195"
-    }
-   ]
-  },
-  {
    "id": "c25462",
    "headline_nl": "Anthropic roept AI-bedrijven op meer te investeren in cyberbeveiliging",
    "summary_nl": "Anthropic heeft AI-bedrijven gevraagd meer te investeren in cyberbeveiliging, zelfs als dat de ontwikkeling van nieuwe modellen vertraagt. De oproep volgt op eerdere waarschuwingen over hackpogingen en kwetsbaarheden in AI-systemen.",
@@ -3392,6 +3373,25 @@
     {
      "name": "RTL Nieuws",
      "url": "https://x.com/rtlnieuws/status/2138737421869302011"
+    }
+   ]
+  },
+  {
+   "id": "c25433",
+   "headline_nl": "India weigert certificering voor Robert Eggers' film 'Werwulf'",
+   "summary_nl": "De Indiase filmkeuringsinstantie heeft de film 'Werwulf' van regisseur Robert Eggers geen certificering verleend. De reden van de weigering is in het bericht niet uitgebreid toegelicht.",
+   "rubriek": "Cultuur en leven",
+   "score": 2.6,
+   "verified_at": "2026-12-31T18:50:25.884628+00:00",
+   "posted_at": "2026-12-31T09:29:38+00:00",
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://x.com/deadline/status/2138568251982712929"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://x.com/thewrap/status/2138709088393433371"
     }
    ]
   }
